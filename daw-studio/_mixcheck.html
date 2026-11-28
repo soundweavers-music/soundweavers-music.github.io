@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>smartmix check</title>
-<style>body{font:13px/1.5 monospace;white-space:pre-wrap;padding:16px}</style>
+<link rel="stylesheet" href="daw.css">
+<script>document.documentElement.setAttribute('data-theme','wood-light')</script>
+<style>#out{display:none}</style>
 </head><body>
 <div id="out">running…</div>
 <script type="module">
@@ -9,6 +11,9 @@ import { store, newProject } from './js/state.js';
 import { analyzeProject, makePlan, applyPlan, setSmartMixEnabled, DEFAULT_PREFS } from './js/smartmix.js';
 import { toggleSmartMix, _smartmixUI } from './js/smartmix-ui.js';
 import { analyzeBreaths } from './js/breath.js';
+import { toggleAI } from './js/ai-ui.js';
+import { toggleAlbum } from './js/album-ui.js';
+import { chordStrip, sectionStrip } from './js/ui-vis.js';
 
 const sr = 48000, dur = 6;
 const ctx = new OfflineAudioContext(2, sr * dur, sr);
@@ -86,6 +91,25 @@ try {
   log.push('UI modal=' + !!win + ' panes=' + document.querySelectorAll('.aiw-pane').length + ' slides=' + document.querySelectorAll('.smx-slide').length);
   _smartmixUI.runAnalyze && await _smartmixUI.runAnalyze();
   log.push('UI cards=' + document.querySelectorAll('.smx-card').length);
+  _smartmixUI.runPlan();
+  log.push('cards svg=' + document.querySelectorAll('.smx-card svg').length + ' chain=' + document.querySelectorAll('.uiv-fx').length
+    + ' meter=' + document.querySelectorAll('.smx-meter svg').length + ' master=' + !!document.querySelector('.smx-master'));
+  try { toggleAI(true); log.push('AI modal=' + !!document.querySelector('.aiw-win')); } catch (e) { log.push('AI ERR ' + e.message); }
+  try { toggleAlbum(true); log.push('Album modal=' + !!document.querySelector('.alb-win')); } catch (e) { log.push('Album ERR ' + e.message); }
+  toggleAlbum(false); toggleAI(false);
+  toggleSmartMix(false); toggleSmartMix(true);
+  _smartmixUI.runPlan();
+  if (location.search.includes('scan')) document.querySelector('.aiw-tabs [data-tab=scan]').click();
+  if (location.search.includes('strips')) {
+    const d = document.createElement('div');
+    d.style.cssText = 'position:fixed;left:20px;bottom:20px;background:#fff;padding:12px;border:1px solid #ccc;border-radius:10px;z-index:99999';
+    d.innerHTML = chordStrip([{ root: 0, q: '', t: 0, d: 4 }, { root: 7, q: '', t: 4, d: 4 }, { root: 9, q: 'm', t: 8, d: 4 }, { root: 5, q: '', t: 12, d: 4 }], { key: 0 })
+      + sectionStrip([{ sec: 'intro', bars: 4, label: '前奏' }, { sec: 'verse', bars: 8, label: '主歌' }, { sec: 'pre', bars: 4, label: '導歌' },
+        { sec: 'chorus', bars: 8, label: '副歌' }, { sec: 'verse', bars: 8, label: '主歌' }, { sec: 'chorus', bars: 8, label: '副歌' },
+        { sec: 'bridge', bars: 4, label: '橋段' }, { sec: 'chorus', bars: 8, label: '副歌' }, { sec: 'outro', bars: 4, label: '尾奏' }]);
+    document.body.appendChild(d);
+  }
+  await new Promise(r => setTimeout(r, 700));
   log.push('OK');
 } catch (e) {
   log.push('ERROR ' + (e?.stack || e));

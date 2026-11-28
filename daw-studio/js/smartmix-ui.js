@@ -3,6 +3,7 @@
 import { store } from './state.js';
 import { toast } from './util.js';
 import { analyzeProject, makePlan, applyPlan, setSmartMixEnabled, DEFAULT_PREFS } from './smartmix.js';
+import { icon, spectrumSVG, meterSVG, chainHTML } from './ui-vis.js';
 
 const KEY = 'zhiyin-daw-smartmix';
 const GENRE = [
@@ -28,7 +29,7 @@ function build() {
   root.className = 'aiw hidden';
   root.innerHTML = `
   <div class="aiw-win smx-win" role="dialog" aria-label="智慧混音">
-    <div class="aiw-head"><b>智慧混音</b><span class="aiw-sub">先問你幾個偏好，再分析每一軌的頻譜、噪聲與呼吸聲，算出整組設定——全部在這台電腦上算</span>
+    <div class="aiw-head"><b class="uiv-title">${icon('mixer', 18)}智慧混音</b><span class="aiw-sub">先問你幾個偏好，再分析每一軌的頻譜、噪聲與呼吸聲，算出整組設定——全部在這台電腦上算</span>
       <div class="spacer"></div><button type="button" class="tbtn ghost aiw-x" title="關閉">✕</button></div>
     <div class="aiw-tabs">
       <button type="button" data-tab="ask">① 你的偏好</button>
@@ -141,12 +142,16 @@ function cards() {
     return `<div class="smx-card">
       <div class="smx-card-h"><b>${esc(it.name)}</b><span class="smx-kind ${it.kind}">${
         { vocal: '人聲', instrument: '樂器', bass: '低音', drums: '節奏' }[it.kind]}</span></div>
+      <div class="smx-viz">${spectrumSVG(f.bands)}</div>
+      <div class="smx-meter" title="響度：虛線是目標">
+        ${meterSVG(f.lufs, P.target, { w: 176, h: 9 })}
+        <b>${Math.round(f.lufs)}</b><small>LUFS</small>
+      </div>
       <div class="smx-nums">
-        <span>響度 <b>${Math.round(f.lufs)}</b> LUFS</span>
         <span>峰值 <b>${f.peakDb.toFixed(1)}</b> dB</span>
         <span>動態 <b>${f.crestDb.toFixed(1)}</b> dB</span>
         <span>噪聲 <b>${Math.round(f.noiseDb)}</b> dB</span>
-        <span>呼吸 <b>${f.breath.length}</b> 次</span>
+        <span class="smx-breath">${icon('breath', 12)} 呼吸 <b>${f.breath.length}</b></span>
       </div>
       <div class="smx-sub">能量集中在 ${top}；${f.stereo < .3 ? '接近單聲道' : f.stereo > .8 ? '左右幾乎相同' : '立體感正常'}</div>
     </div>`;
@@ -155,14 +160,16 @@ function cards() {
 
 function planView() {
   if (!plan) return;
+  const KIND_ICON = { vocal: 'mic', instrument: 'note', bass: 'wave', drums: 'drum' };
   const rows = plan.tracks.map(t => `
-    <div class="smx-line"><b>${esc(t.name)}</b>
+    <div class="smx-line k-${t.kind}"><span class="smx-ico">${icon(KIND_ICON[t.kind] || 'note', 15)}</span><b>${esc(t.name)}</b>
       <span class="smx-tag">${t.kind === 'vocal' ? '人聲' : t.kind === 'bass' ? '低音' : t.kind === 'drums' ? '節奏' : '樂器'}</span>
       <span>音量 ${DB(t.gainDb)}</span>
       <span>殘響 Send ${t.sends[0] <= -59 ? '關' : DB(t.sends[0])}</span>
-      <span class="smx-chain">${t.chain.map(([type]) => type).join(' → ')}</span>
+      <span class="smx-chain">${chainHTML(t.chain)}</span>
     </div>`).join('');
   $('.smx-plan').innerHTML = `<div class="smx-lines">${rows}</div>
+    <div class="smx-master">${icon('comp', 15)} 母帶 limiter：增益 ${plan.master?.limiter?.gain > 0 ? '+' : ''}${plan.master?.limiter?.gain ?? 0} dB、天花板 ${plan.master?.limiter?.ceiling ?? -1} dBFS</div>
     <ul class="smx-notes">${plan.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
     ${plan.breathCount ? `<p class="note">偵測到 ${plan.breathCount} 段呼吸聲，套用時會寫成音量自動化（可逐點修改）。</p>` : ''}`;
 }

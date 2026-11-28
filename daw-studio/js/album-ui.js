@@ -4,6 +4,7 @@ import { TARGETS } from './loudness.js';
 import { defaultMastering } from './mastering.js';
 import { probe, describeInfo, outputFormat, decodeFile, processAlbum, encodeLike, FADE_CURVES } from './album.js';
 import { downloadBlob, toast } from './util.js';
+import { icon, waveSVG, peaksOf, meterSVG } from './ui-vis.js';
 
 const KEY = 'zhiyin-daw-album';
 const fmtL = v => (isFinite(v) ? v.toFixed(1) : '—');
@@ -23,7 +24,7 @@ function build() {
   root.className = 'alb hidden';
   root.innerHTML = `
   <div class="alb-win">
-    <div class="alb-head"><strong>專輯母帶</strong><span class="alb-sub">一次處理整張專輯：母帶、統一響度、淡入淡出，以原本的格式與位元率輸出</span>
+    <div class="alb-head"><strong class="uiv-title">${icon('vinyl', 18)}專輯母帶</strong><span class="alb-sub">一次處理整張專輯：母帶、統一響度、淡入淡出，以原本的格式與位元率輸出</span>
       <div class="spacer"></div><button type="button" class="tbtn ghost alb-x" title="關閉">✕</button></div>
     <div class="alb-body">
       <section class="alb-list">
@@ -131,9 +132,11 @@ function renderRows() {
     const fmt = s.info && outputFormat(s.info);
     row.innerHTML = `
       <span class="grip" title="拖曳調整曲序">⠿</span><b class="no">${String(i + 1).padStart(2, '0')}</b>
+      <span class="alb-wave">${s.buf ? waveSVG(s._peaks || (s._peaks = peaksOf(s.buf, 56)), { w: 96, h: 26 }) : ''}</span>
       <div class="meta"><input class="nm" value="${s.name.replace(/"/g, '&quot;')}" title="輸出檔名">
         <span class="inf">${s.err || (s.buf ? `${fmtT(s.buf.duration)} · ${describeInfo(s.info)}${fmt?.note ? ` · <em>${fmt.note}</em>` : ''}` : '讀取中…')}</span>
-        <span class="res">${s._msg || (r ? `${fmtL(r.before.integrated)} → <b>${fmtL(r.final.integrated)} LUFS</b> · ${r.final.truePeakDb.toFixed(1)} dBTP${r.albumGain ? ` · 專輯調整 ${r.albumGain.toFixed(1)} dB` : ''}` : '')}</span></div>
+        <span class="res">${s._msg || ''}</span>
+        ${r ? `<span class="alb-meter">${meterSVG(r.final.integrated, TARGETS.find(x => x.id === S.target)?.lufs, { w: 128, h: 8 })}<em>${fmtL(r.before.integrated)} → <b>${fmtL(r.final.integrated)}</b> LUFS・${r.final.truePeakDb.toFixed(1)} dBTP${r.albumGain ? `・專輯 ${r.albumGain.toFixed(1)} dB` : ''}</em></span>` : ''}</div>
       <label class="ov" title="這首的淡入秒數（空白 = 用右邊的設定）">入<input type="number" class="ofi" min="0" max="30" step="0.1" placeholder="${S.fadeIn}" value="${s.fadeIn ?? ''}"></label>
       <label class="ov" title="這首的淡出秒數（空白 = 用右邊的設定）">出<input type="number" class="ofo" min="0" max="60" step="0.1" placeholder="${S.fadeOut}" value="${s.fadeOut ?? ''}"></label>
       <span class="pl">${r ? '<button type="button" class="tbtn ghost pa" title="試聽原檔">原</button><button type="button" class="tbtn ghost pb" title="試聽處理後">後</button><button type="button" class="tbtn ghost dl1" title="下載這一首">⬇</button>' : ''}</span>

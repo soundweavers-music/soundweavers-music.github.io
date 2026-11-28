@@ -11,6 +11,7 @@ import { toast } from './util.js';
 import { compose, applyComposition, FORMS, SEC_LABEL, parseProgression, progressionChoices } from './ai-compose.js';
 import { exportAudio } from './exporter.js';
 import { chordName } from './chords.js';
+import { icon, chordStrip, sectionStrip } from './ui-vis.js';
 
 const KEY = 'zhiyin-daw-ai';
 const SEC_NAME = Object.fromEntries(SECTIONS.map(s => [s.id, s.name]));
@@ -28,7 +29,7 @@ function build() {
   root.className = 'aiw hidden';
   root.innerHTML = `
   <div class="aiw-win" role="dialog" aria-label="智慧編曲">
-    <div class="aiw-head"><b>智慧編曲</b><span class="aiw-sub">全部在這台電腦上計算：旋律 → 和弦 → 整首伴奏 MIDI</span>
+    <div class="aiw-head"><b class="uiv-title">${icon('spark', 18)}智慧編曲</b><span class="aiw-sub">全部在這台電腦上計算：旋律 → 和弦 → 整首伴奏 MIDI</span>
       <div class="spacer"></div><button type="button" class="tbtn ghost aiw-x" title="關閉">✕</button></div>
     <div class="aiw-tabs">
       <button type="button" data-tab="chords">① 旋律配和弦</button>
@@ -335,6 +336,7 @@ function renderOpts() {
       <div class="aiw-opt-h"><b>${esc(o.name)}</b><span class="aiw-fit" title="旋律音落在和弦音上的比例（依音長加權）">旋律貼合 ${Math.round(o.fit * 100)}%</span>
         <div class="spacer"></div><button type="button" class="tbtn ${i === chosen ? '' : 'primary'} aiw-use">${i === chosen ? '已寫入和弦軌' : '用這個版本'}</button></div>
       <div class="aiw-prog">${esc(progressionText(o.chords, 24))}</div>
+      ${chordStrip(o.chords, sugg.key)}
       <div class="note">${esc(o.desc)}　共 ${o.chords.length} 個和弦</div>
     </div>`).join('');
   box.querySelectorAll('.aiw-opt').forEach(el => {
@@ -405,7 +407,8 @@ function renderPlan() {
   // 段落軌來的段落表是「唯讀」：要改就到時間軸上點段落軌，避免兩邊各記一份
   const ro = trackSource();
   let bar = (chordRange()?.[0] ?? 0) - plan.filter(s => s.pre).reduce((n, s) => n + s.bars, 0);
-  box.innerHTML = plan.map((s, i) => {
+  const stripSegs = plan.map(s => ({ sec: s.sec, bars: s.bars || 4, label: SEC_NAME[s.sec] || s.sec }));
+  box.innerHTML = `<div class="aiw-strip">${sectionStrip(stripSegs)}</div>` + plan.map((s, i) => {
     const S2 = style.sections[s.sec];
     const nb = s.bars || (S2?.chords ? S2.chords.length + (s.sec === 'ending' ? 1 : 0) : 4);
     const from = Math.max(0, Number.isFinite(s.bar) ? s.bar : bar) + 1;

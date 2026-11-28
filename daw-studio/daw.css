@@ -2163,8 +2163,43 @@ dialog input[type=checkbox], dialog input[type=radio],
 .smx-nums b { color: var(--tx0); font-variant-numeric: tabular-nums; }
 .smx-sub { font-size: 11px; color: var(--tx2); }
 .smx-lines { display: grid; gap: 6px; }
-.smx-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; background: var(--bg1);
+.smx-line { border-left: 3px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; background: var(--bg1);
   border: 1px solid var(--line); border-radius: 8px; padding: 7px 11px; font-size: 12px; }
 .smx-tag { font-size: 10.5px; color: var(--tx2); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; }
 .smx-chain { margin-left: auto; color: var(--accent); }
 .smx-notes { margin: 4px 0 0; padding-left: 18px; color: var(--tx2); font-size: 11.5px; display: grid; gap: 3px; }
+
+/* ── 共用圖形元件（ui-vis.js）────────────────────────────── */
+.uiv { display: inline-block; vertical-align: -2px; }
+.uiv-title { display: inline-flex; align-items: center; gap: 7px; }
+.uiv-title .uiv { color: var(--accent); }
+.uiv-chords { display: flex; gap: 4px; margin: 3px 0 5px; overflow: hidden; }
+.uiv-chord { padding: 4px 0; text-align: center; font-size: 11.5px; font-weight: 700; border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+.uiv-chord.minor { background: color-mix(in srgb, #6b8fbf 18%, transparent); color: #557aa8; }
+.uiv-fx { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px 1px 6px; border-radius: 999px;
+  border: 1px solid var(--line); font-size: 11px; color: var(--tx1); background: var(--bg0); }
+.uiv-fx .uiv { color: var(--accent); }
+.uiv-arrow { color: var(--tx2); margin: 0 2px; }
+.uiv-none { color: var(--tx2); font-size: 11px; }
+.aiw-strip { margin: 4px 0 8px; }
+.smx-viz { margin: 3px 0 2px; }
+.smx-viz svg, .smx-meter svg { display: block; }
+.smx-meter { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--tx2); }
+.smx-meter b { color: var(--tx0); font-variant-numeric: tabular-nums; }
+.smx-breath .uiv { color: var(--accent); }
+.smx-master { display: flex; align-items: center; gap: 6px; margin-top: 8px; padding: 7px 11px;
+  border: 1px solid var(--line); border-radius: 9px; background: var(--bg1); font-size: 11.5px; color: var(--tx2); }
+.smx-master .uiv { color: var(--accent); }
+.alb-wave { flex: none; opacity: .8; }
+.alb-meter { display: flex; flex-direction: column; gap: 2px; }
+.alb-meter em { font-style: normal; font-size: 10.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+
+.smx-line.k-vocal { border-left-color: #b9784f; }
+.smx-line.k-instrument { border-left-color: #8fae8a; }
+.smx-line.k-bass { border-left-color: #6b8fbf; }
+.smx-line.k-drums { border-left-color: #c07a5a; }
+.smx-ico { color: var(--accent); display: inline-flex; }
+.smx-line.k-vocal .smx-ico { color: #b9784f; }
+.smx-line.k-bass .smx-ico { color: #6b8fbf; }
+.smx-line.k-drums .smx-ico { color: #c07a5a; }
