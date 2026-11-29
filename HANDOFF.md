@@ -111,6 +111,20 @@ Chrome 開站顯示「危險網站／可能誘騙你安裝軟體」。查詢 `ht
 
 ## 5. 本次變更紀錄
 
+### 2026-11-29（後製／聲學模擬器：EQ、壓縮、殘響、取樣、共鳴腔…）
+
+- 錄音後製與人聲課多了 12 種**可以拉的模擬器**（都掛在原本的小工具位置）：
+  `eq`（三頻等化＋曲線）、`comp`（門檻／比例＋衰減量）、`reverb`（decay／mix，換空間就是換一顆 IR）、
+  `delay`（時間／回饋／mix）、`alias`（取樣率不足會折疊，直接算出折疊後的頻率）、
+  `bit`（位元深度＋量化雜訊，顯示 SNR）、`sat`（tanh 波形整形）、
+  `latency`（Buffer 越大監聽越慢）、`pan`（聲像）、`formant`（胸腔／口腔／鼻腔／頭腔＋F1–F3 共振峰圖）、
+  `breath`（支撐造成抖動、漏氣造成沙沙聲）、`vibrato`（速度／深度）。
+- 章節對應在 `scripts/course_widgets.py` 的 `TITLE_RULES`：EQ／壓縮／殘響／延遲／取樣率／位元深度／
+  Dither／Buffer／飽和／聲像／共鳴腔／氣息／顫音各有關鍵字；`VOCAL_ONLY` 讓共鳴腔、氣息、顫音、
+  音準只出現在人聲課。數位音樂預設循環改成 `eq → comp → reverb → delay → harmonics`。
+- 驗證：`work/_simtest.py` 12 種各拉一次滑桿／按一次播放，0 失敗
+  （例如 EQ 曲線 41 個點、壓縮衰減 −7.8 dB、取樣率 4 kHz 對 3 kHz 算出折疊 1000 Hz、Buffer 1024 格＝21.3 ms）。
+
 ### 2026-11-29（示意圖也能點：音符、和弦、整張依序聽）
 
 - **圖上的音名就是按鈕**：`scripts/make_theory_figures.py` 的 `write()` 現在會把

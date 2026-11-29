@@ -894,6 +894,7 @@ def page(title, body, page_path=None, meta_extra="", extra_head="", meta_descrip
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/site-refresh.css')}">
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/courses/cw.css')}">
   <script src="{resolve_url(page_path, '/assets/courses/cw.js')}" defer></script>
+  <script src="{resolve_url(page_path, '/assets/courses/cw-fig.js')}" defer></script>
   {extra_head}
 </head>
 <body>

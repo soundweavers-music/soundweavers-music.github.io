@@ -1,5 +1,6 @@
 /* 課程互動小工具（沒有任何連線、不上傳）：
- *   <div class="cw" data-cw="keys|interval|chord|fretboard|harmonics|pitch|scale|circle|rhythm" data-json='{...}'></div>
+ *   <div class="cw" data-cw="keys|interval|chord|fretboard|harmonics|pitch|scale|circle|rhythm|"
+ *        "eq|comp|reverb|delay|alias|bit|sat|latency|pan|formant|breath|vibrato" data-json='{...}'></div>
  *
  * 聲音全部在瀏覽器裡即時合成：鋼琴／撥弦用 Karplus-Strong，測驗用加諧波的正弦疊音。
  * 第一次點擊才建立 AudioContext（瀏覽器要求使用者手勢）。
@@ -815,16 +816,756 @@
     box.addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); tap(); } });
   }
 
+  // ── ⑩ 等化器（EQ）────────────────────────────────────
+  function widgetEq(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('三頻等化器：拉一拉，聽聲音怎麼變', 'Three-band EQ'),
+      T('低／中／高三段各推一點，聽同一個和弦的不同長相', 'Push each band and hear the same chord change shape'));
+    const bands = [{ f: 200, type: 'lowshelf', name: T('低頻 200 Hz', 'Low 200 Hz') },
+      { f: 1000, type: 'peaking', name: T('中頻 1 kHz', 'Mid 1 kHz') },
+      { f: 6000, type: 'highshelf', name: T('高頻 6 kHz', 'High 6 kHz') }];
+    const gains = [0, 0, 0];
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 開始／停止', '▶ Start / stop'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const curve = el('div', 'cw-curve');
+    curve.innerHTML = '<svg viewBox="0 0 320 100" preserveAspectRatio="none" aria-hidden="true"><polyline class="cw-curve-line" points=""/><line class="cw-curve-zero" x1="0" y1="50" x2="320" y2="50"/></svg>';
+    box.appendChild(curve);
+    const axis = el('div', 'cw-axis');
+    axis.innerHTML = '<span>20 Hz</span><span>200</span><span>2 kHz</span><span>20 kHz</span>';
+    box.appendChild(axis);
+    const sl = el('div', 'cw-eq');
+    bands.forEach((b, i) => {
+      const lab = el('label');
+      lab.innerHTML = `<span>${b.name}</span>
+        <input type="range" min="-12" max="12" step="1" value="0">
+        <em>0 dB</em>`;
+      const inp = lab.querySelector('input'), em = lab.querySelector('em');
+      inp.oninput = () => {
+        gains[i] = +inp.value; em.textContent = (gains[i] > 0 ? '+' : '') + gains[i] + ' dB';
+        apply(); draw();
+      };
+      sl.appendChild(lab);
+    });
+    box.appendChild(sl);
+
+    let ctx = null, input = null, chain = [], playing = false, timer = 0;
+    function setup() {
+      const c = audio(); if (!c) return false;
+      if (ctx) return true;
+      ctx = c;
+      input = ctx.createGain(); input.gain.value = 0.25;
+      let node = input;
+      chain = bands.map(b => {
+        const f = ctx.createBiquadFilter();
+        f.type = b.type; f.frequency.value = b.f;
+        f.Q.value = b.type === 'peaking' ? 1.1 : 0.9;
+        node.connect(f); node = f; return f;
+      });
+      node.connect(master);
+      return true;
+    }
+    function apply() { chain.forEach((f, i) => { f.gain.value = gains[i]; }); }
+    function voice(m, when, dur, gain) {
+      if (!ctx) return;
+      [1, 2, 3].forEach((h, i) => {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = midiHz(m) * h;
+        const a = gain / (i + 1.6);
+        g.gain.setValueAtTime(0, when);
+        g.gain.linearRampToValueAtTime(a, when + 0.01);
+        g.gain.exponentialRampToValueAtTime(0.0001, when + dur);
+        o.connect(g).connect(input); o.start(when); o.stop(when + dur + 0.05);
+      });
+    }
+    const loops = [[60, 64, 67], [65, 69, 72], [67, 71, 74]];
+    let chord = 0;
+    function tick() {
+      if (!playing || !ctx) return;
+      const t0 = ctx.currentTime + 0.05;
+      loops[chord++ % loops.length].forEach(m => voice(m, t0, 1.1, 0.5));
+      timer = setTimeout(tick, 1400);
+    }
+    play.onclick = () => {
+      if (!setup()) return;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 開始／停止', '▶ Start / stop');
+      if (playing) tick(); else clearTimeout(timer);
+    };
+    function draw() {
+      const line = curve.querySelector('.cw-curve-line');
+      const pts = [];
+      for (let x = 0; x <= 320; x += 8) {
+        const f = 20 * Math.pow(1000, x / 320);       // 20 Hz → 20 kHz
+        const db = bands.reduce((s, b, i) => {
+          if (b.type === 'lowshelf') return s + gains[i] / (1 + Math.pow(f / b.f, 2.4));
+          if (b.type === 'highshelf') return s + gains[i] / (1 + Math.pow(b.f / f, 2.4));
+          return s + gains[i] * Math.exp(-Math.pow(Math.log2(f / b.f) / 0.9, 2));
+        }, 0);
+        pts.push(x + ',' + (50 - db * 2.6).toFixed(1));
+      }
+      line.setAttribute('points', pts.join(' '));
+    }
+    apply(); draw();
+  }
+
+  // ── ⑪ 壓縮器 ──────────────────────────────────────────
+  function widgetComp(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('壓縮器：把大聲壓小，整體才推得上去', 'Compressor'),
+      T('threshold 決定從多大開始壓、ratio 決定壓多狠；看右邊的衰減量', 'Threshold sets where it starts, ratio how hard'));
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽大聲／小聲交替', '▶ Hear loud / soft'));
+    const meter = el('b', 'cw-gr', '0 dB');
+    row.append(play, meter);
+    box.appendChild(row);
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('門檻 threshold', 'Threshold')}</span>
+        <input type="range" min="-50" max="0" step="1" value="-24"><em>-24 dB</em></label>
+      <label><span>${T('比例 ratio', 'Ratio')}</span>
+        <input type="range" min="1" max="20" step="1" value="4"><em>4:1</em></label>`;
+    box.appendChild(sl);
+    const curve = el('div', 'cw-curve');
+    curve.innerHTML = '<svg viewBox="0 0 260 110" preserveAspectRatio="none"><polyline class="cw-curve-line" points=""/><line class="cw-curve-zero" x1="10" y1="100" x2="250" y2="10" stroke-dasharray="3 3"/></svg>';
+    box.appendChild(curve);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let thr = -24, ratio = 4;
+    let ctx = null, comp = null, playing = false, timer = 0;
+    function setup() {
+      const c = audio(); if (!c) return false;
+      if (ctx) return true;
+      ctx = c; comp = ctx.createDynamicsCompressor();
+      comp.knee.value = 6; comp.attack.value = 0.004; comp.release.value = 0.22;
+      comp.connect(master);
+      return true;
+    }
+    function apply() { if (comp) { comp.threshold.value = thr; comp.ratio.value = ratio; } }
+    ins[0].oninput = () => { thr = +ins[0].value; ems[0].textContent = thr + ' dB'; apply(); draw(); };
+    ins[1].oninput = () => { ratio = +ins[1].value; ems[1].textContent = ratio + ':1'; apply(); draw(); };
+    function draw() {
+      const pts = [];
+      for (let i = 0; i <= 60; i++) {
+        const inDb = -60 + i;                       // -60..0 dBFS
+        let out = inDb;
+        if (inDb > thr) out = thr + (inDb - thr) / ratio;
+        const x = 10 + (inDb + 60) / 60 * 240;
+        const y = 100 - (out + 60) / 60 * 90;
+        pts.push(x.toFixed(1) + ',' + y.toFixed(1));
+      }
+      curve.querySelector('.cw-curve-line').setAttribute('points', pts.join(' '));
+    }
+    function hit(m, when, gain) {
+      [1, 2, 3].forEach((h, i) => {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'triangle'; o.frequency.value = midiHz(m) * h;
+        const a = gain / (i + 1.4);
+        g.gain.setValueAtTime(0, when);
+        g.gain.linearRampToValueAtTime(a, when + 0.008);
+        g.gain.exponentialRampToValueAtTime(0.0001, when + 0.55);
+        o.connect(g).connect(comp); o.start(when); o.stop(when + 0.6);
+      });
+    }
+    let loud = true;
+    function tick() {
+      if (!playing || !ctx) return;
+      hit(60, ctx.currentTime + 0.05, loud ? 0.95 : 0.22);
+      loud = !loud;
+      timer = setTimeout(tick, 700);
+    }
+    function frame() {
+      if (comp && playing) {
+        const r = comp.reduction || 0;
+        meter.textContent = r.toFixed(1) + ' dB';
+        meter.style.color = r < -3 ? '#b3453a' : '';
+      }
+      if (playing) requestAnimationFrame(frame);
+    }
+    play.onclick = () => {
+      if (!setup()) return;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 聽大聲／小聲交替', '▶ Hear loud / soft');
+      if (playing) { tick(); frame(); } else { clearTimeout(timer); meter.textContent = '0 dB'; }
+    };
+    apply(); draw();
+  }
+
+  // ── ⑫ 空間：殘響 ──────────────────────────────────────
+  function widgetReverb(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('殘響：聲音在空間裡留下來', 'Reverb'),
+      T('decay 是空間多大、mix 是乾濕比例；聽同一顆音在浴室與錄音室的差別', 'Decay is room size, mix is dry/wet'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('殘響長度 decay', 'Decay')}</span>
+        <input type="range" min="0.3" max="4" step="0.1" value="1.6"><em>1.6 s</em></label>
+      <label><span>${T('乾濕比 mix', 'Mix')}</span>
+        <input type="range" min="0" max="100" step="1" value="35"><em>35 %</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 彈幾個音', '▶ Play'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let decay = 1.6, mix = 0.35, ctx = null, dry = null, wet = null, conv = null, playing = false, timer = 0;
+    function ir(c, seconds) {
+      const n = Math.max(1, Math.floor(c.sampleRate * seconds));
+      const buf = c.createBuffer(2, n, c.sampleRate);
+      for (let ch = 0; ch < 2; ch++) {
+        const d = buf.getChannelData(ch);
+        for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 2.4);
+      }
+      return buf;
+    }
+    function setup() {
+      const c = audio(); if (!c) return false;
+      if (ctx) return true;
+      ctx = c;
+      dry = ctx.createGain(); wet = ctx.createGain();
+      conv = ctx.createConvolver(); conv.buffer = ir(ctx, decay);
+      dry.connect(master); conv.connect(wet); wet.connect(master);
+      apply();
+      return true;
+    }
+    function apply() {
+      if (!dry) return;
+      dry.gain.value = 1 - mix * 0.7;
+      wet.gain.value = mix;
+      conv.buffer = ir(ctx, decay);      // 換空間就是換一顆 IR
+    }
+    ins[0].oninput = () => { decay = +ins[0].value; ems[0].textContent = decay.toFixed(1) + ' s'; apply(); };
+    ins[1].oninput = () => { mix = +ins[1].value / 100; ems[1].textContent = Math.round(mix * 100) + ' %'; apply(); };
+    function pluck(m, when) {
+      [1, 2, 3].forEach((h, i) => {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = midiHz(m) * h;
+        g.gain.setValueAtTime(0, when);
+        g.gain.linearRampToValueAtTime(0.28 / (i + 1.5), when + 0.006);
+        g.gain.exponentialRampToValueAtTime(0.0001, when + 0.5);
+        o.connect(g); g.connect(dry); g.connect(conv);
+        o.start(when); o.stop(when + 0.55);
+      });
+    }
+    const notes = [72, 76, 79, 76];
+    let i = 0;
+    function tick() {
+      if (!playing || !ctx) return;
+      pluck(notes[i++ % notes.length], ctx.currentTime + 0.05);
+      timer = setTimeout(tick, 800);
+    }
+    play.onclick = () => {
+      if (!setup()) return;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 彈幾個音', '▶ Play');
+      if (playing) tick(); else clearTimeout(timer);
+    };
+  }
+
+  // ── ⑬ 延遲（Delay）────────────────────────────────────
+  function widgetDelay(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('延遲：原音之後再來一次', 'Delay'),
+      T('時間拉長像山谷回音、回饋拉高就疊成一串；mix 決定回音多大聲', 'Time, feedback and mix'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('延遲時間', 'Time')}</span>
+        <input type="range" min="60" max="600" step="10" value="260"><em>260 ms</em></label>
+      <label><span>${T('回饋 feedback', 'Feedback')}</span>
+        <input type="range" min="0" max="80" step="1" value="35"><em>35 %</em></label>
+      <label><span>${T('回音音量 mix', 'Mix')}</span>
+        <input type="range" min="0" max="100" step="1" value="35"><em>35 %</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 彈一個音', '▶ Play'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let ctx = null, delay = null, fb = null, wet = null, dry = null, playing = false, timer = 0;
+    function setup() {
+      const c = audio(); if (!c) return false;
+      if (ctx) return true;
+      ctx = c; delay = ctx.createDelay(1.0); fb = ctx.createGain(); wet = ctx.createGain(); dry = ctx.createGain();
+      delay.connect(fb); fb.connect(delay);
+      delay.connect(wet); wet.connect(master);
+      dry.connect(master);
+      apply();
+      return true;
+    }
+    function apply() {
+      if (!delay) return;
+      delay.delayTime.value = (+ins[0].value) / 1000;
+      fb.gain.value = (+ins[1].value) / 100;
+      wet.gain.value = (+ins[2].value) / 100;
+      dry.gain.value = 1;
+    }
+    ins.forEach((inp, i) => { inp.oninput = () => { ems[i].textContent = inp.value + (i === 0 ? ' ms' : ' %'); apply(); }; });
+    function hit(when) {
+      [1, 2, 3].forEach((h, i) => {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = midiHz(72) * h;
+        g.gain.setValueAtTime(0, when);
+        g.gain.linearRampToValueAtTime(0.3 / (i + 1.5), when + 0.006);
+        g.gain.exponentialRampToValueAtTime(0.0001, when + 0.25);
+        o.connect(g); g.connect(dry); g.connect(delay);
+        o.start(when); o.stop(when + 0.3);
+      });
+    }
+    function tick() {
+      if (!playing || !ctx) return;
+      hit(ctx.currentTime + 0.05);
+      timer = setTimeout(tick, 1100);
+    }
+    play.onclick = () => {
+      if (!setup()) return;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 彈一個音', '▶ Play');
+      if (playing) tick(); else clearTimeout(timer);
+    };
+  }
+
+  // ── ⑭ 取樣率與折疊（aliasing）─────────────────────────
+  function widgetAlias(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('取樣率不夠會折疊出假音', 'Aliasing'),
+      T('把取樣率拉到音高的一半以下，聽原本的音變成另一個音', 'Pull the sample rate below twice the pitch'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('音高', 'Pitch')}</span>
+        <input type="range" min="200" max="4000" step="10" value="2000"><em>2000 Hz</em></label>
+      <label><span>${T('取樣率', 'Sample rate')}</span>
+        <input type="range" min="2000" max="48000" step="500" value="48000"><em>48000 Hz</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽', '▶ Listen'));
+    const read = el('span', 'cw-note');
+    row.append(play, read);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let ctx = null, src = null, gain = null, playing = false;
+    function folded(f, fs) {
+      const nyq = fs / 2;
+      if (f <= nyq) return f;
+      const k = Math.round(f / fs);
+      return Math.abs(f - k * fs);
+    }
+    function rebuild() {
+      const f = +ins[0].value, fs = +ins[1].value;
+      ems[0].textContent = f + ' Hz'; ems[1].textContent = fs + ' Hz';
+      const a = folded(f, fs);
+      read.innerHTML = f > fs / 2
+        ? `<span class="cw-bad">${T('超過一半就折疊成', 'folds to')} ${Math.round(a)} Hz</span>`
+        : T('還聽得到原本的音', 'No fold yet');
+      if (!ctx) return;
+      const sr = ctx.sampleRate, dur = 1.0, n = Math.floor(sr * dur);
+      const buf = ctx.createBuffer(1, n, sr), d = buf.getChannelData(0);
+      const step = Math.max(1, Math.round(sr / fs));
+      let hold = 0;
+      for (let i = 0; i < n; i++) {
+        if (i % step === 0) hold = Math.sin(2 * Math.PI * f * (i / sr));
+        d[i] = hold * 0.35;
+      }
+      if (src) { try { src.stop(); } catch (_) {} src.disconnect(); }
+      src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+      if (!gain) { gain = ctx.createGain(); gain.gain.value = 0.7; gain.connect(master); }
+      src.connect(gain);
+      if (playing) src.start();
+    }
+    ins.forEach(inp => { inp.oninput = rebuild; });
+    rebuild();
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 聽', '▶ Listen');
+      if (playing) { rebuild(); } else if (src) { try { src.stop(); } catch (_) {} }
+    };
+  }
+
+  // ── ⑮ 位元深度（bit depth）────────────────────────────
+  function widgetBit(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('位元深度：越小聲越聽得到雜訊', 'Bit depth'),
+      T('每一格階梯就是一個位元；位元少，小訊號會被切得坑坑疤疤', 'Fewer bits, coarser steps'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('位元深度', 'Bits')}</span>
+        <input type="range" min="3" max="16" step="1" value="16"><em>16 bit</em></label>
+      <label><span>${T('音量', 'Level')}</span>
+        <input type="range" min="5" max="100" step="1" value="70"><em>70 %</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽', '▶ Listen'));
+    const read = el('span', 'cw-note');
+    row.append(play, read);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let ctx = null, src = null, gain = null, playing = false;
+    function rebuild() {
+      const bits = +ins[0].value, lvl = +ins[1].value / 100;
+      ems[0].textContent = bits + ' bit'; ems[1].textContent = Math.round(lvl * 100) + ' %';
+      read.textContent = T('訊噪比約 ', 'SNR ≈ ') + (6.02 * bits + 1.76).toFixed(1) + ' dB';
+      if (!ctx) return;
+      const sr = ctx.sampleRate, n = Math.floor(sr * 1.0);
+      const buf = ctx.createBuffer(1, n, sr), d = buf.getChannelData(0);
+      const step = 2 / Math.pow(2, bits);
+      for (let i = 0; i < n; i++) {
+        const v = Math.sin(2 * Math.PI * 220 * i / sr) * lvl;
+        d[i] = Math.round(v / step) * step;
+      }
+      if (src) { try { src.stop(); } catch (_) {} src.disconnect(); }
+      src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+      if (!gain) { gain = ctx.createGain(); gain.gain.value = 0.9; gain.connect(master); }
+      src.connect(gain);
+      if (playing) src.start();
+    }
+    ins.forEach(inp => { inp.oninput = rebuild; });
+    rebuild();
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 聽', '▶ Listen');
+      if (playing) rebuild(); else if (src) { try { src.stop(); } catch (_) {} }
+    };
+  }
+
+  // ── ⑯ 飽和／失真 ──────────────────────────────────────
+  function widgetSat(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('飽和：把訊號推爆，多出諧波', 'Saturation'),
+      T('drive 越多，波形越像方形，聲音就越厚、越兇', 'More drive, squarer wave, richer harmonics'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('推力 drive', 'Drive')}</span>
+        <input type="range" min="1" max="24" step="1" value="3"><em>3×</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽', '▶ Listen'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const inp = sl.querySelector('input'), em = sl.querySelector('em');
+    let ctx = null, shaper = null, osc = null, out = null, playing = false;
+    function curve(k) {
+      const n = 1024, c = new Float32Array(n);
+      for (let i = 0; i < n; i++) {
+        const x = i / (n - 1) * 2 - 1;
+        c[i] = Math.tanh(x * k) / Math.tanh(k);
+      }
+      return c;
+    }
+    function apply() {
+      const k = +inp.value;
+      em.textContent = k + '×';
+      if (shaper) shaper.curve = curve(k);
+    }
+    inp.oninput = apply;
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 聽', '▶ Listen');
+      if (playing) {
+        if (!shaper) {
+          shaper = ctx.createWaveShaper();
+          out = ctx.createGain(); out.gain.value = 0.18;
+          shaper.connect(out).connect(master);
+          apply();
+        }
+        osc = ctx.createOscillator(); osc.type = 'sine'; osc.frequency.value = 220;
+        const o2 = ctx.createOscillator(); o2.type = 'sine'; o2.frequency.value = 330;
+        const mix = ctx.createGain(); mix.gain.value = 0.5;
+        osc.connect(mix); o2.connect(mix); mix.connect(shaper);
+        osc.start(); o2.start();
+        osc.onended = () => { try { o2.stop(); } catch (_) {} };
+      } else if (osc) {
+        try { osc.stop(); } catch (_) {}
+      }
+    };
+    apply();
+  }
+
+  // ── ⑰ Buffer 延遲（監聽的延遲感）──────────────────────
+  function widgetLatency(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('Buffer 越大越安全，但監聽越慢', 'Buffer latency'),
+      T('每一下點擊都晚一點才聽到；超過 10 ms 就開始覺得「手感黏」', 'Bigger buffer, later sound'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('Buffer 大小', 'Buffer')}</span>
+        <input type="range" min="64" max="2048" step="64" value="256"><em>256 格</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽滴答', '▶ Tick'));
+    const read = el('b', 'cw-gr');
+    row.append(play, read);
+    box.appendChild(row);
+    const inp = sl.querySelector('input'), em = sl.querySelector('em');
+    let ctx = null, delay = null, playing = false, timer = 0;
+    function ms() { return +inp.value / 48000 * 1000; }
+    function apply() {
+      em.textContent = inp.value + T(' 格', ' smp');
+      read.textContent = ms().toFixed(1) + ' ms';
+      if (delay) delay.delayTime.value = ms() / 1000;
+    }
+    inp.oninput = apply;
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      if (!delay) { delay = c.createDelay(0.2); delay.connect(master); }
+      apply();
+      playing = !playing;
+      play.textContent = playing ? T('■ 停止', '■ Stop') : T('▶ 聽滴答', '▶ Tick');
+      clearTimeout(timer);
+      if (!playing) return;
+      const tick = () => {
+        if (!playing) return;
+        const t0 = ctx.currentTime + 0.02;
+        [0, 0.9].forEach((when, i) => {   // 乾的與延遲的兩下
+          const o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = 'square'; o.frequency.value = 1800;
+          g.gain.setValueAtTime(0.08, t0 + (i ? ms() / 1000 : 0));
+          g.gain.exponentialRampToValueAtTime(0.0001, t0 + (i ? ms() / 1000 : 0) + 0.03);
+          if (i) { o.connect(g); g.connect(master); } else { o.connect(g); g.connect(master); g.connect(delay); }
+          o.start(t0 + (i ? ms() / 1000 : 0)); o.stop(t0 + (i ? ms() / 1000 : 0) + 0.05);
+        });
+        timer = setTimeout(tick, 700);
+      };
+      tick();
+    };
+  }
+
+  // ── ⑱ 聲像（pan）──────────────────────────────────────
+  function widgetPan(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('聲像：同一個聲音放左放右', 'Panning'),
+      T('拖中間那條就是左右；聽聽同一個和弦擺在不同位置', 'Drag to move the sound left or right'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('左右 pan', 'Pan')}</span>
+        <input type="range" min="-100" max="100" step="5" value="-40"><em>40 % L</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 聽和弦', '▶ Play'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const inp = sl.querySelector('input'), em = sl.querySelector('em');
+    let ctx = null, panner = null;
+    function label() {
+      const v = +inp.value;
+      em.textContent = v === 0 ? T('正中', 'Center') : Math.abs(v) + ' % ' + (v < 0 ? T('左', 'L') : T('右', 'R'));
+      if (panner) panner.pan.value = v / 100;
+    }
+    inp.oninput = label;
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      if (!panner) { panner = c.createStereoPanner(); panner.connect(master); label(); }
+      const t0 = c.currentTime + 0.03;
+      [60, 64, 67].forEach(m => [1, 2].forEach((h, i) => {
+        const o = c.createOscillator(), g = c.createGain();
+        o.type = 'sine'; o.frequency.value = midiHz(m) * h;
+        g.gain.setValueAtTime(0, t0);
+        g.gain.linearRampToValueAtTime(0.16 / (i + 1.4), t0 + 0.01);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + 1.1);
+        o.connect(g).connect(panner); o.start(t0); o.stop(t0 + 1.15);
+      }));
+    };
+    label();
+  }
+
+  // ── ⑲ 共鳴腔（人聲）──────────────────────────────────
+  function widgetFormant(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('共鳴腔：同一顆音放進不同形狀的管子', 'Vocal resonance'),
+      T('換腔體就是換共鳴峰的位置；聽同一個「啊」怎麼變厚、變亮、變悶', 'Switch cavities and hear the same note change colour'));
+    const CAV = {
+      chest: { zh: '胸腔', en: 'Chest', f: [320, 780, 2400] },
+      mouth: { zh: '口腔', en: 'Mouth', f: [700, 1200, 2600] },
+      nose: { zh: '鼻腔', en: 'Nasal', f: [280, 1000, 2200] },
+      head: { zh: '頭腔', en: 'Head', f: [900, 1600, 3000] },
+    };
+    const row = el('div', 'cw-row');
+    const buttons = Object.keys(CAV).map(k => {
+      const b = el('button', 'cw-btn', EN ? CAV[k].en : CAV[k].zh);
+      b.onclick = () => { set(k); };
+      row.appendChild(b);
+      return [k, b];
+    });
+    const play = el('button', 'cw-btn primary', T('▶ 聽「啊」', '▶ Sing "ah"'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const viz = el('div', 'cw-curve');
+    viz.innerHTML = '<svg viewBox="0 0 320 112"><line x1="10" y1="72" x2="310" y2="72" stroke="#d9d2c9"/>'
+      + '<g class="cw-formants"></g></svg>';
+    box.appendChild(viz);
+    const g = viz.querySelector('.cw-formants');
+    let cur = 'mouth';
+    function xOf(f) { return Math.log2(f / 150) / Math.log2(6000 / 150) * 300 + 10; }
+    function draw() {
+      // 每個共振峰畫成一座山：位置就是頻率，高度就是那一段的響度
+      const peaks = CAV[cur].f.map((f, i) => {
+        const x = xOf(f), h = 58 / (i + 1.15), w = 20 + i * 6;
+        return `<path d="M ${x - w} 72 Q ${x} ${72 - h * 1.6} ${x + w} 72" fill="#A67C52" opacity="${0.34 - i * 0.07}"/>
+          <line x1="${x}" y1="10" x2="${x}" y2="72" stroke="#A67C52" stroke-width="${2.4 - i * 0.5}" opacity=".85"/>
+          <text x="${x}" y="88" font-size="9" text-anchor="middle" fill="#8a8078">${f}</text>
+          <text x="${x}" y="102" font-size="9" text-anchor="middle" fill="#A67C52">F${i + 1}</text>`;
+      });
+      g.innerHTML = peaks.join('');
+    }
+    function set(k) {
+      cur = k;
+      buttons.forEach(([key, b]) => b.classList.toggle('on', key === k));
+      draw();
+      if (ctx && filters) filters.forEach((f, i) => { f.frequency.setTargetAtTime(CAV[k].f[i], ctx.currentTime, 0.05); });
+    }
+    let ctx = null, osc = null, noise = null, filters = null;
+    function stop() {
+      try { osc && osc.stop(); } catch (_) {}
+      try { noise && noise.stop(); } catch (_) {}
+      osc = noise = null;
+    }
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      if (osc) { stop(); play.textContent = T('▶ 聽「啊」', '▶ Sing "ah"'); return; }
+      osc = ctx.createOscillator(); osc.type = 'sawtooth'; osc.frequency.value = midiHz(57);
+      // 呼吸聲：一點白噪音，讓「啊」不會太電子
+      const nb = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), nd = nb.getChannelData(0);
+      for (let i = 0; i < nd.length; i++) nd[i] = (Math.random() * 2 - 1) * 0.06;
+      noise = ctx.createBufferSource(); noise.buffer = nb; noise.loop = true;
+      const mix = ctx.createGain(); mix.gain.value = 0.16;
+      const out = ctx.createGain(); out.gain.value = 0.5;
+      filters = CAV[cur].f.map((f, i) => {
+        const bp = ctx.createBiquadFilter();
+        bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = i === 0 ? 6 : 9;
+        const gg = ctx.createGain(); gg.gain.value = 1 / (i + 1.1);
+        mix.connect(bp); bp.connect(gg); gg.connect(out);
+        return bp;
+      });
+      osc.connect(mix); noise.connect(mix); mix.connect(out); out.connect(master);
+      osc.start(); noise.start();
+      play.textContent = T('■ 停止', '■ Stop');
+      setTimeout(() => {   // 自動收在 4 秒，避免忘記按停止一直響
+        if (osc) { stop(); play.textContent = T('▶ 聽「啊」', '▶ Sing "ah"'); }
+      }, 4000);
+    };
+    set('mouth');
+  }
+
+  // ── ⑳ 氣息穩定度（人聲）──────────────────────────────
+  function widgetBreath(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('氣息穩不穩，聽長音就知道', 'Breath support'),
+      T('支撐不足會抖、漏氣會沙；拉滑桿聽同一個長音的三種狀況', 'Wobble and breathiness on a sustained note'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('支撐穩定度', 'Support')}</span>
+        <input type="range" min="0" max="100" step="1" value="20"><em>20 %</em></label>
+      <label><span>${T('漏氣（沙沙的）', 'Breathiness')}</span>
+        <input type="range" min="0" max="100" step="1" value="30"><em>30 %</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 唱一個長音', '▶ Hold a note'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let ctx = null, osc = null, lfo = null, lfoGain = null, noiseSrc = null, noiseGain = null;
+    function apply() {
+      ems[0].textContent = ins[0].value + ' %';
+      ems[1].textContent = ins[1].value + ' %';
+      if (lfoGain) lfoGain.gain.value = (100 - +ins[0].value) / 100 * 22;   // 最多 ±22 音分
+      if (noiseGain) noiseGain.gain.value = +ins[1].value / 100 * 0.22;
+    }
+    ins.forEach(i => { i.oninput = apply; });
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      if (osc) {
+        try { osc.stop(); lfo.stop(); noiseSrc.stop(); } catch (_) {}
+        osc = lfo = noiseSrc = null;
+        play.textContent = T('▶ 唱一個長音', '▶ Hold a note');
+        return;
+      }
+      osc = ctx.createOscillator(); osc.type = 'sawtooth'; osc.frequency.value = midiHz(60);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400;
+      lfo = ctx.createOscillator(); lfo.frequency.value = 5.5;
+      lfoGain = ctx.createGain();
+      lfo.connect(lfoGain); lfoGain.connect(osc.detune);
+      const nb = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), nd = nb.getChannelData(0);
+      for (let i = 0; i < nd.length; i++) nd[i] = (Math.random() * 2 - 1);
+      noiseSrc = ctx.createBufferSource(); noiseSrc.buffer = nb; noiseSrc.loop = true;
+      noiseGain = ctx.createGain(); noiseGain.gain.value = 0;
+      const out = ctx.createGain(); out.gain.value = 0.35;
+      osc.connect(lp); lp.connect(out);
+      noiseSrc.connect(noiseGain); noiseGain.connect(out);
+      out.connect(master);
+      apply();
+      osc.start(); lfo.start(); noiseSrc.start();
+      play.textContent = T('■ 停止', '■ Stop');
+      setTimeout(() => {
+        if (osc) { try { osc.stop(); lfo.stop(); noiseSrc.stop(); } catch (_) {} osc = null; play.textContent = T('▶ 唱一個長音', '▶ Hold a note'); }
+      }, 3500);
+    };
+    apply();
+  }
+
+  // ── ㉑ 顫音（vibrato）─────────────────────────────────
+  function widgetVibrato(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('顫音：快慢與深淺', 'Vibrato'),
+      T('速度 4–6 Hz 最像人聲；太深會像歌劇、太淺會像沒感情', 'Rate and depth on a held note'));
+    const sl = el('div', 'cw-eq');
+    sl.innerHTML = `<label><span>${T('速度', 'Rate')}</span>
+        <input type="range" min="2" max="9" step="0.5" value="5"><em>5.0 Hz</em></label>
+      <label><span>${T('深度', 'Depth')}</span>
+        <input type="range" min="0" max="100" step="1" value="35"><em>35 %</em></label>`;
+    box.appendChild(sl);
+    const row = el('div', 'cw-row');
+    const play = el('button', 'cw-btn primary', T('▶ 唱一個長音', '▶ Hold a note'));
+    row.appendChild(play);
+    box.appendChild(row);
+    const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
+    let ctx = null, osc = null, lfo = null, lg = null;
+    function apply() {
+      ems[0].textContent = (+ins[0].value).toFixed(1) + ' Hz';
+      ems[1].textContent = ins[1].value + ' %';
+      if (lfo) lfo.frequency.value = +ins[0].value;
+      if (lg) lg.gain.value = +ins[1].value / 100 * 60;    // 最多 ±60 音分
+    }
+    ins.forEach(i => { i.oninput = apply; });
+    play.onclick = () => {
+      const c = audio(); if (!c) return;
+      ctx = ctx || c;
+      if (osc) {
+        try { osc.stop(); lfo.stop(); } catch (_) {}
+        osc = lfo = null;
+        play.textContent = T('▶ 唱一個長音', '▶ Hold a note');
+        return;
+      }
+      osc = ctx.createOscillator(); osc.type = 'triangle'; osc.frequency.value = midiHz(64);
+      lfo = ctx.createOscillator(); lfo.frequency.value = 5;
+      lg = ctx.createGain();
+      lfo.connect(lg); lg.connect(osc.detune);
+      const out = ctx.createGain(); out.gain.value = 0.3;
+      osc.connect(out).connect(master);
+      apply();
+      osc.start(); lfo.start();
+      play.textContent = T('■ 停止', '■ Stop');
+      setTimeout(() => {
+        if (osc) { try { osc.stop(); lfo.stop(); } catch (_) {} osc = null; play.textContent = T('▶ 唱一個長音', '▶ Hold a note'); }
+      }, 3500);
+    };
+    apply();
+  }
+
   // ── 掛載 ──────────────────────────────────────────────
   const MAP = { keys: widgetKeys, interval: widgetInterval, chord: widgetChord, fretboard: widgetFretboard,
-    harmonics: widgetHarmonics, pitch: widgetPitch, scale: widgetScale, circle: widgetCircle, rhythm: widgetRhythm };
+    harmonics: widgetHarmonics, pitch: widgetPitch, scale: widgetScale, circle: widgetCircle, rhythm: widgetRhythm,
+    eq: widgetEq, comp: widgetComp, reverb: widgetReverb, delay: widgetDelay, alias: widgetAlias,
+    bit: widgetBit, sat: widgetSat, latency: widgetLatency, pan: widgetPan,
+    formant: widgetFormant, breath: widgetBreath, vibrato: widgetVibrato };
   function mount() {
     document.querySelectorAll('.cw[data-cw]').forEach(box => {
       if (box.dataset.ready) return;
       const fn = MAP[box.dataset.cw];
       if (!fn) return;
       box.dataset.ready = '1';
-      try { fn(box); } catch (e) { console.warn('cw', box.dataset.cw, e); }
+      try { fn(box); } catch (e) {
+        console.warn('cw', box.dataset.cw, e);
+        (window.__cwErrors = window.__cwErrors || []).push(box.dataset.cw + ': ' + e);
+      }
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);

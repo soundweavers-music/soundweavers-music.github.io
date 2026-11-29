@@ -15,8 +15,8 @@ import json
 # 各課程預設工具（循環使用）與專屬參數
 COURSE_DEFAULT = {
     "theory": ["keys", "interval", "rhythm", "scale", "chord", "circle"],
-    "vocal": ["pitch", "rhythm", "pitch", "interval"],
-    "digitalmusic": ["harmonics", "rhythm", "harmonics", "keys"],
+    "vocal": ["pitch", "formant", "breath", "vibrato"],
+    "digitalmusic": ["eq", "comp", "reverb", "delay", "harmonics"],
     "songwriting": ["chord", "scale", "circle", "rhythm"],
     "dawcourse": ["rhythm", "keys", "harmonics"],
     "guitar": ["fretboard"],
@@ -33,7 +33,20 @@ TUNING = {
 # 由章節標題選工具：越前面越優先
 TITLE_RULES = [
     ("fretboard", ("指板", "調音", "按弦", "刷弦", "六線", "fretboard", "tuning", "strum")),
-    ("pitch", ("音準", "共鳴", "發聲", "呼吸", "氣息", "支撐", "丹田", "音域", "真音", "假音",
+    # 後製／聲學模擬器：先比對專有名詞，才輪到通用的「頻率」之類
+    ("eq", ("等化", "均衡", "遮蔽", "tone shaping", "equalizer", "equalization")),
+    ("comp", ("壓縮", "動態控制", "限幅", "limiter", "響度", "loudness", "compressor", "compression")),
+    ("reverb", ("殘響", "reverb", "空間營造", "ambient")),
+    ("alias", ("取樣率", "取樣", "sampling", "sample rate", "nyquist")),
+    ("bit", ("位元深度", "bit depth", "dither")),
+    ("latency", ("緩衝", "buffer", "延遲消除", "監聽延遲", "latency")),
+    ("delay", ("延遲", "delay", "回音", "echo", "立體聲寬度", "調變效果", "chorus")),
+    ("sat", ("飽和", "失真", "saturation", "distortion", "gain staging", "諧波注入")),
+    ("pan", ("聲像", "panning", " pan ", "stereo", "立體", "三維")),
+    ("vibrato", ("顫音", "vibrato", "轉音")),
+    ("formant", ("共鳴腔", "胸腔", "鼻腔", "頭腔", "咽喉", "軟顎", "共振", "共鳴")),
+    ("breath", ("呼吸", "氣息", "丹田", "支撐", "漏氣", "聲帶閉合")),
+    ("pitch", ("音準", "發聲", "音域", "真音", "假音",
                "pitch", "resonance", "breath", "support", "range")),
     ("circle", ("調號", "五度圈", "轉調", "移調", "key signature", "circle of fifths", "transpose")),
     ("scale", ("音階", "調式", "五聲", "scale", "mode")),
@@ -57,12 +70,16 @@ PARAMS = {
     "rhythm": {"bpm": 80, "beats": 8},
     "pitch": {"notes": [57, 60, 62, 64, 65, 67], "tol": 25},
     "harmonics": {"base": 110, "n": 8},
+    "eq": {}, "comp": {}, "reverb": {}, "delay": {}, "alias": {}, "bit": {},
+    "sat": {}, "latency": {}, "pan": {}, "formant": {}, "breath": {}, "vibrato": {},
 }
 
 
 # 彈撥樂器課：只給「在琴上做得到」或「跟樂器無關」的工具。把吉他的和弦章
 # 換成鋼琴鍵盤會讓人以為點錯課，所以和弦／音階／音程一律回到指板。
 PLUCK_OK = {"fretboard", "rhythm", "circle"}
+# 只有人聲課會出現的模擬器
+VOCAL_ONLY = {"pitch", "formant", "breath", "vibrato"}
 
 
 def pick(course: str, num: int, title: str) -> str:
@@ -72,7 +89,7 @@ def pick(course: str, num: int, title: str) -> str:
             # 指板只給彈撥樂器；其他課遇到「調音」就用鍵盤
             if kind == "fretboard" and course not in TUNING:
                 continue
-            if kind == "pitch" and course != "vocal":
+            if kind in VOCAL_ONLY and course != "vocal":
                 continue
             if course in TUNING and kind not in PLUCK_OK:
                 return "fretboard"

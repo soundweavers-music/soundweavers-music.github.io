@@ -25,7 +25,7 @@ ZH = {
     "guitar": r"^guitar/ch\d+/$",
     "ukulele": r"^ukulele/ch\d+/$",
     "songwriting": r"^songwriting/ch\d+/$",
-    "mandolin": r"^mandolin/[^/]+/$",
+    "mandolin": r"^mandolin/\d+/$",
     "dawcourse": r"^tools/daw/learn/[^/]+/$",
 }
 EN = {
@@ -35,7 +35,7 @@ EN = {
     "guitar_en": r"^en/guitar/ch\d+/$",
     "ukulele_en": r"^en/ukulele/ch\d+/$",
     "songwriting_en": r"^en/songwriting/ch\d+/$",
-    "mandolin_en": r"^en/mandolin/[^/]+/$",
+    "mandolin_en": r"^en/mandolin/ch\d+/$",
     "dawcourse_en": r"^en/dawcourse/ch\d+/$",
 }
 

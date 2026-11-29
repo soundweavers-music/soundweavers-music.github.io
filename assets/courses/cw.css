@@ -145,3 +145,15 @@
 }
 .cw-fig-play { font-size: 12px; }
 figure.theory-fig .cw-figtools { justify-content: space-between; }
+
+/* 後製／聲學模擬器的控制列與曲線 */
+.cw-eq { display: grid; gap: 6px; margin: 8px 0; }
+.cw-eq label { display: grid; grid-template-columns: 116px 1fr 58px; align-items: center; gap: 8px; font-size: 12px; }
+.cw-eq input[type=range] { width: 100%; accent-color: var(--cw-accent, #A67C52); }
+.cw-eq em { font-style: normal; text-align: right; color: var(--cw-accent, #A67C52); font-variant-numeric: tabular-nums; }
+.cw-curve { margin: 8px 0 4px; }
+.cw-curve svg { width: 100%; height: 118px; display: block; }
+.cw-curve-line { fill: none; stroke: var(--cw-accent, #A67C52); stroke-width: 2; }
+.cw-curve-zero { stroke: var(--cw-line, #d9d2c9); stroke-width: 1; }
+.cw-gr { font-variant-numeric: tabular-nums; color: var(--cw-accent, #A67C52); min-width: 58px; text-align: right; }
+.cw-axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--cw-muted, #8a8078); margin: -6px 0 2px; }
