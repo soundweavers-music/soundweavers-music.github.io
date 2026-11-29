@@ -94,7 +94,7 @@ The distance between the highest and lowest notes of a melody is its **range**. 
 - Narrow range (within a sixth): easy to sing and easy to remember. Common in children's songs and folk songs.
 - Wide range (a twelfth or more): it creates tension but needs technique. Pop choruses often use this to build a climax.
 
-When you write a melody, a useful question to ask yourself is: Where does the high point of this song appear? If it appears in the first line of the chorus, the emotion has nowhere left to go. If it appears in the last chorus, the whole song builds beautifully.
+When you write a melody, a useful question to ask yourself is: Where does the high point of this song appear? If the highest note lands in the first line of the chorus, all is not lost — you can keep pushing the emotion with harmony, rhythm and arrangement. If it waits until the last chorus, the whole song builds beautifully.
 
 ### **31.4 Rhythmic Motive and Space**
 
@@ -122,7 +122,7 @@ The most common way to analyse form is to label each section with a letter: A is
 
 This labelling isn't for exams. It's so you can see at a glance: does this song repeat, how many times, and where does it change.
 
-### **32.2 Four basic forms**
+### **32.2 The four basic forms, plus verse–chorus form**
 
 | Form | Structure | Character | Example (concept) |
 |---|---|---|---|

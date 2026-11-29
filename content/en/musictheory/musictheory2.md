@@ -206,7 +206,7 @@ Every line and space on the staff corresponds to a **white key** on the piano. S
 
 To write on the staff those semitones that sit between the white keys (usually the black keys on a piano), musicians invented three very important symbols:
 
-1. **Sharp (♯)**: it looks a lot like the hashtag from social media, except that its horizontal strokes tilt slightly upward. When this symbol appears to the left of a note, its job is to **raise that note by one semitone**. If a note was C (a white key), add ♯ on its left and it becomes C♯; on the piano you look to the right and press the black key nearest to C.
+1. **Sharp (♯)**: it looks a lot like the hashtag from social media, except that its two vertical strokes lean slightly to the right and its two horizontal strokes are level. When this symbol appears to the left of a note, its job is to **raise that note by one semitone**. If a note was C (a white key), add ♯ on its left and it becomes C♯; on the piano you look to the right and press the black key nearest to C.
 2. **Flat (♭)**: it looks like a lowercase English letter b with a round belly. When it appears to the left of a note, its job is to **lower that note by one semitone**. If a note was D (a white key), add ♭ on its left and it becomes D♭; on the piano you look to the left and press the black key nearest to D.
 3. **Natural (♮)**: a little box with a short vertical stroke above and below. Its job is to **cancel the magic**. If a note has been sharped or flatted earlier, adding a natural immediately turns it back into a clean white key.
 

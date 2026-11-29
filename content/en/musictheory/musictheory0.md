@@ -43,7 +43,7 @@ Think of music as an amusement park under construction. You have to know the mat
 
 **In plain words:** the regular, unchanging background pulse in music.
 
-**In everyday life:** The beat is the steady reference pulse in music. Most of the time it doesn't speed up or slow down; it has to be as precise as the second hand of a clock. Whenever you nod along or tap your foot to a song, the point you're tapping is the beat.
+**In everyday life:** The beat is the steady reference pulse in music. Most of the time it doesn't speed up or slow down; like the second hand of a clock, it gives you a steady reference point. But musicians push and pull around that point in tiny amounts (swing, rubato, groove) — that is exactly where music starts to sound human. Whenever you nod along or tap your foot to a song, the point you're tapping is the beat.
 
 ### 6. Tempo — how fast the heartbeat runs
 
@@ -110,7 +110,7 @@ Think of music as an amusement park under construction. You have to know the mat
 
 **In plain words:** the base line of colour and atmosphere for a whole song.
 
-**In everyday life:** It's just like the filter you apply when you touch up photos on your phone! A "major key" is like putting on a high-contrast, high-saturation filter: it sounds sunny and positive. A "minor key" is like putting on a black-and-white, cool-toned filter: it sounds a little mysterious or sad. The melody and the chords of the whole song all work under the rules of that one big filter.
+**In everyday life:** It's just like the filter you apply when you touch up photos on your phone! A "major key" is like putting on a high-contrast, high-saturation filter: it sounds sunny and positive. A "minor key" is like putting on a black-and-white, cool-toned filter: it sounds a little mysterious or sad. The melody and the chords of the whole song mostly follow the pitch rules of that one big filter — but remember, those are rules about pitch and harmony, not orders about emotion: plenty of major-key songs are downright melancholy.
 
 ---
 

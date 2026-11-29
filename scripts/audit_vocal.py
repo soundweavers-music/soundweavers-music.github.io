@@ -21,17 +21,22 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 CONTENT = BASE_DIR / "content" / "vocal"
 OUT = BASE_DIR / "work" / "audit" / "vocal.json"
 
-SECTIONS = ["先講結論", "常見誤解", "原理：為什麼會這樣", "現在就做", "練完之後"]
-MIN_CHARS, MAX_CHARS = 1000, 2200
+# 七個小節，順序固定（50 章改寫後的規格，與 check_vocal_chapters.py 一致）
+SECTIONS = ["先講結論", "常見誤解", "原理：為什麼會這樣", "打個比方",
+            "現在就做", "練完之後", "延伸查證"]
+MIN_CHARS, MAX_CHARS = 1200, 2400
 
 BANNED = ["完美", "極致", "神級", "終極", "震撼", "據說", "一般認為", "眾所周知",
           "靈魂的洗禮", "歡迎來到", "這堂 45 分鐘", "在我們共同走過"]
 PLACEHOLDER = ["你的圖片連結", "example.com"]
 
 # Anatomy statements that are wrong if they appear in this direction.
+# 兩塊肌肉常寫在同一句（「甲杓肌…變厚變短，環甲肌…拉長變薄」），
+# 所以比對時不能跨過對方的名字，否則正確句子也會被抓出來。
+_NOT_OTHER = r"(?:(?!環甲|甲杓)[^。])"
 BAD_ANATOMY = [
-    (r"甲杓肌[^。]{0,30}(拉長|變薄)", "甲杓肌被寫成拉長變薄（應為變厚變短）"),
-    (r"環甲肌[^。]{0,30}(變厚|變短|放鬆聲帶)", "環甲肌被寫成變厚變短（應為拉長變薄）"),
+    (rf"甲杓肌{_NOT_OTHER}{{0,30}}(拉長|變薄)", "甲杓肌被寫成拉長變薄（應為變厚變短）"),
+    (rf"環甲肌{_NOT_OTHER}{{0,30}}(變厚|變短|放鬆聲帶)", "環甲肌被寫成變厚變短（應為拉長變薄）"),
     (r"橫膈膜[^。]{0,20}(往上|向上)(推|頂)", "橫膈膜被寫成往上頂（收縮時是往下）"),
 ]
 

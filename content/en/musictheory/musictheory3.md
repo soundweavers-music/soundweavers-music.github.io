@@ -56,7 +56,7 @@ So people invented the **tuplet**. The most common is the **triplet**: fit three
 
 ![Triplets: dividing one beat into three parts; the marking usually shows a 3](/assets/theory/en/tuplets.svg)
 
-Triplets are where jazz, blues, and rock get their flavor. Note this: **even triplets are not swing**. Swing thinks of a beat as three parts but takes only the first and third (long–short, about 2:1); only then does it sound like it "swings." First you need to play triplets evenly; only then can you make them swing. And in 6/8, a meter already divided into three, you instead get a "duplet" (two notes in the time of three); the logic is exactly symmetrical.
+Triplets are where jazz, blues, and rock get their flavor. Note this: **even triplets are not swing**. Swing thinks of a beat as three parts, then merges the first two into one long note (2/3 of the beat) and leaves the third as a short note (1/3 of the beat) — long–short, about 2:1; only then does it sound like it "swings." First you need to play triplets evenly; only then can you make them swing. And in 6/8, a meter already divided into three, you instead get a "duplet" (two notes in the time of three); the logic is exactly symmetrical.
 
 ### **11.5 Do It Now**
 
