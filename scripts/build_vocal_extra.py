@@ -128,6 +128,95 @@ def relativize(html, page_path):
                   lambda m: 'src="%s"' % resolve_url(page_path, "/" + m.group(1)), html)
 
 
+CHORD_QUAL = {"": [0, 4, 7], "maj": [0, 4, 7], "m": [0, 3, 7], "min": [0, 3, 7],
+              "dim": [0, 3, 6], "aug": [0, 4, 8], "7": [0, 4, 7, 10], "maj7": [0, 4, 7, 11],
+              "m7": [0, 3, 7, 10], "sus2": [0, 2, 7], "sus4": [0, 5, 7], "add9": [0, 4, 7, 14]}
+CHORD_TEXT = re.compile(r'(<text\b[^>]*)>([A-G][♯♭]?)(maj7|m7|maj|min|dim|aug|sus2|sus4|add9|m|7)?(</text>)')
+NOTE_PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+# 只有「和弦圖」才把單字母（C、F、G）當和弦；六線譜上的 A C E G 是弦名
+CHORD_FIG_HINT = ("chord", "seventh", "progression", "barre", "compare", "degrees",
+                  "ch5", "ch7", "ch9", "study")
+
+
+def annotate_chords(svg, name):
+    """把和弦名（C、Am、Fmaj7…）標成可點的和弦。
+
+    有品質後綴的（Am、G7）一律標；只有單字母的，只在和弦圖裡標，
+    免得把六線譜的弦名 A C E G 當成和弦。
+    """
+    plain_ok = any(h in name for h in CHORD_FIG_HINT)
+
+    def repl(m):
+        head, root, qual, tail = m.group(1), m.group(2), m.group(3) or "", m.group(4)
+        if not qual and not plain_ok:
+            return m.group(0)
+        pc = NOTE_PC[root[0]]
+        for ch in root[1:]:
+            pc += 1 if ch == "♯" else -1
+        base = 60 + pc % 12
+        notes = [base + s for s in CHORD_QUAL[qual]]
+        return '%s class="cw-hit" data-chord="%s">%s%s%s' % (
+            head, ",".join(map(str, notes)), root, qual, tail)
+
+    return CHORD_TEXT.sub(repl, svg)
+
+
+def scope_svg_styles(svg):
+    """行內 SVG 的 <style> 是整頁生效的：`text{font-family:…}` 會改掉整頁字體。
+
+    換成行內圖時，把每一條選擇器都加上 .cw-fig 前綴，只影響這張圖裡面。
+    """
+    def repl(m):
+        out = []
+        for rule in re.split(r"(?<=})", m.group(1)):
+            if not rule.strip():
+                continue
+            sel, sep, body = rule.partition("{")
+            if not sep:
+                continue
+            out.append(", ".join(".cw-fig " + s.strip() for s in sel.split(",")) + "{" + body)
+        return "<style>" + "".join(out) + "</style>"
+
+    return re.sub(r"<style>(.*?)</style>", repl, svg, flags=re.S)
+
+
+def inline_figures(html, page_path):
+    """把「可以點」的示意圖從 <img> 換成行內 <svg>。
+
+    <img> 裡的 SVG 是另一個文件，點了也聽不到；只有含 data-midi／data-chord
+    （由 make_theory_figures.py 標好）的圖才換，其餘維持 <img> 不變。
+    """
+    if page_path is None:
+        return html
+
+    def repl(m):
+        tag = m.group(0)
+        src = re.search(r'src="([^"]+)"', tag)
+        if not src or not src.group(1).endswith(".svg") or src.group(1).startswith("http"):
+            return tag
+        url = src.group(1)
+        if url.startswith("/"):
+            path = (OUTPUT_DIR / url.lstrip("/")).resolve()      # 稿子寫站內絕對路徑
+        else:
+            path = (page_path.parent / url).resolve()            # 相對路徑（英文稿多半是這種）
+        try:
+            text = path.read_text(encoding="utf-8")
+        except OSError:
+            return tag
+        if "cw-hit" not in text:
+            # 和弦圖沒有樂理圖的標記，這裡即時補上（C、Am、Fmaj7 點下去聽和弦）
+            text = annotate_chords(text, url.rsplit("/", 1)[-1])
+            if 'data-chord=' not in text:
+                return tag
+        svg = text.strip()
+        if svg.startswith("<?xml"):
+            svg = svg.split("?>", 1)[1].strip()
+        svg = scope_svg_styles(svg)
+        return svg.replace("<svg ", '<svg class="cw-fig" ', 1)
+
+    return re.sub(r"<img\b[^>]*>", repl, html)
+
+
 
 # ── 英文版的外殼 ────────────────────────────────────────────────
 # 英文頁先落地成 /en/<course>/…，導覽列只有英文確實存在的入口，其餘先連到中文頁
@@ -350,6 +439,7 @@ def page(title, body, page_path=None, extra_head="", meta_description="", og_ima
   <script type="application/ld+json">{jsonld}</script>
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/courses/cw.css')}">
   <script src="{resolve_url(page_path, '/assets/courses/cw.js')}" defer></script>
+  <script src="{resolve_url(page_path, '/assets/courses/cw-fig.js')}" defer></script>
   {extra_head}
 </head>
 <body>
@@ -704,7 +794,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
         allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
-        html_body = cw.inject(html_body, "vocal", c["num"], c.get("title", ""), "zh")
+        html_body = inline_figures(cw.inject(html_body, "vocal", c["num"], c.get("title", ""), "zh"),
+                                   ch_dir / "index.html")
 
         level_tag = "level-tag-beginner" if c["level"] == "初階" else "level-tag-advanced"
         level_icon = "🌱" if c["level"] == "初階" else "🌲"
@@ -890,7 +981,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
         allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
-        html_body = cw.inject(html_body, "digitalmusic", c["num"], c.get("title", ""), "zh")
+        html_body = inline_figures(cw.inject(html_body, "digitalmusic", c["num"], c.get("title", ""), "zh"),
+                                   ch_dir / "index.html")
 
         prev_num = c["num"] - 1
         next_num = c["num"] + 1
@@ -1142,7 +1234,8 @@ def build_theory_pages(lang="zh"):
             escape(stage["title"]),
             stage_label,
             escape(title_only),
-            relativize(cw.inject(md(ch["body"]), "theory", ch["num"], ch["title"], lang), cdir / "index.html"), prev_l, next_l,
+            relativize(inline_figures(cw.inject(md(ch["body"]), "theory", ch["num"], ch["title"], lang),
+                                      cdir / "index.html"), cdir / "index.html"), prev_l, next_l,
             resolve_url(cdir / "index.html", root + "/"), back_label)
         write(cdir / "index.html", page(L["page_title"] % title_only, detail,
                                         cdir / "index.html", extra_head=css,

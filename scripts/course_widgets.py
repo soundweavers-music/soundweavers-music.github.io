@@ -93,7 +93,15 @@ def html(course: str, num: int, title: str, lang: str = "zh") -> str:
 
 
 def inject(body: str, course: str, num: int, title: str, lang: str = "zh") -> str:
-    """章節 HTML 沒已經有小工具就補一個；有就尊重原本的。"""
+    """章節 HTML 沒已經有小工具就補一個；有就尊重原本的。
+
+    放在第一個圖之後：小工具是拿來操作前面那張示意圖的，貼在章節最尾巴
+    會離圖太遠；整章沒有圖時才接在最後。
+    """
     if 'class="cw"' in body or "data-cw=" in body:
         return body
-    return body + html(course, num, title, lang)
+    widget = html(course, num, title, lang)
+    at = body.find("</figure>")
+    if at != -1:
+        return body[:at + len("</figure>")] + widget + body[at + len("</figure>"):]
+    return body + widget

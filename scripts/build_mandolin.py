@@ -137,7 +137,8 @@ def build_chapters(chapters: list[dict]) -> None:
     for ch in chapters:
         ch_dir = OUT_DIR / ch["slug"]
         ch_dir.mkdir(parents=True, exist_ok=True)
-        html_body = bve.markdown_to_html(body_of(ch["path"]), strip_first_h1=False)
+        html_body = bve.inline_figures(
+            bve.markdown_to_html(body_of(ch["path"]), strip_first_h1=False), ch_dir / "index.html")
         # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
         html_body = cw.inject(html_body, "mandolin", ch["num"], ch["title"], "zh")
 

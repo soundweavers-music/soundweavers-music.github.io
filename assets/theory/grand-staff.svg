@@ -15,9 +15,9 @@
 <line x1="300.0" y1="226.0" x2="660.0" y2="226.0" stroke="#2b2722" stroke-width="1.1"/>
 <line x1="300.0" y1="238.0" x2="660.0" y2="238.0" stroke="#2b2722" stroke-width="1.1"/>
 <circle cx="334.0" cy="114.0" r="13.0" fill="none" stroke="#A67C52" stroke-width="2"/>
-<text x="334.0" y="119.0" font-size="13" text-anchor="middle" fill="#A67C52" font-weight="700">G</text>
+<text x="334.0" y="119.0" font-size="13" text-anchor="middle" fill="#A67C52" font-weight="700" class="cw-hit" data-midi="67">G</text>
 <circle cx="334.0" cy="214.0" r="13.0" fill="none" stroke="#A67C52" stroke-width="2"/>
-<text x="334.0" y="219.0" font-size="13" text-anchor="middle" fill="#A67C52" font-weight="700">F</text>
+<text x="334.0" y="219.0" font-size="13" text-anchor="middle" fill="#A67C52" font-weight="700" class="cw-hit" data-midi="65">F</text>
 <line x1="300.0" y1="152.0" x2="660.0" y2="152.0" stroke="#A67C52" stroke-width="1.2" stroke-dasharray="4 4"/>
 <circle cx="510.0" cy="152.0" r="5.5" fill="#A67C52" stroke="none" stroke-width="1.4"/>
 <text x="526.0" y="156.0" font-size="12" text-anchor="start" fill="#A67C52" font-weight="700">中央 C（C4，約 261.6 Hz）</text>

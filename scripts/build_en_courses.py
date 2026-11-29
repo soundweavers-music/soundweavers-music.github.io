@@ -314,7 +314,8 @@ def build_chapter_pages(conf: dict, chapters: list[dict]) -> None:
         ch_dir = out_dir / c["slug"]
         ch_dir.mkdir(parents=True, exist_ok=True)
         page_path = ch_dir / "index.html"
-        html_body = bve.relativize(bve.markdown_to_html(clean_source(c)), page_path)
+        html_body = bve.relativize(bve.inline_figures(
+            bve.markdown_to_html(clean_source(c)), page_path), page_path)
         # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
         html_body = cw.inject(html_body, slug, c["num"], c["title"], "en")
         prev_c, next_c = lookup.get(c["num"] - 1), lookup.get(c["num"] + 1)

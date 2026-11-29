@@ -167,8 +167,9 @@ def build_chapters(slug: str, conf: dict, chapters: list[dict]) -> None:
     for ch in chapters:
         ch_dir = out_dir / ch["slug"]
         ch_dir.mkdir(parents=True, exist_ok=True)
-        html_body = bve.relativize(bve.markdown_to_html(ch["path"].read_text(encoding="utf-8")),
-                                   ch_dir / "index.html")
+        html_body = bve.relativize(bve.inline_figures(
+            bve.markdown_to_html(ch["path"].read_text(encoding="utf-8")), ch_dir / "index.html"),
+            ch_dir / "index.html")
         # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
         html_body = cw.inject(html_body, slug, ch["num"], ch["title"], LANG)
 

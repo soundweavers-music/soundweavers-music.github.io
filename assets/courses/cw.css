@@ -22,14 +22,14 @@
 .cw-sub { color: var(--cw-muted); font-size: 12px; }
 .cw-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .cw-btn {
-  appearance: none; border: 1px solid var(--cw-line); background: var(--cw-soft);
-  color: var(--cw-ink); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 12.5px;
+  appearance: none; border: 1px solid var(--cw-line, #d9d2c9); background: var(--cw-soft, #f7f3ee);
+  color: var(--cw-ink, #2b2722); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 12.5px;
   cursor: pointer; transition: border-color .15s, background .15s, transform .1s;
 }
-.cw-btn:hover { border-color: var(--cw-accent); }
+.cw-btn:hover { border-color: var(--cw-accent, #A67C52); }
 .cw-btn:active { transform: translateY(1px); }
-.cw-btn.on { background: color-mix(in srgb, var(--cw-accent) 18%, var(--cw-soft)); border-color: var(--cw-accent); color: var(--cw-accent); font-weight: 700; }
-.cw-btn.primary { background: var(--cw-accent); border-color: var(--cw-accent); color: #fff; font-weight: 700; }
+.cw-btn.on { background: color-mix(in srgb, var(--cw-accent, #A67C52) 18%, var(--cw-soft, #f7f3ee)); border-color: var(--cw-accent, #A67C52); color: var(--cw-accent, #A67C52); font-weight: 700; }
+.cw-btn.primary { background: var(--cw-accent, #A67C52); border-color: var(--cw-accent, #A67C52); color: #fff; font-weight: 700; }
 .cw-btn:disabled { opacity: .45; cursor: default; }
 .cw-note { color: var(--cw-muted); font-size: 12px; }
 .cw-good { color: #2f7a4f; font-weight: 700; }
@@ -129,3 +129,19 @@
 .cw-dots i.near { background: #d8b26a; border-color: #d8b26a; }
 .cw-dots i.off { background: #c98b80; border-color: #b3453a; }
 .cw-bpm { accent-color: var(--cw-accent); vertical-align: middle; }
+
+/* 示意圖：標了 data-midi／data-chord 的音可以點 */
+.cw-fig { width: 100%; height: auto; }
+.cw-fig .cw-hit {
+  cursor: pointer;
+  /* 透明描邊把可點面積放大，字本身看不出差別 */
+  paint-order: stroke; stroke: transparent; stroke-width: 13px;
+  transition: fill .12s;
+}
+.cw-fig .cw-hit:hover, .cw-fig .cw-hit.lit { fill: var(--cw-accent) !important; }
+.cw-figtools {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 2px 0 6px; font-size: 12px; color: var(--muted, #8a8078);
+}
+.cw-fig-play { font-size: 12px; }
+figure.theory-fig .cw-figtools { justify-content: space-between; }

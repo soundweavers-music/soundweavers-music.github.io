@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import math
+import re
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -218,9 +219,67 @@ def frame(w, h, title, subtitle, body, note=None):
     return "\n".join(parts)
 
 
+NOTE_PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+# 沒有寫八度的圖，預設級數（低音譜、聲部音域這類整張都在低音區）
+OCT_DEFAULT = {
+    "bass-clef-notes.svg": 3, "voice-ranges.svg": 3, "instrument-ranges.svg": 3,
+    "piano-range.svg": 4, "transposing-instruments.svg": 3,
+}
+PITCH_TEXT = re.compile(r'<text ([^>]*)>([A-G][♯♭]?)(\d?)</text>')
+# 只有「字母就是音」的圖才標；song-forms 的 A/B/C 是段落、clefs 的 G/C/F 是譜號
+ANNOTATE_OK = {
+    "bass-clef-notes.svg", "chord-inversions.svg", "church-modes.svg", "circle-of-fifths.svg",
+    "diatonic-chords.svg", "figured-bass.svg", "grand-staff.svg", "instrument-ranges.svg",
+    "interval-degrees.svg", "key-signature-order.svg", "major-scale-formula.svg",
+    "minor-scales.svg", "note-names.svg", "pentatonic-blues.svg", "piano-range.svg",
+    "relative-keys.svg", "scientific-pitch.svg", "transposing-instruments.svg",
+    "treble-clef-notes.svg", "triad-types.svg", "voice-ranges.svg", "whole-half-step.svg",
+}
+
+
+def _pc(name: str) -> int:
+    p = NOTE_PC[name[0]]
+    for ch in name[1:]:
+        p += 1 if ch == "♯" else -1 if ch == "♭" else 0
+    return p % 12
+
+
+def annotate_pitches(svg: str, name: str) -> str:
+    """把「C4」「E♭5」這種純音名標籤變成可點的物件（data-midi）。
+
+    只認得整串就是音名的 text；標題、說明句不會被動到。前端的 cw-fig.js
+    會讓有 data-midi 的圖可以點、可以整張依序播放。
+    """
+    if name not in ANNOTATE_OK:
+        return svg
+    oct_default = OCT_DEFAULT.get(name, 4)
+
+    def repl(m):
+        attrs, note, octv = m.group(1), m.group(2), m.group(3)
+        midi = _pc(note) + ((int(octv) if octv else oct_default) + 1) * 12
+        return '<text %s class="cw-hit" data-midi="%d">%s%s</text>' % (attrs, midi, note, octv)
+
+    out = PITCH_TEXT.sub(repl, svg)
+    if name == "circle-of-fifths.svg":
+        out = _circle_chords(out)
+    return out
+
+
+def _circle_chords(svg: str) -> str:
+    """五度圈上的調名點下去要響「那個調的大三和弦」，不是單一個音。"""
+    def repl(m):
+        head, midi, name = m.group(1), int(m.group(2)), m.group(3)
+        root = midi % 12 + 60
+        chord = [root, root + 4, root + 7]
+        head = head.replace('data-midi="%d"' % midi, 'data-chord="%s"' % ",".join(map(str, chord)))
+        return head + ">" + name
+
+    return re.sub(r'(<text [^>]*data-midi="(\d+)"[^>]*)>([A-G][♯♭]?)', repl, svg)
+
+
 def write(name: str, svg: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / name).write_text(svg + "\n", encoding="utf-8")
+    (OUT / name).write_text(annotate_pitches(svg, name) + "\n", encoding="utf-8")
     print("  %-34s %5.1f KB" % (name, len(svg) / 1024))
 
 

@@ -830,4 +830,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
   else mount();
   window.__cwMount = mount;
+  // 示意圖（cw-fig.js）也要用同一組聲音，不要各開一個 AudioContext
+  window.CWAudio = { arm, playTone, playPluck, playChord, isReady: () => !!ctx };
 })();

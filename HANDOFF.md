@@ -111,6 +111,26 @@ Chrome 開站顯示「危險網站／可能誘騙你安裝軟體」。查詢 `ht
 
 ## 5. 本次變更紀錄
 
+### 2026-11-29（示意圖也能點：音符、和弦、整張依序聽）
+
+- **圖上的音名就是按鈕**：`scripts/make_theory_figures.py` 的 `write()` 現在會把
+  「整串就是音名」的 `<text>`（C4、E♭5…）標成 `class="cw-hit" data-midi="…"`。
+  只標 22 張白名單裡的圖——`song-forms` 的 A/B/C 是段落、`clefs` 的 G/C/F 是譜號、
+  六線譜的 A C E G 是弦名，標錯就會「點了響錯的東西」。
+- **五度圈**的調名另外處理成 `data-chord`：點 C 響 C 大三和弦、點 E♭ 響 E♭ 大三和弦。
+- **吉他和烏克麗麗的和弦圖**沒有預先標記，改成建置時即時標（`build_vocal_extra.annotate_chords`）：
+  有品質後綴的（Am、G7、Fmaj7、Bdim…）一律標；只有單字母的（C、F、G）只在檔名
+  像和弦圖（chord／seventh／progression／barre／compare／degrees／ch5 這類）的圖才標。
+- **`inline_figures()`**：`<img src="…svg">` 裡的 SVG 是另一個文件，點不到；建置時只把
+  「有標記」的圖換成行內 `<svg class="cw-fig">`，其餘維持 `<img>`（不增加頁面重量）。
+  換進去時把 SVG 內的 `<style>` 全部加上 `.cw-fig` 前綴——不然 `text{font-family}` 會改掉整頁字體。
+- **`assets/courses/cw-fig.js`**：點音符／和弦就響（點旁邊的符頭、格子也算，46px 內找最近的標籤），
+  每張圖上方有「▶ 聽整張」依序播放；聲音走 `cw.js` 公開的 `window.CWAudio`，共用同一個 AudioContext。
+- 小工具位置改到**第一個 `</figure>` 之後**：它是拿來操作那張圖的，貼在章節尾巴太遠。
+- 修掉 `.cw-btn` 在 `.cw` 外面（圖的工具列）變透明的問題：CSS 變數補上 fallback。
+- 站上目前 **98 頁有可點的圖**（樂理 19、吉他 17、烏克麗麗 13，中英各一份）。
+  驗證：`work/_figtest.py` 七個頁面（含中英吉他、烏克）點音符、點圖形、按播放，0 失敗。
+
 ### 2026-11-29（每一章都有互動小工具）
 
 - **`assets/courses/cw.js` / `cw.css`**：課程頁的互動小工具庫，九種：
