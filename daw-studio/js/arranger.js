@@ -133,8 +133,25 @@ class Arranger {
     this.styleId = id; localStorage.setItem('arr.style', id);
     const s = this.style;
     if (!this.running) this.bpm = s.bpm;   // 停止時換風格：用這個風格的建議速度
+    // 換風格 = 換編制：只有「使用者沒自己改過」的聲部才跟著換音色。
+    // t.arrInstFrom 記著「這個音色是從哪個風格帶進來的」，使用者一旦手動改就清掉。
+    if (s.inst) { this.ensureTracks(id); this.applyStyleInstruments(id); }
     store.emit('arranger-style', { bpm: s.bpm });
     this.emit({ kind: 'style' });
+  }
+  // 把某個風格的編制套到聲部上；使用者自己挑過音色（arrInstFrom 是空字串）的不動。
+  applyStyleInstruments(styleId) {
+    const s = styleById(styleId); if (!s || !s.inst) return false;
+    let changed = false;
+    for (const part of PARTS) {
+      const t = this.track(part.id) || store.project.tracks.find(x => x.arrPart === part.id);
+      if (!t) continue;
+      const want = s.inst[part.id];
+      if (!want) continue;
+      if (t.arrInstFrom && t.arrInstFrom !== styleId) { t.instrument = want; t.arrInstFrom = styleId; changed = true; }
+    }
+    if (changed) store.changed('structure');
+    return changed;
   }
   setOpt(k, v) {
     this[k] = v;
@@ -144,7 +161,9 @@ class Arranger {
   setLevel(v) { this.level = Math.max(0.3, Math.min(1, Number(v) || 0.72)); localStorage.setItem('arr.level', String(this.level)); this.emit({ kind: 'opt' }); }
 
   // ---- 軌道 ----
-  ensureTracks() {
+  // styleId 省略＝用目前面板上的風格；智慧編曲會傳它自己選的曲風進來，
+  // 不然「曲風選 City Pop、伴奏面板停在華語抒情」時會挑到錯的樂器。
+  ensureTracks(styleId) {
     const p = store.project, ids = {};
     let added = 0;
     for (const part of PARTS) {
@@ -153,7 +172,17 @@ class Arranger {
         if (p.tracks.length >= MAX_TRACKS) continue;
         if (!added) store.checkpoint();   // 第一次加伴奏軌：可以 Ctrl+Z 拿掉
         t = newTrack(p.tracks.length, 'midi');
-        t.name = '伴奏-' + part.name; t.instrument = (window.__dawArrangerInst && window.__dawArrangerInst[part.id]) || part.def; t.arrPart = part.id; t.volumeDb = part.defVol; t.color = part.color;
+        // 音色優先序：聲部指定的音色 → 這個風格的編制 → 音色庫（SoundFont）的 GM 對應 → 聲部預設。
+        // 曲風的編制一定要排在音色庫前面，不然載入音色庫之後每個風格都變成同一組 GM 樂器
+        // （City Pop 不會有 Rhodes、中國風不會有古箏）。
+        const style = (styleId && styleById(styleId)) || this.style || {};
+        const styleInst = style.inst && style.inst[part.id];
+        t.name = '伴奏-' + part.name;
+        t.instrument = styleInst
+          || (window.__dawArrangerInst && window.__dawArrangerInst[part.id])
+          || part.def;
+        t.arrInstFrom = styleInst ? style.id : '';
+        t.arrPart = part.id; t.volumeDb = part.defVol; t.color = part.color;
         p.tracks.push(t); added++;
       }
       ids[part.id] = t.id;
@@ -338,7 +367,7 @@ class Arranger {
     const hold = pid === 'strings' || dur > 1.5;
     notes.forEach((n, i) => {
       // 吉他刷弦：每條弦錯開幾毫秒（↓ 由低到高、↑ 由高到低）
-      const strum = pid === 'guitar' && (e.r === 'D' || e.r === 'U') ? (e.r === 'D' ? i : notes.length - 1 - i) * 0.012 : 0;
+      const strum = pid === 'guitar' && (e.r === 'D' || e.r === 'X' || e.r === 'U') ? (e.r === 'U' ? notes.length - 1 - i : i) * 0.012 : 0;
       // 力度留 headroom：滿載時（吉他 6 弦＋鋼琴 5 音）也不會把總和推破 0 dBFS
       const vel = clamp(Math.round(e.v * (pid === 'guitar' && e.r === 'U' ? 0.85 : 1) * this.dyn() * this.level), 1, 104);
       const p = clamp(n + (tr.transpose || 0), 0, 127);
@@ -368,10 +397,12 @@ class Arranger {
     }
     if (pid === 'guitar') {
       const g = guitarVoicing(chord);
-      if (e.r === 'D' || e.r === 'U') return e.r === 'U' ? g.slice(2) : g;
+      if (e.r === 'D' || e.r === 'X' || e.r === 'U') return e.r === 'U' ? g.slice(2) : g;
       if (e.r === 'PW') return [g[0], g[0] + 7, g[0] + 12];
       if (e.r === 'H') return g.slice(3);
-      if (/^P\d$/.test(e.r)) return [g[Math.min(g.length - 1, Number(e.r[1]) - 1)]];
+      // 弦號 → voicing 的索引：voicing 是「由低到高」，第 6 弦是最低（index 0）、第 1 弦最高。
+      // 以前寫成 P1 = 最低音，T 彈出來會變成最高音那條弦——指彈型整組上下顛倒。
+      if (/^P\d$/.test(e.r)) return [g[clamp(6 - Number(e.r[1]), 0, g.length - 1)]];
       return g;
     }
     if (pid === 'keys' || pid === 'strings') {

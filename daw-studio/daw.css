@@ -1142,10 +1142,11 @@ a.tbtn { text-decoration: none; }
 .arr-head .spacer { flex: 1; }
 .arr-en { display: flex; align-items: center; gap: 5px; color: var(--tx1); font-size: 12px; cursor: pointer; }
 .arr-top { display: grid; grid-template-columns: 360px 1fr; gap: 12px; }
-.arr-lcd { background: linear-gradient(#0b1a14, #07120d); border: 2px solid #050a08; border-radius: 8px; padding: 10px 14px; font-family: var(--mono); color: #7cf0b5; box-shadow: inset 0 0 22px rgba(124,240,181,.12), 0 1px 0 rgba(255,255,255,.06); display: grid; gap: 6px; }
+.arr-lcd { background: linear-gradient(#0b1a14, #07120d); border: 2px solid #050a08; border-radius: 8px; padding: 8px 12px; font-family: var(--mono); color: #7cf0b5; box-shadow: inset 0 0 22px rgba(124,240,181,.12), 0 1px 0 rgba(255,255,255,.06); display: grid; gap: 4px; }
 .arr-lcd .l1, .arr-lcd .l3 { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #5fc891; }
 .arr-lcd .l2 { display: flex; align-items: baseline; gap: 14px; }
-.arr-lcd .chord { font-size: 40px; line-height: 1; color: #b9ffd9; text-shadow: 0 0 12px rgba(124,240,181,.5); min-width: 130px; }
+.arr-lcd .arr-st { font-size: 11px; color: #4faa79; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46%; }
+.arr-lcd .chord { font-size: 34px; line-height: 1; color: #b9ffd9; text-shadow: 0 0 12px rgba(124,240,181,.5); min-width: 130px; }
 .arr-lcd .sec { font-size: 14px; color: #9ff0c6; }
 .arr-lcd .beat { display: flex; gap: 5px; }
 .arr-lcd .beat i { width: 10px; height: 10px; border-radius: 50%; background: #133325; }
@@ -1167,9 +1168,9 @@ a.tbtn { text-decoration: none; }
 .arr-opt label { display: flex; align-items: center; gap: 5px; }
 .arr-opt select { background: var(--bg0); border: 1px solid var(--line2); border-radius: 5px; padding: 3px 5px; color: var(--tx0); max-width: 300px; }
 .arr-opt .chk { cursor: pointer; }
-.arr-styles { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px; }
+.arr-styles { display: grid; grid-template-columns: repeat(auto-fill, minmax(224px, 1fr)); gap: 6px; }
 .arr-styles button { display: grid; gap: 2px; text-align: left; padding: 7px 10px; border-radius: 7px; border: 1px solid var(--line2); background: var(--bg1); color: var(--tx1); cursor: pointer; }
-.arr-styles button b { font-size: 12.5px; color: var(--tx0); }
+.arr-styles button b { font-size: 12.5px; color: var(--tx0); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .arr-styles button span { font-size: 10.5px; color: var(--tx2); font-family: var(--mono); }
 .arr-styles button.on { border-color: #f5b83d; background: rgba(245,184,61,.12); box-shadow: inset 0 0 0 1px #f5b83d; }
 .arr-secs { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; }
@@ -1182,17 +1183,28 @@ a.tbtn { text-decoration: none; }
 .arr-secs button.intro, .arr-secs button.ending { background: linear-gradient(#2c3a4d, #1d2633); }
 .arr-secs button.break { background: linear-gradient(#3d2c2c, #2a1e1e); }
 .arr-secs button.na { opacity: .35; }
-.arr-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 6px; }
-.arr-part { display: grid; grid-template-columns: 22px 44px 1fr 110px 56px auto; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 7px; border: 1px solid var(--line2); background: var(--bg1); border-left: 3px solid var(--pc); }
+.arr-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(560px, 1fr)); gap: 6px; }
+.arr-part { display: grid; grid-template-columns: 22px 44px auto 1fr 110px 56px auto; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 7px; border: 1px solid var(--line2); background: var(--bg1); border-left: 3px solid var(--pc); }
+/* 聲部的樂器圖（織音音色的示意圖 160×100）與沒有圖時的圓點 */
+.arr-part .arr-ico { display: grid; place-items: center; width: 44px; height: 24px; border-radius: 5px; overflow: hidden; }
+.arr-part .arr-ico svg { width: 44px; height: 24px; display: block; }
+.arr-part .arr-dot { width: 22px; height: 22px; border-radius: 50%; background: var(--c); color: #fff; font-size: 11px; display: grid; place-items: center; }
+/* 風格卡上的節奏圖與聲部條 */
+.arr-styles button .arr-glyph { width: 100%; height: 11px; margin-top: 2px; opacity: .8; }
+.arr-strip { display: flex; gap: 3px; margin-top: 2px; }
+.arr-strip i { width: 12px; height: 3px; border-radius: 2px; background: var(--line2); }
+.arr-strip i.on { background: var(--c); }
+.arr-gtr { grid-column: 1 / -1; margin: 2px 0 0; font-size: 11px; color: var(--tx2); }
+.arr-gtrpat { color: var(--tx1); }
 .arr-part.off { opacity: .45; }
 .arr-part .pw { border: 0; background: none; color: var(--pc); cursor: pointer; font-size: 14px; }
 .arr-part b { font-size: 12px; }
-.arr-part select { min-width: 0; background: var(--bg0); border: 1px solid var(--line2); border-radius: 5px; padding: 3px 5px; color: var(--tx0); font-size: 11.5px; }
+.arr-part select { min-width: 0; width: 100%; background: var(--bg0); border: 1px solid var(--line2); border-radius: 5px; padding: 3px 5px; color: var(--tx0); font-size: 11.5px; }
 .arr-part input[type=range] { width: 100%; accent-color: var(--pc); }
 .arr-part .db { font: 10.5px var(--mono); color: var(--tx2); text-align: right; }
 .arr-part .tbtn { height: 22px; font-size: 10.5px; padding: 0 6px; }
 .arr-kbwrap { padding: 8px 8px 10px; background: linear-gradient(#111216, #08090b); border-radius: 8px; border: 1px solid #000; }
-.arr-kb { position: relative; height: 130px; user-select: none; touch-action: none; }
+.arr-kb { position: relative; height: 104px; user-select: none; touch-action: none; }
 .arr-kb .k { position: absolute; top: 0; cursor: pointer; box-sizing: border-box; }
 .arr-kb .k.w { height: 100%; background: linear-gradient(#f4f5f7, #d6d8dd); border: 1px solid #8a8c92; border-radius: 0 0 5px 5px; z-index: 1; }
 .arr-kb .k.w.left { background: linear-gradient(#e3f3ff, #bcd9f2); }

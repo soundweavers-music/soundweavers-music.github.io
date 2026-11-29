@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>自動伴奏資料回歸測試</title>
+<style>body{font:14px/1.6 system-ui;margin:16px}pre{white-space:pre-wrap}</style>
+</head>
+<body>
+<h1>自動伴奏資料回歸測試</h1>
+<pre id="out">running…</pre>
+<script type="module">
+// 這是資料層的檢查：不改任何東西，只驗「每個風格都完整、每個引用都指得到東西」。
+// 用 python work/_arr_test.py 跑（headless Chrome --dump-dom 讀 <pre id="out">）。
+import { STYLES, SECTIONS, PARTS, GUITAR_PATTERNS, romanToChord, styleById } from './js/arranger-styles.js';
+import { PRESETS, PRESET_GROUPS, instName } from './js/synth.js';
+
+const out = [];
+let pass = 0, fail = 0;
+const ok = (cond, msg) => { if (cond) pass++; else { fail++; out.push('FAIL ' + msg); } };
+
+const SEC_IDS = SECTIONS.map(s => s.id);
+const PAT_IDS = new Set(GUITAR_PATTERNS.map(p => p.id));
+const PARTS_IDS = PARTS.map(p => p.id);
+const FATAL = new Set(['error']);
+
+// 1. 風格本身
+ok(STYLES.length >= 15, `風格數量 ${STYLES.length}（至少要 15）`);
+const ids = STYLES.map(s => s.id);
+ok(new Set(ids).size === ids.length, '風格 id 重複：' + ids.join(','));
+for (const s of STYLES) {
+  ok(!!s.name && !!s.desc, `${s.id} 缺 name／desc`);
+  ok(s.bpm >= 40 && s.bpm <= 200, `${s.id} bpm 不合理（${s.bpm}）`);
+  ok(s.sig === 3 || s.sig === 4, `${s.id} 拍號要是 3 或 4（${s.sig}）`);
+
+  // 每個段落都要有
+  for (const id of SEC_IDS) ok(!!s.sections[id], `${s.id} 缺段落 ${id}`);
+
+  // 樂器：每個聲部都要指到真的存在的音色
+  ok(!!s.inst, `${s.id} 沒有 inst`);
+  for (const pid of PARTS_IDS) {
+    const v = s.inst && s.inst[pid];
+    if (!v) { out.push(`WARN ${s.id} 的 ${pid} 沒指定音色（會用預設）`); continue; }
+    ok(!!PRESETS[v], `${s.id} 的 ${pid} 指到不存在的音色 ${v}`);
+  }
+
+  // 吉他型：指彈／刷弦的 id 要存在於共用清單
+  if (s.gtr) for (const [k, v] of Object.entries(s.gtr)) ok(PAT_IDS.has(v), `${s.id} 的吉他型 ${k}=${v} 不在清單裡`);
+
+  // 段落內容
+  for (const id of SEC_IDS) {
+    const sec = s.sections[id]; if (!sec) continue;
+    const parts = sec.parts || {};
+    for (const [pid, arr] of Object.entries(parts)) {
+      ok(PARTS_IDS.includes(pid), `${s.id}/${id} 有未知聲部 ${pid}`);
+      ok(Array.isArray(arr), `${s.id}/${id} 的 ${pid} 不是陣列`);
+      if (!Array.isArray(arr)) continue;
+      ok(arr.length > 0, `${s.id}/${id} 的 ${pid} 是空的`);
+      for (const e of arr) {
+        ok(typeof e.t === 'number' && e.t >= 0 && e.t < s.sig + 1e-6, `${s.id}/${id}/${pid} 事件時間超出小節（${e.t}）`);
+        ok(typeof e.d === 'number' && e.d > 0 && e.d <= s.sig + 0.5, `${s.id}/${id}/${pid} 事件長度不合理（${e.d}）`);
+        ok(typeof e.v === 'number' && e.v > 0 && e.v <= 127, `${s.id}/${id}/${pid} 力度不合理（${e.v}）`);
+        if (pid === 'drums') {
+          ok(Number.isInteger(e.n) && e.n >= 0 && e.n <= 127, `${s.id}/${id} 鼓音高不合理（${e.n}）`);
+        } else {
+          ok(typeof e.r === 'string' && e.r.length > 0, `${s.id}/${id}/${pid} 沒有角色 ${JSON.stringify(e)}`);
+          if (pid === 'guitar' && /^P\d$/.test(e.r)) {
+            ok(+e.r[1] >= 1 && +e.r[1] <= 6, `${s.id}/${id} 吉他弦號超出 1–6（${e.r}）`);
+          }
+        }
+      }
+    }
+    if (sec.fill) {
+      ok(Array.isArray(sec.fill) && sec.fill.length > 0, `${s.id}/${id} 的 fill 不是有效陣列`);
+      for (const e of sec.fill) ok(Number.isInteger(e.n), `${s.id}/${id} 的 fill 有事件沒有鼓音高`);
+    }
+    if (sec.chords) {
+      ok(Array.isArray(sec.chords), `${s.id}/${id} 的 chords 不是陣列`);
+      for (const rn of sec.chords) {
+        const c = romanToChord(rn, 0);
+        ok(Number.isFinite(c.root), `${s.id}/${id} 的和弦級數看不懂（${rn}）`);
+      }
+    }
+  }
+
+  // Intro／Ending 一定要有和弦進行（不然左手沒按就沒聲音）
+  ok(!!s.sections.intro?.chords, `${s.id} 的 intro 沒有和弦進行`);
+  ok(!!s.sections.ending?.chords, `${s.id} 的 ending 沒有和弦進行`);
+}
+
+// 2. 共用吉他型：每個 token 都認得
+const TOKEN_OK = /^(P[1-6]|D|U|X|H|PW|L|C)$/;
+for (const p of GUITAR_PATTERNS) {
+  ok(Array.isArray(p.pat) && p.pat.length > 0, `吉他型 ${p.id} 沒有內容`);
+  for (const e of p.pat) ok(TOKEN_OK.test(e.r), `吉他型 ${p.id} 有看不懂的 token（${e.r}）`);
+}
+// 指彈型的重音要落在低音弦：第一個音必須是 P6 或 P5（拇指）
+for (const id of ['t1213121', 'pick53231323', 'pick43231323', 'pickBassAlt', 'pickTravis']) {
+  const p = GUITAR_PATTERNS.find(x => x.id === id);
+  if (p) ok(/^P[456]$/.test(p.pat[0].r), `指彈型 ${id} 的第一個音不是低音弦（${p.pat[0].r}）`);
+}
+
+// 3. 聲部列的樂器選單：風格指定的音色一定要出現在選單裡（不然下拉會是空白的）
+for (const s of STYLES) {
+  if (!s.inst) continue;
+  for (const pid of PARTS_IDS) {
+    const id = s.inst[pid]; if (!id) continue;
+    ok(!!PRESETS[id] && !!PRESET_GROUPS.includes(PRESETS[id].group),
+      `${s.id} 的 ${pid}＝${id} 不在選單分類裡（group=${PRESETS[id] && PRESETS[id].group}）`);
+    ok(!!instName(id), `${s.id} 的 ${pid}＝${id} 沒有顯示名稱`);
+  }
+}
+
+// 4. 面板「吉他型」那一行讀的段落，吉他聲部一定要認得出是哪一組型
+//    （前面／結尾／Break 常常是單一下重音，不是循環型，不列入）
+const PAT_KEYS = new Set(GUITAR_PATTERNS.map(p => JSON.stringify(p.pat)));
+const CARD_SECS = ['verse1', 'verse2', 'pre', 'chorus1', 'chorus2'];
+for (const s of STYLES) {
+  for (const sec of CARD_SECS) {
+    const body = s.sections[sec]; if (!body) continue;
+    const g = body.parts && body.parts.guitar;
+    if (!g) continue;                       // 這一段沒有吉他：不檢查
+    ok(PAT_KEYS.has(JSON.stringify(g)), `${s.id}/${sec} 的吉他型認不出來（不在 GUITAR_PATTERNS 裡）`);
+  }
+}
+
+out.unshift(`${fail ? 'FAILED' : 'OK'} — ${pass} 項通過、${fail} 項失敗（${STYLES.length} 個風格）`);
+document.getElementById('out').textContent = out.join('\n');
+window.__done = true;
+</script>
+</body>
+</html>

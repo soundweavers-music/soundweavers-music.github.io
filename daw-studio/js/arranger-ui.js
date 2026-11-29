@@ -2,11 +2,84 @@
 import { store } from './state.js';
 import { engine } from './engine.js';
 import { arranger, chordLabel, PARTS, SECTIONS, STYLES } from './arranger.js';
+import { GUITAR_PATTERNS, styleById } from './arranger-styles.js';
+import { zyArt, hasArt } from './zy-art.js';
 import { PRESETS, PRESET_GROUPS, instName } from './synth.js';
 import { listBanks, sfInstrumentId } from './soundbank.js';
 import { addInputHook, noteOn as kbOn, noteOff as kbOff, midiState, setFallbackTrack } from './midi-input.js';
 import { toast } from './util.js';
 import { toggleAI } from './ai-ui.js';
+import { registerTerms } from './i18n.js';
+
+// 風格名稱、說明與吉他型名稱都是「由資料產生」的字串，翻譯字典收不到（新增風格就得重跑
+// 翻譯腳本），所以在這裡直接註冊英文。代號（T1213121、↓ ↓↑、T-3-T-2）原樣保留。
+registerTerms({
+  // ── 風格 ──────────────────────────────────────────────
+  '慢搖滾（Slow Rock）': 'Slow rock',
+  'City Pop（城市流行）': 'City Pop',
+  'Funk／Disco': 'Funk / Disco',
+  '爵士搖擺（Swing）': 'Jazz swing',
+  '華語流行（16 Beat）': 'C-pop (16 beat)',
+  '抒情（16 Beat 鋼琴）': 'Ballad (16-beat piano)',
+  '中國風（古箏・二胡・笛）': 'Chinese style (guzheng, erhu, dizi)',
+  '清新民謠（鈴鼓）': 'Fresh folk (tambourine)',
+  '華語抒情（8 分鋼琴）': 'C-pop ballad (8th-note piano)',
+  '華語流行（中板 8 Beat）': 'C-pop (mid-tempo 8 beat)',
+  '校園民謠（木吉他）': 'Campus folk (acoustic guitar)',
+  '流行搖滾（8 Beat Rock）': 'Pop rock (8 beat rock)',
+  'R&B／靈魂樂（Soul）': 'R&B / Soul',
+  '6/8 抒情（搖擺慢歌）': '6/8 ballad (swaying slow song)',
+  // ── 風格的說明（滑鼠停在風格卡片上的提示）────────────────
+  '慢板抒情歌：主歌 1 只有貝斯＋吉他指彈（T1213121），主歌 2 進鼓，副歌刷弦＋弦樂鋪滿。':
+    'Slow ballad: verse 1 is just bass and fingerpicked guitar (T1213121), verse 2 brings the drums in, the chorus strums and lets the strings fill out.',
+  '中板流行歌：主歌 1 指彈不打鼓、主歌 2 進鼓，副歌開放鈸與 16 分刷弦。':
+    'Mid-tempo pop: verse 1 fingerpicks with no drums, verse 2 brings them in, the chorus opens the hi-hat and strums sixteenths.',
+  '木吉他刷弦為主，鈴鼓與鼓框，適合民謠、Coffee shop、自彈自唱。':
+    'Strummed acoustic guitar, tambourine and rim clicks; for folk, coffee-shop and self-accompanied songs.',
+  '樂團感：八分音貝斯、強力和弦，副歌開疊音鈸。':
+    'Band feel: eighth-note bass and power chords, the chorus opens up with the crash.',
+  '切分貝斯、鼓框與拍手，電鋼琴和弦，副歌加弦樂。':
+    'Syncopated bass, rim and claps, electric-piano chords, strings added in the chorus.',
+  '6/8 拍抒情：八分音分解和弦與三連音感的鼓，副歌加弦樂。（一小節記為 3 拍）':
+    '6/8 ballad: eighth-note broken chords and a triplet-feel drum part, strings in the chorus. (Each bar is counted as 3 beats.)',
+  '台語／華語慢歌最常用的節奏：大鼓踩 1、3，緩慢的 8 分刷弦，副歌才進弦樂。':
+    'The most common rhythm in Taiwanese and Mandarin slow songs: kick on 1 and 3, slow eighth-note strumming, strings only in the chorus.',
+  '切分貝斯、電鋼琴短和弦、乾淨的電吉他切音；副歌加弦樂與 16 分琶音。':
+    'Syncopated bass, short electric-piano chords and a clean chopped electric guitar; strings and sixteenth-note arpeggios in the chorus.',
+  '16 分切音吉他、擊弦貝斯、Clavinet 斷奏；副歌用銅管點綴，Disco 的味道。':
+    'Sixteenth-note chopped guitar, slap bass and staccato clavinet; brass for punctuation in the chorus, that disco flavour.',
+  '尼龍吉他撥奏、低音提琴兩分音符、鼓刷與鈴鼓；適合咖啡廳、輕快的抒情。':
+    'Plucked nylon guitar, half-note upright bass, brushes and tambourine; for cafés and light, easy ballads.',
+  '三連音的 ride、walking bass、鋼琴在後半拍補和弦；爵士、老歌、餐廳現場。':
+    'Triplet ride, walking bass and piano comping on the backbeat; jazz, old standards, live restaurant sets.',
+  '16 分音符的鼓與鋼琴，比 8 Beat 更有推力；副歌疊 16 分刷弦。':
+    'Sixteenth-note drums and piano, more drive than 8 beat; the chorus doubles the guitar in sixteenths.',
+  '16 分音符的鋼琴分解，比 8 分抒情更流動；副歌加弦樂與 16 分琶音。':
+    'Sixteenth-note broken piano, more flowing than the eighth-note ballad; strings and sixteenth-note arpeggios in the chorus.',
+  '古箏分解、二胡長音、笛子點綴，鼓用大鼓與中國鈸；抒情的中國風。':
+    'Guzheng arpeggios, erhu long notes and dizi sparkle, over a big drum and a Chinese cymbal; a lyrical Chinese-style piece.',
+  '只有一把鋼弦吉他與鈴鼓，低音提琴墊底；咖啡廳、戶外、廣告配樂。':
+    'Just a steel-string guitar and a tambourine over an upright bass; cafés, outdoors, advertising music.',
+  '指彈／刷弦型跟「世界樂器指版與和弦圖」頁同一組':
+    'The fingerpicking and strumming patterns are the same set as on the World Instruments fretboard and chords page',
+  // ── 吉他型名稱 ────────────────────────────────────────
+  'T1213121（民謠分解）': 'T1213121 (folk arpeggio)',
+  '53231323（經典分解）': '53231323 (classic arpeggio)',
+  '低音交替 T-3-T-2': 'Alternating bass T-3-T-2',
+  '8 分民謠分解': 'Eighth-note folk arpeggio',
+  'Bossa 拇指＋三指': 'Bossa thumb + three fingers',
+  'Travis 交替低音': 'Travis picking',
+  '6/8 分解（T-3-4-5）': '6/8 arpeggio (T-3-4-5)',
+  'R&B 後半拍切音': 'R&B backbeat chop',
+  '8 分刷弦 ↓ ↓↑ ↑ ↓↑': 'Eighth-note strum ↓ ↓↑ ↑ ↓↑',
+  '16 分刷弦': 'Sixteenth-note strum',
+  '慢歌刷弦（留白）': 'Slow-song strum (sparse)',
+  '輕刷兩下（每半小節一下）': 'Two soft strums (one per half bar)',
+  'Bossa 輕刷（平均四下）': 'Bossa light strum (four even downstrokes)',
+  '民謠刷弦 ↓ ↓↑ ↑↓↑': 'Folk strum ↓ ↓↑ ↑↓↑',
+  'Funk 16 分切音': 'Funk sixteenth-note chop',
+  '強力和弦 8 分': 'Power chords in eighths',
+});
 
 const BLACK = new Set([1, 3, 6, 8, 10]);
 const NN = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
@@ -84,7 +157,7 @@ function build() {
       <div class="arr-lcd">
         <div class="l1"><span class="sty"></span><span class="bar"></span></div>
         <div class="l2"><b class="chord">—</b><span class="sec"></span></div>
-        <div class="l3"><span class="tempo"></span><span class="beat"><i></i><i></i><i></i><i></i></span><span class="st"></span></div>
+        <div class="l3"><span class="tempo"></span><span class="arr-st"></span><span class="beat"><i></i><i></i><i></i><i></i></span></div>
       </div>
       <div class="arr-ctl">
         <div class="arr-trans">
@@ -149,7 +222,9 @@ function build() {
   af.onchange = () => arranger.setOpt('autoFill', af.checked);
   // 風格
   const sb = $('.arr-styles');
-  sb.innerHTML = STYLES.map(s => `<button type="button" data-s="${s.id}" title="${s.desc}"><b>${s.name}</b><span>${s.bpm} BPM · ${s.sig === 3 ? '6/8' : '4/4'}</span></button>`).join('');
+  sb.innerHTML = STYLES.map(s => `<button type="button" data-s="${s.id}" title="${s.desc}">`
+    + `<b>${s.name}</b><span>${s.bpm} BPM · ${s.sig === 3 ? '6/8' : '4/4'}</span>`
+    + styleGlyph(s) + partsStrip(s) + `</button>`).join('');
   sb.onclick = e => { const b = e.target.closest('button'); if (!b) return; arranger.setStyle(b.dataset.s); };
   // 段落
   $('.arr-secs').innerHTML = SECTIONS.map(s => `<button type="button" data-sec="${s.id}" class="${s.kind || ''}"><i></i><b>${s.name}</b><kbd>${s.key}</kbd></button>`).join('');
@@ -173,6 +248,48 @@ function build() {
   }, true);
 }
 
+// 風格的小圖：三條線（大鼓／小鼓／鈸）各畫一小節的點。點的大小＝力度。
+// 直接讀這個風格「副歌」的鼓組，所以改資料圖就跟著變，不用另外維護圖片。
+const GLYPH_LANES = [[36, 35], [38, 40, 37, 39], [42, 44, 46, 51, 54, 49]];
+function styleGlyph(s) {
+  const sec = s.sections.chorus1 || s.sections.verse2 || s.sections.intro || {};
+  const drums = (sec.parts && sec.parts.drums) || [];
+  const steps = (s.sig || 4) * 4;
+  let dots = '';
+  GLYPH_LANES.forEach((notes, row) => {
+    for (const e of drums) {
+      if (!notes.includes(e.n)) continue;
+      const i = Math.round((e.t / (s.sig || 4)) * steps) % steps;
+      const y = row * 6;
+      dots += `<rect x="${i * 5}" y="${y}" width="4" height="4" rx="1" opacity="${e.v > 90 ? 1 : 0.55}"/>`;
+    }
+  });
+  return `<svg class="arr-glyph" viewBox="0 0 ${steps * 5} 18" aria-hidden="true" fill="currentColor">${dots}</svg>`;
+}
+// 這個風格「副歌」用了哪幾個聲部（亮／暗）
+function partsStrip(s) {
+  const sec = s.sections.chorus1 || {};
+  const on = sec.parts || {};
+  return '<span class="arr-strip">' + PARTS.filter(p => p.id !== 'lead').map(p =>
+    `<i class="${on[p.id] ? 'on' : ''}" style="--c:${p.color}"></i>`).join('') + '</span>';
+}
+// 吉他型：直接從段落資料反推「主歌／導歌／副歌」實際彈的是哪一組（跟指版頁同一組 id）。
+// 不在資料裡另寫一份，卡片就不可能跟聽到的聲音對不上。
+const gtrLabel = id => (GUITAR_PATTERNS.find(p => p.id === id) || {}).label || id || '—';
+const gtrPatId = evs => {
+  if (!evs || !evs.length) return '';
+  const key = JSON.stringify(evs);
+  const p = GUITAR_PATTERNS.find(x => JSON.stringify(x.pat) === key);
+  return p ? p.id : '';
+};
+function gtrLine(s) {
+  const at = sec => gtrPatId(s.sections[sec] && s.sections[sec].parts && s.sections[sec].parts.guitar);
+  const v = at('verse1') || at('verse2'), p = at('pre'), c = at('chorus1') || at('chorus2');
+  if (!v && !c) return '';
+  return `<span class="arr-gtrpat" title="指彈／刷弦型跟「世界樂器指版與和弦圖」頁同一組">`
+    + `吉他型：主歌 ${gtrLabel(v)}・導歌 ${gtrLabel(p || v)}・副歌 ${gtrLabel(c || v)}</span>`;
+}
+
 function bindLevel() {
   const inp = root.querySelector('.arr-lvl'), val = root.querySelector('.arr-lvlv');
   if (!inp) return;
@@ -180,6 +297,14 @@ function bindLevel() {
   show();
   inp.addEventListener('input', () => { arranger.setLevel(Number(inp.value) / 100); val.textContent = inp.value + '%'; });
   inp.addEventListener('change', () => toast('伴奏音量 ' + inp.value + '%（聲部全開時若破音，往左調）'));
+}
+
+// 聲部的樂器圖：織音音色有現成的示意圖（zy-art.js），其他就用聲部顏色的圓點
+function instIcon(inst, pid) {
+  const id = String(inst || '');
+  if (id.startsWith('zy:') && hasArt(id.slice(3))) return zyArt(id.slice(3));
+  const p = PARTS.find(x => x.id === pid);
+  return `<span class="arr-dot" style="--c:${p ? p.color : '#888'}">${p ? p.name.slice(0, 1) : ''}</span>`;
 }
 
 function renderParts() {
@@ -194,14 +319,22 @@ function renderParts() {
     row.style.setProperty('--pc', p.color);
     const opts = PRESET_GROUPS.map(g => `<optgroup label="${g}">${Object.entries(PRESETS).filter(([, P]) => P.group === g).map(([id]) => `<option value="${id}">${instName(id)}</option>`).join('')}</optgroup>`).join('')
       + banks.map(b => `<optgroup label="SoundFont：${b.name}">${(b.presets || []).filter(x => (p.id === 'drums') === x.drums).slice(0, 200).map(x => `<option value="${sfInstrumentId(b.id, x.idx)}">${x.program + 1}. ${x.name}</option>`).join('')}</optgroup>`).join('');
-    row.innerHTML = `<button type="button" class="pw" title="開／關這個聲部">${arranger.partOn[p.id] ? '●' : '○'}</button><b>${p.name}</b>
+    row.innerHTML = `<button type="button" class="pw" title="開／關這個聲部">${arranger.partOn[p.id] ? '●' : '○'}</button>
+      <span class="arr-ico" title="${t ? instName(t.instrument) : ''}">${instIcon(t && t.instrument, p.id)}</span><b>${p.name}</b>
       <select class="inst">${opts}</select>
       <input type="range" class="vol" min="-40" max="6" step="0.5" title="音量"><span class="db"></span>
       <button type="button" class="tbtn ghost gm" title="改用 SoundFont 的對應 GM 音色" ${banks.length ? '' : 'hidden'}>GM</button>`;
     const sel = row.querySelector('.inst'), vol = row.querySelector('.vol'), db = row.querySelector('.db');
     if (t) { sel.value = t.instrument; vol.value = t.volumeDb; db.textContent = `${t.volumeDb.toFixed(1)} dB`; }
     sel.addEventListener('keydown', e => e.stopPropagation());
-    sel.onchange = () => { if (!t) return; store.checkpoint(); t.instrument = sel.value; store.changed('structure'); arranger.preview(p.id, p.id === 'drums' ? 38 : 60); };
+    sel.onchange = () => {
+      if (!t) return;
+      store.checkpoint();
+      t.instrument = sel.value;
+      t.arrInstFrom = '';          // 使用者自己挑的：之後換風格不要蓋掉
+      store.changed('structure');
+      arranger.preview(p.id, p.id === 'drums' ? 38 : 60);
+    };
     vol.addEventListener('input', () => { if (!t) return; t.volumeDb = +vol.value; db.textContent = `${t.volumeDb.toFixed(1)} dB`; engine.applyMix(); store.dirty = true; });
     vol.addEventListener('change', () => store.changed('mix'));
     row.querySelector('.pw').onclick = () => doAction('part:' + p.id);
@@ -216,6 +349,8 @@ function renderParts() {
     };
     box.appendChild(row);
   }
+  const line = gtrLine(styleById(arranger.styleId));
+  if (line) box.insertAdjacentHTML('beforeend', `<p class="arr-gtr">${line}</p>`);
 }
 
 function renderKb() {
@@ -273,7 +408,7 @@ function sync() {
   const pend = A.pending && SECTIONS.find(s => s.id === A.pending);
   $('.sec').textContent = (sec ? sec.name : '') + (pend ? ` → ${pend.name}` : '') + (A.running && A.isFill ? '  ·  FILL' : '');
   $('.tempo').textContent = `♩ = ${A.tempo}`;
-  $('.st').textContent = A.rec ? '● 錄音中' : A.running ? '演奏中' : A.syncStart ? '同步待命：按下和弦就開始' : '停止';
+  $('.arr-st').textContent = A.rec ? '● 錄音中' : A.running ? '演奏中' : A.syncStart ? '同步待命：按下和弦就開始' : '停止';
   if (document.activeElement !== $('.arr-bpm')) $('.arr-bpm').value = A.tempo;
   root.querySelector('.start').classList.toggle('on', A.running);
   root.querySelector('.start').textContent = A.running ? '■ STOP' : '▶ START';

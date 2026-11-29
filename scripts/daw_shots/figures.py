@@ -127,11 +127,11 @@ FIGS = [
     dict(id="daw-16-menu", shot="section-menu", box=[830, 40, 380, 660], marks=[]),
 
     # ── 第 17–19 堂：自動伴奏 ────────────────────────────────
-    dict(id="daw-17-win", shot="arranger", box=("sel", ".arr-win", 0, 10), marks=[]),
-    dict(id="daw-17-keys", shot="arranger", box=[80, 470, 1220, 190], marks=[]),
-    dict(id="daw-18-style", shot="arranger", box=[80, 20, 420, 640], marks=[]),
-    dict(id="daw-18-seg", shot="arranger", box=[500, 20, 800, 130], marks=[]),
-    dict(id="daw-19-parts", shot="arranger", box=[80, 200, 1220, 260], marks=[]),
+    dict(id="daw-17-win", shot="arranger", box=[80, 24, 1232, 786], marks=[]),
+    dict(id="daw-17-keys", shot="arranger", box=[70, 702, 1232, 108], en_box=[70, 742, 1232, 70], marks=[]),
+    dict(id="daw-18-style", shot="arranger", box=[82, 218, 1220, 240], en_box=[82, 256, 1220, 242], marks=[]),
+    dict(id="daw-18-seg", shot="arranger", box=[88, 454, 1216, 68], en_box=[88, 494, 1216, 70], marks=[]),
+    dict(id="daw-19-parts", shot="arranger", box=[88, 516, 1220, 182], en_box=[88, 558, 1220, 182], marks=[]),
     dict(id="daw-19-rec", shot="arranger", box=[430, 55, 850, 110], marks=[]),
 
     # ── 第 20／21 堂：智慧編曲與創作 ──────────────────────────
@@ -257,7 +257,8 @@ def arrow(draw, x1, y1, x2, y2, width=4):
 def render(fig):
     meta = load_meta(fig["shot"])
     im = load_shot(fig["shot"])
-    bx, by, bw, bh = box_of(meta, fig["box"])
+    # en_box：英文介面常常多一行、卡片換行，高度跟中文版不一樣；有寫就用它
+    bx, by, bw, bh = box_of(meta, (fig.get("en_box") if EN and fig.get("en_box") else fig["box"]))
     bx, by = max(0, bx), max(0, by)
     bw, bh = min(W - bx, bw), min(H - by, bh)
     crop = im.crop((bx * DPR, by * DPR, (bx + bw) * DPR, (by + bh) * DPR))

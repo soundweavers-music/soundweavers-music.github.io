@@ -332,7 +332,9 @@ export function generate(o) {
 export function applyArrangement(res, meta = {}) {
   if (!res) return 0;
   store.checkpoint();
-  const ids = arranger.ensureTracks();
+  // 用「這裡選的曲風」挑樂器，不是伴奏面板上的那個；已有的聲部也換成這個曲風的編制
+  const ids = arranger.ensureTracks(meta.styleId);
+  if (meta.styleId) arranger.applyStyleInstruments(meta.styleId);
   let n = 0;
   for (const part of PARTS) {
     const t = store.track(ids[part.id]); if (!t) continue;

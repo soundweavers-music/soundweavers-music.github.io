@@ -1082,9 +1082,10 @@ $('btnArranger').onclick = () => toggleArranger();
       }
     }
     window.__dawArrangerInst = map;
-    // 伴奏聲部的預設音色換成音色庫版本；但使用者自己挑過織音音色的不要蓋掉
+    // 伴奏聲部的預設音色換成音色庫版本；但「跟著曲風編制」與「使用者自己挑過織音音色」的不要蓋掉
     for (const t of store.project.tracks) {
       if (!t.arrPart || !map[t.arrPart]) continue;
+      if (t.arrInstFrom) continue;      // 這個聲部的音色是曲風指定的（例如中國風的古箏），音色庫不插手
       if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) continue;
       t.instrument = map[t.arrPart];
     }

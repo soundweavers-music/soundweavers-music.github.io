@@ -620,6 +620,18 @@ for (const a of acts) {
     else if (key === 'undotest') await runUndoTest();
     else if (key === 'selftest') { console.warn('probe-warn'); setTimeout(function () { throw new Error('collector-selftest'); }, 0); await sleep(400); }
     else if (key === 'click') document.getElementById(arg[0]) && document.getElementById(arg[0]).click();
+    else if (key === 'aigen') {   // 智慧編曲真的跑一次（檢查聲部有沒有換成這個曲風的編制）
+      const b = document.getElementById('btnAI'); if (b) b.click();
+      await sleep(400);
+      const tab = document.querySelector('.aiw-tabs button[data-tab="arrange"]');
+      if (tab) { tab.click(); await sleep(800); }
+      const sel = document.querySelector('.aiw-style');
+      if (sel && arg[0]) { sel.value = arg[0]; sel.dispatchEvent(new Event('change', { bubbles: true })); await sleep(300); }
+      const g = document.querySelector('.aiw-gen');
+      if (g) { g.click(); await sleep(2500); }
+      const ai2 = document.getElementById('btnAI'); if (ai2) { ai2.click(); await sleep(600); }
+      toggleArranger(true); await sleep(1600);
+    }
     else if (key === 'ai') {   // 開智慧編曲面板，可指定分頁（chords／arrange／compose）
       const b = document.getElementById('btnAI'); if (b) b.click();
       await sleep(500);
@@ -1078,6 +1090,7 @@ SHOT_LIST = {
     # 智慧編曲面板（第 23、24 堂的圖）
     "ai":         ("ai:", ""),
     "ai-arrange": ("ai:arrange", ""),
+    "aigen":      ("aigen:cpop", ""),
     "ai-compose": ("ai:compose", ""),
     "leaktest":   ("leaktest", ""),
     "toasttest":  ("toasttest", ""),

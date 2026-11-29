@@ -70,6 +70,12 @@ const RULES = [
   { re: /^♪ (.+)$/, fn: (m, name) => `♪ ${t(name)}`, sample: '♪ 小提琴 1（主旋律）' },
   { re: /^・(\d+) 個音色・(.+)$/, fn: (m, n, size) => `· ${n} instruments · ${size}`, sample: '・3 個音色・7.3 MB' },
   { re: /^(\d+) = 用風格自己的長度$/, fn: (m, n) => `${n} = use the style's own length`, sample: '0 = 用風格自己的長度' },
+  // 自動伴奏面板：風格的吉他型那一行（三段名稱＋型名都是資料組出來的）
+  { re: /^吉他型：主歌 (.+?)・導歌 (.+?)・副歌 (.+)$/, sample: '吉他型：主歌 T1213121（民謠分解）・導歌 T1(23)1・副歌 8 分刷弦 ↓ ↓↑ ↑ ↓↑',
+    fn: (m, a, b, c) => {
+      const lc = s => s.charAt(0).toLowerCase() + s.slice(1);
+      return `Guitar: verse ${t(a)} · pre-chorus ${lc(t(b))} · chorus ${lc(t(c))}`;
+    } },
   // 輸出時的進度：混音算圖中…／WAV 編碼中…／已用 12 秒　剩約 34 秒　57%
   { re: /^(.+?)編碼中…$/, fn: (m, label) => `${label.trim()} encoding…`, sample: 'WAV 編碼中…' },
   { re: /^已用 (\d+) 秒　剩約 (.+?) 秒　(\d+)%$/, sample: '已用 7 秒　剩約 不到 1 秒　99%',
