@@ -498,6 +498,11 @@ dialog .soon { opacity: .45; pointer-events: none; }
 .inspector select.inst-sel { width: 100%; }
 .inspector .midi-status { font-size: 11px; color: var(--tx2); line-height: 1.6; }
 .inspector .midi-status b { color: var(--tx1); }
+/* MIDI 輸入的即時力度：數字＋一條量表，看得出鍵盤到底送不送 0–127 */
+.inspector .vel-live { font-size: 11px; color: var(--tx2); align-items: center; gap: 6px; }
+.inspector .vel-live b { color: var(--tx0); font: 12px var(--mono); min-width: 30px; text-align: right; }
+.inspector .vel-meter { flex: 1; height: 6px; border-radius: 3px; background: var(--line2); overflow: hidden; }
+.inspector .vel-meter i { display: block; height: 100%; width: 0; background: #f5b83d; transition: width .08s linear; }
 
 /* ---------- 第 3 階段：效果器、Send、音色庫 ---------- */
 .fx-slots { display: flex; flex-direction: column; gap: 3px; width: 100%; }

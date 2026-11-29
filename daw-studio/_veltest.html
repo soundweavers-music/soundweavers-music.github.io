@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>力度階梯測試</title>
+<style>body{font:13px/1.6 system-ui;margin:14px}pre{white-space:pre-wrap}</style>
+</head>
+<body>
+<h1>力度階梯測量</h1>
+<p>同一個音、力度 1–127 各算一次：看音量（RMS）是不是連續，以及取樣分層的交界音色有沒有突變。</p>
+<pre id="out">running…</pre>
+<script>
+window.addEventListener('error', e => {
+  const m = 'ERR ' + (e.message || '') + ':' + (e.lineno || 0);
+  document.getElementById('out').textContent = m;
+  try { fetch('/__RESULT__', { method: 'POST', body: m }); } catch (_) {}
+});
+</script>
+<script type="module">
+import { loadBuiltinBank, findProgram, sfInstrumentId, sfVoice } from './js/soundbank.js';
+import { startVoice } from './js/synth.js';
+
+const NL = String.fromCharCode(10);
+const OUT = [];
+const post = () => { try { fetch('/__RESULT__', { method: 'POST', body: OUT.join(NL) + NL + 'CHUNK' }); } catch (_) {} };
+const P = (...a) => { OUT.push(a.join(' ')); document.getElementById('out').textContent = OUT.join(NL); post(); };
+const db = x => 20 * Math.log10(Math.max(x, 1e-12));
+
+async function renderNote(render, vel) {
+  const ctx = new OfflineAudioContext(1, 22050, 44100);
+  const dest = ctx.createGain();
+  dest.connect(ctx.destination);
+  render(ctx, dest, vel);
+  const buf = await ctx.startRendering();
+  const d = buf.getChannelData(0);
+  let sum = 0, zc = 0;
+  for (let i = 0; i < d.length; i++) {
+    sum += d[i] * d[i];
+    if (i && ((d[i] >= 0) !== (d[i - 1] >= 0))) zc++;
+  }
+  return { rms: Math.sqrt(sum / d.length), zcr: zc / d.length };
+}
+
+async function scan(name, render) {
+  const rows = [];
+  for (let v = 1; v <= 127; v++) rows.push(await renderNote(render, v));
+  const rms = rows.map(r => r.rms), zcr = rows.map(r => r.zcr);
+  let maxJump = 0, at = 0;
+  for (let v = 9; v <= 127; v++) {
+    const j = Math.abs(db(rms[v - 1]) - db(rms[v - 2]));
+    if (j > maxJump) { maxJump = j; at = v; }
+  }
+  const tone = [51, 81, 113].map(v => Math.abs(zcr[v - 1] - zcr[v - 2]) / Math.max(1e-9, zcr[v - 2]));
+  P('== ' + name + ' ==');
+  P('  1→127 動態：' + (db(rms[126]) - db(rms[0])).toFixed(1) + ' dB（' + db(rms[0]).toFixed(1) + ' → ' + db(rms[126]).toFixed(1) + '）');
+  P('  相鄰力度最大音量跳動：' + maxJump.toFixed(2) + ' dB（力度 ' + at + '）');
+  P('  分層交界音色跳動：51→' + (tone[0] * 100).toFixed(1) + '%　81→' + (tone[1] * 100).toFixed(1) + '%　113→' + (tone[2] * 100).toFixed(1) + '%');
+  P('  交界音量：' + [48, 49, 50, 51, 52, 78, 79, 80, 81, 82, 110, 111, 112, 113, 114]
+    .map(v => v + '=' + db(rms[v - 1]).toFixed(1)).join('  '));
+}
+
+async function main() {
+  await scan('內建 piano（合成器，無分層）', (ctx, dest, vel) => startVoice(ctx, dest, 'piano', 60, vel, ctx.currentTime + 0.01));
+  const id = await loadBuiltinBank('../assets/daw-bank/builtin-piano.sf2', 'Salamander Piano');
+  const idx = findProgram(id, 0, 0);
+  if (idx >= 0) {
+    const inst = sfInstrumentId(id, idx);
+    await scan('Salamander 鋼琴（SoundFont，4 層）', (ctx, dest, vel) => sfVoice(ctx, dest, inst, 60, vel, ctx.currentTime + 0.01));
+  }
+  P('DONE');
+}
+
+main().catch(e => { P('ERR ' + (e.stack || e.message)); P('DONE'); });
+</script>
+</body>
+</html>

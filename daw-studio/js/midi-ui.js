@@ -138,7 +138,11 @@ export function midiStatusSection() {
     <p class="midi-status">${
       !navigator.requestMIDIAccess ? '這個瀏覽器不支援 Web MIDI（Safari、Firefox 部分版本）。可以改用電腦鍵盤彈奏。'
         : devs.length ? `已連接：<b>${devs.map(n => n.replace(/[<>&]/g, '')).join('、')}</b>` : '沒有偵測到 MIDI 鍵盤（插上後會自動出現）'
-    }<br>彈奏目標：<b>${tgt ? tgt.name.replace(/[<>&]/g, '') : '（選一條 MIDI 軌）'}</b><br>輸入移調：<b>${midiState.transpose === 0 ? '不移調' : (midiState.transpose > 0 ? '+' : '') + midiState.transpose + ' 半音'}</b>（上方 − ＋ 或 [ ]）<br>電腦鍵盤彈奏：<b>${midiState.typing ? '開啟' : '關閉'}</b>（Caps Lock）</p>`;
+    }<br>彈奏目標：<b>${tgt ? tgt.name.replace(/[<>&]/g, '') : '（選一條 MIDI 軌）'}</b><br>輸入移調：<b>${midiState.transpose === 0 ? '不移調' : (midiState.transpose > 0 ? '+' : '') + midiState.transpose + ' 半音'}</b>（上方 − ＋ 或 [ ]）<br>電腦鍵盤彈奏：<b>${midiState.typing ? '開啟' : '關閉'}</b>（Caps Lock）</p>
+    <div class="row vel-live" title="最近一個音的力度。彈小力／大力看看數字會不會變；一直停在同一格，就是鍵盤自己的力度設定（有些琴預設固定）或這一軌的「輸入力度」偏移。">
+      <span>力度</span><b id="velLiveVal">—</b>
+      <span class="vel-meter"><i id="velLiveBar"></i></span>
+    </div>`;
   return sec;
 }
 
@@ -186,9 +190,15 @@ export function initMidiUi() {
 
   // MIDI 燈號：有訊號就閃一下；有裝置時外框亮
   let ledTimer;
-  store.on('midi-activity', ({ on }) => {
+  store.on('midi-activity', ({ on, vel }) => {
     const led = $('midiLed');
     if (on) { led.classList.add('on'); clearTimeout(ledTimer); ledTimer = setTimeout(() => led.classList.remove('on'), 120); }
+    // 檢閱器裡的「力度」即時顯示：看得到鍵盤真的送 0–127，還是固定一個值
+    if (on && vel) {
+      const v = $('velLiveVal'), b = $('velLiveBar');
+      if (v) v.textContent = vel;
+      if (b) b.style.width = Math.round(vel / 127 * 100) + '%';
+    }
   });
   store.on('midi-devices', ({ inputs }) => {
     const led = $('midiLed');

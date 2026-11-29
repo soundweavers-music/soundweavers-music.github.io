@@ -910,8 +910,12 @@ function dragVelocityPen(e, start, hit) {
 function onKeysDown(e) {
   const f = cur(); if (!f) return;
   const r = keysCv.getBoundingClientRect();
-  const p = pOf(e.clientY - r.top + wrap.scrollTop);
-  engine.noteOn(f.track.id, p, 100);
+  const y = e.clientY - r.top + wrap.scrollTop;
+  const p = pOf(y);
+  // 點在琴鍵的上半＝小力、下半＝大力（跟 Logic／Ableton 一樣），滑鼠也能做出層次
+  const frac = (y / pr.rowH) % 1;
+  const vel = clamp(Math.round(38 + frac * 89), 1, 127);
+  engine.noteOn(f.track.id, p, vel);
   const up = () => { engine.noteOff(f.track.id, p); window.removeEventListener('pointerup', up); };
   window.addEventListener('pointerup', up);
   const same = f.clip.notes.filter(n => n.p === p);

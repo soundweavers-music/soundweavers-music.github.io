@@ -83,7 +83,7 @@ export function noteOn(key, vel = state.velocity) {
   const useVel = Math.max(1, Math.min(127, Math.round(vel + (t.inputVel || 0))));
   engine.noteOn(t.id, midi, useVel);
   state.held.set(key, { trackId: t.id, midi, vel: useVel, startPos: engine.currentTime() });
-  store.emit('midi-activity', { midi, on: true });
+  store.emit('midi-activity', { midi, on: true, vel: useVel });
 }
 
 export function noteOff(key, force = false) {
