@@ -52,10 +52,22 @@ export const PRESETS = {
              filter: { type: 'lowpass', freq: 1600, q: 3, env: 3000, key: 0.5 }, amp: { a: 0.005, d: 0.2, s: 0.75, r: 0.12 }, fenv: { a: 0.001, d: 0.25, s: 0.3, r: 0.15 }, vib: { rate: 5.5, depth: 10, delay: 0.25 }, glideMono: false },
   pluck:   { name: '合成撥弦', group: '合成器', osc: [{ type: 'sawtooth', gain: 0.25 }, { type: 'square', ratio: 2, gain: 0.06 }],
              filter: { type: 'lowpass', freq: 400, q: 4, env: 5000, key: 0.5 }, amp: { a: 0.001, d: 0.5, s: 0, r: 0.2 }, fenv: { a: 0.001, d: 0.18, s: 0, r: 0.15 } },
-  aguitar: { name: '木吉他（鋼弦）', group: '吉他', osc: [{ type: 'guitar', gain: 0.5 }, { type: 'sawtooth', ratio: 2, detune: 4, gain: 0.05, decay: 0.12 }],
-             filter: { type: 'lowpass', freq: 1500, q: 0.8, env: 4200, key: 0.5 }, amp: { a: 0.001, d: 1.6, s: 0, r: 0.25 }, fenv: { a: 0.001, d: 0.25, s: 0.12, r: 0.2 }, keyDecay: true, hammer: true },
-  nguitar: { name: '古典吉他（尼龍弦）', group: '吉他', osc: [{ type: 'guitar', gain: 0.55 }],
-             filter: { type: 'lowpass', freq: 900, q: 0.6, env: 2200, key: 0.4 }, amp: { a: 0.002, d: 1.3, s: 0, r: 0.25 }, fenv: { a: 0.001, d: 0.2, s: 0.1, r: 0.2 }, keyDecay: true },
+  aguitar: { name: '木吉他（指彈・鋼弦）', group: '吉他', ks: true,
+             osc: [{ type: 'ks', gain: 0.62 }],
+             pluck: { dur: 3.0, bright: 0.62, damp: 1 }, body: { bass: 3, mid: 2, air: 1.5 },
+             filter: { type: 'lowpass', freq: 7000, q: 0.5 }, amp: { a: 0.002, d: 2.6, s: 0, r: 0.35 }, keyDecay: true, pick: 0.05 },
+  aguitarStrum: { name: '木吉他（刷弦）', group: '吉他', ks: true,
+             osc: [{ type: 'ks', gain: 0.6 }], spread: 0.028,
+             pluck: { dur: 3.0, bright: 0.7, damp: 0.85 }, body: { bass: 3, mid: 2, air: 2 },
+             filter: { type: 'lowpass', freq: 8000, q: 0.5 }, amp: { a: 0.004, d: 2.8, s: 0, r: 0.35 }, keyDecay: true, pick: 0.09 },
+  aguitarMute: { name: '木吉他（悶音）', group: '吉他', ks: true,
+             osc: [{ type: 'ks', gain: 0.58 }],
+             pluck: { dur: 0.55, bright: 0.45, damp: 2.6 }, body: { bass: 1, mid: 1, air: 0 },
+             filter: { type: 'lowpass', freq: 2200, q: 0.8 }, amp: { a: 0.002, d: 0.45, s: 0, r: 0.15 }, pick: 0.04 },
+  nguitar: { name: '古典吉他（尼龍弦）', group: '吉他', ks: true,
+             osc: [{ type: 'ks', gain: 0.6 }],
+             pluck: { dur: 2.6, bright: 0.38, damp: 1.15 }, body: { bass: 2.5, mid: 1.5, air: 0.5 },
+             filter: { type: 'lowpass', freq: 4200, q: 0.5 }, amp: { a: 0.003, d: 2.2, s: 0, r: 0.3 }, keyDecay: true, pick: 0.03 },
   eguitar: { name: '清音電吉他', group: '吉他', osc: [{ type: 'guitar', gain: 0.45 }, { type: 'square', ratio: 1, gain: 0.05 }],
              filter: { type: 'lowpass', freq: 2200, q: 1.1, env: 2500, key: 0.4 }, amp: { a: 0.001, d: 2.0, s: 0.12, r: 0.2 }, fenv: { a: 0.001, d: 0.3, s: 0.2, r: 0.2 }, keyDecay: true },
   dguitar: { name: '破音吉他（強力和弦）', group: '吉他', osc: [{ type: 'sawtooth', gain: 0.22 }, { type: 'sawtooth', detune: 12, gain: 0.18 }, { type: 'square', ratio: 0.5, gain: 0.08 }],
@@ -103,6 +115,58 @@ function noise(ctx) {
   return b;
 }
 
+// ── 撥弦合成（Karplus-Strong）：木吉他用 ─────────────────────────
+// 不是取樣檔：每次按下琴鍵才用「短噪音→延遲迴路」算出一個撥弦波形，
+// 琴身共鳴（100/200 Hz 的峰值）再用濾波器補。同一顆音會快取，和弦刷下去也夠快。
+const ksCache = new WeakMap();
+function ksBuffer(ctx, f0, o) {
+  let m = ksCache.get(ctx);
+  if (!m) { m = new Map(); ksCache.set(ctx, m); }
+  const dur = o.dur ?? 2.8;
+  const key = f0.toFixed(2) + '|' + dur + '|' + (o.bright ?? 0.55) + '|' + (o.damp ?? 1);
+  if (m.has(key)) return m.get(key);
+  const sr = ctx.sampleRate;
+  const n = Math.max(64, Math.round(sr * dur));
+  const N = Math.max(2, Math.round(sr / f0));        // 迴路長度＝一個週期
+  const buf = ctx.createBuffer(1, n, sr);
+  const out = buf.getChannelData(0);
+  // 起振：低通噪音（撥片/指甲的寬度）＋梳狀濾波（撥弦點靠近琴橋）
+  const bright = o.bright ?? 0.55;
+  const ring = new Float32Array(N);
+  let lp = 0, prev = 0;
+  const c = 0.08 + 0.55 * bright;
+  for (let i = 0; i < N; i++) {
+    lp += (Math.random() * 2 - 1 - lp) * c;
+    ring[i] = lp;
+    prev = lp;
+  }
+  const comb = Math.max(1, Math.round(N * 0.18));
+  for (let i = 0; i < N; i++) ring[i] -= 0.6 * ring[(i + comb) % N];
+  // 撥弦點本身不要有直流
+  let dc = 0; for (let i = 0; i < N; i++) dc += ring[i]; dc /= N;
+  for (let i = 0; i < N; i++) ring[i] -= dc;
+  // 迴路：兩點平均（弦的彎曲損耗）＋每次循環的衰減量
+  const damp = o.damp ?? 1;                          // >1 衰減更快（悶音）
+  const per = Math.pow(0.5, 1 / Math.max(1, f0 * dur * 0.6)) ** damp;
+  let idx = 0;
+  for (let i = 0; i < n; i++) {
+    const cur = ring[idx], nxt = ring[(idx + 1) % N];
+    out[i] = cur;
+    ring[idx] = (cur + nxt) * 0.5 * per;
+    idx = (idx + 1) % N;
+  }
+  // 正規化到 0.85，和弦疊起來才不會爆
+  let mx = 0;
+  for (let i = 0; i < n; i++) mx = Math.max(mx, Math.abs(out[i]));
+  if (mx > 0.0001) { const g = 0.85 / mx; for (let i = 0; i < n; i++) out[i] *= g; }
+  if (m.size > 96) m.delete(m.keys().next().value);
+  // 迴路長度一定是整數取樣，音高會差幾音分；播放時用 playbackRate 補回來
+  const rate = f0 * N / sr;
+  const outObj = { buf, rate };
+  m.set(key, outObj);
+  return outObj;
+}
+
 function envADSR(param, t, peak, a, d, s, floor = 0) {
   param.cancelScheduledValues(t);
   param.setValueAtTime(floor, t);
@@ -123,6 +187,8 @@ function releaseParam(param, t, r, floor = 0) {
 function melodicVoice(ctx, dest, P, midi, vel, when) {
   const f0 = midiHz(midi);
   const v = Math.pow(vel / 127, 1.4);
+  // 刷弦：同一個和弦的每個音錯開幾毫秒，聽起來才像「刷」而不是「按」
+  const t0 = P.spread ? when + Math.random() * P.spread : when;
   const out = ctx.createGain();
   out.gain.value = 0;
   const filt = ctx.createBiquadFilter();
@@ -137,6 +203,25 @@ function melodicVoice(ctx, dest, P, midi, vel, when) {
   // 高音區衰減較快（鋼琴、鐘琴）
   const dScale = P.keyDecay ? Math.max(0.25, Math.pow(2, -(midi - 60) / 24)) : 1;
   for (const o of P.osc) {
+    if (o.type === 'ks') {
+      // 撥弦：Karplus-Strong buffer ＋琴身共鳴
+      const src = ctx.createBufferSource();
+      const ks = ksBuffer(ctx, f0 * (o.ratio || 1), P.pluck || {});
+      src.buffer = ks.buf;
+      src.playbackRate.value = ks.rate;
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 72; hp.Q.value = 0.7;
+      const b1 = ctx.createBiquadFilter(); b1.type = 'peaking'; b1.frequency.value = 108; b1.Q.value = 1.1;
+      b1.gain.value = (P.body?.bass ?? 0) * 3;
+      const b2 = ctx.createBiquadFilter(); b2.type = 'peaking'; b2.frequency.value = 210; b2.Q.value = 1.3;
+      b2.gain.value = (P.body?.mid ?? 0) * 2;
+      const b3 = ctx.createBiquadFilter(); b3.type = 'peaking'; b3.frequency.value = 5200; b3.Q.value = 0.8;
+      b3.gain.value = (P.body?.air ?? 0);
+      const g = ctx.createGain(); g.gain.value = o.gain;
+      src.connect(hp).connect(b1).connect(b2).connect(b3).connect(g).connect(filt);
+      src.start(t0);
+      nodes.push(src);
+      continue;
+    }
     const osc = ctx.createOscillator();
     if (HARM[o.type]) osc.setPeriodicWave(wave(ctx, o.type, HARM[o.type]));
     else osc.type = o.type;
@@ -146,7 +231,7 @@ function melodicVoice(ctx, dest, P, midi, vel, when) {
     g.gain.value = o.gain;
     if (o.decay) { g.gain.setValueAtTime(o.gain, when); g.gain.setTargetAtTime(0, when, o.decay); }
     osc.connect(g).connect(filt);
-    osc.start(when);
+    osc.start(t0);
     nodes.push(osc);
     if (P.vib) {
       const lfo = ctx.createOscillator(), lg = ctx.createGain();
@@ -156,6 +241,16 @@ function melodicVoice(ctx, dest, P, midi, vel, when) {
       lfo.connect(lg).connect(osc.detune);
       lfo.start(when); nodes.push(lfo);
     }
+  }
+  if (P.pick) {
+    // 撥片的「卡」聲：很短的帶通噪音，木吉他有沒有這個差很多
+    const n = ctx.createBufferSource(); n.buffer = noise(ctx);
+    const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = Math.min(9000, Math.max(1800, f0 * 7)); bp.Q.value = 1.1;
+    const ng = ctx.createGain();
+    ng.gain.setValueAtTime(P.pick * (0.6 + 0.4 * v), t0);
+    ng.gain.setTargetAtTime(0, t0, 0.008);
+    n.connect(bp).connect(ng).connect(out);
+    n.start(t0); n.stop(t0 + 0.06);
   }
   if (P.hammer) {
     // 擊槌噪音：很短的帶通噪音，讓鋼琴有「敲」的起音
@@ -176,10 +271,10 @@ function melodicVoice(ctx, dest, P, midi, vel, when) {
     lfo.start(when); nodes.push(lfo);
   }
   const A = P.amp;
-  envADSR(out.gain, when, v, A.a, A.d * dScale, A.s);
+  envADSR(out.gain, t0, v, A.a, A.d * dScale, A.s);
   if (P.fenv && P.filter?.env) {
     const peak = Math.min(ctx.sampleRate / 2.2, baseF + P.filter.env * (0.4 + 0.6 * v));
-    envADSR(filt.frequency, when, peak, P.fenv.a, P.fenv.d * dScale, P.fenv.s, filt.frequency.value);
+    envADSR(filt.frequency, t0, peak, P.fenv.a, P.fenv.d * dScale, P.fenv.s, filt.frequency.value);
   }
   const voice = {
     end: Infinity,
@@ -201,7 +296,7 @@ function melodicVoice(ctx, dest, P, midi, vel, when) {
   };
   // 打擊式音色（s=0）沒有 release 也會自己結束
   if (A.s === 0) {
-    const natural = when + A.a + A.d * dScale * 1.6 + 0.1;
+    const natural = t0 + A.a + A.d * dScale * 1.6 + 0.1;
     for (const n of nodes) n.stop(natural);
     voice.end = natural;
   }
@@ -312,3 +407,5 @@ export const instName = id => {
 
 export const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 export const noteName = m => NOTE_NAMES[m % 12] + (Math.floor(m / 12) - 1);
+
+export const _synth = { ksBuffer };

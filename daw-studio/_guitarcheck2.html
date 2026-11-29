@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>g2</title>
+<body><pre id="out">start</pre>
+<script>
+window.addEventListener('error', e => { document.getElementById('out').textContent += "\nERR " + e.message; });
+window.addEventListener('unhandledrejection', e => { document.getElementById('out').textContent += "\nREJ " + (e.reason && e.reason.message || e.reason); });
+</script>
+<script type="module">
+const out = ['module-start'];
+document.getElementById('out').textContent = out.join('\n');
+import('./js/synth.js').then(async (mod) => {
+  out.push('imported, presets=' + Object.keys(mod.PRESETS).length);
+  document.getElementById('out').textContent = out.join('\n');
+  const sr = 48000, ctx = new OfflineAudioContext(1, sr * 4, sr);
+  const dest = ctx.createGain(); dest.connect(ctx.destination);
+  mod.scheduleNote(ctx, dest, 'aguitar', 60, 100, 0.05, 1);
+  mod.scheduleNote(ctx, dest, 'aguitarStrum', 64, 100, 0.05, 1);
+  const buf = await ctx.startRendering();
+  const d = buf.getChannelData(0);
+  let peak = 0, sum = 0;
+  for (const x of d) { peak = Math.max(peak, Math.abs(x)); sum += x * x; }
+  out.push('peak=' + peak.toFixed(3) + ' rms=' + (20*Math.log10(Math.sqrt(sum/d.length)+1e-9)).toFixed(1));
+  document.getElementById('out').textContent = out.join('\n');
+}).catch(e => { document.getElementById('out').textContent += '\nCATCH ' + e.message; });
+</script>

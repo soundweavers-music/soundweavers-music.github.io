@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>guitar check</title>
+<body><pre id="out">running</pre>
+<script type="module">
+import { PRESETS, scheduleNote } from './js/synth.js';
+const out = [];
+const sr = 48000, dur = 4;
+try {
+  const ctx = new OfflineAudioContext(1, sr * dur, sr);
+  const ids = ['aguitar', 'aguitarStrum', 'aguitarMute', 'nguitar', 'eguitar', 'piano'];
+  for (const id of ids) {
+    const t = PRESETS[id];
+    out.push(id + ': ' + (t ? t.name + (t.ks ? ' [KS]' : '') : 'MISSING'));
+    if (!t) continue;
+    const dest = ctx.createGain(); dest.gain.value = 0.8; dest.connect(ctx.destination);
+    [60, 64, 67].forEach(m => scheduleNote(ctx, dest, id, m, 100, 0.05, 1.2));
+  }
+  const buf = await ctx.startRendering();
+  const d = buf.getChannelData(0);
+  let peak = 0, sum = 0, nan = 0;
+  for (const x of d) { if (!isFinite(x)) nan++; peak = Math.max(peak, Math.abs(x)); sum += x * x; }
+  out.push('peak=' + peak.toFixed(3) + ' rms=' + (20 * Math.log10(Math.sqrt(sum / d.length) + 1e-9)).toFixed(1) + ' dBFS nan=' + nan);
+  out.push('presets=' + ids.filter(i => PRESETS[i]).length + '/' + ids.length);
+} catch (e) {
+  out.push('ERROR ' + (e && e.stack || e));
+}
+document.getElementById('out').textContent = out.join('\n');
+</script>

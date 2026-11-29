@@ -139,7 +139,7 @@ export function chainHTML(chain) {
 // ── 軌道圖示：合成器 preset → 圖示；音訊軌用 waveform ────────────
 const PRESET_ICON = {
   piano: 'piano', epiano: 'piano', organ: 'piano', strings: 'violin', pizz: 'violin',
-  pad: 'synth', lead: 'synth', pluck: 'guitar', aguitar: 'guitar', nguitar: 'guitar',
+  pad: 'synth', lead: 'synth', pluck: 'guitar', aguitar: 'guitar', aguitarStrum: 'guitar', aguitarMute: 'guitar', nguitar: 'guitar',
   eguitar: 'guitar', dguitar: 'guitar', bass: 'guitar', fbass: 'guitar',
   bells: 'note', marimba: 'drumsKit', drums: 'drumsKit',
 };

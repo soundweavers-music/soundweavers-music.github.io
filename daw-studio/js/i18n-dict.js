@@ -1858,7 +1858,7 @@ export const EN = {
  "有影片的段落會逐格算圖，比輸出音檔慢很多。": "Sections with video render frame by frame, much slower than audio-only export.",
  "點一個音色試聽，再用下面的虛擬鋼琴彈彈看。": "Click a sound to preview, then try playing it on the virtual piano below.",
  "內建 232 種音色，即時合成、不用下載": "232 built-in sounds, synthesized in real time — no downloads needed.",
- "已用 7 秒 剩約 不到 1 秒 99%": "Used 7s · Remaining <1s · 99%",
+ "已用 7 秒 剩約 不到 1 秒 99%": "Used 7s  Remaining <1s  99%",
  "影像編輯…（濾鏡／調色／轉場／淡入淡出）": "Video editing… (filters / color / transitions / fades)",
  "編碼器沒有給 avcC，無法封裝 MP4": "Encoder didn't provide avcC, can't mux MP4",
  "編輯：復原、剪下、複製、貼上、刪除、全選": "Edit: Undo, Cut, Copy, Paste, Delete, Select All",
@@ -1895,7 +1895,7 @@ export const EN = {
  "在第 3 小節新增段落": "Added section at bar 3",
  "已把 5 段寫進段落軌": "Wrote 5 sections to arrangement track",
  "已暫存 下午09:12": "Saved at 9:12 PM",
- "已用 12 秒 57%": "Used 12 sec 57%",
+ "已用 12 秒 57%": "Used 12s  57%",
  "沒有載入，先用合成音色": "Not loaded, using synth sounds",
  "示範：卡農（D 大調）": "Demo: Canon in D",
  "聲音編碼中（AAC）…": "Encoding audio (AAC)…",
@@ -2382,5 +2382,12 @@ export const EN = {
  "清新民謠（鈴鼓）": "Light folk (tambourine)",
  "8 分民謠分解": "8th note folk arpeggio",
  "16 分刷弦": "16th note strum",
- "是空拍、": "is a rest,"
+ "是空拍、": "is a rest,",
+ "6/8 拍抒情：八分音分解和弦與 6/8 的兩拍感鼓型，副歌加弦樂。（一小節記為 3 拍）": "6/8 Ballad: eighth-note arpeggios with a two-beat feel drum pattern in 6/8; add strings in the chorus. (One bar counted as 3 beats)",
+ "鼓跑 16 分音符、鋼琴跑 8 分，比 8 Beat 更有推力；副歌疊 16 分刷弦。": "Drums run 16ths, piano runs 8ths—more drive than 8 Beat; layer 16th strumming in the chorus.",
+ "尼龍吉他撥奏、低音提琴切分的兩拍根音、鼓框與鈴鼓；適合咖啡廳、輕快的抒情。": "Nylon guitar fingerpicking, upright bass syncopated two-beat roots, frame drum and tambourine; suits café, light ballad.",
+ "鋼弦吉他與鈴鼓為主，副歌加鋼琴點綴、低音提琴墊底；咖啡廳、戶外、廣告配樂。": "Steel-string guitar and tambourine as main; piano accents in the chorus, upright bass underneath; café, outdoor, commercial.",
+ "木吉他（指彈・鋼弦）": "Acoustic Guitar (Fingerstyle, Steel String)",
+ "木吉他（刷弦）": "Acoustic Guitar (Strumming)",
+ "木吉他（悶音）": "Acoustic Guitar (Muted)"
 };

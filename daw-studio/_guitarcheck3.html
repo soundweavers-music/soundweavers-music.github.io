@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8"><title>g3</title>
+<body><pre id="out">start</pre>
+<script type="module">
+const out = [];
+try {
+  const { PRESETS, scheduleNote, _synth } = await import('./js/synth.js');
+  const ctx = new OfflineAudioContext(1, 48000, 48000);   // 只要有節點可建，不用真的 render
+  for (const id of ['aguitar', 'aguitarStrum', 'aguitarMute', 'nguitar', 'eguitar', 'piano']) {
+    const p = PRESETS[id];
+    out.push(id + ': ' + (p ? p.name + (p.ks ? ' [KS]' : '') : 'MISSING'));
+    if (!p) continue;
+    const dest = ctx.createGain(); dest.connect(ctx.destination);
+    [55, 60, 64, 67].forEach(m => {
+      try { scheduleNote(ctx, dest, id, m, 100, 0.05, 0.8); } catch (e) { out.push('  ERR ' + id + ' ' + m + ': ' + e.message); }
+    });
+  }
+  // KS 數學檢查（用假 ctx，不需要音訊裝置）
+  const fake = { sampleRate: 48000, createBuffer: (c, l) => { const a = new Float32Array(l); return { getChannelData: () => a }; } };
+  for (const f of [82.41, 261.63, 523.25]) {
+    const b = _synth.ksBuffer(fake, f, { dur: 2, bright: 0.6, damp: 1 });
+    const d = b.buf.getChannelData(0);
+    let peak = 0, nan = 0, head = 0, tail = 0;
+    for (let i = 0; i < d.length; i++) { if (!isFinite(d[i])) nan++; peak = Math.max(peak, Math.abs(d[i]));
+      if (i < d.length * 0.1) head += d[i] * d[i]; if (i > d.length * 0.8) tail += d[i] * d[i]; }
+    out.push(`KS ${f.toFixed(1)}Hz peak=${peak.toFixed(3)} rate=${b.rate.toFixed(4)} nan=${nan} decay=${(10*Math.log10((head+1e-12)/(tail+1e-12))).toFixed(1)}dB`);
+    // 泛音結構：撥弦應該有清楚的基音＋整數倍泛音，而不是噪音
+    const g = _synth.ksBuffer(fake, 110, { dur: 2, bright: 0.6, damp: 1 }).buf.getChannelData(0);
+    const amps = [];
+    for (let h = 1; h <= 8; h++) {
+      let re = 0, im = 0;
+      for (let i = 0; i < 4800; i++) {
+        const w = 2 * Math.PI * 110 * h * i / 48000;
+        re += g[i] * Math.cos(w); im += g[i] * Math.sin(w);
+      }
+      amps.push(Math.hypot(re, im));
+    }
+    out.push('110Hz 泛音 1–8：' + amps.map(a => a.toFixed(2)).join(' '));
+  }
+} catch (e) { out.push('ERROR ' + (e && e.stack || e)); }
+document.getElementById('out').textContent = out.join('\n');
+</script>
