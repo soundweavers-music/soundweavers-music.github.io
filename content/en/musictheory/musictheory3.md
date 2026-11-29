@@ -126,6 +126,10 @@ Let's use that logic to read a few of the most common time signatures:
 
 That is the iron law of how time signatures work. With these rules in place, no matter how complex the melody or how fancy the syncopation, if you add up the length of every note in a bar, the total will come out exactly equal to the length the time signature lays down. That is the most rigorous mathematical beauty in the world of music.
 
+
+**Try it** — click and it plays right in the browser; nothing to install:
+
+<div class="cw" data-cw="rhythm" data-json='{"bpm":80,"beats":8}'></div>
 ## Chapter 13: A Regular, Even Stride — Simple Time and Its Common Uses
 
 Now that we can read a time signature, we enter the first great family of metre: **simple time**.

@@ -20,6 +20,7 @@ OUTPUT_DIR = BASE_DIR / "outputs" / "world-instruments-static"
 # 首頁、/learn/ 與各課程頁都從那裡算，才不會各講各的。
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 import course_hours  # noqa: E402
+import course_widgets as cw  # noqa: E402
 
 SITE_BASE_PATH = os.environ.get("SITE_BASE_PATH", "").strip()
 
@@ -703,6 +704,7 @@ document.addEventListener('DOMContentLoaded', function() {{
         allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
         allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
+        html_body = cw.inject(html_body, "vocal", c["num"], c.get("title", ""), "zh")
 
         level_tag = "level-tag-beginner" if c["level"] == "初階" else "level-tag-advanced"
         level_icon = "🌱" if c["level"] == "初階" else "🌲"
@@ -888,6 +890,7 @@ document.addEventListener('DOMContentLoaded', function() {{
         allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
         allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
+        html_body = cw.inject(html_body, "digitalmusic", c["num"], c.get("title", ""), "zh")
 
         prev_num = c["num"] - 1
         next_num = c["num"] + 1
@@ -1139,7 +1142,7 @@ def build_theory_pages(lang="zh"):
             escape(stage["title"]),
             stage_label,
             escape(title_only),
-            relativize(md(ch["body"]), cdir / "index.html"), prev_l, next_l,
+            relativize(cw.inject(md(ch["body"]), "theory", ch["num"], ch["title"], lang), cdir / "index.html"), prev_l, next_l,
             resolve_url(cdir / "index.html", root + "/"), back_label)
         write(cdir / "index.html", page(L["page_title"] % title_only, detail,
                                         cdir / "index.html", extra_head=css,

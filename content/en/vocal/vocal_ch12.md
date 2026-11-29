@@ -110,3 +110,7 @@ Next chapter is about key. The original singer sounds relaxed on a song and you 
 **Try it** — click and it plays in the browser, nothing to install:
 
 <div class="cw" data-cw="interval" data-json='{"pool":[2,4,5,7,9,12],"root":60,"style":"melodic"}'></div>
+
+**Try it** — click and it plays right in the browser; nothing to install:
+
+<div class="cw" data-cw="pitch" data-json='{"notes":[57,60,62,64,65,67],"tol":25}'></div>

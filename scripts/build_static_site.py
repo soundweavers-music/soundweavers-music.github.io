@@ -21,6 +21,7 @@ import markdown
 BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 import course_hours  # noqa: E402  (章數與建議學習時數的唯一來源)
+import course_widgets as cw  # noqa: E402  (每章互動小工具)
 
 CONTENT_DIR = BASE_DIR / "content" / "instruments"
 OUTPUT_DIR = BASE_DIR / "outputs" / "world-instruments-static"
@@ -3881,6 +3882,8 @@ def build_daw_course(daw_dir: Path) -> None:
         d = out_dir / l["no"]
         d.mkdir(parents=True, exist_ok=True)
         html_md = _daw_figures(markdown.markdown(l["md"], extensions=["extra", "tables"]), d / "index.html")
+        # 每一堂都補一個互動小工具（教材裡已有 data-cw 的就跳過）
+        html_md = cw.inject(html_md, "dawcourse", int(l["no"]), l["title"], "zh")
         img = ""
         if l["image"]:
             src_img = resolve_url(d / "index.html", l["image"])

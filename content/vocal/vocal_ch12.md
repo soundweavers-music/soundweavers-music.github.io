@@ -113,3 +113,7 @@
 **動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
 
 <div class="cw" data-cw="interval" data-json='{"pool":[2,4,5,7,9,12],"root":60,"style":"melodic"}'></div>
+
+**動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
+
+<div class="cw" data-cw="pitch" data-json='{"notes":[57,60,62,64,65,67],"tol":25}'></div>

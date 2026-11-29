@@ -23,6 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 
 import build_vocal_extra as bve  # noqa: E402
+import course_widgets as cw  # noqa: E402
 
 COURSES = {
     "guitar": {
@@ -168,6 +169,8 @@ def build_chapters(slug: str, conf: dict, chapters: list[dict]) -> None:
         ch_dir.mkdir(parents=True, exist_ok=True)
         html_body = bve.relativize(bve.markdown_to_html(ch["path"].read_text(encoding="utf-8")),
                                    ch_dir / "index.html")
+        # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
+        html_body = cw.inject(html_body, slug, ch["num"], ch["title"], LANG)
 
         prev_c = lookup.get(ch["num"] - 1)
         next_c = lookup.get(ch["num"] + 1)

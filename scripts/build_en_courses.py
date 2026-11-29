@@ -30,6 +30,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 
 import build_vocal_extra as bve  # noqa: E402
+import course_widgets as cw  # noqa: E402
 
 CONTENT = BASE_DIR / "content" / "en"
 
@@ -314,6 +315,8 @@ def build_chapter_pages(conf: dict, chapters: list[dict]) -> None:
         ch_dir.mkdir(parents=True, exist_ok=True)
         page_path = ch_dir / "index.html"
         html_body = bve.relativize(bve.markdown_to_html(clean_source(c)), page_path)
+        # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
+        html_body = cw.inject(html_body, slug, c["num"], c["title"], "en")
         prev_c, next_c = lookup.get(c["num"] - 1), lookup.get(c["num"] + 1)
         prev_link = (f'<a class="vocal-nav-link" href="{bve.resolve_url(page_path, "/en/%s/%s/" % (slug, prev_c["slug"]))}">← {bve.escape(prev_c["title"])}</a>'
                      if prev_c else '<span class="vocal-nav-link disabled">← Previous</span>')

@@ -111,6 +111,31 @@ Chrome 開站顯示「危險網站／可能誘騙你安裝軟體」。查詢 `ht
 
 ## 5. 本次變更紀錄
 
+### 2026-11-29（每一章都有互動小工具）
+
+- **`assets/courses/cw.js` / `cw.css`**：課程頁的互動小工具庫，九種：
+  可彈鍵盤（`keys`）、音程聽辨（`interval`）、和弦重組（`chord`）、指板（`fretboard`）、
+  泛音列滑桿（`harmonics`）、音準練習（`pitch`，麥克風只在本機分析）、音階拼組（`scale`）、
+  五度圈（`circle`）、跟上節拍（`rhythm`）。教材頁只要放
+  `<div class="cw" data-cw="chord" data-json='{...}'></div>` 就會長出來。
+  聲音全部即時合成（Karplus-Strong 撥弦、加諧波的正弦和弦），沒有連線、不上傳；
+  第一次點擊才建立 AudioContext。練習次數與最佳成績存在 `localStorage['cw-progress']`。
+- **`scripts/course_widgets.py`**：中文 233 章（中英加起來 466 頁）不可能手動貼，
+  所以改成**建置時注入**：`cw.inject(html, 課程, 章號, 標題)` 依課程與章名挑工具，
+  教材裡已經有 `data-cw` 的章節跳過（手寫的優先）。
+  彈撥樂器（吉他／烏克麗麗／曼陀林）只用指板、節奏、五度圈，不會出現鋼琴鍵盤。
+- 接線：`build_vocal_extra.py`（人聲、錄音後製、樂理）、`build_courses.py`（吉他／烏克／詞曲）、
+  `build_en_courses.py`（全部英文課）、`build_mandolin.py`、`build_static_site.py`（DAW 課程）。
+- **`scripts/audit_course_widgets.py`**：逐頁數 `data-cw`，少於 1 或多於 2 就回傳 1；
+  平常 466 頁、每頁 1–2 個。
+- 這輪修掉的小工具 bug：五度圈 12 個標籤在圓內互壓（改成名字放圈外、升降記號貼圈內）；
+  鋼琴鍵盤頭尾多畫一顆落在框外的黑鍵；和弦題目可能出現點不到的琴鍵（鍵盤擴到 25 鍵、
+  根音先往下搬再往上搬）；音階題「第 5 個音之後點不到」（同一個鍵盤範圍問題）；
+  音階完成後音名改成**照字母拼**（F 自然小音階顯示 D♭／E♭，不是 C♯）；
+  「下一題」按鈕每答一次就多一顆，而且會把「檢查」按鈕一起清掉。
+- 驗證：`work/_cwtest.py`（九種工具各點一次，0 錯誤）、`work/_cwquiz.py`
+  （和弦 6 題、音階 4 題、五度圈 5 題真的作答，0 失敗）、手機 390px 鍵盤可左右滑。
+
 ### 2026-11-22（自動轉譜：段落自動標記）
 
 - **`detectSongSections()`**：不用新模型，全部用分析完就已經有的訊號。

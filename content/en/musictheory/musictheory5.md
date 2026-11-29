@@ -58,6 +58,10 @@ You already know the major scale starting on C. Now try starting on G and work o
 
 If you can work out these two, you're already inventing key signatures.
 
+
+**Try it** — click and it plays right in the browser; nothing to install:
+
+<div class="cw" data-cw="scale" data-json='{"root":60,"modes":["major","minor"]}'></div>
 ## Chapter 20: Key Signatures and the Circle of Fifths — Changing Keys Without Accidentals
 
 In the previous chapter, we found that building a major scale from D requires raising F and C. If you had to draw a sharp every time one appeared, the score would get messy. So people came up with a labor-saving solution: **write all the sharps or flats a piece needs once, right after the clef.**
@@ -132,6 +136,10 @@ Going further up: six sharps is F♯ major; six flats is G♭ major. They use th
 2. Find a song in numbered notation that you know, look at its key signature, and work backward to check: which note is Do in this song?
 3. Write the same melody in G major and in D major, and count how much the key signatures differ—this is the start of transposition in the next chapter.
 
+
+**Try it** — click and it plays right in the browser; nothing to install:
+
+<div class="cw" data-cw="circle" data-json='{}'></div>
 ## Chapter 21: The Three Faces of Minor — Natural, Harmonic, Melodic
 
 Major has only one formula; minor has three. This is not music theorists making trouble for its own sake. The three formulas each solve a different problem—and you will hear them take turns in different kinds of music.

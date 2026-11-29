@@ -36,31 +36,41 @@
 .cw-bad { color: #b3453a; font-weight: 700; }
 
 /* 鍵盤 */
-.cw-kb { position: relative; height: 118px; margin: 10px 0 4px; user-select: none; touch-action: none; }
+.cw-kbwrap { overflow-x: auto; margin: 10px 0 4px; padding-bottom: 2px; }
+.cw-kb { position: relative; height: 104px; margin: 0; user-select: none; touch-action: none; }
 .cw-kb .w {
-  position: absolute; top: 0; bottom: 0; background: #fff; border: 1px solid var(--cw-line);
-  border-radius: 0 0 7px 7px; display: flex; align-items: flex-end; justify-content: center;
+  position: absolute; top: 0; bottom: 0; background: linear-gradient(#fff 82%, #f3ece3);
+  border: 1px solid #cabfb1; border-top: 0;
+  border-radius: 0 0 6px 6px; display: flex; align-items: flex-end; justify-content: center;
   padding-bottom: 5px; font-size: 10.5px; color: var(--cw-muted); cursor: pointer;
+  box-shadow: inset -1px 0 0 rgba(0, 0, 0, .05);
 }
 .cw-kb .w span { font-size: 10px; color: var(--cw-muted); }
 .cw-kb .w.hl span { color: var(--cw-accent); font-weight: 700; }
 .cw-kb .w.hl { background: color-mix(in srgb, var(--cw-accent) 16%, #fff); color: var(--cw-accent); }
 .cw-kb .w.down { background: color-mix(in srgb, var(--cw-accent) 32%, #fff); }
+.cw-kb .w.on { background: color-mix(in srgb, #2f7a4f 26%, #fff); }
+.cw-kb .w.bad { background: color-mix(in srgb, #b3453a 22%, #fff); }
 .cw-kb .b {
-  position: absolute; top: 0; height: 62%; background: var(--cw-ink); border-radius: 0 0 5px 5px;
+  position: absolute; top: 0; height: 60%; border-radius: 0 0 4px 4px;
+  background: linear-gradient(#3b342c, #1d1915);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, .28), inset 0 -3px 0 rgba(255, 255, 255, .08);
   z-index: 2; cursor: pointer;
 }
 .cw-kb .b.hl { background: var(--cw-accent); }
 .cw-kb .b.down { background: #7a5b3c; }
+.cw-kb .b.on { background: #2f7a4f; }
+.cw-kb .b.bad { background: #b3453a; }
 
 /* 指板 */
 .cw-fb { overflow-x: auto; margin: 10px 0 2px; padding-bottom: 4px; }
-.cw-fb table { border-collapse: collapse; }
+.cw-fb table { border-collapse: collapse; table-layout: fixed; width: auto; }
 .cw-fb td { padding: 0; }
 .cw-fb .fr {
-  width: 34px; height: 26px; border-right: 2px solid #b9ac9d; position: relative;
-  background: linear-gradient(#c9bdad, #c9bdad) center / 100% 1px no-repeat,
-              linear-gradient(#fdfaf6 0 48%, #f4ece1 52% 100%);
+  width: 34px; height: 26px; border-right: 1.5px solid #b0a291; position: relative;
+  /* 弦線粗細由列上的 --sl 決定（低音弦比較粗，跟真的琴一樣） */
+  background: linear-gradient(#c2b4a2, #c2b4a2) center / 100% var(--sl, 1px) no-repeat,
+              linear-gradient(#fdfaf6 0 48%, #f7f0e7 52% 100%);
   cursor: pointer; text-align: center; font-size: 10.5px; color: var(--cw-muted);
 }
 .cw-fb .fr.open { border-left: 3px solid #7a6a58; }
@@ -91,3 +101,31 @@
 /* 分數 */
 .cw-score { margin-left: auto; font-size: 12px; color: var(--cw-muted); }
 .cw-score b { color: var(--cw-accent); }
+
+/* 練習紀錄 */
+.cw-prog { margin-left: auto; font-size: 11.5px; color: var(--cw-muted); }
+/* 音準表 */
+.cw-meter { position: relative; height: 34px; margin: 10px 0 2px; }
+.cw-meter .bar { position: absolute; left: 0; right: 0; top: 12px; height: 8px; border-radius: 6px;
+  background: linear-gradient(90deg, #b3453a 0%, #d8b26a 35%, #2f7a4f 50%, #d8b26a 65%, #b3453a 100%); opacity: .35; }
+.cw-meter .needle { position: absolute; left: 50%; top: 4px; width: 3px; height: 24px; margin-left: -1.5px;
+  background: var(--cw-accent); border-radius: 2px; transition: left .06s linear, background .2s; }
+.cw-meter span { position: absolute; top: 26px; font-size: 10px; color: var(--cw-muted); }
+.cw-meter .lo { left: 0; } .cw-meter .mid { left: 50%; transform: translateX(-50%); } .cw-meter .hi { right: 0; }
+.cw-target { font-weight: 800; }
+/* 五度圈 */
+.cw-circle { display: flex; justify-content: center; margin: 6px 0 2px; }
+.cw-circle-svg { width: min(420px, 100%); height: auto; }
+.cw-seg { fill: #fff; stroke: var(--cw-line); stroke-width: 1.2; cursor: pointer; transition: fill .15s; }
+.cw-seg:hover { fill: color-mix(in srgb, var(--cw-accent) 12%, #fff); }
+.cw-seg.good { fill: color-mix(in srgb, #2f7a4f 24%, #fff); stroke: #2f7a4f; }
+.cw-seg.bad { fill: color-mix(in srgb, #b3453a 18%, #fff); stroke: #b3453a; }
+.cw-seg-name { font-size: 14px; font-weight: 700; fill: var(--cw-ink); text-anchor: middle; pointer-events: none; }
+.cw-seg-mark { font-size: 11.5px; fill: var(--cw-muted); text-anchor: middle; pointer-events: none; }
+/* 節奏點 */
+.cw-dots { display: flex; gap: 6px; margin: 10px 0 4px; flex-wrap: wrap; }
+.cw-dots i { width: 22px; height: 22px; border-radius: 50%; background: var(--cw-soft); border: 1px solid var(--cw-line); }
+.cw-dots i.on { background: #2f7a4f; border-color: #2f7a4f; }
+.cw-dots i.near { background: #d8b26a; border-color: #d8b26a; }
+.cw-dots i.off { background: #c98b80; border-color: #b3453a; }
+.cw-bpm { accent-color: var(--cw-accent); vertical-align: middle; }

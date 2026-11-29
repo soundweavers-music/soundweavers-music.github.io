@@ -19,6 +19,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 
 import build_vocal_extra as bve  # noqa: E402  (page(), markdown_to_html, OUTPUT_DIR)
+import course_widgets as cw  # noqa: E402
 
 CONTENT_DIR = BASE_DIR / "content" / "mandolin"
 OUT_DIR = bve.OUTPUT_DIR / "mandolin"
@@ -137,6 +138,8 @@ def build_chapters(chapters: list[dict]) -> None:
         ch_dir = OUT_DIR / ch["slug"]
         ch_dir.mkdir(parents=True, exist_ok=True)
         html_body = bve.markdown_to_html(body_of(ch["path"]), strip_first_h1=False)
+        # 每一章都補一個互動小工具（教材裡已有 data-cw 的就跳過）
+        html_body = cw.inject(html_body, "mandolin", ch["num"], ch["title"], "zh")
 
         prev_num, next_num = ch["num"] - 1, ch["num"] + 1
         if prev_num in lookup:
