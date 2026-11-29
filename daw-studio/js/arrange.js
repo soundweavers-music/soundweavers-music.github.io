@@ -53,7 +53,7 @@ export function initArrange() {
   lanesInner.addEventListener('pointerdown', onLanesDown);
   lanesInner.addEventListener('contextmenu', onLanesContext);
   lanesInner.addEventListener('dblclick', onLanesDbl);
-  headersInner.addEventListener('contextmenu', onHeaderContext);
+  $('headers').addEventListener('contextmenu', onHeaderContext);   // 外層：最後一軌下面的空白也算
   setupDrop();
 
   store.on('change', ({ kind }) => { if (kind === 'structure') render(); else renderHeaders(); });
@@ -392,7 +392,17 @@ function renderSelection() {
 
 function onHeaderContext(e) {
   const el = e.target.closest('.thead');
-  if (!el) return;
+  if (!el) {
+    // 最後一軌下面的空白：跟軌道區空白處一樣，給新增軌道的選單
+    e.preventDefault();
+    showMenu(e.clientX, e.clientY, [
+      { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
+      { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+      '-',
+      { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
+    ]);
+    return;
+  }
   e.preventDefault();
   const t = store.track(el.dataset.id);
   selectTrack(t.id);
@@ -1052,6 +1062,9 @@ function onLanesContext(e) {
       { label: '匯入 .mid 檔…', action: () => store.emit('import-midi', { trackId: t.id, at: snap(at) }) },
       { label: '把播放頭移到這裡', action: () => engine.seek(snap(at)) },
       { label: '全選片段', key: 'Ctrl+A', action: selectAll },
+      '-',
+      { label: '在下面新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
+      { label: '在下面新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
     ]);
   }
 }
