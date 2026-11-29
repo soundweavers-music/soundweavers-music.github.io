@@ -30,7 +30,7 @@ import { toggleArranger } from './arranger-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
 import { openBreathPanel } from './breath-ui.js';
 import { toggleSmartMix } from './smartmix-ui.js';
-import { maybeShowStart } from './start-ui.js';
+import { maybeShowStart, show as showStart } from './start-ui.js';
 import { showMenu, showMenuCols } from './menu.js';
 import { toggleChordLane, detectAndApply, applyChordsToHarmony, applyChordsToTune, clearChords, chordsOf, chordKeyOf, chordLabel, VIEW_NAMES } from './chord-ui.js';
 import { toggleSectionLane, clearSections, sectionsOf, secName } from './section-ui.js';
@@ -94,6 +94,8 @@ async function fileNew() {
   resetHandle();
   store.replaceProject(newProject(), new Map(), new Map());
   await clearAutosave();
+  // 每次開新專案都問一次要做什麼（不是只有第一次）
+  showStart(true);
 }
 function fileOpen() {
   if (store.dirty && !confirm('目前的專案還沒存檔，確定要開啟其他專案？')) return;
