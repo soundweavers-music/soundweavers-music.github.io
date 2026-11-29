@@ -111,6 +111,23 @@ Chrome 開站顯示「危險網站／可能誘騙你安裝軟體」。查詢 `ht
 
 ## 5. 本次變更紀錄
 
+### 2026-11-29（人聲課改用 DAW 的織音合成器；相關應用）
+
+- **同一顆引擎**：DAW 的織音合成器有「人聲」類 9 個音色（Aah／Ooh／Full Choir／
+  Doo／Synth Vox／Boys Choir／Humming／Whisper…）。課程頁現在直接用它：
+  `build_static_site.build_course_zy()` 在每次建置時把 `zy-synth.js`、`zy-patches.js`、
+  `zy-worklet.js`、`zy-gain.js` 複製到 `/assets/courses/zy/`（`zy-patches` 的 i18n import
+  只是音色名的英文對照，複製時拿掉，省 170 KB）。
+- **`zy-synth.js` 多兩個匯出**：`zyPatchOf(id, over)` 以現成音色為底換參數、
+  `zyVoicePatch(ctx, dest, patch, …)` 直接發聲（DAW 原有行為不變）。
+- **課程側**（`cw.js`）：`loadZY()` 用 dynamic import 載入；第一次播放先用本機引擎、
+  同時預載合成器，之後就都是合成器的人聲。人聲參數換算：
+  漏氣 → `noise.lvl`、支撐／顫音 → `lfo{rate,depth}`、共鳴腔／母音 → `frm{v,v2,morph}`。
+- **相關應用**：音準練習的目標音改成人聲唱（比鋼琴更貼近歌手）；共鳴腔小工具與樂理的
+  泛音列小工具各加一條「開織音合成器」連結（`/tools/daw/`）。
+- 量測：離線渲染 `__cwZYProbe`，八種人聲的高頻比例 0.002–0.035（< 0.12）、
+  peak 0.22–0.53、rms 0.075–0.147；`work/_voicetest.py` 同時驗本機引擎與合成器。
+
 ### 2026-11-29（人聲換成「人聲」了；解剖圖可以點）
 
 - **人聲合成引擎**（`cw.js` 的 `buildVoice`）：以前的「啊」是鋸齒波＋三個高 Q 帶通，

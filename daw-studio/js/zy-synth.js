@@ -123,17 +123,14 @@ let seq = 1;
 
 // 起音；回傳 voice（跟 synth.js 的介面一致：release(t) / kill(t) / end）
 // 回傳 null 代表 worklet 還沒好，呼叫端可以退回內建音色
-export function zyVoice(ctx, dest, patchId, midi, vel, when, synth) {
-  if (!ctx || !ctx.__zyReady) return null;
-  const p = patchFor(patchId, synth);
-  if (!p) return null;
+// 共用：把一個「已經解析好的音色」送進 worklet 並發聲
+function playPatch(ctx, dest, p, midi, vel, when, tail) {
   const e = getNode(ctx, dest);
   if (!e.sent.has(p.id)) { e.node.port.postMessage({ t: 'patch', p }); e.sent.add(p.id); }
   const id = seq++;
   const at = Math.max(when, ctx.currentTime);
   e.node.port.postMessage({ t: 'on', id, pid: p.id, n: midi, v: Math.max(1, Math.min(127, Math.round(vel))), at });
 
-  const tail = zyTail(patchId, synth);
   const voice = {
     end: p.amp.s > 0 ? Infinity : at + tail,
     released: false,
@@ -149,6 +146,28 @@ export function zyVoice(ctx, dest, patchId, midi, vel, when, synth) {
     },
   };
   return voice;
+}
+
+export function zyVoice(ctx, dest, patchId, midi, vel, when, synth) {
+  if (!ctx || !ctx.__zyReady) return null;
+  const p = patchFor(patchId, synth);
+  if (!p) return null;
+  return playPatch(ctx, dest, p, midi, vel, when, zyTail(patchId, synth));
+}
+
+// 課程頁用：拿一個現成音色當底，換掉幾個參數（母音、氣音、顫音…）就變成新的音色。
+// 回傳的是「完整音色物件」，交給 zyVoicePatch 發聲。
+export function zyPatchOf(id, over) {
+  const src = BY_ID.get(id);
+  if (!src) return null;
+  const p = Object.assign({}, src, over || {});
+  p.id = 'zy:c:' + id + ':' + Math.random().toString(36).slice(2, 9);
+  return p;
+}
+
+export function zyVoicePatch(ctx, dest, patch, midi, vel, when, tail) {
+  if (!ctx || !ctx.__zyReady || !patch) return null;
+  return playPatch(ctx, dest, patch, midi, vel, when, tail || 1.5);
 }
 
 // 全部消音（換音色、停止播放時保險用）

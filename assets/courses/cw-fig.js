@@ -118,6 +118,7 @@
     const hint = document.createElement('span');
     hint.className = 'cw-fig-hint';
     if (svg.querySelector('[data-hotspot]')) {
+      if (window.__cwLoadZY) window.__cwLoadZY();     // 先偷載合成器的人聲
       hint.textContent = T('點圖上的名稱：會亮起來，並播放對應的聲音',
         'Click a label — it lights up and plays that sound');
     } else if (svg.querySelector('[data-chord]')) {

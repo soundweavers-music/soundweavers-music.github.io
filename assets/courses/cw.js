@@ -399,8 +399,11 @@
   function widgetHarmonics(box) {
     box.addEventListener('pointerdown', arm, { capture: true });
     const c = cfg(box, { base: 110, n: 8 });
-    head(box, T('泛音列：音色的配方', 'Harmonics: the timbre recipe'),
+    const h = head(box, T('泛音列：音色的配方', 'Harmonics: the timbre recipe'),
       T('拉每一根泛音的大小聲，聽同一個音高怎麼變成不同樂器', 'Drag the harmonics and hear one pitch become different instruments'));
+    const zyLink = el('a', 'cw-more', T('用 232 種音色聽同一顆音 →', 'Hear one pitch in 232 timbres →'));
+    zyLink.href = dawUrl();
+    h.appendChild(zyLink);
     const base = c.base ?? 110, n = c.n ?? 8;
     const amps = [1, .7, .55, .4, .28, .2, .14, .1, .07, .05, .03, .02].slice(0, n);
     const grid = el('div', 'cw-harm');
@@ -515,7 +518,8 @@
     const show = () => { target.textContent = nameOf(notes[idx]); };
     prev.onclick = () => { idx = (idx - 1 + notes.length) % notes.length; show(); };
     nextB.onclick = () => { idx = (idx + 1) % notes.length; show(); };
-    playBtn.onclick = () => playChord([notes[idx]], 0, 1.4, 0.2);
+    // 目標音用「人聲」唱給你聽：歌手對照人聲比對鋼琴更直接
+    playBtn.onclick = () => singVoice('modal', { midi: notes[idx], dur: 1.4, gain: 0.2 });
     let stream = null, anim = 0, ac = null, an = null, good = 0, total = 0, running = false;
     function stop() {
       running = false;
@@ -1366,6 +1370,70 @@
     label();
   }
 
+  // ── 織音合成器的人聲（跟 DAW 共用同一顆引擎）──────────
+  // 課程頁沒有自己的音色庫，直接把 DAW 的 zy-synth 載進來：
+  //   /assets/courses/zy/ 是建置時從 daw-studio/js 複製的（見 build_static_site.build_course_zy）
+  let zyMod = null, zyLoading = null, zyFailed = false;
+  function cwScriptBase() {
+    const s = [...document.scripts].find(x => /(^|\/)cw\.js(\?|$)/.test(x.src || ''));
+    return s ? s.src.replace(/cw\.js(\?.*)?$/, '') : null;
+  }
+  function loadZY() {
+    if (zyMod) return Promise.resolve(zyMod);
+    if (zyLoading) return zyLoading;
+    const base = cwScriptBase();
+    if (!base || zyFailed) return Promise.resolve(null);
+    zyLoading = import(base + 'zy/zy-synth.js')
+      .then(m => { zyMod = m; return m; })
+      .catch(() => { zyFailed = true; return null; });
+    return zyLoading;
+  }
+  async function zyPlay(kind, midi, opts) {
+    const c = audio();
+    const m = await loadZY();
+    if (!m || !c) return null;
+    try { await m.ensureZYWorklet(c); } catch (_) { return null; }
+    const P = ZY_VOICE[kind];
+    if (!P) return null;
+    const patch = m.zyPatchOf(P.base, Object.assign({}, P.over, (opts && opts.over) || {}));
+    if (!patch) return null;
+    const tail = (opts && opts.dur ? opts.dur : 2.6) + 0.6;
+    const v = m.zyVoicePatch(c, master, patch, midi, opts && opts.vel || 92, c.currentTime + 0.03, tail);
+    if (!v) return null;
+    if (opts && opts.dur) setTimeout(() => { try { v.release(c.currentTime); } catch (_) {} }, opts.dur * 1000);
+    return { stop() { try { v.kill(); } catch (_) {} }, zy: true };
+  }
+  function dawUrl() {
+    const base = cwScriptBase();
+    return base ? new URL('../../tools/daw/', base).href : '/tools/daw/';
+  }
+
+  // 每一種「人聲狀況」對應到織音合成器的音色與參數
+  const ZY_VOICE = {
+    supported: { base: 'cho.aah', over: { noise: { lvl: 0.02, hp: 3000, a: 0.1, d: 0.4, s: 0.6, r: 0.3 },
+      lfo: [{ to: 'pitch', rate: 4.8, depth: 0.05, delay: 0.4 }] } },
+    modal: { base: 'cho.aah', over: {} },
+    breathy: { base: 'cho.aah', over: { noise: { lvl: 0.34, hp: 300, a: 0.1, d: 0.4, s: 0.9, r: 0.4 } } },
+    shallow: { base: 'cho.aah', over: { noise: { lvl: 0.16, hp: 400, a: 0.1, d: 0.4, s: 0.8, r: 0.4 },
+      lfo: [{ to: 'pitch', rate: 5.2, depth: 0.3, delay: 0.1 }] } },
+    chest: { base: 'cho.aah', over: { frm: { v: 'o', v2: 'a', morph: 0.25, q: 8, lvl: 0.92 } } },
+    mouth: { base: 'cho.aah', over: { frm: { v: 'a', v2: 'e', morph: 0.2, q: 8, lvl: 0.92 } } },
+    nasal: { base: 'cho.aah', over: { frm: { v: 'e', v2: 'a', morph: 0.35, q: 9, lvl: 0.9 },
+      noise: { lvl: 0.08, hp: 800, a: 0.1, d: 0.4, s: 0.8, r: 0.4 } } },
+    head: { base: 'cho.vocal', over: { frm: { v: 'i', v2: 'e', morph: 0.4, q: 10, lvl: 0.85 } } },
+    closed: { base: 'cho.aah', over: { noise: { lvl: 0.008, hp: 3000, a: 0.1, d: 0.4, s: 0.6, r: 0.3 } } },
+    fry: { base: 'cho.aah', over: { noise: { lvl: 0.2, hp: 200, a: 0.1, d: 0.4, s: 0.9, r: 0.4 },
+      lfo: [{ to: 'pitch', rate: 7, depth: 0.5, delay: 0 }] } },
+    lungs: { base: 'cho.aah', over: {} },
+    diaphragm: { base: 'cho.aah', over: {} },
+    ribs: { base: 'cho.aah', over: {} },
+    vowel_i: { base: 'cho.vowel', over: { frm: { v: 'i', v2: 'i', morph: 0, q: 10, lvl: 0.88 } } },
+    vowel_e: { base: 'cho.vowel', over: { frm: { v: 'e', v2: 'e', morph: 0, q: 10, lvl: 0.88 } } },
+    vowel_a: { base: 'cho.vowel', over: { frm: { v: 'a', v2: 'a', morph: 0, q: 10, lvl: 0.88 } } },
+    vowel_o: { base: 'cho.vowel', over: { frm: { v: 'o', v2: 'o', morph: 0, q: 10, lvl: 0.88 } } },
+    vowel_u: { base: 'cho.vowel', over: { frm: { v: 'u', v2: 'u', morph: 0, q: 10, lvl: 0.88 } } },
+  };
+
   // ── 人聲合成（所有「唱給你聽」的模擬器共用）──────────────
   // 以前用鋸齒波＋高 Q 帶通，聽起來像警報器。人聲的關鍵是：
   //   1. 聲源不是理想鋸齒，而是高次諧波掉得很快的「聲門波」
@@ -1452,6 +1520,9 @@
     nasal: { formants: [280, 1000, 2200], noise: 0.05, vibCents: 8 },
     head: { formants: [880, 1600, 2900], noise: 0.05, vibCents: 9, gain: 0.19 },
     closed: { formants: [520, 1300, 2550], noise: 0.015, vibCents: 6 },
+    lungs: { formants: [480, 1350, 2500], noise: 0.025, vibCents: 7 },
+    diaphragm: { formants: [480, 1350, 2500], noise: 0.025, vibCents: 7 },
+    ribs: { formants: [480, 1350, 2500], noise: 0.025, vibCents: 7 },
     fry: { f0: 78, formants: [420, 1050, 2350], noise: 0.12, vibCents: 34, gain: 0.2 },
     vowel_i: { formants: [270, 2290, 3010], noise: 0.03 },
     vowel_e: { formants: [530, 1840, 2480], noise: 0.03 },
@@ -1463,19 +1534,60 @@
   function singVoice(kind, over) {
     const c = audio();
     if (!c) return { stop() {} };
-    return buildVoice(c, master, Object.assign({}, VOICE[kind] || VOICE.modal, over || {}));
+    over = over || {};
+    const local = () => buildVoice(c, master, Object.assign({}, VOICE[kind] || VOICE.modal, over));
+    if (!zyMod && !zyLoading) loadZY();          // 第一次先聽本機引擎，順便把織音合成器載進來
+    if (!zyMod) return local();
+    // 已載入織音合成器：把人聲參數換算成它的音色參數
+    const zyOver = {};
+    if (typeof over.noise === 'number') {
+      zyOver.noise = { lvl: Math.min(0.6, over.noise * 0.9), hp: 300, a: 0.1, d: 0.4, s: 0.9, r: 0.4 };
+    }
+    if (typeof over.vibCents === 'number' || typeof over.vib === 'number') {
+      zyOver.lfo = [{ to: 'pitch', rate: over.vib || 5.2, depth: (over.vibCents || 10) / 100, delay: 0.15 }];
+    }
+    const playing = { stop() {}, zy: true };
+    zyPlay(kind, over.midi != null ? over.midi : 57, { over: zyOver, dur: over.dur || 3.0 })
+      .then(v => { playing.stop = v ? () => v.stop() : local().stop; });
+    return playing;
   }
   window.__cwVoice = singVoice;   // 圖上的 hotspot 會用
+  // 給測試用：確認織音合成器真的載得進來、真的生得出聲音
+  window.__cwZYReady = () => loadZY().then(m => !!(m && zyMod));
+  window.__cwLoadZY = loadZY;
+  window.__cwZYState = () => !!zyMod;
+  window.__cwZYDemo = (kind, midi) => zyPlay(kind || 'modal', midi || 57, { dur: 1.2 }).then(v => !!(v && v.zy));
+  window.__cwZYProbe = async (kind) => {
+    const m = await loadZY();
+    const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    if (!m || !OAC) return null;
+    const off = new OAC(2, 48000, 48000);
+    await m.ensureZYWorklet(off);
+    const P = ZY_VOICE[kind] || ZY_VOICE.modal;
+    const patch = m.zyPatchOf(P.base, P.over);
+    if (!m.zyVoicePatch(off, off.destination, patch, 57, 92, 0.02, 1.2)) return null;
+    await new Promise(r => setTimeout(r, 120));   // 讓 worklet 收到 patch/on 再開始算
+    const buf = await off.startRendering();
+    const d = buf.getChannelData(0);
+    let e = 0, peak = 0, diff = 0;
+    for (let i = 0; i < d.length; i++) {
+      const v = d[i];
+      e += v * v; peak = Math.max(peak, Math.abs(v));
+      if (i) diff += (v - d[i - 1]) * (v - d[i - 1]);
+    }
+    return { rms: Math.sqrt(e / d.length), peak, diffRatio: diff / (e || 1) };
+  };
 
   // ── ⑲ 共鳴腔（人聲）──────────────────────────────────
   function widgetFormant(box) {
+    loadZY();   // 先偷載，第一次按播放就是合成器的人聲
     box.addEventListener('pointerdown', arm, { capture: true });
     head(box, T('共鳴腔：同一顆音放進不同形狀的管子', 'Vocal resonance'),
       T('換腔體就是換共鳴峰的位置；聽同一個「啊」怎麼變厚、變亮、變悶', 'Switch cavities and hear the same note change colour'));
     const CAV = {
       chest: { zh: '胸腔', en: 'Chest', f: [420, 1100, 2400] },
       mouth: { zh: '口腔', en: 'Mouth', f: [700, 1200, 2600] },
-      nose: { zh: '鼻腔', en: 'Nasal', f: [280, 1000, 2200] },
+      nasal: { zh: '鼻腔', en: 'Nasal', f: [280, 1000, 2200] },
       head: { zh: '頭腔', en: 'Head', f: [880, 1600, 2900] },
     };
     const row = el('div', 'cw-row');
@@ -1487,6 +1599,10 @@
     });
     const play = el('button', 'cw-btn primary', T('▶ 聽「啊」', '▶ Sing "ah"'));
     row.appendChild(play);
+    const more = el('a', 'cw-more',
+      T('想自己調人聲音色？開織音合成器 →', 'Want to shape the voice yourself? Open the synth →'));
+    more.href = dawUrl();
+    row.appendChild(more);
     box.appendChild(row);
     const viz = el('div', 'cw-curve');
     viz.innerHTML = '<svg viewBox="0 0 320 112"><line x1="10" y1="72" x2="310" y2="72" stroke="#d9d2c9"/>'
@@ -1517,7 +1633,7 @@
     }
     function restart() {
       if (!audio()) return;
-      voice = singVoice(cur, { f0: midiHz(57) });
+      voice = singVoice(cur, { midi: 57, dur: 3.2 });
       playing = true;
       play.textContent = T('■ 停止', '■ Stop');
       clearTimeout(timer);
@@ -1529,6 +1645,7 @@
 
   // ── ⑳ 氣息穩定度（人聲）──────────────────────────────
   function widgetBreath(box) {
+    loadZY();   // 先偷載，第一次按播放就是合成器的人聲
     box.addEventListener('pointerdown', arm, { capture: true });
     head(box, T('氣息穩不穩，聽長音就知道', 'Breath support'),
       T('支撐不足會抖、漏氣會沙；拉滑桿聽同一段長音的三種狀況', 'Wobble and breathiness on a sustained note'));
@@ -1557,10 +1674,10 @@
     function restart() {
       const support = +ins[0].value / 100, breathy = +ins[1].value / 100;
       voice = singVoice('modal', {
-        f0: midiHz(57),
+        midi: 57,
         vibCents: (1 - support) * 38 + 4,        // 支撐不足 → 抖
         noise: 0.02 + breathy * 0.5,             // 漏氣 → 沙
-        gain: 0.2,
+        gain: 0.2, dur: 3.4,
       });
       playing = true;
       play.textContent = T('■ 停止', '■ Stop');
@@ -1573,6 +1690,7 @@
 
   // ── ㉑ 顫音（vibrato）─────────────────────────────────
   function widgetVibrato(box) {
+    loadZY();   // 先偷載，第一次按播放就是合成器的人聲
     box.addEventListener('pointerdown', arm, { capture: true });
     head(box, T('顫音：快慢與深淺', 'Vibrato'),
       T('速度 4–6 Hz 最像人聲；太深會像歌劇、太淺會像沒感情', 'Rate and depth on a held note'));
@@ -1600,7 +1718,7 @@
     }
     function restart() {
       voice = singVoice('modal', {
-        f0: midiHz(60), vib: +ins[0].value, vibCents: +ins[1].value / 100 * 55, gain: 0.2,
+        midi: 57, vib: +ins[0].value, vibCents: +ins[1].value / 100 * 55, gain: 0.2, dur: 3.4,
       });
       playing = true;
       play.textContent = T('■ 停止', '■ Stop');

@@ -828,6 +828,12 @@ def page_jsonld(type_, name, desc, url, extra=""):
     return "{" + body + "}"
 
 
+# AI 模型的下載來源（只給有 AI 功能的頁面）。GitHub Release 沒有 CORS 標頭、網頁不能直接下載，
+# 所以 2026-11-29 起模型放 Hugging Face：huggingface.co 本身，以及它把大檔轉址過去的 CDN（*.hf.co，
+# 實測是 us.aws.cdn.hf.co，其他地區會換子網域）。只用來 GET 模型檔；本站沒有任何上傳的程式。
+MODEL_HOSTS = "https://huggingface.co https://*.hf.co"
+
+
 def page(title, body, page_path=None, meta_extra="", extra_head="", meta_description="",
          meta_keywords="", csp=None, jsonld_extra="", og_type="website"):
     if csp is None:
@@ -1578,6 +1584,26 @@ def build_ensemble_pages():
             ensemble_dir / code / "index.html",
             page(f"{code} {name}", body, ensemble_dir / code / "index.html", meta_description=f"{name} — {desc}。合奏與編制百科建置中。"),
         )
+
+
+def build_course_zy():
+    """把織音合成器（DAW 那一套）複製一份給課程頁用。
+
+    課程頁的人聲範例要跟 DAW 用同一顆引擎，所以直接把 zy-synth／zy-patches／
+    zy-worklet 放到 /assets/courses/zy/。zy-patches 會 import i18n（只是為了音色
+    名稱的英文對照），課程頁不需要，複製時把那行拿掉，省下 170 KB 的下載。
+    """
+    src = BASE_DIR / "daw-studio" / "js"
+    out = OUTPUT_DIR / "assets" / "courses" / "zy"
+    if not src.exists():
+        return
+    out.mkdir(parents=True, exist_ok=True)
+    for name in ("zy-synth.js", "zy-worklet.js", "zy-gain.js", "zy-patches.js"):
+        text = (src / name).read_text(encoding="utf-8")
+        if name == "zy-patches.js":
+            text = text.replace("import { registerTerms } from './i18n.js';", "")
+            text = re.sub(r"registerTerms\([^;]*\);", "", text, flags=re.S)
+        (out / name).write_text(text, encoding="utf-8")
 
 
 def build_assets(instruments):
@@ -2941,7 +2967,7 @@ def build_about_page():
       <h2>織音AI線上編曲製作</h2>
       <div class="about-text">
         <p>這是一套直接在瀏覽器裡執行的數位音訊工作站（DAW），介面參考專業編曲軟體的工作流程：上方是播放控制與小節時間顯示，中間是多軌時間軸，下方可以切換混音台、鋼琴捲簾與母帶面板。不需要安裝、不需要註冊。</p>
-        <p><strong>檔案不會上傳。</strong>這個頁面的安全政策禁止連到其他任何伺服器（Content-Security-Policy 的 <code>connect-src 'self'</code>，只能讀取本站自己的程式檔），而本站是沒有後端的靜態網站，所以你的錄音、匯入的音檔與專案，在技術上就不可能離開你的電腦。專案存成 <code>.zyproj</code> 檔放在你自己的硬碟，瀏覽器另外會自動暫存一份，避免關掉分頁時遺失。</p>
+        <p><strong>檔案不會上傳。</strong>這個頁面的安全政策（Content-Security-Policy 的 <code>connect-src</code>）只允許連到本站自己，以及 Hugging Face——後者<strong>只用來下載 AI 模型</strong>（例如 AI 作曲，第一次使用時才下載），其他伺服器一律擋下。本站是沒有後端的靜態網站，頁面裡也沒有任何上傳檔案的程式，所以你的錄音、匯入的音檔與專案，在技術上就不可能離開你的電腦。專案存成 <code>.zyproj</code> 檔放在你自己的硬碟，瀏覽器另外會自動暫存一份，避免關掉分頁時遺失。</p>
         <ul class="about-index">
           <li><strong>多軌錄音與編輯</strong>　預設 16 軌，最多 32 軌；可錄麥克風、拖入本機音檔，切割、修剪、淡入淡出。</li>
           <li><strong>MIDI 編曲</strong>　鋼琴捲簾、12 種內建合成音色與鼓組；可接 MIDI 鍵盤，也能載入你自己下載的 SoundFont（.sf2）音色庫。</li>
@@ -3363,7 +3389,7 @@ def build_chord_detection_tool():
         "img-src 'self' https: data: blob:; "
         "style-src 'self' 'unsafe-inline'; "
         "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; "
-        "connect-src 'self'; "
+        "connect-src 'self' " + MODEL_HOSTS + "; "
         "worker-src 'self' blob:; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com; "
         "base-uri 'self'; form-action 'self'; object-src 'none'"
     )
@@ -3449,7 +3475,7 @@ def build_lrc_tool():
         "media-src 'self' blob:; "
         "style-src 'self' 'unsafe-inline'; "
         "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; "
-        "connect-src 'self'; "
+        "connect-src 'self' " + MODEL_HOSTS + "; "
         "worker-src 'self' blob:; "
         "frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com; "
         "base-uri 'self'; form-action 'self'; object-src 'none'"
@@ -3552,7 +3578,7 @@ def build_dubbing_tool():
         "media-src 'self' blob:; "
         "style-src 'self' 'unsafe-inline'; "
         "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; "
-        "connect-src 'self'; "
+        "connect-src 'self' " + MODEL_HOSTS + "; "
         "worker-src 'self' blob:; "
         "base-uri 'self'; form-action 'self'; object-src 'none'"
     )
@@ -3633,7 +3659,7 @@ def build_daw_tool():
     ES modules) is copied as-is; only the ``../`` links, which are relative
     to the source dir, are rewritten for the deeper /tools/daw/ location.
 
-    Its CSP is ``connect-src 'self'`` + ``'wasm-unsafe-eval'`` — the page can
+    Its CSP is ``connect-src 'self'`` + MODEL_HOSTS + ``'wasm-unsafe-eval'`` — the page can
     only read this static site's own files (the ONNX Runtime engine for the
     opt-in Demucs separation) and cannot reach any other server, which is what
     backs the "不上傳雲端" promise on the page. The 172 MB model is downloaded
@@ -4062,6 +4088,7 @@ def main():
     courses_src = BASE_DIR / "assets" / "courses"
     if courses_src.exists():
         shutil.copytree(str(courses_src), str(OUTPUT_DIR / "assets" / "courses"), dirs_exist_ok=True)
+    build_course_zy()
     # DAW 課程截圖
     dawbank = BASE_DIR / "assets" / "daw-bank"
     if dawbank.exists():
