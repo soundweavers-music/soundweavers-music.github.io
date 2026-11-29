@@ -1,5 +1,5 @@
 // 鋼琴捲簾：編輯單一 MIDI 片段
-//  工具（參考 Logic Pro）：指標、鉛筆、橡皮擦、剪刀、膠水、靜音筆、力度筆
+//  工具：指標、鉛筆、橡皮擦、剪刀、膠水、靜音筆、力度筆
 //  編輯：新增／移動／改長度／框選／複製貼上／切開／合併／連音／靜音
 //  功能：量化（強度、Swing、連長度）、人性化、力度（設定／加減／漸強漸弱）、
 //        移調與對齊音階、長度工具、反轉／倒影／速度加倍減半、選取工具
@@ -912,7 +912,7 @@ function onKeysDown(e) {
   const r = keysCv.getBoundingClientRect();
   const y = e.clientY - r.top + wrap.scrollTop;
   const p = pOf(y);
-  // 點在琴鍵的上半＝小力、下半＝大力（跟 Logic／Ableton 一樣），滑鼠也能做出層次
+  // 點在琴鍵的上半＝小力、下半＝大力，滑鼠也能做出層次
   const frac = (y / pr.rowH) % 1;
   const vel = clamp(Math.round(38 + frac * 89), 1, 127);
   engine.noteOn(f.track.id, p, vel);

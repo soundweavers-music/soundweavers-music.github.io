@@ -1,6 +1,6 @@
 // 進入點：控制列、快捷鍵、檢閱器、對話框、自動暫存、每幀更新
 import { store, newProject } from './state.js';
-import { engine } from './engine.js';
+import { engine, curveVel } from './engine.js';
 import { recorder } from './recorder.js';
 import { initArrange, render as renderArrange, updatePlayhead, followPlayhead, deleteSelected, splitSelected,
   duplicateSelected, selectAll, nudgeSelected, consumeImportAt, toggleTrackFlag } from './arrange.js';
@@ -28,6 +28,19 @@ import { initMasterUi, toggleMaster, masterOpen } from './master-ui.js';
 import { toggleAlbum } from './album-ui.js';
 import { toggleArranger } from './arranger-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
+import { registerTerms } from './i18n.js';
+
+// 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
+registerTerms({
+  '力度曲線': 'Velocity curve',
+  '（這一軌發聲時）': '(when this track sounds)',
+  '輕': 'Soft',
+  '線性': 'Linear',
+  '重': 'Hard',
+  '只在發聲時換算：即時試聽、播放與輸出都套用；錄進去的音符仍是鍵盤送來的原始力度。':
+    'Converted only when a note sounds: live monitoring, playback and export all use it; the notes you record keep the velocity your keyboard sent.',
+  '力度 64 會變成': 'Velocity 64 becomes',
+});
 import { openBreathPanel } from './breath-ui.js';
 import { toggleSmartMix } from './smartmix-ui.js';
 import { maybeShowStart, show as showStart } from './start-ui.js';
@@ -288,7 +301,8 @@ function renderInspector() {
     box.appendChild(instrumentSection(t));
     // 織音合成器的音色才有「音色調整」旋鈕
     if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) box.appendChild(macrosSection(t));
-    box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t)); box.appendChild(transposeSection(t));
+    box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t));
+    box.appendChild(velCurveSection(t)); box.appendChild(transposeSection(t));
   }
   // 影片／文字／字幕軌只有畫面，沒有音訊處理
   if (t.kind === 'video' || t.kind === 'text' || t.kind === 'sub') {
@@ -678,7 +692,7 @@ function inputVelSection(t) {
       <button class="tbtn" data-v="0">還原</button>
       <button class="tbtn" data-v="20">重 ＋20</button>
     </div>
-    <p class="note">跟 Logic 的 Velocity 一樣是「加減」：彈小力還是小力、彈大力還是大力，只是整體往輕或往重推。錄音與即時試聽都套用。</p>`;
+    <p class="note">這是「加減」：彈小力還是小力、彈大力還是大力，只是整體往輕或往重推。錄音與即時試聽都套用。</p>`;
   const r = sec.querySelector('#insVel'), v = sec.querySelector('#insVelVal');
   const show = () => {
     const n = Math.round(t.inputVel || 0);
@@ -694,6 +708,37 @@ function inputVelSection(t) {
   r.addEventListener('keydown', e => e.stopPropagation());
   sec.querySelectorAll('.vel-presets .tbtn').forEach(b => {
     b.onclick = () => { store.checkpoint(); t.inputVel = +b.dataset.v; show(); store.changed('structure'); };
+  });
+  return sec;
+}
+
+// 力度曲線：把「送進合成器的力度」重新分配，錄進去的音符值不變。
+// 往「輕」＝小力就容易大聲；往「重」＝要更用力才大聲。
+function velCurveSection(t) {
+  const sec = document.createElement('div'); sec.className = 'sec';
+  sec.innerHTML = `<h4 style="margin-top:0">力度曲線 <span style="color:var(--tx2);font-weight:400">（這一軌發聲時）</span></h4>
+    <div class="row"><span>輕</span><input type="range" min="-100" max="100" step="5" id="velCurve" style="flex:1"><b id="velCurveVal" style="min-width:44px;text-align:right">線性</b><span>重</span></div>
+    <div class="row vel-presets">
+      <button class="tbtn" data-c="-50">輕</button>
+      <button class="tbtn" data-c="0">線性</button>
+      <button class="tbtn" data-c="50">重</button>
+    </div>
+    <p class="note">只在發聲時換算：即時試聽、播放與輸出都套用；錄進去的音符仍是鍵盤送來的原始力度。</p>
+    <div class="row"><span>力度 64 會變成</span><b id="velCurveDemo">64</b></div>`;
+  const r = sec.querySelector('#velCurve'), v = sec.querySelector('#velCurveVal'), demo = sec.querySelector('#velCurveDemo');
+  const label = c => (c === 0 ? '線性' : c < 0 ? '輕' : '重');
+  const show = () => {
+    const c = Math.round(t.velCurve || 0);
+    r.value = c;
+    v.textContent = label(c);
+    demo.textContent = String(curveVel(64, c));
+  };
+  show();
+  r.addEventListener('input', () => { v.textContent = label(+r.value); demo.textContent = String(curveVel(64, +r.value)); });
+  r.addEventListener('change', () => { store.checkpoint(); t.velCurve = +r.value; show(); store.changed('structure'); });
+  r.addEventListener('keydown', e => e.stopPropagation());
+  sec.querySelectorAll('.vel-presets .tbtn').forEach(b => {
+    b.onclick = () => { store.checkpoint(); t.velCurve = +b.dataset.c; show(); store.changed('structure'); };
   });
   return sec;
 }

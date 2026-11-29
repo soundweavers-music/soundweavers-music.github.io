@@ -19,6 +19,7 @@ window.addEventListener('error', e => {
 <script type="module">
 import { loadBuiltinBank, findProgram, sfInstrumentId, sfVoice } from './js/soundbank.js';
 import { startVoice } from './js/synth.js';
+import { curveVel } from './js/engine.js';
 
 const NL = String.fromCharCode(10);
 const OUT = [];
@@ -60,6 +61,12 @@ async function scan(name, render) {
 }
 
 async function main() {
+  // 力度曲線的換算（engine.curveVel）：0 = 不變、正值＝重（變小）、負值＝輕（變大）
+  {
+    const c0 = curveVel(64, 0), ch = curveVel(64, 100), cs = curveVel(64, -100);
+    const okv = c0 === 64 && ch < c0 && cs > c0 && curveVel(127, 100) === 127 && curveVel(1, -100) >= 1;
+    P('力度曲線換算：64→' + c0 + '（線性）、64→' + ch + '（重）、64→' + cs + '（輕）　' + (okv ? 'OK' : '!! 不對'));
+  }
   await scan('內建 piano（合成器，無分層）', (ctx, dest, vel) => startVoice(ctx, dest, 'piano', 60, vel, ctx.currentTime + 0.01));
   const id = await loadBuiltinBank('../assets/daw-bank/builtin-piano.sf2', 'Salamander Piano');
   const idx = findProgram(id, 0, 0);

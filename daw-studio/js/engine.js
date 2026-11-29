@@ -45,6 +45,15 @@ export function sustainedEnd(clip, notes, spans) {
   return end;
 }
 
+// 每一軌的力度曲線：0 = 線性；負值＝輕（小力就容易大聲），正值＝重（要更用力才大聲）。
+// 只在發聲時套用，錄進去的音符值仍然是鍵盤送來的原始力度。
+export function curveVel(v, curve) {
+  const c = Math.max(-100, Math.min(100, Number(curve) || 0));
+  if (!c) return v;
+  const k = Math.pow(2, c / 100);
+  return Math.max(1, Math.min(127, Math.round(127 * Math.pow(Math.max(1, v) / 127, k))));
+}
+
 // 把 MIDI 片段攤平成「專案秒數」的音符：{ s, e, p, v }，已裁掉片段結尾之後的部分；踏板延音已套用
 export function midiEvents(clip, transpose = 0) {
   const b = spb(), c0 = clip.startBeat, len = clip.lengthBeats;
@@ -483,7 +492,8 @@ class Engine {
         seg.i++;
         if (at < ctxNow - 0.02) continue;   // 已經錯過（分頁在背景）就跳過
         const endPos = Math.min(e.e, seg.posEnd);
-        const v = scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p, e.v, Math.max(at, ctxNow), endPos - e.s, { synth: e.track.synth });
+        const v = scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p,
+          curveVel(e.v, e.track.velCurve), Math.max(at, ctxNow), endPos - e.s, { synth: e.track.synth });
         this.voices.add(v);
       }
     }
@@ -500,7 +510,8 @@ class Engine {
     const key = trackId + ':' + midi;
     this.live.get(key)?.release(this.ctx.currentTime);
     this.live.set(key, startVoice(this.ctx, strip.input, t.instrument || 'piano',
-      Math.max(0, Math.min(127, midi + (t.transpose || 0))), vel, this.ctx.currentTime, { synth: t.synth }));
+      Math.max(0, Math.min(127, midi + (t.transpose || 0))), curveVel(vel, t.velCurve),
+      this.ctx.currentTime, { synth: t.synth }));
   }
 
   noteOff(trackId, midi) {
@@ -520,7 +531,8 @@ class Engine {
     await this.ensure();
     const t = store.track(trackId), strip = this.strips.get(trackId);
     if (t && strip) scheduleNote(this.ctx, strip.input, t.instrument || 'piano',
-      Math.max(0, Math.min(127, midi + (t.transpose || 0))), vel, this.ctx.currentTime + 0.005, dur, { synth: t.synth });
+      Math.max(0, Math.min(127, midi + (t.transpose || 0))), curveVel(vel, t.velCurve),
+      this.ctx.currentTime + 0.005, dur, { synth: t.synth });
   }
 
   async play(from = this.position, opts = {}) {
@@ -706,7 +718,8 @@ class Engine {
         if (isMidiClip(clip)) {
           for (const e of midiEvents(clip, t.transpose || 0)) {
             if (e.s < start + lat - 1e-6 || e.s >= end) continue;
-            scheduleNote(oc, strip.input, t.instrument, e.p, e.v, e.s - start - lat, Math.min(e.e, end) - e.s, { synth: t.synth });
+            scheduleNote(oc, strip.input, t.instrument, e.p, curveVel(e.v, t.velCurve),
+              e.s - start - lat, Math.min(e.e, end) - e.s, { synth: t.synth });
           }
         } else {
           // 專案時間 x 要在 ctx 的 (x − start − lat) 送進效果器，出來時剛好在 (x − start)。

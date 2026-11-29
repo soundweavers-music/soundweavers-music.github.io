@@ -123,7 +123,7 @@ const niceName = n => NICE[Object.keys(NICE).find(k => (n || '').startsWith(k))]
 export async function loadBuiltinBank(url, label, job0) {
   await restoreBanks().catch(() => {});
   // 這份檔案真正多大（banks.json，建置時產生）：跟瀏覽器裡存的那份一樣大＝同一版，直接用。
-  // 不能問伺服器：GitHub Pages 用 gzip 傳 .sf2，回應裡的大小都是壓縮後的。
+  // 不能問伺服器：靜態主機會用 gzip 傳 .sf2，回應裡的大小都是壓縮後的。
   // （以前這裡把同名的「全部」刪掉再重抓，等於每次開頁面都重新下載一次）
   const { size, sha } = await bankInfo(url);
   const same = [...banks.values()].filter(b => (b.name || '').startsWith(label));

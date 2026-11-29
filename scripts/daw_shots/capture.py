@@ -1170,6 +1170,7 @@ RECT_SELECTORS = [
     "#btnInspector", "#btnMixer", "#btnPiano", "#btnMaster", "#btnArranger", "#btnAlbum", "#btnExport",
     "#btnAddTrack", "#btnAddMidi", "#btnAuto", "#btnChords",
     "#mixer", "#masterPanel", "#pianoroll", "#arranger", "#tbMaster", "#tbLUFS", "#tbGR",
+    "#velCurve", "#velCurveDemo", "#velLiveVal", "#insVel",
     ".track-head", ".strip", ".strip-name", ".fx-slot", ".inspector-sec", ".ins-sec",
     ".track-head .tname", ".track-head .tctl", "#inspector section", "#inspector > div",
     "#pianoroll .pr-wrap", "#pianoroll canvas", "#masterPanel canvas", ".chord-lane", ".ruler-chords",
