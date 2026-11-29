@@ -34,7 +34,7 @@ TUNING = {
 TITLE_RULES = [
     ("fretboard", ("指板", "調音", "按弦", "刷弦", "六線", "fretboard", "tuning", "strum")),
     # 後製／聲學模擬器：先比對專有名詞，才輪到通用的「頻率」之類
-    ("eq", ("等化", "均衡", "遮蔽", "tone shaping", "equalizer", "equalization")),
+    ("eq", ("等化", "均衡", "遮蔽", "tone shaping", "eq:", "equalizer", "equalization")),
     ("comp", ("壓縮", "動態控制", "限幅", "limiter", "響度", "loudness", "compressor", "compression")),
     ("reverb", ("殘響", "reverb", "空間營造", "ambient")),
     ("alias", ("取樣率", "取樣", "sampling", "sample rate", "nyquist")),
@@ -44,7 +44,7 @@ TITLE_RULES = [
     ("sat", ("飽和", "失真", "saturation", "distortion", "gain staging", "諧波注入")),
     ("pan", ("聲像", "panning", " pan ", "stereo", "立體", "三維")),
     ("vibrato", ("顫音", "vibrato", "轉音")),
-    ("formant", ("共鳴腔", "胸腔", "鼻腔", "頭腔", "咽喉", "軟顎", "共振", "共鳴")),
+    ("formant", ("共鳴腔", "胸腔", "鼻腔", "頭腔", "咽喉", "軟顎", "共振", "共鳴", "resonance")),
     ("breath", ("呼吸", "氣息", "丹田", "支撐", "漏氣", "聲帶閉合")),
     ("pitch", ("音準", "發聲", "音域", "真音", "假音",
                "pitch", "resonance", "breath", "support", "range")),
