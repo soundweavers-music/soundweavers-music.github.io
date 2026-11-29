@@ -169,12 +169,15 @@
 
   // 一次安裝一串模型：已裝好的跳過（＝續傳），失敗的檔自動重試 2 次
   // onProgress({done, total, bytes, totalBytes, file, phase})
+  // 除了傳給呼叫者，也用 "zhiyin-model-changed" 廣播（detail.progress）——
+  // 工具視窗關掉以後，畫面其他地方還看得到下載進度。
   function install(keys, onProgress, signal) {
-    onProgress = onProgress || function () {};
+    var cb = onProgress || function () {};
+    var onProgress2 = function (p) { cb(p); emit({ keys: keys, progress: p }); };
     return Promise.all([manifest(), status(keys)]).then(function (x) {
       var all = x[0], st = x[1];
       var todo = st.missing.slice(), total = todo.length, done = 0, bytes = 0, totalBytes = st.missingBytes;
-      if (!total) { onProgress({ done: 0, total: 0, bytes: 0, totalBytes: 0, phase: "done" }); return st; }
+      if (!total) { onProgress2({ done: 0, total: 0, bytes: 0, totalBytes: 0, phase: "done" }); return st; }
       var pre = navigator.storage && navigator.storage.persist ? navigator.storage.persist().catch(function () {}) : Promise.resolve();
       var est = navigator.storage && navigator.storage.estimate ? navigator.storage.estimate().catch(function () { return null; }) : Promise.resolve(null);
       return Promise.all([pre, est]).then(function (y) {
@@ -186,10 +189,10 @@
           var k = todo.shift();
           if (!k) return Promise.resolve();
           var en = all[k], before = bytes, attempt = 0;
-          onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" });
+          onProgress2({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" });
           function go() {
             var mine = 0;
-            return download(k, en, function (n) { mine += n; bytes += n; onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" }); }, signal)
+            return download(k, en, function (n) { mine += n; bytes += n; onProgress2({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" }); }, signal)
               .catch(function (err) {
                 bytes -= mine;
                 if (signal && signal.aborted) throw err;
@@ -207,7 +210,7 @@
         var ws = [];
         for (var i = 0; i < Math.min(PARALLEL, total); i++) ws.push(worker());
         return Promise.all(ws).then(function () {
-          onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, phase: errors.length ? "error" : "done" });
+          onProgress2({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, phase: errors.length ? "error" : "done" });
           if (errors.length) throw new Error("有 " + errors.length + " 個檔沒裝好（已裝好的會保留，再按一次只補缺的）：\n" + errors.slice(0, 4).join("\n"));
           return status(keys);
         });

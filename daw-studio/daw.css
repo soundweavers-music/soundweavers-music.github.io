@@ -2397,6 +2397,14 @@ dialog input[type=checkbox], dialog input[type=radio],
 .acs-hrow .note { flex: 1; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .aiw .acs-hrow .tbtn { height: 26px; font-size: 11.5px; }
 .acs-foot { margin: 0; font-size: 11px; color: var(--tx2); line-height: 1.6; }
+/* 右下角的下載指示：視窗關掉後仍然看得到進度（點一下把「AI 作曲」叫回來） */
+.acs-dl { position: fixed; right: 16px; bottom: 16px; z-index: 190; display: grid; gap: 5px; justify-items: start;
+  max-width: 300px; padding: 9px 12px 10px; border-radius: 10px; border: 1px solid var(--line2);
+  background: color-mix(in srgb, var(--bg1) 92%, transparent); color: var(--tx0); cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35); font-size: 12px; text-align: left; backdrop-filter: blur(6px); }
+.acs-dl[hidden] { display: none; }
+.acs-dl .acs-dlbar { display: block; width: 100%; height: 4px; border-radius: 2px; background: var(--bg0); overflow: hidden; }
+.acs-dl .acs-dlbar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #35c9a5, var(--accent)); transition: width .2s; }
 /* 全站共用的模型卡（assets/model-store.js 的 .zmodel）換成 DAW 的深色 */
 .aiw .zmodel { margin: 0; background: var(--bg1); border-color: var(--line); color: var(--tx1); }
 .aiw .zmodel-top b { color: var(--tx0); }

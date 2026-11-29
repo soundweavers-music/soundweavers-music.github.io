@@ -33,13 +33,23 @@ const save = () => localStorage.setItem(KEY, JSON.stringify(P));
 let root = null, open = false, worker = null, job = null, ready = false, history = [];
 const $ = s => root.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const base = () => new URL('../../', import.meta.url);           // daw-studio/js/ → 站台根（/tools/daw/js/ 也一樣兩層）
+// 站台根不能只靠 import.meta.url 往上數層：來源是 /daw-studio/js/（上一層就是根），
+// 線上發佈在 /tools/daw/js/（要三層）。index.html 的 <link rel="icon"> 指向
+// …/assets/brand/favicon.png，建置時已改寫成正確路徑，拿它反推最可靠
+// （demucs.js 也是靠改寫過的 jszip script 標籤找 vendor 目錄）。
+function assetsDir() {
+  const icon = document.querySelector('link[rel="icon"]');
+  const href = icon ? new URL(icon.getAttribute('href'), document.baseURI).href : '';
+  const m = href.match(/^(.*\/)assets\//);
+  return m ? new URL(m[1] + 'assets/', href) : new URL('../../assets/', import.meta.url);  // 備援＝來源目錄
+}
+const base = () => new URL('../', assetsDir());                  // 站台根（worker 拿它找 assets/vendor/…）
 
 function loadStore() {
   if (window.ZhiyinModels) return Promise.resolve(window.ZhiyinModels);
   return new Promise((res, rej) => {
     const s = document.createElement('script');
-    s.src = new URL('assets/model-store.js', base()).href;
+    s.src = new URL('model-store.js', assetsDir()).href;
     s.onload = () => res(window.ZhiyinModels);
     s.onerror = () => rej(new Error('載入模型中心失敗'));
     document.head.appendChild(s);
@@ -289,9 +299,37 @@ export const _acestepUI = { get P() { return P; }, generate, renderModel, get re
 // 安裝時每個檔都會發一次事件（45 個檔就 45 次），合併成一次查詢
 let refreshTimer = 0;
 document.addEventListener('zhiyin-model-changed', e => {
-  if (!open || !e.detail || !(e.detail.group === GROUP || e.detail.key)) return;
+  if (!e.detail) return;
+  if (e.detail.progress) return showDownloadChip(e.detail.progress);     // 下載進度（關掉視窗也看得到）
+  if (!open || !(e.detail.group === GROUP || e.detail.key)) return;
   clearTimeout(refreshTimer);
   refreshTimer = setTimeout(() => renderModel().catch(err => toast(err.message, 'error')), 200);
 });
+
+// 右下角的下載指示：視窗關掉後下載還會繼續，讓使用者知道進度（點一下把視窗叫回來）
+let chipEl = null, chipT = 0, chipHideT = 0;
+function showDownloadChip(p) {
+  if (open) { if (chipEl) chipEl.hidden = true; return; }   // 視窗開著時安裝卡自己會顯示進度
+  if (!chipEl) {
+    chipEl = document.createElement('button');
+    chipEl.type = 'button';
+    chipEl.className = 'acs-dl';
+    chipEl.onclick = () => toggleAceStep(true);
+    document.body.appendChild(chipEl);
+  }
+  clearTimeout(chipHideT);
+  const fmt = n => n >= 1e9 ? (n / 1e9).toFixed(2) + ' GB' : Math.round(n / 1048576) + ' MB';
+  const done = p.phase === 'done' || p.phase === 'error';
+  const now = performance.now();
+  if (!done && now - chipT < 200) return;                  // 每 200 ms 最多更新一次
+  chipT = now;
+  const f = p.totalBytes ? Math.min(1, p.bytes / p.totalBytes) : 0;
+  chipEl.hidden = false;
+  chipEl.innerHTML = `<span class="acs-dlbar"><i style="width:${(f * 100).toFixed(1)}%"></i></span><span>${
+    done ? (p.phase === 'done' ? 'AI 作曲模型安裝完成 ✓' : 'AI 作曲模型下載中斷，可再按一次續傳')
+      : `AI 作曲模型下載中 ${p.done}/${p.total} 個檔 · ${fmt(p.bytes)} / ${fmt(p.totalBytes)}`}</span>`;
+  chipEl.title = '點一下回到「AI 作曲」視窗';
+  if (done) chipHideT = setTimeout(() => { if (chipEl) chipEl.hidden = true; }, p.phase === 'done' ? 2500 : 6000);
+}
 document.getElementById('btnAceStep')?.addEventListener('click', () => toggleAceStep());
 if (location.hash.includes('acestep')) setTimeout(() => toggleAceStep(true), 0);

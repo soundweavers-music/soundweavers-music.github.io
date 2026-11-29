@@ -2620,5 +2620,9 @@ export const EN = {
  "慢搖滾（Slow Rock） 66 BPM": "Slow Rock　66 BPM",
  "抒情（16 Beat 鋼琴） 76 BPM": "Ballad (16-Beat Piano)　76 BPM",
  "只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。 第一次使用要下載一次（3.89 GB，來源 Hugging Face），每個檔都會驗證 SHA-256。中途斷線沒關係，再按一次只補沒裝好的。": "Only needs to be downloaded once; after that it's stored in this browser and won't need internet again. Chrome or Edge recommended, with at least 5 GB free disk space. First use requires a one-time download (3.89 GB, from Hugging Face). Each file is verified with SHA-256. If the connection drops, just click again — only missing files will be downloaded.",
- "小節 拍 1 1 1 1": "Bar Beat 1 1 1 1"
+ "小節 拍 1 1 1 1": "Bar Beat 1 1 1 1",
+ "AI 作曲模型下載中斷，可再按一次續傳": "AI composition model download interrupted. Press again to resume.",
+ "點一下回到「AI 作曲」視窗": "Click to return to the AI Composition window",
+ "AI 作曲模型安裝完成 ✓": "AI composition model installed ✓",
+ "已暫存 下午11:36": "Auto-saved 11:36 PM"
 };
