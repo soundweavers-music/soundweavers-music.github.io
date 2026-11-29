@@ -377,6 +377,35 @@ export const FX_TYPES = {
       mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
     },
   },
+  doubler: {
+    name: 'Doubler 雙軌', short: 'Doub',
+    params: {
+      spread: { label: '左右間距', min: 6, max: 60, step: 1, def: 22, unit: 'ms' },
+      drift: { label: '飄移', min: 0, max: 100, step: 1, def: 40, unit: '%' },
+      width: { label: '寬度', min: 0, max: 100, step: 1, def: 85, unit: '%' },
+      tone: { label: '音色', min: 0, max: 100, step: 1, def: 55, unit: '%' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 55, unit: '%' },
+    },
+  },
+  bassenh: {
+    name: 'Bass Enhancer 低頻增強', short: 'Bass',
+    params: {
+      freq: { label: '分頻', min: 40, max: 250, step: 5, def: 95, unit: 'Hz', log: true },
+      drive: { label: '倍頻量', min: 0, max: 100, step: 1, def: 45, unit: '%' },
+      level: { label: '送出量', min: -12, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 60, unit: '%' },
+    },
+  },
+  sub: {
+    name: 'Sub 低頻產生器', short: 'Sub',
+    params: {
+      freq: { label: '頻率', min: 25, max: 90, step: 1, def: 45, unit: 'Hz' },
+      sens: { label: '靈敏度', min: 1, max: 8, step: 0.1, def: 3, unit: '×' },
+      decay: { label: '尾巴', min: 30, max: 800, step: 10, def: 180, unit: 'ms' },
+      level: { label: '送出量', min: -12, max: 12, step: 0.5, def: -3, unit: 'dB' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 45, unit: '%' },
+    },
+  },
   tapeecho: {
     name: 'Tape Echo 磁帶回聲', short: 'Tape',
     params: {
@@ -418,7 +447,8 @@ export const FX_CATS = [
   { key: 'eq', name: '等化與濾波', types: ['eq', 'autofilter'] },
   { key: 'dyn', name: '動態（壓縮／限制／閘）', types: ['comp', 'mbcomp', 'limiter', 'gate', 'transient', 'deess'] },
   { key: 'dist', name: '破音與音色', types: ['sat', 'drive', 'bitcrush', 'ringmod', 'exciter'] },
-  { key: 'gtr', name: '吉他／貝斯', types: ['amp', 'cab', 'fuzz', 'wah', 'octaver', 'rotary', 'tapeecho'] },
+  { key: 'gtr', name: '吉他／貝斯', types: ['amp', 'cab', 'fuzz', 'wah', 'octaver', 'doubler', 'rotary', 'tapeecho'] },
+  { key: 'bass', name: '貝斯與低頻', types: ['bassenh', 'sub'] },
   { key: 'drum', name: '鼓組', types: ['drumglue', 'clipper'] },
   { key: 'mod', name: '調變（合唱／鑲邊／相位）', types: ['chorus', 'flanger', 'phaser', 'tremolo'] },
   { key: 'delay', name: '延遲與回音', types: ['delay', 'stereodelay'] },
@@ -1641,36 +1671,39 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
     }
 
     // ── Octaver：三顆移音器（下一八度、下兩八度、上一八度）＋乾聲 ──
+    //   移音器很吃 CPU，所以只有真的用到的聲部才建立（混音 0% 就不建）。
     case 'octaver': {
       const wd = wetDry(ctx);
       stereoIn(wd.input);
-      const mkShift = st => {
+      const tone = ctx.createBiquadFilter(); tone.type = 'lowpass'; tone.Q.value = qDb(0.6);
+      const wet = ctx.createGain();
+      tone.connect(wet).connect(wd.wet);
+      const mk = st => {
         try {
           const n = new AudioWorkletNode(ctx, 'zy-pitch', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2] });
           n.parameters.get('semitones').value = st;
           wd.input.connect(n);
-          return n;
+          const g = ctx.createGain(); g.gain.value = 0;
+          n.connect(g).connect(tone);
+          return { n, g };
         } catch (_) { return null; }
       };
-      const down1 = mkShift(-12), down2 = mkShift(-24), up1 = mkShift(12);
-      const gDown1 = ctx.createGain(), gDown2 = ctx.createGain(), gUp1 = ctx.createGain();
-      const tone = ctx.createBiquadFilter(); tone.type = 'lowpass'; tone.Q.value = qDb(0.6);
-      const wet = ctx.createGain();
-      if (down1) down1.connect(gDown1).connect(tone);
-      if (down2) down2.connect(gDown2).connect(tone);
-      if (up1) up1.connect(gUp1).connect(tone);
-      tone.connect(wet).connect(wd.wet);
+      const voices = { sub: null, sub2: null, upper: null };
+      const ensure = (k, semis, lvl) => {
+        if (!voices[k] && lvl > 0.005) voices[k] = mk(semis);
+        if (voices[k]) voices[k].g.gain.value = lvl;
+      };
       const dryDelay = ctx.createDelay(0.5);
       wd.input.disconnect(wd.dry); wd.input.connect(dryDelay).connect(wd.dry);
       fx = {
         input: wd.input, output: wd.output,
         set(p) {
           const win = Math.max(10, Math.min(120, p.window ?? 42)) / 1000;
-          for (const n of [down1, down2, up1]) if (n) n.parameters.get('window').value = win;
           dryDelay.delayTime.value = win / 2;
-          gDown1.gain.value = (p.sub ?? 55) / 100;
-          gDown2.gain.value = (p.sub2 ?? 0) / 100;
-          gUp1.gain.value = (p.upper ?? 0) / 100;
+          ensure('sub', -12, (p.sub ?? 55) / 100);
+          ensure('sub2', -24, (p.sub2 ?? 0) / 100);
+          ensure('upper', 12, (p.upper ?? 0) / 100);
+          for (const k of Object.keys(voices)) if (voices[k]) voices[k].n.parameters.get('window').value = win;
           tone.frequency.value = 700 * Math.pow(9000 / 700, Math.max(0, Math.min(100, p.tone ?? 45)) / 100);
           wd.setMix(p.mix ?? 70);
         },
@@ -1714,6 +1747,108 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
           const key = Math.round(p.drive ?? 18);
           if (key !== last) { sh.curve = satCurve('tape', key / 10); last = key; }
           wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
+    // ── Doubler 雙軌：兩條短延遲分到左右，微微飄移 → 像錄了兩次 ──
+    case 'doubler': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const dL = ctx.createDelay(0.12), dR = ctx.createDelay(0.12);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = qDb(0.6);
+      const panL = ctx.createStereoPanner(), panR = ctx.createStereoPanner();
+      const gL = ctx.createGain(), gR = ctx.createGain();
+      const lfoL = lfoNode(ctx), lfoR = lfoNode(ctx, 'sine', 137);
+      const mL = ctx.createGain(), mR = ctx.createGain();
+      lfoL.frequency.value = 0.19; lfoR.frequency.value = 0.27;
+      lfoL.connect(mL).connect(dL.delayTime);
+      lfoR.connect(mR).connect(dR.delayTime);
+      lfoL.start(); lfoR.start();
+      wd.input.connect(dL).connect(gL).connect(panL).connect(lp);
+      wd.input.connect(dR).connect(gR).connect(panR).connect(lp);
+      lp.connect(wd.wet);
+      fx = {
+        input: wd.input, output: wd.output, osc: [lfoL, lfoR],
+        set(p) {
+          const sp = Math.max(6, Math.min(60, p.spread ?? 22)) / 1000;
+          dL.delayTime.value = sp;
+          dR.delayTime.value = sp * 1.17;
+          const dr = Math.max(0, Math.min(100, p.drift ?? 40)) / 100;
+          mL.gain.value = 0.0022 * dr; mR.gain.value = 0.0028 * dr;
+          const w = Math.max(0, Math.min(100, p.width ?? 85)) / 100;
+          gL.gain.value = gR.gain.value = 0.7;
+          panL.pan.value = -0.9 * w; panR.pan.value = 0.9 * w;
+          lp.frequency.value = 1200 * Math.pow(12000 / 1200, Math.max(0, Math.min(100, p.tone ?? 55)) / 100);
+          wd.setMix(p.mix ?? 55);
+        },
+      };
+      break;
+    }
+
+    // ── Bass Enhancer：把低頻整流成「高一次倍頻」，小喇叭才聽得到低音 ──
+    case 'bassenh': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = qDb(0.8);
+      const sh = ctx.createWaveShaper(); sh.oversample = '2x';
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 24; hp.Q.value = qDb(0.7071);
+      const lp2 = ctx.createBiquadFilter(); lp2.type = 'lowpass'; lp2.Q.value = qDb(0.8);
+      const lvl = ctx.createGain();
+      wd.input.connect(lp).connect(sh).connect(hp).connect(lp2).connect(lvl).connect(wd.wet);
+      // 全波整流：|x| − 0.35（移除直流），產生 2 倍頻與其他偶次諧波
+      const curve = (() => {
+        const n = 2048, c = new Float32Array(n);
+        for (let i = 0; i < n; i++) {
+          const x = (i / (n - 1)) * 2 - 1;
+          c[i] = Math.abs(x) - 0.35;
+        }
+        return c;
+      })();
+      sh.curve = curve;
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const f = Math.max(40, Math.min(250, p.freq ?? 95));
+          lp.frequency.value = f;
+          lp2.frequency.value = Math.min(1200, f * 4.5);
+          lvl.gain.value = dbg((p.level ?? 0) + (p.drive ?? 45) / 100 * 6 - 3);
+          wd.setMix(p.mix ?? 60);
+        },
+      };
+      break;
+    }
+
+    // ── Sub 低頻產生器：音量包絡推一顆正弦，補大鼓／貝斯的超低頻 ──
+    case 'sub': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const osc = ctx.createOscillator(); osc.type = 'sine';
+      const amp = ctx.createGain(); amp.gain.value = 0;
+      const gate = ctx.createGain(); gate.gain.value = 0;
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 160; lp.Q.value = qDb(0.7);
+      let follow = null;
+      try { follow = new AudioWorkletNode(ctx, 'zy-follow', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] }); } catch (_) { follow = null; }
+      if (follow) {
+        wd.input.connect(follow);
+        follow.connect(amp.gain);            // 包絡 → 正弦的音量
+      } else {
+        amp.gain.value = 0;                  // 沒有 worklet 就靜音（不要亂送一個固定音）
+      }
+      osc.connect(amp).connect(gate).connect(lp).connect(wd.wet);
+      osc.start();
+      fx = {
+        input: wd.input, output: wd.output, osc: [osc],
+        set(p) {
+          osc.frequency.value = Math.max(25, Math.min(90, p.freq ?? 45));
+          gate.gain.value = dbg(p.level ?? -3);
+          if (follow) {
+            follow.parameters.get('attack').value = 2;
+            follow.parameters.get('release').value = Math.max(30, Math.min(800, p.decay ?? 180));
+            follow.parameters.get('gain').value = 0.9 * (p.sens ?? 3);
+          }
+          wd.setMix(p.mix ?? 45);
         },
       };
       break;
@@ -1788,15 +1923,17 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
       const sh = ctx.createWaveShaper(); sh.oversample = '4x';
       const post = ctx.createGain();
       wd.input.connect(pre).connect(sh).connect(post).connect(wd.wet);
-      const curveFor = (mode, ceil) => {
+      // WaveShaper 只會把輸入的 −1…1 對到曲線，所以推入量要作用在「輸入」這一側，
+      // 不然每個輸入都會直接撞到上限（聽起來永遠是滿檔硬削）。
+      const curveFor = (mode, ceil, driveDb) => {
         const n = 2048, c = new Float32Array(n);
-        const t = dbg(ceil);
+        const t = dbg(ceil), k = dbg(driveDb);
         for (let i = 0; i < n; i++) {
-          const x = ((i / (n - 1)) * 2 - 1) * 4;
+          const x = ((i / (n - 1)) * 2 - 1) * k;
           let y;
           if (mode === 0) y = Math.max(-t, Math.min(t, x));
           else if (mode === 1) y = t * Math.tanh(x / Math.max(1e-4, t));
-          else { const u = x / 4; y = Math.sin(u * Math.PI / 2) * t; if (Math.abs(x) > 4) y = Math.sign(x) * t; }
+          else y = Math.sin(Math.max(-1, Math.min(1, x / 2)) * Math.PI / 2) * t;
           c[i] = y;
         }
         return c;
@@ -1806,9 +1943,10 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
         input: wd.input, output: wd.output,
         set(p) {
           const mode = p.mode | 0, ceil = p.ceiling ?? -1;
-          const key = mode + ':' + ceil;
-          if (key !== last) { sh.curve = curveFor(mode, ceil); last = key; }
-          pre.gain.value = dbg(p.drive ?? 6);
+          const drive = p.drive ?? 6;
+          const key = mode + ':' + ceil + ':' + drive;
+          if (key !== last) { sh.curve = curveFor(mode, ceil, drive); last = key; }
+          pre.gain.value = 1;      // 推入量已經在曲線裡，這裡不再多推一次
           post.gain.value = dbg(-(p.drive ?? 6) * 0.45);
           wd.setMix(p.mix ?? 100);
         },
@@ -1865,7 +2003,7 @@ export function fxLatency(d) {
 export const LIMITER_LATENCY = 0.005;
 // DynamicsCompressorNode 的固定延遲（Chrome 的 m_preDelayFrames = 6 ms）
 export const COMP_LATENCY = 0.006;
-export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver']);
+export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver', 'sub']);
 
 // ---------- Harmony 人聲和聲 ----------
 export const HARMONY_LATENCY = 0.032;

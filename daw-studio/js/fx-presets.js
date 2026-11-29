@@ -219,6 +219,21 @@ export const PRESETS = {
     { group: '常用', name: '附點八分', params: { time: 375, feedback: 34, wow: 25, tone: 50, drive: 25, mix: 30 }, tip: '最常用的節奏回聲。' },
     { group: '常用', name: 'Dub（長尾）', params: { time: 560, feedback: 72, wow: 45, tone: 35, drive: 40, mix: 38 }, tip: '回授高、越回越暗，適合空間感。' },
   ],
+  doubler: [
+    { group: '吉他', name: '雙軌（節奏）', params: { spread: 24, drift: 45, width: 85, tone: 55, mix: 55 }, tip: '把單軌吉他變成左右兩把，副歌會厚一倍。' },
+    { group: '吉他', name: '貼近（主奏）', params: { spread: 12, drift: 28, width: 60, tone: 65, mix: 35 }, tip: '' },
+    { group: '人聲', name: '人聲加厚', params: { spread: 32, drift: 55, width: 75, tone: 50, mix: 30 }, tip: '只混一點，主唱還是要留在正中央。' },
+  ],
+  bassenh: [
+    { group: '貝斯', name: '小喇叭也聽得到（預設）', params: { freq: 95, drive: 50, level: 0, mix: 60 }, tip: '在 100 Hz 附近生出倍頻，手機喇叭才有低音感。' },
+    { group: '貝斯', name: '輕微（保住原音）', params: { freq: 70, drive: 30, level: -2, mix: 35 }, tip: '' },
+    { group: '鼓', name: '大鼓補低頻', params: { freq: 60, drive: 55, level: -1, mix: 50 }, tip: '' },
+  ],
+  sub: [
+    { group: '鼓', name: '大鼓 Sub', params: { freq: 45, sens: 3, decay: 180, level: -4, mix: 45 }, tip: '只加一點點，補在 40–60 Hz。' },
+    { group: '鼓', name: '808 長尾', params: { freq: 38, sens: 2.5, decay: 520, level: -6, mix: 55 }, tip: '尾巴拉長，像 808 的長低音。' },
+    { group: '貝斯', name: '貝斯低八度', params: { freq: 33, sens: 4, decay: 260, level: -8, mix: 35 }, tip: '跟 Octaver 不同：這顆只補一顆乾淨的正弦。' },
+  ],
   // ── 鼓組 ──────────────────────────────────────────────────
   drumglue: [
     { group: '鼓', name: 'Gentle（自然黏合）', params: { threshold: -16, ratio: 2.5, attack: 20, release: 220, makeup: 3, mix: 100 }, tip: '只收 2–3 dB，整組更整齊。' },

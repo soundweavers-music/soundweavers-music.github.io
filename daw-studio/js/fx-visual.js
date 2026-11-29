@@ -19,6 +19,7 @@ const HEIGHTS = {
   tremolo: 120, autofilter: 122, pitch: 110, utility: 104,
   amp: 152, cab: 122, fuzz: 120, wah: 124, octaver: 112,
   rotary: 122, tapeecho: 124, drumglue: 124, clipper: 120,
+  doubler: 124, bassenh: 122, sub: 118,
 };
 
 // ---------- 畫布小工具 ----------
@@ -518,12 +519,19 @@ export function fxVisual(owner, desc, type) {
       const cx = x0 + w * .5, cy = gy + (y0 + h - gy) * .5;
       const pk = Math.min(1, (env?.l || 0) * 1.6);
       const R = Math.min(w * .42, (y0 + h - gy) * .46);
-      for (let k = 0; k < 3; k++) {
-        g.beginPath(); g.arc(cx, cy, R * (1 - k * .22) + pk * 2.2 * (k === 0 ? 1 : .4), 0, Math.PI * 2);
-        g.strokeStyle = `rgba(245,184,61,${.30 - k * .07})`; g.lineWidth = 1.4; g.stroke();
+      // 紙盆：由外往內的同心環，越靠中心越亮；播放時整組微微往外擴
+      for (let k = 0; k < 5; k++) {
+        const rr = R * (1 - k * .17) + pk * 2.6 * (1 - k * .15);
+        g.beginPath(); g.arc(cx, cy, rr, 0, Math.PI * 2);
+        g.strokeStyle = `rgba(245,184,61,${.34 - k * .05})`; g.lineWidth = 1.3; g.stroke();
       }
-      g.beginPath(); g.arc(cx, cy, R * .26, 0, Math.PI * 2);
-      g.fillStyle = `rgba(245,184,61,${.10 + pk * .25})`; g.fill();
+      const grd = g.createRadialGradient(cx, cy - R * .1, R * .05, cx, cy, R * .45);
+      grd.addColorStop(0, `rgba(255,226,160,${.18 + pk * .35})`);
+      grd.addColorStop(1, 'rgba(245,184,61,0)');
+      g.beginPath(); g.arc(cx, cy, R * .45, 0, Math.PI * 2); g.fillStyle = grd; g.fill();
+      g.beginPath(); g.arc(cx, cy, R * .18, 0, Math.PI * 2);
+      g.fillStyle = `rgba(30,26,20,${.75 - pk * .3})`; g.fill();
+      g.strokeStyle = 'rgba(245,184,61,.45)'; g.lineWidth = 1; g.stroke();
       // 旋鈕（破音／低／中／高／臨場／音量）
       const knobs = [['DRIVE', P.drive / 100], ['BASS', (P.bass + 12) / 24], ['MID', (P.mid + 12) / 24],
         ['TREBLE', (P.treble + 12) / 24], ['PRES', (P.presence + 12) / 24], ['LEVEL', (P.level + 24) / 36]];
@@ -553,13 +561,19 @@ export function fxVisual(owner, desc, type) {
         g.beginPath(); g.arc(cx, cy, size * (.5 - k * .06), 0, Math.PI * 2);
         g.strokeStyle = `rgba(245,184,61,${.34 - k * .04})`; g.lineWidth = 1.2; g.stroke();
       }
-      // 麥克風：位置隨 mic 參數往邊緣移動
+      // 麥克風：位置隨 mic 參數往邊緣移動（越靠邊緣越亮）
       const m = Math.max(0, Math.min(1, (P.mic ?? 45) / 100));
       const r = size * (.16 + m * .33);
       const ang = -Math.PI / 3;
       const mx = cx + Math.cos(ang) * r, my = cy + Math.sin(ang) * r;
-      g.fillStyle = C.teal; g.fillRect(mx - 2.5, my - 2.5, 5, 5);
-      g.setLineDash([2, 3]); line(g, mx, my, cx, cy, 'rgba(53,201,165,.35)', 1); g.setLineDash([]);
+      g.setLineDash([2, 3]); line(g, mx, my, cx, cy, 'rgba(53,201,165,.4)', 1); g.setLineDash([]);
+      g.save();
+      g.translate(mx, my); g.rotate(ang + Math.PI / 2);
+      g.fillStyle = 'rgba(53,201,165,.9)'; g.fillRect(-3, -6, 6, 12);
+      g.fillStyle = 'rgba(20,20,20,.8)'; g.fillRect(-3, -7, 6, 2);
+      g.restore();
+      g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2);
+      g.setLineDash([1, 4]); g.strokeStyle = 'rgba(53,201,165,.35)'; g.stroke(); g.setLineDash([]);
       // 右邊：頻率響應
       const rx = x0 + size + 16, rw = W - rx - 14, rh = H - 30, ry = y0;
       g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry, rw, rh);
@@ -769,6 +783,81 @@ export function fxVisual(owner, desc, type) {
       const rx = x0 + size + 18, rw = W - rx - 14, rh = H - 30;
       grHistory(g, rx, y0, rw, rh, env?.gr || 0, 20, C.gold);
       text(g, `${P.ratio?.toFixed(1)}:1　${Math.round(P.attack ?? 12)} ms`, rx + 4, y0 + rh + 12, 'rgba(255,255,255,.45)');
+    },
+
+    // ── Doubler：兩條微微錯開的波 ＋ 左右分布 ──
+    doubler(g, W, H, P) {
+      const x0 = 12, y0 = 10, w = W - 24, h = H - 30;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x0, y0, w, h);
+      line(g, x0, y0 + h * .5, x0 + w, y0 + h * .5, 'rgba(255,255,255,.12)');
+      const w2 = Math.max(0, Math.min(100, P.width ?? 85)) / 100;
+      const dr = Math.max(0, Math.min(100, P.drift ?? 40)) / 100;
+      const px = (t, off) => x0 + (t + off) * w;
+      const wave = (off, amp, col, lw) => {
+        const pts = [];
+        for (let i = 0; i <= 160; i++) {
+          const t = i / 160;
+          const x = Math.sin((t - off) * Math.PI * 4) * (1 + dr * .04 * Math.sin(t * 9));
+          pts.push([px(t, 0), y0 + h * .5 - x * h * .36 * amp]);
+        }
+        g.globalAlpha = amp; polyline(g, pts, col, lw); g.globalAlpha = 1;
+      };
+      wave(0, .55, 'rgba(255,255,255,.5)', 1.3);
+      wave(-0.006 - dr * .01, .95, C.teal, 1.9);
+      wave(0.008 + dr * .012, .95, C.gold, 1.9);
+      // 左右位置
+      const cy2 = y0 + h - 8;
+      g.fillStyle = 'rgba(255,255,255,.10)'; g.fillRect(x0 + 6, cy2 - 4, w - 12, 3);
+      g.fillStyle = C.teal; g.fillRect(x0 + 6 + (w - 14) * (1 - w2) / 2 - 3, cy2 - 7, 6, 9);
+      g.fillStyle = C.gold; g.fillRect(x0 + 6 + (w - 14) * (1 + w2) / 2 - 3, cy2 - 7, 6, 9);
+      text(g, `間距 ${Math.round(P.spread ?? 22)} ms　飄移 ${Math.round(P.drift ?? 40)}%`, x0 + 4, y0 + 11, 'rgba(255,255,255,.45)');
+    },
+
+    // ── Bass Enhancer：原有低頻 ＋ 被整流出來的倍頻 ──
+    bassenh(g, W, H, P) {
+      const x0 = 12, y0 = 10, w = W - 24, h = H - 30;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x0, y0, w, h);
+      freqGrid(g, x0, y0, w, h, false);
+      const f = P.freq ?? 95, amt = (P.drive ?? 45) / 100;
+      // 原本的低頻
+      g.fillStyle = 'rgba(255,255,255,.22)';
+      for (const [mul, a] of [[1, 1], [2, 0], [3, 0]]) {
+        const x = xOf(f * mul, x0, w), bh = h * .55 * a;
+        if (bh > 1) g.fillRect(x - 2, y0 + h * .84 - bh, 4, bh);
+      }
+      // 整流後多出來的倍頻（2f、3f、4f…）
+      for (let k = 2; k <= 6; k++) {
+        const x = xOf(Math.min(19000, f * k), x0, w);
+        const bh = h * .5 * amt * Math.pow(.62, k - 2);
+        if (bh < 1) break;
+        g.fillStyle = `rgba(245,184,61,${.35 + amt * .5})`;
+        g.fillRect(x - 2, y0 + h * .84 - bh, 4, bh);
+      }
+      const px = xOf(f, x0, w);
+      g.setLineDash([3, 3]); line(g, px, y0 + 4, px, y0 + h - 4, 'rgba(53,201,165,.6)', 1); g.setLineDash([]);
+      text(g, `分頻 ${Math.round(f)} Hz　原音（灰）／新增倍頻（黃）`, x0 + 4, y0 + 11, C.gold);
+    },
+
+    // ── Sub：被包絡推出來的低頻正弦 ──
+    sub(g, W, H, P, env) {
+      const x0 = 12, y0 = 10, w = W - 24, h = H - 30;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x0, y0, w, h);
+      line(g, x0, y0 + h * .5, x0 + w, y0 + h * .5, 'rgba(255,255,255,.10)');
+      const f = Math.max(25, Math.min(90, P.freq ?? 45));
+      const cycles = 3 + f / 22;
+      const dec = Math.max(30, Math.min(800, P.decay ?? 180)) / 800;
+      const pts = [];
+      for (let i = 0; i <= 200; i++) {
+        const t = i / 200;
+        const a = Math.exp(-t * (2.2 + (1 - dec) * 6));
+        pts.push([x0 + t * w, y0 + h * .5 - Math.sin(t * Math.PI * 2 * cycles) * h * .42 * a]);
+      }
+      polyline(g, pts, C.purple, 2.2);
+      // 即時包絡
+      const lv = Math.min(1, (env?.l || 0) * 2.2);
+      g.fillStyle = 'rgba(183,139,250,.25)';
+      g.fillRect(x0, y0 + h - 6, w * lv, 4);
+      text(g, `${f} Hz　尾巴 ${Math.round(P.decay ?? 180)} ms`, x0 + 4, y0 + 11, C.purple);
     },
 
     // ── Clipper：轉移曲線（三種削法）＋ 削完的波形 ──

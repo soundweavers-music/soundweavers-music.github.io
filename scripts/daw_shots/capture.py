@@ -632,6 +632,19 @@ for (const a of acts) {
       const ai2 = document.getElementById('btnAI'); if (ai2) { ai2.click(); await sleep(600); }
       toggleArranger(true); await sleep(1600);
     }
+    else if (key === 'rig') {   // 開踏板盤；arg = 要放進去的效果器種類（例如 rig:amp,cab,fuzz）
+      const store2 = window.__daw.store;
+      const t = store2.project.tracks.find(function (x) { return x.kind === 'midi'; });
+      if (t) {
+        for (const type of (arg[0] || '').split('~').filter(Boolean)) {
+          if (t.inserts.length >= 6) break;
+          t.inserts.push({ id: 'rig-' + type + '-' + t.inserts.length, type, on: true, params: {} });
+        }
+        store2.changed('fx');
+        window.__daw.openRig(t.id);
+      }
+      await sleep(700);
+    }
     else if (key === 'ai') {   // 開智慧編曲面板，可指定分頁（chords／arrange／compose）
       const b = document.getElementById('btnAI'); if (b) b.click();
       await sleep(500);
@@ -1073,6 +1086,7 @@ SHOT_LIST = {
     "piano-help": ("piano,prhelp", ""),
     "master":     ("click:btnMaster", ""),
     "arranger":   ("arr", ""),
+    "rig":        ("rig:amp~cab~fuzz~doubler~tapeecho", ""),
     "album":      ("click:btnAlbum", ""),
     "automation": ("click:btnAuto", ""),
     "auto-height": ("autoheight", ""),

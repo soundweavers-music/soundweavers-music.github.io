@@ -2270,3 +2270,85 @@ dialog input[type=checkbox], dialog input[type=radio],
 
 .zy-hint { margin: 2px 0 6px; font-size: 11.5px; color: var(--tx2); line-height: 1.5; }
 .zy-hint strong { color: var(--accent); }
+
+/* ── 踏板盤（吉他訊號鏈）──────────────────────────────────────── */
+.rig { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(6,6,8,.55); }
+.rig.hidden { display: none; }
+.rig-win { width: min(1120px, 96vw); max-height: 86vh; display: grid; grid-template-rows: auto 1fr;
+  background: linear-gradient(#1b1a19, #141312); border: 1px solid #33302c; border-radius: 14px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.6); overflow: hidden; }
+.rig-head { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid #2a2724;
+  background: linear-gradient(#232120, #1a1817); color: var(--tx0); }
+.rig-head b { font-size: 13px; letter-spacing: .04em; }
+.rig-track { color: var(--tx2); font-size: 12px; }
+.rig-hint { color: var(--tx2); font-size: 11px; }
+.rig-head .spacer { flex: 1; }
+.rig-stage { overflow: auto; padding: 18px 16px 22px; }
+/* 木頭踏板盤 */
+.rig-board { display: flex; align-items: center; gap: 0; min-height: 190px; padding: 18px 16px;
+  border-radius: 12px; position: relative;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 2px, transparent 2px 26px),
+    repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 14px),
+    linear-gradient(#6a4b30, #4a3120 55%, #3a2618);
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.10), inset 0 -6px 18px rgba(0,0,0,.45), 0 10px 24px rgba(0,0,0,.4); }
+.rig-empty { color: rgba(255,255,255,.62); font-size: 12px; padding: 40px 8px; }
+/* 踏板 */
+.pedal { width: 88px; min-height: 132px; border-radius: 9px; padding: 7px 7px 6px; cursor: pointer;
+  display: grid; grid-template-rows: auto 1fr auto; gap: 4px; position: relative;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pc) 88%, #fff 12%) 0%, var(--pc) 42%, color-mix(in srgb, var(--pc) 70%, #000 30%) 100%);
+  border: 1px solid rgba(0,0,0,.55);
+  box-shadow: 0 6px 0 rgba(0,0,0,.45), 0 8px 14px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.30); }
+.pedal:active { transform: translateY(2px); box-shadow: 0 3px 0 rgba(0,0,0,.45), 0 5px 10px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.25); }
+.pedal.off { filter: saturate(.35) brightness(.75); }
+.pedal-top { display: flex; align-items: center; gap: 5px; }
+.pedal-led { width: 8px; height: 8px; border-radius: 50%; background: #3a2a2a; box-shadow: inset 0 0 2px #000; }
+.pedal:not(.off) .pedal-led { background: #ff5c5c; box-shadow: 0 0 8px #ff5c5c, inset 0 0 2px #fff; }
+.pedal-name { font-size: 10px; font-weight: 700; letter-spacing: .05em; color: rgba(255,255,255,.92); text-shadow: 0 1px 1px rgba(0,0,0,.5); }
+.pedal-body { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.pedal-knob { width: 22px; height: 22px; border-radius: 50%; position: relative;
+  background: radial-gradient(circle at 35% 30%, #f3f1ec, #b9b4ab 60%, #6f6a63 100%);
+  box-shadow: 0 1px 2px rgba(0,0,0,.5), inset 0 -1px 2px rgba(0,0,0,.35); }
+.pedal-knob i { position: absolute; left: 50%; top: 3px; width: 2px; height: 8px; margin-left: -1px;
+  background: #22201e; border-radius: 1px; transform-origin: 50% 8px; }
+.pedal-foot { font-size: 9px; color: rgba(255,255,255,.6); text-align: center; letter-spacing: .06em; }
+/* 串接線 */
+.rig-cable { width: 34px; height: 40px; position: relative; }
+.rig-cable svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rig-cable path { stroke: #d9b26a; stroke-width: 2.4; fill: none; stroke-linecap: round;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)); }
+/* 音箱頭 */
+.amp-unit { width: 150px; min-height: 132px; background: linear-gradient(#2f2e2c, #1c1b1a); padding: 0; overflow: hidden; }
+.amp-face { padding: 8px; display: grid; gap: 8px; }
+.amp-face span { font-size: 10px; letter-spacing: .18em; color: #e9d8a8; text-align: center; }
+.amp-knobs { display: flex; justify-content: space-between; gap: 4px; }
+.amp-knobs i { width: 16px; height: 16px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #efe6d2, #a89a7d 60%, #5d5344 100%); box-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.amp-grille { height: 46px; background:
+    repeating-linear-gradient(45deg, rgba(0,0,0,.35) 0 2px, transparent 2px 5px),
+    linear-gradient(#39332c, #221e1a); border-top: 2px solid #0f0e0d; }
+/* 箱體 */
+.cab-unit { width: 132px; min-height: 132px; background: linear-gradient(#3a2e22, #241c15); padding: 8px; position: relative; }
+.cab-box { position: relative; width: 100%; height: 96px; border-radius: 6px; display: grid; place-items: center;
+  background: repeating-linear-gradient(45deg, rgba(0,0,0,.3) 0 2px, transparent 2px 6px), #2b241d; }
+.cab-cone { position: absolute; width: 58px; height: 58px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #6d6156, #2b2621 65%, #141110); box-shadow: inset 0 0 0 3px #191512; }
+.cab-cone.in { width: 20px; height: 20px; background: radial-gradient(circle, #8a7d6d, #2a2521); }
+.cab-mic { position: absolute; right: 10px; top: 18px; width: 10px; height: 18px; border-radius: 3px;
+  background: linear-gradient(#cfcac2, #6f6a63); box-shadow: 0 0 6px rgba(255,255,255,.25); }
+.cab-label { font-size: 9px; letter-spacing: .12em; color: rgba(255,255,255,.6); text-align: center; margin-top: 4px; }
+/* 輸出插孔 */
+.rig-out { display: grid; justify-items: center; gap: 4px; color: rgba(255,255,255,.65); font-size: 10px; padding: 0 6px; }
+.rig-out i { width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle, #1a1817 0 40%, #8d867c 42%, #3a3632 100%);
+  box-shadow: 0 1px 3px rgba(0,0,0,.6); }
+@media (max-width: 720px) { .pedal { width: 72px; } .amp-unit { width: 120px; } .cab-unit { width: 108px; } }
+
+/* 踏板細節：底部開關、迷你文字、音箱旋鈕的角度 */
+.pedal-foot { display: grid; place-items: center; }
+.pedal-sw { display: block; width: 16px; height: 16px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #f2efe9, #b9b3a9 55%, #6d6761 100%);
+  box-shadow: 0 1px 2px rgba(0,0,0,.6), inset 0 -2px 3px rgba(0,0,0,.35); }
+.pedal-mini { font-size: 9px; color: rgba(255,255,255,.55); }
+.amp-knobs i { position: relative; }
+.amp-knobs i::after { content: ''; position: absolute; left: 50%; top: 2px; width: 2px; height: 6px;
+  margin-left: -1px; background: #3a332a; border-radius: 1px; transform-origin: 50% 6px; transform: rotate(var(--a, 0deg)); }

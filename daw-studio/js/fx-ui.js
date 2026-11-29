@@ -39,7 +39,8 @@ export function insertSlots(owner, compact = false) {
     const s = document.createElement('div');
     s.className = 'fx-slot' + (d.on ? '' : ' off');
     s.dataset.fxid = d.id;
-    s.innerHTML = `<button class="fx-pow" title="開／關">${d.on ? '●' : '○'}</button>${fxIcon(d.type)}<span class="fx-name">${FX_TYPES[d.type].short}</span>`;
+    const TT = FX_TYPES[d.type] || { short: d.type, name: d.type };
+    s.innerHTML = `<button class="fx-pow" title="開／關">${d.on ? '●' : '○'}</button>${fxIcon(d.type)}<span class="fx-name">${TT.short}</span>`;
     s.title = `${FX_TYPES[d.type].name}（點一下編輯、上下拖曳調整順序、右鍵更多）`;
     s.querySelector('.fx-pow').addEventListener('click', e => {
       e.stopPropagation();

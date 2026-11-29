@@ -27,6 +27,7 @@ import { loading } from './loading.js';
 import { initMasterUi, toggleMaster, masterOpen } from './master-ui.js';
 import { toggleAlbum } from './album-ui.js';
 import { toggleArranger } from './arranger-ui.js';
+import { openRig } from './rig-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
 import { registerTerms } from './i18n.js';
 
@@ -1096,7 +1097,7 @@ $('btnArranger').onclick = () => toggleArranger();
   translateDom();          // 非中文語系：整個介面換成英文
 
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
-  window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel };
+  window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。
