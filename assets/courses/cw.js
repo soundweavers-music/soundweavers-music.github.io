@@ -212,6 +212,8 @@
     const againBtn = el('button', 'cw-btn', T('再聽一次', 'Again'));
     row.append(playBtn, againBtn);
     box.appendChild(row);
+    let replay = () => {};
+    timbreToggle(box, () => replay());
     const opts = el('div', 'cw-opts');
     box.appendChild(opts);
     const fb = el('div', 'cw-note');
@@ -236,9 +238,10 @@
       play();
       function play() {
         audio();
-        if (isChord) playChord([q.root, q.root + q.st], 0, 1.6, 0.12);
-        else { playTone(q.root, 0, 0.7, 0.22); playTone(q.root + q.st, 0.75, 0.9, 0.22); }
+        if (isChord) timbreChord([q.root, q.root + q.st], 0, 1.6, 0.12);
+        else { timbreNote(q.root, 0, 0.7, 0.22); timbreNote(q.root + q.st, 0.75, 0.9, 0.22); }
       }
+      replay = play;
       playBtn.onclick = play;
       againBtn.onclick = play;
     }
@@ -294,6 +297,7 @@
     const hear = el('button', 'cw-btn', T('聽答案', 'Hear it'));
     acts.append(check, clr, hear);
     box.appendChild(acts);
+    timbreToggle(box);
     let q = null, ok = 0, total = 0;
     const kinds = (c.kinds || ['major', 'minor']).filter(k => KINDS[k]);
     function ask() {
@@ -335,7 +339,7 @@
         const m = Number(k.dataset.m);
         if (want.has(m % 12)) k.classList.add('hl');
       });
-      if (right) { fb.innerHTML = `<span class="cw-good">${T('對了！', 'Correct!')}</span> ${q.notes.map(nameOf).join('・')}`; playChord(q.notes, 0, 1.2); }
+      if (right) { fb.innerHTML = `<span class="cw-good">${T('對了！', 'Correct!')}</span> ${q.notes.map(nameOf).join('・')}`; timbreChord(q.notes, 0, 1.2); }
       else fb.innerHTML = `<span class="cw-bad">${T('差一點。', 'Not yet.')}</span> ${T('正解：', 'Answer: ')}${q.notes.map(nameOf).join('・')}`;
       check.disabled = true;
       // 每次作答都換一顆「下一題」，不要愈堆愈多（只移除自己加的，不能動到「檢查」）
@@ -345,7 +349,7 @@
       acts.appendChild(next);
     };
     clr.onclick = () => { pick.clear(); kb.box.querySelectorAll('.on').forEach(k => k.classList.remove('on')); fb.textContent = ''; };
-    hear.onclick = () => { if (q) playChord(q.notes, 0, 1.4); };
+    hear.onclick = () => { if (q) timbreChord(q.notes, 0, 1.4); };
     ask();
   }
 
@@ -1403,6 +1407,70 @@
     if (opts && opts.dur) setTimeout(() => { try { v.release(c.currentTime); } catch (_) {} }, opts.dur * 1000);
     return { stop() { try { v.kill(); } catch (_) {} }, zy: true };
   }
+  async function zyPlayPatch(patchId, midi, opts) {
+    const c = audio();
+    const m = await loadZY();
+    if (!m || !c) return null;
+    try { await m.ensureZYWorklet(c); } catch (_) { return null; }
+    opts = opts || {};
+    const patch = m.zyPatchOf(patchId, opts.over || null);
+    if (!patch) return null;
+    const when = c.currentTime + 0.03 + (opts.delay || 0);
+    const dur = opts.dur || 1.4;
+    const v = m.zyVoicePatch(c, master, patch, midi, opts.vel || 92, when, dur + 0.8);
+    if (!v) return null;
+    setTimeout(() => { try { v.release(c.currentTime); } catch (_) {} }, dur * 1000);
+    return { stop() { try { v.kill(); } catch (_) {} } };
+  }
+
+  let zyPatches = null, zyPatchesLoading = null;
+  function loadZYPatches() {
+    if (zyPatches) return Promise.resolve(zyPatches);
+    if (zyPatchesLoading) return zyPatchesLoading;
+    const base = cwScriptBase();
+    if (!base) return Promise.resolve(null);
+    zyPatchesLoading = import(base + 'zy/zy-patches.js')
+      .then(m => (zyPatches = m))
+      .catch(() => null);
+    return zyPatchesLoading;
+  }
+
+  // 音色切換：鋼琴（本站內建）或人聲（織音合成器）
+  let TIMBRE = 'piano';
+  function timbreToggle(box, onChange) {
+    const row = el('div', 'cw-row cw-timbre');
+    row.appendChild(el('span', 'cw-note', T('音色', 'Timbre')));
+    [['piano', T('鋼琴', 'Piano')], ['voice', T('人聲', 'Voice')]].forEach(([k, txt]) => {
+      const b = el('button', 'cw-btn' + (TIMBRE === k ? ' on' : ''), txt);
+      b.dataset.k = k;
+      b.onclick = () => {
+        TIMBRE = k;
+        row.querySelectorAll('[data-k]').forEach(x => x.classList.toggle('on', x.dataset.k === k));
+        if (onChange) onChange();
+      };
+      row.appendChild(b);
+    });
+    box.appendChild(row);
+    loadZY();                        // 先偷載，切過去就有聲音
+    return row;
+  }
+  function timbreNote(midi, when, dur, gain) {
+    if (TIMBRE === 'voice') {
+      zyPlayPatch('cho.aah', midi, { delay: when || 0, dur: dur || 1.0 });
+      return true;
+    }
+    playTone(midi, when, dur, gain);
+    return false;
+  }
+  function timbreChord(midis, when, dur, gain) {
+    if (TIMBRE === 'voice') {
+      midis.forEach((m, i) => zyPlayPatch('cho.aah', m, { delay: (when || 0) + i * 0.02, dur: dur || 1.2 }));
+      return true;
+    }
+    playChord(midis, when, dur, gain);
+    return false;
+  }
+
   function dawUrl() {
     const base = cwScriptBase();
     return base ? new URL('../../tools/daw/', base).href : '/tools/daw/';
@@ -1729,12 +1797,72 @@
     apply();
   }
 
+  // ── ㉒ 232 音色 A/B（織音合成器）────────────────────
+  function widgetTimbre(box) {
+    box.addEventListener('pointerdown', arm, { capture: true });
+    head(box, T('同一顆音，換 232 種音色', 'One pitch, 232 timbres'),
+      T('A／B 各挑一個音色，聽同一顆中央 Do 的差別', 'Pick A and B, hear the same middle C'));
+    const row = el('div', 'cw-row');
+    const selA = el('select', 'cw-sel'), selB = el('select', 'cw-sel');
+    selA.disabled = selB.disabled = true;
+    row.append(el('span', 'cw-note', 'A'), selA, el('span', 'cw-note', 'B'), selB);
+    box.appendChild(row);
+    const acts = el('div', 'cw-row');
+    const pA = el('button', 'cw-btn primary', T('▶ A', '▶ A'));
+    const pB = el('button', 'cw-btn', T('▶ B', '▶ B'));
+    const ab = el('button', 'cw-btn', T('A ⇄ B', 'A ⇄ B'));
+    const rnd = el('button', 'cw-btn', T('隨機換一組', 'Random pair'));
+    acts.append(pA, pB, ab, rnd);
+    box.appendChild(acts);
+    const fb = el('div', 'cw-note', T('合成器載入中…', 'Loading the synth…'));
+    box.appendChild(fb);
+
+    let list = [], cats = [];
+    const playOne = (id) => zyPlayPatch(id, 60, { dur: 1.5 }).then(v => {
+      if (!v) fb.textContent = T('合成器還沒準備好，再按一次', 'The synth is still loading — try again');
+    });
+    pA.onclick = () => playOne(selA.value);
+    pB.onclick = () => playOne(selB.value);
+    ab.onclick = () => { playOne(selA.value); setTimeout(() => playOne(selB.value), 1600); };
+    rnd.onclick = () => {
+      if (!list.length) return;
+      const pick = () => list[Math.floor(Math.random() * list.length)].id;
+      selA.value = pick(); selB.value = pick();
+    };
+
+    loadZYPatches().then(mod => {
+      if (!mod || !mod.ZY_PATCHES) { fb.textContent = T('合成器載不到，請重新整理', 'The synth did not load — try reloading'); return; }
+      list = mod.ZY_PATCHES; cats = mod.ZY_CATS;
+      const fill = sel => {
+        sel.innerHTML = '';
+        cats.forEach(cat => {
+          const g = document.createElement('optgroup');
+          g.label = cat;
+          list.filter(p => p.cat === cat).forEach(p => {
+            const o = document.createElement('option');
+            o.value = p.id;
+            o.textContent = (EN && p.nameEn) ? p.nameEn : p.name;
+            g.appendChild(o);
+          });
+          sel.appendChild(g);
+        });
+        sel.disabled = false;
+      };
+      fill(selA); fill(selB);
+      const has = id => list.some(p => p.id === id);
+      selA.value = has('pno.grand') ? 'pno.grand' : list[0].id;
+      selB.value = has('cho.aah') ? 'cho.aah' : list[list.length - 1].id;
+      fb.innerHTML = T('共 ' + list.length + ' 種音色。A 預設鋼琴、B 預設人聲——先聽 A 再聽 B。',
+        list.length + ' timbres in total. A is a piano, B is a choir — play A, then B.');
+    });
+  }
+
   // ── 掛載 ──────────────────────────────────────────────
   const MAP = { keys: widgetKeys, interval: widgetInterval, chord: widgetChord, fretboard: widgetFretboard,
     harmonics: widgetHarmonics, pitch: widgetPitch, scale: widgetScale, circle: widgetCircle, rhythm: widgetRhythm,
     eq: widgetEq, comp: widgetComp, reverb: widgetReverb, delay: widgetDelay, alias: widgetAlias,
     bit: widgetBit, sat: widgetSat, latency: widgetLatency, pan: widgetPan,
-    formant: widgetFormant, breath: widgetBreath, vibrato: widgetVibrato };
+    formant: widgetFormant, breath: widgetBreath, vibrato: widgetVibrato, timbre: widgetTimbre };
   function mount() {
     document.querySelectorAll('.cw[data-cw]').forEach(box => {
       if (box.dataset.ready) return;

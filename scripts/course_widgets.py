@@ -34,6 +34,7 @@ TUNING = {
 TITLE_RULES = [
     ("fretboard", ("指板", "調音", "按弦", "刷弦", "六線", "fretboard", "tuning", "strum")),
     # 後製／聲學模擬器：先比對專有名詞，才輪到通用的「頻率」之類
+    ("timbre", ("音色", "timbre", "tone color", "音色的配方")),
     ("eq", ("等化", "均衡", "遮蔽", "tone shaping", "eq:", "equalizer", "equalization")),
     ("comp", ("壓縮", "動態控制", "限幅", "limiter", "響度", "loudness", "compressor", "compression")),
     ("reverb", ("殘響", "reverb", "空間營造", "ambient")),
@@ -70,7 +71,7 @@ PARAMS = {
     "rhythm": {"bpm": 80, "beats": 8},
     "pitch": {"notes": [57, 60, 62, 64, 65, 67], "tol": 25},
     "harmonics": {"base": 110, "n": 8},
-    "eq": {}, "comp": {}, "reverb": {}, "delay": {}, "alias": {}, "bit": {},
+    "eq": {}, "comp": {}, "reverb": {}, "delay": {}, "alias": {}, "bit": {}, "timbre": {},
     "sat": {}, "latency": {}, "pan": {}, "formant": {}, "breath": {}, "vibrato": {},
 }
 

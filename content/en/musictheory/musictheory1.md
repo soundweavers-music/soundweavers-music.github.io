@@ -122,6 +122,10 @@ Find a quiet place and use headphones to listen to two versions of the same melo
 
 <div class="cw" data-cw="harmonics" data-json='{"base":110,"n":8}'></div>
 
+What if the same note came in 232 different timbres? Pick one for A and one for B (piano, strings, voice, winds, synths…) and hear the same middle C — that is what a timbre recipe sounds like:
+
+<div class="cw" data-cw="timbre" data-json='{}'></div>
+
 ## Chapter 3: Naming the Steps of Sound — Basic Notes and the Pitch System
 
 In the last chapter we saw that between 20 Hz and 20,000 Hz there are countless possible frequencies. It's like an endless ruler with no markings on it, full of pitches that differ by the smallest amounts.
