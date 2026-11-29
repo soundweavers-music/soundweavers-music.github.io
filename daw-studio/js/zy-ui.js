@@ -158,7 +158,7 @@ function renderPreview() {
 }
 
 // ---------------- 虛擬鋼琴（彈目前反白的音色） ----------------
-const KB = { lo: 48, n: 25, held: new Map(), down: false };
+const KB = { lo: 48, n: 25, held: new Map(), down: false, pedal: false };
 const KEYS = { a: 0, w: 1, s: 2, e: 3, d: 4, f: 5, t: 6, g: 7, y: 8, h: 9, u: 10, j: 11, k: 12, o: 13, l: 14, p: 15, ';': 16 };
 const isBlack = m => [1, 3, 6, 8, 10].includes(m % 12);
 
@@ -184,7 +184,14 @@ function renderKb() {
 // 琴鍵先亮（不等音訊引擎），聲音等引擎好了再出；如果引擎還沒好之前就放開了，就不發聲
 async function kbOn(m, vel, src) {
   if (!picked || !curTrack) return;
-  kbOff(m);
+  // 同一個鍵重彈：先把前一個音收掉（踏板踩著也一樣，不然會留下放不掉的音）
+  const prev = KB.held.get(m);
+  if (prev) {
+    prev.off = true;
+    if (prev.v && engine.ctx) prev.v.release(engine.ctx.currentTime);
+    KB.held.delete(m);
+    $('zyKb')?.querySelector(`[data-m="${m}"]`)?.classList.remove('on');
+  }
   const h = { v: null, src, off: false };
   KB.held.set(m, h);
   $('zyKb')?.querySelector(`[data-m="${m}"]`)?.classList.add('on');
@@ -195,12 +202,24 @@ async function kbOn(m, vel, src) {
 }
 function kbOff(m) {
   const h = KB.held.get(m);
-  if (h) h.off = true;
-  if (h && h.v && engine.ctx) h.v.release(engine.ctx.currentTime);
+  if (!h) return;
+  h.off = true;
+  // 延音踏板踩著：手放開但先不 release，等踏板放開（跟 MIDI 鍵盤的習慣一致）
+  if (KB.pedal) { h.deferred = true; return; }
+  if (h.v && engine.ctx) h.v.release(engine.ctx.currentTime);
   KB.held.delete(m);
   $('zyKb')?.querySelector(`[data-m="${m}"]`)?.classList.remove('on');
 }
-function kbAllOff() { for (const m of [...KB.held.keys()]) kbOff(m); KB.down = false; }
+function pedalUp() {
+  for (const [m, h] of [...KB.held]) {
+    if (!h.deferred) continue;
+    h.deferred = false;
+    if (h.v && engine.ctx) h.v.release(engine.ctx.currentTime);
+    KB.held.delete(m);
+    $('zyKb')?.querySelector(`[data-m="${m}"]`)?.classList.remove('on');
+  }
+}
+function kbAllOff() { KB.pedal = false; for (const [m] of [...KB.held]) kbOff(m); KB.down = false; }
 
 // 點在琴鍵越下面越大聲（手指下得越深越重）
 function velAt(el, e) {
@@ -221,6 +240,22 @@ function initKb() {
       if (on) kbOn(Math.max(0, Math.min(127, midi)), vel, 'midi');
       else kbOff(Math.max(0, Math.min(127, midi)));
       return true;
+    },
+    // 延音踏板（CC64）與 All Notes Off / All Sound Off（CC123 / 120）
+    message(data) {
+      const dlg = $('dlgSynth');
+      if (!dlg || !dlg.open) return false;
+      const [st, a, b] = data;
+      const type = st & 0xf0;
+      if (type !== 0xb0) return false;
+      if (a === 64) {
+        const on = b >= 64;
+        if (KB.pedal && !on) pedalUp();
+        KB.pedal = on;
+        return true;
+      }
+      if (a === 123 || a === 120) { kbAllOff(); return true; }
+      return false;
     },
   });
   renderKb();
