@@ -1366,21 +1366,122 @@
     label();
   }
 
+  // ── 人聲合成（所有「唱給你聽」的模擬器共用）──────────────
+  // 以前用鋸齒波＋高 Q 帶通，聽起來像警報器。人聲的關鍵是：
+  //   1. 聲源不是理想鋸齒，而是高次諧波掉得很快的「聲門波」
+  //   2. 共振峰用溫和的 peaking（增益分散），不要三個尖銳帶通疊起來
+  //   3. 加一點點氣音、一點點顫音、柔和的起音，聽起來才像人
+  let glottalWave = null;
+  function glottal(c) {
+    if (glottalWave) return glottalWave;
+    const n = 48, real = new Float32Array(n), imag = new Float32Array(n);
+    for (let i = 1; i < n; i++) {
+      imag[i] = Math.pow(i, -1.75);          // 比 1/n 掉得更快 → 不刺耳
+    }
+    glottalWave = c.createPeriodicWave(real, imag);
+    return glottalWave;
+  }
+
+  function buildVoice(c, dest, opts) {
+    const o = Object.assign({
+      f0: 165, formants: [600, 1200, 2600], noise: 0.05, srcLevel: 1,
+      vib: 5.2, vibCents: 9, gain: 0.22, dur: 3.6, attack: 0.09, release: 0.35,
+    }, opts);
+    const t0 = c.currentTime + 0.04;
+    const src = c.createOscillator();
+    src.setPeriodicWave(glottal(c));
+    src.frequency.value = o.f0;
+    const vib = c.createOscillator(), vibAmt = c.createGain();
+    vib.frequency.value = o.vib; vibAmt.gain.value = o.vibCents;
+    vib.connect(vibAmt); vibAmt.connect(src.detune);
+
+    const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 85;
+    const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 5200; lp.Q.value = 0.3;
+    const srcGain = c.createGain(); srcGain.gain.value = o.srcLevel;
+    const out = c.createGain();
+    let node = src;
+    node.connect(hp); node = hp;
+    o.formants.forEach((f, i) => {
+      const p = c.createBiquadFilter();
+      p.type = 'peaking'; p.frequency.value = f;
+      p.Q.value = Math.max(2.2, 6.5 - i * 1.6);
+      p.gain.value = Math.max(2.5, 10 - i * 3);   // 溫和地「抬起來」，不是尖銳的帶通
+      node.connect(p); node = p;
+    });
+    node.connect(srcGain); srcGain.connect(lp); lp.connect(out);
+
+    let noiseSrc = null;
+    if (o.noise > 0) {
+      const nb = c.createBuffer(1, c.sampleRate, c.sampleRate), nd = nb.getChannelData(0);
+      let last = 0;
+      for (let i = 0; i < nd.length; i++) {          // 稍微偏粉紅的氣音，不是刺耳的白噪音
+        last = 0.90 * last + 0.10 * (Math.random() * 2 - 1);
+        nd[i] = last * 2.6;
+      }
+      noiseSrc = c.createBufferSource(); noiseSrc.buffer = nb; noiseSrc.loop = true;
+      const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1700; bp.Q.value = 0.6;
+      const ng = c.createGain(); ng.gain.value = o.noise * 0.5;
+      noiseSrc.connect(bp); bp.connect(ng); ng.connect(out);
+    }
+
+    out.gain.setValueAtTime(0, t0);
+    out.gain.linearRampToValueAtTime(o.gain, t0 + o.attack);
+    out.gain.setValueAtTime(o.gain, t0 + o.dur - o.release);
+    out.gain.linearRampToValueAtTime(0.0001, t0 + o.dur);
+    out.connect(dest);
+    src.start(t0); vib.start(t0); if (noiseSrc) noiseSrc.start(t0);
+    const end = t0 + o.dur + 0.05;
+    src.stop(end); vib.stop(end); if (noiseSrc) noiseSrc.stop(end);
+    return {
+      stop() {
+        try { src.stop(); } catch (_) {}
+        try { vib.stop(); } catch (_) {}
+        if (noiseSrc) { try { noiseSrc.stop(); } catch (_) {} }
+      },
+    };
+  }
+
+  // 各種「人聲狀況」的預設：共鳴峰、氣音、顫音
+  const VOICE = {
+    supported: { formants: [480, 1350, 2500], noise: 0.025, vibCents: 7 },
+    modal: { formants: [600, 1250, 2550], noise: 0.04, vibCents: 8 },
+    breathy: { formants: [650, 1400, 2600], noise: 0.34, vibCents: 13, gain: 0.19 },
+    shallow: { formants: [700, 1500, 2700], noise: 0.2, vibCents: 22, gain: 0.18 },
+    chest: { formants: [420, 1100, 2400], noise: 0.035, vibCents: 6 },
+    mouth: { formants: [700, 1200, 2600], noise: 0.04, vibCents: 8 },
+    nasal: { formants: [280, 1000, 2200], noise: 0.05, vibCents: 8 },
+    head: { formants: [880, 1600, 2900], noise: 0.05, vibCents: 9, gain: 0.19 },
+    closed: { formants: [520, 1300, 2550], noise: 0.015, vibCents: 6 },
+    fry: { f0: 78, formants: [420, 1050, 2350], noise: 0.12, vibCents: 34, gain: 0.2 },
+    vowel_i: { formants: [270, 2290, 3010], noise: 0.03 },
+    vowel_e: { formants: [530, 1840, 2480], noise: 0.03 },
+    vowel_a: { formants: [730, 1090, 2440], noise: 0.03 },
+    vowel_o: { formants: [570, 840, 2410], noise: 0.03 },
+    vowel_u: { formants: [300, 870, 2240], noise: 0.03 },
+  };
+
+  function singVoice(kind, over) {
+    const c = audio();
+    if (!c) return { stop() {} };
+    return buildVoice(c, master, Object.assign({}, VOICE[kind] || VOICE.modal, over || {}));
+  }
+  window.__cwVoice = singVoice;   // 圖上的 hotspot 會用
+
   // ── ⑲ 共鳴腔（人聲）──────────────────────────────────
   function widgetFormant(box) {
     box.addEventListener('pointerdown', arm, { capture: true });
     head(box, T('共鳴腔：同一顆音放進不同形狀的管子', 'Vocal resonance'),
       T('換腔體就是換共鳴峰的位置；聽同一個「啊」怎麼變厚、變亮、變悶', 'Switch cavities and hear the same note change colour'));
     const CAV = {
-      chest: { zh: '胸腔', en: 'Chest', f: [320, 780, 2400] },
+      chest: { zh: '胸腔', en: 'Chest', f: [420, 1100, 2400] },
       mouth: { zh: '口腔', en: 'Mouth', f: [700, 1200, 2600] },
       nose: { zh: '鼻腔', en: 'Nasal', f: [280, 1000, 2200] },
-      head: { zh: '頭腔', en: 'Head', f: [900, 1600, 3000] },
+      head: { zh: '頭腔', en: 'Head', f: [880, 1600, 2900] },
     };
     const row = el('div', 'cw-row');
     const buttons = Object.keys(CAV).map(k => {
       const b = el('button', 'cw-btn', EN ? CAV[k].en : CAV[k].zh);
-      b.onclick = () => { set(k); };
+      b.onclick = () => { set(k); if (playing) restart(); };
       row.appendChild(b);
       return [k, b];
     });
@@ -1392,10 +1493,9 @@
       + '<g class="cw-formants"></g></svg>';
     box.appendChild(viz);
     const g = viz.querySelector('.cw-formants');
-    let cur = 'mouth';
+    let cur = 'mouth', voice = null, playing = false, timer = 0;
     function xOf(f) { return Math.log2(f / 150) / Math.log2(6000 / 150) * 300 + 10; }
     function draw() {
-      // 每個共振峰畫成一座山：位置就是頻率，高度就是那一段的響度
       const peaks = CAV[cur].f.map((f, i) => {
         const x = xOf(f), h = 58 / (i + 1.15), w = 20 + i * 6;
         return `<path d="M ${x - w} 72 Q ${x} ${72 - h * 1.6} ${x + w} 72" fill="#A67C52" opacity="${0.34 - i * 0.07}"/>
@@ -1409,39 +1509,21 @@
       cur = k;
       buttons.forEach(([key, b]) => b.classList.toggle('on', key === k));
       draw();
-      if (ctx && filters) filters.forEach((f, i) => { f.frequency.setTargetAtTime(CAV[k].f[i], ctx.currentTime, 0.05); });
     }
-    let ctx = null, osc = null, noise = null, filters = null;
     function stop() {
-      try { osc && osc.stop(); } catch (_) {}
-      try { noise && noise.stop(); } catch (_) {}
-      osc = noise = null;
+      if (voice) voice.stop();
+      voice = null; playing = false; clearTimeout(timer);
+      play.textContent = T('▶ 聽「啊」', '▶ Sing "ah"');
     }
-    play.onclick = () => {
-      const c = audio(); if (!c) return;
-      ctx = ctx || c;
-      if (osc) { stop(); play.textContent = T('▶ 聽「啊」', '▶ Sing "ah"'); return; }
-      osc = ctx.createOscillator(); osc.type = 'sawtooth'; osc.frequency.value = midiHz(57);
-      // 呼吸聲：一點白噪音，讓「啊」不會太電子
-      const nb = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), nd = nb.getChannelData(0);
-      for (let i = 0; i < nd.length; i++) nd[i] = (Math.random() * 2 - 1) * 0.06;
-      noise = ctx.createBufferSource(); noise.buffer = nb; noise.loop = true;
-      const mix = ctx.createGain(); mix.gain.value = 0.16;
-      const out = ctx.createGain(); out.gain.value = 0.5;
-      filters = CAV[cur].f.map((f, i) => {
-        const bp = ctx.createBiquadFilter();
-        bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = i === 0 ? 6 : 9;
-        const gg = ctx.createGain(); gg.gain.value = 1 / (i + 1.1);
-        mix.connect(bp); bp.connect(gg); gg.connect(out);
-        return bp;
-      });
-      osc.connect(mix); noise.connect(mix); mix.connect(out); out.connect(master);
-      osc.start(); noise.start();
+    function restart() {
+      if (!audio()) return;
+      voice = singVoice(cur, { f0: midiHz(57) });
+      playing = true;
       play.textContent = T('■ 停止', '■ Stop');
-      setTimeout(() => {   // 自動收在 4 秒，避免忘記按停止一直響
-        if (osc) { stop(); play.textContent = T('▶ 聽「啊」', '▶ Sing "ah"'); }
-      }, 4000);
-    };
+      clearTimeout(timer);
+      timer = setTimeout(stop, 3800);
+    }
+    play.onclick = () => { if (playing) stop(); else restart(); };
     set('mouth');
   }
 
@@ -1449,7 +1531,7 @@
   function widgetBreath(box) {
     box.addEventListener('pointerdown', arm, { capture: true });
     head(box, T('氣息穩不穩，聽長音就知道', 'Breath support'),
-      T('支撐不足會抖、漏氣會沙；拉滑桿聽同一個長音的三種狀況', 'Wobble and breathiness on a sustained note'));
+      T('支撐不足會抖、漏氣會沙；拉滑桿聽同一段長音的三種狀況', 'Wobble and breathiness on a sustained note'));
     const sl = el('div', 'cw-eq');
     sl.innerHTML = `<label><span>${T('支撐穩定度', 'Support')}</span>
         <input type="range" min="0" max="100" step="1" value="20"><em>20 %</em></label>
@@ -1457,47 +1539,35 @@
         <input type="range" min="0" max="100" step="1" value="30"><em>30 %</em></label>`;
     box.appendChild(sl);
     const row = el('div', 'cw-row');
-    const play = el('button', 'cw-btn primary', T('▶ 唱一個長音', '▶ Hold a note'));
+    const play = el('button', 'cw-btn primary', T('▶ 唱一段「啊」', '▶ Sing "ah"'));
     row.appendChild(play);
     box.appendChild(row);
     const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
-    let ctx = null, osc = null, lfo = null, lfoGain = null, noiseSrc = null, noiseGain = null;
+    let voice = null, playing = false, timer = 0;
     function apply() {
       ems[0].textContent = ins[0].value + ' %';
       ems[1].textContent = ins[1].value + ' %';
-      if (lfoGain) lfoGain.gain.value = (100 - +ins[0].value) / 100 * 22;   // 最多 ±22 音分
-      if (noiseGain) noiseGain.gain.value = +ins[1].value / 100 * 0.22;
     }
-    ins.forEach(i => { i.oninput = apply; });
-    play.onclick = () => {
-      const c = audio(); if (!c) return;
-      ctx = ctx || c;
-      if (osc) {
-        try { osc.stop(); lfo.stop(); noiseSrc.stop(); } catch (_) {}
-        osc = lfo = noiseSrc = null;
-        play.textContent = T('▶ 唱一個長音', '▶ Hold a note');
-        return;
-      }
-      osc = ctx.createOscillator(); osc.type = 'sawtooth'; osc.frequency.value = midiHz(60);
-      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400;
-      lfo = ctx.createOscillator(); lfo.frequency.value = 5.5;
-      lfoGain = ctx.createGain();
-      lfo.connect(lfoGain); lfoGain.connect(osc.detune);
-      const nb = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), nd = nb.getChannelData(0);
-      for (let i = 0; i < nd.length; i++) nd[i] = (Math.random() * 2 - 1);
-      noiseSrc = ctx.createBufferSource(); noiseSrc.buffer = nb; noiseSrc.loop = true;
-      noiseGain = ctx.createGain(); noiseGain.gain.value = 0;
-      const out = ctx.createGain(); out.gain.value = 0.35;
-      osc.connect(lp); lp.connect(out);
-      noiseSrc.connect(noiseGain); noiseGain.connect(out);
-      out.connect(master);
-      apply();
-      osc.start(); lfo.start(); noiseSrc.start();
+    ins.forEach(i => { i.oninput = () => { apply(); if (playing) restart(); }; });
+    function stop() {
+      if (voice) voice.stop();
+      voice = null; playing = false; clearTimeout(timer);
+      play.textContent = T('▶ 唱一段「啊」', '▶ Sing "ah"');
+    }
+    function restart() {
+      const support = +ins[0].value / 100, breathy = +ins[1].value / 100;
+      voice = singVoice('modal', {
+        f0: midiHz(57),
+        vibCents: (1 - support) * 38 + 4,        // 支撐不足 → 抖
+        noise: 0.02 + breathy * 0.5,             // 漏氣 → 沙
+        gain: 0.2,
+      });
+      playing = true;
       play.textContent = T('■ 停止', '■ Stop');
-      setTimeout(() => {
-        if (osc) { try { osc.stop(); lfo.stop(); noiseSrc.stop(); } catch (_) {} osc = null; play.textContent = T('▶ 唱一個長音', '▶ Hold a note'); }
-      }, 3500);
-    };
+      clearTimeout(timer);
+      timer = setTimeout(stop, 3600);
+    }
+    play.onclick = () => { if (playing) stop(); else restart(); };
     apply();
   }
 
@@ -1513,40 +1583,31 @@
         <input type="range" min="0" max="100" step="1" value="35"><em>35 %</em></label>`;
     box.appendChild(sl);
     const row = el('div', 'cw-row');
-    const play = el('button', 'cw-btn primary', T('▶ 唱一個長音', '▶ Hold a note'));
+    const play = el('button', 'cw-btn primary', T('▶ 唱一段「啊」', '▶ Sing "ah"'));
     row.appendChild(play);
     box.appendChild(row);
     const ins = sl.querySelectorAll('input'), ems = sl.querySelectorAll('em');
-    let ctx = null, osc = null, lfo = null, lg = null;
+    let voice = null, playing = false, timer = 0;
     function apply() {
       ems[0].textContent = (+ins[0].value).toFixed(1) + ' Hz';
       ems[1].textContent = ins[1].value + ' %';
-      if (lfo) lfo.frequency.value = +ins[0].value;
-      if (lg) lg.gain.value = +ins[1].value / 100 * 60;    // 最多 ±60 音分
     }
-    ins.forEach(i => { i.oninput = apply; });
-    play.onclick = () => {
-      const c = audio(); if (!c) return;
-      ctx = ctx || c;
-      if (osc) {
-        try { osc.stop(); lfo.stop(); } catch (_) {}
-        osc = lfo = null;
-        play.textContent = T('▶ 唱一個長音', '▶ Hold a note');
-        return;
-      }
-      osc = ctx.createOscillator(); osc.type = 'triangle'; osc.frequency.value = midiHz(64);
-      lfo = ctx.createOscillator(); lfo.frequency.value = 5;
-      lg = ctx.createGain();
-      lfo.connect(lg); lg.connect(osc.detune);
-      const out = ctx.createGain(); out.gain.value = 0.3;
-      osc.connect(out).connect(master);
-      apply();
-      osc.start(); lfo.start();
+    ins.forEach(i => { i.oninput = () => { apply(); if (playing) restart(); }; });
+    function stop() {
+      if (voice) voice.stop();
+      voice = null; playing = false; clearTimeout(timer);
+      play.textContent = T('▶ 唱一段「啊」', '▶ Sing "ah"');
+    }
+    function restart() {
+      voice = singVoice('modal', {
+        f0: midiHz(60), vib: +ins[0].value, vibCents: +ins[1].value / 100 * 55, gain: 0.2,
+      });
+      playing = true;
       play.textContent = T('■ 停止', '■ Stop');
-      setTimeout(() => {
-        if (osc) { try { osc.stop(); lfo.stop(); } catch (_) {} osc = null; play.textContent = T('▶ 唱一個長音', '▶ Hold a note'); }
-      }, 3500);
-    };
+      clearTimeout(timer);
+      timer = setTimeout(stop, 3600);
+    }
+    play.onclick = () => { if (playing) stop(); else restart(); };
     apply();
   }
 
@@ -1572,5 +1633,25 @@
   else mount();
   window.__cwMount = mount;
   // 示意圖（cw-fig.js）也要用同一組聲音，不要各開一個 AudioContext
-  window.CWAudio = { arm, playTone, playPluck, playChord, isReady: () => !!ctx };
+  window.CWAudio = {
+    arm, playTone, playPluck, playChord, voice: singVoice, isReady: () => !!ctx,
+    // 給測試用：離線渲染一段人聲，回傳音量與「高頻比例」（刺耳與否的客觀指標）
+    voiceProbe: async (kind) => {
+      const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+      if (!OAC) return null;
+      const off = new OAC(1, 48000, 48000);
+      buildVoice(off, off.destination, Object.assign({ dur: 0.9, attack: 0.05, release: 0.1 },
+        VOICE[kind] || VOICE.modal));
+      const buf = await off.startRendering();
+      const d = buf.getChannelData(0);
+      let e = 0, peak = 0, diff = 0;
+      for (let i = 0; i < d.length; i++) {
+        const v = d[i];
+        e += v * v;
+        peak = Math.max(peak, Math.abs(v));
+        if (i) diff += (v - d[i - 1]) * (v - d[i - 1]);
+      }
+      return { rms: Math.sqrt(e / d.length), peak, diffRatio: diff / (e || 1) };
+    },
+  };
 })();

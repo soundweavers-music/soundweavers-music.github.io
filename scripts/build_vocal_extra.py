@@ -5,6 +5,7 @@ import json
 import markdown
 import os
 import random
+import posixpath
 import re
 import sys
 from collections import Counter, defaultdict
@@ -180,6 +181,122 @@ def scope_svg_styles(svg):
     return re.sub(r"<style>(.*?)</style>", repl, svg, flags=re.S)
 
 
+# 點得下去的解剖圖：標籤 → (聲音預設, 一句說明)
+HOTSPOTS = {
+    "breathing-apparatus.svg": {
+        "肺": ("lungs", "空氣進到肺裡；肺自己不會動，是橫膈膜把它拉開的。"),
+        "橫膈膜": ("diaphragm", "橫膈膜往下降，胸腔變大，空氣才進得來。"),
+        "肋骨": ("ribs", "肋骨外擴，胸腔前後左右一起變大。"),
+    },
+    "ex/diaphragm.svg": {
+        "用肩膀吸": ("shallow", "肩膀代償的吸氣：氣淺、脖子緊、聲音容易抖。"),
+        "用下腹（橫膈膜）": ("supported", "下腹外擴、肩膀不動——這是支撐的聲音。"),
+    },
+    "closure-grades.svg": {
+        "氣聲（D）": ("breathy", "兩片分開、氣一直漏：沙沙的，唱不久。"),
+        "正常嗓音（B）": ("modal", "輕輕靠攏：乾淨、省力，這才是日常唱歌的位置。"),
+        "閉合（A）": ("closed", "完全閉上準備發聲；擋得住氣，但不要用力夾。"),
+    },
+    "ex/glottis-closed.svg": {
+        "完全閉合（圖例 A）": ("closed", "閉合是發聲的起點，不是用力夾。"),
+    },
+    "ex/glottis-breathy.svg": {
+        "氣聲（圖例 D）": ("breathy", "氣聲：氣漏掉、音色沙，是效果不是基準。"),
+    },
+    "ex/vowel.svg": {
+        "i": ("vowel_i", "i：舌位高、前，F1 低、F2 高。"),
+        "e": ("vowel_e", "e：比 i 再開一點。"),
+        "a": ("vowel_a", "a：口張最大，F1 最高。"),
+        "o": ("vowel_o", "o：圓唇、舌位後退。"),
+        "u": ("vowel_u", "u：舌位最高、最後，F2 最低。"),
+    },
+}
+# 英文版圖的檔名與標籤都不一樣（assets/vocal/en/），另外一張表
+HOTSPOTS_EN = {
+    "breathing-apparatus.svg": {
+        "lungs": ("lungs", "Air ends in the lungs; the diaphragm is what pulls them open."),
+        "diaphragm": ("diaphragm", "The diaphragm drops, the chest grows, air comes in."),
+        "ribs": ("ribs", "Ribs expand to the sides and back as well."),
+    },
+    "diaphragm-support.svg": {
+        "Inhale: lower belly spreads": ("supported", "Lower belly spreads, shoulders still — that is support."),
+        "ribs open to the sides and back": ("ribs", "The ribs widen; the chest grows all the way round."),
+    },
+    "closure-grades.svg": {
+        "breathy (D)": ("breathy", "Folds apart, air leaking: sandy and tiring."),
+        "normal voice (B)": ("modal", "Gently together: clean and efficient."),
+        "closed (A)": ("closed", "Fully shut, ready to sound — do not squeeze."),
+    },
+    "folds-open-closed.svg": {
+        "Inhale: open": ("breathy", "Open on inhale so air can pass."),
+        "Sing: together": ("modal", "Together on phonation to hold the air back."),
+    },
+    "false-folds.svg": {
+        "vocal folds": ("modal", "These are the ones that sing."),
+        "false folds": ("fry", "Squeeze these and the true folds cannot move."),
+    },
+    "breath-noise.svg": {
+        "Clean voice: clear harmonics": ("modal", "Closed folds: the harmonics stand out."),
+    },
+    "vowel-formants.svg": {
+        "i": ("vowel_i", "i: tongue high and front."),
+        "e": ("vowel_e", "e: a little more open than i."),
+        "a": ("vowel_a", "a: mouth widest, F1 highest."),
+        "o": ("vowel_o", "o: rounded lips, tongue back."),
+        "u": ("vowel_u", "u: tongue high and back, F2 lowest."),
+    },
+}
+HOTSPOT_TEXT = re.compile(r'(<text\b[^>]*)>([^<]+)(</text>)')
+
+
+def annotate_hotspots(svg, name):
+    """把解剖圖上的器官／狀況標籤變成可點的 hotspot（點下去會亮並播放聲音）。
+
+    中文圖與英文圖檔名、標籤都不同，這裡一張一張試：哪張表真的換到東西就回傳。
+    """
+    def apply(text, table):
+        def repl(m):
+            head, label, tail = m.group(1), m.group(2).strip(), m.group(3)
+            if label not in table:
+                return m.group(0)
+            sound, say = table[label]
+            return '%s class="cw-hit cw-hot" data-hotspot="%s" data-say="%s"%s %s%s' % (
+                head, sound, say.replace('"', "&quot;"), ">", label, tail)
+        return HOTSPOT_TEXT.sub(repl, text)
+
+    for table in (HOTSPOTS.get(name), HOTSPOTS.get("ex/" + name), HOTSPOTS_EN.get(name)):
+        if not table:
+            continue
+        out = apply(svg, table)
+        if out != svg:
+            return out
+    return svg
+
+
+def fix_svg_links(svg, svg_path, page_path):
+    """SVG 裡用相對路徑連的圖片（<image xlink:href="../...">）換成從這一頁算的路徑。
+
+    圖還是 <img> 時，裡面的相對路徑是相對 SVG 檔；換成行內就變成相對「頁面」，
+    解剖圖這種引用底圖的圖就會 404。
+    """
+    base = "/" + svg_path.relative_to(OUTPUT_DIR).as_posix().rsplit("/", 1)[0] + "/"
+
+    def repl(m):
+        attr, val = m.group(1), m.group(2)
+        if val.startswith(("data:", "http", "#", "/")):
+            return m.group(0)
+        target = posixpath.normpath(posixpath.join(base, val))
+        if not (OUTPUT_DIR / target.lstrip("/")).exists():
+            # 英文圖被複製到 assets/vocal/en/，但它們引用的底圖仍在 assets/vocal/
+            fixed = target.replace("/en/", "/", 1)
+            if (OUTPUT_DIR / fixed.lstrip("/")).exists():
+                target = fixed
+        # 用站內絕對路徑：/hans/ 與 /en/ 的副本不必各自重算相對層數
+        return '%s="%s"' % (attr, target)
+
+    return re.sub(r'(xlink:href|href)="([^"]+)"', repl, svg)
+
+
 def inline_figures(html, page_path):
     """把「可以點」的示意圖從 <img> 換成行內 <svg>。
 
@@ -203,15 +320,20 @@ def inline_figures(html, page_path):
             text = path.read_text(encoding="utf-8")
         except OSError:
             return tag
+        name = url.rsplit("/", 1)[-1]
+        if "cw-hit" not in text:
+            # 解剖圖標籤（肺、橫膈膜、聲帶狀態）→ 可點的 hotspot
+            text = annotate_hotspots(text, name)
         if "cw-hit" not in text:
             # 和弦圖沒有樂理圖的標記，這裡即時補上（C、Am、Fmaj7 點下去聽和弦）
-            text = annotate_chords(text, url.rsplit("/", 1)[-1])
-            if 'data-chord=' not in text:
+            text = annotate_chords(text, name)
+            if 'data-chord=' not in text and 'data-hotspot=' not in text:
                 return tag
         svg = text.strip()
         if svg.startswith("<?xml"):
             svg = svg.split("?>", 1)[1].strip()
         svg = scope_svg_styles(svg)
+        svg = fix_svg_links(svg, path, page_path)
         return svg.replace("<svg ", '<svg class="cw-fig" ', 1)
 
     return re.sub(r"<img\b[^>]*>", repl, html)

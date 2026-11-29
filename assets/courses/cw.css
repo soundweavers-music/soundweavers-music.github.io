@@ -157,3 +157,13 @@ figure.theory-fig .cw-figtools { justify-content: space-between; }
 .cw-curve-zero { stroke: var(--cw-line, #d9d2c9); stroke-width: 1; }
 .cw-gr { font-variant-numeric: tabular-nums; color: var(--cw-accent, #A67C52); min-width: 58px; text-align: right; }
 .cw-axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--cw-muted, #8a8078); margin: -6px 0 2px; }
+
+/* 解剖圖 hotspot：點標籤會亮，並播放對應的人聲 */
+.cw-fig .cw-hot { cursor: pointer; }
+.cw-fig .cw-hot:hover { fill: var(--cw-accent, #A67C52); }
+.cw-fig .cw-hot.hot {
+  fill: var(--cw-accent, #A67C52) !important;
+  paint-order: stroke; stroke: #fff; stroke-width: 3px;
+}
+.cw-fig-say { min-height: 1.2em; font-size: 12.5px; color: var(--muted, #8a8078); margin: 2px 0 4px; }
+.cw-fig-wrap { margin: 1.2em 0; }
