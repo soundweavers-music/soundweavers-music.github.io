@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>start check</title>
+<link rel="stylesheet" href="daw.css"><script>document.documentElement.setAttribute('data-theme','wood-light')</script>
+<body>
+<div id="out"></div>
+<script type="module">
+import { maybeShowStart } from './js/start-ui.js';
+const log = [];
+try {
+  log.push('ls=' + localStorage.getItem('zhiyin-daw-start-seen'));
+  maybeShowStart();
+  log.push('modal=' + !!document.querySelector('.st-win') + ' cards=' + document.querySelectorAll('.st-card').length);
+} catch (e) { log.push('ERR ' + (e && e.stack || e)); }
+document.getElementById('out').textContent = log.join('\n');
+</script>

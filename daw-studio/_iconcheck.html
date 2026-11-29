@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>icon check</title>
+<link rel="stylesheet" href="daw.css"><script>document.documentElement.setAttribute('data-theme','wood-light')</script>
+<body><div id="out"></div>
+<script type="module">
+import { openTrackIcon } from './js/arrange.js';
+import { store } from './js/state.js';
+const log = [];
+const t = store.project.tracks[0];
+const anchor = document.createElement('button');
+anchor.style.cssText = 'position:fixed;left:20px;top:20px;width:26px;height:26px';
+document.body.appendChild(anchor);
+try {
+  openTrackIcon(t, anchor);
+  const pop = document.querySelector('.tico-pop');
+  log.push('pop=' + !!pop + ' icons=' + (pop ? pop.querySelectorAll('[data-i]').length : 0) + ' upload=' + !!pop?.querySelector('input[type=file]'));
+  pop?.querySelector('[data-i="piano"]')?.click();
+  log.push('after click icon=' + t.icon + ' popGone=' + !document.querySelector('.tico-pop'));
+} catch (e) { log.push('ERR ' + e.message); }
+document.getElementById('out').textContent = log.join('\n');
+</script>

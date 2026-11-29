@@ -17,6 +17,14 @@ const PATHS = {
   verb: 'M2.5 6.5a5.5 5.5 0 0111 0M4 9a4 4 0 018 0M5.5 11.5a2.5 2.5 0 015 0',
   breath: 'M2 8c1.6 0 2.4-2.5 4-2.5S8.4 10 10 10s2.4-2 4-2',
   check: 'M2.5 8.5l3.5 3.5 7-8',
+  piano: 'M2 4.5h12v8H2zM5.3 4.5v5M8 4.5v5M10.7 4.5v5',
+  guitar: 'M10.5 2.5l3 3-4.6 4.6M8.9 10.1a2.9 2.9 0 11-4.1 4.1 2.9 2.9 0 014.1-4.1zM6.6 6.8l2.6 2.6',
+  violin: 'M9.6 2.4l4 4M11 4l-4.6 4.6M5.2 7.4a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6zM5.2 5v2.4M5.2 13v-2.4',
+  drumsKit: 'M2 6.5h6v4H2zM10 8.5h4v4h-4zM5 6.5V4M12 8.5V6',
+  synth: 'M2 5h12v6.5H2zM4.4 5v3.6M6.8 5v3.6M9.2 5v3.6M11.6 5v3.6M3.6 13v1.4M12.4 13v1.4',
+  film: 'M2.5 4h11v8h-11zM2.5 6.5h11M2.5 9.5h11M5 4v2.5M8 4v2.5M11 4v2.5M5 9.5V12M8 9.5V12M11 9.5V12',
+  textT: 'M4 3h8M8 3v10M6 13h4',
+  person: 'M8 3.2a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4zM3.5 13.5a4.5 4.5 0 019 0',
 };
 
 export function icon(name, size = 16, cls = '') {
@@ -128,4 +136,37 @@ export function chainHTML(chain) {
     + `<span class="uiv-fx" title="${esc(type)}">${icon(FX_ICON[type] || 'spark', 13)}${FX_NAME[type] || esc(type)}</span>`).join('');
 }
 
-export const _uiv = { icon, spectrumSVG, waveSVG, meterSVG, chordStrip, sectionStrip, chainHTML, peaksOf, secColor };
+// ── 軌道圖示：合成器 preset → 圖示；音訊軌用 waveform ────────────
+const PRESET_ICON = {
+  piano: 'piano', epiano: 'piano', organ: 'piano', strings: 'violin', pizz: 'violin',
+  pad: 'synth', lead: 'synth', pluck: 'guitar', aguitar: 'guitar', nguitar: 'guitar',
+  eguitar: 'guitar', dguitar: 'guitar', bass: 'guitar', fbass: 'guitar',
+  bells: 'note', marimba: 'drumsKit', drums: 'drumsKit',
+};
+export const TRACK_ICONS = ['piano', 'guitar', 'violin', 'drumsKit', 'synth', 'mic', 'wave',
+  'note', 'vinyl', 'film', 'textT', 'person'];
+
+export function trackIconName(t) {
+  if (!t) return 'wave';
+  if (t.icon && (TRACK_ICONS.includes(t.icon) || t.icon === 'wave')) return t.icon;
+  if (t.kind === 'video') return 'film';
+  if (t.kind === 'text' || t.kind === 'sub') return 'textT';
+  if (t.kind === 'midi') return PRESET_ICON[t.instrument] || 'piano';
+  const n = (t.name || '').toLowerCase();
+  if (/主唱|人聲|vocal|vox|唱/.test(n)) return 'mic';
+  if (/鼓|drum|perc/.test(n)) return 'drumsKit';
+  if (/bass|低音|貝斯/.test(n)) return 'guitar';
+  if (/吉他|guitar/.test(n)) return 'guitar';
+  if (/鋼琴|piano|keys/.test(n)) return 'piano';
+  return 'wave';
+}
+
+export function trackIconHTML(t, size = 15) {
+  if (t?.iconImage) {
+    return `<img class="uiv-img" src="${t.iconImage}" width="${size + 3}" height="${size + 3}" alt="">`;
+  }
+  return icon(trackIconName(t), size);
+}
+
+export const _uiv = { icon, spectrumSVG, waveSVG, meterSVG, chordStrip, sectionStrip, chainHTML,
+  peaksOf, secColor, trackIconHTML, trackIconName, TRACK_ICONS };

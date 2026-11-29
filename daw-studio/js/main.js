@@ -30,6 +30,7 @@ import { toggleArranger } from './arranger-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
 import { openBreathPanel } from './breath-ui.js';
 import { toggleSmartMix } from './smartmix-ui.js';
+import { maybeShowStart } from './start-ui.js';
 import { showMenu, showMenuCols } from './menu.js';
 import { toggleChordLane, detectAndApply, applyChordsToHarmony, applyChordsToTune, clearChords, chordsOf, chordKeyOf, chordLabel, VIEW_NAMES } from './chord-ui.js';
 import { toggleSectionLane, clearSections, sectionsOf, secName } from './section-ui.js';
@@ -1109,3 +1110,11 @@ $('btnArranger').onclick = () => toggleArranger();
 }
 
 boot();
+
+// 開始嚮導：不要綁在 boot() 的結尾——還原暫存的對話框會 await 到使用者按下按鈕，
+// boot 可能一直停在那一行。這裡獨立等「還原對話框關閉」再問一次，全新專案才會出現。
+setTimeout(function tryStart() {
+  const d = document.getElementById('dlgRestore');
+  if (d && d.open) { setTimeout(tryStart, 400); return; }
+  maybeShowStart();
+}, 700);

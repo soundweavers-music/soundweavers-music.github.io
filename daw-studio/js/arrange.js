@@ -6,6 +6,7 @@ import { separateClip } from './separate.js';
 import { openAiSeparate } from './demucs-ui.js';
 import { openBreathPanel } from './breath-ui.js';
 import { openStretchPanel, openAlignPanel } from './stretch-ui.js';
+import { trackIconHTML, TRACK_ICONS, icon } from './ui-vis.js';
 import { engine } from './engine.js';
 import { recorder } from './recorder.js';
 import { importAudioFiles } from './project-io.js';
@@ -259,6 +260,7 @@ export function renderHeaders() {
     el.innerHTML = `
       <div class="color" style="background:${t.color}"></div>
       <div class="num">${i + 1}<br><span class="kind ${t.kind}">${kindMark}</span></div>
+      <button class="tico" type="button" title="換圖示或圖片">${trackIconHTML(t, 15)}</button>
       <div class="body">
         <div class="nrow"><input class="name" value="" maxlength="40" aria-label="軌道名稱">${t.kind === 'midi' ? instLabel(t) : ''}</div>
         <div class="ctrls">
@@ -304,6 +306,7 @@ export function renderHeaders() {
       window.addEventListener('pointermove', onMove);
       window.addEventListener('pointerup', onUp);
     });
+    el.querySelector('.tico').addEventListener('click', e => { e.stopPropagation(); openTrackIcon(t, el.querySelector('.tico')); });
     el.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', e => {
       e.stopPropagation();
       toggleTrackFlag(t, b.dataset.act, e.altKey);
@@ -410,6 +413,55 @@ function onHeaderContext(e) {
     '-',
     { label: '刪除軌道', danger: true, disabled: store.project.tracks.length <= 1, action: () => store.removeTrack(t.id) },
   ]);
+}
+
+// ---------------- 軌道圖示 ----------------
+export function openTrackIcon(t, anchor) {
+  document.querySelector('.tico-pop')?.remove();
+  const pop = document.createElement('div');
+  pop.className = 'tico-pop';
+  const r = anchor.getBoundingClientRect();
+  pop.style.cssText = `position:fixed;left:${Math.round(r.left)}px;top:${Math.round(r.bottom + 6)}px`;
+  pop.innerHTML = `<div class="tico-grid">${TRACK_ICONS.map(n => `<button type="button" data-i="${n}" title="${n}">${icon(n, 20)}</button>`).join('')}</div>
+    <label class="tico-up">上傳圖片…<input type="file" accept="image/*" hidden></label>
+    ${t.iconImage ? '<button type="button" class="tico-clear">移除圖片</button>' : ''}`;
+  document.body.appendChild(pop);
+  const close = () => pop.remove();
+  pop.addEventListener('click', e => e.stopPropagation());
+  setTimeout(() => document.addEventListener('pointerdown', close, { once: true }), 0);
+  pop.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => {
+    store.checkpoint(); t.icon = b.dataset.i; t.iconImage = null; store.changed('structure'); close();
+  }));
+  pop.querySelector('.tico-clear')?.addEventListener('click', () => {
+    store.checkpoint(); t.iconImage = null; store.changed('structure'); close();
+  });
+  const fi = pop.querySelector('input[type=file]');
+  fi.addEventListener('change', async () => {
+    const f = fi.files?.[0];
+    if (!f) return;
+    try {
+      const data = await shrinkImage(f, 48);
+      store.checkpoint(); t.iconImage = data; store.changed('structure'); close();
+    } catch (_) { toast('這張圖片讀不進來', 'warn'); }
+  });
+}
+
+function shrinkImage(file, size = 48) {
+  return new Promise((res, rej) => {
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = () => {
+      const c = document.createElement('canvas');
+      c.width = c.height = size;
+      const g = c.getContext('2d');
+      const s = Math.min(img.width, img.height);
+      g.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
+      URL.revokeObjectURL(url);
+      res(c.toDataURL('image/png'));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('decode')); };
+    img.src = url;
+  });
 }
 
 // ---------------- 片段 ----------------
@@ -981,6 +1033,17 @@ function onLanesContext(e) {
       { label: n > 1 ? `刪除 ${n} 個片段` : '刪除片段', key: 'Del', danger: true, action: deleteSelected },
     ]);
   } else {
+    const r0 = lanesInner.getBoundingClientRect();
+    const below = e.clientY - r0.top > store.project.tracks.reduce((a, x) => a + trackH(x), 0) + 6;
+    if (below) {
+      showMenu(e.clientX, e.clientY, [
+        { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
+        { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+        '-',
+        { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
+      ]);
+      return;
+    }
     const t = laneAt(e.clientY);
     showMenu(e.clientX, e.clientY, [
       t.kind === 'midi'

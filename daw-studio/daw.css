@@ -2203,3 +2203,50 @@ dialog input[type=checkbox], dialog input[type=radio],
 .smx-line.k-vocal .smx-ico { color: #b9784f; }
 .smx-line.k-bass .smx-ico { color: #6b8fbf; }
 .smx-line.k-drums .smx-ico { color: #c07a5a; }
+
+/* ── 開始專案嚮導（start-ui）────────────────────────────── */
+.st { position: fixed; inset: 0; z-index: 210; background: rgba(10,8,8,.5); display: flex;
+  align-items: center; justify-content: center; padding: 20px; animation: aiw-fade .16s ease-out; }
+.st.hidden { display: none; }
+.st-win { width: min(860px, 96vw); background: var(--bg0); border: 1px solid var(--line); border-radius: 16px;
+  padding: 16px 18px 14px; box-shadow: 0 24px 64px rgba(0,0,0,.28); animation: aiw-rise .2s cubic-bezier(.2,.85,.25,1); }
+.st-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.st-head b { font-size: 17px; }
+.st-sub { color: var(--tx2); font-size: 12px; }
+.st-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 16px 0 10px; }
+@media (max-width: 760px) { .st-cards { grid-template-columns: repeat(2, 1fr); } }
+.st-card { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left;
+  padding: 14px 13px; border: 1px solid var(--line); border-radius: 13px; background: var(--bg1);
+  color: var(--tx0); cursor: pointer; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.st-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 10px 24px rgba(0,0,0,.10); }
+.st-ic { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.st-card b { font-size: 14.5px; }
+.st-desc { color: var(--tx2); font-size: 11.5px; line-height: 1.45; }
+.st-tracks { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.st-tracks em { font-style: normal; font-size: 10.5px; color: var(--tx1); border: 1px solid var(--line);
+  border-radius: 999px; padding: 0 7px; background: var(--bg0); }
+.st-tracks em.none { color: var(--tx2); }
+.st-note { color: var(--tx2); font-size: 11px; margin: 2px 0 0; }
+
+/* ── 軌道圖示 ─────────────────────────────────────────── */
+.thead .tico { flex: none; width: 26px; height: 26px; margin: 0 6px 0 2px; padding: 0; border-radius: 7px;
+  border: 1px solid var(--line); background: var(--bg1); color: var(--tx1); display: flex; align-items: center;
+  justify-content: center; cursor: pointer; }
+.thead .tico:hover { border-color: var(--accent); color: var(--accent); }
+.thead .tico .uiv-img { border-radius: 4px; object-fit: cover; display: block; }
+.tico-pop { position: fixed; z-index: 260; background: var(--bg0); border: 1px solid var(--line);
+  border-radius: 12px; padding: 8px; box-shadow: 0 16px 40px rgba(0,0,0,.22); display: grid; gap: 6px; }
+.tico-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.tico-grid button { width: 34px; height: 32px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg1); color: var(--tx1); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.tico-grid button:hover { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--bg1)); }
+.tico-up { display: block; text-align: center; font-size: 11.5px; padding: 6px; border: 1px dashed var(--line);
+  border-radius: 8px; cursor: pointer; color: var(--tx1); }
+.tico-up:hover { border-color: var(--accent); color: var(--accent); }
+.tico-clear { font-size: 11.5px; padding: 4px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg1); color: var(--tx2); cursor: pointer; }
+
+/* 標頭多一格給軌道圖示（原本是 9px 顏色條、24px 編號、1fr 內容） */
+.thead { grid-template-columns: 9px 24px 26px 1fr; }
+.thead .tico { width: 24px; height: 24px; margin: 0; padding: 0; }
