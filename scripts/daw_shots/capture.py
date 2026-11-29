@@ -34,7 +34,10 @@ CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 PORT = 8781
 # Chrome 的 --window-size 是「視窗」尺寸，不是視窗區：實測內縮 (22, 154)。
 W, H, DPR = 1400, 840, 2
-WIN_W, WIN_H = W + 22, H + 154
+# `--headless=new` 的 --window-size 就是「視窗區」（沒有標題列），所以直接等於 W、H。
+# 舊版寫成 W+22、H+154，那是舊的 --headless 的內縮值；換成 new 之後截圖會多出
+# 右邊 22px、下面 154px，figures.py 再裁掉 → 標註座標全部對不上（狀態列被裁掉）。
+WIN_W, WIN_H = W, H
 
 READY = threading.Event()
 _SLOW = {"released": False}
@@ -51,6 +54,8 @@ import { detectAndApply } from './js/chord-ui.js';
 import { importAudioFiles } from './js/project-io.js';
 import { encodeWav } from './js/util.js';
 import { analyze } from './js/loudness.js';
+import { buildMp4 } from './js/mp4-writer.js';
+import { importVideoFiles } from './js/video.js';
 // 課程截圖用：照 ?do= 的指令把介面操作到指定狀態，好了才通知伺服器放行截圖
 const P = new URLSearchParams(location.search);
 const acts = (P.get('do') || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
@@ -485,6 +490,91 @@ async function runTour(limit) {
 
 
 const LATE = [];
+
+// 造一段「主唱」音訊片段：示範專案七條軌全是 MIDI，而時間伸縮、人聲對齊、AI 分離
+// 都只認音訊片段，沒有這一段就什麼都打不開。
+async function shotMakeAudio() {
+  const D2 = window.__daw, st = D2.store, sr = 48000, len = sr * 4;
+  const buf = new AudioBuffer({ length: len, numberOfChannels: 1, sampleRate: sr });
+  const d = buf.getChannelData(0);
+  let seed = 987654321;
+  const rnd = function () { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2147483648 - 1; };
+  for (let i = 0; i < len; i++) {
+    const t = i / sr;
+    let v = 0;
+    if (t < 3.3) {
+      const f = 220 * (1 + 0.004 * Math.sin(2 * Math.PI * 5.2 * t));
+      const ph = (t * f) % 1;
+      v = (2 * ph - 1) * 0.16 * Math.min(1, t * 30, Math.max(0, (3.3 - t) * 30));
+    } else if (t < 3.55) {
+      v = rnd() * 0.02;              // 換氣
+    }
+    d[i] = v;
+  }
+  // 用介面上的「＋ 音訊」新增軌道，專案結構交給程式自己維護
+  let tr = st.project.tracks.filter(function (x) { return x.kind === 'audio'; }).pop();
+  if (!tr) {
+    document.getElementById('btnAddTrack').click();
+    await sleep(300);
+    tr = st.project.tracks[st.project.tracks.length - 1];
+  }
+  if (!tr || tr.kind !== 'audio') { window.__ERRS.push('shotMakeAudio: 新增音訊軌失敗'); return null; }
+  tr.name = '主唱';
+  st.buffers.set('shotVox', buf);
+  const clip = { id: 'shotVoxClip', name: '主唱', start: 2, duration: 4, offset: 0,
+    bufferId: 'shotVox', gainDb: 0, fadeIn: 0.01, fadeOut: 0.01 };
+  tr.clips.length = 0;
+  tr.clips.push(clip);
+  st.selection.trackId = tr.id;
+  st.selection.clipIds = new Set([clip.id]);
+  st.changed('structure');
+  await sleep(500);
+  return { track: tr, clip: clip };
+}
+
+// 造一段 3 秒的示範影片（H.264 由瀏覽器編碼、再用專案自己的 MP4 封裝器寫檔），
+// 丟回 importVideoFiles 就變成一條真的影片軌。課程的影像編輯章節要有畫面才講得下去。
+async function shotMakeVideo() {
+  const VW = 640, VH = 360, fps = 30, N = 90;
+  const cv = new OffscreenCanvas(VW, VH);
+  const g = cv.getContext('2d');
+  const chunks = [];
+  let avcC = null;
+  const enc = new VideoEncoder({
+    output: (chunk, meta) => {
+      if (meta && meta.decoderConfig && meta.decoderConfig.description && !avcC) {
+        avcC = new Uint8Array(meta.decoderConfig.description);
+      }
+      const d = new Uint8Array(chunk.byteLength); chunk.copyTo(d);
+      chunks.push({ data: d, key: chunk.type === 'key' });
+    },
+    error: e => window.__ERRS.push('videmo: 編碼失敗 ' + (e && e.message)),
+  });
+  const cfg = { codec: 'avc1.42001f', width: VW, height: VH, bitrate: 900000, framerate: fps };
+  const sup = await VideoEncoder.isConfigSupported(cfg).catch(() => ({ supported: false }));
+  if (!sup.supported) throw new Error('這個瀏覽器沒有 H.264 編碼器');
+  enc.configure(cfg);
+  for (let i = 0; i < N; i++) {
+    const t = i / fps;
+    const grd = g.createLinearGradient(0, 0, VW, VH);
+    grd.addColorStop(0, 'hsl(' + (205 + 35 * Math.sin(t * 2)) + ',62%,46%)');
+    grd.addColorStop(1, 'hsl(' + (22 + 28 * Math.cos(t * 1.7)) + ',72%,56%)');
+    g.fillStyle = grd; g.fillRect(0, 0, VW, VH);
+    g.fillStyle = 'rgba(255,255,255,.8)';
+    g.beginPath();
+    g.arc(VW / 2 + 140 * Math.cos(t * 1.6), VH / 2 + 70 * Math.sin(t * 2.2), 44, 0, 7);
+    g.fill();
+    g.fillStyle = '#fff'; g.font = 'bold 38px sans-serif';
+    g.fillText('DEMO ' + (i + 1), 22, 58);
+    const f = new VideoFrame(cv, { timestamp: Math.round(i * 1e6 / fps), duration: Math.round(1e6 / fps) });
+    enc.encode(f, { keyFrame: i % 30 === 0 });
+    f.close();
+  }
+  await enc.flush();
+  const bytes = buildMp4({ width: VW, height: VH, fps, videoSamples: chunks, avcC, audio: null });
+  return new File([bytes], 'demo.mp4', { type: 'video/mp4' });
+}
+
 const waitFor = async function (fn, ms) {
   const t0 = Date.now();
   while (!fn()) { if (Date.now() - t0 > (ms || 10000)) return false; await sleep(60); }
@@ -493,6 +583,27 @@ const waitFor = async function (fn, ms) {
 await waitFor(function () { return !!window.__daw; });
 await waitFor(function () { return document.querySelectorAll('#lanes .clip-row, #lanes canvas, .clip').length > 0; }, 15000);
 await waitFor(function () { return document.querySelectorAll('#headersInner .thead').length > 0; }, 15000);
+// 內建音色庫（鋼琴 68 MB、弦樂、GM）是**延後**才開始載的，右下角會掛一個進度面板。
+// 不等它收起來，每張圖的右下角都會有「正在準備音色 55%」，示範專案也會先用合成音色。
+// 三個坑：(1) 載入還沒開始時面板根本不存在，判斷「沒有面板」會立刻放行；
+//        (2) 兩個工作之間有一小段空檔，面板會閃一下「關」；
+//        (3) 所以要求「連續 3 秒都沒有工作在跑」才放行。
+// 「early」是例外：那張圖就是要拍載入中的進度面板，所以不等它。
+if (acts.indexOf('early') < 0) {
+  await sleep(800);
+  // 先等它「真的開始」（音色庫是延後才排進工作的；太早判斷會看到還沒開始就放行）
+  await waitFor(function () {
+    const L2 = window.__dawLoading;
+    return L2 && L2.list().length > 0;
+  }, 15000);
+  for (let calm = 0; calm < 43; ) {
+    const p = document.getElementById('loadPanel');
+    const L2 = window.__dawLoading;
+    const busy = (p && p.classList.contains('on')) || (L2 && L2.list().length > 0);
+    calm = busy ? 0 : calm + 1;
+    await sleep(70);
+  }
+}
 await sleep(700);
 for (const a of acts) {
   const parts = a.split(':');
@@ -652,6 +763,181 @@ for (const a of acts) {
       const cl = tr.reduce(function (a, x) { return a || (x.clips || []).find(function (c) { return c.notes; }); }, null);
       if (cl) window.__daw.openPianoRoll(cl.id); }
     else if (key === 'arr') toggleArranger(arg[0] === 'off' ? false : true);
+    else if (key === 'geo') {         // 量尺規／車道的位置，寫進 __shotErr（除錯用）
+      const cv = document.getElementById('ruler'), wr = document.getElementById('rulerWrap');
+      const pj = window.__daw.store.project;
+      window.__ERRS.push('geo ' + JSON.stringify({
+        canvas: [cv.clientWidth, cv.clientHeight, cv.getAttribute('height')],
+        wrap: [wr.getBoundingClientRect().width, wr.getBoundingClientRect().height],
+        cvRect: cv.getBoundingClientRect().top, sec: !!pj.showSections, chord: !!pj.showChords,
+      }));
+    }
+    else if (key === 'prfunc') {      // 鋼琴捲簾「功能 ▾」選單
+      // 選單會在版面重排（resize／ResizeObserver）時自己關掉，所以排到最後才點
+      LATE.push(function () {
+        const b = document.getElementById('prFx');
+        if (!b) { window.__ERRS.push('prfunc: 沒有 #prFx'); return; }
+        b.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
+        b.click();
+        setTimeout(function () {
+          if (!document.getElementById('prMenu')) {
+            window.__ERRS.push('prfunc: 選單沒開（prMenu 不存在）');
+          }
+        }, 250);
+      });
+      await sleep(600);
+    }
+    // ── 2026-11 新增的介面：右鍵選單、織音合成器、音符編輯器、時間伸縮／人聲對齊、
+    //    AI 分離、影像軌。這些平常只能「點開」，截圖時要能直接叫出來。
+    else if (key === 'ctxclip' || key === 'ctxtrack') {
+      // 在片段／軌道標頭上送出一個真的 contextmenu 事件（選單是監聽 contextmenu 建的）
+      const want = key === 'ctxclip' ? '.clip' : '.thead';
+      const els = Array.from(document.querySelectorAll(want));
+      const el = els[Number(arg[0] || 0)] || els[0];
+      if (!el) window.__ERRS.push(key + ': 找不到 ' + want);
+      else {
+        const r = el.getBoundingClientRect();
+        el.dispatchEvent(new MouseEvent('contextmenu', { bubbles: true, cancelable: true,
+          clientX: r.left + Math.min(160, r.width / 2), clientY: r.top + Math.min(40, r.height / 2) }));
+        await sleep(400);
+      }
+    }
+    else if (key === 'chordclick' || key === 'sectclick') {
+      // 和弦軌／段落軌畫在尺規 canvas 裡，要按在正確的 y 才會開對應的面板。
+      // 幾何一律照 arrange.js onRulerDown 的算法：以 #rulerWrap 的高度為準，
+      // 段落軌在 (h-56, h-30]、和弦軌在 (h-30, h]。段落在上、和弦在下。
+      const pj = window.__daw.store.project;
+      const flag = key === 'chordclick' ? 'showChords' : 'showSections';
+      if (!pj[flag]) {
+        document.getElementById(key === 'chordclick' ? 'btnChords' : 'btnSections').click();
+        await sleep(600);
+      }
+      const wr = document.getElementById('rulerWrap');
+      const r = wr.getBoundingClientRect();
+      const secH = pj.showSections ? 26 : 0, chordH = pj.showChords ? 30 : 0;
+      const cy = key === 'sectclick' ? r.height - chordH - secH / 2 : r.height - chordH / 2;
+      document.getElementById('ruler').dispatchEvent(new MouseEvent('pointerdown', {
+        bubbles: true, cancelable: true, button: 0,
+        clientX: r.left + 420, clientY: r.top + cy }));
+      await sleep(600);
+    }
+    else if (key === 'zy') {          // 織音合成器音色瀏覽器
+      const t = window.__daw.store.project.tracks[Number(arg[0] || 0)];
+      const m = await import('./js/zy-ui.js');
+      m.openSynthPicker(t.id);
+      await sleep(500);
+    }
+    else if (key === 'zypatch') {     // 把某個織音音色套到軌道上（檢閱器會多出「音色調整」）
+      const m = await import('./js/zy-ui.js');
+      m.applyPatch(window.__daw.store.project.tracks[Number(arg[1] || 0)].id, arg[0]);
+      await sleep(400);
+    }
+    else if (key === 'neopen') {      // 人聲修音 → 音符編輯器 → 分析這一軌
+      // 示範專案的小提琴是 MIDI，沒有音訊可以切音符；這裡先造一段主唱音訊，再掛修音。
+      const info = await shotMakeAudio();
+      if (!info) window.__ERRS.push('neopen: 造不出音訊片段');
+      else {
+        const fx = newFx('tune');
+        fx.params.key = 9; fx.params.retune = 55; fx.params.amount = 70;
+        info.track.inserts = info.track.inserts || [];
+        info.track.inserts.push(fx);
+        window.__daw.store.changed('fx');
+        window.__daw.openFxPanel(info.track.id, fx.id);
+        await sleep(900);
+        const b = document.querySelector('.fx-panel .atx-nopen');
+        if (b) b.click(); else window.__ERRS.push('neopen: 找不到「開啟音符編輯器」');
+        await sleep(1000);
+        if (arg[0] !== 'blank') {
+          const an = Array.from(document.querySelectorAll('button')).find(function (x) { return /分析這一軌/.test(x.textContent); });
+          if (an) an.click(); else window.__ERRS.push('neopen: 找不到「分析這一軌」');
+          await sleep(4000);
+        }
+      }
+    }
+    else if (key === 'stretch' || key === 'align' || key === 'demucs') {
+      // 這三個工具都要一段音訊片段才打得開；示範專案全是 MIDI，先用合成音訊做一段
+      const info = await shotMakeAudio();
+      const m = key === 'demucs' ? await import('./js/demucs-ui.js') : await import('./js/stretch-ui.js');
+      if (key === 'stretch') m.openStretchPanel(info.clip.id);
+      else if (key === 'align') m.openAlignPanel(info.clip.id);
+      else await m.openAiSeparate(info.clip.id);
+      await sleep(800);
+    }
+    else if (key === 'visual') {      // ＋影像 → 新增文字軌／字幕軌
+      const want = arg[0] === 'sub' ? '字幕' : '文字';
+      document.getElementById('btnAddVisual').click();
+      await sleep(300);
+      const b = Array.from(document.querySelectorAll('.ctxmenu button'))
+        .find(function (x) { return x.textContent.indexOf(want) >= 0; });
+      if (b) b.click(); else window.__ERRS.push('visual: 找不到「新增' + want + '軌」');
+      await sleep(500);
+    }
+    else if (key === 'vidpanel') {    // 選一段影片／文字 → 右側影像面板自動打開
+      const st = window.__daw.store;
+      const wantVideo = arg[0] === 'video';
+      const found = (function () {
+        for (const x of st.project.tracks) {
+          for (const k of (x.clips || [])) {
+            if (wantVideo ? k.mediaId : (k.text != null)) return { t: x, c: k };
+          }
+        }
+        return null;
+      })();
+      if (!found) window.__ERRS.push('vidpanel: 找不到' + (wantVideo ? '影片' : '文字') + '片段');
+      else {
+        st.selection.trackId = found.t.id;
+        st.selection.clipIds = new Set([found.c.id]);
+        st.emit('select', {});
+        await sleep(600);
+        if (arg[1]) {                 // vidpanel:video:轉場
+          const tab = Array.from(document.querySelectorAll('.vp-tabs button'))
+            .find(function (b) { return b.textContent.indexOf(arg[1]) >= 0; });
+          if (tab) { tab.click(); await sleep(500); }
+          else window.__ERRS.push('vidpanel: 找不到分頁 ' + arg[1]);
+        }
+      }
+    }
+    else if (key === 'compact') {     // 把所有軌道壓成指定高度，讓十條軌塞得進一個畫面
+      const st = window.__daw.store;
+      const h = Number(arg[0] || 46);
+      for (const t of st.project.tracks) t.h = h;
+      st.changed('structure');
+      await sleep(500);
+    }
+    else if (key === 'mkclip') {      // 只造一段主唱音訊（不開任何面板）
+      await shotMakeAudio();
+    }
+    else if (key === 'scrollboth') {  // 軌道區與時間軸一起往下捲（影片軌在最下面）
+      const px = Number(arg[0] || 0);
+      const fn3 = function () {
+        for (const sel of ['#headers', '#lanes']) {
+          const el = document.querySelector(sel);
+          if (el) el.scrollTop = px;
+        }
+      };
+      fn3(); LATE.push(fn3);
+      await sleep(400);
+    }
+    else if (key === 'videmo') {      // 造一段 3 秒示範影片，變成時間軸上真的影片軌
+      try {
+        const f = await shotMakeVideo();
+        await importVideoFiles([f], null, 0);
+        await sleep(2500);
+        if (arg[0] === '2') {         // 再接一段，轉場才有「兩段相鄰的影片」可以選
+          const tr = window.__daw.store.project.tracks.find(function (x) { return x.kind === 'video'; });
+          const c0 = tr && tr.clips[0];
+          if (c0) {
+            tr.clips.push(Object.assign({}, c0, { id: 'vidClip2', start: c0.start + c0.duration, name: c0.name + ' 2' }));
+            window.__daw.store.changed('structure');
+            await sleep(800);
+          }
+        }
+      } catch (e) { window.__ERRS.push('videmo: ' + (e && e.message)); }
+    }
+    else if (key === 'prev') {        // 開／關預覽畫面
+      document.getElementById('btnPreview').click();
+      await sleep(700);
+    }
     else if (key === 'lclick') { const id = arg[0];
       LATE.push(function () { const el = document.getElementById(id); if (el) el.click(); }); }
     else if (key === 'scroll') { const sel = arg[0], px = Number(arg[1] || 0);
@@ -830,6 +1116,34 @@ SHOT_LIST = {
     "dlg-banks":  ("dlg:dlgBanks", ""),
     "dlg-devices": ("dlg:dlgDevices", ""),
     "dlg-settings": ("dlg:dlgSettings", ""),
+    # ── 2026-11 課程改版新增（35 堂）──────────────────────────
+    "file-menu":     ("click:btnFile", ""),
+    "edit-menu":     ("click:btnEdit", ""),
+    "settings-menu": ("click:btnSettings", ""),
+    "shortcuts":     ("click:btnKeys", ""),
+    "clip-menu":     ("ctxclip:0", ""),
+    "track-menu-audio": ("mkclip,compact:46,ctxtrack:7", ""),
+    "track-menu":    ("ctxtrack:0", ""),
+    "sections":      ("click:btnSections", ""),
+    "section-menu":  ("sectclick", ""),
+    "chord-menu":    ("chordclick", ""),
+    "zy":            ("zy:0", ""),
+    "zy-patch":      ("zypatch:pno.felt:0", ""),
+    "note-editor":   ("neopen", ""),
+    "stretch":       ("stretch", ""),
+    "align":         ("align", ""),
+    "demucs":        ("demucs", ""),
+    "video":         ("videmo,click:vidClose,visual:text,visual:sub,compact:46", ""),
+    "visual":        ("visual:text,visual:sub,click:vidClose,compact:46", ""),
+    "vid-panel":     ("visual:text,visual:sub,vidpanel", ""),
+    "vid-edit":      ("videmo,visual:text,visual:sub,vidpanel:video", ""),
+    "vid-filter":    ("videmo,visual:text,visual:sub,vidpanel:video:濾鏡", ""),
+    "vid-trans":     ("videmo:2,visual:text,visual:sub,vidpanel:video:轉場", ""),
+    "vid-color":     ("videmo,visual:text,visual:sub,vidpanel:video:調色", ""),
+    "preview":       ("videmo,visual:text,visual:sub,compact:46", ""),
+    "export":        ("dlg:dlgExport", ""),
+    "pr-func":       ("pr,prfunc", ""),
+    "load":          ("early", ""),
 }
 
 TITLE_SLOW = '<img src="/__SLOW__/shot.png" alt="" style="position:fixed;width:1px;height:1px;opacity:0">'

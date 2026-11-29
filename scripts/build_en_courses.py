@@ -91,8 +91,8 @@ COURSES = [
     },
     {
         "slug": "dawcourse", "name": "Producing in a DAW", "eyebrow": "Production", "icon": "🎛",
-        "lead": "Twenty-four hands-on lessons in the browser studio on this site: "
-                "arranging, MIDI, virtual instruments, mixing and export.",
+        "lead": "Thirty-five hands-on lessons in the browser studio on this site: "
+                "recording, MIDI, virtual instruments, arranging, mixing, mastering and video.",
         "cta": ("/tools/daw/", "Open the studio"),
         "factor": 2.0,
         "groups": [],

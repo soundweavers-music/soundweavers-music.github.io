@@ -15,6 +15,8 @@ getBoundingClientRect 回報出來的結果。以前的版本把座標寫死在�
     ('a', x1, y1, x2, y2)               箭頭
     ('t', x, y, 文字)                   小字標籤
 
+視窗是 1400×840（capture.py 的 W、H）。
+
 用法：python scripts/daw_shots/figures.py [圖 id ...]
 """
 import json
@@ -49,84 +51,142 @@ def font(size):
     return ImageFont.load_default()
 
 
+def L(cn, en):
+    return en if EN else cn
+
+
 FIGS = [
-    # ── 第 1 堂：介面五大區 ─────────────────────────────────
+    # ── 第 1 堂：五個區塊與播放控制 ──────────────────────────────
     dict(id="daw-01-areas", shot="overview", box=[0, 0, 1400, 840],
-         marks=[("n", 480, 28, "1"), ("n", 178, 106, "2"), ("n", 232, 690, "3"),
-                ("n", 472, 104, "4"), ("n", 700, 826, "5")]),
-    dict(id="daw-01-transport", shot="overview", box=[596, 0, 470, 56],
-         marks=[("r", (611, 4, 241, 46))]),
-    dict(id="daw-01-head", shot="overview", box=("sel", ".thead", 0, 10), marks=[]),
+         marks=[("n", 520, 157, "1"), ("n", 96, 300, "2"), ("n", 300, 300, "3"),
+                ("n", 700, 157, "4"), ("n", 1050, 828, "5")]),
+    dict(id="daw-01-transport", shot="overview", box=[570, 0, 300, 52],
+         marks=[("r", (580, 3, 270, 44))]),
+    dict(id="daw-01-switch", shot="overview", box=[900, 50, 500, 48],
+         marks=[("r", (1258, 52, 140, 44))]),
 
-    # ── 第 2 堂：專案與存檔 ─────────────────────────────────
-    dict(id="daw-02-project", shot="overview", box=[0, 0, 780, 56],
-         marks=[("r", (46, 10, 126, 36)), ("r", (160, 4, 64, 48))]),
+    # ── 第 2 堂：三個選單與快捷鍵 ───────────────────────────────
+    dict(id="daw-02-menus", shot="overview", box=[0, 0, 780, 52],
+         marks=[("r", (46, 6, 120, 42)), ("r", (176, 6, 76, 42)), ("r", (262, 6, 106, 42))]),
+    dict(id="daw-02-settings", shot="settings-menu", box=[130, 0, 640, 430], marks=[]),
+    dict(id="daw-02-shortcuts", shot="shortcuts", box=[700, 0, 700, 700], marks=[]),
 
-    # ── 第 3 堂：時間軸與對齊 ───────────────────────────────
-    dict(id="daw-03-ruler", shot="overview", box=[60, 44, 760, 170],
-         marks=[("r", (91, 47, 56, 42)), ("r", (428, 90, 600, 64))]),
+    # ── 第 3 堂：軌道標頭與右鍵選單 ─────────────────────────────
+    dict(id="daw-03-head", shot="overview", box=[0, 172, 200, 66], marks=[]),
+    dict(id="daw-03-menu", shot="track-menu", box=[296, 186, 230, 240], marks=[]),
 
-    # ── 第 4 堂：軌道 ─────────────────────────────────────
-    dict(id="daw-04-track", shot="overview", box=("sel", ".thead", 0, 12), marks=[]),
+    # ── 第 4 堂：專案與存檔 ────────────────────────────────────
+    dict(id="daw-04-name", shot="overview", box=[0, 0, 400, 52],
+         marks=[("r", (44, 10, 330, 34))]),
+    dict(id="daw-04-file", shot="file-menu", box=[0, 0, 560, 470], marks=[]),
 
-    # ── 第 5 堂：匯入音檔 ──────────────────────────────────
-    dict(id="daw-05-import", shot="overview", box=[428, 538, 900, 275],
-         marks=[("R", (444, 656, 868, 130)),
-                ("t", (462, 692, "Drag the file onto an empty part of a track" if EN
-                       else "把檔案拖到軌道的空白處"))]),
+    # ── 第 5 堂：匯入 ─────────────────────────────────────────
+    dict(id="daw-05-drop", shot="overview", box=[420, 300, 900, 480], marks=[]),
+    dict(id="daw-05-hint", shot="overview", box=[420, 300, 900, 300], marks=[]),
+    dict(id="daw-05-clip", shot="overview", box=[0, 170, 200, 330], marks=[]),
 
-    # ── 第 6 堂：錄音 ─────────────────────────────────────
-    dict(id="daw-06-record", shot="overview", box=("sel", ".thead", 0, 12),
-         marks=[("r", (222, 180, 108, 28))]),
-    dict(id="daw-06-transport", shot="overview", box=[700, 0, 140, 56],
-         marks=[("r", (763, 4, 51, 46))]),
+    # ── 第 6 堂：片段編輯 ─────────────────────────────────────
+    dict(id="daw-06-clip", shot="overview", box=[420, 170, 900, 210], marks=[]),
+    dict(id="daw-06-fade", shot="overview", box=[420, 170, 700, 130], marks=[]),
+    dict(id="daw-06-split", shot="clip-menu", box=[420, 170, 900, 210], marks=[]),
 
-    # ── 第 9 堂：鋼琴捲簾怎麼讀（英文版補的，中文版那張是舊腳本畫的）──────
-    # 不疊字：紅標貼上去會壓住音符，這張乾淨的就好，讀法交給課文說明
-    dict(id="daw-09-pr", shot="pianoroll", box=[0, 500, 1400, 340], marks=[]),
+    # ── 第 7 堂：錄音 ─────────────────────────────────────────
+    dict(id="daw-07-rec", shot="overview", box=[0, 160, 830, 250], marks=[]),
+    dict(id="daw-07-meter", shot="overview", box=[0, 800, 1400, 40], marks=[]),
 
-    # ── 第 8 堂：片段編輯 ─────────────────────────────────
-    dict(id="daw-08-clip", shot="overview", box=[428, 280, 620, 72],
-         marks=[("r", (432, 284, 580, 52))]),
+    # ── 第 8 堂：延遲與裝置 ───────────────────────────────────
+    dict(id="daw-08-latency", shot="overview", box=[520, 800, 560, 40], marks=[]),
+    dict(id="daw-08-devices", shot="dlg-devices", box=("sel", "#dlgDevices", 0, 12), marks=[]),
 
-    # ── 第 9／10 堂：MIDI 與音色 ───────────────────────────
-    dict(id="daw-10-instrument", shot="overview", box=("sel", ".thead", 0, 12),
-         marks=[("r", (356, 154, 70, 28))]),
-    dict(id="daw-10-banks", shot="dlg-banks", box=("sel", "#dlgBanks", 0, 10), marks=[]),
+    # ── 第 9 堂：時間伸縮與人聲對齊 ─────────────────────────────
+    dict(id="daw-09-stretch", shot="stretch", box=[330, 110, 680, 420], marks=[]),
+    dict(id="daw-09-align", shot="align", box=[330, 60, 720, 560], marks=[]),
 
-    # ── 第 11 堂：和弦軌 ──────────────────────────────────
-    dict(id="daw-11-chords", shot="chords", box=[0, 60, 950, 700],
-         marks=[("r", (428, 118, 904, 40)), ("r", (4, 366, 191, 340))]),
+    # ── 第 10／11 堂：鋼琴捲簾 ────────────────────────────────
+    dict(id="daw-10-pr", shot="pianoroll", box=[0, 386, 1378, 434], marks=[]),
+    dict(id="daw-10-vel", shot="pianoroll", box=[0, 700, 1378, 120], marks=[]),
+    dict(id="daw-11-tools", shot="pianoroll", box=[690, 386, 490, 34], marks=[]),
+    dict(id="daw-11-help", shot="piano-help", box=[0, 386, 1378, 434], marks=[]),
 
-    # ── 第 12 堂：自動伴奏 ────────────────────────────────
-    dict(id="daw-12-arranger", shot="arranger", box=("sel", ".arr-win", 0, 12), marks=[]),
+    # ── 第 12–14 堂：音色與音色庫 ──────────────────────────────
+    dict(id="daw-12-inst", shot="overview", box=[0, 170, 200, 420], marks=[]),
+    dict(id="daw-12-sf2", shot="overview", box=[0, 520, 200, 320], marks=[]),
+    dict(id="daw-13-picker", shot="zy", box=[205, 95, 990, 650], marks=[]),
+    dict(id="daw-13-cats", shot="zy", box=[215, 195, 970, 300], marks=[]),
+    dict(id="daw-13-macros", shot="zy-patch", box=[0, 440, 200, 300], marks=[]),
+    dict(id="daw-14-banks", shot="dlg-banks", box=("sel", "#dlgBanks", 0, 12), marks=[]),
+    dict(id="daw-14-load", shot="load", box=[955, 555, 445, 285], marks=[]),
 
-    # ── 第 13-17 堂：效果器面板 ────────────────────────────
-    dict(id="daw-13-eq", shot="fx-eq", box=("sel", ".fx-panel", 0, 12), marks=[]),
-    dict(id="daw-14-comp", shot="fx-comp", box=("sel", ".fx-panel", 0, 12), marks=[]),
-    dict(id="daw-15-tune", shot="fx-tune", box=("sel", ".fx-panel", 0, 12), marks=[]),
-    dict(id="daw-16-harm", shot="fx-harm", box=("sel", ".fx-panel", 0, 12), marks=[]),
-    dict(id="daw-17-reverb", shot="fx-reverb", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    # ── 第 15 堂：和弦軌 ─────────────────────────────────────
+    dict(id="daw-15-lane", shot="overview", box=[420, 120, 900, 110], marks=[]),
+    dict(id="daw-15-detect", shot="chords", box=[0, 170, 200, 470], marks=[]),
+    dict(id="daw-15-menu", shot="chord-menu", box=[820, 165, 400, 380], marks=[]),
 
-    # ── 第 18 堂：混音台 ──────────────────────────────────
-    dict(id="daw-18-mixer", shot="mixer", box=("sel", "#mixer", 0, 6),
-         marks=[("r", (4, 456, 84, 352)), ("r", (1310, 456, 84, 352))]),
+    # ── 第 16 堂：段落軌 ─────────────────────────────────────
+    dict(id="daw-16-lane", shot="overview", box=[420, 120, 900, 110], marks=[]),
+    dict(id="daw-16-menu", shot="section-menu", box=[830, 40, 380, 660], marks=[]),
 
-    # ── 第 19 堂：自動化 ──────────────────────────────────
-    dict(id="daw-19-auto", shot="automation", box=[196, 150, 820, 210],
-         marks=[("r", (432, 262, 900, 56))]),
+    # ── 第 17–19 堂：自動伴奏 ────────────────────────────────
+    dict(id="daw-17-win", shot="arranger", box=("sel", ".arr-win", 0, 10), marks=[]),
+    dict(id="daw-17-keys", shot="arranger", box=[80, 470, 1220, 190], marks=[]),
+    dict(id="daw-18-style", shot="arranger", box=[80, 20, 420, 640], marks=[]),
+    dict(id="daw-18-seg", shot="arranger", box=[500, 20, 800, 130], marks=[]),
+    dict(id="daw-19-parts", shot="arranger", box=[80, 200, 1220, 260], marks=[]),
+    dict(id="daw-19-rec", shot="arranger", box=[430, 55, 850, 110], marks=[]),
 
-    # ── 第 21-24 堂：電子琴進階、智慧編曲與創作 ─────────────
-    dict(id="daw-21-sections", shot="arranger", box=[60, 40, 1120, 520], marks=[]),
-    dict(id="daw-23-tabs", shot="ai", box=[210, 340, 1035, 175], marks=[]),
-    dict(id="daw-23-analyze", shot="ai", box=[210, 385, 1035, 250], marks=[]),
-    dict(id="daw-24-chords", shot="ai-compose", box=[205, 455, 1045, 330], marks=[]),
-    dict(id="daw-24-compose", shot="ai-compose", box=[205, 350, 1045, 520], marks=[]),
+    # ── 第 20／21 堂：智慧編曲與創作 ──────────────────────────
+    dict(id="daw-20-tabs", shot="ai", box=[210, 340, 1035, 175], marks=[]),
+    dict(id="daw-20-analyze", shot="ai", box=[210, 385, 1035, 300], marks=[]),
+    dict(id="daw-20-plan", shot="ai-arrange", box=[205, 340, 1045, 400], marks=[]),
+    dict(id="daw-21-form", shot="ai-compose", box=[205, 330, 1045, 420], marks=[]),
+    dict(id="daw-21-chords", shot="ai-compose", box=[205, 450, 1045, 330], marks=[]),
+    dict(id="daw-21-melody", shot="ai-compose", box=[0, 170, 1400, 300], marks=[]),
 
-    # ── 第 20 堂：母帶與輸出 ───────────────────────────────
-    dict(id="daw-20-master", shot="master", box=("sel", "#masterPanel", 0, 6), marks=[]),
+    # ── 第 22–25 堂：效果器 ─────────────────────────────────
+    dict(id="daw-22-slot", shot="overview", box=[0, 170, 200, 420], marks=[]),
+    dict(id="daw-22-menu", shot="fx-menu", box=[360, 55, 760, 700], marks=[]),
+    dict(id="daw-22-vis", shot="fx-comp", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-23-eq", shot="fx-eq", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-23-band", shot="fx-eq", box=[381, 65, 620, 330], marks=[]),
+    dict(id="daw-24-comp", shot="fx-comp", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-24-mb", shot="fx-mbcomp", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-25-reverb", shot="fx-reverb", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-25-width", shot="fx-width", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-25-delay", shot="fx-delay", box=("sel", ".fx-panel", 0, 12), marks=[]),
 
-    # ── 課程封面圖（每個檔案開頭那一張，整螢幕）────────────────
+    # ── 第 26／27 堂：混音台與自動化 ──────────────────────────
+    dict(id="daw-26-mixer", shot="mixer", box=("sel", "#mixer", 0, 6), marks=[]),
+    dict(id="daw-26-send", shot="mixer", box=[0, 500, 760, 320], marks=[]),
+    dict(id="daw-27-auto", shot="automation", box=[190, 172, 900, 170], marks=[]),
+    dict(id="daw-27-tip", shot="auto-height", box=[190, 172, 900, 190], marks=[]),
+
+    # ── 第 28–30 堂：人聲 ───────────────────────────────────
+    dict(id="daw-28-tune", shot="fx-tune", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-28-live", shot="fx-tune", box=[376, 372, 630, 206], marks=[]),
+    dict(id="daw-29-editor", shot="note-editor", box=[205, 55, 840, 530], marks=[]),
+    dict(id="daw-29-bar", shot="note-editor", box=[205, 85, 1040, 46], marks=[]),
+    dict(id="daw-30-harm", shot="fx-harm", box=("sel", ".fx-panel", 0, 12), marks=[]),
+    dict(id="daw-30-hq", shot="fx-harm", box=[376, 63, 630, 96], marks=[]),
+
+    # ── 第 31／32 堂：呼吸聲與分離 ────────────────────────────
+    dict(id="daw-31-menu", shot="track-menu-audio", box=[296, 478, 230, 230], marks=[]),
+    dict(id="daw-31-auto", shot="breath", box=[404, 168, 566, 366], marks=[]),
+    dict(id="daw-32-menu", shot="clip-menu", box=[560, 160, 620, 400], marks=[]),
+    dict(id="daw-32-demucs", shot="demucs", box=[300, 80, 800, 500], marks=[]),
+
+    # ── 第 33 堂：母帶與輸出 ─────────────────────────────────
+    dict(id="daw-33-master", shot="master", box=("sel", "#masterPanel", 0, 6), marks=[]),
+    dict(id="daw-33-album", shot="album", box=[120, 60, 1160, 720], marks=[]),
+    dict(id="daw-33-export", shot="export", box=("sel", "#dlgExport", 0, 12), marks=[]),
+
+    # ── 第 34／35 堂：影片、字幕與影像編輯 ────────────────────
+    dict(id="daw-34-tracks", shot="visual", box=[190, 540, 900, 190], marks=[]),
+    dict(id="daw-34-preview", shot="preview", box=[205, 500, 470, 320], marks=[]),
+    dict(id="daw-35-filter", shot="vid-filter", box=[1090, 45, 300, 690], marks=[]),
+    dict(id="daw-35-trans", shot="vid-trans", box=[1082, 40, 314, 706], marks=[]),
+    dict(id="daw-35-export", shot="export", box=("sel", "#dlgExport", 0, 12), marks=[]),
+
+    # ── 課程封面（每個檔案開頭那一張，整螢幕）────────────────
     dict(id="course-overview", shot="overview", box=[0, 0, 1400, 840], marks=[]),
     dict(id="course-chords", shot="chords0", box=[0, 0, 1400, 840], marks=[]),
     dict(id="course-arranger", shot="arranger", box=[0, 0, 1400, 840], marks=[]),
@@ -134,10 +194,12 @@ FIGS = [
     dict(id="course-tune", shot="fx-tune", box=[0, 0, 1400, 840], marks=[]),
     dict(id="course-mixer", shot="mixer", box=[0, 0, 1400, 840], marks=[]),
     dict(id="course-master", shot="master", box=[0, 0, 1400, 840], marks=[]),
-    dict(id="course-piano", shot="piano", box=[0, 0, 1400, 840], marks=[]),
+    dict(id="course-piano", shot="pianoroll", box=[0, 0, 1400, 840], marks=[]),
     dict(id="course-album", shot="album", box=[0, 0, 1400, 840], marks=[]),
+    dict(id="course-sections", shot="sections", box=[0, 0, 1400, 840], marks=[]),
+    dict(id="course-zy", shot="zy", box=[0, 0, 1400, 840], marks=[]),
+    dict(id="course-video", shot="vid-edit", box=[0, 0, 1400, 840], marks=[]),
 ]
-
 
 
 def load_meta(shot):
@@ -184,11 +246,11 @@ def badge(draw, x, y, text, f, r=17):
 def arrow(draw, x1, y1, x2, y2, width=4):
     draw.line([x1, y1, x2, y2], fill=RED, width=width)
     ang = math.atan2(y2 - y1, x2 - x1)
-    L, Wd = 16, 9
+    L_, Wd = 16, 9
     draw.polygon([
         (x2, y2),
-        (x2 - L * math.cos(ang) + Wd * math.sin(ang), y2 - L * math.sin(ang) - Wd * math.cos(ang)),
-        (x2 - L * math.cos(ang) - Wd * math.sin(ang), y2 - L * math.sin(ang) + Wd * math.cos(ang)),
+        (x2 - L_ * math.cos(ang) + Wd * math.sin(ang), y2 - L_ * math.sin(ang) - Wd * math.cos(ang)),
+        (x2 - L_ * math.cos(ang) - Wd * math.sin(ang), y2 - L_ * math.sin(ang) + Wd * math.cos(ang)),
     ], fill=RED)
 
 
@@ -227,9 +289,8 @@ def render(fig):
         kind = m[0]
         if kind in ("r", "s", "R", "S"):
             x, y, w, h = box_of_mark(m[1])
-            if kind in ("R", "S") or True:
-                rounded(d, [px(x - bx), px(y - by), px(w), px(h)], px(7), RED,
-                        max(2, int(px(1.6))))
+            rounded(d, [px(x - bx), px(y - by), px(w), px(h)], px(7), RED,
+                    max(2, int(px(1.6))))
         elif kind == "n":
             x, y, text = (m[1] if len(m) == 2 else m[1:])
             badge(d, px(x - bx), px(y - by), text, f)
@@ -252,22 +313,26 @@ def main():
     for fig in FIGS:
         if wanted and fig["id"] not in wanted:
             continue
-        im = render(fig)
+        try:
+            im = render(fig)
+        except SystemExit as e:
+            print("  ! " + str(e))
+            continue
         p = OUT / (fig["id"] + ".webp")
         im.save(p, quality=88, method=6)
         made.append((fig["id"], im.size, p.stat().st_size // 1024))
     for cid, size, kb in made:
         print(f"  {cid:18s} {size[0]}x{size[1]}  {kb} KB")
 
-    cols, cw = 3, 660
+    cols, cw = 2, 700
     rows = (len(made) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * cw, rows * 420), "#151515")
+    sheet = Image.new("RGB", (cols * cw, rows * 460), "#151515")
     for i, (cid, _, _) in enumerate(made):
         im = Image.open(OUT / (cid + ".webp"))
-        im.thumbnail((cw - 10, 380))
-        sheet.paste(im, ((i % cols) * cw + 5, (i // cols) * 420 + 5))
-    sheet.save(RAW.parent / "_figs.png")
-    print(f"{len(made)} 張 → work/daw-shots/_figs.png")
+        im.thumbnail((cw - 12, 420))
+        sheet.paste(im, ((i % cols) * cw + 6, (i // cols) * 460 + 6))
+    sheet.save(RAW.parent / ("_figs-en.png" if EN else "_figs.png"))
+    print(f"{len(made)} 張 → work/daw-shots/_figs{' -en' if EN else ''}.png")
 
 
 if __name__ == "__main__":

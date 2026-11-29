@@ -51,12 +51,12 @@ EXTRA_LINKS = {
 }
 # /tools/daw/learn/NN/ 是中文的 DAW 課程，英文版是 build_en_courses.py 建的
 # /en/dawcourse/chNN/。同樣的內容不再翻第二份：英文站那邊直接轉址過去。
-for _n in range(1, 25):
+for _n in range(1, 36):
     EXTRA_LINKS["/tools/daw/learn/%02d/" % _n] = "/en/dawcourse/ch%02d/" % _n
     EXTRA_LINKS["/tools/daw/learn/%02d" % _n] = "/en/dawcourse/ch%02d/" % _n
 
 DAW_LESSON = re.compile(r"tools/daw/learn/(\d+)")
-REDIRECT_KEYS = {"tools__daw__learn"} | {"tools__daw__learn__%02d" % n for n in range(1, 25)}
+REDIRECT_KEYS = {"tools__daw__learn"} | {"tools__daw__learn__%02d" % n for n in range(1, 36)}
 
 # 這些區塊已經有專門的英文建置程式（build_en_courses.py）：章節頁在
 # /en/<課程>/chNN/，目錄頁在 /en/<課程>/。不要再翻一份放 /en/<課程>/NN/，

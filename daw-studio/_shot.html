@@ -15,9 +15,12 @@
 <script src="js/theme-boot.js"></script>
 <script src="../assets/vendor/jszip.min.js" defer></script>
 <script type="module" src="js/main.js"></script>
-  <link id="builtinPiano" rel="prefetch" as="fetch" href="../assets/daw-bank/builtin-piano.sf2" crossorigin="anonymous">
-  <link id="builtinStrings" rel="prefetch" as="fetch" href="../assets/daw-bank/builtin-strings.sf2" crossorigin="anonymous">
-  <link id="builtinBank" rel="prefetch" as="fetch" href="../assets/daw-bank/builtin-gm.sf2" crossorigin="anonymous">
+  <!-- 內建音色庫的網址：只是「放網址的地方」（建置時 ../ 會改寫成絕對路徑）。
+       不用 rel=prefetch：瀏覽器會自己再下載一次，而且不管這台電腦是不是已經存了（每次開頁面多抓 65 MB）。
+       真正的下載交給 soundbank.js（有進度條、會先看本機有沒有）。 -->
+  <link id="builtinPiano" rel="alternate" type="application/x-soundfont" href="../assets/daw-bank/builtin-piano.sf2">
+  <link id="builtinStrings" rel="alternate" type="application/x-soundfont" href="../assets/daw-bank/builtin-strings.sf2">
+  <link id="builtinBank" rel="alternate" type="application/x-soundfont" href="../assets/daw-bank/builtin-gm.sf2">
 </head>
 <body>
 <img src="/__SLOW__/shot.png" alt="" style="position:fixed;width:1px;height:1px;opacity:0">
@@ -83,6 +86,7 @@
       <button class="tbtn ghost vb" id="btnMaster" title="母帶處理與響度表 (Shift+M)"><i>◎</i><span>母帶</span><kbd class="k">⇧M</kbd></button>
       <button class="tbtn ghost vb" id="btnArranger" title="自動伴奏電子琴：左手和弦、段落與過門"><i>♫</i><span>伴奏</span></button>
       <button class="tbtn ghost vb" id="btnAI" title="智慧編曲：旋律自動配和弦、依和弦軌一鍵編成整首伴奏 MIDI"><i>✦</i><span>智慧編曲</span></button>
+      <button class="tbtn ghost vb" id="btnSmartMix" title="智慧混音：先問你幾個偏好，再分析每一軌的頻譜、噪聲與呼吸聲，算出 EQ、壓縮、空間與音量"><i>◈</i><span>智慧混音</span></button>
       <button class="tbtn ghost vb" id="btnAlbum" title="專輯母帶：批次處理多首歌（母帶、統一響度、淡入淡出）"><i>◫</i><span>專輯</span></button>
       <button class="tbtn ghost vb" id="btnPreview" title="預覽：影片、文字與字幕畫面 (V)"><i>▷</i><span>預覽</span><kbd class="k">V</kbd></button>
       <button class="tbtn ghost vb auto" id="btnAuto" title="自動化曲線 (A)：音量、左右、Send 隨時間變化"><i>∿</i><span>自動化</span><kbd class="k">A</kbd></button>
@@ -188,6 +192,31 @@
       </div>
     </div>
     <footer><button class="tbtn primary" value="close">完成</button></footer>
+  </form>
+</dialog>
+
+<dialog id="dlgSynth" class="wide">
+  <form method="dialog">
+    <header>織音合成器<span style="color:var(--tx2);font-weight:400">內建 <b id="zyCount">200+</b> 種音色，即時合成、不用下載</span></header>
+    <div class="dbody zy-body">
+      <div class="zy-top">
+        <input id="zySearch" class="zy-search" type="search" placeholder="搜尋：鋼琴、弦樂、808、箏…" aria-label="搜尋音色">
+        <button type="button" class="tbtn ghost" id="zyTry">試聽</button>
+      </div>
+      <div id="zyCats" class="zy-cats"></div>
+      <div class="zy-main">
+        <div id="zyList" class="zy-list"></div>
+        <aside class="zy-prev" id="zyPrev"></aside>
+      </div>
+      <div class="zy-kb-bar"><span>虛擬鋼琴</span>
+        <button type="button" class="tbtn ghost" id="zyOctDn" title="低八度（Z）">◀</button><b id="zyOct">C3–C5</b>
+        <button type="button" class="tbtn ghost" id="zyOctUp" title="高八度（X）">▶</button>
+        <em>點琴鍵下方比較大聲；電腦鍵盤 A–; 白鍵、W E T Y U O P 黑鍵</em></div>
+      <div id="zyKb" class="zy-kb" aria-label="虛擬鋼琴"></div>
+      <p class="note">音色是在你的電腦上即時算出來的（波表、FM、撥弦物理模型、共振峰），不需要音色庫檔案。
+        挑好之後按下方「套用」，軌道就能用這個音色彈奏、錄音與輸出。</p>
+    </div>
+    <footer><button class="tbtn ghost" value="cancel">取消</button><button class="tbtn primary" value="ok" id="zyUse">套用</button></footer>
   </form>
 </dialog>
 
