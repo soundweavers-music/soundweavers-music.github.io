@@ -6,6 +6,7 @@ import { scheduleNote, startVoice, PRESETS } from './synth.js';
 import { ZY_PATCHES, ZY_CATS } from './zy-patches.js';
 import { zyArt } from './zy-art.js';
 import { MACROS } from './zy-synth.js';
+import { addInputHook } from './midi-input.js';
 import { isEN, t, registerTerms } from './i18n.js';
 import { toast } from './util.js';
 
@@ -55,6 +56,10 @@ export function openSynthPicker(trackId) {
   curTrack = trackId;
   const t = store.track(trackId);
   picked = t && t.instrument && t.instrument.startsWith('zy:') ? t.instrument.slice(3) : null;
+  if (!dlg.dataset.boundClose) {
+    dlg.dataset.boundClose = '1';
+    dlg.addEventListener('close', () => kbAllOff());
+  }
   renderCats();
   renderList();
   renderPreview();
@@ -206,6 +211,18 @@ function velAt(el, e) {
 function initKb() {
   const box = $('zyKb');
   if (!box) return;
+  // 開著音色瀏覽器時，外接 MIDI／電腦鍵盤彈的是「反白的那個音色」：
+  // 用輸入 hook 攔下來，直接走 kbOn（同一條試聽路徑，虛擬琴鍵也會亮），
+  // 這樣預覽不會寫回軌道、也不會被錄進去。
+  addInputHook({
+    note(on, midi, vel) {
+      const dlg = $('dlgSynth');
+      if (!dlg || !dlg.open || !picked || !curTrack) return false;
+      if (on) kbOn(Math.max(0, Math.min(127, midi)), vel, 'midi');
+      else kbOff(Math.max(0, Math.min(127, midi)));
+      return true;
+    },
+  });
   renderKb();
   box.addEventListener('pointerdown', e => {
     const k = e.target.closest('[data-m]');

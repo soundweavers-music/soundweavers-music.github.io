@@ -1858,7 +1858,7 @@ export const EN = {
  "有影片的段落會逐格算圖，比輸出音檔慢很多。": "Sections with video render frame by frame, much slower than audio-only export.",
  "點一個音色試聽，再用下面的虛擬鋼琴彈彈看。": "Click a sound to preview, then try playing it on the virtual piano below.",
  "內建 232 種音色，即時合成、不用下載": "232 built-in sounds, synthesized in real time — no downloads needed.",
- "已用 7 秒 剩約 不到 1 秒 99%": "Used 7s  Remaining <1s  99%",
+ "已用 7 秒 剩約 不到 1 秒 99%": "Elapsed 7s  Remaining <1s  99%",
  "影像編輯…（濾鏡／調色／轉場／淡入淡出）": "Video editing… (filters / color / transitions / fades)",
  "編碼器沒有給 avcC，無法封裝 MP4": "Encoder didn't provide avcC, can't mux MP4",
  "編輯：復原、剪下、複製、貼上、刪除、全選": "Edit: Undo, Cut, Copy, Paste, Delete, Select All",
@@ -1895,7 +1895,7 @@ export const EN = {
  "在第 3 小節新增段落": "Added section at bar 3",
  "已把 5 段寫進段落軌": "Wrote 5 sections to arrangement track",
  "已暫存 下午09:12": "Saved at 9:12 PM",
- "已用 12 秒 57%": "Used 12s  57%",
+ "已用 12 秒 57%": "Elapsed 12s  57%",
  "沒有載入，先用合成音色": "Not loaded, using synth sounds",
  "示範：卡農（D 大調）": "Demo: Canon in D",
  "聲音編碼中（AAC）…": "Encoding audio (AAC)…",
@@ -2389,5 +2389,8 @@ export const EN = {
  "鋼弦吉他與鈴鼓為主，副歌加鋼琴點綴、低音提琴墊底；咖啡廳、戶外、廣告配樂。": "Steel-string guitar and tambourine as main; piano accents in the chorus, upright bass underneath; café, outdoor, commercial.",
  "木吉他（指彈・鋼弦）": "Acoustic Guitar (Fingerstyle, Steel String)",
  "木吉他（刷弦）": "Acoustic Guitar (Strumming)",
- "木吉他（悶音）": "Acoustic Guitar (Muted)"
+ "木吉他（悶音）": "Acoustic Guitar (Muted)",
+ "開著這個視窗時，接上的 MIDI 鍵盤或電腦鍵盤（Caps Lock）彈的都是": "While this window is open, notes played on a connected MIDI keyboard or computer keyboard (Caps Lock) will play",
+ "的音色，不會改到軌道原本的設定。": "the selected instrument without changing the track's original settings.",
+ "目前反白": "Current selection"
 };
