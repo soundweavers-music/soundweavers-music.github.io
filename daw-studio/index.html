@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- connect-src 'self'：這個頁面只能讀取本站自己的程式檔（AI 模型的執行引擎），不能連到任何其他伺服器；本站是純靜態網站，沒有接收上傳的地方 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<!-- connect-src 'self' + Hugging Face：這個頁面只能讀取本站自己的程式檔，以及從 Hugging Face 下載 AI 模型（只下載、不上傳；GitHub Release 沒有 CORS，網頁不能直接下載，所以模型放 HF）。其他伺服器一律擋下；本站是純靜態網站，沒有接收上傳的地方 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.hf.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>織音AI線上編曲製作 — 免安裝、不上傳的瀏覽器 DAW</title>
 <meta name="description" content="在瀏覽器裡多軌錄音、編曲、混音與輸出。16 軌起跳、可錄音、讀取本機音檔、儲存專案；所有音訊只在你的電腦上處理，不會上傳到雲端。">
 <!--CANONICAL-->
@@ -83,6 +83,7 @@
       <button class="tbtn ghost vb" id="btnMaster" title="母帶處理與響度表 (Shift+M)"><i>◎</i><span>母帶</span><kbd class="k">⇧M</kbd></button>
       <button class="tbtn ghost vb" id="btnArranger" title="自動伴奏電子琴：左手和弦、段落與過門"><i>♫</i><span>伴奏</span></button>
       <button class="tbtn ghost vb" id="btnAI" title="智慧編曲：旋律自動配和弦、依和弦軌一鍵編成整首伴奏 MIDI"><i>✦</i><span>智慧編曲</span></button>
+      <button class="tbtn ghost vb" id="btnAceStep" title="AI 作曲：用文字描述風格、寫好歌詞，AI 產生一整首有人聲的歌，放進新軌道（ACE-Step 1.5，在你的電腦上算）"><i>✧</i><span>AI 作曲</span></button>
       <button class="tbtn ghost vb" id="btnSmartMix" title="智慧混音：先問你幾個偏好，再分析每一軌的頻譜、噪聲與呼吸聲，算出 EQ、壓縮、空間與音量"><i>◈</i><span>智慧混音</span></button>
       <button class="tbtn ghost vb" id="btnAlbum" title="專輯母帶：批次處理多首歌（母帶、統一響度、淡入淡出）"><i>◫</i><span>專輯</span></button>
       <button class="tbtn ghost vb" id="btnPreview" title="預覽：影片、文字與字幕畫面 (V)"><i>▷</i><span>預覽</span><kbd class="k">V</kbd></button>

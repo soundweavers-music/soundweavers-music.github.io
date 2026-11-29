@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- 本機測試頁（底線開頭不發佈）：載入真的 DAW，按「AI 作曲」，檢查視窗、標籤、段落、模型卡 -->
+<meta charset="utf-8">
+<title>acestep ui check</title>
+<iframe id="f" src="index.html#acestep" style="width:1400px;height:900px"></iframe>
+<script>
+const say = s => fetch('/__RESULT__', { method: 'POST', body: s });
+const errs = [];
+const f = document.getElementById('f');
+f.addEventListener('load', () => {
+  const w = f.contentWindow, d = f.contentDocument;
+  w.addEventListener('error', e => errs.push(e.message));
+  w.addEventListener('unhandledrejection', e => errs.push('rejection ' + (e.reason && e.reason.message || e.reason)));
+  const ce = w.console.error.bind(w.console);
+  w.console.error = (...a) => { errs.push('console.error ' + a.map(String).join(' ')); ce(...a); };
+  const cw = w.console.warn.bind(w.console);
+  w.console.warn = (...a) => { errs.push('console.warn ' + a.map(String).join(' ')); cw(...a); };
+  setTimeout(async () => {
+    try {
+      const btn = d.getElementById('btnAceStep');
+      say(`按鈕：${!!btn} ${btn ? btn.textContent.trim() : ''}`);
+      let win = d.querySelector('.acs-win');
+      if (!win && btn) { btn.click(); await new Promise(r => setTimeout(r, 400)); win = d.querySelector('.acs-win'); }
+      say(`視窗：${!!win}，可見 ${win && !win.closest('.aiw').classList.contains('hidden')}`);
+      const tags = d.querySelectorAll('.acs-tag').length, secs = d.querySelectorAll('.acs-sec').length;
+      say(`標籤 ${tags} 個、段落按鈕 ${secs} 個`);
+      // 點一個標籤 → 風格描述多了它；再點 → 拿掉
+      const cap = d.querySelector('.acs-caption'), t = [...d.querySelectorAll('.acs-tag')].find(b => b.dataset.tag === 'erhu');
+      const before = cap.value; t.click(); const after = cap.value; t.click();
+      say(`點標籤：${after.endsWith('erhu') && cap.value === before ? '加上又拿掉 ✓' : 'FAIL ' + JSON.stringify(after)}`);
+      // 插入段落
+      const ly = d.querySelector('.acs-lyrics'); ly.value = 'abc'; ly.selectionStart = ly.selectionEnd = 3;
+      d.querySelector('.acs-sec[data-s="[Chorus]"]').click();
+      say(`插入段落：${JSON.stringify(ly.value)}`);
+      // 等模型卡從「檢查中…」變成真正狀態（讀 IndexedDB 的 45 筆 meta，headless 下要幾秒）
+      const card = d.querySelector('.acs-model');
+      say(`剛開窗時產生按鈕 disabled（檢查中應該是 true）：${d.querySelector('.acs-go').disabled}`);
+      const t0 = Date.now();
+      while (Date.now() - t0 < 40000 && /檢查中/.test(card.querySelector('.zmodel-state')?.textContent || ''))
+        await new Promise(r => setTimeout(r, 300));
+      say(`模型卡（等了 ${((Date.now() - t0) / 1000).toFixed(1)} 秒）：${card.querySelector('.zmodel-name')?.textContent}｜${card.querySelector('.zmodel-state')?.textContent}｜${card.querySelector('.zmodel-go')?.textContent}｜${card.querySelector('.zmodel-meta')?.textContent}`);
+      say(`產生按鈕 disabled：${d.querySelector('.acs-go').disabled}；.acs-main 有 soon：${d.querySelector('.acs-main').classList.contains('soon')}`);
+      say(`預估：${d.querySelector('.acs-est').textContent.slice(0, 60)}`);
+      const tst = d.getElementById('toast');
+      say(`吐司：#toast = ${JSON.stringify(tst?.textContent)} / ${tst?.dataset.kind} / show=${tst?.classList.contains('show')}`);
+      // 直接問模型中心：45 個檔到底缺幾個、缺多少
+      const ZM = w.ZhiyinModels;
+      if (ZM) {
+        const st = await ZM.status(await ZM.groupKeys('acestep-core'));
+        say(`模型中心：有 ${st.have.length}、缺 ${st.missing.length}（過期 ${st.stale.length}）、要下載 ${ZM.fmtSize(st.missingBytes)}`);
+        // 量 status() 的時間：是不是跟模型檔大小成正比（metaOf 把整個 buffer 讀出來？）
+        const keys = await ZM.groupKeys('acestep-core');
+        const big = keys.find(k => k.includes('lm-head')), small = keys.find(k => k.includes('lm-config'));
+        for (const k of [small, big, keys[3]]) {
+          const t = performance.now(); await ZM.status([k]);
+          say(`status 1 個檔 ${k}（${ZM.fmtSize((await ZM.manifest())[k].size)}）：${(performance.now() - t).toFixed(0)} ms`);
+        }
+        let t = performance.now(); await ZM.status(keys);
+        say(`status 45 個檔：${(performance.now() - t).toFixed(0)} ms`);
+        t = performance.now(); await ZM.status(keys);
+        say(`再一次 45 個檔：${(performance.now() - t).toFixed(0)} ms`);
+        // 按鈕狀態要跟模型狀態一致：缺檔就要 disabled（UI 是非同步算的，等一下）
+        const want = st.missing.length > 0, t1 = Date.now();
+        while (Date.now() - t1 < 20000 && d.querySelector('.acs-go').disabled !== want)
+          await new Promise(r => setTimeout(r, 200));
+        const dis = d.querySelector('.acs-go').disabled, soon = d.querySelector('.acs-main').classList.contains('soon');
+        say(dis === want && soon === want
+          ? `✓ 缺 ${st.missing.length} 個檔 → 產生按鈕 disabled=${dis}、soon=${soon}`
+          : `FAIL 缺 ${st.missing.length} 個檔，產生按鈕 disabled=${dis}、soon=${soon}（應該 ${want}）`);
+      } else say('FAIL 找不到 window.ZhiyinModels');
+      say(errs.length ? 'FAIL 頁面錯誤：' + errs.join(' | ') : 'OK');
+    } catch (e) { say('FAIL ' + e.stack); }
+    say('DONE');
+  }, 2500);
+});
+</script>

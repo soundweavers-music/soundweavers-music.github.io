@@ -1,0 +1,381 @@
+// ACE-Step 1.5 turbo 瀏覽器推論（onnxruntime-web，WebGPU 優先、wasm 備援）
+//
+// 流程跟官方 handler（acestep/inference.py → generate_music）一致，且已在 Colab 用同一批 ONNX 檔驗證過
+// （work/acestep_spike/colab/round4.py 的 stage_reference，中間值在 golden4/）：
+//   1. 文字：SFT prompt（cover 指令＋caption＋metas）→ 嵌入表 → qwen3_text_q8 → cond_lyric（text_projector）
+//      歌詞：「# Languages / # Lyric」→ 同一張嵌入表 → cond_lyric（lyric_encoder）
+//      條件 = [歌詞, 固定音色向量(沒參考音檔時), 文字]
+//   2. 作曲 LM（0.6B）：chat prompt＋<think>{bpm/duration/keyscale/timesignature 的 YAML}</think>\n\n
+//      → 逐個產生「秒數×5」個音樂碼：CFG 2.0（無條件 prompt＝"NO USER INPUT"）、只在 64000 個有效碼上取樣、
+//        top-p 0.9（在溫度之前）、溫度 0.85
+//   3. 音樂碼 → fsq_decode → detokenizer → 25 Hz 提示（cover 模式：DiT 的 context 用它取代 src）
+//   4. DiT 8 步（shift 1：t = 1, .875 … .125）＋DCW（haar，low 0.05·t、high 0.02·(1−t)）
+//   5. VAE 分段解碼（256 格、左右各 64 格重疊）→ 48 kHz 立體聲；峰值 > 1 整段縮小
+//
+// 記憶體：不要同時載入全部（3.5 GB）。每一段用完就 release，只有 DiT 的 26 張圖在擴散時一起留著。
+import { QwenTokenizer, chatPrompt } from './tokenizer.js';
+
+export const SR = 48000, LAT_HZ = 25, CODE_HZ = 5, MAX_CODE = 64000;
+const SCHED = [1.0, 0.875, 0.75, 0.625, 0.5, 0.375, 0.25, 0.125];
+const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}\n\n# Metas\n${metas}<|endoftext|>\n`;
+const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';   // 有音樂碼 → 官方自動切成 cover
+const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
+// 文字編碼器：fp16 權重。int4 cosine 只有 0.939；8-bit MatMulNBits 在 onnxruntime-web 1.22 跑不了（WebGPU 建不起來、wasm 執行失敗）
+export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
+
+// ── 小工具 ──
+export function mulberry32(seed) {
+  let a = seed >>> 0;
+  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+export function randn(n, rnd) {
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i += 2) {
+    const u = Math.max(rnd(), 1e-12), v = rnd(), r = Math.sqrt(-2 * Math.log(u));
+    out[i] = r * Math.cos(2 * Math.PI * v);
+    if (i + 1 < n) out[i + 1] = r * Math.sin(2 * Math.PI * v);
+  }
+  return out;
+}
+
+// 官方 _format_metadata_as_cot：timesignature "x/4" 只留分子；純數字字串先轉 int 再 PyYAML dump（sort_keys）
+// 跟 Python 對照過：work/acestep_spike/browser/unit_check.html（yaml_golden.json）
+export function cotYaml({ bpm, duration, keyscale, timesignature }) {
+  const items = [];
+  const val = v => {
+    if (typeof v === 'number') return String(Math.round(v));
+    const s = String(v).trim();
+    return /^\d+$/.test(s) ? String(parseInt(s, 10)) : yamlStr(s);     // Python 的 str.isdigit() → int
+  };
+  if (bpm) items.push(['bpm', val(+bpm)]);
+  if (duration) items.push(['duration', val(+duration)]);
+  if (keyscale) items.push(['keyscale', val(keyscale)]);
+  if (timesignature) {
+    const ts = String(timesignature).trim();
+    items.push(['timesignature', val(ts.endsWith('/4') ? ts.split('/')[0] : ts)]);
+  }
+  return items.map(([k, v]) => `${k}: ${v}`).join('\n');
+}
+// PyYAML 的 plain scalar 規則（只處理這裡會出現的字串：調性、拍號）：
+//   要加單引號的：開頭是指示字元、含 ": " 或 " #"、前後有空白、會被讀成別的型別（數字、布林、null）
+function yamlStr(s) {
+  const needs = s === '' || /^[-?:,\[\]{}#&*!|>'"%@`\s]/.test(s) || /:\s|:$|\s#|\s$/.test(s) ||
+    /^(true|false|yes|no|on|off|null|~|y|n)$/i.test(s) || /^[-+]?(\d[\d_]*)?\.?\d+([eE][-+]?\d+)?$/.test(s);
+  return needs ? `'${s.replace(/'/g, "''")}'` : s;
+}
+export function metasText({ bpm, timesignature, keyscale, duration }) {
+  return `- bpm: ${bpm || 'N/A'}\n- timesignature: ${timesignature || 'N/A'}\n- keyscale: ${keyscale || 'N/A'}\n- duration: ${Math.round(duration)} seconds\n`;
+}
+
+// 嵌入表（int8＋每列 fp32 縮放）查表
+class Embed {
+  constructor(q, s, dim) { this.q = new Int8Array(q); this.s = new Float32Array(s); this.dim = dim; }
+  lookup(ids) {
+    const d = this.dim, out = new Float32Array(ids.length * d);
+    for (let i = 0; i < ids.length; i++) {
+      const r = ids[i], sc = this.s[r], o = i * d, b = r * d;
+      for (let j = 0; j < d; j++) out[o + j] = this.q[b + j] * sc;
+    }
+    return out;
+  }
+}
+
+// Haar DCW（官方 dcw_primitives.dcw_double，zero padding、J=1），沿時間軸；x/den: [T,64] 攤平
+export function haarDcw(x, den, T, t, low = 0.05, high = 0.02) {
+  const C = 64, H = Math.ceil(T / 2), out = new Float32Array(T * C), s2 = Math.SQRT1_2;
+  const a = t * low, b = (1 - t) * high;
+  for (let k = 0; k < H; k++) {
+    const i0 = 2 * k, i1 = 2 * k + 1, has1 = i1 < T;
+    for (let c = 0; c < C; c++) {
+      const xe = x[i0 * C + c], xo = has1 ? x[i1 * C + c] : 0, ye = den[i0 * C + c], yo = has1 ? den[i1 * C + c] : 0;
+      let xl = (xe + xo) * s2, xh = (xe - xo) * s2;
+      const yl = (ye + yo) * s2, yh = (ye - yo) * s2;
+      xl += a * (xl - yl); xh += b * (xh - yh);
+      out[i0 * C + c] = (xl + xh) * s2;
+      if (has1) out[i1 * C + c] = (xl - xh) * s2;
+    }
+  }
+  return out;
+}
+
+// RoPE（DiT：theta 1e6、head_dim 128），跟 Colab 匯出時一樣用 float64 算再轉 float32
+function rope(T2) {
+  const cos = new Float32Array(T2 * 128), sin = new Float32Array(T2 * 128);
+  for (let p = 0; p < T2; p++) for (let i = 0; i < 64; i++) {
+    const f = p / Math.pow(1e6, (2 * i) / 128), c = Math.cos(f), s = Math.sin(f);
+    cos[p * 128 + i] = cos[p * 128 + 64 + i] = c;
+    sin[p * 128 + i] = sin[p * 128 + 64 + i] = s;
+  }
+  return { cos, sin };
+}
+
+// ── 引擎 ──
+// files：async (name) => ArrayBuffer（從 IndexedDB 或網路），name 是 ai-models.json 裡的 file 名
+export class AceStep {
+  constructor(ort, files, { log = () => {}, ep = null } = {}) {
+    this.ort = ort; this.files = files; this.log = log;
+    this.ep = ep;                 // 'webgpu' | 'wasm'；null = 自動
+    this.sess = new Map();
+    this.tok = null; this.embT = null; this.embL = null; this.lmCfg = null;
+    this.timbre = null; this.silence = null;
+  }
+
+  async providers() {
+    if (this.ep) return [this.ep];
+    const ok = typeof navigator !== 'undefined' && navigator.gpu && await navigator.gpu.requestAdapter().catch(() => null);
+    this.ep = ok ? 'webgpu' : 'wasm';
+    return [this.ep];
+  }
+  async open(name, ep) {
+    const key = ep ? `${name}@${ep}` : name;
+    if (this.sess.has(key)) return this.sess.get(key);
+    const buf = await this.files(name);
+    const s = await this.ort.InferenceSession.create(buf, { executionProviders: ep ? [ep] : await this.providers(), graphOptimizationLevel: 'all' });
+    this.sess.set(key, s);
+    return s;
+  }
+  async close(prefix) {
+    for (const [k, s] of [...this.sess]) if (!prefix || k.startsWith(prefix)) { await s.release(); this.sess.delete(k); }
+  }
+  T(type, data, dims) { return new this.ort.Tensor(type, data, dims); }
+  f32(data, dims) { return this.T('float32', data, dims); }
+
+  async init() {
+    if (this.tok) return;
+    const [v, m, cfg, tv, sil] = await Promise.all(['vocab.json', 'merges.txt', 'lm_config.json', 'timbre_silence_f32.bin', 'silence_latent_f32.bin'].map(f => this.files(f)));
+    this.tok = await QwenTokenizer.load(v, m);
+    this.lmCfg = JSON.parse(new TextDecoder().decode(cfg));
+    this.timbre = new Float32Array(tv);
+    this.silence = new Float32Array(sil);             // [15000, 64]
+  }
+  async embedText() {
+    if (!this.embT) { const [q, s] = await Promise.all([this.files('text_embed_i8.bin'), this.files('text_embed_scale.bin')]); this.embT = new Embed(q, s, 1024); }
+    return this.embT;
+  }
+  async embedLM() {
+    if (!this.embL) { const [q, s] = await Promise.all([this.files('lm_embed_i8.bin'), this.files('lm_embed_scale.bin')]); this.embL = new Embed(q, s, this.lmCfg.hidden); }
+    return this.embL;
+  }
+
+  // 1. 條件編碼：回傳 ehs Float32Array [Le, 2048] 與 Le
+  async encode(o) {
+    const { caption, lyrics, language = 'unknown', bpm, keyscale, timesignature, duration } = o;
+    await this.init();
+    const E = await this.embedText();
+    const tIds = this.tok.encode(SFT(INSTR_COVER, caption, metasText({ bpm, timesignature, keyscale, duration })), { eos: true }).slice(0, 256);
+    const lIds = this.tok.encode(`# Languages\n${language}\n\n# Lyric\n${lyrics}<|endoftext|>`, { eos: true }).slice(0, 2048);
+    let th;
+    if (o.textHidden) th = this.f32(o.textHidden, [1, tIds.length, 1024]);          // 測試用：直接給文字向量
+    else {
+      const te = await this.open(TEXT_ENCODER);
+      th = (await te.run({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) })).hidden;
+      await this.close('qwen3_text');
+    }
+    const ce = await this.open('cond_lyric_q4.onnx');
+    const r = await ce.run({ text_hidden: th, lyric_embeds: this.f32(E.lookup(lIds), [1, lIds.length, 1024]) });
+    await this.close('cond_lyric');
+    const ly = r.lyric_out.data, tx = r.text_out.data, Le = lIds.length + 1 + tIds.length;
+    const ehs = new Float32Array(Le * 2048);
+    ehs.set(ly, 0); ehs.set(this.timbre, ly.length); ehs.set(tx, ly.length + 2048);
+    this.embT = null;                                  // 文字嵌入表 155 MB，之後用不到
+    return { ehs, Le, tIds, lIds, textHidden: th.data };
+  }
+
+  // 2. 作曲 LM：回傳 Int32Array 音樂碼（0..63999）
+  async compose({ caption, lyrics, bpm, keyscale, timesignature, duration, seed = 0, temperature = 0.85, topP = 0.9, cfgScale = 2.0, onCode, signal }) {
+    await this.init();
+    const cfg = this.lmCfg, E = await this.embedLM();
+    const cot = cotYaml({ bpm, duration, keyscale, timesignature });
+    const cIds = this.tok.encode(chatPrompt(LM_SYSTEM, `# Caption\n${caption}\n\n# Lyric\n${lyrics}\n`) + `<think>\n${cot}\n</think>\n\n`);
+    const uIds = this.tok.encode(chatPrompt(LM_SYSTEM, 'NO USER INPUT') + '<think>\n\n</think>\n\n');
+    const nb = 4, blocks = [];
+    // KV cache 留在 GPU：圖有 present_k/v（＝past＋new 串好）就讓它們輸出成 gpu-buffer、直接餵下一步。
+    // 實測 Intel 內顯一段 7 層 126 → 55 ms。舊版圖（沒有 present）或 wasm 時改在 CPU 串接。
+    const gpuKv = (await this.providers())[0] === 'webgpu';
+    for (let i = 0; i < nb; i++) {
+      const name = `lm_block_${i}_q4.onnx`;
+      const buf = await this.files(name);
+      const probe = !this.sess.has(name) && gpuKv ? await this.ort.InferenceSession.create(buf, { executionProviders: ['wasm'] }).catch(() => null) : null;
+      const hasPresent = probe ? probe.outputNames.includes('present_k') : false;
+      if (probe) await probe.release();
+      if (gpuKv && hasPresent && !this.sess.has(name)) {
+        this.sess.set(name, await this.ort.InferenceSession.create(buf, { executionProviders: ['webgpu'], graphOptimizationLevel: 'all',
+          preferredOutputLocation: { h_out: 'gpu-buffer', new_k: 'gpu-buffer', new_v: 'gpu-buffer', present_k: 'gpu-buffer', present_v: 'gpu-buffer' } }));
+      }
+      blocks.push(await this.open(name));
+    }
+    const head = await this.open('lm_head_q4.onnx');
+    const onGpu = blocks.every(b => b.outputNames.includes('present_k')) && gpuKv;
+    const K = 7, KVH = cfg.kv_heads, HD = cfg.head_dim, D = cfg.hidden;
+    const first = cfg.audio_code_first, eos = cfg.eos_token_id;
+    const newKv = () => Array.from({ length: nb }, () => ({ k: this.f32(new Float32Array(0), [K, KVH, 0, HD]), v: this.f32(new Float32Array(0), [K, KVH, 0, HD]), gpu: [] }));
+    const cat = (a, b) => {                            // [K,KVH,P,HD] + [K,KVH,S,HD] 沿第 2 維串接
+      const P = a.dims[2], S = b.dims[2], out = new Float32Array(K * KVH * (P + S) * HD), A = a.data, B = b.data;
+      for (let x = 0; x < K * KVH; x++) {
+        out.set(A.subarray(x * P * HD, (x + 1) * P * HD), x * (P + S) * HD);
+        out.set(B.subarray(x * S * HD, (x + 1) * S * HD), x * (P + S) * HD + P * HD);
+      }
+      return this.f32(out, [K, KVH, P + S, HD]);
+    };
+    const step = async (ids, kv) => {
+      let h = this.f32(E.lookup(ids), [1, ids.length, D]);
+      const tmp = [];
+      for (let i = 0; i < nb; i++) {
+        const r = await blocks[i].run({ h, past_k: kv[i].k, past_v: kv[i].v });
+        if (onGpu) {
+          r.new_k.dispose(); r.new_v.dispose();
+          for (const x of kv[i].gpu) x.dispose();       // 上一步的 present 用完了
+          kv[i] = { k: r.present_k, v: r.present_v, gpu: [r.present_k, r.present_v] };
+          if (i > 0) tmp.push(h);
+        } else kv[i] = { k: cat(kv[i].k, r.new_k), v: cat(kv[i].v, r.new_v), gpu: [] };
+        h = r.h_out;
+      }
+      const lg = (await head.run({ h })).logits;
+      if (onGpu) { tmp.forEach(x => x.dispose && x.dispose()); h.dispose && h.dispose(); }
+      return lg.data;
+    };
+    const freeKv = kv => kv.forEach(x => x.gpu.forEach(t => t.dispose()));
+    this.log(`作曲 LM：KV cache ${onGpu ? '留在顯示卡' : '在 CPU 串接'}`);
+    const n = Math.round(duration * CODE_HZ), rnd = mulberry32(seed ^ 0x5eed);
+    const kc = newKv(), ku = newKv();
+    let lc = await step(cIds, kc), lu = await step(uIds, ku);
+    const codes = new Int32Array(n), g = new Float64Array(MAX_CODE), idx = new Int32Array(MAX_CODE);
+    for (let t = 0; t < n; t++) {
+      if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
+      // CFG（只在 64000 個有效碼上；EOS 在到達目標數量前被擋掉，所以不用算）
+      let mx = -Infinity;
+      for (let i = 0; i < MAX_CODE; i++) { const v = lu[first + i] + cfgScale * (lc[first + i] - lu[first + i]); g[i] = v; if (v > mx) mx = v; }
+      // top-p（官方：在溫度之前，用原始 logits 的 softmax）。不用整串排序 64000 個：
+      // 機率小於 1e-9 的碼對累積 0.9 不可能有貢獻，先篩掉，只排剩下的（通常幾百到幾千個）
+      let z = 0, m = 0;
+      const floor = mx - 20.7;                         // exp(-20.7) ≈ 1e-9
+      for (let i = 0; i < MAX_CODE; i++) { const v = g[i]; if (v > floor) { z += Math.exp(v - mx); idx[m++] = i; } }
+      const cand = idx.subarray(0, m).sort((a, b) => g[b] - g[a]);
+      let cum = 0, keep = 0;
+      while (keep < m) { cum += Math.exp(g[cand[keep]] - mx) / z; keep++; if (cum > topP) break; }
+      // 溫度取樣（保留下來的那些）
+      let zt = 0;
+      const top = g[cand[0]];
+      for (let i = 0; i < keep; i++) zt += Math.exp((g[cand[i]] - top) / temperature);
+      let r = rnd() * zt, pick = cand[keep - 1];
+      for (let i = 0; i < keep; i++) { r -= Math.exp((g[cand[i]] - top) / temperature); if (r <= 0) { pick = cand[i]; break; } }
+      codes[t] = pick;
+      if (onCode) onCode(t + 1, n);
+      if (t + 1 < n) { const tid = [first + pick]; lc = await step(tid, kc); lu = await step(tid, ku); }
+    }
+    void eos;
+    freeKv(kc); freeKv(ku);
+    await this.close('lm_');
+    this.embL = null;                                  // LM 嵌入表 222 MB
+    return { codes, cIds, uIds };
+  }
+
+  // 3. 音樂碼 → 25 Hz 提示 [T,64]
+  async hints(codes, T) {
+    await this.init();
+    const fq = await this.open('fsq_decode.onnx');
+    const q = (await fq.run({ codes: this.T('int64', BigInt64Array.from(codes, BigInt), [1, codes.length]) })).quantized;
+    const dt = await this.open('detokenizer.onnx');
+    const h = (await dt.run({ quantized: q })).latents.data;
+    await this.close('fsq_'); await this.close('detok');
+    const out = new Float32Array(T * 64), have = Math.min(T, h.length / 64);
+    out.set(h.subarray(0, have * 64));
+    for (let i = have; i < T; i++) out.set(this.silence.subarray((i % 15000) * 64, (i % 15000 + 1) * 64), i * 64);
+    return out;
+  }
+
+  // 4. DiT 8 步：回傳 latent [T,64]
+  async diffuse({ ehs, Le, hints, T, noise, onStep, signal }) {
+    const ctx = new Float32Array(T * 128);
+    for (let i = 0; i < T; i++) { ctx.set(hints.subarray(i * 64, (i + 1) * 64), i * 128); ctx.fill(1, i * 128 + 64, (i + 1) * 128); }
+    const ehsT = this.f32(ehs, [1, Le, 2048]), ctxT = this.f32(ctx, [1, T, 128]);
+    const din = await this.open('dit_in_q4.onnx'), dout = await this.open('dit_out_q4.onnx');
+    const layers = [];
+    for (let i = 0; i < 24; i++) layers.push(await this.open(`dit_layer_${String(i).padStart(2, '0')}_q4.onnx`));
+    const sl1 = this.f32(new Float32Array([1]), [1]), sl0 = this.f32(new Float32Array([0]), [1]);
+    let x = noise.slice();
+    let rp = null;
+    for (let s = 0; s < SCHED.length; s++) {
+      if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
+      const tc = SCHED[s], xt = this.f32(x, [1, T, 64]);
+      const a = await din.run({ xt, t: this.f32(new Float32Array([tc]), [1]), encoder_hidden_states: ehsT, context_latents: ctxT });
+      const Tp = a.h.dims[1];
+      if (!rp) { const r = rope(Tp); rp = { cos: this.f32(r.cos, [1, Tp, 128]), sin: this.f32(r.sin, [1, Tp, 128]) }; }
+      let h = a.h;
+      for (let i = 0; i < 24; i++) {
+        h = (await layers[i].run({ h, tproj: a.tproj, enc: a.enc, cos: rp.cos, sin: rp.sin, sliding: i % 2 === 0 ? sl1 : sl0 })).h_out;
+        if (onStep) onStep(s + (i + 1) / 24, SCHED.length);
+      }
+      const v = (await dout.run({ h, temb: a.temb, xt })).vt.data;
+      const dt = s === SCHED.length - 1 ? tc : tc - SCHED[s + 1];
+      const nx = new Float32Array(T * 64), den = new Float32Array(T * 64);
+      for (let i = 0; i < nx.length; i++) { nx[i] = x[i] - v[i] * dt; den[i] = x[i] - v[i] * tc; }
+      x = haarDcw(nx, den, T, tc);
+    }
+    await this.close('dit_');
+    return x;
+  }
+
+  // VAE 用哪個後端：卷積很多，Intel 內顯的 WebGPU 實測比 CPU 慢一倍（2.56 秒音訊：WebGPU 22 s、wasm 12 s），
+  // 獨立顯卡則通常 WebGPU 快很多——所以第一次各跑一小段（64 格）比快慢，記在 localStorage。
+  async vaeBackend() {
+    if (this._vaeEp) return this._vaeEp;
+    if ((await this.providers())[0] !== 'webgpu') return (this._vaeEp = 'wasm');
+    const KEY = 'zhiyin-acestep-vae-ep';
+    const known = this.vaeHint || (typeof localStorage !== 'undefined' ? localStorage.getItem(KEY) : null);   // worker 沒有 localStorage：主畫面傳進來
+    if (known === 'webgpu' || known === 'wasm') return (this._vaeEp = known);
+    const z = this.f32(new Float32Array(64 * 32), [1, 64, 32]), t = {};
+    for (const ep of ['webgpu', 'wasm']) {
+      const s = await this.open('vae_decoder.onnx', ep);
+      await s.run({ latents: z });                       // 第一次含編譯，不算
+      const t0 = performance.now();
+      await s.run({ latents: z });
+      t[ep] = performance.now() - t0;
+    }
+    this._vaeEp = t.webgpu <= t.wasm ? 'webgpu' : 'wasm';
+    await this.close('vae_decoder.onnx@' + (this._vaeEp === 'webgpu' ? 'wasm' : 'webgpu'));
+    this.log(`VAE 後端：WebGPU ${t.webgpu.toFixed(0)} ms、CPU ${t.wasm.toFixed(0)} ms → 用 ${this._vaeEp}`);
+    if (typeof localStorage !== 'undefined') localStorage.setItem(KEY, this._vaeEp);
+    if (this.onVaeBackend) this.onVaeBackend(this._vaeEp);
+    return this._vaeEp;
+  }
+
+  // 5. VAE 分段解碼 → [L, R] 兩個 Float32Array（48 kHz）
+  async decode(lat, T, { chunk = 256, overlap = 64, onChunk } = {}) {
+    const vae = await this.open('vae_decoder.onnx', await this.vaeBackend());
+    const stride = chunk - 2 * overlap, n = Math.ceil(T / stride), L = [], R = [];
+    for (let i = 0; i < n; i++) {
+      const cs = i * stride, ce = Math.min(cs + stride, T), ws = Math.max(0, cs - overlap), we = Math.min(T, ce + overlap), W = we - ws;
+      const z = new Float32Array(64 * W);                  // [1,64,W]（channel first）
+      for (let t = 0; t < W; t++) for (let c = 0; c < 64; c++) z[c * W + t] = lat[(ws + t) * 64 + c];
+      const a = (await vae.run({ latents: this.f32(z, [1, 64, W]) })).audio, S = a.dims[2], up = S / W;
+      const ts = Math.round((cs - ws) * up), te = Math.round((we - ce) * up), d = a.data;
+      L.push(d.slice(ts, S - te)); R.push(d.slice(S + ts, 2 * S - te));
+      if (onChunk) onChunk(i + 1, n);
+    }
+    await this.close('vae_');
+    const join = parts => { const o = new Float32Array(parts.reduce((s, p) => s + p.length, 0)); let k = 0; for (const p of parts) { o.set(p, k); k += p.length; } return o; };
+    const l = join(L), r = join(R);
+    let pk = 0;
+    for (let i = 0; i < l.length; i++) { const v = Math.max(Math.abs(l[i]), Math.abs(r[i])); if (v > pk) pk = v; }
+    if (pk > 1) for (let i = 0; i < l.length; i++) { l[i] /= pk; r[i] /= pk; }
+    return { left: l, right: r, peak: pk };
+  }
+
+  // 一條龍：文字 → 整首歌
+  async generate(o) {
+    const duration = Math.max(10, Math.min(240, +o.duration || 30));
+    const T = Math.max(Math.round(duration * LAT_HZ), 128);
+    const prog = o.onProgress || (() => {});
+    prog({ stage: 'encode', f: 0 });
+    const enc = await this.encode({ ...o, duration });
+    prog({ stage: 'compose', f: 0 });
+    const { codes } = await this.compose({ ...o, duration, signal: o.signal, onCode: (i, n) => prog({ stage: 'compose', f: i / n }) });
+    const hints = await this.hints(codes, T);
+    const noise = o.noise || randn(T * 64, mulberry32((o.seed || 0) ^ 0xd17));
+    const lat = await this.diffuse({ ehs: enc.ehs, Le: enc.Le, hints, T, noise, signal: o.signal, onStep: (s, n) => prog({ stage: 'diffuse', f: s / n }) });
+    const wav = await this.decode(lat, T, { onChunk: (i, n) => prog({ stage: 'decode', f: i / n }) });
+    prog({ stage: 'done', f: 1 });
+    return { ...wav, codes, sampleRate: SR, duration: wav.left.length / SR };
+  }
+}

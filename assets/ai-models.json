@@ -4,125 +4,609 @@
   "file": "funasr_nano.onnx",
   "size": 263531902,
   "sha256": "9dc6e72aa8bc6f5966cf2857a0ce3a425b1d72e91500e147d66329f407c017a1",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/funasr_nano.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/funasr_nano.onnx",
   "license": "Apache-2.0（FunAudioLLM）",
-  "note": "歌詞自動辨識（/tools/lrc/）與配音剪輯（/tools/dubbing/）共用同一顆模型。"
+  "note": "歌詞自動辨識（/tools/lrc/）與配音剪輯（/tools/dubbing/）共用同一顆模型。",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/funasr_nano.onnx"
  },
  "melotts-zh": {
   "name": "MeloTTS 中文配音（zh_en）",
   "file": "melotts_zh_en.onnx",
   "size": 170429550,
   "sha256": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/melotts_zh_en.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/melotts_zh_en.onnx",
   "license": "MIT（MyShell MeloTTS，sherpa-onnx 轉檔）",
-  "note": "「AI 配音」用：把字幕念成聲音。取樣率 44.1 kHz、單一中文女聲、可調語速。"
+  "note": "「AI 配音」用：把字幕念成聲音。取樣率 44.1 kHz、單一中文女聲、可調語速。",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/melotts_zh_en.onnx"
  },
  "openvoice-conv": {
   "name": "OpenVoice 音色轉換",
   "file": "openvoice_conv.onnx",
   "size": 128055296,
   "sha256": "0f455c6f48c4bba397a6fb61dab86aced13cee86fc6b8d2dde656ecb40f39de3",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/openvoice_conv.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/openvoice_conv.onnx",
   "license": "OpenVoice V2（MyShell，MIT；2024-04 起免費商用）",
-  "note": "「複製自己的聲音」用：把配音換成你的音色。取樣率 22.05 kHz；由 scripts/export_openvoice_onnx.py 從官方 checkpoint 匯出，已與 PyTorch 數值對過。"
+  "note": "「複製自己的聲音」用：把配音換成你的音色。取樣率 22.05 kHz；由 scripts/export_openvoice_onnx.py 從官方 checkpoint 匯出，已與 PyTorch 數值對過。",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/openvoice_conv.onnx"
  },
  "openvoice-refenc": {
   "name": "OpenVoice 音色抽取",
   "file": "openvoice_refenc.onnx",
   "size": 3258514,
   "sha256": "19d5991c18aa55d00ce42dc8fa6370c7859f9176ca2a9de5c2efae32eb884d28",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/openvoice_refenc.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/openvoice_refenc.onnx",
   "license": "OpenVoice V2（MyShell，MIT）",
-  "note": "從你的參考錄音抽出 256 維音色向量（3 MB）。跟「OpenVoice 音色轉換」一起用。"
+  "note": "從你的參考錄音抽出 256 維音色向量（3 MB）。跟「OpenVoice 音色轉換」一起用。",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/openvoice_refenc.onnx"
  },
  "v5-roberta": {
   "name": "V5 韻律模型 RoBERTa（int8）",
   "file": "roberta_i8.onnx",
   "size": 314574025,
   "sha256": "3b6988ba3b646f34297fa652e24295a5fac56e8101a243a5b73293b58f1868c8",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/roberta_i8.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/roberta_i8.onnx",
   "license": "GPT-SoVITS / chinese-roberta-wwm-ext-large（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/roberta_i8.onnx"
  },
  "v5-hubert": {
   "name": "V5 音色特徵 HuBERT（fp16）",
   "file": "hubert_fp16.onnx",
   "size": 188928685,
   "sha256": "5f4017ef05441e9cafaa679aa0399602f06366dfefd5fc2fe6baaf1cf8f8ed53",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/hubert_fp16.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/hubert_fp16.onnx",
   "license": "GPT-SoVITS / chinese-hubert-base（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/hubert_fp16.onnx"
  },
  "v5-dit": {
   "name": "V5 聲學模型 DiT（int8）",
   "file": "v5_step_i8.onnx",
   "size": 361550831,
   "sha256": "5b08a7ab68f89b57cdf9660b2e94a92918be95231a6aee4903d0d6c8096f2a87",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_step_i8.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/v5_step_i8.onnx",
   "license": "GPT-SoVITS V5 turbo（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_step_i8.onnx"
  },
  "v5-vocoder": {
   "name": "V5 聲碼器（fp16）",
   "file": "vocoder_fp16.onnx",
   "size": 28902557,
   "sha256": "8c9d8b1143c705d65fa6858434995391e96450a015074bda7f5ab679505ffb9d",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/vocoder_fp16.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/vocoder_fp16.onnx",
   "license": "GPT-SoVITS V5（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/vocoder_fp16.onnx"
  },
  "v5-decode": {
   "name": "V5 語意轉特徵（fp32）",
   "file": "v5_decode_encp.onnx",
   "size": 179423170,
   "sha256": "9279585c437a68527c0ef35bfe213d8b9fe6b43bc09f75b4d8717e17c70a17c4",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_decode_encp.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/v5_decode_encp.onnx",
   "license": "GPT-SoVITS V5（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_decode_encp.onnx"
  },
  "v5-refenc": {
   "name": "V5 音色向量（fp16）",
   "file": "v5_refenc_fp16.onnx",
   "size": 1158641,
   "sha256": "94a49a997d40338e0982e6eb11fc1e616c261178749ef2de6efa5fea777ffab3",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_refenc_fp16.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/v5_refenc_fp16.onnx",
   "license": "GPT-SoVITS V5（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_refenc_fp16.onnx"
  },
  "v5-latent": {
   "name": "V5 語意碼（fp16）",
   "file": "v5_extract_latent_fp16.onnx",
   "size": 3941042,
   "sha256": "825edbcefce0d2a56181e2d8fc8a737f44e33a78725aa384f826264321ae7114",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_extract_latent_fp16.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/v5_extract_latent_fp16.onnx",
   "license": "GPT-SoVITS V5（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/v5_extract_latent_fp16.onnx"
  },
  "v5-ar-fsdec": {
   "name": "V5 韻律模型 第一段解碼器（int8）",
   "file": "ar_fsdec_i8.onnx",
   "size": 78273372,
   "sha256": "69372ec079198d8e2e548bac208182034a191275f78bbc2ee870da39e3c4205c",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_fsdec_i8.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/ar_fsdec_i8.onnx",
   "license": "GPT-SoVITS s1（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_fsdec_i8.onnx"
  },
  "v5-ar-sdec": {
   "name": "V5 韻律模型 解碼器（int8）",
   "file": "ar_sdec_i8.onnx",
   "size": 78362456,
   "sha256": "f45b179675b249bd966bab89ab3013e7814e577f48a4574ab490fac531f2f073",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_sdec_i8.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/ar_sdec_i8.onnx",
   "license": "GPT-SoVITS s1（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_sdec_i8.onnx"
  },
  "v5-ar-enc": {
   "name": "V5 韻律模型編碼（fp32）",
   "file": "ar_enc.onnx",
   "size": 11479272,
   "sha256": "7f0fbcb9256a7d371ff115cd1cf111e8b444ef9b413bc249cb34e00833074ca4",
-  "url": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_enc.onnx",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/ar_enc.onnx",
   "license": "GPT-SoVITS s1（MIT）",
-  "group": "v5"
+  "group": "v5",
+  "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_enc.onnx"
+ },
+ "ace-qwen3-text-f16": {
+  "name": "ACE-Step qwen3_text_f16.onnx",
+  "file": "qwen3_text_f16.onnx",
+  "size": 882008311,
+  "sha256": "377aca461c1a4365e981c85320ba6c5286ce7875c54b949a216048ba21de623c",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/qwen3_text_f16.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-text-embed-i8": {
+  "name": "ACE-Step 文字詞向量表（int8）",
+  "file": "text_embed_i8.bin",
+  "size": 155309056,
+  "sha256": "fe3905a9074d18ec42c3d8800ce50beb7cc5426b39b3c43c122518ce21222630",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/text_embed_i8.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-text-embed-scale": {
+  "name": "ACE-Step 文字詞向量表縮放",
+  "file": "text_embed_scale.bin",
+  "size": 606676,
+  "sha256": "f28b12a4e56d47794e688ac2d90cf884a68469da9d38e8214eb0f69e40f2960b",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/text_embed_scale.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-cond-lyric-q4": {
+  "name": "ACE-Step 歌詞與風格編碼（int4）",
+  "file": "cond_lyric_q4.onnx",
+  "size": 254856286,
+  "sha256": "a55946d30470f0dc15d8b986c1b92edbd474ada07c97a4a3658825d63394b33d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/cond_lyric_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-timbre-silence-f32": {
+  "name": "ACE-Step 預設音色向量",
+  "file": "timbre_silence_f32.bin",
+  "size": 8192,
+  "sha256": "ced5a7bfdbb5caaca77b08075d92d1b7194d15c61f0afeaf8806a66425992ce4",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/timbre_silence_f32.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-silence-latent-f32": {
+  "name": "ACE-Step 靜音參考",
+  "file": "silence_latent_f32.bin",
+  "size": 3840000,
+  "sha256": "a7ee13d8902f0c02def49249f05a3e5dd99550ae8aed263299be43329b330e23",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/silence_latent_f32.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-block-0-q4": {
+  "name": "ACE-Step 作曲 LM 第 1 段（int4）",
+  "file": "lm_block_0_q4.onnx",
+  "size": 69070956,
+  "sha256": "d6bcaa19ed737b969d313bfa3d5548476f404784c4ddf367d5b0e7d42de28fda",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_block_0_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-block-1-q4": {
+  "name": "ACE-Step 作曲 LM 第 2 段（int4）",
+  "file": "lm_block_1_q4.onnx",
+  "size": 69070956,
+  "sha256": "e5be844d61c21e557807211a53474f4be8bfc334467b3ac6acd9b517b4b0d29d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_block_1_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-block-2-q4": {
+  "name": "ACE-Step 作曲 LM 第 3 段（int4）",
+  "file": "lm_block_2_q4.onnx",
+  "size": 69070956,
+  "sha256": "4515862fc50eff79d35af564ed09a3f414a24cfd06f9bd7277392bd4ae2c72e6",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_block_2_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-block-3-q4": {
+  "name": "ACE-Step 作曲 LM 第 4 段（int4）",
+  "file": "lm_block_3_q4.onnx",
+  "size": 69070956,
+  "sha256": "ffe83f36d2ce923dcebf24fcf17b9e313109dd13b292dfa1a481ab0e1d1f9ef6",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_block_3_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-head-q4": {
+  "name": "ACE-Step 作曲 LM 輸出層（int4）",
+  "file": "lm_head_q4.onnx",
+  "size": 139016653,
+  "sha256": "97dda2050b7939709de6423f83fdc3617cece970e965e6913868202e35ea2d76",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_head_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-embed-i8": {
+  "name": "ACE-Step 作曲 LM 詞向量表（int8）",
+  "file": "lm_embed_i8.bin",
+  "size": 222416896,
+  "sha256": "5ae78fc7387f29fba965741fcfa0c20cab862af9668749d652d4d8ea6166da61",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_embed_i8.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-embed-scale": {
+  "name": "ACE-Step 作曲 LM 詞向量表縮放",
+  "file": "lm_embed_scale.bin",
+  "size": 868816,
+  "sha256": "4d8d7b25422333291a12f3c6b93cbc28c65919b339f659bdc5525b263522bf63",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_embed_scale.bin",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-lm-config": {
+  "name": "ACE-Step 作曲 LM 設定",
+  "file": "lm_config.json",
+  "size": 297,
+  "sha256": "5064fd89117f348020657012a9ecdd3b87999099008e7068e2696ce1735f7a9c",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_config.json",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-fsq-decode": {
+  "name": "ACE-Step 音樂碼解碼",
+  "file": "fsq_decode.onnx",
+  "size": 58667,
+  "sha256": "941719d1315d4abb01540aa9950237f3467ce17e121f395dbdb634d931c0a221",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/fsq_decode.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-detokenizer": {
+  "name": "ACE-Step 音樂碼展開",
+  "file": "detokenizer.onnx",
+  "size": 420146881,
+  "sha256": "eee42d983ec1880d69cec3446af3f56a3bc52a1faa0fe9db222d4cd2834772fb",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/detokenizer.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-audio-tokenizer": {
+  "name": "ACE-Step 音檔轉音樂碼（翻唱用）",
+  "file": "audio_tokenizer.onnx",
+  "size": 420217489,
+  "sha256": "3f38c39a09c7f58e60fc6731ab0b7ba04978cb25b3bdf55a774b78980e80ba93",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/audio_tokenizer.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-edit",
+  "acestep": true
+ },
+ "ace-dit-in-q4": {
+  "name": "ACE-Step DiT 輸入層（int4）",
+  "file": "dit_in_q4.onnx",
+  "size": 245004956,
+  "sha256": "6a2d11b4e56ea80ebab43466210cbffeedd79ddd3b5ce6e6a23309543171368f",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_in_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-out-q4": {
+  "name": "ACE-Step DiT 輸出層（int4）",
+  "file": "dit_out_q4.onnx",
+  "size": 1077519,
+  "sha256": "269d19992b120c05eb5ad45de37faca1265cb7d352643d54f5853f2e897be44e",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_out_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-00-q4": {
+  "name": "ACE-Step DiT 第 1 層（int4）",
+  "file": "dit_layer_00_q4.onnx",
+  "size": 39465390,
+  "sha256": "1372856281026b6655cd980cf9ea2fd40fbea117bdae10901fb1cbcdf177d66c",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_00_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-01-q4": {
+  "name": "ACE-Step DiT 第 2 層（int4）",
+  "file": "dit_layer_01_q4.onnx",
+  "size": 39465390,
+  "sha256": "f6bfe200b4b6ca19c0926addbd349dc5f86d0117d07eb615b3fe50cdf934c22b",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_01_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-02-q4": {
+  "name": "ACE-Step DiT 第 3 層（int4）",
+  "file": "dit_layer_02_q4.onnx",
+  "size": 39465390,
+  "sha256": "1254046c68db1ebe9f594c118aedb37876f7bb0a3da25c9f91d486e6cd2e5524",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_02_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-03-q4": {
+  "name": "ACE-Step DiT 第 4 層（int4）",
+  "file": "dit_layer_03_q4.onnx",
+  "size": 39465390,
+  "sha256": "6ad45d3e27602af7671f87126766642ecc8b18fe93e56cc8ba35aa4525457732",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_03_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-04-q4": {
+  "name": "ACE-Step DiT 第 5 層（int4）",
+  "file": "dit_layer_04_q4.onnx",
+  "size": 39465390,
+  "sha256": "47c9ed31b9b39cda3281ee5199855b0ba4bd836cb1bc577d4d804e6853f6bd3b",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_04_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-05-q4": {
+  "name": "ACE-Step DiT 第 6 層（int4）",
+  "file": "dit_layer_05_q4.onnx",
+  "size": 39465390,
+  "sha256": "c3b1f86414baae67f727e0de3554eba4d387f3937a0d35653efb293526c51117",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_05_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-06-q4": {
+  "name": "ACE-Step DiT 第 7 層（int4）",
+  "file": "dit_layer_06_q4.onnx",
+  "size": 39465390,
+  "sha256": "fba462d9a63f8fb18ccd9edef16580781ab418fbcd117752fa599f1ac6ebe8c4",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_06_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-07-q4": {
+  "name": "ACE-Step DiT 第 8 層（int4）",
+  "file": "dit_layer_07_q4.onnx",
+  "size": 39465390,
+  "sha256": "70a28467a998df461bf4480700ba3cefbbc1069e56177619f2d4f8b161383eeb",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_07_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-08-q4": {
+  "name": "ACE-Step DiT 第 9 層（int4）",
+  "file": "dit_layer_08_q4.onnx",
+  "size": 39465390,
+  "sha256": "b96637a3b605e07070193f71dd5a52274183ae7349aafcb0d494912a1378ccb8",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_08_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-09-q4": {
+  "name": "ACE-Step DiT 第 10 層（int4）",
+  "file": "dit_layer_09_q4.onnx",
+  "size": 39465390,
+  "sha256": "ca03d260540865075b77cde474f6b7006fc810289febdb1ffb2e6de4684a2d9d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_09_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-10-q4": {
+  "name": "ACE-Step DiT 第 11 層（int4）",
+  "file": "dit_layer_10_q4.onnx",
+  "size": 39465390,
+  "sha256": "8f7f81b98e9f05a8509e5462d0590130cb24d8218d0136563f727d3165dfd15d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_10_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-11-q4": {
+  "name": "ACE-Step DiT 第 12 層（int4）",
+  "file": "dit_layer_11_q4.onnx",
+  "size": 39465390,
+  "sha256": "eb5373cc2d40d8f68aedc35c30744342ce66837772f097b8db9940bc788a488d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_11_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-12-q4": {
+  "name": "ACE-Step DiT 第 13 層（int4）",
+  "file": "dit_layer_12_q4.onnx",
+  "size": 39465390,
+  "sha256": "f6e25235f2c71cdb6415fef02ba040c8121bae2b931781517692c6b2c4a0585d",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_12_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-13-q4": {
+  "name": "ACE-Step DiT 第 14 層（int4）",
+  "file": "dit_layer_13_q4.onnx",
+  "size": 39465390,
+  "sha256": "b2afb58095de8741f1e7731860531b5622746e06386f05ec9d0bf2bab8fb94b1",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_13_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-14-q4": {
+  "name": "ACE-Step DiT 第 15 層（int4）",
+  "file": "dit_layer_14_q4.onnx",
+  "size": 39465390,
+  "sha256": "7a2f89578fe2250f8031429a35d3e91e84322955309208f7fbb708c885af2457",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_14_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-15-q4": {
+  "name": "ACE-Step DiT 第 16 層（int4）",
+  "file": "dit_layer_15_q4.onnx",
+  "size": 39465390,
+  "sha256": "0cc29f57b568e3daee7155493f832f71467259c07178f65412832ba3fe91871e",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_15_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-16-q4": {
+  "name": "ACE-Step DiT 第 17 層（int4）",
+  "file": "dit_layer_16_q4.onnx",
+  "size": 39465390,
+  "sha256": "4a319b626a8eab86e00c648197295683ff502a3fb373376efcce2206bb19782f",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_16_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-17-q4": {
+  "name": "ACE-Step DiT 第 18 層（int4）",
+  "file": "dit_layer_17_q4.onnx",
+  "size": 39465390,
+  "sha256": "eced5f2da1e34f5a258b54e3beff0f5d452493e3286014fc100e1ee665a03b16",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_17_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-18-q4": {
+  "name": "ACE-Step DiT 第 19 層（int4）",
+  "file": "dit_layer_18_q4.onnx",
+  "size": 39465390,
+  "sha256": "3a3f5d80d93cb1ad75bb5cd4f0b2ef0104c30a67387d8bdca7b134ef05f9c2b3",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_18_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-19-q4": {
+  "name": "ACE-Step DiT 第 20 層（int4）",
+  "file": "dit_layer_19_q4.onnx",
+  "size": 39465390,
+  "sha256": "3ca08b83dc34cbc4d15e2e96ea3b7afbf53d94105c2e4785e197e08a4af20475",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_19_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-20-q4": {
+  "name": "ACE-Step DiT 第 21 層（int4）",
+  "file": "dit_layer_20_q4.onnx",
+  "size": 39465390,
+  "sha256": "06052afa7ec28d8067c8d9328d7c850978a2bf3a88ed1bedeb60ecbbc46f0d32",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_20_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-21-q4": {
+  "name": "ACE-Step DiT 第 22 層（int4）",
+  "file": "dit_layer_21_q4.onnx",
+  "size": 39465390,
+  "sha256": "ce9c7466bb3e17b0a536eb7672266828746f564c9a901583fdc4b8969a8c88f9",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_21_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-22-q4": {
+  "name": "ACE-Step DiT 第 23 層（int4）",
+  "file": "dit_layer_22_q4.onnx",
+  "size": 39465390,
+  "sha256": "4d6c79aeb11176d0979b18aa91d9bb45df91fdcd14d5e4404547717f3887e130",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_22_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-dit-layer-23-q4": {
+  "name": "ACE-Step DiT 第 24 層（int4）",
+  "file": "dit_layer_23_q4.onnx",
+  "size": 39465390,
+  "sha256": "14468703335c59257c815e4f32012b050f09a35602b6b7660565428ce55d6f10",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/dit_layer_23_q4.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-vae-decoder": {
+  "name": "ACE-Step 聲音解碼器 VAE",
+  "file": "vae_decoder.onnx",
+  "size": 337808832,
+  "sha256": "351b9d4520776a1cb42b439cddc915951398713bb7d1f7b8bda400f8c30351b8",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/vae_decoder.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-vae-encoder": {
+  "name": "ACE-Step 聲音編碼器 VAE（翻唱／重繪用）",
+  "file": "vae_encoder.onnx",
+  "size": 337285436,
+  "sha256": "9a657ba5eefc1042cc9d55d302cb40abccfb44adf97cd9c7fad1dc026193d1e9",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/vae_encoder.onnx",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-edit",
+  "acestep": true
+ },
+ "ace-tok-vocab": {
+  "name": "ACE-Step 分詞表",
+  "file": "vocab.json",
+  "size": 2776833,
+  "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_tokenizer/vocab.json",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
+ },
+ "ace-tok-merges": {
+  "name": "ACE-Step 分詞合併規則",
+  "file": "merges.txt",
+  "size": 1671853,
+  "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+  "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/lm_tokenizer/merges.txt",
+  "license": "Apache-2.0（ACE-Step 1.5）",
+  "group": "acestep-core",
+  "acestep": true
  }
 }

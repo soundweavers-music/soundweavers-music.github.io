@@ -44,6 +44,7 @@ registerTerms({
 });
 import { openBreathPanel } from './breath-ui.js';
 import { toggleSmartMix } from './smartmix-ui.js';
+import './acestep-ui.js';
 import { maybeShowStart, show as showStart } from './start-ui.js';
 import { showMenu, showMenuCols } from './menu.js';
 import { toggleChordLane, detectAndApply, applyChordsToHarmony, applyChordsToTune, clearChords, chordsOf, chordKeyOf, chordLabel, VIEW_NAMES } from './chord-ui.js';

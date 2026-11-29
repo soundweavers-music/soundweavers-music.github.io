@@ -1,15 +1,27 @@
-// 本機 AI 模型倉庫（IndexedDB）
-//  - 模型檔不進 repo（GitHub 有大小限制、Pages 也有 1 GB 上限），由使用者自己下載一次，
-//    選進這個頁面後驗證 sha256、存進瀏覽器；之後工具直接從這裡讀，不會再連到任何伺服器。
-//  - 用法：ZhiyinModels.mount(containerEl, 'funasr-nano')
-//    chord-ai.js 也會用 ZhiyinModels.get('funasr-nano') 優先讀這裡的模型。
+// 本機 AI 模型中心（IndexedDB）——全站所有 AI 工具共用同一個流程
+//
+//  模型檔不進 repo（GitHub 單檔 100 MB、Pages 1 GB 上限），放在 Hugging Face。
+//  使用者第一次用到某個功能時按「一鍵安裝」：瀏覽器直接下載 → 逐檔驗證 SHA-256 → 存進 IndexedDB，
+//  之後工具直接從這裡讀，不會再連網。（GitHub Release 的網址沒有 CORS 標頭、網頁不能直接下載，
+//  所以 2026-11-29 起改放 HF；舊的 GitHub 網址留在 mirror 欄位，連不上 HF 時改用「選檔案」安裝。）
+//
+//  用法
+//    ZhiyinModels.mount(el, 'funasr-nano')              單一模型的安裝卡
+//    ZhiyinModels.mountSet(el, 'acestep-core', {title}) 一整組（例如 ACE-Step 45 個檔）
+//    ZhiyinModels.get(key) → {buf, meta} | null        工具讀模型
+//    ZhiyinModels.install(keys, onProgress)             程式自己觸發安裝（回傳 Promise）
+//    ZhiyinModels.status(keys) → {have, missing, bytes, missingBytes}
+//  安裝狀態改變時，document 會收到 "zhiyin-model-changed" 事件。
 (function () {
   "use strict";
   var DB_NAME = "zhiyin-ai-models", STORE = "models", VERSION = 1;
+  var META = "\u0000meta:";      // 每個模型旁邊放的小抄（只有 meta，沒有 buffer）；模型 key 不可能長這樣
   var BASE = document.currentScript ? new URL(".", document.currentScript.src) : new URL("/assets/", location.origin);
   var MANIFEST = new URL("ai-models.json", BASE);
-  var dbp = null;
+  var PARALLEL = 2;              // 同時下載幾個檔：太多會吃記憶體（每個檔下載完整個留在記憶體裡驗雜湊）
+  var dbp = null, manp = null;
 
+  // ── IndexedDB ──
   function db() {
     if (dbp) return dbp;
     dbp = new Promise(function (res, rej) {
@@ -26,47 +38,206 @@
   function tx(mode) {
     return db().then(function (d) { return d.transaction(STORE, mode).objectStore(STORE); });
   }
-  function get(name) {
-    return tx("readonly").then(function (s) {
+  function req(mode, fn) {
+    return tx(mode).then(function (s) {
       return new Promise(function (res, rej) {
-        var q = s.get(name);
-        q.onsuccess = function () { res(q.result || null); };
+        var q = fn(s);
+        q.onsuccess = function () { res(q.result); };
         q.onerror = function () { rej(q.error); };
       });
     });
   }
+  function get(name) { return req("readonly", function (s) { return s.get(name); }).then(function (r) { return r || null; }); }
   function put(name, buf, meta) {
-    return tx("readwrite").then(function (s) {
-      return new Promise(function (res, rej) {
-        var q = s.put({ buf: buf, meta: meta || {}, at: Date.now() }, name);
-        q.onsuccess = function () { res(true); };
-        q.onerror = function () { rej(q.error); };
-      });
-    });
+    var m = meta || {}, at = Date.now();
+    return req("readwrite", function (s) {
+      s.put({ meta: m, at: at }, META + name);        // 小抄：幾十 bytes，查狀態只看它
+      return s.put({ buf: buf, meta: m, at: at }, name);
+    }).then(function () { return true; });
   }
   function del(name) {
-    return tx("readwrite").then(function (s) {
-      return new Promise(function (res, rej) {
-        var q = s.delete(name);
-        q.onsuccess = function () { res(true); };
-        q.onerror = function () { rej(q.error); };
+    return req("readwrite", function (s) { s.delete(META + name); return s.delete(name); }).then(function () { return true; });
+  }
+  // 只看有沒有、是不是舊版，不把整個 buffer 讀出來。
+  // 直接讀整筆會把幾百 MB 的 ArrayBuffer 一起反序列化：實測 3.89 GB 的模型組要 8–10 秒、還吃一堆記憶體。
+  // 所以 put() 另外寫一筆只有 meta 的小抄（META + 檔名）；2026-11-30 以前裝的沒有小抄，
+  // 這時才回頭讀整筆（一個檔幾百 ms），讀完立刻補上小抄，之後就快了。
+  function metaOf(name) {
+    return rec(META + name).then(function (m) {
+      return m || rec(name).then(function (r) {
+        if (r && r.meta && r.meta.sha256)
+          req("readwrite", function (s) { return s.put({ meta: r.meta, at: Date.now() }, META + name); }).catch(function () {});
+        return r;
       });
     });
   }
+  function rec(name) {
+    return tx("readonly").then(function (s) {
+      return new Promise(function (res) {
+        var q = s.openCursor(IDBKeyRange.only(name));
+        q.onsuccess = function () { var c = q.result; res(c ? { meta: (c.value && c.value.meta) || {} } : null); };
+        q.onerror = function () { res(null); };
+      });
+    });
+  }
+
   function hex(buf) {
-    return Array.prototype.map.call(new Uint8Array(buf), function (b) {
-      return ("0" + b.toString(16)).slice(-2);
-    }).join("");
+    var b = new Uint8Array(buf), s = "";
+    for (var i = 0; i < b.length; i++) s += (b[i] < 16 ? "0" : "") + b[i].toString(16);
+    return s;
   }
-  function sha256(buf) {
-    return crypto.subtle.digest("SHA-256", buf).then(hex);
-  }
-  // 存著的模型是不是舊版：清單的 sha256 換了（模型修正後重新上傳），而存的那份記錄的雜湊不一樣
+  function sha256(buf) { return crypto.subtle.digest("SHA-256", buf).then(hex); }
   function isStale(rec, entry) {
     return !!(rec && entry && entry.sha256 && rec.meta && rec.meta.sha256 && rec.meta.sha256 !== entry.sha256);
   }
   function manifest() {
-    return fetch(MANIFEST).then(function (r) { return r.ok ? r.json() : {}; });
+    if (!manp) manp = fetch(MANIFEST).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { manp = null; return {}; });
+    return manp;
+  }
+  function fmtSize(n) {
+    if (n >= 1e9) return (n / 1e9).toFixed(2) + " GB";
+    if (n >= 1048576) return (n / 1048576).toFixed(n >= 1e8 ? 0 : 1) + " MB";
+    return Math.round(n / 1024) + " KB";
+  }
+  function emit(detail) { document.dispatchEvent(new CustomEvent("zhiyin-model-changed", { detail: detail })); }
+
+  // ── 狀態 ──
+  function status(keys) {
+    return manifest().then(function (all) {
+      return Promise.all(keys.map(function (k) { return metaOf(k); })).then(function (recs) {
+        var out = { have: [], missing: [], stale: [], bytes: 0, missingBytes: 0 };
+        keys.forEach(function (k, i) {
+          var e = all[k] || {}, r = recs[i];
+          out.bytes += e.size || 0;
+          if (r && !isStale(r, e)) out.have.push(k);
+          else { out.missing.push(k); out.missingBytes += e.size || 0; if (r) out.stale.push(k); }
+        });
+        return out;
+      });
+    });
+  }
+  function groupKeys(group) {
+    return manifest().then(function (all) {
+      return Object.keys(all).filter(function (k) { return all[k].group === group; });
+    });
+  }
+
+  // ── 下載一個檔：串流讀、回報進度、整檔驗 SHA-256、存進 IndexedDB ──
+  function download(key, entry, onBytes, signal) {
+    var urls = [entry.url].concat(entry.mirror ? [entry.mirror] : []);
+    function tryUrl(i) {
+      if (i >= urls.length) return Promise.reject(new Error("連不上下載伺服器"));
+      return fetch(urls[i], { signal: signal, cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        if (!r.body || !r.body.getReader) return r.arrayBuffer().then(function (b) { onBytes(b.byteLength); return b; });
+        var size = entry.size || +r.headers.get("content-length") || 0;
+        var buf = size ? new Uint8Array(size) : null, parts = [], got = 0, rd = r.body.getReader();
+        function pump() {
+          return rd.read().then(function (x) {
+            if (x.done) return;
+            var c = x.value;
+            if (buf && got + c.length <= buf.length) buf.set(c, got);
+            else { if (buf) { parts.push(buf.subarray(0, got)); buf = null; } parts.push(c); }
+            got += c.length;
+            onBytes(c.length);
+            return pump();
+          });
+        }
+        return pump().then(function () {
+          if (buf) return got === buf.length ? buf.buffer : buf.slice(0, got).buffer;
+          var out = new Uint8Array(got), o = 0;
+          parts.forEach(function (p) { out.set(p, o); o += p.length; });
+          return out.buffer;
+        });
+      }).catch(function (err) {
+        if (signal && signal.aborted) throw err;
+        // 第一個網址（HF）失敗：GitHub 備援網址也沒有 CORS，通常一樣失敗，但試一下無妨
+        return tryUrl(i + 1).catch(function () { throw err; });
+      });
+    }
+    return tryUrl(0).then(function (b) {
+      if (entry.size && b.byteLength !== entry.size)
+        throw new Error(entry.file + " 下載不完整（" + fmtSize(b.byteLength) + " / " + fmtSize(entry.size) + "）");
+      return sha256(b).then(function (h) {
+        if (entry.sha256 && h !== entry.sha256) throw new Error(entry.file + " 的 SHA-256 不符（檔案壞了），請再按一次安裝");
+        return put(key, b, { size: b.byteLength, sha256: h }).catch(function (e) {
+          throw new Error("存不進瀏覽器（空間不足？）：" + (e && e.message ? e.message : e));
+        });
+      });
+    });
+  }
+
+  // 一次安裝一串模型：已裝好的跳過（＝續傳），失敗的檔自動重試 2 次
+  // onProgress({done, total, bytes, totalBytes, file, phase})
+  function install(keys, onProgress, signal) {
+    onProgress = onProgress || function () {};
+    return Promise.all([manifest(), status(keys)]).then(function (x) {
+      var all = x[0], st = x[1];
+      var todo = st.missing.slice(), total = todo.length, done = 0, bytes = 0, totalBytes = st.missingBytes;
+      if (!total) { onProgress({ done: 0, total: 0, bytes: 0, totalBytes: 0, phase: "done" }); return st; }
+      var pre = navigator.storage && navigator.storage.persist ? navigator.storage.persist().catch(function () {}) : Promise.resolve();
+      var est = navigator.storage && navigator.storage.estimate ? navigator.storage.estimate().catch(function () { return null; }) : Promise.resolve(null);
+      return Promise.all([pre, est]).then(function (y) {
+        var e = y[1];
+        if (e && e.quota && e.quota - (e.usage || 0) < totalBytes * 1.05)
+          throw new Error("瀏覽器可用空間不夠：需要 " + fmtSize(totalBytes) + "，只剩 " + fmtSize(e.quota - (e.usage || 0)) + "。請清出硬碟空間，或改用 Chrome／Edge。");
+        var errors = [];
+        function worker() {
+          var k = todo.shift();
+          if (!k) return Promise.resolve();
+          var en = all[k], before = bytes, attempt = 0;
+          onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" });
+          function go() {
+            var mine = 0;
+            return download(k, en, function (n) { mine += n; bytes += n; onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, file: en.file, phase: "download" }); }, signal)
+              .catch(function (err) {
+                bytes -= mine;
+                if (signal && signal.aborted) throw err;
+                if (++attempt <= 2) return new Promise(function (r) { setTimeout(r, 1500 * attempt); }).then(go);
+                errors.push(en.file + "：" + (err && err.message ? err.message : err));
+              });
+          }
+          return go().then(function () {
+            if (bytes - before < (en.size || 0) && !errors.length) bytes = before + (en.size || 0);
+            done++;
+            emit({ key: k, installed: true });
+            return worker();
+          });
+        }
+        var ws = [];
+        for (var i = 0; i < Math.min(PARALLEL, total); i++) ws.push(worker());
+        return Promise.all(ws).then(function () {
+          onProgress({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, phase: errors.length ? "error" : "done" });
+          if (errors.length) throw new Error("有 " + errors.length + " 個檔沒裝好（已裝好的會保留，再按一次只補缺的）：\n" + errors.slice(0, 4).join("\n"));
+          return status(keys);
+        });
+      });
+    });
+  }
+
+  // 從使用者選的檔案安裝（連不上 HF 時的備援；也接受整個資料夾）
+  function installFiles(keys, files) {
+    return manifest().then(function (all) {
+      var byName = {};
+      keys.forEach(function (k) { byName[all[k].file] = k; });
+      var ok = 0, skipped = 0, bad = [];
+      var chain = Promise.resolve();
+      Array.prototype.forEach.call(files, function (f) {
+        chain = chain.then(function () {
+          var k = byName[f.name];
+          if (!k) { skipped++; return; }
+          var e = all[k];
+          if (e.size && f.size !== e.size) { bad.push(f.name + " 大小不對"); return; }
+          return f.arrayBuffer().then(function (b) {
+            return sha256(b).then(function (h) {
+              if (e.sha256 && h !== e.sha256) { bad.push(f.name + " 的 SHA-256 不符"); return; }
+              return put(k, b, { size: b.byteLength, sha256: h }).then(function () { ok++; emit({ key: k, installed: true }); });
+            });
+          });
+        });
+      });
+      return chain.then(function () { return { ok: ok, skipped: skipped, bad: bad }; });
+    });
   }
 
   // ── 介面 ──
@@ -78,18 +249,17 @@
     '.zmodel-state{margin-left:auto;font-size:12px;border-radius:999px;padding:2px 10px;background:var(--soft,#f4efe6);color:var(--muted,#6b6257)}' +
     '.zmodel-state.ok{background:#e8f6ec;color:#2f6b3f}' +
     '.zmodel-state.busy{background:#fdf2dc;color:#8a5a12}' +
-    '.zmodel-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}' +
-    '.zmodel-btn,.zmodel-a{font-size:13px;border-radius:7px;padding:7px 12px;border:1px solid var(--line2,#d6cfc2);background:var(--soft,#f8f5ef);color:var(--ink,#2e2820);text-decoration:none;cursor:pointer}' +
-    '.zmodel-btn.primary,.zmodel-a.primary{background:var(--accent,#a0522d);border-color:var(--accent,#a0522d);color:#fff}' +
+    '.zmodel-state.err{background:#fbe9e7;color:#9a3324}' +
+    '.zmodel-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}' +
+    '.zmodel-btn{font-size:13px;border-radius:7px;padding:7px 12px;border:1px solid var(--line2,#d6cfc2);background:var(--soft,#f8f5ef);color:var(--ink,#2e2820);cursor:pointer}' +
+    '.zmodel-btn.primary{background:var(--accent,#a0522d);border-color:var(--accent,#a0522d);color:#fff}' +
+    '.zmodel-btn.link{border:0;background:none;padding:7px 4px;color:var(--muted,#6b6257);text-decoration:underline}' +
     '.zmodel-btn[disabled]{opacity:.45;cursor:not-allowed}' +
-    '.zmodel-list{list-style:none;margin:10px 0 0;padding:0;font-size:12.5px}' +
-    '.zmodel-item{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dashed var(--line,#e5e0d8)}' +
-    '.zmodel-item:last-child{border-bottom:0}' +
-    '.zmodel-item-right{display:flex;gap:10px;align-items:baseline}' +
-    '.zmodel-item-get{color:var(--accent,#a0522d);text-decoration:none;font-size:12.5px}' +
-    '.zmodel-item-state{color:var(--muted,#6b6257)}' +
-    '.zmodel-item-state.ok{color:#2f6b3f}' +
-    '.zmodel-note{margin:10px 0 0;font-size:12px;color:var(--muted,#6b6257);line-height:1.6}';
+    '.zmodel-bar{height:6px;border-radius:3px;background:var(--soft,#f1ece3);overflow:hidden;margin-top:10px}' +
+    '.zmodel-bar>i{display:block;height:100%;width:0;background:var(--accent,#a0522d);transition:width .2s}' +
+    '.zmodel-prog{font-size:12px;color:var(--muted,#6b6257);margin-top:5px;font-variant-numeric:tabular-nums}' +
+    '.zmodel-note{margin:10px 0 0;font-size:12px;color:var(--muted,#6b6257);line-height:1.6}' +
+    '.zmodel-err{margin:8px 0 0;font-size:12px;color:#9a3324;white-space:pre-line}';
   var styled = false;
   function style() {
     if (styled) return;
@@ -98,229 +268,132 @@
     s.textContent = CSS;
     document.head.appendChild(s);
   }
-  function fmtSize(n) {
-    return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.round(n / 1024) + " KB";
-  }
 
-  // 生成一張「模型卡」：狀態、下載連結、選檔、移除
-  function mount(el, key) {
+  // 安裝卡：mount（單一模型）與 mountSet（一組）共用
+  function card(el, keysP, opts) {
     if (!el) return Promise.resolve(null);
+    opts = opts || {};
     style();
     el.classList.add("zmodel");
     el.innerHTML = '' +
-      '<div class="zmodel-top"><b class="zmodel-name">模型</b><span class="zmodel-meta"></span>' +
+      '<div class="zmodel-top"><b class="zmodel-name"></b><span class="zmodel-meta"></span>' +
       '<span class="zmodel-state">檢查中…</span></div>' +
+      '<div class="zmodel-bar" hidden><i></i></div><div class="zmodel-prog" hidden></div>' +
       '<div class="zmodel-act">' +
-      '  <a class="zmodel-a primary zmodel-get" target="_blank" rel="noopener" hidden>下載模型</a>' +
-      '  <button type="button" class="zmodel-btn zmodel-pick">選擇已下載的檔案…</button>' +
-      '  <button type="button" class="zmodel-btn zmodel-del" hidden>移除模型</button>' +
+      '  <button type="button" class="zmodel-btn primary zmodel-go" hidden>一鍵安裝</button>' +
+      '  <button type="button" class="zmodel-btn zmodel-stop" hidden>暫停</button>' +
+      '  <button type="button" class="zmodel-btn zmodel-del" hidden>移除</button>' +
+      '  <button type="button" class="zmodel-btn link zmodel-pick">連不上？改用已下載的檔案…</button>' +
       '</div>' +
-      '<p class="zmodel-note"></p>' +
-      '<input type="file" class="zmodel-file" accept=".onnx,application/octet-stream" hidden>';
-
+      '<p class="zmodel-err" hidden></p><p class="zmodel-note"></p>' +
+      '<input type="file" class="zmodel-file" multiple hidden>';
     var q = function (s) { return el.querySelector(s); };
     var stateEl = q(".zmodel-state"), nameEl = q(".zmodel-name"), metaEl = q(".zmodel-meta");
-    var getA = q(".zmodel-get"), pick = q(".zmodel-pick"), delB = q(".zmodel-del");
-    var note = q(".zmodel-note"), fileIn = q(".zmodel-file");
-    var entry = null;
+    var bar = q(".zmodel-bar"), barI = q(".zmodel-bar>i"), prog = q(".zmodel-prog");
+    var goB = q(".zmodel-go"), stopB = q(".zmodel-stop"), delB = q(".zmodel-del"), pickB = q(".zmodel-pick");
+    var errEl = q(".zmodel-err"), note = q(".zmodel-note"), fileIn = q(".zmodel-file");
+    var keys = [], all = {}, busy = false, ctrl = null;
 
-    function setState(txt, cls) {
-      stateEl.textContent = txt;
-      stateEl.className = "zmodel-state" + (cls ? " " + cls : "");
-    }
-    function render(has, stale) {
-      if (!entry) return;
-      if (has && stale) {
-        setState("要更新", "busy");
-        delB.hidden = false;
-        pick.classList.add("primary");
-        if (entry.url) { getA.hidden = false; getA.href = entry.url; getA.textContent = "下載新版（" + fmtSize(entry.size) + "）"; }
-        note.innerHTML = "這個瀏覽器裡的是<b>舊版</b>模型（已修正錯誤）。請按上面的連結下載新版，再按「選擇已下載的檔案…」選進來，會直接取代舊版。";
-        return;
-      }
-      setState(has ? "已安裝" : "未安裝", has ? "ok" : "");
-      delB.hidden = !has;
-      pick.classList.toggle("primary", !has);
-      if (entry.url) { getA.hidden = false; getA.href = entry.url; getA.textContent = "下載模型（" + fmtSize(entry.size) + "）"; }
-      note.innerHTML = has
-        ? "模型存在這個瀏覽器裡（IndexedDB），下次開啟不用再下載。要換版本或清空間可以按「移除模型」。"
-        : "第一次使用時下載一次就好：按上面的連結下載，再按「選擇已下載的檔案…」選進來。" +
-          (entry.sha256 ? "<br>檔案驗證：SHA-256 必須是 <code>" + entry.sha256.slice(0, 16) + "…</code>，不符會拒絕安裝。" : "") +
-          (entry.note ? "<br>" + entry.note : "");
-    }
-
-    return manifest().then(function (all) {
-      entry = all[key];
-      if (!entry) { setState("沒有這個模型", ""); note.textContent = "ai-models.json 裡找不到 " + key; return null; }
-      nameEl.textContent = entry.name || key;
-      metaEl.textContent = [entry.size ? fmtSize(entry.size) : "", entry.license || ""].filter(Boolean).join(String.fromCharCode(10));
-      return get(key).then(function (rec) {
-        render(!!rec, isStale(rec, entry));
-        pick.onclick = function () { fileIn.click(); };
-        delB.onclick = function () {
-          if (!confirm("要把這個模型從瀏覽器移除嗎？下次使用要重新下載。")) return;
-          setState("移除中…", "busy");
-          del(key).then(function () { render(false); document.dispatchEvent(new CustomEvent("zhiyin-model-changed", { detail: { key: key, installed: false } })); });
-        };
-        fileIn.onchange = function () {
-          var f = fileIn.files && fileIn.files[0];
-          fileIn.value = "";
-          if (!f) return;
-          if (entry.size && f.size !== entry.size) {
-            alert("檔案大小不對：拿到 " + fmtSize(f.size) + "，應該是 " + fmtSize(entry.size) + "。\n請確認下載完整（或不要解壓縮）。");
-            return;
-          }
-          setState("驗證中…", "busy");
-          var fr = new FileReader();
-          fr.onerror = function () { setState("讀取失敗", ""); };
-          fr.onload = function () {
-            var buf = fr.result;
-            sha256(buf).then(function (h) {
-              if (entry.sha256 && h !== entry.sha256) {
-                setState("驗證不符", "");
-                alert("SHA-256 不符，這個檔案不是預期的模型（或下載壞了）。\n預期：" + entry.sha256 + "\n拿到：" + h);
-                return;
-              }
-              setState("安裝中…", "busy");
-              put(key, buf, { size: buf.byteLength, sha256: h }).then(function () {
-                render(true);
-                document.dispatchEvent(new CustomEvent("zhiyin-model-changed", { detail: { key: key, installed: true } }));
-              }).catch(function (e) {
-                setState("安裝失敗", "");
-                alert("存不進瀏覽器（可能是空間不足）：" + (e && e.message ? e.message : e));
-              });
-            });
-          };
-          fr.readAsArrayBuffer(f);
-        };
-        return { get: get, entry: entry };
-      });
-    });
-  }
-
-  // 一次裝一整組模型（例如 V5 的十張圖）：一份清單、一次選檔、逐檔對到清單裡的名字
-  function mountSet(el, group, opts) {
-    if (!el) return Promise.resolve(null);
-    style();
-    el.classList.add("zmodel");
-    el.innerHTML = '' +
-      '<div class="zmodel-top"><b class="zmodel-name">' + ((opts && opts.title) || "模型組") + '</b>' +
-      '<span class="zmodel-meta"></span><span class="zmodel-state zmodel-set-state">檢查中…</span></div>' +
-      '<ul class="zmodel-list"></ul>' +
-      '<div class="zmodel-act">' +
-      '  <a class="zmodel-a primary zmodel-rel" target="_blank" rel="noopener" hidden>到 Release 頁面下載</a>' +
-      '  <button type="button" class="zmodel-btn ghost zmodel-copy" hidden>複製全部下載連結</button>' +
-      '  <button type="button" class="zmodel-btn primary zmodel-pick-set">選擇已下載的檔案（可多選）…</button>' +
-      '  <button type="button" class="zmodel-btn zmodel-del-set" hidden>全部移除</button>' +
-      '</div>' +
-      '<p class="zmodel-note"></p>' +
-      '<input type="file" class="zmodel-file-set" multiple accept=".onnx" hidden>';
-
-    var q = function (s) { return el.querySelector(s); };
-    var stateEl = q(".zmodel-set-state"), listEl = q(".zmodel-list"), noteEl = q(".zmodel-note");
-    var pickB = q(".zmodel-pick-set"), delB = q(".zmodel-del-set"), fileIn = q(".zmodel-file-set");
-    var entries = {}, keys = [];
-
-    function fmt(n) { return n >= 1048576 ? (n / 1048576).toFixed(0) + " MB" : Math.round(n / 1024) + " KB"; }
+    function setState(txt, cls) { stateEl.textContent = txt; stateEl.className = "zmodel-state" + (cls ? " " + cls : ""); }
+    function showErr(msg) { errEl.hidden = !msg; errEl.textContent = msg || ""; }
 
     function refresh() {
-      var have = 0, bytes = 0, totalBytes = 0;
-      listEl.innerHTML = "";
-      keys.forEach(function (k) {
-        var e = entries[k], rec = null;
-        totalBytes += e.size || 0;
-        var li = document.createElement("li");
-        li.className = "zmodel-item";
-        li.innerHTML = '<span class="zmodel-item-name"></span>' +
-          '<span class="zmodel-item-right"><a class="zmodel-item-get" target="_blank" rel="noopener">下載</a>' +
-          '<span class="zmodel-item-state"></span></span>';
-        li.querySelector(".zmodel-item-name").textContent = e.name || k;
-        var a = li.querySelector(".zmodel-item-get");
-        if (e.url) { a.href = e.url; a.textContent = "下載（" + fmtSize(e.size) + "）"; }
-        else a.hidden = true;
-        listEl.appendChild(li);
-        get(k).then(function (r) {
-          var ok = !!r, stale = isStale(r, e);
-          if (ok && !stale) { have++; bytes += e.size || 0; }
-          var st = li.querySelector(".zmodel-item-state");
-          st.textContent = ok ? (stale ? "舊版" : "已安裝") : "缺";
-          st.className = "zmodel-item-state" + (ok && !stale ? " ok" : "");
-          if (have + 1 === 0) return;
-          stateEl.textContent = have === keys.length ? "已就緒" : ("缺 " + (keys.length - have) + " 個");
-          stateEl.className = "zmodel-state zmodel-set-state" + (have === keys.length ? " ok" : "");
-        });
-      });
-      Promise.all(keys.map(function (k) { return get(k); })).then(function (recs) {
-        var done = recs.filter(function (r, i) { return r && !isStale(r, entries[keys[i]]); }).length;
-        stateEl.textContent = done === keys.length ? "已就緒" : ("缺 " + (keys.length - done) + " 個");
-        stateEl.className = "zmodel-state zmodel-set-state" + (done === keys.length ? " ok" : "");
-        delB.hidden = done === 0;
-        noteEl.innerHTML = done === keys.length
-          ? "整組都在這個瀏覽器裡（IndexedDB），下次開啟不用再下載。總共 " + fmt(totalBytes) + "。"
-          : "第一次要下載 " + keys.length + " 個檔案（共 " + fmt(totalBytes) + "）。" +
-            "按每一列的「下載」，或用上面的「到 Release 頁面下載」；全部載完後按「選擇已下載的檔案（可多選）」一次選進來。";
-        document.dispatchEvent(new CustomEvent("zhiyin-model-changed", { detail: { group: group, ready: done === keys.length } }));
+      return status(keys).then(function (st) {
+        var ready = !st.missing.length;
+        var partial = st.have.length && !ready;
+        if (!busy) {
+          setState(ready ? "已安裝" : st.stale.length ? "要更新" : partial ? "裝了 " + st.have.length + "/" + keys.length : "未安裝",
+                   ready ? "ok" : st.stale.length || partial ? "busy" : "");
+          goB.hidden = ready;
+          goB.textContent = st.stale.length ? "更新（" + fmtSize(st.missingBytes) + "）"
+            : partial ? "繼續安裝（還要 " + fmtSize(st.missingBytes) + "）" : "一鍵安裝（" + fmtSize(st.missingBytes) + "）";
+          delB.hidden = !st.have.length;
+          bar.hidden = prog.hidden = true;
+        }
+        metaEl.textContent = (keys.length > 1 ? keys.length + " 個檔・" : "") + fmtSize(st.bytes) + (opts.license ? "・" + opts.license : "");
+        note.innerHTML = ready
+          ? "已存在這個瀏覽器裡（IndexedDB），之後開啟不用再下載，也不會連網。"
+          : (opts.why ? opts.why + "<br>" : "") +
+            "第一次使用要下載一次（" + fmtSize(st.missingBytes) + "，來源 Hugging Face），每個檔都會驗證 SHA-256。" +
+            "中途斷線沒關係，再按一次只補沒裝好的。";
+        emit({ group: opts.group, keys: keys, ready: ready });
+        return st;
       });
     }
 
-    return manifest().then(function (all) {
-      keys = Object.keys(all).filter(function (k) { return all[k].group === group; });
-      if (!keys.length) { stateEl.textContent = "找不到這組模型"; return null; }
-      keys.forEach(function (k) { entries[k] = all[k]; });
-      refresh();
-
-      var relA = q(".zmodel-rel"), copyB = q(".zmodel-copy");
-      var firstUrl = (entries[keys[0]] || {}).url || "";
-      if (firstUrl) {
-        relA.href = firstUrl.replace(/\/releases\/download\/[^/]+\/.*$/, "/releases");
-        relA.hidden = false;
-        copyB.hidden = false;
-        copyB.onclick = function () {
-          var txt = keys.map(function (k) { return entries[k].url; }).filter(Boolean).join(String.fromCharCode(10));
-          (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject())
-            .then(function () { copyB.textContent = "已複製 " + keys.length + " 個連結"; })
-            .catch(function () { prompt("複製下面這些連結：", txt); });
-        };
-      }
-
-      pickB.onclick = function () { fileIn.click(); };
-      fileIn.onchange = function () {
-        var files = Array.prototype.slice.call(fileIn.files || []);
+    goB.onclick = function () {
+      if (busy) return;
+      busy = true;
+      showErr("");
+      goB.hidden = true; stopB.hidden = false; delB.hidden = true; pickB.hidden = true;
+      bar.hidden = prog.hidden = false;
+      setState("下載中…", "busy");
+      ctrl = window.AbortController ? new AbortController() : null;
+      var t0 = Date.now();
+      install(keys, function (p) {
+        var f = p.totalBytes ? p.bytes / p.totalBytes : 0;
+        barI.style.width = (f * 100).toFixed(1) + "%";
+        var sec = (Date.now() - t0) / 1000, rate = sec > 2 ? p.bytes / sec : 0;
+        var left = rate ? (p.totalBytes - p.bytes) / rate : 0;
+        prog.textContent = fmtSize(p.bytes) + " / " + fmtSize(p.totalBytes) + "　" + p.done + "/" + p.total + " 個檔" +
+          (rate ? "　" + fmtSize(rate) + "/s　約剩 " + (left > 90 ? Math.ceil(left / 60) + " 分鐘" : Math.ceil(left) + " 秒") : "");
+      }, ctrl && ctrl.signal).then(function () {
+        busy = false;
+        stopB.hidden = true; pickB.hidden = false;
+        refresh();
+      }).catch(function (err) {
+        busy = false;
+        stopB.hidden = true; pickB.hidden = false;
+        var aborted = ctrl && ctrl.signal.aborted;
+        showErr(aborted ? "" : (err && err.message ? err.message : String(err)));
+        refresh().then(function () { if (!aborted) setState("沒有裝完", "err"); });
+      });
+    };
+    stopB.onclick = function () { if (ctrl) ctrl.abort(); };
+    delB.onclick = function () {
+      if (!confirm("要把" + (keys.length > 1 ? "這組 " + keys.length + " 個模型檔" : "這個模型") + "從瀏覽器移除嗎？下次使用要重新下載。")) return;
+      setState("移除中…", "busy");
+      Promise.all(keys.map(del)).then(function () { keys.forEach(function (k) { emit({ key: k, installed: false }); }); refresh(); });
+    };
+    pickB.onclick = function () { fileIn.click(); };
+    fileIn.onchange = function () {
+      var files = fileIn.files;
+      if (!files || !files.length) return;
+      setState("驗證中…", "busy");
+      installFiles(keys, files).then(function (r) {
         fileIn.value = "";
-        if (!files.length) return;
-        stateEl.textContent = "安裝中…";
-        var chain = Promise.resolve(), done = 0, skipped = 0;
-        files.forEach(function (f) {
-          chain = chain.then(function () {
-            var key = keys.filter(function (k) { return entries[k].file === f.name; })[0];
-            if (!key) { skipped++; return; }
-            var e = entries[key];
-            if (e.size && f.size !== e.size) { alert(f.name + " 大小不對：" + fmt(f.size) + "，應該是 " + fmt(e.size)); return; }
-            return new Promise(function (res) {
-              var fr = new FileReader();
-              fr.onload = function () {
-                sha256(fr.result).then(function (h) {
-                  if (e.sha256 && h !== e.sha256) { alert(f.name + " 的 SHA-256 不符，跳過。"); res(); return; }
-                  put(key, fr.result, { size: f.size, sha256: h }).then(function () { done++; res(); });
-                });
-              };
-              fr.onerror = function () { res(); };
-              fr.readAsArrayBuffer(f);
-            });
-          });
-        });
-        chain.then(function () {
-          refresh();
-          if (skipped) alert("有 " + skipped + " 個檔案不在這組清單裡，已忽略。");
-        });
-      };
-      delB.onclick = function () {
-        if (!confirm("要把整組模型從瀏覽器移除嗎？下次使用要重新下載。")) return;
-        Promise.all(keys.map(function (k) { return del(k); })).then(refresh);
-      };
-      return { keys: keys };
+        showErr(r.bad.length ? r.bad.join("\n") : "");
+        refresh();
+      });
+    };
+
+    return keysP.then(function (ks) {
+      return manifest().then(function (m) {
+        all = m;
+        keys = ks.filter(function (k) { return all[k]; });
+        if (!keys.length) { setState("找不到模型", "err"); note.textContent = "ai-models.json 裡沒有這個模型。"; return null; }
+        var first = all[keys[0]];
+        nameEl.textContent = opts.title || first.name || keys[0];
+        if (!opts.license && keys.length === 1) opts.license = first.license;
+        if (!opts.why && keys.length === 1) opts.why = first.note;
+        var links = keys.map(function (k) { return all[k].url; }).join("\n");
+        pickB.title = "到 Hugging Face 下載這些檔案、放在同一個資料夾，再一次選進來（可多選）";
+        pickB.dataset.links = links;
+        return refresh().then(function () { return { keys: keys, refresh: refresh, get: get, entry: first }; });
+      });
     });
   }
 
-  window.ZhiyinModels = { get: get, put: put, del: del, sha256: sha256, manifest: manifest, mount: mount, mountSet: mountSet, isStale: isStale };
+  function mount(el, key, opts) { return card(el, Promise.resolve([key]), opts); }
+  function mountSet(el, group, opts) {
+    opts = opts || {};
+    opts.group = group;
+    return card(el, groupKeys(group), opts);
+  }
+
+  window.ZhiyinModels = {
+    get: get, put: put, del: del, sha256: sha256, manifest: manifest, isStale: isStale,
+    status: status, groupKeys: groupKeys, install: install, installFiles: installFiles,
+    mount: mount, mountSet: mountSet, fmtSize: fmtSize,
+  };
 })();

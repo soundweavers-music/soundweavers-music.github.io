@@ -134,6 +134,7 @@ export const startOpen = () => open;
 // 第一次進來（沒有舊進度、專案還是空的）才自動問
 export function maybeShowStart() {
   if (new URLSearchParams(location.search).has('nostart')) return;   // 截圖／課程用
+  if (/acestep|smartmix/.test(location.hash)) return;                 // 連結直接開某個工具視窗：不要蓋在它上面
   if (localStorage.getItem(KEY)) return;
   if (!pristine()) return;
   show(true);

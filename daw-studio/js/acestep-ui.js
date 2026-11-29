@@ -1,0 +1,297 @@
+// AI 作曲視窗（ACE-Step 1.5）：寫風格與歌詞 → 一鍵產生整首歌 → 放進新的音訊軌
+// 推論在 acestep/worker.js（背景執行緒）；模型由全站共用的模型中心（assets/model-store.js）一鍵安裝。
+// 樣式沿用 .aiw 系列。
+import { store, newTrack, MAX_TRACKS } from './state.js';
+import { uid, computePeaks, toast } from './util.js';
+import { icon } from './ui-vis.js';
+import { engine } from './engine.js';
+
+const KEY = 'zhiyin-daw-acestep';
+const GROUP = 'acestep-core';
+const TAGS = {
+  曲風: ['pop', 'rock', 'ballad', 'electronic', 'hip hop', 'R&B', 'folk', 'jazz', 'lo-fi', 'anime', 'C-pop', 'orchestral', 'cinematic', 'EDM'],
+  情緒: ['uplifting', 'emotional', 'melancholic', 'energetic', 'dreamy', 'dark', 'romantic', 'calm', 'epic', 'nostalgic'],
+  樂器: ['piano', 'acoustic guitar', 'electric guitar', 'synth', 'strings', 'drums', 'bass', 'brass', 'erhu', 'guzheng', 'pipa', 'dizi'],
+  人聲: ['female vocal', 'male vocal', 'duet', 'choir', 'rap', 'instrumental'],
+  製作: ['warm', 'bright', 'punchy', 'spacious reverb', 'vintage', 'polished', 'acoustic', 'live'],
+};
+const SECTIONS = ['[Intro]', '[Verse]', '[Pre-Chorus]', '[Chorus]', '[Bridge]', '[Outro]', '[Instrumental]', '[Guitar Solo]', '[Drum Break]'];
+const LANGS = [['zh', '中文'], ['en', 'English'], ['ja', '日本語'], ['ko', '한국어'], ['yue', '粵語'], ['es', 'Español'], ['fr', 'Français'], ['unknown', '自動']];
+const KEYS = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
+const STAGES = { encode: '理解風格與歌詞', compose: '作曲（寫出音樂碼）', diffuse: '編曲與演奏', decode: '輸出聲音', done: '完成' };
+const EXAMPLES = [
+  { caption: 'warm C-pop ballad, female vocal, piano and strings, emotional, spacious reverb', lyrics: '[Verse]\n夜裡的燈還亮著\n我把想念寫成歌\n\n[Chorus]\n如果風能帶我走\n就把心事都交給星空', lang: 'zh', bpm: 76, key: 'A', minor: false },
+  { caption: 'energetic pop-rock, electric guitar, punchy drums, male vocal, anime opening', lyrics: '[Verse]\n奔跑吧 穿過黑夜\n心跳比雷聲更熱烈\n\n[Chorus]\n我們不會停下來\n把夢想唱到天亮', lang: 'zh', bpm: 150, key: 'E', minor: true },
+  { caption: 'lo-fi hip hop, mellow piano, vinyl crackle, soft drums, instrumental, relaxing', lyrics: '[Instrumental]', lang: 'unknown', bpm: 82, key: 'F', minor: false },
+  { caption: 'traditional Chinese folk, guzheng and dizi, gentle percussion, cinematic, instrumental', lyrics: '[Instrumental]', lang: 'unknown', bpm: 90, key: 'D', minor: false },
+];
+
+let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto' };
+try { P = { ...P, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) { /* noop */ }
+const save = () => localStorage.setItem(KEY, JSON.stringify(P));
+
+let root = null, open = false, worker = null, job = null, ready = false, history = [];
+const $ = s => root.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const base = () => new URL('../../', import.meta.url);           // daw-studio/js/ → 站台根（/tools/daw/js/ 也一樣兩層）
+
+function loadStore() {
+  if (window.ZhiyinModels) return Promise.resolve(window.ZhiyinModels);
+  return new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = new URL('assets/model-store.js', base()).href;
+    s.onload = () => res(window.ZhiyinModels);
+    s.onerror = () => rej(new Error('載入模型中心失敗'));
+    document.head.appendChild(s);
+  });
+}
+
+function projectMeta() {
+  const p = store.project;
+  const ck = p.chordKey;
+  return { bpm: Math.round(p.bpm), key: ck ? KEYS[((ck.key % 12) + 12) % 12] : 'C', minor: !!(ck && ck.minor), ts: `${p.sigNum}/${p.sigDen}` };
+}
+
+function build() {
+  root = document.createElement('div');
+  root.className = 'aiw hidden';
+  const tagHTML = Object.entries(TAGS).map(([g, list]) =>
+    `<div class="acs-tagrow"><b>${g}</b>${list.map(t => `<button type="button" class="acs-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>`).join('');
+  root.innerHTML = `
+  <div class="aiw-win acs-win" role="dialog" aria-label="AI 作曲">
+    <div class="aiw-head"><b class="uiv-title">${icon('spark', 18)}AI 作曲</b><span class="aiw-sub">用文字描述風格、寫好歌詞，AI 直接產生一整首有人聲的歌，放進新的軌道——全部在這台電腦上算（ACE-Step 1.5）</span>
+      <div class="spacer"></div><button type="button" class="tbtn ghost aiw-x" title="關閉">✕</button></div>
+
+    <section class="aiw-pane acs-pane">
+      <div class="acs-model"></div>
+
+      <div class="acs-main">
+        <div class="acs-col">
+          <label class="f">風格描述（英文效果最好；可以直接點下面的標籤）
+            <textarea class="acs-caption" rows="3" spellcheck="false" placeholder="例如：warm C-pop ballad, female vocal, piano and strings, emotional"></textarea></label>
+          <div class="acs-tags">${tagHTML}</div>
+          <div class="acs-ex"><span class="note">範例：</span>${EXAMPLES.map((e, i) => `<button type="button" class="tbtn ghost acs-exb" data-i="${i}">${['抒情', '搖滾', 'Lo-fi', '國風'][i]}</button>`).join('')}</div>
+        </div>
+        <div class="acs-col">
+          <label class="f">歌詞（用 [Verse]、[Chorus] 標段落；純音樂寫 [Instrumental]）
+            <textarea class="acs-lyrics" rows="9" spellcheck="false"></textarea></label>
+          <div class="acs-secs">${SECTIONS.map(s => `<button type="button" class="tbtn ghost acs-sec" data-s="${s}">${s}</button>`).join('')}</div>
+        </div>
+      </div>
+
+      <div class="aiw-row acs-params">
+        <label class="f">語言 <select data-p="lang">${LANGS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
+        <label class="f">長度 <span class="acs-dur-v"></span><input type="range" min="10" max="240" step="5" data-p="duration"></label>
+        <label class="f">BPM <input type="number" min="40" max="220" data-p="bpm"></label>
+        <label class="f">調性 <span class="acs-keyrow"><select data-p="key">${KEYS.map(k => `<option>${k}</option>`).join('')}</select>
+          <select data-p="minor"><option value="false">大調</option><option value="true">小調</option></select></span></label>
+        <label class="f">拍號 <select data-p="ts"><option>4/4</option><option>3/4</option><option>6/8</option><option>2/4</option></select></label>
+        <label class="f acs-seedf">種子 <span class="acs-keyrow"><input type="number" min="0" max="999999" data-p="seed"><label class="acs-rand"><input type="checkbox" data-p="randomSeed">每次換</label></span></label>
+        <label class="f">處理器 <select data-p="prefer"><option value="auto">顯示卡優先</option><option value="cpu">只用 CPU（很慢）</option></select></label>
+        <button type="button" class="tbtn ghost acs-sync" title="BPM、調性、拍號改成跟目前專案一樣">跟專案同步</button>
+      </div>
+
+      <div class="acs-run" hidden>
+        <div class="acs-stages">${Object.entries(STAGES).filter(([k]) => k !== 'done').map(([k, n]) => `<span data-st="${k}">${n}</span>`).join('')}</div>
+        <div class="ai-bar acs-bar"><i></i></div><p class="note acs-st"></p>
+      </div>
+
+      <div class="aiw-row aiw-acts">
+        <span class="note acs-est"></span>
+        <div class="spacer"></div>
+        <button type="button" class="tbtn acs-cancel" hidden>停止</button>
+        <button type="button" class="tbtn primary acs-go" disabled title="先在上面裝好模型">✦ 產生並放進新軌道</button>
+      </div>
+
+      <div class="acs-hist"></div>
+      <p class="note acs-foot">產生的歌放在新的音訊軌（從播放頭開始），可以像一般錄音一樣剪接、加效果；不滿意就換種子再產生一次。
+        授權：ACE-Step 1.5（Apache-2.0）。AI 產生的音樂請自行確認用途是否符合當地法規與平台規範。</p>
+    </section>
+  </div>`;
+  document.body.appendChild(root);
+  root.addEventListener('click', e => { if (e.target === root && !job) toggleAceStep(false); });
+  $('.aiw-x').onclick = () => toggleAceStep(false);
+  root.addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape' && !job) toggleAceStep(false); });
+
+  root.querySelectorAll('[data-p]').forEach(el => {
+    const k = el.dataset.p;
+    const ev = el.type === 'range' || el.type === 'number' || el.tagName === 'TEXTAREA' ? 'input' : 'change';
+    el.addEventListener(ev, () => {
+      P[k] = el.type === 'checkbox' ? el.checked : el.type === 'range' || el.type === 'number' ? +el.value : k === 'minor' ? el.value === 'true' : el.value;
+      save(); renderEst();
+    });
+  });
+  $('.acs-caption').addEventListener('input', e => { P.caption = e.target.value; save(); markTags(); });
+  $('.acs-lyrics').addEventListener('input', e => { P.lyrics = e.target.value; save(); });
+  root.querySelectorAll('.acs-tag').forEach(b => b.onclick = () => toggleTag(b.dataset.tag));
+  root.querySelectorAll('.acs-sec').forEach(b => b.onclick = () => insertSection(b.dataset.s));
+  root.querySelectorAll('.acs-exb').forEach(b => b.onclick = () => {
+    const e = EXAMPLES[+b.dataset.i];
+    Object.assign(P, { caption: e.caption, lyrics: e.lyrics, lang: e.lang, bpm: e.bpm, key: e.key, minor: e.minor });
+    save(); fill();
+  });
+  $('.acs-sync').onclick = () => { Object.assign(P, projectMeta()); save(); fill(); toast('已改成跟專案一樣的 BPM、調性、拍號'); };
+  $('.acs-go').onclick = generate;
+  $('.acs-cancel').onclick = () => { if (job && worker) worker.postMessage({ type: 'cancel', id: job.id }); };
+}
+
+function fill() {
+  $('.acs-caption').value = P.caption; $('.acs-lyrics').value = P.lyrics;
+  root.querySelectorAll('[data-p]').forEach(el => {
+    const v = P[el.dataset.p];
+    if (el.type === 'checkbox') el.checked = !!v; else el.value = String(v);
+  });
+  markTags(); renderEst();
+}
+function toggleTag(t) {
+  const parts = P.caption.split(',').map(s => s.trim()).filter(Boolean);
+  const i = parts.findIndex(p => p.toLowerCase() === t.toLowerCase());
+  if (i >= 0) parts.splice(i, 1); else parts.push(t);
+  P.caption = parts.join(', '); save();
+  $('.acs-caption').value = P.caption; markTags();
+}
+function markTags() {
+  const have = new Set(P.caption.split(',').map(s => s.trim().toLowerCase()));
+  root.querySelectorAll('.acs-tag').forEach(b => b.classList.toggle('on', have.has(b.dataset.tag.toLowerCase())));
+}
+function insertSection(s) {
+  const ta = $('.acs-lyrics'), a = ta.selectionStart ?? ta.value.length, v = ta.value;
+  const pre = a > 0 && v[a - 1] !== '\n' ? '\n\n' : (a > 1 && v[a - 2] !== '\n' && a > 0 ? '\n' : '');
+  ta.value = v.slice(0, a) + pre + s + '\n' + v.slice(a);
+  ta.selectionStart = ta.selectionEnd = a + pre.length + s.length + 1;
+  ta.focus(); P.lyrics = ta.value; save();
+}
+function renderEst() {
+  $('.acs-dur-v').textContent = `${P.duration} 秒`;
+  // 實測（Intel Iris Xe 內顯）：作曲 ≈ 0.7 秒／每秒音樂、編曲 ≈ 6 秒／每秒音樂；獨立顯卡約快 5–10 倍
+  const gpu = 'gpu' in navigator && P.prefer !== 'cpu';
+  const m = gpu ? [0.5, 4] : [3, 30];
+  const lo = Math.round(P.duration * m[0] * 0.4 / 60 + P.duration * m[1] * 0.25 / 60), hi = Math.round(P.duration * (m[0] + m[1]) / 60) + 1;
+  $('.acs-est').innerHTML = `${P.duration} 秒的歌大約要 <b>${Math.max(1, lo)}–${hi} 分鐘</b>（${gpu ? '顯示卡越好越快' : '<b>沒有 WebGPU，只能用 CPU，會非常慢</b>'}）。產生時可以繼續編輯專案。`;
+}
+
+async function renderModel() {
+  const ZM = await loadStore();
+  const box = $('.acs-model');
+  if (!box.dataset.mounted) {
+    box.dataset.mounted = '1';
+    await ZM.mountSet(box, GROUP, { title: 'AI 作曲模型（ACE-Step 1.5）', license: 'Apache-2.0',
+      why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
+  }
+  const keys = await ZM.groupKeys(GROUP);
+  const st = await ZM.status(keys);
+  ready = keys.length > 0 && !st.missing.length;
+  $('.acs-go').disabled = !ready || !!job;
+  $('.acs-go').title = ready ? '' : '先在上面裝好模型';
+  $('.acs-main').classList.toggle('soon', !ready);
+}
+
+function stageUI(stage, f) {
+  const order = Object.keys(STAGES);
+  root.querySelectorAll('.acs-stages span').forEach(s => {
+    const i = order.indexOf(s.dataset.st), cur = order.indexOf(stage);
+    s.className = i < cur ? 'done' : i === cur ? 'on' : '';
+  });
+  // 各階段占整體的比例（依實測時間）
+  const W = { encode: [0, .04], compose: [.04, .34], diffuse: [.34, .9], decode: [.9, 1], done: [1, 1] }[stage] || [0, 0];
+  const g = W[0] + (W[1] - W[0]) * f;
+  $('.acs-bar i').style.width = (g * 100).toFixed(1) + '%';
+  return g;
+}
+
+async function generate() {
+  if (job || !ready) return;
+  const p = store.project;
+  if (p.tracks.length >= MAX_TRACKS) { toast(`軌道已經 ${p.tracks.length} 條（最多 ${MAX_TRACKS}），請先刪掉不用的軌道`, 'warn'); return; }
+  if (!P.caption.trim()) { toast('先寫一句風格描述，或點幾個標籤', 'warn'); return; }
+  if (P.randomSeed) { P.seed = Math.floor(Math.random() * 1e6); save(); fill(); }
+  const ZM = await loadStore();
+  if (!worker) {
+    worker = new Worker(new URL('./acestep/worker.js', import.meta.url), { type: 'module' });
+    worker.onmessage = onMsg;
+    worker.onerror = e => finish(new Error(e.message || '背景執行緒出錯'));
+  }
+  const opts = {
+    caption: P.caption.trim(), lyrics: P.lyrics.trim() || '[Instrumental]', language: P.lang,
+    duration: P.duration, bpm: P.bpm || Math.round(p.bpm), keyscale: `${P.key || 'C'} ${P.minor ? 'minor' : 'major'}`,
+    timesignature: (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''), seed: P.seed, prefer: P.prefer,
+  };
+  job = { id: uid('ace'), t0: performance.now(), opts, startSec: engine.currentTime() || 0 };
+  $('.acs-run').hidden = false; $('.acs-go').disabled = true; $('.acs-cancel').hidden = false;
+  $('.acs-st').textContent = '載入模型…';
+  stageUI('encode', 0);
+  worker.postMessage({ type: 'generate', id: job.id, opts, base: base().href, manifest: await ZM.manifest(),
+    vaeEp: localStorage.getItem('zhiyin-acestep-vae-ep') });
+}
+
+function onMsg({ data: m }) {
+  if (m.type === 'vae-ep') { localStorage.setItem('zhiyin-acestep-vae-ep', m.ep); return; }
+  if (!job || m.id !== job.id) return;
+  if (m.type === 'progress') {
+    const g = stageUI(m.stage, m.f);
+    const el = (performance.now() - job.t0) / 1000, eta = g > 0.05 ? el / g - el : 0;
+    $('.acs-st').textContent = `${STAGES[m.stage] || ''}${m.f > 0 && m.f < 1 ? ` ${Math.round(m.f * 100)}%` : ''} · 已經 ${fmtS(el)}${eta > 0 ? `，大約還要 ${fmtS(eta)}` : ''}`;
+  } else if (m.type === 'done') finish(null, m);
+  else if (m.type === 'error') finish(m.aborted ? null : new Error(m.message), null, m.aborted);
+}
+const fmtS = s => s >= 90 ? `${Math.round(s / 60)} 分鐘` : `${Math.round(s)} 秒`;
+
+function finish(err, res, aborted) {
+  const j = job;
+  job = null;
+  $('.acs-cancel').hidden = true;
+  $('.acs-go').disabled = !ready;
+  if (aborted) { $('.acs-run').hidden = true; toast('已停止'); return; }
+  if (err) { $('.acs-st').textContent = ''; $('.acs-run').hidden = true; toast('AI 作曲失敗：' + err.message, 'error'); return; }
+  stageUI('done', 1);
+  const buf = new AudioBuffer({ numberOfChannels: 2, length: res.left.length, sampleRate: 48000 });
+  buf.copyToChannel(res.left, 0); buf.copyToChannel(res.right, 1);
+  const name = `AI 作曲 #${j.opts.seed}`;
+  addTrack(buf, name, j.startSec);
+  history.unshift({ name, seed: j.opts.seed, caption: j.opts.caption, sec: buf.duration, ms: res.ms, ep: res.ep });
+  history = history.slice(0, 6);
+  renderHist();
+  $('.acs-st').textContent = `完成：${buf.duration.toFixed(0)} 秒的歌，用了 ${fmtS(res.ms / 1000)}（${res.ep === 'webgpu' ? '顯示卡' : 'CPU'}）。已放進新軌道「${name}」。`;
+  toast(`AI 作曲完成，已放進新軌道「${name}」（可以 Ctrl+Z 復原）`);
+}
+
+function addTrack(buf, name, start) {
+  const p = store.project;
+  store.checkpoint();
+  const t = newTrack(p.tracks.length, 'audio');
+  t.name = name; t.color = '#c08bff';
+  const id = uid('buf');
+  store.buffers.set(id, buf);
+  store.bufferMeta.set(id, { name: `${name}.wav`, peaks: computePeaks(buf) });
+  t.clips.push({ id: uid('clip'), bufferId: id, name, start: Math.max(0, start || 0), offset: 0, duration: buf.duration, gainDb: 0, fadeIn: 0, fadeOut: 0.5 });
+  p.tracks.push(t);
+  store.selection.trackId = t.id;
+  store.selection.clipIds = new Set([t.clips[0].id]);
+  store.changed('structure');
+}
+
+function renderHist() {
+  $('.acs-hist').innerHTML = history.length ? `<h4 class="aiw-h">這次開啟產生過的</h4>` + history.map(h =>
+    `<div class="acs-hrow"><b>${esc(h.name)}</b><span class="note">${h.sec.toFixed(0)} 秒 · ${fmtS(h.ms / 1000)} · ${esc(h.caption.slice(0, 70))}${h.caption.length > 70 ? '…' : ''}</span>
+      <button type="button" class="tbtn ghost" data-seed="${h.seed}">用這個種子</button></div>`).join('') : '';
+  root.querySelectorAll('.acs-hist [data-seed]').forEach(b => b.onclick = () => { P.seed = +b.dataset.seed; P.randomSeed = false; save(); fill(); });
+}
+
+export function toggleAceStep(force) {
+  if (!root) build();
+  open = force ?? !open;
+  if (open && !P.bpm) Object.assign(P, projectMeta());
+  root.classList.toggle('hidden', !open);
+  if (open) { fill(); renderModel().catch(e => toast(e.message, 'error')); }
+}
+export const _acestepUI = { get P() { return P; }, generate, renderModel, get ready() { return ready; } };
+
+// 安裝時每個檔都會發一次事件（45 個檔就 45 次），合併成一次查詢
+let refreshTimer = 0;
+document.addEventListener('zhiyin-model-changed', e => {
+  if (!open || !e.detail || !(e.detail.group === GROUP || e.detail.key)) return;
+  clearTimeout(refreshTimer);
+  refreshTimer = setTimeout(() => renderModel().catch(err => toast(err.message, 'error')), 200);
+});
+document.getElementById('btnAceStep')?.addEventListener('click', () => toggleAceStep());
+if (location.hash.includes('acestep')) setTimeout(() => toggleAceStep(true), 0);
