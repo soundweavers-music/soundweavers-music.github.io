@@ -106,3 +106,7 @@ Next chapter is about key. The original singer sounds relaxed on a song and you 
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When you sing louder, the adjustment of vocal tract resonance is a measurable action, not just a feeling. PMID 32624371.
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you go, the more neck and shoulder muscle activity tends to rise. PMID 16301107.
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Breath support is not one action; different singers reach the same projection with different torso strategies. PMID 12269638.
+
+**Try it** — click and it plays in the browser, nothing to install:
+
+<div class="cw" data-cw="interval" data-json='{"pool":[2,4,5,7,9,12],"root":60,"style":"melodic"}'></div>

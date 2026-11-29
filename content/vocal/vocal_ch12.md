@@ -109,3 +109,7 @@
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 唱得更大聲時，聲道共鳴的調整是可量測的動作，不只是「感覺」。PMID 32624371。
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加。PMID 16301107。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略達到同樣的投射。PMID 12269638。
+
+**動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
+
+<div class="cw" data-cw="interval" data-json='{"pool":[2,4,5,7,9,12],"root":60,"style":"melodic"}'></div>

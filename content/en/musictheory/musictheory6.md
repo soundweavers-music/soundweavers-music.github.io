@@ -62,6 +62,11 @@ Find C on the keyboard and move one note at a time:
 
 Press all four chords once and notice how the "colour" shifts one step at a time. This exercise is far more useful than memorising the table.
 
+
+**Try it** — click and it makes sound right in the browser; nothing to install:
+
+<div class="cw" data-cw="chord" data-json='{"root":60,"kinds":["major","minor","dim","aug"]}'></div>
+
 ## Chapter 25: Seventh Chords and Extended Chords — From Three Notes to Four, and Then to More
 
 A triad is clean and useful, but it only has four colors. If you want more layers, you have to add one more note on top.
@@ -361,3 +366,4 @@ In practice, modulation most often happens at: **the verse going into the chorus
 1. In a I–vi–ii–V progression in C major, add a secondary dominant before each chord. It will sound very “jazz.”
 2. Replace the IV in I–IV–V–I with iv (Fm), and feel the moment it suddenly turns dark.
 3. Write 8 bars: the first 4 bars in C, the last 4 bars in G. Try using Am as the pivot so the modulation does not sound abrupt.
+

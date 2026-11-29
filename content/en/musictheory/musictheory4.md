@@ -188,3 +188,7 @@ You can expand this list without limit. Every time you find a song that begins w
 1. Take a melody you like and label its intervals one by one. (You can write it in numbered notation first, then convert.)
 2. Find the widest leap in that melody. It usually falls on the phrase with the strongest emotion.
 3. Invert that interval and sing it. You will find that the distance changes after inversion, and the emotion changes with it.
+
+**Try it** — click and it makes sound right in the browser; nothing to install:
+
+<div class="cw" data-cw="interval" data-json='{"pool":[2,3,4,5,7,9,12],"root":60}'></div>

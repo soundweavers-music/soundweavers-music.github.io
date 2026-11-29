@@ -347,6 +347,8 @@ def page(title, body, page_path=None, extra_head="", meta_description="", og_ima
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/site.css')}">
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/site-refresh.css')}">
   <script type="application/ld+json">{jsonld}</script>
+  <link rel="stylesheet" href="{resolve_url(page_path, '/assets/courses/cw.css')}">
+  <script src="{resolve_url(page_path, '/assets/courses/cw.js')}" defer></script>
   {extra_head}
 </head>
 <body>
@@ -698,8 +700,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         # Strip unwanted tags
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS, ALLOWED_ATTRIBUTES as BATTRS
         import bleach
-        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img"})
-        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"]}
+        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
+        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
 
         level_tag = "level-tag-beginner" if c["level"] == "初階" else "level-tag-advanced"
@@ -744,7 +746,7 @@ document.addEventListener('DOMContentLoaded', function() {{
         r_html = markdown_to_html(r_raw)
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS2, ALLOWED_ATTRIBUTES as BATTRS2
         import bleach as _bl
-        allowed_tags = BTAGS2.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img"})
+        allowed_tags = BTAGS2.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
         allowed_attrs = {**BATTRS2, "a": ["href","title","target","rel"], "img": ["src","alt","title"]}
         r_html = _bl.clean(r_html, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
         r_dir = out_dir / "research" / str(r_idx)
@@ -883,8 +885,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         html_body = markdown_to_html(c["raw"])
         import bleach
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS, ALLOWED_ATTRIBUTES as BATTRS
-        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img"})
-        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"]}
+        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
+        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
 
         prev_num = c["num"] - 1
@@ -975,7 +977,8 @@ def build_theory_pages(lang="zh"):
                               "tbody", "tr", "th", "td", "hr", "br", "img", "figure",
                               "figcaption", "div", "span"})
     allowed_attrs = {**_BA, "a": ["href", "title", "target", "rel"],
-                     "img": ["src", "alt", "title"], "div": ["class"], "span": ["class"]}
+                     "img": ["src", "alt", "title"],
+                     "div": ["class", "data-cw", "data-json"], "span": ["class"]}
 
     theory_dir = (CONTENT_DIR / "en" / "musictheory") if lang == "en" else (CONTENT_DIR / "musictheory")
     out_dir = (OUTPUT_DIR / "en" / "theory") if lang == "en" else (OUTPUT_DIR / "theory")

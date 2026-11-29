@@ -891,6 +891,8 @@ def page(title, body, page_path=None, meta_extra="", extra_head="", meta_descrip
   <link rel="apple-touch-icon" href="{resolve_url(page_path, '/assets/brand/logo.png')}">
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/site.css')}">
   <link rel="stylesheet" href="{resolve_url(page_path, '/assets/site-refresh.css')}">
+  <link rel="stylesheet" href="{resolve_url(page_path, '/assets/courses/cw.css')}">
+  <script src="{resolve_url(page_path, '/assets/courses/cw.js')}" defer></script>
   {extra_head}
 </head>
 <body>
@@ -4052,6 +4054,10 @@ def main():
     theory_img = BASE_DIR / "assets" / "theory"
     if theory_img.exists():
         shutil.copytree(str(theory_img), str(OUTPUT_DIR / "assets" / "theory"), dirs_exist_ok=True)
+    # 課程互動小工具（assets/courses/cw.js、cw.css）
+    courses_src = BASE_DIR / "assets" / "courses"
+    if courses_src.exists():
+        shutil.copytree(str(courses_src), str(OUTPUT_DIR / "assets" / "courses"), dirs_exist_ok=True)
     # DAW 課程截圖
     dawbank = BASE_DIR / "assets" / "daw-bank"
     if dawbank.exists():

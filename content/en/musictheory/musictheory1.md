@@ -117,6 +117,11 @@ For now, just remember this order: **the harmonic series is given by physics; th
 
 Find a quiet place and use headphones to listen to two versions of the same melody: one for solo piano, one for string ensemble. Ignore the melody. Pay attention only to “the material quality of the same note.” You will find that you have actually been doing this all along—you just did not have a name for it before.
 
+
+**Try it** — click and it makes sound right in the browser; nothing to install:
+
+<div class="cw" data-cw="harmonics" data-json='{"base":110,"n":8}'></div>
+
 ## Chapter 3: Naming the Steps of Sound — Basic Notes and the Pitch System
 
 In the last chapter we saw that between 20 Hz and 20,000 Hz there are countless possible frequencies. It's like an endless ruler with no markings on it, full of pitches that differ by the smallest amounts.
@@ -313,3 +318,4 @@ Let's look back at what you can do now:
 With these foundations of hearing and feeling, your ears are ready for more advanced music. In the next stage we turn to the visual side and set out to crack the code of the five-line staff. This course, built from the ground up, is meant to give your music learning the most solid base. Enjoy the music.
 
 ![A metronome's evenly spaced clicks compared with the flexible tempo of a live player](/assets/theory/en/tempo-feel.svg)
+
