@@ -517,7 +517,7 @@ export function fxVisual(owner, desc, type) {
       // 喇叭單體：半徑跟著即時音量
       const cx = x0 + w * .5, cy = gy + (y0 + h - gy) * .5;
       const pk = Math.min(1, (env?.l || 0) * 1.6);
-      const R = Math.min(w, (y0 + h - gy)) * .34;
+      const R = Math.min(w * .42, (y0 + h - gy) * .46);
       for (let k = 0; k < 3; k++) {
         g.beginPath(); g.arc(cx, cy, R * (1 - k * .22) + pk * 2.2 * (k === 0 ? 1 : .4), 0, Math.PI * 2);
         g.strokeStyle = `rgba(245,184,61,${.30 - k * .07})`; g.lineWidth = 1.4; g.stroke();
@@ -607,9 +607,9 @@ export function fxVisual(owner, desc, type) {
         inPts.push([x1 + t * w1, y0 + h1 * .5 - s * h1 * .34]);
         outPts.push([x1 + t * w1, y0 + h1 * .5 - f(s) / (m || 1) * h1 * .38]);
       }
-      g.globalAlpha = .35; polyline(g, inPts, 'rgba(255,255,255,.6)', 1.2); g.globalAlpha = 1;
-      polyline(g, outPts, C.gold, 2);
-      text(g, '進 → 出', x1 + 4, y0 + 11, 'rgba(255,255,255,.45)');
+      g.globalAlpha = .6; polyline(g, inPts, 'rgba(255,255,255,.7)', 1.3); g.globalAlpha = 1;
+      polyline(g, outPts, C.gold, 2.2);
+      text(g, '細線＝進　粗線＝出', x1 + 4, y0 + 11, 'rgba(255,255,255,.45)');
     },
 
     // ── Wah：腳踏板 ＋ 會移動的帶通凸起 ──
@@ -663,10 +663,10 @@ export function fxVisual(owner, desc, type) {
         }
         polyline(g, pts, col, lw);
       };
-      drawWave(.5, (P.sub2 ?? 0) / 100, C.purple, 1.4);
-      drawWave(1, Math.max(.18, (P.sub ?? 55) / 100), C.teal, 1.8);
-      drawWave(2, (P.upper ?? 0) / 100, C.gold, 1.4);
-      drawWave(1, .18, 'rgba(255,255,255,.45)', 1);
+      drawWave(1, .16, 'rgba(255,255,255,.45)', 1);                       // 原音（細線）
+      drawWave(.5, Math.max(.18, (P.sub ?? 55) / 100), C.teal, 1.9);      // 下一八度
+      drawWave(.25, (P.sub2 ?? 0) / 100, C.purple, 1.4);                  // 下兩八度
+      drawWave(2, (P.upper ?? 0) / 100, C.gold, 1.4);                     // 上一八度
       text(g, `下一八度 ${Math.round(P.sub ?? 55)}%　下兩八度 ${Math.round(P.sub2 ?? 0)}%　上一八度 ${Math.round(P.upper ?? 0)}%`, x0 + 4, y0 + 11, 'rgba(255,255,255,.5)');
     },
 
@@ -728,14 +728,19 @@ export function fxVisual(owner, desc, type) {
       const rx = x0 + size * 2.3 + 12, rw = W - rx - 14, rh = H - 30, ry0 = y0;
       g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry0, rw, rh);
       const fb = (P.feedback ?? 38) / 100;
-      for (let k = 0; k < 7; k++) {
+      const base = ry0 + rh * .78;
+      const bw = Math.max(3, (rw - 16) / 9);
+      const pts2 = [[rx + 8, base]];
+      for (let k = 0; k < 8; k++) {
         const a = Math.pow(fb, k);
-        if (a < .04) break;
-        const bx = rx + 10 + k * (rw - 20) / 7;
-        const hh = Math.max(1.5, a * rh * .55);
-        g.fillStyle = `rgba(245,184,61,${.15 + a * .6})`;
-        g.fillRect(bx, ry0 + rh * .72 - hh, Math.max(2, (rw - 20) / 14), hh);
+        const bx = rx + 8 + k * (rw - 16) / 8;
+        const hh = Math.max(1.5, a * rh * .5);
+        g.fillStyle = `rgba(245,184,61,${.12 + a * .68})`;
+        g.fillRect(bx, base - hh, bw, hh);
+        pts2.push([bx + bw / 2, base - hh]);
+        if (a < .05) break;
       }
+      g.setLineDash([3, 3]); polyline(g, pts2, 'rgba(245,184,61,.45)', 1.2); g.setLineDash([]);
       text(g, `${Math.round(P.time ?? 380)} ms　回授 ${Math.round(P.feedback ?? 38)}%`, rx + 4, ry0 + 11, C.gold);
     },
 
