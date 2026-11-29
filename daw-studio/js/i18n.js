@@ -169,6 +169,9 @@ export function flatText(el) {
 // 這個元素適不適合整塊翻譯？適合就回傳組成好的句子，否則 null。
 export function wholeText(el) {
   if (!el.childElementCount || NO_WHOLE.test(el.tagName)) return null;
+  // 程式會即時更新的儀表（自動伴奏的 LCD）：整塊換成文字會把裡面的節點清掉，
+  // 之後 frame() 抓 .bar／.beat 就抓到 null。這種區塊只逐段翻。
+  if (el.closest('[data-i18n-keep]')) return null;
   if (el.querySelector('i,svg,img,canvas,input,select,button')) return null;
   for (const c of el.children) if (!INLINE.has(c.tagName)) return null;
   const full = flatText(el);

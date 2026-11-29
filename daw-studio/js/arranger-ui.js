@@ -40,26 +40,26 @@ registerTerms({
     'Band feel: eighth-note bass and power chords, the chorus opens up with the crash.',
   '切分貝斯、鼓框與拍手，電鋼琴和弦，副歌加弦樂。':
     'Syncopated bass, rim and claps, electric-piano chords, strings added in the chorus.',
-  '6/8 拍抒情：八分音分解和弦與三連音感的鼓，副歌加弦樂。（一小節記為 3 拍）':
-    '6/8 ballad: eighth-note broken chords and a triplet-feel drum part, strings in the chorus. (Each bar is counted as 3 beats.)',
+  '6/8 拍抒情：八分音分解和弦與 6/8 的兩拍感鼓型，副歌加弦樂。（一小節記為 3 拍）':
+    '6/8 ballad: eighth-note broken chords over a 6/8 two-pulse drum feel, strings in the chorus. (Each bar is counted as 3 beats.)',
   '台語／華語慢歌最常用的節奏：大鼓踩 1、3，緩慢的 8 分刷弦，副歌才進弦樂。':
     'The most common rhythm in Taiwanese and Mandarin slow songs: kick on 1 and 3, slow eighth-note strumming, strings only in the chorus.',
   '切分貝斯、電鋼琴短和弦、乾淨的電吉他切音；副歌加弦樂與 16 分琶音。':
     'Syncopated bass, short electric-piano chords and a clean chopped electric guitar; strings and sixteenth-note arpeggios in the chorus.',
   '16 分切音吉他、擊弦貝斯、Clavinet 斷奏；副歌用銅管點綴，Disco 的味道。':
     'Sixteenth-note chopped guitar, slap bass and staccato clavinet; brass for punctuation in the chorus, that disco flavour.',
-  '尼龍吉他撥奏、低音提琴兩分音符、鼓刷與鈴鼓；適合咖啡廳、輕快的抒情。':
-    'Plucked nylon guitar, half-note upright bass, brushes and tambourine; for cafés and light, easy ballads.',
+  '尼龍吉他撥奏、低音提琴切分的兩拍根音、鼓框與鈴鼓；適合咖啡廳、輕快的抒情。':
+    'Plucked nylon guitar, an upright bass playing syncopated half notes, rim clicks and tambourine; for cafés and light, easy ballads.',
   '三連音的 ride、walking bass、鋼琴在後半拍補和弦；爵士、老歌、餐廳現場。':
     'Triplet ride, walking bass and piano comping on the backbeat; jazz, old standards, live restaurant sets.',
-  '16 分音符的鼓與鋼琴，比 8 Beat 更有推力；副歌疊 16 分刷弦。':
-    'Sixteenth-note drums and piano, more drive than 8 beat; the chorus doubles the guitar in sixteenths.',
+  '鼓跑 16 分音符、鋼琴跑 8 分，比 8 Beat 更有推力；副歌疊 16 分刷弦。':
+    'Sixteenth-note drums and eighth-note piano, more drive than 8 beat; the chorus doubles the guitar in sixteenths.',
   '16 分音符的鋼琴分解，比 8 分抒情更流動；副歌加弦樂與 16 分琶音。':
     'Sixteenth-note broken piano, more flowing than the eighth-note ballad; strings and sixteenth-note arpeggios in the chorus.',
   '古箏分解、二胡長音、笛子點綴，鼓用大鼓與中國鈸；抒情的中國風。':
     'Guzheng arpeggios, erhu long notes and dizi sparkle, over a big drum and a Chinese cymbal; a lyrical Chinese-style piece.',
-  '只有一把鋼弦吉他與鈴鼓，低音提琴墊底；咖啡廳、戶外、廣告配樂。':
-    'Just a steel-string guitar and a tambourine over an upright bass; cafés, outdoors, advertising music.',
+  '鋼弦吉他與鈴鼓為主，副歌加鋼琴點綴、低音提琴墊底；咖啡廳、戶外、廣告配樂。':
+    'A steel-string guitar and tambourine up front, piano in the chorus and an upright bass underneath; cafés, outdoors, advertising music.',
   '指彈／刷弦型跟「世界樂器指版與和弦圖」頁同一組':
     'The fingerpicking and strumming patterns are the same set as on the World Instruments fretboard and chords page',
   // ── 吉他型名稱 ────────────────────────────────────────
@@ -154,7 +154,7 @@ function build() {
       <button type="button" class="tbtn ghost arr-max" title="最大化">▢</button>
       <button type="button" class="tbtn ghost arr-x" title="關閉">✕</button></div>
     <div class="arr-top">
-      <div class="arr-lcd">
+      <div class="arr-lcd" data-i18n-keep>
         <div class="l1"><span class="sty"></span><span class="bar"></span></div>
         <div class="l2"><b class="chord">—</b><span class="sec"></span></div>
         <div class="l3"><span class="tempo"></span><span class="arr-st"></span><span class="beat"><i></i><i></i><i></i><i></i></span></div>

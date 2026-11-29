@@ -311,7 +311,9 @@ export function generate(o) {
         // 變化：鋼琴偶爾換一個轉位（清掉聲部進行的記憶 → 回到中間音域重新選）
         if ((part.id === 'keys' || part.id === 'strings') && e.t === 0 && R() < V * 0.12) ctx.prevVoicing[part.id] = null;
         ps.forEach((n, i) => {
-          const strum = part.id === 'guitar' && (e.r === 'D' || e.r === 'U') ? (e.r === 'D' ? i : ps.length - 1 - i) * 0.012 / spbSec : 0;
+          // 刷弦錯開：跟 arranger.js 一致（X 切音跟 D 一樣由低到高，U 由上往下）
+          const strum = part.id === 'guitar' && (e.r === 'D' || e.r === 'X' || e.r === 'U')
+            ? (e.r === 'U' ? ps.length - 1 - i : i) * 0.012 / spbSec : 0;
           const jitter = part.id === 'drums' && e.n === 36 ? 0 : (R() * 2 - 1) * humT;
           const vel = clamp(Math.round((e.v * (part.id === 'guitar' && e.r === 'U' ? 0.85 : 1) + (R() * 2 - 1) * humV) * secDyn * intMul * level), 1, 110);
           out[part.id].push({ p: clamp(n, 0, 127), t: Math.max(0, beat + strum + jitter), d: Math.max(1 / 32, d - strum), v: vel });
@@ -332,9 +334,10 @@ export function generate(o) {
 export function applyArrangement(res, meta = {}) {
   if (!res) return 0;
   store.checkpoint();
-  // 用「這裡選的曲風」挑樂器，不是伴奏面板上的那個；已有的聲部也換成這個曲風的編制
+  // 用「這裡選的曲風」挑樂器，不是伴奏面板上的那個；面板也一起切過去，
+  // 不然卡片還停在上一個曲風，跟聲部列顯示的樂器對不上。
+  if (meta.styleId) arranger.setStyle(meta.styleId);
   const ids = arranger.ensureTracks(meta.styleId);
-  if (meta.styleId) arranger.applyStyleInstruments(meta.styleId);
   let n = 0;
   for (const part of PARTS) {
     const t = store.track(ids[part.id]); if (!t) continue;

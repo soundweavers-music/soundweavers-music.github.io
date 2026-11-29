@@ -148,7 +148,11 @@ class Arranger {
       if (!t) continue;
       const want = s.inst[part.id];
       if (!want) continue;
-      if (t.arrInstFrom && t.arrInstFrom !== styleId) { t.instrument = want; t.arrInstFrom = styleId; changed = true; }
+      // arrInstFrom 是空字串＝使用者自己在聲部列挑的，不要動；
+      // undefined 是舊專案的聲部（那時候還沒有這個欄位）→ 應該跟著曲風換。
+      const from = t.arrInstFrom;
+      if (from === '') continue;
+      if (from !== styleId) { t.instrument = want; t.arrInstFrom = styleId; changed = true; }
     }
     if (changed) store.changed('structure');
     return changed;
@@ -181,7 +185,9 @@ class Arranger {
         t.instrument = styleInst
           || (window.__dawArrangerInst && window.__dawArrangerInst[part.id])
           || part.def;
-        t.arrInstFrom = styleInst ? style.id : '';
+        // 曲風沒指定這個聲部的音色時也要記來源：記成空字串會被當成「使用者手選」，
+        // 以後換到有指定音色的曲風就再也換不過去了。
+        t.arrInstFrom = style.id || '';
         t.arrPart = part.id; t.volumeDb = part.defVol; t.color = part.color;
         p.tracks.push(t); added++;
       }

@@ -15,7 +15,7 @@ export const PARTS = [
   { id: 'drums', name: '鼓', def: 'drums', defVol: -4, color: '#ff8a5c' },
   { id: 'bass', name: '貝斯', def: 'fbass', defVol: -3, color: '#9bd35a' },
   { id: 'keys', name: '鋼琴', def: 'piano', defVol: -6, color: '#4f9dff' },
-  { id: 'guitar', name: '吉他', def: 'aguitar', defVol: -7, color: '#f5b83d' },
+  { id: 'guitar', name: '吉他', def: 'aguitarStrum', defVol: -7, color: '#f5b83d' },
   { id: 'strings', name: '弦樂', def: 'strings', defVol: -11, color: '#b58bff' },
   { id: 'arp', name: '琶音', def: 'epiano', defVol: -10, color: '#35c9a5' },
   // 主旋律：轉譜送過來的「主旋律」MIDI 複製一份給鋼琴彈（對應人聲；沒有歌聲的段落也聽得到旋律）
@@ -62,7 +62,7 @@ const D = {
   pop8Open: drum({ 36: 'x.....o.x.o...o.', 38: '....X.......X...', 46: 'o.o.o.o.o.o.o.o.', 49: 'x...............' }),
   rock8: drum({ 36: 'x.....x.x.......', 38: '....X.......X...', 42: 'x.x.x.x.x.x.x.x.' }),
   rock8Big: drum({ 36: 'x.....x.x.x.....', 38: '....X.......X...', 51: 'x.x.x.x.x.x.x.x.', 49: 'x...............' }),
-  rnb: drum({ 36: 'x......x..x.....', 38: '....x.......x...', 42: 'ooxoooxoooxoooxo' }),
+  rnb: drum({ 36: 'x......x..x.....', 37: '....x.......x...', 42: 'ooxoooxoooxoooxo' }),
   rnbBig: drum({ 36: 'x......x..x...o.', 38: '....X.......X..g', 42: 'oxoxoxoxoxoxoxox', 39: '....x.......x...' }),
   folk: drum({ 36: 'x.......x.......', 37: '....x.......x...', 54: '..o...o...o...o.' }),
   folkBig: drum({ 36: 'x.....o.x.o.....', 38: '....x.......x...', 54: 'o.o.o.o.o.o.o.o.' }),
@@ -342,7 +342,7 @@ export const STYLES = [
     },
   },
   {
-    id: 'waltz', name: '6/8 抒情（搖擺慢歌）', bpm: 60, sig: 3, desc: '6/8 拍抒情：八分音分解和弦與三連音感的鼓，副歌加弦樂。（一小節記為 3 拍）',
+    id: 'waltz', name: '6/8 抒情（搖擺慢歌）', bpm: 60, sig: 3, desc: '6/8 拍抒情：八分音分解和弦與 6/8 的兩拍感鼓型，副歌加弦樂。（一小節記為 3 拍）',
     inst: { drums: 'zy:drm.ac', bass: 'zy:bas.finger', keys: 'zy:pno.grand', guitar: 'zy:gtr.nylon', strings: 'zy:str.ensemble', arp: 'zy:ep.celesta' , lead: 'zy:pno.grand' },
     sections: {
       intro: mk({ bars: 2, chords: ['I', 'IV'], parts: { keys: K.waltz, arp: A.waltz }, fill: FILL.waltz, endFill: false }),
@@ -408,7 +408,7 @@ export const STYLES = [
   },
   {
     id: 'bossa', name: 'Bossa Nova', bpm: 130, sig: 4,
-    desc: '尼龍吉他撥奏、低音提琴兩分音符、鼓刷與鈴鼓；適合咖啡廳、輕快的抒情。',
+    desc: '尼龍吉他撥奏、低音提琴切分的兩拍根音、鼓框與鈴鼓；適合咖啡廳、輕快的抒情。',
     inst: { drums: 'zy:drm.ac', bass: 'zy:bas.upright', keys: 'zy:pno.upright', guitar: 'zy:gtr.nylon', strings: 'zy:str.pad', arp: 'zy:bel.vibes' , lead: 'zy:pno.upright' },
     sections: {
       intro: mk({ bars: 4, chords: ['I', 'vi', 'ii', 'V'], parts: { guitar: G.pickBossa, bass: B2.bossa, drums: D2.bossa }, fill: FILL.soft, endFill: true }),
@@ -440,7 +440,7 @@ export const STYLES = [
   },
   {
     id: 'pop16', name: '華語流行（16 Beat）', bpm: 104, sig: 4,
-    desc: '16 分音符的鼓與鋼琴，比 8 Beat 更有推力；副歌疊 16 分刷弦。',
+    desc: '鼓跑 16 分音符、鋼琴跑 8 分，比 8 Beat 更有推力；副歌疊 16 分刷弦。',
     inst: { drums: 'zy:drm.909', bass: 'zy:bas.pick', keys: 'zy:pno.bright', guitar: 'zy:gtr.steel', strings: 'zy:str.ensemble', arp: 'zy:led.pluck' , lead: 'zy:pno.bright' },
     sections: {
       intro: mk({ bars: 4, chords: ['vi', 'IV', 'I', 'V'], parts: { keys: K2.pop16, drums: D2.pop16, bass: B2.pop16, arp: A.up16 }, fill: FILL.tom, endFill: true }),
@@ -488,7 +488,7 @@ export const STYLES = [
   },
   {
     id: 'acoustic', name: '清新民謠（鈴鼓）', bpm: 100, sig: 4,
-    desc: '只有一把鋼弦吉他與鈴鼓，低音提琴墊底；咖啡廳、戶外、廣告配樂。',
+    desc: '鋼弦吉他與鈴鼓為主，副歌加鋼琴點綴、低音提琴墊底；咖啡廳、戶外、廣告配樂。',
     inst: { drums: 'zy:drm.lofi', bass: 'zy:bas.upright', keys: 'zy:pno.upright', guitar: 'zy:gtr.steel', strings: 'zy:str.ensemble', arp: 'zy:bel.glock' , lead: 'zy:pno.bright' },
     sections: {
       intro: mk({ bars: 2, chords: ['I', 'V'], parts: { guitar: G.pickTravis }, fill: FILL.soft, endFill: false }),
