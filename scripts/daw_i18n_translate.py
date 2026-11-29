@@ -14,6 +14,7 @@ from __future__ import annotations
 import io
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -93,7 +94,13 @@ def main() -> int:
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
-    body = json.dumps(cache, ensure_ascii=False, indent=1)
+    # 字典的鍵要收成一個空白：i18n.js 的 tr() 會把換行縮排收掉才查表，
+    # 帶換行的鍵永遠對不到（英文介面就會露出中文）。已收好的鍵優先。
+    norm = lambda s: re.sub(r"\s+", " ", s).strip()
+    clean: dict[str, str] = {}
+    for k, v in sorted(cache.items(), key=lambda kv: kv[0] != norm(kv[0])):
+        clean.setdefault(norm(k), v)
+    body = json.dumps(clean, ensure_ascii=False, indent=1)
     OUT.write_text(
         "// 由 scripts/daw_i18n_translate.py 產生，請不要手改（要修翻譯請改 work/daw-i18n-cache.json 再 --rebuild）\n"
         "export const EN = " + body + ";\n",

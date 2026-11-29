@@ -89,6 +89,17 @@ async function waitFor(fn, ms) {
     await sleep(150);
   }
 
+  // AI 作曲視窗（模型不一定裝好，至少掃得到按鈕、參數、安裝卡與說明文字）
+  const aceBtn = doc.getElementById('btnAceStep');
+  if (aceBtn) {
+    aceBtn.click();
+    await sleep(1200);
+    scanAll(doc);
+    const x = doc.querySelector('.acs-win .aiw-x');
+    if (x) x.click();
+    await sleep(200);
+  }
+
   // 智慧編曲視窗：三個分頁都看一遍
   const aiBtn = doc.getElementById('btnAI');
   if (aiBtn) {

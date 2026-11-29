@@ -25,18 +25,23 @@ OUT = BASE / "work" / "daw-strings.json"
 CJK = re.compile(r"[㐀-鿿]")
 
 
+def norm(s: str) -> str:
+    """收成一個空白——i18n.js 的 tr() 就是這樣查字典的（HTML 換行縮排、樣板字串的縮排都會被收掉）。"""
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def main() -> int:
     found: set[str] = set()
 
     html = (SRC / "index.html").read_text(encoding="utf-8")
     # 文字節點
     for m in re.finditer(r">([^<>{}]*[㐀-鿿][^<>{}]*)<", html):
-        s = m.group(1).strip()
+        s = norm(m.group(1))
         if s:
             found.add(s)
     # 屬性
     for m in re.finditer(r'(?:title|placeholder|aria-label|alt)="([^"]*[㐀-鿿][^"]*)"', html):
-        found.add(m.group(1).strip())
+        found.add(norm(m.group(1)))
 
     # JS / HTML：引號字串
     for path in sorted((SRC / "js").glob("**/*.js")):      # 含子資料夾（js/acestep/… 的錯誤訊息也會顯示給使用者）
@@ -45,7 +50,7 @@ def main() -> int:
             s = m.group(2)
             if "${" in s:          # 含插值的樣板：渲染後對不到原文，先跳過
                 continue
-            s = s.replace("\\'", "'").replace('\\"', '"').replace("\\n", " ").strip()
+            s = norm(s.replace("\\'", "'").replace('\\"', '"').replace("\\n", " "))
             if s and CJK.search(s) and len(s) <= 240 and not any(c in s for c in '<>&{}$`'):
                 found.add(s)
 
@@ -54,7 +59,7 @@ def main() -> int:
     harvest = BASE / "work" / "harvest-strings.json"
     if harvest.exists():
         for s in json.loads(harvest.read_text(encoding="utf-8")):
-            s = htmllib.unescape(s).strip()
+            s = norm(htmllib.unescape(s))
             if s and CJK.search(s) and len(s) <= 240:
                 found.add(s)
 
