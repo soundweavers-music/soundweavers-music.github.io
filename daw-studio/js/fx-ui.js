@@ -75,7 +75,7 @@ export function insertSlots(owner, compact = false) {
         store.changed('fx');
         openFxPanel(owner, fx.id);
       };
-      // 24 種效果器分成好幾欄，選單才不會長到要捲
+      // 效果器種類多，分成好幾欄，選單才不會長到要捲
       const rows = FX_CATS.reduce((a, c) => a + c.types.length + 1, 0);
       const per = Math.ceil(rows / 3);
       const cols = [[]];

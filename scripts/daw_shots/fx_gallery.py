@@ -55,7 +55,7 @@ def main():
     try:
         proc = subprocess.run(
             [CHROME, "--headless=new", "--disable-gpu", "--no-sandbox",
-             "--window-size=1600,1500", "--hide-scrollbars",
+             "--window-size=1600,2300", "--hide-scrollbars",
              f"--user-data-dir={profile}", f"--screenshot={out}",
              f"http://127.0.0.1:{PORT}/daw-studio/_fxgallery.html"],
             capture_output=True, text=True, timeout=120,

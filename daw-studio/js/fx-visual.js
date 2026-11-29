@@ -17,6 +17,8 @@ const HEIGHTS = {
   sat: 122, drive: 118, exciter: 120, bitcrush: 122, ringmod: 120,
   delay: 112, stereodelay: 122, chorus: 118, flanger: 124, phaser: 124,
   tremolo: 120, autofilter: 122, pitch: 110, utility: 104,
+  amp: 152, cab: 122, fuzz: 120, wah: 124, octaver: 112,
+  rotary: 122, tapeecho: 124, drumglue: 124, clipper: 120,
 };
 
 // ---------- 畫布小工具 ----------
@@ -497,6 +499,308 @@ export function fxVisual(owner, desc, type) {
       const pan = (P.pan ?? 0) / 100;
       text(g, pan === 0 ? '中央' : pan < 0 ? `左 ${Math.round(-pan * 100)}%` : `右 ${Math.round(pan * 100)}%`, x0 + 74, y0 + h + 14, 'rgba(255,255,255,.45)');
       if (P.mono) text(g, '單聲道', x0 + 160, y0 + h + 14, C.purple);
+    },
+
+    // ── Amp：音箱面板（旋鈕）＋ 會跟著聲音鼓動的喇叭 ──
+    amp(g, W, H, P, env) {
+      const x0 = 12, y0 = 10, w = W - 24, h = H - 20;
+      // 面板
+      const grad = g.createLinearGradient(0, y0, 0, y0 + h);
+      grad.addColorStop(0, 'rgba(48,44,40,.95)'); grad.addColorStop(1, 'rgba(26,24,22,.95)');
+      g.fillStyle = grad; g.fillRect(x0, y0, w, h * .62);
+      g.strokeStyle = 'rgba(255,255,255,.08)'; g.strokeRect(x0 + .5, y0 + .5, w - 1, h * .62 - 1);
+      // 喇叭網布（點陣）
+      const gy = y0 + h * .66;
+      g.fillStyle = 'rgba(255,255,255,.035)'; g.fillRect(x0, gy, w, y0 + h - gy);
+      g.fillStyle = 'rgba(255,255,255,.06)';
+      for (let yy = gy + 4; yy < y0 + h - 2; yy += 5) for (let xx = x0 + 4; xx < x0 + w - 2; xx += 5) g.fillRect(xx, yy, 1, 1);
+      // 喇叭單體：半徑跟著即時音量
+      const cx = x0 + w * .5, cy = gy + (y0 + h - gy) * .5;
+      const pk = Math.min(1, (env?.l || 0) * 1.6);
+      const R = Math.min(w, (y0 + h - gy)) * .34;
+      for (let k = 0; k < 3; k++) {
+        g.beginPath(); g.arc(cx, cy, R * (1 - k * .22) + pk * 2.2 * (k === 0 ? 1 : .4), 0, Math.PI * 2);
+        g.strokeStyle = `rgba(245,184,61,${.30 - k * .07})`; g.lineWidth = 1.4; g.stroke();
+      }
+      g.beginPath(); g.arc(cx, cy, R * .26, 0, Math.PI * 2);
+      g.fillStyle = `rgba(245,184,61,${.10 + pk * .25})`; g.fill();
+      // 旋鈕（破音／低／中／高／臨場／音量）
+      const knobs = [['DRIVE', P.drive / 100], ['BASS', (P.bass + 12) / 24], ['MID', (P.mid + 12) / 24],
+        ['TREBLE', (P.treble + 12) / 24], ['PRES', (P.presence + 12) / 24], ['LEVEL', (P.level + 24) / 36]];
+      const kw = w / knobs.length;
+      knobs.forEach(([label, v], i) => {
+        const kx = x0 + kw * (i + .5), ky = y0 + h * .30, r = Math.min(13, kw * .27);
+        g.beginPath(); g.arc(kx, ky, r, 0, Math.PI * 2);
+        g.fillStyle = 'rgba(20,19,18,.95)'; g.fill();
+        g.strokeStyle = 'rgba(255,255,255,.22)'; g.lineWidth = 1.2; g.stroke();
+        const ang = -Math.PI * .75 + Math.max(0, Math.min(1, v || 0)) * Math.PI * 1.5;
+        g.beginPath(); g.moveTo(kx, ky); g.lineTo(kx + Math.cos(ang) * (r - 2), ky + Math.sin(ang) * (r - 2));
+        g.strokeStyle = C.gold; g.lineWidth = 1.8; g.stroke();
+        text(g, label, kx - 13, ky + r + 11, 'rgba(255,255,255,.42)');
+      });
+      text(g, `破音 ${Math.round(P.drive)}%`, x0 + 4, y0 + 10, C.gold);
+    },
+
+    // ── Cab：喇叭剖面（音圈、紙盆）＋ 麥克風位置 ＋ 頻率響應 ──
+    cab(g, W, H, P) {
+      const x0 = 12, y0 = 10, size = Math.min(H - 24, 96);
+      const cx = x0 + size * .5, cy = y0 + (H - 20) * .5;
+      // 音圈磁鐵
+      g.fillStyle = 'rgba(255,255,255,.10)';
+      g.beginPath(); g.arc(cx, cy, size * .13, 0, Math.PI * 2); g.fill();
+      // 紙盆（同心圓）
+      for (let k = 1; k <= 6; k++) {
+        g.beginPath(); g.arc(cx, cy, size * (.5 - k * .06), 0, Math.PI * 2);
+        g.strokeStyle = `rgba(245,184,61,${.34 - k * .04})`; g.lineWidth = 1.2; g.stroke();
+      }
+      // 麥克風：位置隨 mic 參數往邊緣移動
+      const m = Math.max(0, Math.min(1, (P.mic ?? 45) / 100));
+      const r = size * (.16 + m * .33);
+      const ang = -Math.PI / 3;
+      const mx = cx + Math.cos(ang) * r, my = cy + Math.sin(ang) * r;
+      g.fillStyle = C.teal; g.fillRect(mx - 2.5, my - 2.5, 5, 5);
+      g.setLineDash([2, 3]); line(g, mx, my, cx, cy, 'rgba(53,201,165,.35)', 1); g.setLineDash([]);
+      // 右邊：頻率響應
+      const rx = x0 + size + 16, rw = W - rx - 14, rh = H - 30, ry = y0;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry, rw, rh);
+      freqGrid(g, rx, ry, rw, rh, false);
+      const T = [
+        [72, 5200, 900, -4.5, 2100, 2, 3400, -3],
+        [82, 4800, 760, -5.5, 1800, 2.5, 3100, -4],
+        [45, 4200, 520, -3, 1400, 2, 2600, -2.5],
+        [38, 3400, 420, -2.5, 1100, 1.5, 2200, -2],
+      ][Math.max(0, Math.min(3, P.type | 0))];
+      const pts = [];
+      for (let i = 0; i <= 100; i++) {
+        const f = 20 * Math.pow(1000, i / 100);
+        const dbAt = (f0, q, gainDb, bw) => gainDb * Math.exp(-Math.pow(Math.log2(f / f0) / bw, 2));
+        let db = 0;
+        db -= 18 * Math.max(0, Math.log2(T[0] / f)) / Math.log2(4);
+        db -= 18 * Math.max(0, Math.log2(f / T[1])) / Math.log2(3);
+        db += dbAt(T[2], 1, T[3], .5) + dbAt(T[4], 1, T[5], .55) + dbAt(T[6], 1, T[7], .35);
+        pts.push([xOf(f, rx, rw), ry + rh * .5 - Math.max(-18, Math.min(18, db)) / 18 * rh * .42]);
+      }
+      polyline(g, pts, C.gold, 2);
+      text(g, ['1×12 開背', '4×12 密閉', '2×10 貝斯', '1×15 貝斯'][Math.max(0, Math.min(3, P.type | 0))], rx + 4, ry + 11, C.gold);
+    },
+
+    // ── Fuzz：不對稱的轉移曲線 ＋ 被削歪的波形 ──
+    fuzz(g, W, H, P) {
+      const cvw = Math.min(W * .44, 200), cvh = H - 30, x0 = 14, y0 = 14;
+      transferSquare(g, x0, y0, cvw, cvh);
+      const k = 1 + (P.fuzz ?? 62) / 100 * 60, b = (P.bias ?? 14) / 100 * .6, off = Math.tanh(k * b);
+      const f = x => { const v = Math.tanh(k * (x + b)) - off; return v; };
+      let m = 0; for (let i = 0; i <= 60; i++) m = Math.max(m, Math.abs(f(-1 + i / 30)));
+      const pts = [];
+      for (let i = 0; i <= 100; i++) {
+        const x = -1 + i / 50;
+        pts.push([x0 + (x + 1) / 2 * cvw, y0 + cvh / 2 - f(x) / (m || 1) * cvh / 2]);
+      }
+      polyline(g, pts, C.orange, 2.4);
+      text(g, `不對稱 ${Math.round(P.bias ?? 14)}%`, x0 + 4, y0 + 11, C.orange);
+      // 右：正弦波進、削歪後出來
+      const x1 = x0 + cvw + 22, w1 = W - x1 - 14, h1 = cvh;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x1, y0, w1, h1);
+      const inPts = [], outPts = [];
+      for (let i = 0; i <= 120; i++) {
+        const t = i / 120, s = Math.sin(t * Math.PI * 4);
+        inPts.push([x1 + t * w1, y0 + h1 * .5 - s * h1 * .34]);
+        outPts.push([x1 + t * w1, y0 + h1 * .5 - f(s) / (m || 1) * h1 * .38]);
+      }
+      g.globalAlpha = .35; polyline(g, inPts, 'rgba(255,255,255,.6)', 1.2); g.globalAlpha = 1;
+      polyline(g, outPts, C.gold, 2);
+      text(g, '進 → 出', x1 + 4, y0 + 11, 'rgba(255,255,255,.45)');
+    },
+
+    // ── Wah：腳踏板 ＋ 會移動的帶通凸起 ──
+    wah(g, W, H, P, env) {
+      const x0 = 12, y0 = 12, sw = Math.min(110, W * .28), sh = H - 34;
+      // 踏板
+      g.fillStyle = 'rgba(255,255,255,.05)'; g.fillRect(x0, y0, sw, sh);
+      g.strokeStyle = 'rgba(255,255,255,.14)'; g.strokeRect(x0 + .5, y0 + .5, sw - 1, sh - 1);
+      const t = ((env?.t || 0) * (P.rate ?? 1.2)) % 1;
+      const ped = (P.mode | 0) === 0 ? .25 + .5 * Math.min(1, (env?.l || 0) * 2) : .5 - .35 * Math.cos(t * Math.PI * 2);
+      const px = x0 + 10, pw = sw - 20, py0 = y0 + sh - 14, py1 = y0 + 14;
+      g.beginPath();
+      g.moveTo(px, py0);
+      g.lineTo(px + pw * .72, py1 + (1 - ped) * (py0 - py1) * .8);
+      g.lineTo(px + pw, py1 + (1 - ped) * (py0 - py1) * .8);
+      g.lineTo(px + pw * .28, py0);
+      g.closePath();
+      const gr2 = g.createLinearGradient(px, py1, px, py0);
+      gr2.addColorStop(0, 'rgba(245,184,61,.35)'); gr2.addColorStop(1, 'rgba(245,184,61,.12)');
+      g.fillStyle = gr2; g.fill();
+      g.strokeStyle = C.gold; g.lineWidth = 1.3; g.stroke();
+      text(g, (P.mode | 0) === 0 ? '自動' : (P.mode | 0) === 1 ? '掃動' : '混合', x0 + 4, y0 + 11, C.gold);
+      // 右：頻率響應（帶通凸起的位置跟著踏板走）
+      const rx = x0 + sw + 16, rw = W - rx - 14, rh = H - 30, ry = y0;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry, rw, rh);
+      freqGrid(g, rx, ry, rw, rh, false);
+      const center = P.center ?? 760, range = (P.range ?? 60) / 100 * 3;
+      const fc = center * Math.pow(2, (ped - .5) * 2 * range);
+      const q = P.q ?? 4.5;
+      const pts = [];
+      for (let i = 0; i <= 100; i++) {
+        const f = 20 * Math.pow(1000, i / 100);
+        const db = 12 / (1 + Math.pow(Math.log2(f / fc) * q, 2));
+        pts.push([xOf(f, rx, rw), ry + rh * .62 - db / 14 * rh * .5]);
+      }
+      polyline(g, pts, C.teal, 2.2);
+      text(g, `${Math.round(fc)} Hz`, xOf(fc, rx, rw) - 14, ry + 12, C.teal);
+    },
+
+    // ── Octaver：原音 ＋ 上下八度的波形 ──
+    octaver(g, W, H, P) {
+      const x0 = 12, y0 = 12, w = W - 24, h = H - 32;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x0, y0, w, h);
+      line(g, x0, y0 + h * .5, x0 + w, y0 + h * .5, 'rgba(255,255,255,.12)');
+      const drawWave = (mul, amp, col, lw) => {
+        if (amp <= 0.01) return;
+        const pts = [];
+        for (let i = 0; i <= 160; i++) {
+          const t = i / 160, x = Math.sin(t * Math.PI * 2 * 2 * mul);
+          pts.push([x0 + t * w, y0 + h * .5 - x * h * .38 * amp]);
+        }
+        polyline(g, pts, col, lw);
+      };
+      drawWave(.5, (P.sub2 ?? 0) / 100, C.purple, 1.4);
+      drawWave(1, Math.max(.18, (P.sub ?? 55) / 100), C.teal, 1.8);
+      drawWave(2, (P.upper ?? 0) / 100, C.gold, 1.4);
+      drawWave(1, .18, 'rgba(255,255,255,.45)', 1);
+      text(g, `下一八度 ${Math.round(P.sub ?? 55)}%　下兩八度 ${Math.round(P.sub2 ?? 0)}%　上一八度 ${Math.round(P.upper ?? 0)}%`, x0 + 4, y0 + 11, 'rgba(255,255,255,.5)');
+    },
+
+    // ── Rotary：旋轉的號角 ＋ 左右音量擺動 ──
+    rotary(g, W, H, P, env) {
+      const x0 = 12, y0 = 10, size = Math.min(H - 24, 100);
+      const cx = x0 + size * .5, cy = y0 + (H - 20) * .5;
+      const fast = (P.speed | 0) === 1;
+      const ang = (env?.t || 0) * (fast ? 6.4 : .8) * Math.PI * 2;
+      // 喇叭本體
+      g.beginPath(); g.arc(cx, cy, size * .42, 0, Math.PI * 2);
+      g.fillStyle = 'rgba(255,255,255,.04)'; g.fill();
+      g.strokeStyle = 'rgba(255,255,255,.12)'; g.lineWidth = 1.2; g.stroke();
+      // 號角（指向外側）
+      const hx = cx + Math.cos(ang) * size * .3, hy = cy + Math.sin(ang) * size * .3;
+      g.beginPath(); g.ellipse(hx, hy, size * .16, size * .07, ang, 0, Math.PI * 2);
+      g.fillStyle = 'rgba(245,184,61,.55)'; g.fill();
+      // 擴散環
+      for (let k = 0; k < 3; k++) {
+        g.beginPath(); g.arc(cx, cy, size * (.34 + k * .1), ang - .4, ang + .4);
+        g.strokeStyle = `rgba(245,184,61,${.22 - k * .06})`; g.lineWidth = 1.6; g.stroke();
+      }
+      text(g, fast ? '快速' : '慢速', x0 + 4, y0 + 11, C.gold);
+      // 右：左右音量擺動（兩根條會互相消長）
+      const rx = x0 + size + 18, rw = W - rx - 20, rh = H - 30, ry = y0;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry, rw, rh);
+      const depth = (P.depth ?? 70) / 100 * (P.spread ?? 80) / 100;
+      const lv = .5 + .5 * Math.sin(ang) * depth, rv = .5 - .5 * Math.sin(ang) * depth;
+      hbar(g, rx + 8, ry + 10, 10, rh - 24, lv, 1, C.blue);
+      hbar(g, rx + 30, ry + 10, 10, rh - 24, rv, 1, C.teal);
+      text(g, 'L', rx + 9, ry + rh - 6, 'rgba(255,255,255,.4)');
+      text(g, 'R', rx + 31, ry + rh - 6, 'rgba(255,255,255,.4)');
+    },
+
+    // ── Tape Echo：兩顆磁盤 ＋ 回音一顆比一顆小 ──
+    tapeecho(g, W, H, P, env) {
+      const x0 = 12, y0 = 10, size = Math.min(H - 22, 86);
+      const cy = y0 + (H - 20) * .5;
+      const spin = (env?.t || 0) * 1.2;
+      const reels = [[x0 + size * .5, cy], [x0 + size * 1.8, cy]];
+      // 磁帶路徑
+      g.strokeStyle = 'rgba(255,255,255,.14)'; g.lineWidth = 6;
+      g.beginPath();
+      g.moveTo(reels[0][0] - size * .3, reels[0][1] - size * .18);
+      g.quadraticCurveTo(x0 + size * 1.15, cy + size * .34, reels[1][0] + size * .3, reels[1][1] - size * .18);
+      g.stroke();
+      for (const [rx, ry] of reels) {
+        g.beginPath(); g.arc(rx, ry, size * .3, 0, Math.PI * 2);
+        g.fillStyle = 'rgba(20,19,18,.9)'; g.fill();
+        g.strokeStyle = 'rgba(245,184,61,.45)'; g.lineWidth = 1.4; g.stroke();
+        for (let k = 0; k < 3; k++) {
+          const a = spin + k * Math.PI * 2 / 3;
+          g.beginPath(); g.moveTo(rx, ry);
+          g.lineTo(rx + Math.cos(a) * size * .26, ry + Math.sin(a) * size * .26);
+          g.strokeStyle = 'rgba(255,255,255,.22)'; g.lineWidth = 1.2; g.stroke();
+        }
+      }
+      // 右：回音（一顆比一顆小、越晚越暗）
+      const rx = x0 + size * 2.3 + 12, rw = W - rx - 14, rh = H - 30, ry0 = y0;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(rx, ry0, rw, rh);
+      const fb = (P.feedback ?? 38) / 100;
+      for (let k = 0; k < 7; k++) {
+        const a = Math.pow(fb, k);
+        if (a < .04) break;
+        const bx = rx + 10 + k * (rw - 20) / 7;
+        const hh = Math.max(1.5, a * rh * .55);
+        g.fillStyle = `rgba(245,184,61,${.15 + a * .6})`;
+        g.fillRect(bx, ry0 + rh * .72 - hh, Math.max(2, (rw - 20) / 14), hh);
+      }
+      text(g, `${Math.round(P.time ?? 380)} ms　回授 ${Math.round(P.feedback ?? 38)}%`, rx + 4, ry0 + 11, C.gold);
+    },
+
+    // ── Drum Glue：指針式衰減表 ＋ 衰減歷史 ──
+    drumglue(g, W, H, P, env) {
+      const x0 = 12, y0 = 10, size = Math.min(H - 24, 96);
+      const cx = x0 + size * .5, cy = y0 + (H - 20) * .62;
+      // 錶面
+      g.beginPath(); g.arc(cx, cy, size * .42, Math.PI * 1.05, Math.PI * 1.95); g.stroke();
+      g.strokeStyle = 'rgba(255,255,255,.16)'; g.lineWidth = 1.4;
+      for (let i = 0; i <= 10; i++) {
+        const a = Math.PI * (1.05 + .9 * i / 10);
+        const r0 = size * .42, r1 = size * (.42 - (i % 5 === 0 ? .06 : .03));
+        line(g, cx + Math.cos(a) * r0, cy + Math.sin(a) * r0, cx + Math.cos(a) * r1, cy + Math.sin(a) * r1,
+          i % 5 === 0 ? 'rgba(255,255,255,.4)' : 'rgba(255,255,255,.18)', 1);
+      }
+      const gr = Math.min(20, env?.gr || 0);
+      const a = Math.PI * (1.05 + .9 * (gr / 20));
+      g.beginPath(); g.moveTo(cx, cy);
+      g.lineTo(cx + Math.cos(a) * size * .38, cy + Math.sin(a) * size * .38);
+      g.strokeStyle = gr > 6 ? C.red : C.gold; g.lineWidth = 2; g.stroke();
+      g.beginPath(); g.arc(cx, cy, 3, 0, Math.PI * 2); g.fillStyle = 'rgba(255,255,255,.4)'; g.fill();
+      text(g, `${gr.toFixed(1)} dB`, cx - 14, cy + 16, gr > 6 ? C.red : 'rgba(255,255,255,.55)');
+      text(g, '衰減', x0 + 4, y0 + 11, 'rgba(255,255,255,.45)');
+      // 右：衰減歷史
+      const rx = x0 + size + 18, rw = W - rx - 14, rh = H - 30;
+      grHistory(g, rx, y0, rw, rh, env?.gr || 0, 20, C.gold);
+      text(g, `${P.ratio?.toFixed(1)}:1　${Math.round(P.attack ?? 12)} ms`, rx + 4, y0 + rh + 12, 'rgba(255,255,255,.45)');
+    },
+
+    // ── Clipper：轉移曲線（三種削法）＋ 削完的波形 ──
+    clipper(g, W, H, P) {
+      const cvw = Math.min(W * .44, 200), cvh = H - 30, x0 = 14, y0 = 14;
+      transferSquare(g, x0, y0, cvw, cvh);
+      const mode = P.mode | 0, t = Math.pow(10, (P.ceiling ?? -1) / 20), drive = Math.pow(10, (P.drive ?? 6) / 20);
+      const f = x => {
+        const v = x * drive;
+        if (mode === 0) return Math.max(-t, Math.min(t, v));
+        if (mode === 1) return t * Math.tanh(v / Math.max(1e-4, t));
+        const u = v / 4;
+        if (Math.abs(v) > 4) return Math.sign(v) * t;
+        return Math.sin(u * Math.PI / 2) * t;
+      };
+      const pts = [];
+      for (let i = 0; i <= 100; i++) {
+        const x = -1 + i / 50;
+        pts.push([x0 + (x + 1) / 2 * cvw, y0 + cvh / 2 - Math.max(-1, Math.min(1, f(x))) * cvh / 2]);
+      }
+      polyline(g, pts, [C.red, C.gold, C.purple][mode] || C.gold, 2.4);
+      // 上限線
+      const cy = y0 + cvh / 2 - Math.min(1, t) * cvh / 2;
+      g.setLineDash([4, 4]); line(g, x0, cy, x0 + cvw, cy, 'rgba(255,107,107,.5)', 1); g.setLineDash([]);
+      text(g, ['硬削', '軟膝', '折疊'][mode] || '', x0 + 4, y0 + 11, [C.red, C.gold, C.purple][mode] || C.gold);
+      // 右：正弦波削完的樣子
+      const x1 = x0 + cvw + 22, w1 = W - x1 - 14, h1 = cvh;
+      g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x1, y0, w1, h1);
+      const inPts = [], outPts = [];
+      for (let i = 0; i <= 140; i++) {
+        const tt = i / 140, s = Math.sin(tt * Math.PI * 4);
+        inPts.push([x1 + tt * w1, y0 + h1 * .5 - s * h1 * .3]);
+        outPts.push([x1 + tt * w1, y0 + h1 * .5 - Math.max(-1, Math.min(1, f(s))) * h1 * .38]);
+      }
+      g.globalAlpha = .3; polyline(g, inPts, 'rgba(255,255,255,.6)', 1.2); g.globalAlpha = 1;
+      polyline(g, outPts, C.teal, 2);
+      text(g, `＋${Math.round(P.drive ?? 6)} dB`, x1 + 4, y0 + 11, 'rgba(255,255,255,.45)');
     },
   };
 

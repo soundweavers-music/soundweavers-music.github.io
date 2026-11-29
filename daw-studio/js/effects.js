@@ -311,6 +311,105 @@ export const FX_TYPES = {
       output: { label: '輸出', min: -18, max: 18, step: 0.5, def: 0, unit: 'dB' },
     },
   },
+
+  // ── 吉他／貝斯踏板 ────────────────────────────────────────────
+  amp: {
+    name: 'Amp 音箱', short: 'Amp',
+    params: {
+      drive: { label: '破音', min: 0, max: 100, step: 1, def: 30, unit: '%' },
+      bass: { label: '低頻', min: -12, max: 12, step: 0.5, def: 2, unit: 'dB' },
+      mid: { label: '中頻', min: -12, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      treble: { label: '高頻', min: -12, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      presence: { label: '臨場', min: -12, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      cab: { label: '箱體', min: 0, max: 100, step: 1, def: 55, unit: '%' },
+      level: { label: '音量', min: -24, max: 12, step: 0.5, def: -4, unit: 'dB' },
+    },
+  },
+  cab: {
+    name: 'Cab 箱體與麥克風', short: 'Cab',
+    params: {
+      type: { label: '箱體', min: 0, max: 3, step: 1, def: 0, choices: ['1×12 開放背板', '4×12 密閉', '2×10 貝斯', '1×15 貝斯'] },
+      mic: { label: '麥克風位置', min: 0, max: 100, step: 1, def: 45, unit: '%' },
+      level: { label: '音量', min: -24, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
+  fuzz: {
+    name: 'Fuzz 毛躁', short: 'Fuzz',
+    params: {
+      fuzz: { label: '毛躁', min: 0, max: 100, step: 1, def: 62, unit: '%' },
+      bias: { label: '不對稱', min: 0, max: 100, step: 1, def: 14, unit: '%' },
+      tone: { label: '音色', min: 0, max: 100, step: 1, def: 55, unit: '%' },
+      level: { label: '音量', min: -24, max: 12, step: 0.5, def: -8, unit: 'dB' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
+  wah: {
+    name: 'Wah 哇哇', short: 'Wah',
+    params: {
+      mode: { label: '驅動', min: 0, max: 2, step: 1, def: 0, choices: ['自動（依音量）', '踏板／掃動', '兩者混合'] },
+      sens: { label: '靈敏度', min: 1, max: 8, step: 0.1, def: 3, unit: '×' },
+      rate: { label: '掃動速度', min: 0.05, max: 8, step: 0.05, def: 1.2, unit: 'Hz' },
+      center: { label: '中心頻率', min: 200, max: 2500, step: 10, def: 760, unit: 'Hz', log: true },
+      range: { label: '範圍', min: 0, max: 100, step: 1, def: 60, unit: '%' },
+      q: { label: '共振', min: 0.5, max: 12, step: 0.1, def: 4.5 },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
+  octaver: {
+    name: 'Octaver 八度', short: 'Oct',
+    params: {
+      sub: { label: '下一八度', min: 0, max: 100, step: 1, def: 55, unit: '%' },
+      sub2: { label: '下兩八度', min: 0, max: 100, step: 1, def: 0, unit: '%' },
+      upper: { label: '上一八度', min: 0, max: 100, step: 1, def: 0, unit: '%' },
+      tone: { label: '音色', min: 0, max: 100, step: 1, def: 45, unit: '%' },
+      window: { label: '視窗', min: 10, max: 120, step: 1, def: 42, unit: 'ms' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 70, unit: '%' },
+    },
+  },
+  rotary: {
+    name: 'Rotary 旋轉喇叭', short: 'Rotary',
+    params: {
+      speed: { label: '轉速', min: 0, max: 1, step: 1, def: 0, choices: ['慢速', '快速'] },
+      depth: { label: '深度', min: 0, max: 100, step: 1, def: 70, unit: '%' },
+      drive: { label: '破音', min: 0, max: 100, step: 1, def: 18, unit: '%' },
+      spread: { label: '左右分工', min: 0, max: 100, step: 1, def: 80, unit: '%' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
+  tapeecho: {
+    name: 'Tape Echo 磁帶回聲', short: 'Tape',
+    params: {
+      time: { label: '時間', min: 20, max: 1200, step: 5, def: 380, unit: 'ms' },
+      feedback: { label: '回授', min: 0, max: 95, step: 1, def: 38, unit: '%' },
+      wow: { label: '抖動', min: 0, max: 100, step: 1, def: 28, unit: '%' },
+      tone: { label: '音色', min: 0, max: 100, step: 1, def: 52, unit: '%' },
+      drive: { label: '飽和', min: 0, max: 100, step: 1, def: 24, unit: '%' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 32, unit: '%' },
+    },
+  },
+
+  // ── 鼓組 ──────────────────────────────────────────────────────
+  drumglue: {
+    name: 'Drum Glue 鼓組膠合', short: 'Glue',
+    params: {
+      threshold: { label: '門檻', min: -40, max: 0, step: 0.5, def: -18, unit: 'dB' },
+      ratio: { label: '壓縮比', min: 1, max: 20, step: 0.1, def: 4, unit: ':1' },
+      attack: { label: '起音', min: 0.1, max: 50, step: 0.1, def: 12, unit: 'ms' },
+      release: { label: '釋放', min: 20, max: 800, step: 5, def: 160, unit: 'ms' },
+      makeup: { label: '補償增益', min: -6, max: 18, step: 0.5, def: 4, unit: 'dB' },
+      mix: { label: '並聯混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
+  clipper: {
+    name: 'Clipper 削波器', short: 'Clip',
+    params: {
+      mode: { label: '方式', min: 0, max: 2, step: 1, def: 1, choices: ['硬削（方形）', '軟膝（類比）', '折疊（Wavefold）'] },
+      drive: { label: '推入量', min: -6, max: 24, step: 0.5, def: 6, unit: 'dB' },
+      ceiling: { label: '上限', min: -12, max: 0, step: 0.5, def: -1, unit: 'dB' },
+      mix: { label: '混音', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+    },
+  },
 };
 
 // 分類：新增效果器的選單照這個順序排；FX_ORDER 由分類攤平而來
@@ -319,6 +418,8 @@ export const FX_CATS = [
   { key: 'eq', name: '等化與濾波', types: ['eq', 'autofilter'] },
   { key: 'dyn', name: '動態（壓縮／限制／閘）', types: ['comp', 'mbcomp', 'limiter', 'gate', 'transient', 'deess'] },
   { key: 'dist', name: '破音與音色', types: ['sat', 'drive', 'bitcrush', 'ringmod', 'exciter'] },
+  { key: 'gtr', name: '吉他／貝斯', types: ['amp', 'cab', 'fuzz', 'wah', 'octaver', 'rotary', 'tapeecho'] },
+  { key: 'drum', name: '鼓組', types: ['drumglue', 'clipper'] },
   { key: 'mod', name: '調變（合唱／鑲邊／相位）', types: ['chorus', 'flanger', 'phaser', 'tremolo'] },
   { key: 'delay', name: '延遲與回音', types: ['delay', 'stereodelay'] },
   { key: 'space', name: '空間殘響', types: ['reverb'] },
@@ -1386,6 +1487,335 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
       break;
     }
 
+    // ── Amp 音箱：前級破音 → 三段音色 → 臨場 → 箱體低通 → 音量 ──
+    case 'amp': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const pre = ctx.createGain();
+      const sh = ctx.createWaveShaper(); sh.oversample = '4x';
+      const dc = ctx.createBiquadFilter(); dc.type = 'highpass'; dc.frequency.value = 22; dc.Q.value = qDb(0.7071);
+      const lo = ctx.createBiquadFilter(); lo.type = 'lowshelf'; lo.frequency.value = 110;
+      const mid = ctx.createBiquadFilter(); mid.type = 'peaking'; mid.frequency.value = 650; mid.Q.value = 0.8;
+      const hi = ctx.createBiquadFilter(); hi.type = 'highshelf'; hi.frequency.value = 3200;
+      const pres = ctx.createBiquadFilter(); pres.type = 'peaking'; pres.frequency.value = 4500; pres.Q.value = 0.7;
+      const cab = ctx.createBiquadFilter(); cab.type = 'lowpass'; cab.Q.value = qDb(0.6);
+      const notch = ctx.createBiquadFilter(); notch.type = 'peaking'; notch.frequency.value = 1600; notch.Q.value = 1.4;
+      const lvl = ctx.createGain();
+      wd.input.connect(pre).connect(sh).connect(dc).connect(lo).connect(mid).connect(hi)
+        .connect(pres).connect(notch).connect(cab).connect(lvl).connect(wd.wet);
+      let lastDrive = -1;
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const d = Math.max(0, Math.min(100, p.drive ?? 30));
+          if (Math.abs(d - lastDrive) > 0.01) { sh.curve = satCurve('tube', d / 100 * 12); lastDrive = d; }
+          pre.gain.value = dbg(d / 100 * 14);
+          lo.gain.value = p.bass ?? 0;
+          mid.gain.value = p.mid ?? 0;
+          hi.gain.value = p.treble ?? 0;
+          pres.gain.value = p.presence ?? 0;
+          const c = Math.max(0, Math.min(100, p.cab ?? 55)) / 100;
+          cab.frequency.value = 12000 * Math.pow(3200 / 12000, c);
+          notch.gain.value = -6 * c;
+          lvl.gain.value = dbg(p.level ?? -4);
+          wd.setMix(100);
+        },
+      };
+      break;
+    }
+
+    // ── Cab 箱體與麥克風：喇叭的頻率響應（高通＋低通＋凹陷）＋麥克風亮度 ──
+    case 'cab': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.Q.value = qDb(0.7071);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = qDb(0.7);
+      const d1 = ctx.createBiquadFilter(); d1.type = 'peaking'; d1.Q.value = 1.2;
+      const b1 = ctx.createBiquadFilter(); b1.type = 'peaking'; b1.Q.value = 1.0;
+      const d2 = ctx.createBiquadFilter(); d2.type = 'peaking'; d2.Q.value = 1.6;
+      const mic = ctx.createBiquadFilter(); mic.type = 'highshelf'; mic.Q.value = qDb(0.7071);
+      const lvl = ctx.createGain();
+      wd.input.connect(hp).connect(lp).connect(d1).connect(b1).connect(d2).connect(mic).connect(lvl).connect(wd.wet);
+      const TYPES = [
+        { hp: 72, lp: 5200, d1: [900, -4.5], b1: [2100, 2], d2: [3400, -3], micF: 6000, gain: 0.9 },
+        { hp: 82, lp: 4800, d1: [760, -5.5], b1: [1800, 2.5], d2: [3100, -4], micF: 5200, gain: 0.85 },
+        { hp: 45, lp: 4200, d1: [520, -3], b1: [1400, 2], d2: [2600, -2.5], micF: 4800, gain: 0.95 },
+        { hp: 38, lp: 3400, d1: [420, -2.5], b1: [1100, 1.5], d2: [2200, -2], micF: 4200, gain: 1 },
+      ];
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const T = TYPES[Math.max(0, Math.min(TYPES.length - 1, p.type | 0))];
+          hp.frequency.value = T.hp;
+          lp.frequency.value = T.lp;
+          d1.frequency.value = T.d1[0]; d1.gain.value = T.d1[1];
+          b1.frequency.value = T.b1[0]; b1.gain.value = T.b1[1];
+          d2.frequency.value = T.d2[0]; d2.gain.value = T.d2[1];
+          const m = Math.max(0, Math.min(100, p.mic ?? 45)) / 100;
+          mic.frequency.value = T.micF * (1 - 0.35 * m);
+          mic.gain.value = -4 + 10 * m;
+          lvl.gain.value = dbg((p.level ?? 0) + 20 * Math.log10(T.gain));
+          wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
+    // ── Fuzz：不對稱的破音（正負半邊削得不一樣，才會「毛」）──
+    case 'fuzz': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const pre = ctx.createGain();
+      const sh = ctx.createWaveShaper(); sh.oversample = '4x';
+      const dc = ctx.createBiquadFilter(); dc.type = 'highpass'; dc.frequency.value = 26; dc.Q.value = qDb(0.7071);
+      const tone = ctx.createBiquadFilter(); tone.type = 'lowpass'; tone.Q.value = qDb(0.6);
+      const lvl = ctx.createGain();
+      wd.input.connect(pre).connect(sh).connect(dc).connect(tone).connect(lvl).connect(wd.wet);
+      const curveFor = (fuzz, bias) => {
+        const n = 2048, c = new Float32Array(n);
+        const k = 1 + fuzz / 100 * 60;
+        const b = bias / 100 * 0.6;
+        const off = Math.tanh(k * b);
+        for (let i = 0; i < n; i++) {
+          const x = (i / (n - 1)) * 2 - 1;
+          c[i] = Math.tanh(k * (x + b)) - off;
+        }
+        let m = 0; for (const v of c) m = Math.max(m, Math.abs(v));
+        if (m > 0) for (let i = 0; i < n; i++) c[i] /= m;
+        return c;
+      };
+      let last = '';
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const key = Math.round(p.fuzz ?? 62) + ':' + Math.round(p.bias ?? 14);
+          if (key !== last) { sh.curve = curveFor(p.fuzz ?? 62, p.bias ?? 14); last = key; }
+          pre.gain.value = dbg(2 + (p.fuzz ?? 62) / 100 * 20);
+          tone.frequency.value = 900 * Math.pow(12000 / 900, Math.max(0, Math.min(100, p.tone ?? 55)) / 100);
+          lvl.gain.value = dbg(p.level ?? -8);
+          wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
+    // ── Wah 哇哇：帶通被「音量包絡」或 LFO 推著掃 ──
+    case 'wah': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const split = ctx.createChannelSplitter(2), merge = ctx.createChannelMerger(2);
+      const fL = ctx.createBiquadFilter(), fR = ctx.createBiquadFilter();
+      fL.type = fR.type = 'bandpass';
+      wd.input.connect(fL);
+      let follow = null;
+      try { follow = new AudioWorkletNode(ctx, 'zy-follow', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] }); } catch (_) { follow = null; }
+      const envGain = ctx.createGain();
+      if (follow) { wd.input.connect(follow); follow.connect(envGain); }
+      const lfo = lfoNode(ctx);
+      const lfoGain = ctx.createGain();
+      lfo.connect(lfoGain);
+      lfo.start();
+      if (follow) { envGain.connect(fL.detune); envGain.connect(fR.detune); }
+      lfoGain.connect(fL.detune); lfoGain.connect(fR.detune);
+      fL.connect(merge, 0, 0); fR.connect(merge, 0, 1);
+      merge.connect(wd.wet);
+      fx = {
+        input: wd.input, output: wd.output, osc: [lfo],
+        set(p) {
+          const q = Math.max(0.5, Math.min(12, p.q ?? 4.5));
+          for (const f of [fL, fR]) { f.frequency.value = p.center ?? 760; f.Q.value = q; }
+          const mode = p.mode | 0;
+          const rng = Math.max(0, Math.min(100, p.range ?? 60)) / 100;
+          if (follow) {
+            follow.parameters.get('attack').value = 6;
+            follow.parameters.get('release').value = 140;
+            follow.parameters.get('gain').value = 0.6 * (p.sens ?? 3);
+            envGain.gain.value = (mode === 1 ? 0 : 2400) * rng;
+          }
+          lfo.frequency.value = p.rate ?? 1.2;
+          lfoGain.gain.value = (mode === 0 ? 0 : 1200) * rng;
+          wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
+    // ── Octaver：三顆移音器（下一八度、下兩八度、上一八度）＋乾聲 ──
+    case 'octaver': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const mkShift = st => {
+        try {
+          const n = new AudioWorkletNode(ctx, 'zy-pitch', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2] });
+          n.parameters.get('semitones').value = st;
+          wd.input.connect(n);
+          return n;
+        } catch (_) { return null; }
+      };
+      const down1 = mkShift(-12), down2 = mkShift(-24), up1 = mkShift(12);
+      const gDown1 = ctx.createGain(), gDown2 = ctx.createGain(), gUp1 = ctx.createGain();
+      const tone = ctx.createBiquadFilter(); tone.type = 'lowpass'; tone.Q.value = qDb(0.6);
+      const wet = ctx.createGain();
+      if (down1) down1.connect(gDown1).connect(tone);
+      if (down2) down2.connect(gDown2).connect(tone);
+      if (up1) up1.connect(gUp1).connect(tone);
+      tone.connect(wet).connect(wd.wet);
+      const dryDelay = ctx.createDelay(0.5);
+      wd.input.disconnect(wd.dry); wd.input.connect(dryDelay).connect(wd.dry);
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const win = Math.max(10, Math.min(120, p.window ?? 42)) / 1000;
+          for (const n of [down1, down2, up1]) if (n) n.parameters.get('window').value = win;
+          dryDelay.delayTime.value = win / 2;
+          gDown1.gain.value = (p.sub ?? 55) / 100;
+          gDown2.gain.value = (p.sub2 ?? 0) / 100;
+          gUp1.gain.value = (p.upper ?? 0) / 100;
+          tone.frequency.value = 700 * Math.pow(9000 / 700, Math.max(0, Math.min(100, p.tone ?? 45)) / 100);
+          wd.setMix(p.mix ?? 70);
+        },
+      };
+      break;
+    }
+
+    // ── Rotary 旋轉喇叭：都卜勒（延遲調變）＋左右相反的音量擺動 ──
+    case 'rotary': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const split = ctx.createChannelSplitter(2), merge = ctx.createChannelMerger(2);
+      wd.input.connect(split);
+      const dL = ctx.createDelay(0.05), dR = ctx.createDelay(0.05);
+      const gL = ctx.createGain(), gR = ctx.createGain();
+      split.connect(dL, 0); split.connect(dR, 1);
+      dL.connect(gL).connect(merge, 0, 0); dR.connect(gR).connect(merge, 0, 1);
+      dL.delayTime.value = dR.delayTime.value = 0.006;
+      const lfoL = lfoNode(ctx), lfoR = lfoNode(ctx, 'sine', 180);
+      const dopL = ctx.createGain(), dopR = ctx.createGain();
+      const amL = ctx.createGain(), amR = ctx.createGain();
+      lfoL.connect(dopL).connect(dL.delayTime);
+      lfoR.connect(dopR).connect(dR.delayTime);
+      lfoL.connect(amL).connect(gL.gain);
+      lfoR.connect(amR).connect(gR.gain);
+      lfoL.start(); lfoR.start();
+      const sh = ctx.createWaveShaper(); sh.oversample = '2x';
+      merge.connect(sh).connect(wd.wet);
+      let last = '';
+      fx = {
+        input: wd.input, output: wd.output, osc: [lfoL, lfoR],
+        set(p) {
+          const fast = (p.speed | 0) === 1;
+          const rate = fast ? 6.4 : 0.8;
+          for (const o of [lfoL, lfoR]) o.frequency.setTargetAtTime(rate, ctx.currentTime, fast ? 0.35 : 0.9);
+          const depth = Math.max(0, Math.min(100, p.depth ?? 70)) / 100;
+          dopL.gain.value = 0.0016 * depth; dopR.gain.value = 0.0016 * depth;
+          const sp = Math.max(0, Math.min(100, p.spread ?? 80)) / 100;
+          amL.gain.value = 0.5 * depth * sp; amR.gain.value = -0.5 * depth * sp;
+          gL.gain.value = 1; gR.gain.value = 1;
+          const key = Math.round(p.drive ?? 18);
+          if (key !== last) { sh.curve = satCurve('tape', key / 10); last = key; }
+          wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
+    // ── Tape Echo：磁帶回聲（抖動、飽和、越回越暗）──
+    case 'tapeecho': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const dly = ctx.createDelay(1.4);
+      const fb = ctx.createGain();
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = qDb(0.6);
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 120;
+      const sh = ctx.createWaveShaper(); sh.oversample = '2x';
+      const wowLfo = lfoNode(ctx), flutLfo = lfoNode(ctx);
+      const wowAmt = ctx.createGain(), flutAmt = ctx.createGain();
+      wowLfo.frequency.value = 0.35; flutLfo.frequency.value = 6.2;
+      wowLfo.connect(wowAmt).connect(dly.delayTime);
+      flutLfo.connect(flutAmt).connect(dly.delayTime);
+      wowLfo.start(); flutLfo.start();
+      wd.input.connect(dly);
+      dly.connect(hp).connect(sh).connect(lp).connect(fb).connect(dly);
+      dly.connect(wd.wet);
+      let last = '';
+      fx = {
+        input: wd.input, output: wd.output, osc: [wowLfo, flutLfo],
+        set(p) {
+          const t = Math.max(20, Math.min(1200, p.time ?? 380)) / 1000;
+          dly.delayTime.setTargetAtTime(t, ctx.currentTime, 0.05);
+          const w = Math.max(0, Math.min(100, p.wow ?? 28)) / 100;
+          wowAmt.gain.value = 0.0025 * w;
+          flutAmt.gain.value = 0.00035 * w;
+          fb.gain.value = Math.max(0, Math.min(95, p.feedback ?? 38)) / 100;
+          lp.frequency.value = 900 * Math.pow(14000 / 900, Math.max(0, Math.min(100, p.tone ?? 52)) / 100);
+          const key = Math.round(p.drive ?? 24);
+          if (key !== last) { sh.curve = satCurve('tape', key / 8); last = key; }
+          wd.setMix(p.mix ?? 32);
+        },
+      };
+      break;
+    }
+
+    // ── Drum Glue：鼓組的並聯膠合壓縮 ──
+    case 'drumglue': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const c = ctx.createDynamicsCompressor();
+      c.knee.value = 6;
+      const mk = ctx.createGain();
+      wd.input.connect(c).connect(mk).connect(wd.wet);
+      fx = {
+        input: wd.input, output: wd.output, comp: c,
+        set(p) {
+          c.threshold.value = p.threshold ?? -18;
+          c.ratio.value = p.ratio ?? 4;
+          c.attack.value = Math.max(0.0001, (p.attack ?? 12) / 1000);
+          c.release.value = Math.max(0.02, (p.release ?? 160) / 1000);
+          const auto = 0.6 * (-(p.threshold ?? -18)) * (1 - 1 / (p.ratio ?? 4));
+          mk.gain.value = dbg((p.makeup ?? 4) - auto);
+          wd.setMix(p.mix ?? 100);
+        },
+        reduction: () => c.reduction,
+      };
+      break;
+    }
+
+    // ── Clipper：硬削／軟膝／折疊 ──
+    case 'clipper': {
+      const wd = wetDry(ctx);
+      stereoIn(wd.input);
+      const pre = ctx.createGain();
+      const sh = ctx.createWaveShaper(); sh.oversample = '4x';
+      const post = ctx.createGain();
+      wd.input.connect(pre).connect(sh).connect(post).connect(wd.wet);
+      const curveFor = (mode, ceil) => {
+        const n = 2048, c = new Float32Array(n);
+        const t = dbg(ceil);
+        for (let i = 0; i < n; i++) {
+          const x = ((i / (n - 1)) * 2 - 1) * 4;
+          let y;
+          if (mode === 0) y = Math.max(-t, Math.min(t, x));
+          else if (mode === 1) y = t * Math.tanh(x / Math.max(1e-4, t));
+          else { const u = x / 4; y = Math.sin(u * Math.PI / 2) * t; if (Math.abs(x) > 4) y = Math.sign(x) * t; }
+          c[i] = y;
+        }
+        return c;
+      };
+      let last = '';
+      fx = {
+        input: wd.input, output: wd.output,
+        set(p) {
+          const mode = p.mode | 0, ceil = p.ceiling ?? -1;
+          const key = mode + ':' + ceil;
+          if (key !== last) { sh.curve = curveFor(mode, ceil); last = key; }
+          pre.gain.value = dbg(p.drive ?? 6);
+          post.gain.value = dbg(-(p.drive ?? 6) * 0.45);
+          wd.setMix(p.mix ?? 100);
+        },
+      };
+      break;
+    }
+
     default: {
       const g = ctx.createGain();
       fx = { input: g, output: g, set() {} };
@@ -1427,14 +1857,15 @@ export function fxLatency(d) {
   if (d.type === 'harm') return HARMONY_LATENCY;
   if (d.type === 'limiter') return LIMITER_LATENCY;   // look-ahead 5 ms
   // 瀏覽器的 DynamicsCompressor 固定有 6 ms 的預看延遲（實測 6.00 ms）
-  if (d.type === 'comp' || d.type === 'mbcomp') return COMP_LATENCY;
+  if (d.type === 'comp' || d.type === 'mbcomp' || d.type === 'drumglue') return COMP_LATENCY;
+  if (d.type === 'octaver') return (d.params.window ?? 42) / 2000;
   return 0;
 }
 // limiter 的預看延遲：跟 limiter-worklet.js 的 la 一致
 export const LIMITER_LATENCY = 0.005;
 // DynamicsCompressorNode 的固定延遲（Chrome 的 m_preDelayFrames = 6 ms）
 export const COMP_LATENCY = 0.006;
-export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush']);
+export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver']);
 
 // ---------- Harmony 人聲和聲 ----------
 export const HARMONY_LATENCY = 0.032;

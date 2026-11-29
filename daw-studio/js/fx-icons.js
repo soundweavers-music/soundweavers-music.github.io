@@ -91,6 +91,37 @@ const PATHS = {
   mbcomp: `<path d="M1.6 4h12.8M1.6 8h12.8M1.6 12h12.8" stroke-opacity=".28"/>
            <path d="M1.6 4h4.4M1.6 8h9.2M1.6 12h6.6"/>
            <path d="M11.4 2.6v2.8M13 2.6v2.8" stroke-opacity=".7"/>`,
+  // 音箱：面板上三顆旋鈕
+  amp: `<rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.2"/>
+        <circle cx="5" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="11" cy="8" r="1.5"/>
+        <path d="M5 6.9v2.2M8 6.9v2.2M11 6.9v2.2" stroke-opacity=".55"/>`,
+  // 箱體：喇叭的同心圓
+  cab: `<circle cx="8" cy="8" r="6.2"/><circle cx="8" cy="8" r="3.4" stroke-opacity=".7"/>
+        <circle cx="8" cy="8" r="1.1"/>`,
+  // 毛躁：被削歪的方波（上下不對稱）
+  fuzz: `<path d="M1.8 10.6V5.2h2.6v5.4h2.6V4.2h2.6v6.4h2.6V5.6h1.6"/>
+         <path d="M1.8 13.2h12.4" stroke-opacity=".28"/>`,
+  // 哇哇：腳踏板的側面
+  wah: `<path d="M3.4 11.2 6 4.2h4.2l2.6 7"/><path d="M1.8 12.4h12.4" stroke-opacity=".45"/>
+        <path d="M6.2 8.6h3.6" stroke-opacity=".7"/>`,
+  // 八度：兩條頻率差一倍的波
+  octaver: `<path d="M1.6 7.4c1.4-2.6 2.8-2.6 4.2 0s2.8 2.6 4.2 0 2.8-2.6 4.2 0" stroke-opacity=".9"/>
+            <path d="M1.6 11.6c1.4-1.4 2.8-1.4 4.2 0s2.8 1.4 4.2 0 2.8-1.4 4.2 0" stroke-opacity=".45"/>`,
+  // 旋轉喇叭：轉動的號角
+  rotary: `<circle cx="8" cy="8" r="5.6" stroke-opacity=".5"/>
+           <path d="M8 8 11.6 5.2"/><circle cx="11.6" cy="5.2" r="1.6"/>
+           <path d="M8 8 4.4 10.6" stroke-opacity=".4"/>`,
+  // 磁帶回聲：兩顆磁盤與磁帶
+  tapeecho: `<circle cx="4.4" cy="5.6" r="2.4"/><circle cx="11.6" cy="5.6" r="2.4"/>
+             <path d="M2.6 10.2c1.6 1.8 3 2.6 5.4 2.6s3.8-.8 5.4-2.6" stroke-opacity=".7"/>
+             <path d="M4.4 3.6v4M11.6 3.6v4" stroke-opacity=".4"/>`,
+  // 鼓組膠合：鼓的側面
+  drumglue: `<ellipse cx="8" cy="4.6" rx="5.6" ry="2.2"/>
+             <path d="M2.4 4.6v6.4c0 1.2 2.5 2.2 5.6 2.2s5.6-1 5.6-2.2V4.6"/>
+             <path d="M2.4 8.4c0 1.2 2.5 2.2 5.6 2.2s5.6-1 5.6-2.2" stroke-opacity=".45"/>`,
+  // 削波器：波峰被切平
+  clipper: `<path d="M1.8 8.2c1-2.4 1.8-2.4 2.8 0 .5 1.2.9 1.6 1.4 1.6h4c.5 0 .9-.4 1.4-1.6 1-2.4 1.8-2.4 2.8 0"/>
+            <path d="M1.8 3.6h12.4M1.8 12.4h12.4" stroke-dasharray="1.4 1.6" stroke-opacity=".5"/>`,
 };
 
 export function fxIcon(type) {

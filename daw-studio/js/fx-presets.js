@@ -181,6 +181,55 @@ export const PRESETS = {
     { group: '貝斯', name: '貝斯：每一顆一樣大', params: { x1: 250, x2: 3000, attack: 8, release: 120, lowThr: -28, lowRatio: 5, lowGain: 2, midThr: -24, midRatio: 4, midGain: 0, highThr: -26, highRatio: 4, highGain: 0, output: 0 }, tip: '' },
     { group: '母帶', name: '母帶：輕微平衡', params: { x1: 110, x2: 2800, attack: 20, release: 300, lowThr: -20, lowRatio: 1.8, lowGain: 0, midThr: -16, midRatio: 1.6, midGain: 0, highThr: -18, highRatio: 1.6, highGain: 0, output: 0 }, tip: '只做 1–2 dB 的平衡，用來讓整體更整齊。' },
   ],
+  // ── 吉他／貝斯 ────────────────────────────────────────────
+  amp: [
+    { group: '吉他', name: 'Clean（乾淨）', params: { drive: 8, bass: 2, mid: 0, treble: 1, presence: 0, cab: 55, level: -4 }, tip: '只推一點點前級，適合分解和弦與刷弦。' },
+    { group: '吉他', name: 'Crunch（微破）', params: { drive: 38, bass: 1, mid: 1.5, treble: 0, presence: 2, cab: 60, level: -6 }, tip: '動態還在：彈小力乾淨、用力就破，最適合節奏吉他。' },
+    { group: '吉他', name: 'Lead（主奏）', params: { drive: 72, bass: -1, mid: 3.5, treble: 1, presence: 3, cab: 65, level: -9 }, tip: '中頻推出來，solo 才不會被伴奏蓋掉。' },
+    { group: '貝斯', name: 'Bass（乾淨厚實）', params: { drive: 6, bass: 4, mid: 1, treble: -1, presence: -2, cab: 70, level: -3 }, tip: '低頻多、破音少，適合指彈貝斯。' },
+    { group: '貝斯', name: 'Bass Drive（顆粒）', params: { drive: 45, bass: 2, mid: 2.5, treble: 0, presence: 0, cab: 75, level: -7 }, tip: '中頻破音讓小喇叭也聽得到貝斯。' },
+  ],
+  cab: [
+    { group: '吉他', name: '1×12 開放背板', params: { type: 0, mic: 40, level: 0, mix: 100 }, tip: '中低頻鬆、音場開，適合乾淨與微破。' },
+    { group: '吉他', name: '4×12 密閉（厚）', params: { type: 1, mic: 60, level: -1, mix: 100 }, tip: '低頻緊、衝擊大，失真節奏吉他最常用。' },
+    { group: '貝斯', name: '2×10 貝斯', params: { type: 2, mic: 55, level: 0, mix: 100 }, tip: '中頻推出來，撥弦聲清楚。' },
+    { group: '貝斯', name: '1×15 貝斯（低頻）', params: { type: 3, mic: 30, level: 1, mix: 100 }, tip: '低頻多、高頻少，適合慢歌與根音。' },
+  ],
+  fuzz: [
+    { group: '吉他', name: 'Classic Fuzz', params: { fuzz: 65, bias: 18, tone: 55, level: -9, mix: 100 }, tip: '中頻厚、會唱歌的毛躁。' },
+    { group: '吉他', name: 'Splat（鬆散）', params: { fuzz: 85, bias: 45, tone: 45, level: -11, mix: 100 }, tip: '不對稱拉高，音尾會「剝」開。' },
+    { group: '貝斯', name: 'Bass Fuzz', params: { fuzz: 55, bias: 10, tone: 35, level: -9, mix: 70 }, tip: '低頻保留、混音 70% 才不會整個糊掉。' },
+  ],
+  wah: [
+    { group: '常用', name: 'Funk（自動）', params: { mode: 0, sens: 4, rate: 1.2, center: 900, range: 65, q: 5, mix: 100 }, tip: '跟著彈奏音量掃，刷越用力越開。' },
+    { group: '常用', name: 'Slow Sweep', params: { mode: 1, sens: 3, rate: 0.35, center: 700, range: 75, q: 3.5, mix: 100 }, tip: '慢速掃動，適合長音與鋪底。' },
+    { group: '吉他', name: 'Vocal Wah', params: { mode: 2, sens: 3, rate: 1.6, center: 1100, range: 55, q: 7, mix: 100 }, tip: '共振拉高，聽起來像「哇—」。' },
+  ],
+  octaver: [
+    { group: '貝斯', name: 'Sub Bass', params: { sub: 70, sub2: 25, upper: 0, tone: 30, window: 48, mix: 55 }, tip: '補下兩八度，小喇叭聽不到但身體感覺得到。' },
+    { group: '吉他', name: '八度主奏', params: { sub: 45, sub2: 0, upper: 45, tone: 55, window: 40, mix: 70 }, tip: '上下各一個八度，像十二弦的錯覺。' },
+    { group: '吉他', name: '十二弦（薄）', params: { sub: 0, sub2: 0, upper: 35, tone: 70, window: 32, mix: 45 }, tip: '只加上一八度，混一點點。' },
+  ],
+  rotary: [
+    { group: '常用', name: 'Slow（合唱感）', params: { speed: 0, depth: 65, drive: 15, spread: 80, mix: 100 }, tip: '慢速旋轉，適合乾淨音色與長和弦。' },
+    { group: '常用', name: 'Fast（熱鬧）', params: { speed: 1, depth: 75, drive: 25, spread: 90, mix: 100 }, tip: '快速旋轉＋一點破音，副歌很有力。' },
+  ],
+  tapeecho: [
+    { group: '常用', name: 'Slap（短回聲）', params: { time: 95, feedback: 12, wow: 15, tone: 60, drive: 20, mix: 22 }, tip: '像在牆邊彈奏，把聲音往後推一點。' },
+    { group: '常用', name: '附點八分', params: { time: 375, feedback: 34, wow: 25, tone: 50, drive: 25, mix: 30 }, tip: '最常用的節奏回聲。' },
+    { group: '常用', name: 'Dub（長尾）', params: { time: 560, feedback: 72, wow: 45, tone: 35, drive: 40, mix: 38 }, tip: '回授高、越回越暗，適合空間感。' },
+  ],
+  // ── 鼓組 ──────────────────────────────────────────────────
+  drumglue: [
+    { group: '鼓', name: 'Gentle（自然黏合）', params: { threshold: -16, ratio: 2.5, attack: 20, release: 220, makeup: 3, mix: 100 }, tip: '只收 2–3 dB，整組更整齊。' },
+    { group: '鼓', name: 'Punchy（衝擊）', params: { threshold: -20, ratio: 5, attack: 6, release: 120, makeup: 6, mix: 100 }, tip: '起音快，大鼓與小鼓更有「打」的感覺。' },
+    { group: '鼓', name: 'Parallel Smash', params: { threshold: -34, ratio: 12, attack: 1, release: 80, makeup: 10, mix: 35 }, tip: '並聯混音 35%：把壓扁的音混回原聲，鼓會更厚但還保留動態。' },
+  ],
+  clipper: [
+    { group: '鼓', name: 'Soft Knee（類比）', params: { mode: 1, drive: 5, ceiling: -1, mix: 100 }, tip: '像推類比設備，峰值被柔化但不會有方形削波聲。' },
+    { group: '鼓', name: 'Hard Clip（大聲）', params: { mode: 0, drive: 9, ceiling: -0.5, mix: 100 }, tip: '直接切平峰值，是讓鼓組變大聲最有效的方法。' },
+    { group: '鼓', name: 'Wavefold（狂野）', params: { mode: 2, drive: 6, ceiling: -2, mix: 60 }, tip: '折疊會產生大量泛音，混音只放一點點就很有個性。' },
+  ],
   utility: [
     { group: '常用', name: '單聲道檢查', params: { gain: 0, pan: 0, phase: 0, mono: 1 }, tip: '按鈕開著就是在聽 MONO，關掉就恢復。' },
     { group: '常用', name: '左右相位反轉（找問題）', params: { gain: 0, pan: 0, phase: 3, mono: 0 }, tip: '兩邊都反相時，跟其他軌疊在一起會互相抵消 → 用來檢查相位。' },

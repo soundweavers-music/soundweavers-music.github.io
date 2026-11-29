@@ -155,3 +155,43 @@ class Bitcrush extends AudioWorkletProcessor {
   }
 }
 registerProcessor('zy-bitcrush', Bitcrush);
+
+// ────────────────────────────── 音量包絡跟隨（哇哇器用）──────────────────────────────
+// 輸出一條 0…1 的控制訊號（可以接到 BiquadFilter.frequency 之類的 AudioParam）。
+// 這個效果器的「輸入」與「輸出」是分開的：輸出不是聲音，是包絡，所以接法跟其他效果器不同。
+class Follow extends AudioWorkletProcessor {
+  static get parameterDescriptors() {
+    return [
+      { name: 'attack', defaultValue: 8, minValue: 0.1, maxValue: 200, automationRate: 'k-rate' },
+      { name: 'release', defaultValue: 120, minValue: 1, maxValue: 1000, automationRate: 'k-rate' },
+      { name: 'gain', defaultValue: 1, minValue: 0, maxValue: 16, automationRate: 'k-rate' },
+    ];
+  }
+  constructor() {
+    super();
+    this.env = 0;
+  }
+  process(inputs, outputs, p) {
+    const inp = inputs[0], out = outputs[0];
+    if (!out.length) return true;
+    const nCh = out.length, len = out[0].length;
+    const kA = Math.exp(-1 / Math.max(1, sampleRate * p.attack[0] / 1000));
+    const kR = Math.exp(-1 / Math.max(1, sampleRate * p.release[0] / 1000));
+    const g = p.gain[0];
+    for (let i = 0; i < len; i++) {
+      let peak = 0;
+      if (inp && inp.length) {
+        for (let c = 0; c < inp.length; c++) {
+          const v = inp[c][i];
+          const a = v < 0 ? -v : v;
+          if (a > peak) peak = a;
+        }
+      }
+      this.env = peak > this.env ? peak + (this.env - peak) * kA : peak + (this.env - peak) * kR;
+      const v = this.env * g > 1 ? 1 : this.env * g;
+      for (let c = 0; c < nCh; c++) out[c][i] = v;
+    }
+    return true;
+  }
+}
+registerProcessor('zy-follow', Follow);
