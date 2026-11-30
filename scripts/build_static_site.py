@@ -3172,49 +3172,52 @@ def build_changelog_page():
 
 
 def build_recruit_page():
-    """/recruit/: open calls for songwriters and session vocalists."""
+    """/recruit/: 招募夥伴。
+
+    對外語氣刻意放軟：目前是「歡迎交流」，不是開缺徵才——所以列點寫成
+    「歡迎這類型的朋友來聊聊」，不談計酬、不談專案時程。標題與分頁仍叫
+    招募夥伴（站上、選單、其他頁面的連結都指到這裡）。
+    """
     path = OUTPUT_DIR / "recruit" / "index.html"
     mail = "nextdoor20250726@gmail.com"
-    mailto = f"mailto:{mail}?subject=%E6%8B%9B%E5%8B%9F%E5%A0%B1%E5%90%8D"  # 招募報名
+    mailto = f"mailto:{mail}?subject={url_quote('音樂交流')}"  # 不是「應徵」，是交流
     body = f"""<main class="about-page">
-  {banner_hero("Join Us", "招募夥伴", "成為隔壁的音樂鄰居——我們正在尋找詞曲創作與人聲配唱夥伴，一起把作品做出來。")}
+  {banner_hero("Join Us", "招募夥伴", "成為隔壁的音樂鄰居——團隊目前正全力投入現有作品與內容的製作，暫無急迫的專案外包需求。不過，好音樂的緣分總是充滿驚喜，我們依然歡迎詞曲創作與人聲配唱的同好來信交流，先從分享作品、交個朋友開始！")}
   {about_tabs(path, "/recruit/")}
   <div class="hub-page">
     <div class="hub-grid">
       <section class="hub-card">
         <span class="hub-icon">🎼</span>
         <h2>音樂詞曲創作</h2>
-        <p>為原創歌曲、翻唱改編與合作企劃撰寫詞曲。</p>
+        <p>為原創歌曲、翻唱改編與未來的合作企劃蓄積靈感。</p>
         <ul>
-          <li>能獨立完成作詞、作曲，或其中之一</li>
-          <li>有完成的作品 DEMO（手機錄音、簡譜、歌詞稿皆可）</li>
-          <li>不限曲風：流行、民謠、搖滾、世界音樂都歡迎</li>
-          <li>樂於溝通修改，能配合專案時程</li>
+          <li>平常有作詞、作曲習慣，享受把生活寫成歌</li>
+          <li>手邊有喜歡的自創 DEMO（手機錄音、簡譜、歌詞稿皆可）</li>
+          <li>不限曲風：流行、民謠、搖滾、世界音樂都歡迎分享</li>
         </ul>
-        <span class="hub-meta">遠端合作・依專案計酬或分潤</span>
+        <span class="hub-meta">創作交流・歡迎分享你的 DEMO</span>
       </section>
       <section class="hub-card">
         <span class="hub-icon">🎤</span>
         <h2>人聲配唱夥伴</h2>
-        <p>為 DEMO、導唱、原創作品與影片配樂演唱。</p>
+        <p>用聲音說故事，為未來的原創作品與音樂企劃尋找契合的聲線。</p>
         <ul>
-          <li>音準、節奏穩定，能依指示調整情緒與咬字</li>
-          <li>具備基本自錄能力尤佳（麥克風＋錄音介面）</li>
-          <li>男聲、女聲、各音域與聲線皆歡迎</li>
-          <li>可接受錄音室或遠端錄音</li>
+          <li>熱愛歌唱，擅長用聲音傳遞情緒與畫面感</li>
+          <li>具備基本居家錄音設備尤佳（麥克風＋錄音介面）</li>
+          <li>男聲、女聲、各種音域與獨特聲線都歡迎讓我們聽見</li>
         </ul>
-        <span class="hub-meta">遠端或錄音室・依專案計酬</span>
+        <span class="hub-meta">聲音交流・歡迎留下你的歌聲</span>
       </section>
     </div>
 
     <div class="about-cta recruit-how">
-      <p>讀完這些資訊，有意願歡迎來信溝通。</p>
+      <p>雖然手邊的專案正在進行中，但我們隨時歡迎新鄰居來敲門。如果你也喜歡「世界聲音」的氛圍，歡迎寄信聊聊你的音樂故事，或分享你的作品給我們聽聽！</p>
       <a class="btn-wood" href="{mailto}">✉️ {mail}</a>
     </div>
   </div>
 </main>"""
     write(path, page("招募夥伴｜詞曲創作・人聲配唱", body, path,
-          meta_description="隔壁織音人招募音樂詞曲創作與人聲配唱夥伴，遠端或錄音室合作，依專案計酬。透過 Email 寄送作品即可報名。"))
+          meta_description="世界聲音（隔壁織音人）歡迎詞曲創作與人聲配唱的同好交流：分享你的 DEMO 或歌聲，先從交個朋友開始。"))
 
 
 def build_learn_page():
