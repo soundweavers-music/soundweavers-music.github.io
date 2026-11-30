@@ -215,7 +215,14 @@ export class AceStep {
     let th;
     if (o.textHidden) th = this.f32(o.textHidden, [1, tIds.length, 1024]);          // 測試用：直接給文字向量
     else {
-      const te = await this.open(TEXT_ENCODER);
+      // 文字編碼器：q8 在 onnxruntime-web 1.22 兩種後端都跑不起來（會丟數字錯誤碼），
+      // f16 那顆匯出檔是壞的（Python 初始化就失敗）。換檔前先跑 work/_textenc_q8_check.py／f16_check.py。
+      let te;
+      try { te = await this.open(TEXT_ENCODER); }
+      catch (err) {
+        throw new Error(`文字編碼器（${TEXT_ENCODER}）載不起來：${err && err.message ? err.message : err}。` +
+          '這是模型檔本身的問題，不是你的瀏覽器——請回報這個訊息。');
+      }
       th = (await te.run({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) })).hidden;
       await this.close('qwen3_text');
     }
