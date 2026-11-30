@@ -181,7 +181,7 @@ export class AceStep {
     const sparse = !!(opts && opts.sparse);
     const key = (ep ? `${name}@${ep}` : name) + (sparse ? '#sparse' : '');
     if (this.sess.has(key)) return this.sess.get(key);
-    const buf = await this.files(name);
+    let buf = await this.files(name);
     const providers = ep ? [ep] : await this.providers();
     const conf = {
       executionProviders: providers,
@@ -192,6 +192,7 @@ export class AceStep {
     let s;
     try {
       s = await this.ort.InferenceSession.create(buf, conf);
+      buf = null;            // 放掉 JS 這邊的整份模型，讓 GC 收得掉（大模型同時留兩份會爆）
     } catch (err) {
       // onnxruntime-web 有時只丟一個數字（wasm 內的例外），沒有檔名根本不知道是哪一顆
       throw new Error(`模型檔 ${name} 載不起來（後端 ${this.ep || '自動'}${sparse ? '、省記憶體模式' : ''}）：${err && err.message ? err.message : err}`);
@@ -234,13 +235,20 @@ export class AceStep {
     else {
       // 文字編碼器：q8 在 onnxruntime-web 1.22 兩種後端都跑不起來（會丟數字錯誤碼），
       // 所以用 2026-11-30 重匯、驗過 cosine 的 f16（見檔頭）。載不起來就把原因講清楚。
+      const feeds = () => ({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) });
       let te;
       try { te = await this.open(TEXT_ENCODER); }
       catch (err) {
-        throw new Error(`文字編碼器（${TEXT_ENCODER}）載不起來：${err && err.message ? err.message : err}。` +
-          '這是模型檔本身的問題，不是你的瀏覽器——請回報這個訊息。');
+        // 建 session 就要 memory arena（預設 ≈ 檔案大小 × 2），記憶體不夠時連載入都會失敗。
+        // 先換省記憶體設定再試一次，兩個都不行才回報。
+        const raw = err && err.message ? err.message : err;
+        try { te = await this.open(TEXT_ENCODER, undefined, { sparse: true }); }
+        catch (err2) {
+          const raw2 = err2 && err2.message ? err2.message : err2;
+          throw new Error(`文字編碼器（${TEXT_ENCODER}）載不起來（後端 ${this.ep || '自動'}）：${raw}` +
+            `；改用省記憶體模式也不行：${raw2}。這台裝置的記憶體不足，請關掉其他分頁再試`);
+        }
       }
-      const feeds = () => ({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) });
       try {
         th = (await te.run(feeds())).hidden;
       } catch (err) {
