@@ -2374,7 +2374,8 @@ def build_sitemap(instruments):
                  "/tools/dubbing/", "/tools/dubbing/guide/",
                  "/chord-detection/guide/", "/tools/lrc/", "/tools/lrc/guide/", "/tools/daw/", "/tools/daw/guide/",
                  "/tools/tuner/", "/tools/tuner/guide/",
-                 "/learn/", "/about/author/", "/about/works/", "/recruit/", "/mandolin/",
+                 "/learn/", "/about/author/", "/about/works/", "/about/changelog/",
+                 "/recruit/", "/mandolin/",
                  "/guitar/", "/ukulele/"]:
         urls.append(u(path))
 
@@ -2760,8 +2761,8 @@ def build_manager_page(instruments):
 
 
 ABOUT_TABS = [("/about/", "關於世界聲音"), ("/about/author/", "作者"),
-              ("/about/works/", "歷年作品"), ("/recruit/", "招募夥伴"),
-              ("/contact/", "聯絡我們")]
+              ("/about/works/", "歷年作品"), ("/about/changelog/", "版本紀錄"),
+              ("/recruit/", "招募夥伴"), ("/contact/", "聯絡我們")]
 
 
 def about_tabs(page_path, current):
@@ -3077,6 +3078,80 @@ def build_about_page():
 </main>"""
     write(works_path, page("歷年作品・隔壁織音人", body, works_path,
           meta_description="隔壁織音人歷年作品：療癒純音樂、兒童音樂與華語、日語流行歌曲專輯與單曲，附專輯簡介、完整曲目與 Apple Music、YouTube Music、KKBOX 收聽連結。"))
+
+
+CHANGELOG_FILE = BASE_DIR / "content" / "changelog.json"
+# 分類標籤用固定英文當 CSS 勾子：英文版只換字，顏色規則不用重寫
+CHANGELOG_KINDS = {"課程": "course", "工具": "tool", "內容": "content", "網站": "site"}
+
+
+def _changelog_when(date_str: str) -> str:
+    """2026-11-30 → 11.30；只有月份（2026-11）就顯示「11 月」。"""
+    parts = date_str.split("-")
+    if len(parts) >= 3:
+        return f"{int(parts[1])}.{int(parts[2]):02d}", parts[0]
+    if len(parts) == 2:
+        return f"{int(parts[1])} 月", parts[0]
+    return date_str, ""
+
+
+def build_changelog_page():
+    """/about/changelog/: public, feature-oriented release notes (content/changelog.json).
+
+    以「你能做什麼」為單位寫，不寫內部修了哪個 bug；分類標籤（課程／工具／內容／網站）
+    讓訪客可以直接跳過沒興趣的部分。
+    """
+    path = OUTPUT_DIR / "about" / "changelog" / "index.html"
+    data = json.loads(CHANGELOG_FILE.read_text(encoding="utf-8"))
+    entries = data.get("entries", [])
+
+    items = []
+    for i, e in enumerate(entries):
+        day, year = _changelog_when(str(e.get("date", "")))
+        kind = e.get("kind", "")
+        kind_key = CHANGELOG_KINDS.get(kind, "other")
+        tag = (f'<span class="cl-kind" data-kind="{kind_key}">{escape(kind)}</span>'
+               if kind else "")
+        newest = '<span class="cl-new">最新</span>' if i == 0 else ""
+        points = e.get("points") or []
+        points_html = ("<ul class=\"cl-points\">" + "".join(f"<li>{p}</li>" for p in points) + "</ul>") if points else ""
+        lead = f'<p class="cl-lead">{e["lead"]}</p>' if e.get("lead") else ""
+        title = e.get("title", "")
+        anchor = str(e.get("date", "")) + (f"-{i}" if i else "")
+        items.append(f"""    <li class="cl-item" id="v{anchor}">
+      <div class="cl-when"><span class="cl-year">{year}</span><span class="cl-day">{day}</span></div>
+      <div class="cl-body">
+        <p class="cl-meta">{tag}{newest}</p>
+        <h2 class="cl-title">{title}</h2>
+        {lead}
+        {points_html}
+      </div>
+    </li>""")
+
+    intro = f'<p>{data["intro"]}</p>' if data.get("intro") else ""
+    body = f"""<main class="about-page">
+  {banner_hero("Changelog", "網站版本紀錄", "每一個階段，我們多做了什麼")}
+  {about_tabs(path, "/about/changelog/")}
+  <div class="about-body">
+    <section class="about-section">
+      <div class="about-text changelog-intro">
+        {intro}
+      </div>
+    </section>
+    <ol class="changelog">
+{chr(10).join(items)}
+    </ol>
+    <div class="about-cta">
+      <p>發現內容有誤，或想許願下一個功能？</p>
+      <span class="about-cta-actions">
+        <a class="btn-ghost" href="{resolve_url(path, '/contact/')}">聯絡我們</a>
+        <a class="btn-ghost" href="{resolve_url(path, '/recruit/')}">招募夥伴</a>
+      </span>
+    </div>
+  </div>
+</main>"""
+    write(path, page("網站版本紀錄｜世界聲音", body, path,
+          meta_description="世界聲音的版本紀錄：每一個階段新增了哪些課程、工具與內容，以功能為單位記錄，從開站到現在。"))
 
 
 def build_recruit_page():
@@ -4000,6 +4075,7 @@ def main():
     build_index(instruments)
     build_map_page(instruments)
     build_about_page()
+    build_changelog_page()
     build_news_page()
     build_recruit_page()
     build_learn_page()
