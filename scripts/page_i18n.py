@@ -328,6 +328,41 @@ def write_redirect(rel: str, target: str) -> None:
                    encoding="utf-8")
 
 
+JSONLD_RE = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
+
+
+def translate_jsonld(payload: str, table: dict, missing: list) -> str:
+    """結構化資料裡的字串也換成英文。
+
+    schema.org 的內容是搜尋引擎與 AI 助理直接引用的一段話；它包在 <script> 裡，
+    上面的 TEXT_NODE 換不到，英文頁就會留一整段中文的 JSON-LD。
+    只換「整串都是中文、而且字典有」的字串；網址、@type、鍵名一律不動。
+    """
+    try:
+        data = json.loads(payload)
+    except Exception:
+        return payload
+
+    def walk(v):
+        if isinstance(v, str):
+            key = re.sub(r"\s+", " ", v).strip()
+            if not key or not CJK.search(key):
+                return v
+            val = table.get(key)
+            if not val:
+                if "://" not in key and not key.startswith(("/", "#")):
+                    missing.append(key)
+                return v
+            return val
+        if isinstance(v, list):
+            return [walk(x) for x in v]
+        if isinstance(v, dict):
+            return {k: walk(x) for k, x in v.items()}
+        return v
+
+    return json.dumps(walk(data), ensure_ascii=False)
+
+
 def cmd_build() -> int:
     en = load_en()
     shared = en.get("_shared", {})
@@ -407,6 +442,9 @@ def cmd_build() -> int:
                 body = body[:cut] + inject + "\n" + body[cut:]
 
         body = swap_chrome(body, dst)
+        # 結構化資料（schema.org）也換成英文：搜尋引擎與 AI 助理讀的是這一段
+        body = JSONLD_RE.sub(
+            lambda m: m.group(1) + translate_jsonld(m.group(2), table, missing) + m.group(3), body)
         dst.write_text(body, encoding="utf-8")
         made += 1
         if missing:

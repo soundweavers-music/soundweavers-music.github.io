@@ -14,6 +14,7 @@ import time
 from collections import Counter, defaultdict
 from html import escape
 from pathlib import Path
+from urllib.parse import quote as url_quote
 
 import markdown
 
@@ -512,6 +513,16 @@ def lang_selector(page_path, current: str | None = None):
             'onchange="if(this.value)location.href=this.value">' + "".join(opts) + "</select>")
 
 
+def encode_url(url: str) -> str:
+    """把絕對網址裡的非 ASCII（中文分類、國家名）轉成百分比編碼。
+
+    sitemap 的 <loc> 必須是合法 URL：直接寫「/categories/弦樂器/」不符合規格，
+    Google Search Console 會把整個 sitemap 判成無法解析／無法擷取。
+    canonical 與 og:url 也一起編碼，三處指向同一個字串。
+    """
+    return url_quote(url, safe="/:?&=#%+~,;@$*'()[]!-._")
+
+
 def canonical_for(page_path):
     """Absolute public URL of an output page (…/vocal/1/index.html → /vocal/1/).
 
@@ -527,7 +538,7 @@ def canonical_for(page_path):
     if rel.endswith("index.html"):
         rel = rel[: -len("index.html")]
     path = "/" + rel if rel else "/"
-    return f"{SITE_DOMAIN}{SITE_BASE_PATH}{path}"
+    return encode_url(f"{SITE_DOMAIN}{SITE_BASE_PATH}{path}")
 
 
 _COURSE_CHAPTERS: dict[str, int] = {}
@@ -2356,7 +2367,7 @@ def build_sitemap(instruments):
     today = datetime.date.today().isoformat()
 
     def u(path):
-        return f"<url><loc>{site_base}{path}</loc><lastmod>{today}</lastmod></url>"
+        return f"<url><loc>{encode_url(site_base + path)}</loc><lastmod>{today}</lastmod></url>"
 
     # Collect all unique facet values from instruments
     categories = sorted(set(i["category"] for i in instruments if i.get("category")))
@@ -3276,8 +3287,63 @@ def build_theory_page():
 def build_robots(instruments):
     """Generate robots.txt allowing all crawlers and referencing sitemap."""
     sitemap_url = f"{SITE_DOMAIN}{SITE_BASE_PATH}/sitemap.xml"
-    robots_txt = "User-agent: *\nAllow: /\nSitemap: " + sitemap_url + "\n"
+    robots_txt = ("User-agent: *\n"
+                  "Allow: /\n"
+                  "Sitemap: " + sitemap_url + "\n"
+                  "# AI 助理可讀的站點摘要（llmstxt.org）\n"
+                  "# " + f"{SITE_DOMAIN}{SITE_BASE_PATH}/llms.txt" + "\n")
     write(OUTPUT_DIR / "robots.txt", robots_txt)
+
+
+def build_llms_txt():
+    """llms.txt：給 AI 助理看的站點說明（llmstxt.org 的格式）。
+
+    搜尋引擎讀 schema.org，AI 助理讀的是「一段說得清楚的摘要＋一組可信的連結」。
+    這裡只寫確定的事實（規模、免費、免登入、不上傳）與主要入口，不寫形容詞。
+    """
+    site = f"{SITE_DOMAIN}{SITE_BASE_PATH}"
+    n_inst = content_count("instruments")
+    txt = f"""# 世界聲音（World Sound Encyclopedia）
+
+> 世界聲音是隔壁織音人（Next Door Music）製作的免費音樂網站，{site}
+> 內容包含 {n_inst} 件世界樂器的百科、40 篇合奏與編制、音樂理論 8 階段 40 章、
+> 人聲 50 章、錄音後製 30 堂、吉他／烏克麗麗／曼陀林／詞曲創作教材，
+> 以及多個直接在瀏覽器執行的音樂工具。全站是沒有後端的靜態網站：
+> 工具在你的瀏覽器裡計算，音訊與檔案不會上傳。全站免費、不需要註冊或登入。
+
+## 內容
+
+- [世界樂器百科]({site}/instruments/)：{n_inst} 件樂器，依聲學分類（氣鳴、弦鳴、膜鳴、體鳴、電子）與國家／地區整理，每件附介紹、聆賞與圖片授權。
+- [合奏與編制百科]({site}/ensembles/)：40 篇，從地域傳統合奏、民間樂隊到影視配樂與實驗聲響。
+- [音樂理論]({site}/theory/)：8 階段 40 章，從聲音與節拍、五線譜，到音程、音階、和弦、曲式與對位。
+- [人聲與歌唱]({site}/vocal/)：50 章（初階 15、進階 35），含發聲、共鳴、真假音、混聲與錄音室實務。
+- [錄音後製]({site}/digitalmusic/)：30 堂，從宅錄設備到混音與母帶。
+- [吉他]({site}/guitar/) 25 章、[烏克麗麗]({site}/ukulele/) 25 章、[曼陀林]({site}/mandolin/) 22 章、[詞曲創作]({site}/songwriting/) 6 章。
+- [聲音旅圖]({site}/sound-journey/)：六條主題路線，帶你依情境聽世界樂器。
+
+## 線上工具（免費、免登入、免安裝）
+
+- [織音AI線上編曲製作（DAW）]({site}/tools/daw/)：瀏覽器裡的編曲軟體。多軌錄音、MIDI 編曲、232 種音色、效果器、混音與母帶，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／MP3／MP4。
+- [織音AI自動轉譜]({site}/chord-detection/)：自動抓和弦、旋律與歌詞，可移調、算出 Capo 位置，匯出簡譜或五線譜。
+- [織音AI歌詞]({site}/tools/lrc/)：直接聽歌辨識歌詞。
+- [織音AI配音剪輯]({site}/tools/dubbing/)：貼上文字產生人聲，可逐句調整。
+- [調音器與節拍器]({site}/tools/tuner/)：15 種樂器調弦，附節拍器。
+- [指板和弦圖]({site}/tools/fretboard/)：選和弦就看得到按法，也能聽。
+
+## 關於與版本
+
+- [關於世界聲音]({site}/about/)、[作者]({site}/about/author/)、[歷年作品]({site}/about/works/)、[版本紀錄]({site}/about/changelog/)
+- 語言：繁體中文 `/`、簡體中文 `/hans/`、英文 `/en/`（例如 [English]({site}/en/)）
+
+## 引用方式
+
+- 引用本站內容時請標明出處「世界聲音」並附上對應網址。
+- 樂器頁的圖片各自標示來源與授權，引用前請先看該頁的圖片授權說明。
+- 工具的 AI 模型在使用者自己的裝置上執行；網站不收集上傳的音訊。
+"""
+    write(OUTPUT_DIR / "llms.txt", txt)
+    shutil.copy2(OUTPUT_DIR / "llms.txt", BASE_DIR / "llms.txt")
+    print("Built llms.txt")
 
 
 def build_sound_journey_pages():
@@ -3731,6 +3797,92 @@ def build_tuner_tool():
     ))
 
 
+def faq_jsonld(pairs) -> str:
+    """FAQPage 結構化資料。搜尋引擎與 AI 助理都讀這個，答案要能單獨看懂。"""
+    return json.dumps({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs],
+    }, ensure_ascii=False)
+
+
+def daw_seo_block(canonical: str) -> str:
+    """DAW 頁的社群卡 + 結構化資料（SoftwareApplication／FAQPage）。
+
+    AI 搜尋（ChatGPT、Perplexity、Google 的 AI 摘要）會直接引用結構化資料與
+    問答，所以「免費、免登入、免安裝、不上傳」這些事實要寫成機讀的形式，
+    而不是只放在文案裡。
+    """
+    site = canonical_for(None).rstrip("/")
+    app = {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": canonical + "#app",
+        "name": "織音AI線上編曲製作",
+        "alternateName": ["Zhiyin Online DAW", "織音AI 線上編曲", "世界聲音線上編曲"],
+        "url": canonical,
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "數位音樂工作站（DAW）／編曲軟體",
+        "operatingSystem": "網頁瀏覽器（Chrome、Edge、Safari、Firefox），不需安裝",
+        "browserRequirements": "支援 Web Audio API 的現代瀏覽器",
+        "isAccessibleForFree": True,
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD",
+                   "availability": "https://schema.org/InStock"},
+        "inLanguage": ["zh-Hant", "zh-Hans", "en"],
+        "description": ("免費、免登入的線上編曲軟體（DAW）。在瀏覽器裡多軌錄音、MIDI 編曲、"
+                        "混音與母帶輸出，不需下載安裝，音檔不會上傳。內建 232 種音色、"
+                        "智慧編曲、智慧混音、自動伴奏、人聲分離與修音。"),
+        "featureList": [
+            "多軌錄音與剪輯（預設 16 軌，最多 32 軌）",
+            "MIDI 捲簾編輯與 232 種內建音色",
+            "EQ、壓縮、殘響、延遲、飽和、去齒音等效果器",
+            "混音台、Send 與自動化曲線",
+            "母帶處理與 LUFS 響度表",
+            "智慧編曲、智慧混音、專輯母帶",
+            "自動伴奏電子琴（15 種曲風）",
+            "人聲修音、和聲、人聲分離",
+            "影片字幕軌與 MP4 輸出",
+            "專案存成 .zyproj 檔，存在自己的電腦上",
+        ],
+        "publisher": {"@type": "Organization", "name": "隔壁織音人",
+                      "url": site + "/about/author/"},
+    }
+    faq = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "這個線上編曲軟體要付費或註冊嗎？",
+             "acceptedAnswer": {"@type": "Answer", "text": (
+                 "不用。織音AI線上編曲製作完全免費，不需要註冊、登入或綁定帳號，"
+                 "打開網頁就能開始編曲。")}},
+            {"@type": "Question", "name": "需要下載或安裝嗎？",
+             "acceptedAnswer": {"@type": "Answer", "text": (
+                 "不需要下載或安裝。整個 DAW 在瀏覽器裡執行，專案可以存成 .zyproj 檔"
+                 "放在自己的電腦上，下次開網頁再載入。")}},
+            {"@type": "Question", "name": "錄音或匯入的音檔會被上傳到伺服器嗎？",
+             "acceptedAnswer": {"@type": "Answer", "text": (
+                 "不會。世界聲音是沒有後端的靜態網站，音訊只在你的瀏覽器裡處理，"
+                 "頁面也沒有任何上傳檔案的程式。需要 AI 模型的功能（例如人聲分離、AI 作曲）"
+                 "只會從 Hugging Face 下載模型，不會上傳你的音檔。")}},
+            {"@type": "Question", "name": "可以錄音、混音並輸出成檔案嗎？",
+             "acceptedAnswer": {"@type": "Answer", "text": (
+                 "可以。支援麥克風多軌錄音、MIDI 編曲、混音與母帶處理，"
+                 "可匯出 WAV、MP3，或連同影像輸出 MP4。")}},
+            {"@type": "Question", "name": "手機或平板可以用嗎？",
+             "acceptedAnswer": {"@type": "Answer", "text": (
+                 "介面以桌機瀏覽器為主；手機可以開，但多軌編輯與錄音建議用電腦。")}},
+        ],
+    }
+    og = (f'<meta property="og:image" content="{SITE_DOMAIN}{SITE_BASE_PATH}/assets/brand/banner.webp">\n'
+          f'<meta property="og:image:alt" content="世界聲音 — 免費、免登入的線上編曲軟體">\n'
+          f'<meta property="og:url" content="{canonical}">\n'
+          f'<meta property="og:locale" content="zh_TW">')
+    ld = (f'<script type="application/ld+json">{json.dumps(app, ensure_ascii=False)}</script>\n'
+          f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>')
+    return og + "\n" + ld
+
+
 def build_daw_tool():
     """Build 織音AI線上編曲製作 (browser DAW) at /tools/daw/.
 
@@ -3760,6 +3912,7 @@ def build_daw_tool():
         html = html.replace(f'{attr}="../assets/', f'{attr}="{resolve_url(out, "/assets/").rstrip("/")}/')
     html = html.replace('href="../"', f'href="{resolve_url(out, "/")}"')
     html = html.replace("<!--CANONICAL-->", f'<link rel="canonical" href="{canonical_for(out)}">')
+    html = html.replace("<!--DAW_SEO-->", daw_seo_block(canonical_for(out)))
     write(out, html)
 
     # 使用說明：一般網站頁面（有導覽列，能回首頁）
@@ -4062,8 +4215,22 @@ def build_tools_index():
 .tool-desc{color:var(--muted,#6b6257);line-height:1.7;font-size:14.5px}
 .tool-guide{border-top:1px solid var(--line,#e5e0d8);padding:10px 20px;font-size:14px;text-decoration:none}
 </style>"""
-    write(out, page("工具", body, out, extra_head=css,
-                    meta_description="世界聲音的線上音樂工具：瀏覽器編曲軟體、織音AI自動轉譜、LRC 歌詞工作室、指版和弦圖。全部在瀏覽器裡執行，檔案不上傳。"))
+    faq = faq_jsonld([
+        ("世界聲音的工具有免費的嗎？",
+         "有，全部免費。包含線上編曲（DAW）、織音AI自動轉譜、織音AI配音剪輯、"
+         "織音AI歌詞、調音器與節拍器、指板和弦圖。"),
+        ("使用這些工具需要註冊或登入嗎？",
+         "不需要。打開網頁就能使用，沒有帳號、也不用登入。"),
+        ("匯入或錄下的音檔會被上傳嗎？",
+         "不會。世界聲音是沒有後端的靜態網站，音訊只在你的瀏覽器裡處理；"
+         "需要 AI 模型的功能只會下載模型到你的裝置，不會上傳你的音檔。"),
+        ("需要下載或安裝軟體嗎？",
+         "不用。所有工具都在瀏覽器裡執行；只有需要 AI 模型的功能，"
+         "第一次使用時會把模型下載到你的瀏覽器。"),
+    ])
+    write(out, page("工具", body, out, extra_head=css, jsonld_extra=faq,
+                    meta_keywords="線上音樂工具,免費編曲軟體,免費DAW,免登入,線上編曲,自動轉譜,抓和弦,調音器,節拍器,指板和弦圖,配音,歌詞辨識,不用下載",
+                    meta_description="世界聲音的線上音樂工具：免費、免登入的瀏覽器編曲軟體（DAW）、織音AI自動轉譜、AI 配音剪輯、歌詞辨識、調音器與節拍器、指版和弦圖。全部在瀏覽器裡執行，檔案不上傳。"))
 
 
 def main():
@@ -4100,6 +4267,7 @@ def main():
     build_music_player()
     build_sitemap(instruments)
     build_robots(instruments)
+    build_llms_txt()
     build_fretboard_tool()
     build_chord_detection_tool()
     build_lrc_tool()

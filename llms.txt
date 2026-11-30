@@ -1,0 +1,37 @@
+# 世界聲音（World Sound Encyclopedia）
+
+> 世界聲音是隔壁織音人（Next Door Music）製作的免費音樂網站，https://soundweavers-music.github.io
+> 內容包含 826 件世界樂器的百科、40 篇合奏與編制、音樂理論 8 階段 40 章、
+> 人聲 50 章、錄音後製 30 堂、吉他／烏克麗麗／曼陀林／詞曲創作教材，
+> 以及多個直接在瀏覽器執行的音樂工具。全站是沒有後端的靜態網站：
+> 工具在你的瀏覽器裡計算，音訊與檔案不會上傳。全站免費、不需要註冊或登入。
+
+## 內容
+
+- [世界樂器百科](https://soundweavers-music.github.io/instruments/)：826 件樂器，依聲學分類（氣鳴、弦鳴、膜鳴、體鳴、電子）與國家／地區整理，每件附介紹、聆賞與圖片授權。
+- [合奏與編制百科](https://soundweavers-music.github.io/ensembles/)：40 篇，從地域傳統合奏、民間樂隊到影視配樂與實驗聲響。
+- [音樂理論](https://soundweavers-music.github.io/theory/)：8 階段 40 章，從聲音與節拍、五線譜，到音程、音階、和弦、曲式與對位。
+- [人聲與歌唱](https://soundweavers-music.github.io/vocal/)：50 章（初階 15、進階 35），含發聲、共鳴、真假音、混聲與錄音室實務。
+- [錄音後製](https://soundweavers-music.github.io/digitalmusic/)：30 堂，從宅錄設備到混音與母帶。
+- [吉他](https://soundweavers-music.github.io/guitar/) 25 章、[烏克麗麗](https://soundweavers-music.github.io/ukulele/) 25 章、[曼陀林](https://soundweavers-music.github.io/mandolin/) 22 章、[詞曲創作](https://soundweavers-music.github.io/songwriting/) 6 章。
+- [聲音旅圖](https://soundweavers-music.github.io/sound-journey/)：六條主題路線，帶你依情境聽世界樂器。
+
+## 線上工具（免費、免登入、免安裝）
+
+- [織音AI線上編曲製作（DAW）](https://soundweavers-music.github.io/tools/daw/)：瀏覽器裡的編曲軟體。多軌錄音、MIDI 編曲、232 種音色、效果器、混音與母帶，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／MP3／MP4。
+- [織音AI自動轉譜](https://soundweavers-music.github.io/chord-detection/)：自動抓和弦、旋律與歌詞，可移調、算出 Capo 位置，匯出簡譜或五線譜。
+- [織音AI歌詞](https://soundweavers-music.github.io/tools/lrc/)：直接聽歌辨識歌詞。
+- [織音AI配音剪輯](https://soundweavers-music.github.io/tools/dubbing/)：貼上文字產生人聲，可逐句調整。
+- [調音器與節拍器](https://soundweavers-music.github.io/tools/tuner/)：15 種樂器調弦，附節拍器。
+- [指板和弦圖](https://soundweavers-music.github.io/tools/fretboard/)：選和弦就看得到按法，也能聽。
+
+## 關於與版本
+
+- [關於世界聲音](https://soundweavers-music.github.io/about/)、[作者](https://soundweavers-music.github.io/about/author/)、[歷年作品](https://soundweavers-music.github.io/about/works/)、[版本紀錄](https://soundweavers-music.github.io/about/changelog/)
+- 語言：繁體中文 `/`、簡體中文 `/hans/`、英文 `/en/`（例如 [English](https://soundweavers-music.github.io/en/)）
+
+## 引用方式
+
+- 引用本站內容時請標明出處「世界聲音」並附上對應網址。
+- 樂器頁的圖片各自標示來源與授權，引用前請先看該頁的圖片授權說明。
+- 工具的 AI 模型在使用者自己的裝置上執行；網站不收集上傳的音訊。

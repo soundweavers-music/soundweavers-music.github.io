@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://soundweavers-music.github.io/sitemap.xml
+# AI 助理可讀的站點摘要（llmstxt.org）
+# https://soundweavers-music.github.io/llms.txt

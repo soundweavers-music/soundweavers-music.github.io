@@ -5,9 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- connect-src 'self' + Hugging Face：這個頁面只能讀取本站自己的程式檔，以及從 Hugging Face 下載 AI 模型（只下載、不上傳；GitHub Release 沒有 CORS，網頁不能直接下載，所以模型放 HF）。其他伺服器一律擋下；本站是純靜態網站，沒有接收上傳的地方 -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.hf.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>織音AI線上編曲製作 — 免安裝、不上傳的瀏覽器 DAW</title>
-<meta name="description" content="在瀏覽器裡多軌錄音、編曲、混音與輸出。16 軌起跳、可錄音、讀取本機音檔、儲存專案；所有音訊只在你的電腦上處理，不會上傳到雲端。">
+<title>織音AI線上編曲製作 — 免費、免登入的線上 DAW（免安裝）</title>
+<meta name="description" content="免費、免登入的線上編曲軟體（DAW）：多軌錄音、MIDI 編曲、混音與母帶輸出全在瀏覽器完成，不用下載安裝、音檔不會上傳。內建 232 種音色、智慧編曲與混音、自動伴奏、人聲分離與修音，開網頁就能開始寫歌。">
+<meta name="keywords" content="免費編曲軟體,免費DAW,免登入DAW,免註冊,免安裝,不用下載,線上編曲,瀏覽器編曲,線上音樂製作,多軌錄音,混音,母帶,自動伴奏,人聲分離,修音,織音AI">
+<meta property="og:site_name" content="世界聲音">
+<meta property="og:type" content="website">
+<meta property="og:title" content="織音AI線上編曲製作 — 免費、免登入的線上 DAW（免安裝）">
+<meta property="og:description" content="免費、免登入的線上編曲軟體（DAW）：多軌錄音、編曲、混音與輸出都在瀏覽器完成，不用下載安裝，音檔不會上傳。內建 232 種音色、智慧編曲與混音、自動伴奏、人聲分離與修音。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="織音AI線上編曲製作 — 免費、免登入的線上 DAW">
+<meta name="twitter:description" content="免費、免登入的線上編曲軟體：多軌錄音、編曲、混音與輸出都在瀏覽器完成，不用下載安裝，音檔不會上傳。">
 <!--CANONICAL-->
+<!--DAW_SEO-->
 <link rel="icon" href="../assets/brand/favicon.png" type="image/png">
 <link rel="stylesheet" href="daw.css">
 <script src="js/theme-boot.js"></script>
