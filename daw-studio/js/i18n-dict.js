@@ -2644,5 +2644,7 @@ export const EN = {
  "這個專案想做什麼？": "What do you want to make?",
  "先選一個情境，幫你把軌道配好；之後都能再改，按 ✕ 也可以直接開始。": "Pick a starting point and we will set up the tracks for you — everything can be changed later, or press ✕ to start right away.",
  "選「錄音」會把第一軌設成錄音待命；選「編曲」會建立四條 MIDI 軌，音色都已經選好。": "Record arms the first track for recording; Arrangement creates four MIDI tracks with the sounds already chosen.",
- "不新增軌道": "No tracks added"
+ "不新增軌道": "No tracks added",
+ "DiT 算出無效值（NaN／Inf），這個顯示卡後端不穩定；請在「處理器」改成「只用 CPU」再試一次": "DiT produced invalid values (NaN/Inf); this GPU backend is unstable. Try switching to \"CPU only\" under \"Processor\" and retry.",
+ "已暫存 上午10:02": "Saved 10:02 AM"
 };

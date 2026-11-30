@@ -394,6 +394,9 @@ export class AceStep {
       x = haarDcw(nx, den, T, tc);
     }
     await this.close('dit_');
+    // 有的顯示卡後端會靜默算出 NaN/Inf（接下來 VAE 會把它變成雜訊）→ 直接講清楚，不要給使用者一個「雜音檔」
+    for (let i = 0; i < x.length; i++)
+      if (!Number.isFinite(x[i])) throw new Error('DiT 算出無效值（NaN／Inf），這個顯示卡後端不穩定；請在「處理器」改成「只用 CPU」再試一次');
     return x;
   }
 
@@ -456,7 +459,9 @@ export class AceStep {
     const duration = Math.max(8, Math.min(240, Math.round(meta.duration || o.duration || 30)));
     const T = Math.max(Math.round(duration * LAT_HZ), 128);
     prog({ stage: 'encode', f: 0.7 });
-    const enc = await this.encode({ ...o, ...meta, duration });
+    // 純音樂時語言一律 unknown（官方也是）；CoT 想出來的語言不能蓋掉這個規則
+    const language = o.instrumental ? 'unknown' : (meta.language || o.language);
+    const enc = await this.encode({ ...o, ...meta, duration, language });
     prog({ stage: 'encode', f: 1 });
     const hints = await this.hints(codes, T);
     const noise = o.noise || randn(T * 64, mulberry32((o.seed || 0) ^ 0xd17));

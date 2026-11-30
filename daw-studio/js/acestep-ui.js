@@ -138,7 +138,7 @@ function build() {
       save(); renderEst();
     });
   });
-  $('.acs-caption').addEventListener('input', e => { P.caption = e.target.value; save(); markTags(); });
+  $('.acs-caption').addEventListener('input', e => { P.caption = e.target.value; save(); markTags(); syncInstrumental(); });
   $('.acs-lyrics').addEventListener('input', e => { P.lyrics = e.target.value; save(); });
   root.querySelectorAll('.acs-tag').forEach(b => b.onclick = () => toggleTag(b.dataset.tag));
   root.querySelectorAll('.acs-sec').forEach(b => b.onclick = () => insertSection(b.dataset.s));
@@ -172,7 +172,15 @@ function toggleTag(t) {
   const i = parts.findIndex(p => p.toLowerCase() === t.toLowerCase());
   if (i >= 0) parts.splice(i, 1); else parts.push(t);
   P.caption = parts.join(', '); save();
-  $('.acs-caption').value = P.caption; markTags();
+  $('.acs-caption').value = P.caption; markTags(); syncInstrumental();
+}
+// 描述裡寫了 instrumental，就是不要人聲——直接把「純音樂」勾起來（不然歌詞框裡的示範歌詞照樣送出去）
+function syncInstrumental() {
+  if (P.instrumental || !/\binstrumental\b/i.test(P.caption)) return;
+  P.instrumental = true; save();
+  const box = root.querySelector('[data-p="instrumental"]');
+  if (box) box.checked = true;
+  applyInstrumental();
 }
 function markTags() {
   const have = new Set(P.caption.split(',').map(s => s.trim().toLowerCase()));
@@ -239,7 +247,9 @@ async function generate() {
     worker.onerror = e => finish(new Error(e.message || '背景執行緒出錯'));
   }
   const opts = {
-    caption: P.caption.trim(), lyrics: P.instrumental ? '[Instrumental]' : (P.lyrics.trim() || '[Instrumental]'), language: P.lang,
+    caption: P.caption.trim(), lyrics: P.instrumental ? '[Instrumental]' : (P.lyrics.trim() || '[Instrumental]'),
+    language: P.instrumental ? 'unknown' : P.lang,        // 官方：純音樂時語言一律 unknown，否則模型會硬唱
+    instrumental: !!P.instrumental,
     autoDuration: !!P.autoDur, duration: P.autoDur ? 0 : P.duration,
     bpm: P.autoDur ? 0 : (P.bpm || Math.round(p.bpm)), keyscale: P.autoDur ? '' : `${P.key || 'C'} ${P.minor ? 'minor' : 'major'}`,
     timesignature: P.autoDur ? '' : (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''),
