@@ -214,6 +214,8 @@ async function renderModel() {
       why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
   }
   const keys = await ZM.groupKeys(GROUP);
+  // 舊版清單裡的 fp16 文字編碼器是壞的（已換回 q8）：清掉它，別讓它佔 882 MB
+  await ZM.del('ace-qwen3-text-f16').catch(() => {});
   const st = await ZM.status(keys);
   ready = keys.length > 0 && !st.missing.length;
   $('.acs-go').disabled = !ready || !!job;

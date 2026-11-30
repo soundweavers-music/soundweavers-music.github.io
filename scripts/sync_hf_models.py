@@ -61,8 +61,12 @@ def small_sha(repo: str, path: str) -> str:
 
 # ACE-Step 各檔的說明與分組（沒列到的歸 core）
 ACE_EDIT = {"audio_tokenizer.onnx", "vae_encoder.onnx"}
+# round5 的 fp16 文字編碼器匯出是壞的（第 0 列全 0、跟官方 Qwen3 cosine 0.23）→ 不要放進清單；
+# 改回 q8 版（cosine 0.9988），HF 上兩個檔都還在。
+ACE_SKIP = {"qwen3_text_f16.onnx"}
+ACE_EXTRA = {"qwen3_text_q8.onnx": "文字編碼器 Qwen3（8-bit）"}
 ACE_NAMES = {
-    "qwen3_text_q8.onnx": "文字編碼器 Qwen3（8-bit）",
+
     "text_embed_i8.bin": "文字詞向量表（int8）",
     "text_embed_scale.bin": "文字詞向量表縮放",
     "cond_lyric_q4.onnx": "歌詞與風格編碼（int4）",
@@ -85,6 +89,8 @@ ACE_NAMES = {
 
 
 def ace_name(f: str) -> str:
+    if f in ACE_EXTRA:
+        return ACE_EXTRA[f]
     if f in ACE_NAMES:
         return ACE_NAMES[f]
     if f.startswith("lm_block_"):
@@ -122,7 +128,14 @@ def main() -> int:
     bm = json.load(urllib.request.urlopen(hf_url(REPO_ACE, "browser_manifest.json")))
     for k in [k for k, e in cur.items() if e.get("acestep")]:
         del cur[k]
-    files = [(m["file"], m["bytes"], m["sha256"]) for m in bm]
+    files = [(m["file"], m["bytes"], m["sha256"]) for m in bm if m["file"] not in ACE_SKIP]
+    for f in ACE_EXTRA:                       # 清單以外、但一定要有的檔（HF 檔案樹上有）
+        h = ta.get(f)
+        if not h or not h.get("sha256"):
+            print(f"  ✗ HF 上找不到 {f} 或沒有 sha256")
+            bad0 = True
+        else:
+            files.append((f, h["size"], h["sha256"]))
     for f in ("lm_tokenizer/vocab.json", "lm_tokenizer/merges.txt"):
         h = ta[f]
         files.append((f, h["size"], h["sha256"] or small_sha(REPO_ACE, f)))

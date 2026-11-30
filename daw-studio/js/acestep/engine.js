@@ -25,8 +25,10 @@ const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}
 export const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';
 export const INSTR_DIT = INSTR_COVER;   // 別名：呼叫端沿用 INSTR_DIT 這個名字
 const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
-// 文字編碼器：fp16 權重。int4 cosine 只有 0.939；8-bit MatMulNBits 在 onnxruntime-web 1.22 跑不了（WebGPU 建不起來、wasm 執行失敗）
-export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
+// 文字編碼器：用 8-bit（q8）。2026-11-30 實測：round5 那顆 fp16 版第二輪匯出是壞的
+// （官方 Qwen3 對照下第 0 列全 0、整體 cosine 只有 0.23，文字條件整個失效 → 生成物不像任何描述的樂器）；
+// q8 版對官方 Qwen3 cosine 0.9988，恢復使用。換這顆之前務必再跑一次 work/_textenc_q8_check.py。
+export const TEXT_ENCODER = 'qwen3_text_q8.onnx';
 
 // ── 小工具 ──
 export function mulberry32(seed) {
