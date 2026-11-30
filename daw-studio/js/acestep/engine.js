@@ -216,7 +216,7 @@ export class AceStep {
     if (o.textHidden) th = this.f32(o.textHidden, [1, tIds.length, 1024]);          // 測試用：直接給文字向量
     else {
       // 文字編碼器：q8 在 onnxruntime-web 1.22 兩種後端都跑不起來（會丟數字錯誤碼），
-      // f16 那顆匯出檔是壞的（Python 初始化就失敗）。換檔前先跑 work/_textenc_q8_check.py／f16_check.py。
+      // 所以用 2026-11-30 重匯、驗過 cosine 的 f16（見檔頭）。載不起來就把原因講清楚。
       let te;
       try { te = await this.open(TEXT_ENCODER); }
       catch (err) {

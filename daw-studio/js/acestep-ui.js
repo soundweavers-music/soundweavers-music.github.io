@@ -214,8 +214,9 @@ async function renderModel() {
       why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
   }
   const keys = await ZM.groupKeys(GROUP);
-  // 舊版清單裡的 fp16 文字編碼器是壞的（已換回 q8）：清掉它，別讓它佔 882 MB
-  await ZM.del('ace-qwen3-text-f16').catch(() => {});
+  // 這裡以前會刪掉 ace-qwen3-text-f16（q8 時期留下的清理）。但清單現在回到 f16，
+  // 結果每次打開視窗都把剛裝好的 953 MB 砍掉，卡片永遠停在「繼續安裝」。
+  // 版本對不上時 status() 會自己判成「要更新」，不需要在這裡硬刪。
   const st = await ZM.status(keys);
   ready = keys.length > 0 && !st.missing.length;
   $('.acs-go').disabled = !ready || !!job;
