@@ -44,7 +44,9 @@ def main() -> int:
         found.add(norm(m.group(1)))
 
     # JS / HTML：引號字串
-    for path in sorted((SRC / "js").glob("**/*.js")):      # 含子資料夾（js/acestep/… 的錯誤訊息也會顯示給使用者）
+    for path in sorted((SRC / "js").glob("**/*.js")):
+        if path.name == "i18n-dict.js":      # 產生檔：內容是英文譯文，不是原文
+            continue      # 含子資料夾（js/acestep/… 的錯誤訊息也會顯示給使用者）
         src = path.read_text(encoding="utf-8")
         for m in re.finditer(r"""(['"`])((?:(?!\1)[^\\\n]|\\.)*?[一-鿿](?:(?!\1)[^\\\n]|\\.)*?)\1""", src):
             s = m.group(2)

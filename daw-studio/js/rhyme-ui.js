@@ -17,7 +17,7 @@ const POS_ORDER = ['名詞', '動詞', '形容詞', '副詞', '擬聲詞'];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 export function createRhyme({ getLines, insert, base }) {
-  let root = null, data = null, cur = { group: '寒', pos: '全部', len: 0, swap: false, query: '' };
+  let root = null, data = null, cur = { group: '寒', pos: '全部', len: 0, swap: false, strict: false, query: '' };
   const cache = new Map();
 
   async function load(group) {
@@ -54,6 +54,8 @@ export function createRhyme({ getLines, insert, base }) {
         <div class="rh-row">
           <label class="rh-sel">韻部 <select class="rh-group">${RHYMES.map(g => `<option value="${g}">${g}　${RHYME_HINT[g]}</option>`).join('')}</select></label>
           <label class="rh-sel">字數 <select class="rh-len"><option value="0">全部</option><option value="2">2 字</option><option value="3">3 字</option></select></label>
+          <label class="rh-sel">韻腳 <select class="rh-strict">
+            <option value="0">新韻（寬）</option><option value="1">注音韻母（嚴）</option></select></label>
           <label class="rh-swap"><input type="checkbox" class="rh-swapbox"> 保留句尾前半（換韻）</label>
         </div>
         <div class="rh-pos"></div>
@@ -63,6 +65,7 @@ export function createRhyme({ getLines, insert, base }) {
     root.querySelector('.rh-group').onchange = e => { cur.group = e.target.value; render(); };
     root.querySelector('.rh-len').onchange = e => { cur.len = +e.target.value; render(); };
     root.querySelector('.rh-swapbox').onchange = e => { cur.swap = e.target.checked; render(); };
+    root.querySelector('.rh-strict').onchange = e => { cur.strict = e.target.value === '1'; render(); };
     root.querySelector('.rh-prev').onclick = () => {
       const ls = lines();
       // 游標在哪一行就取「那一行的上一行」；沒有游標才取最後一行
@@ -97,13 +100,16 @@ export function createRhyme({ getLines, insert, base }) {
     // 簡化：用資料檔的 s（詞頻）不包含拼音查詢，改用 pypinyin 的結果？前端沒有。
     // 折衷：data/index.json 有一個「字→韻部」的小表（build 時產生）
     const table = await loadCharTable();
+    const zoo = (data && data.zhuyin) || {};
     const g = table[word[word.length - 1]] || (word.length > 1 ? table[word[word.length - 2]] : null);
     if (g && RHYMES.includes(g)) {
       cur.group = g;
       root.querySelector('.rh-group').value = g;
     }
+    const z = zoo ? zoo[word[word.length - 1]] || (word.length > 1 ? zoo[word[word.length - 2]] : '') : '';
+    cur.z = z || '';
     box.innerHTML = g
-      ? `<span class="rh-cur">「${esc(word)}」句尾押 <b>${g}</b> 韻${RHYME_HINT[g] ? '（' + RHYME_HINT[g] + '）' : ''}</span>`
+      ? `<span class="rh-cur">「${esc(word)}」${z ? `注音韻母 <b>${z}</b>｜` : ''}押 <b>${g}</b> 韻${RHYME_HINT[g] ? '（' + RHYME_HINT[g] + '）' : ''}${cur.strict && z ? '　→ 從嚴只列韻母相同的' : ''}</span>`
       : `<span class="rh-cur">查不到「${esc(word)}」的韻部（只認常用字）</span>`;
     render();
   }
@@ -126,8 +132,26 @@ export function createRhyme({ getLines, insert, base }) {
         for (const e of j[pos]) if (e.w.length === curWord.length && e.w.startsWith(head) && e.w !== curWord) qWords.push(e);
       }
     }
-    const groups = cur.pos === '全部' ? POS_ORDER : [cur.pos];
     const parts = [];
+    const groups = cur.pos === '全部' ? POS_ORDER : [cur.pos];
+    if (cur.strict) {
+      // 依注音韻母分組（有查詞就只留同一個韻母）
+      const byZ = new Map();
+      for (const pos of groups) for (const e of (j[pos] || [])) {
+        if (cur.len && e.w.length !== cur.len) continue;
+        if (cur.z && e.z !== cur.z) continue;
+        if (!byZ.has(e.z)) byZ.set(e.z, []);
+        byZ.get(e.z).push(e);
+      }
+      const zs = [...byZ.entries()].sort((a, b) => b[1].length - a[1].length);
+      for (const [z, list] of zs) {
+        parts.push(`<div class="rh-sec"><b>韻母 ${esc(z)}</b><span class="rh-note">${list.length}${cur.z ? '' : '（${cur.group}韻裡的一支）'}</span><div class="rh-list">${list.slice(0, 60).map(chip).join('')}</div></div>`);
+      }
+      if (!parts.length) out.innerHTML = `<span class="rh-note">${cur.z ? '這個韻母在這組條件下沒有詞' : '這個韻部沒有詞'}</span>`;
+      else out.innerHTML = parts.join('');
+      out.querySelectorAll('[data-w]').forEach(b => b.onclick = () => insert(b.dataset.w));
+      return;
+    }
     if (qWords.length) parts.push(`<div class="rh-sec"><b>同開頭（保留前半）</b><div class="rh-list">${
       qWords.slice(0, 24).map(e => chip(e)).join('')}</div></div>`);
     for (const pos of groups) {
@@ -142,7 +166,7 @@ export function createRhyme({ getLines, insert, base }) {
 
   function chip(e) {
     const t = e.t === 5 ? '' : e.t;
-    return `<button type="button" class="rh-chip" data-w="${esc(e.w)}" title="${esc(e.p)}${e.d ? '｜' + esc(e.d) : ''}">${esc(e.w)}<i>${t}</i></button>`;
+    return `<button type="button" class="rh-chip" data-w="${esc(e.w)}" title="${esc(e.p)}${e.z ? '｜韻母 ' + esc(e.z) : ''}${e.d ? '｜' + esc(e.d) : ''}">${esc(e.w)}<i>${t}</i></button>`;
   }
 
   return {

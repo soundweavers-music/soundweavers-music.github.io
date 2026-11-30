@@ -44,6 +44,14 @@ f.addEventListener('load', () => {
       const pick = d.querySelector('.rh-chip');
       if (pick) { pick.click(); await new Promise(r => setTimeout(r, 200)); }
       say(`點詞插入：${pick ? JSON.stringify(pick.dataset.w) : '（沒有可點的）'}｜歌詞長度 ${before} → ${ly.value.length}`);
+      // 從嚴模式：注音韻母
+      const st = d.querySelector('.rh-strict');
+      st.value = '1'; st.dispatchEvent(new Event('change', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 700));
+      const zsecs = [...d.querySelectorAll('.rh-sec > b')].map(b => b.textContent);
+      say(`從嚴（注音韻母）：${zsecs.slice(0, 5).join('／')}｜提示 ${d.querySelector('.rh-cur')?.textContent?.trim()}`);
+      st.value = '0'; st.dispatchEvent(new Event('change', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 400));
       say(errs.length ? 'FAIL 頁面錯誤：' + errs.join(' | ') : 'OK');
     } catch (e) { say('FAIL ' + e.stack); }
     say('DONE');

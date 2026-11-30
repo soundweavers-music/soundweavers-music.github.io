@@ -88,6 +88,19 @@ POS_OVERRIDE = {
 
 FIN_FIX = {"ve": "üe", "v": "ü", "uei": "ui", "uen": "un", "iou": "iu", "ueng": "eng"}
 
+# 注音符號：从嚴版韻母（ㄥ 與 ㄨㄥ 分開、ㄓㄔㄕ…的空韻母歸「帀」）
+BPM_INIT = set("ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙ")
+BPM_TONE = set("ˊˇˋ˙")
+
+
+def zhuyin_final(text: str) -> str:
+    """最後一個字的注音韻母（去掉聲調與聲母）。思＝ㄙ → 帀（舌尖韻，等於拼音的 -i）。"""
+    syl = lazy_pinyin(text, style=Style.BOPOMOFO)[-1]
+    syl = "".join(ch for ch in syl if ch not in BPM_TONE)
+    if syl and syl[0] in BPM_INIT:
+        syl = syl[1:]
+    return syl or "帀"
+
 
 def final_of(text: str) -> str:
     """取最後一個字的韵母（用 pypinyin 的 INITIALS/FINALS，已經正規化：夜→ie、月→üe、誰→ui）"""
@@ -227,6 +240,7 @@ def main() -> int:
         # 排序：策展詞大幅加分、技術／新聞詞扣分，其餘用通用詞頻
         base = math.log1p(jm[0]) if jm else math.log1p(min(char_freq.get(ch, 1) for ch in word))
         score = base + (8.0 if lex_pos else 0.0) - (4.0 if word in DEMOTE else 0.0)
+        zy = zhuyin_final(word)
         if any(e["w"] == word for e in buckets[group][pos]):
             continue
         buckets[group][pos].append({
@@ -237,21 +251,24 @@ def main() -> int:
             "n": len(simp),
             "d": defs[0][:40],
             "s": score,
+            "z": zy,
         })
         stats["收錄"] += 1
 
     # 字 → 韻部（前端查「這個字押什麼韻」用；只收常用字，控制大小）
-    char_group = {}
+    char_group, char_z = {}, {}
     for ch, freq in char_freq.items():
         if freq < 30:                      # 太冷僻的字不收
             continue
         g = FINAL2RHYME.get(final_of(ch))
         if g:
             char_group[ch] = g
+            char_z[ch] = zhuyin_final(ch)
 
     OUT.mkdir(parents=True, exist_ok=True)
     index = {"version": 1, "source": "CC-CEDICT (CC BY-SA 4.0) 詞表；詞頻與詞性為 jieba 後設資料",
-             "scheme": "中華新韻十四韻", "hints": {}, "char": char_group, "groups": {}}
+             "scheme": "中華新韻十四韻", "hints": {}, "char": char_group, "zhuyin": char_z,
+             "groups": {}}
     total = 0
     for g, bypos in sorted(buckets.items()):
         for pos in bypos:
