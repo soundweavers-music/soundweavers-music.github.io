@@ -2363,6 +2363,11 @@ dialog input[type=checkbox], dialog input[type=radio],
 .aiw .f > textarea { width: 100%; min-height: 64px; resize: vertical; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line2);
   background: var(--bg0); color: var(--tx0); font: 13px/1.55 var(--mono, ui-monospace, Menlo, Consolas, monospace); letter-spacing: 0; }
 .aiw .f > textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.acs-inst { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; font-size: 12.5px; color: var(--tx1);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg0)); border: 1px solid var(--line2); border-radius: 8px; padding: 7px 10px; cursor: pointer; }
+.acs-inst > b { color: var(--tx0); font-weight: 600; }
+.acs-inst .note { font-size: 11px; }
+.acs-inst code { font-size: 11px; color: var(--tx0); }
 .acs-tags { display: grid; gap: 5px; }
 .acs-tagrow { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .acs-tagrow > b { width: 32px; font-size: 10.5px; font-weight: 500; color: var(--tx2); letter-spacing: .08em; }

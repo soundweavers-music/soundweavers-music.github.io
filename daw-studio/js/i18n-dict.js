@@ -2624,5 +2624,13 @@ export const EN = {
  "AI 作曲模型下載中斷，可再按一次續傳": "AI composition model download interrupted. Press again to resume.",
  "點一下回到「AI 作曲」視窗": "Click to return to the AI Composition window",
  "AI 作曲模型安裝完成 ✓": "AI composition model installed ✓",
- "已暫存 下午11:36": "Auto-saved 11:36 PM"
+ "已暫存 下午11:36": "Auto-saved 11:36 PM",
+ "● 可使用 ・1 個音色・65.1 MB": "● Available ・1 instrument・65.1 MB",
+ "● 可使用 ・1 個音色・2.9 MB": "● Available ・1 instrument・2.9 MB",
+ "● 可使用 ・8 個音色・8.4 MB": "● Available ・8 instruments・8.4 MB",
+ "・1 個音色・65.1 MB": "・1 instrument・65.1 MB",
+ "勾了就不管下面寫什麼，一律送": "When checked, sends regardless of what's below",
+ "・1 個音色・2.9 MB": "・1 instrument・2.9 MB",
+ "・8 個音色・8.4 MB": "・8 instruments・8.4 MB",
+ "純音樂（不要人聲）": "Instrumental (no vocals)"
 };

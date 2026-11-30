@@ -26,7 +26,7 @@ const EXAMPLES = [
   { caption: 'traditional Chinese folk, guzheng and dizi, gentle percussion, cinematic, instrumental', lyrics: '[Instrumental]', lang: 'unknown', bpm: 90, key: 'D', minor: false },
 ];
 
-let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto' };
+let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto', instrumental: false };
 try { P = { ...P, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) { /* noop */ }
 const save = () => localStorage.setItem(KEY, JSON.stringify(P));
 
@@ -83,8 +83,10 @@ function build() {
           <div class="acs-ex"><span class="note">範例：</span>${EXAMPLES.map((e, i) => `<button type="button" class="tbtn ghost acs-exb" data-i="${i}">${['抒情', '搖滾', 'Lo-fi', '國風'][i]}</button>`).join('')}</div>
         </div>
         <div class="acs-col">
+          <label class="acs-inst"><input type="checkbox" data-p="instrumental"><b>純音樂（不要人聲）</b>
+            <span class="note">勾了就不管下面寫什麼，一律送 <code>[Instrumental]</code></span></label>
           <label class="f">歌詞（用 [Verse]、[Chorus] 標段落；純音樂寫 [Instrumental]）
-            <textarea class="acs-lyrics" rows="9" spellcheck="false"></textarea></label>
+            <textarea class="acs-lyrics" rows="8" spellcheck="false"></textarea></label>
           <div class="acs-secs">${SECTIONS.map(s => `<button type="button" class="tbtn ghost acs-sec" data-s="${s}">${s}</button>`).join('')}</div>
         </div>
       </div>
@@ -128,6 +130,10 @@ function build() {
     const ev = el.type === 'range' || el.type === 'number' || el.tagName === 'TEXTAREA' ? 'input' : 'change';
     el.addEventListener(ev, () => {
       P[k] = el.type === 'checkbox' ? el.checked : el.type === 'range' || el.type === 'number' ? +el.value : k === 'minor' ? el.value === 'true' : el.value;
+      if (k === 'instrumental') {                 // 勾了就真的不送歌詞（很多人以為點「instrumental」標籤就夠）
+        if (P.instrumental && !/\binstrumental\b/i.test(P.caption)) { P.caption = [P.caption.trim(), 'instrumental'].filter(Boolean).join(', '); $('.acs-caption').value = P.caption; markTags(); }
+        applyInstrumental();
+      }
       save(); renderEst();
     });
   });
@@ -151,7 +157,14 @@ function fill() {
     const v = P[el.dataset.p];
     if (el.type === 'checkbox') el.checked = !!v; else el.value = String(v);
   });
-  markTags(); renderEst();
+  markTags(); renderEst(); applyInstrumental();
+}
+// 純音樂：歌詞框與段落按鈕不能填（模型收到的是 [Instrumental]）
+function applyInstrumental() {
+  if (!root) return;
+  const on = !!P.instrumental, ta = $('.acs-lyrics'), secs = root.querySelector('.acs-secs');
+  ta.disabled = on; ta.style.opacity = on ? .4 : 1;
+  secs.style.opacity = on ? .4 : 1; secs.querySelectorAll('button').forEach(b => b.disabled = on);
 }
 function toggleTag(t) {
   const parts = P.caption.split(',').map(s => s.trim()).filter(Boolean);
@@ -222,7 +235,7 @@ async function generate() {
     worker.onerror = e => finish(new Error(e.message || '背景執行緒出錯'));
   }
   const opts = {
-    caption: P.caption.trim(), lyrics: P.lyrics.trim() || '[Instrumental]', language: P.lang,
+    caption: P.caption.trim(), lyrics: P.instrumental ? '[Instrumental]' : (P.lyrics.trim() || '[Instrumental]'), language: P.lang,
     duration: P.duration, bpm: P.bpm || Math.round(p.bpm), keyscale: `${P.key || 'C'} ${P.minor ? 'minor' : 'major'}`,
     timesignature: (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''), seed: P.seed, prefer: P.prefer,
   };
