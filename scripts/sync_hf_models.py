@@ -61,8 +61,9 @@ def small_sha(repo: str, path: str) -> str:
 
 # ACE-Step 各檔的說明與分組（沒列到的歸 core）
 ACE_EDIT = {"audio_tokenizer.onnx", "vae_encoder.onnx"}
-# 2026-11-30：fp16 文字編碼器已重匯並驗證（cosine > 0.999）→ 以 HF 的 browser_manifest 為準，不再特例
-ACE_SKIP = {"qwen3_text_q8.onnx"}
+# 2026-11-30：文字編碼器改用 int8（qwen3_text_q8.onnx，474 MB）——fp16 那顆在瀏覽器
+# 要約 1.9 GB 記憶體，實機與 headless 都配不出來。q8 是正式檔，不再跳過任何檔案。
+ACE_SKIP = set()
 ACE_EXTRA = {}
 ACE_NAMES = {
 

@@ -25,10 +25,12 @@ const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}
 export const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';
 export const INSTR_DIT = INSTR_COVER;   // 別名：呼叫端沿用 INSTR_DIT 這個名字
 const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
-// 文字編碼器：fp16（2026-11-30 重匯；notebook 內驗 cosine > 0.999 才上傳）。
-// 上一顆 f16 匯壞過（第 0 列全 0、cos 0.23，文字條件等於亂碼），換檔前一定要跑
-// work/_textenc_f16_check.py（Python onnxruntime + 官方 Qwen3 對照），不要只看「能跑」。
-export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
+// 文字編碼器：int8（q8，474 MB）。原本用 fp16（953 MB，2026-11-30 重匯、cosine 驗過），
+// 但瀏覽器建 session 時要的 arena 約是檔案大小 × 2（≈1.9 GB），實機與 headless 都配不出來、
+// onnxruntime-web 只丟一個數字。換成 int8 後需求降到約 0.95 GB，再撐不住還有 open() 的
+// 省記憶體模式（關掉 memPattern／CPU arena）可以再砍半。
+// 換檔前一定要跑 work/_textenc_f16_check.py／q8_check.py（Python + 官方 Qwen3 對照）。
+export const TEXT_ENCODER = 'qwen3_text_q8.onnx';
 
 // ── 小工具 ──
 export function mulberry32(seed) {
