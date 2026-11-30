@@ -174,16 +174,27 @@ export class AceStep {
     this.ep = ok ? 'webgpu' : 'wasm';
     return [this.ep];
   }
-  async open(name, ep) {
-    const key = ep ? `${name}@${ep}` : name;
+  // sparse：不用記憶體池、不做圖優化。大模型（文字編碼器 0.6B）在瀏覽器裡
+  // 預設模式要配置 ≈ 檔案大小 × 2 的 arena，配置不出來 onnxruntime-web 只丟一個
+  // 數字（就是那個位元組數）；sparse 大約只要 1 倍，代價是推論慢一些。
+  async open(name, ep, opts) {
+    const sparse = !!(opts && opts.sparse);
+    const key = (ep ? `${name}@${ep}` : name) + (sparse ? '#sparse' : '');
     if (this.sess.has(key)) return this.sess.get(key);
     const buf = await this.files(name);
+    const providers = ep ? [ep] : await this.providers();
+    const conf = {
+      executionProviders: providers,
+      graphOptimizationLevel: sparse ? 'disabled' : 'all',
+      enableMemPattern: !sparse,
+      enableCpuMemArena: !sparse,
+    };
     let s;
     try {
-      s = await this.ort.InferenceSession.create(buf, { executionProviders: ep ? [ep] : await this.providers(), graphOptimizationLevel: 'all' });
+      s = await this.ort.InferenceSession.create(buf, conf);
     } catch (err) {
       // onnxruntime-web 有時只丟一個數字（wasm 內的例外），沒有檔名根本不知道是哪一顆
-      throw new Error(`模型檔 ${name} 載不起來（後端 ${this.ep || '自動'}）：${err && err.message ? err.message : err}`);
+      throw new Error(`模型檔 ${name} 載不起來（後端 ${this.ep || '自動'}${sparse ? '、省記憶體模式' : ''}）：${err && err.message ? err.message : err}`);
     }
     this.sess.set(key, s);
     return s;
@@ -229,14 +240,27 @@ export class AceStep {
         throw new Error(`文字編碼器（${TEXT_ENCODER}）載不起來：${err && err.message ? err.message : err}。` +
           '這是模型檔本身的問題，不是你的瀏覽器——請回報這個訊息。');
       }
+      const feeds = () => ({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) });
       try {
-        th = (await te.run({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) })).hidden;
+        th = (await te.run(feeds())).hidden;
       } catch (err) {
         // 載得起來但跑不動（onnxruntime-web 只回一個數字）：把後端與檔名講出來，
         // 使用者回報時才有線索（wasm 與 WebGPU 支援的運算子不一樣）。
         const raw = err && err.message ? err.message : err;
-        throw new Error(`文字編碼器（${TEXT_ENCODER}）推論失敗（後端 ${this.ep || '自動'}）：${raw}` +
-          (/^\d{4,}$/.test(String(raw)) ? '。瀏覽器只回了一個錯誤碼，通常是這個後端不支援這個模型或記憶體不足' : ''));
+        if (!/^\d{4,}$/.test(String(raw))) {
+          throw new Error(`文字編碼器（${TEXT_ENCODER}）推論失敗（後端 ${this.ep || '自動'}）：${raw}`);
+        }
+        // 那個數字是它想配置的位元組數：放掉重來，改用不做圖優化、不用記憶體池的
+        // session（大約只要一半的記憶體），成功的話就繼續跑。
+        await this.close('qwen3_text');
+        te = await this.open(TEXT_ENCODER, undefined, { sparse: true });
+        try {
+          th = (await te.run(feeds())).hidden;
+        } catch (err2) {
+          const raw2 = err2 && err2.message ? err2.message : err2;
+          throw new Error(`文字編碼器（${TEXT_ENCODER}）推論失敗（後端 ${this.ep || '自動'}、省記憶體模式也一樣）：${raw2}` +
+            '。這台裝置的記憶體不足，或這個模型在瀏覽器裡跑不起來——請回報這行訊息');
+        }
       }
       await this.close('qwen3_text');
     }
