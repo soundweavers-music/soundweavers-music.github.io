@@ -300,7 +300,15 @@ function finish(err, res, aborted) {
   $('.acs-cancel').hidden = true;
   $('.acs-go').disabled = !ready;
   if (aborted) { $('.acs-run').hidden = true; toast('已停止'); return; }
-  if (err) { $('.acs-st').textContent = ''; $('.acs-run').hidden = true; toast('AI 作曲失敗：' + err.message, 'error'); return; }
+  if (err) {
+    $('.acs-st').textContent = ''; $('.acs-run').hidden = true;
+    const raw = String(err.message || err);
+    // onnxruntime-web 的 wasm 後端出錯時常常只丟一串數字，補一句人看得懂的話
+    const hint = /(?:^|：)\s*\d{6,}$/.test(raw)
+      ? '（瀏覽器只回了錯誤碼：多半是這個後端跑不動這個模型或記憶體不足，請把整行訊息回報給我們）' : '';
+    toast('AI 作曲失敗：' + raw + hint, 'error');
+    return;
+  }
   stageUI('done', 1);
   const buf = new AudioBuffer({ numberOfChannels: 2, length: res.left.length, sampleRate: 48000 });
   buf.copyToChannel(res.left, 0); buf.copyToChannel(res.right, 1);

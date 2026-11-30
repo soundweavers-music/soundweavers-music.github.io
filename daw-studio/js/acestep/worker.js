@@ -49,17 +49,19 @@ self.onmessage = async ({ data: m }) => {
   const ctrl = new AbortController();
   ctrls.set(m.id, ctrl);
   const t0 = performance.now();
+  let stage = '';                                    // 出錯時要說是在哪一階段掛掉的
   try {
     const e = await setup(m.base, m.manifest, m.opts.prefer);
     e.vaeHint = m.vaeEp || null;
     e.onVaeBackend = ep => self.postMessage({ type: 'vae-ep', id: m.id, ep });
     const r = await e.generate({ ...m.opts, signal: ctrl.signal,
-      onProgress: p => self.postMessage({ type: 'progress', id: m.id, ...p }) });
+      onProgress: p => { stage = p.stage || stage; self.postMessage({ type: 'progress', id: m.id, ...p }); } });
     self.postMessage({ type: 'done', id: m.id, left: r.left, right: r.right, peak: r.peak, codes: r.codes, meta: r.meta,
       ms: performance.now() - t0, ep: e.ep, vaeEp: e._vaeEp }, [r.left.buffer, r.right.buffer]);
   } catch (err) {
     await (eng && eng.close().catch(() => {}));
+    const raw = err && err.message ? err.message : String(err);
     self.postMessage({ type: 'error', id: m.id, aborted: err && err.name === 'AbortError',
-      message: err && err.message ? err.message : String(err) });
+      message: (stage ? `在「${stage}」階段：` : '') + raw });
   } finally { ctrls.delete(m.id); }
 };

@@ -178,7 +178,13 @@ export class AceStep {
     const key = ep ? `${name}@${ep}` : name;
     if (this.sess.has(key)) return this.sess.get(key);
     const buf = await this.files(name);
-    const s = await this.ort.InferenceSession.create(buf, { executionProviders: ep ? [ep] : await this.providers(), graphOptimizationLevel: 'all' });
+    let s;
+    try {
+      s = await this.ort.InferenceSession.create(buf, { executionProviders: ep ? [ep] : await this.providers(), graphOptimizationLevel: 'all' });
+    } catch (err) {
+      // onnxruntime-web 有時只丟一個數字（wasm 內的例外），沒有檔名根本不知道是哪一顆
+      throw new Error(`模型檔 ${name} 載不起來（後端 ${this.ep || '自動'}）：${err && err.message ? err.message : err}`);
+    }
     this.sess.set(key, s);
     return s;
   }
@@ -223,7 +229,15 @@ export class AceStep {
         throw new Error(`文字編碼器（${TEXT_ENCODER}）載不起來：${err && err.message ? err.message : err}。` +
           '這是模型檔本身的問題，不是你的瀏覽器——請回報這個訊息。');
       }
-      th = (await te.run({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) })).hidden;
+      try {
+        th = (await te.run({ embeds: this.f32(E.lookup(tIds), [1, tIds.length, 1024]) })).hidden;
+      } catch (err) {
+        // 載得起來但跑不動（onnxruntime-web 只回一個數字）：把後端與檔名講出來，
+        // 使用者回報時才有線索（wasm 與 WebGPU 支援的運算子不一樣）。
+        const raw = err && err.message ? err.message : err;
+        throw new Error(`文字編碼器（${TEXT_ENCODER}）推論失敗（後端 ${this.ep || '自動'}）：${raw}` +
+          (/^\d{4,}$/.test(String(raw)) ? '。瀏覽器只回了一個錯誤碼，通常是這個後端不支援這個模型或記憶體不足' : ''));
+      }
       await this.close('qwen3_text');
     }
     const ce = await this.open('cond_lyric_q4.onnx');
