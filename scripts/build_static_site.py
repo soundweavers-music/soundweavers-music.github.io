@@ -3096,10 +3096,10 @@ def _changelog_when(date_str: str) -> str:
 
 
 def build_changelog_page():
-    """/about/changelog/: public, feature-oriented release notes (content/changelog.json).
+    """/about/changelog/: public release notes (content/changelog.json).
 
-    以「你能做什麼」為單位寫，不寫內部修了哪個 bug；分類標籤（課程／工具／內容／網站）
-    讓訪客可以直接跳過沒興趣的部分。
+    一天一筆（同日多件事寫在一起）；一筆可以有多個分類段落，分類標籤（課程／工具／
+    內容／網站）讓訪客直接跳過沒興趣的部分。只有月份的日期顯示「11 月」。
     """
     path = OUTPUT_DIR / "about" / "changelog" / "index.html"
     data = json.loads(CHANGELOG_FILE.read_text(encoding="utf-8"))
@@ -3108,36 +3108,42 @@ def build_changelog_page():
     items = []
     for i, e in enumerate(entries):
         day, year = _changelog_when(str(e.get("date", "")))
-        kind = e.get("kind", "")
-        kind_key = CHANGELOG_KINDS.get(kind, "other")
-        tag = (f'<span class="cl-kind" data-kind="{kind_key}">{escape(kind)}</span>'
-               if kind else "")
+        groups = e.get("groups") or []
+        kinds = []
+        for g in groups:
+            if g.get("kind") and g["kind"] not in kinds:
+                kinds.append(g["kind"])
+        tags = "".join(
+            f'<span class="cl-kind" data-kind="{CHANGELOG_KINDS.get(k, "other")}">{escape(k)}</span>'
+            for k in kinds)
         newest = '<span class="cl-new">最新</span>' if i == 0 else ""
-        points = e.get("points") or []
-        points_html = ("<ul class=\"cl-points\">" + "".join(f"<li>{p}</li>" for p in points) + "</ul>") if points else ""
+        show_label = len(groups) > 1      # 單一段落時標籤已經寫了分類，不用再重複
+        blocks = []
+        for g in groups:
+            points = g.get("points") or []
+            if not points:
+                continue
+            label = (f'<p class="cl-group-label">{escape(g["kind"])}</p>'
+                     if show_label and g.get("kind") else "")
+            blocks.append(label + '<ul class="cl-points">'
+                          + "".join(f"<li>{p}</li>" for p in points) + "</ul>")
         lead = f'<p class="cl-lead">{e["lead"]}</p>' if e.get("lead") else ""
         title = e.get("title", "")
         anchor = str(e.get("date", "")) + (f"-{i}" if i else "")
         items.append(f"""    <li class="cl-item" id="v{anchor}">
       <div class="cl-when"><span class="cl-year">{year}</span><span class="cl-day">{day}</span></div>
       <div class="cl-body">
-        <p class="cl-meta">{tag}{newest}</p>
+        <p class="cl-meta">{tags}{newest}</p>
         <h2 class="cl-title">{title}</h2>
         {lead}
-        {points_html}
+        {chr(10).join("        " + b for b in blocks)}
       </div>
     </li>""")
 
-    intro = f'<p>{data["intro"]}</p>' if data.get("intro") else ""
     body = f"""<main class="about-page">
   {banner_hero("Changelog", "網站版本紀錄", "每一個階段，我們多做了什麼")}
   {about_tabs(path, "/about/changelog/")}
   <div class="about-body">
-    <section class="about-section">
-      <div class="about-text changelog-intro">
-        {intro}
-      </div>
-    </section>
     <ol class="changelog">
 {chr(10).join(items)}
     </ol>
@@ -3151,7 +3157,7 @@ def build_changelog_page():
   </div>
 </main>"""
     write(path, page("網站版本紀錄｜世界聲音", body, path,
-          meta_description="世界聲音的版本紀錄：每一個階段新增了哪些課程、工具與內容，以功能為單位記錄，從開站到現在。"))
+          meta_description="世界聲音的版本紀錄：每一個階段新增了哪些課程、工具與內容，從開站到現在。"))
 
 
 def build_recruit_page():

@@ -717,13 +717,19 @@ body:has(.banner-hero) .site-banner { display: none; }
 .about-author { align-items: center; }
 
 /* ── 版本紀錄：時間軸（/about/changelog/） ───────────────────── */
-.changelog-intro p { color: var(--ink2); line-height: 1.85; margin: 0; }
 .changelog {
   list-style: none;
   max-width: 800px;
-  margin: 6px auto 0;
+  margin: 0 auto;
   padding: 0;
 }
+.cl-group-label {
+  font-size: 12px;
+  letter-spacing: .12em;
+  color: var(--muted);
+  margin: 14px 0 3px;
+}
+.cl-group-label + .cl-points { margin-top: 0; }
 .cl-item {
   display: grid;
   grid-template-columns: 96px 1fr;
