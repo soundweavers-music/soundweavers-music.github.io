@@ -2,7 +2,7 @@
 //
 // 流程跟官方 handler（acestep/inference.py → generate_music）一致，且已在 Colab 用同一批 ONNX 檔驗證過
 // （work/acestep_spike/colab/round4.py 的 stage_reference，中間值在 golden4/）：
-//   1. 文字：SFT prompt（cover 指令＋caption＋metas）→ 嵌入表 → qwen3_text_q8 → cond_lyric（text_projector）
+//   1. 文字：SFT prompt（DIT 指令＋caption＋metas）→ 嵌入表 → qwen3_text → cond_lyric（text_projector）
 //      歌詞：「# Languages / # Lyric」→ 同一張嵌入表 → cond_lyric（lyric_encoder）
 //      條件 = [歌詞, 固定音色向量(沒參考音檔時), 文字]
 //   2. 作曲 LM（0.6B）：chat prompt＋<think>{bpm/duration/keyscale/timesignature 的 YAML}</think>\n\n
@@ -18,7 +18,12 @@ import { QwenTokenizer, chatPrompt } from './tokenizer.js';
 export const SR = 48000, LAT_HZ = 25, CODE_HZ = 5, MAX_CODE = 64000;
 const SCHED = [1.0, 0.875, 0.75, 0.625, 0.5, 0.375, 0.25, 0.125];
 const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}\n\n# Metas\n${metas}<|endoftext|>\n`;
-const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';   // 有音樂碼 → 官方自動切成 cover
+// 兩段提示詞的指令「不一樣」，官方 constants.py：
+//   DEFAULT_DIT_INSTRUCTION（文字編碼器、DiT 條件）＝ Fill the audio semantic mask …
+//   DEFAULT_LM_INSTRUCTION（作曲 LM 的 system）    ＝ Generate audio semantic tokens …
+// 2026-11-30 修正：原本兩邊都用 LM 那句（照 round4.py 的參考實作），DiT 收到的是
+// 「cover／翻唱」的任務指令，風格的語意就跟著鬆掉——歌詞與風格幾乎不影響結果。
+export const INSTR_DIT = 'Fill the audio semantic mask based on the given conditions:';
 const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
 // 文字編碼器：fp16 權重。int4 cosine 只有 0.939；8-bit MatMulNBits 在 onnxruntime-web 1.22 跑不了（WebGPU 建不起來、wasm 執行失敗）
 export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
@@ -162,7 +167,7 @@ export class AceStep {
     const { caption, lyrics, language = 'unknown', bpm, keyscale, timesignature, duration } = o;
     await this.init();
     const E = await this.embedText();
-    const tIds = this.tok.encode(SFT(INSTR_COVER, caption, metasText({ bpm, timesignature, keyscale, duration })), { eos: true }).slice(0, 256);
+    const tIds = this.tok.encode(SFT(INSTR_DIT, caption, metasText({ bpm, timesignature, keyscale, duration })), { eos: true }).slice(0, 256);
     const lIds = this.tok.encode(`# Languages\n${language}\n\n# Lyric\n${lyrics}<|endoftext|>`, { eos: true }).slice(0, 2048);
     let th;
     if (o.textHidden) th = this.f32(o.textHidden, [1, tIds.length, 1024]);          // 測試用：直接給文字向量
