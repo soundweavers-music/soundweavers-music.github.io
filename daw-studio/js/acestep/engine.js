@@ -18,12 +18,12 @@ import { QwenTokenizer, chatPrompt, IM_END, EOT } from './tokenizer.js';
 export const SR = 48000, LAT_HZ = 25, CODE_HZ = 5, MAX_CODE = 64000;
 const SCHED = [1.0, 0.875, 0.75, 0.625, 0.5, 0.375, 0.25, 0.125];
 const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}\n\n# Metas\n${metas}<|endoftext|>\n`;
-// 兩段提示詞的指令「不一樣」，官方 constants.py：
-//   DEFAULT_DIT_INSTRUCTION（文字編碼器、DiT 條件）＝ Fill the audio semantic mask …
-//   DEFAULT_LM_INSTRUCTION（作曲 LM 的 system）    ＝ Generate audio semantic tokens …
-// 2026-11-30 修正：原本兩邊都用 LM 那句（照 round4.py 的參考實作），DiT 收到的是
-// 「cover／翻唱」的任務指令，風格的語意就跟著鬆掉——歌詞與風格幾乎不影響結果。
-export const INSTR_DIT = 'Fill the audio semantic mask based on the given conditions:';
+// 文字編碼器的指令：官方在「有音樂碼」時會把任務切成 cover（inference.py：
+// `cover task: no src_audio but audio codes provided`、task_utils.TASK_INSTRUCTIONS["cover"]），
+// 送給 DiT 的就是這一句。2026-11-30 用官方 Colab 實際跑一次，log 裡印出的
+// 「DiT TEXT ENCODER INPUT」確認是這句——先前改成 DEFAULT_DIT_INSTRUCTION 是錯的，已改回。
+export const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';
+export const INSTR_DIT = INSTR_COVER;   // 別名：呼叫端沿用 INSTR_DIT 這個名字
 const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
 // 文字編碼器：fp16 權重。int4 cosine 只有 0.939；8-bit MatMulNBits 在 onnxruntime-web 1.22 跑不了（WebGPU 建不起來、wasm 執行失敗）
 export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
