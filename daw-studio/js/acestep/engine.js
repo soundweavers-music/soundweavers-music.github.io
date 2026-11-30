@@ -366,7 +366,9 @@ export class AceStep {
   }
 
   // 4. DiT 8 步：回傳 latent [T,64]
-  async diffuse({ ehs, Le, hints, T, noise, onStep, signal }) {
+  async diffuse({ ehs, Le, hints, T, noise, onStep, signal, steps }) {
+    // steps：預設 8（官方 turbo）；測試要「只跑一步」時給 1，排程就變成 [1.0]
+    const sched = steps ? Array.from({ length: steps }, (_, i) => 1 - i / steps) : SCHED;
     const ctx = new Float32Array(T * 128);
     for (let i = 0; i < T; i++) { ctx.set(hints.subarray(i * 64, (i + 1) * 64), i * 128); ctx.fill(1, i * 128 + 64, (i + 1) * 128); }
     const ehsT = this.f32(ehs, [1, Le, 2048]), ctxT = this.f32(ctx, [1, T, 128]);
@@ -376,19 +378,19 @@ export class AceStep {
     const sl1 = this.f32(new Float32Array([1]), [1]), sl0 = this.f32(new Float32Array([0]), [1]);
     let x = noise.slice();
     let rp = null;
-    for (let s = 0; s < SCHED.length; s++) {
+    for (let s = 0; s < sched.length; s++) {
       if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
-      const tc = SCHED[s], xt = this.f32(x, [1, T, 64]);
+      const tc = sched[s], xt = this.f32(x, [1, T, 64]);
       const a = await din.run({ xt, t: this.f32(new Float32Array([tc]), [1]), encoder_hidden_states: ehsT, context_latents: ctxT });
       const Tp = a.h.dims[1];
       if (!rp) { const r = rope(Tp); rp = { cos: this.f32(r.cos, [1, Tp, 128]), sin: this.f32(r.sin, [1, Tp, 128]) }; }
       let h = a.h;
       for (let i = 0; i < 24; i++) {
         h = (await layers[i].run({ h, tproj: a.tproj, enc: a.enc, cos: rp.cos, sin: rp.sin, sliding: i % 2 === 0 ? sl1 : sl0 })).h_out;
-        if (onStep) onStep(s + (i + 1) / 24, SCHED.length);
+        if (onStep) onStep(s + (i + 1) / 24, sched.length);
       }
       const v = (await dout.run({ h, temb: a.temb, xt })).vt.data;
-      const dt = s === SCHED.length - 1 ? tc : tc - SCHED[s + 1];
+      const dt = s === sched.length - 1 ? tc : tc - sched[s + 1];
       const nx = new Float32Array(T * 64), den = new Float32Array(T * 64);
       for (let i = 0; i < nx.length; i++) { nx[i] = x[i] - v[i] * dt; den[i] = x[i] - v[i] * tc; }
       x = haarDcw(nx, den, T, tc);
