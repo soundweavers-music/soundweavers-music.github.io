@@ -61,10 +61,9 @@ def small_sha(repo: str, path: str) -> str:
 
 # ACE-Step 各檔的說明與分組（沒列到的歸 core）
 ACE_EDIT = {"audio_tokenizer.onnx", "vae_encoder.onnx"}
-# round5 的 fp16 文字編碼器匯出是壞的（第 0 列全 0、跟官方 Qwen3 cosine 0.23）→ 不要放進清單；
-# 改回 q8 版（cosine 0.9988），HF 上兩個檔都還在。
-ACE_SKIP = {"qwen3_text_f16.onnx"}
-ACE_EXTRA = {"qwen3_text_q8.onnx": "文字編碼器 Qwen3（8-bit）"}
+# 2026-11-30：fp16 文字編碼器已重匯並驗證（cosine > 0.999）→ 以 HF 的 browser_manifest 為準，不再特例
+ACE_SKIP = {"qwen3_text_q8.onnx"}
+ACE_EXTRA = {}
 ACE_NAMES = {
 
     "text_embed_i8.bin": "文字詞向量表（int8）",
