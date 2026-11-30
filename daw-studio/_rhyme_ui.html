@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- 本機測試頁（底線開頭不發佈）：押韻小幫手的行為檢查 -->
+<meta charset="utf-8">
+<title>rhyme ui check</title>
+<iframe id="f" src="index.html#acestep" style="width:1400px;height:950px"></iframe>
+<script>
+const say = s => fetch('/__RESULT__', { method: 'POST', body: s });
+const errs = [];
+const f = document.getElementById('f');
+f.addEventListener('load', () => {
+  const w = f.contentWindow, d = f.contentDocument;
+  w.addEventListener('error', e => errs.push(e.message));
+  w.addEventListener('unhandledrejection', e => errs.push('rejection ' + (e.reason && e.reason.message || e.reason)));
+  setTimeout(async () => {
+    try {
+      const win = d.querySelector('.acs-win');
+      say(`視窗：${!!win}｜.acs-rhyme：${!!d.querySelector('.acs-rhyme')}｜.rhyme：${!!d.querySelector('.rhyme')}`);
+      const panel = d.querySelector('.rhyme');
+      say(`面板：${!!panel}｜標題 ${d.querySelector('.rh-head b')?.textContent}｜韻部選單 ${d.querySelectorAll('.rh-group option').length} 個`);
+      const ly = d.querySelector('.acs-lyrics');
+      ly.value = '夜裡的燈還亮著\n我把思念寫成歌';
+      d.querySelector('.rh-prev').click();
+      await new Promise(r => setTimeout(r, 1200));
+      say(`用上一行句尾 → 查詢框 ${JSON.stringify(d.querySelector('.rh-q').value)}｜提示 ${d.querySelector('.rh-cur')?.textContent?.trim()}`);
+      const chips = d.querySelectorAll('.rh-chip');
+      say(`候選詞 ${chips.length} 個｜前 8：${[...chips].slice(0, 8).map(c => c.dataset.w).join('、')}`);
+      const posBtns = d.querySelectorAll('.rh-pb');
+      say(`詞性篩選 ${posBtns.length} 個：${[...posBtns].map(b => b.textContent).join('/')}`);
+      // 切到「形容詞」看有沒有換一批
+      const adj = [...posBtns].find(b => b.textContent === '形容詞');
+      adj.click();
+      await new Promise(r => setTimeout(r, 800));
+      const adjChips = d.querySelectorAll('.rh-chip');
+      say(`切到形容詞 → ${adjChips.length} 個｜前 6：${[...adjChips].slice(0, 6).map(c => c.dataset.w).join('、')}`);
+      // 換韻模式：保留前半
+      const sw = d.querySelector('.rh-swapbox');
+      sw.checked = true; sw.dispatchEvent(new Event('change', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 600));
+      const secs = [...d.querySelectorAll('.rh-sec > b')].map(b => b.textContent);
+      say(`換韻（保留前半）：${secs.join('／')}${
+        d.querySelector('.rh-sec .rh-list') ? '｜同開頭：' + [...d.querySelectorAll('.rh-sec')][0].querySelectorAll('.rh-chip').length + ' 個' : ''}`);
+      // 點一個詞 → 插進歌詞
+      const before = ly.value.length;
+      const pick = d.querySelector('.rh-chip');
+      if (pick) { pick.click(); await new Promise(r => setTimeout(r, 200)); }
+      say(`點詞插入：${pick ? JSON.stringify(pick.dataset.w) : '（沒有可點的）'}｜歌詞長度 ${before} → ${ly.value.length}`);
+      say(errs.length ? 'FAIL 頁面錯誤：' + errs.join(' | ') : 'OK');
+    } catch (e) { say('FAIL ' + e.stack); }
+    say('DONE');
+  }, 2500);
+});
+</script>

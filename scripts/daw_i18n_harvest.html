@@ -21,6 +21,7 @@ function scan(doc) {
   const w = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
     acceptNode(n) {
       if (n.nodeType === 1 && /^(SCRIPT|STYLE|NOSCRIPT)$/.test(n.tagName)) return NodeFilter.FILTER_REJECT;
+      if (n.nodeType === 1 && n.closest && n.closest('[data-i18n-keep]')) return NodeFilter.FILTER_REJECT;   // 資料（例如韻腳詞）不翻
       return NodeFilter.FILTER_ACCEPT;
     },
   });

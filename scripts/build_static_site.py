@@ -4366,6 +4366,10 @@ def main():
     dawcourse_img = BASE_DIR / "assets" / "daw-course"
     if dawcourse_img.exists():
         shutil.copytree(str(dawcourse_img), str(OUTPUT_DIR / "assets" / "daw-course"), dirs_exist_ok=True)
+    # 押韻小幫手的詞庫（AI 作曲視窗用；scripts/build_rhyme_index.py 產生）
+    rhyme_src = BASE_DIR / "assets" / "rhyme"
+    if rhyme_src.exists():
+        shutil.copytree(str(rhyme_src), str(OUTPUT_DIR / "assets" / "rhyme"), dirs_exist_ok=True)
     # 詞曲創作課程圖
     sw_img = BASE_DIR / "assets" / "songwriting"
     if sw_img.exists():

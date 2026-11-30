@@ -5,6 +5,7 @@ import { store, newTrack, MAX_TRACKS } from './state.js';
 import { uid, computePeaks, toast } from './util.js';
 import { icon } from './ui-vis.js';
 import { engine } from './engine.js';
+import { createRhyme } from './rhyme-ui.js';
 
 const KEY = 'zhiyin-daw-acestep';
 const GROUP = 'acestep-core';
@@ -30,7 +31,7 @@ let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', 
 try { P = { ...P, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) { /* noop */ }
 const save = () => localStorage.setItem(KEY, JSON.stringify(P));
 
-let root = null, open = false, worker = null, job = null, ready = false, history = [];
+let root = null, open = false, worker = null, job = null, ready = false, history = [], rhyme = null;
 const $ = s => root.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // 站台根不能只靠 import.meta.url 往上數層：來源是 /daw-studio/js/（上一層就是根），
@@ -88,6 +89,7 @@ function build() {
           <label class="f">歌詞（用 [Verse]、[Chorus] 標段落；純音樂寫 [Instrumental]）
             <textarea class="acs-lyrics" rows="8" spellcheck="false"></textarea></label>
           <div class="acs-secs">${SECTIONS.map(s => `<button type="button" class="tbtn ghost acs-sec" data-s="${s}">${s}</button>`).join('')}</div>
+          <div class="acs-rhyme"></div>
         </div>
       </div>
 
@@ -149,6 +151,19 @@ function build() {
   });
   $('.acs-sync').onclick = () => { Object.assign(P, projectMeta()); save(); fill(); toast('已改成跟專案一樣的 BPM、調性、拍號'); };
   $('.acs-go').onclick = generate;
+  // 押韻小幫手（資料在 assets/rhyme/，第一次用到才載入）
+  rhyme = createRhyme({
+    base,
+    getLines: () => $('.acs-lyrics').value,
+    insert: text => {
+      const ta = $('.acs-lyrics');
+      const a = ta.selectionStart ?? ta.value.length, v = ta.value;
+      ta.value = v.slice(0, a) + text + v.slice(ta.selectionEnd ?? a);
+      ta.selectionStart = ta.selectionEnd = a + text.length;
+      ta.focus(); P.lyrics = ta.value; save();
+    },
+  });
+  rhyme.mount($('.acs-rhyme'));
   $('.acs-cancel').onclick = () => { if (job && worker) worker.postMessage({ type: 'cancel', id: job.id }); };
 }
 
@@ -159,6 +174,7 @@ function fill() {
     if (el.type === 'checkbox') el.checked = !!v; else el.value = String(v);
   });
   markTags(); renderEst(); applyInstrumental();
+  if (rhyme) rhyme.refresh().catch(() => {});
 }
 // 純音樂：歌詞框與段落按鈕不能填（模型收到的是 [Instrumental]）
 function applyInstrumental() {
@@ -214,7 +230,7 @@ async function renderModel() {
       why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
   }
   const keys = await ZM.groupKeys(GROUP);
-  // 這裡以前會刪掉 ace-qwen3-text-f16（q8 時期留下的清理）。但清單現在回到 f16，
+  // 這裡以前會刪掉 ace-qwen3-text-f16（q8 時期留下的清理）。但清單現在又回到 f16，
   // 結果每次打開視窗都把剛裝好的 953 MB 砍掉，卡片永遠停在「繼續安裝」。
   // 版本對不上時 status() 會自己判成「要更新」，不需要在這裡硬刪。
   const st = await ZM.status(keys);
