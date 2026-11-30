@@ -17,12 +17,15 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import math
 import pathlib
 import re
 import urllib.request
 from collections import Counter, defaultdict
 
 from pypinyin import Style, lazy_pinyin
+
+from rhyme_lexicon import DEMOTE, LYRIC_LEX
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
 WORK = BASE / "work"
@@ -210,17 +213,20 @@ def main() -> int:
             stats["韵母無法歸類"] += 1
             continue
         jm = meta.get(simp)
-        if jm and jm[1] in PROPER:
+        lex_pos = LYRIC_LEX.get(word) or LYRIC_LEX.get(simp)
+        if jm and jm[1] in PROPER and not lex_pos:
             stats["專有名詞"] += 1
             continue          # jieba 是簡體詞表 → 用簡體欄查後設
-        pos = JIEBA_POS.get(jm[1]) if jm else None
+        pos = lex_pos or (JIEBA_POS.get(jm[1]) if jm else None)
         if not pos:
             if jm:                     # jieba 有這個詞但不是我們要的分類（代詞、數詞…）→ 跳過
                 stats["非實詞"] += 1
                 continue
             pos = infer_pos(word, defs)
         tone = int(last[-1]) if last[-1].isdigit() else 5
-        score = jm[0] if jm else min(char_freq.get(ch, 1) for ch in word)
+        # 排序：策展詞大幅加分、技術／新聞詞扣分，其餘用通用詞頻
+        base = math.log1p(jm[0]) if jm else math.log1p(min(char_freq.get(ch, 1) for ch in word))
+        score = base + (8.0 if lex_pos else 0.0) - (4.0 if word in DEMOTE else 0.0)
         if any(e["w"] == word for e in buckets[group][pos]):
             continue
         buckets[group][pos].append({
