@@ -14,6 +14,11 @@ export function langPref() {
 export function detectLang() {
   const pref = langPref();
   if (pref === 'zh' || pref === 'en') return pref;
+  // 自動模式先看這一頁屬於哪個語系：英文站（/en/tools/daw/）的 <html lang="en">，
+  // 開英文頁就是英文介面，不會因為瀏覽器是中文又跳回中文。
+  // 中文頁（lang="zh-Hant"／"zh-Hans"）維持原本看瀏覽器的行為。
+  const docLang = (document.documentElement.lang || '').toLowerCase();
+  if (docLang.startsWith('en')) return 'en';
   const list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
   // 只要介面語言裡有一個是中文就用中文，其餘一律英文
   return list.some(l => /^zh\b/i.test(l)) ? 'zh' : 'en';

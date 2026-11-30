@@ -1032,7 +1032,7 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: `音色庫（SoundFont）…${nBanks ? `　已載入 ${nBanks} 個` : ''}`, action: () => $('btnBanks').click() },
       '-',
       { label: '語言 Language', disabled: true },
-      { label: (langPref() === 'auto' ? '✓ ' : '　 ') + '自動（非中文語系用英文）', action: () => setLang('auto') },
+      { label: (langPref() === 'auto' ? '✓ ' : '　 ') + '自動（跟隨網頁語系，其次瀏覽器）', action: () => setLang('auto') },
       { label: (langPref() === 'zh' ? '✓ ' : '　 ') + '中文', action: () => setLang('zh') },
       { label: (langPref() === 'en' ? '✓ ' : '　 ') + 'English', action: () => setLang('en') },
       '-',

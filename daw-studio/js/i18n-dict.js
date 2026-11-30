@@ -2639,5 +2639,10 @@ export const EN = {
  "已暫存 上午09:29": "Saved at 9:29 AM",
  "交給 AI（自動）": "Let AI handle it (auto)",
  "1–6 分鐘": "1–6 min",
- "交給 AI": "Let AI handle it"
+ "交給 AI": "Let AI handle it",
+ "自動（跟隨網頁語系，其次瀏覽器）": "Auto (follows the page language, then the browser)",
+ "這個專案想做什麼？": "What do you want to make?",
+ "先選一個情境，幫你把軌道配好；之後都能再改，按 ✕ 也可以直接開始。": "Pick a starting point and we will set up the tracks for you — everything can be changed later, or press ✕ to start right away.",
+ "選「錄音」會把第一軌設成錄音待命；選「編曲」會建立四條 MIDI 軌，音色都已經選好。": "Record arms the first track for recording; Arrangement creates four MIDI tracks with the sounds already chosen.",
+ "不新增軌道": "No tracks added"
 };
