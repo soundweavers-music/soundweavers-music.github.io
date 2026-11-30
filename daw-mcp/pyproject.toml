@@ -1,0 +1,16 @@
+[project]
+name = "zhiyin-daw-mcp"
+version = "0.1.0"
+description = "MCP server that writes .zyproj project files for 織音AI線上編曲製作"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2"]
+
+[project.scripts]
+zhiyin-daw-mcp = "zhiyin_daw_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["zhiyin_daw_mcp"]

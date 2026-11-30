@@ -50,3 +50,9 @@ daw-studio/_shot.js
 # 樂器圖打包（本機產物，57 MB）
 world-instruments-images.zip
 work/inst-images/
+
+# MCP server（daw-mcp/）：本機產物與測試用的示範專案檔
+daw-mcp/_out/
+daw-mcp/*.egg-info/
+daw-studio/_mcp_*.zyproj
+daw-studio/_mcp_cases.json

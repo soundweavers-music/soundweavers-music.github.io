@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>MCP .zyproj 開檔測試</title></head>
+<body>
+<pre id="out">running…</pre>
+<script src="../assets/vendor/jszip.min.js"></script>
+<script type="module">
+// 驗證 MCP server 產的 .zyproj 在真正的 DAW 裡開得起來、該編曲的有編曲。
+// 情境清單由 daw-mcp/check_daw.py 產生（_mcp_cases.json），這頁只照著驗。
+import { openProjectFile } from './js/project-io.js';
+import { store } from './js/state.js';
+
+const out = document.getElementById('out');
+const lines = [];
+const log = s => { lines.push(s); out.textContent = lines.join('\n'); };
+
+(async () => {
+  const fails = [];
+  const t = (ok, msg) => {
+    if (!ok) fails.push(msg);
+    log((ok ? 'ok   ' : 'FAIL ') + msg);
+  };
+  try {
+    const manifest = await (await fetch('./_mcp_cases.json?' + Date.now())).json();
+    for (const c of manifest.cases) {
+      const e = c.expect;
+      log(`\n── ${c.key}：${e.name}`);
+      const blob = await (await fetch('./' + c.file + '?' + Date.now())).blob();
+      t(blob.size > 0, `檔案 ${blob.size} bytes`);
+      await openProjectFile(new File([blob], c.file));
+      const p = store.project;
+
+      t(p.name === e.name, `專案名稱「${p.name}」`);
+      t(p.bpm === e.bpm, `速度 ${p.bpm}`);
+      t(p.chords.length === e.chords, `和弦軌 ${p.chords.length} 個（期望 ${e.chords}）`);
+      t(p.sections.length === e.sections, `段落軌 ${p.sections.length} 段（期望 ${e.sections}）`);
+
+      const mel = p.tracks.find(x => /主旋律/.test(x.name));
+      const melNotes = mel ? mel.clips.reduce((n, cl) => n + (cl.notes || []).length, 0) : 0;
+      t(melNotes === e.melodyNotes, `主旋律 ${melNotes} 個音符（期望 ${e.melodyNotes}）`);
+
+      const acc = p.tracks.filter(x => x.name.startsWith('伴奏-'));
+      t(acc.length >= e.accTracks, `伴奏軌 ${acc.length} 條（至少 ${e.accTracks}）`);
+      if (e.accTracks === 0) t(acc.length === 0, '沒有指定編曲時不該冒出伴奏軌');
+      t(p.tracks.length >= e.minTracks, `總共 ${p.tracks.length} 條軌（至少 ${e.minTracks}）`);
+
+      // 每條軌的欄位齊全（缺了 DAW 會讀到 undefined）
+      const need = ['id', 'kind', 'name', 'volumeDb', 'pan', 'mute', 'solo', 'inserts',
+                    'sends', 'auto', 'transpose', 'clips'];
+      const broken = p.tracks.filter(tr => need.some(k => tr[k] === undefined));
+      t(broken.length === 0, `軌道欄位完整${broken.length ? '（缺：' + broken[0].name + '）' : ''}`);
+
+      // 音符都在合法範圍
+      const badNote = p.tracks.some(tr => tr.clips.some(cl =>
+        (cl.notes || []).some(n => n.p < 0 || n.p > 127 || !(n.d > 0) || n.t < 0)));
+      t(!badNote, '音符音高／長度／位置合法');
+      t(!p.arrange, 'arrange 已套用完並清掉（只套一次）');
+      log('   軌道：' + p.tracks.map(x => x.name).join('、'));
+    }
+  } catch (err) {
+    fails.push('例外：' + err.message);
+    log('FAIL 例外：' + err.message + '\n' + (err.stack || ''));
+  }
+  log(fails.length ? `\n${fails.length} 項失敗` : '\n全部通過');
+  try {
+    await fetch('/__RESULT__?' + encodeURIComponent(JSON.stringify({ fails, lines })));
+  } catch (e) {}
+})();
+</script>
+</body></html>
