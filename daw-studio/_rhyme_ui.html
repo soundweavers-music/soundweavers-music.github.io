@@ -46,6 +46,7 @@ f.addEventListener('load', () => {
       say(`點詞插入：${pick ? JSON.stringify(pick.dataset.w) : '（沒有可點的）'}｜歌詞長度 ${before} → ${ly.value.length}`);
       // 從嚴模式：注音韻母
       const st = d.querySelector('.rh-strict');
+      say(`預設韻腳模式：${st.value === '1' ? '從嚴（注音）✓' : 'FAIL 還是寬的'}`);
       st.value = '1'; st.dispatchEvent(new Event('change', { bubbles: true }));
       await new Promise(r => setTimeout(r, 700));
       const zsecs = [...d.querySelectorAll('.rh-sec > b')].map(b => b.textContent);

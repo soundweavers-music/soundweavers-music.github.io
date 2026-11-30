@@ -17,7 +17,7 @@ const POS_ORDER = ['名詞', '動詞', '形容詞', '副詞', '擬聲詞'];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 export function createRhyme({ getLines, insert, base }) {
-  let root = null, data = null, cur = { group: '寒', pos: '全部', len: 0, swap: false, strict: false, query: '' };
+  let root = null, data = null, cur = { group: '寒', pos: '全部', len: 0, swap: false, strict: true, query: '' }   // 預設從嚴（注音韻母）;
   const cache = new Map();
 
   async function load(group) {
@@ -55,7 +55,7 @@ export function createRhyme({ getLines, insert, base }) {
           <label class="rh-sel">韻部 <select class="rh-group">${RHYMES.map(g => `<option value="${g}">${g}　${RHYME_HINT[g]}</option>`).join('')}</select></label>
           <label class="rh-sel">字數 <select class="rh-len"><option value="0">全部</option><option value="2">2 字</option><option value="3">3 字</option></select></label>
           <label class="rh-sel">韻腳 <select class="rh-strict">
-            <option value="0">新韻（寬）</option><option value="1">注音韻母（嚴）</option></select></label>
+            <option value="0">新韻（寬）</option><option value="1" selected>注音韻母（嚴）</option></select></label>
           <label class="rh-swap"><input type="checkbox" class="rh-swapbox"> 保留句尾前半（換韻）</label>
         </div>
         <div class="rh-pos"></div>
