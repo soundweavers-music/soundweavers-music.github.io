@@ -22,7 +22,8 @@ export function createRhyme({ getLines, insert, base }) {
 
   async function load(group) {
     if (cache.has(group)) return cache.get(group);
-    const r = await fetch(new URL(`assets/rhyme/r${group}.json`, base()), { cache: 'force-cache' });
+    const v = (data && data.version) || 1;          // index.json 的版本：資料改版就換網址，避免吃到舊快取
+    const r = await fetch(new URL(`assets/rhyme/r${group}.json?v=${v}`, base()));
     if (!r.ok) throw new Error(`載入韻部資料失敗（${group}）`);
     const j = await r.json();
     cache.set(group, j);
@@ -115,7 +116,7 @@ export function createRhyme({ getLines, insert, base }) {
   }
 
   async function loadCharTable() {
-    if (!data) data = await (await fetch(new URL('assets/rhyme/index.json', base()), { cache: 'force-cache' })).json();
+    if (!data) data = await (await fetch(new URL('assets/rhyme/index.json', base()))).json();
     return data.char || {};
   }
 
@@ -139,13 +140,14 @@ export function createRhyme({ getLines, insert, base }) {
       const byZ = new Map();
       for (const pos of groups) for (const e of (j[pos] || [])) {
         if (cur.len && e.w.length !== cur.len) continue;
+        if (!e.z) continue;                       // 舊版資料沒有注音韻母
         if (cur.z && e.z !== cur.z) continue;
         if (!byZ.has(e.z)) byZ.set(e.z, []);
         byZ.get(e.z).push(e);
       }
       const zs = [...byZ.entries()].sort((a, b) => b[1].length - a[1].length);
       for (const [z, list] of zs) {
-        parts.push(`<div class="rh-sec"><b>韻母 ${esc(z)}</b><span class="rh-note">${list.length}${cur.z ? '' : '（${cur.group}韻裡的一支）'}</span><div class="rh-list">${list.slice(0, 60).map(chip).join('')}</div></div>`);
+        parts.push(`<div class="rh-sec"><b>韻母 ${esc(z)}</b><span class="rh-note">${list.length}${cur.z ? '' : `（${cur.group}韻裡的一支）`}</span><div class="rh-list">${list.slice(0, 60).map(chip).join('')}</div></div>`);
       }
       if (!parts.length) out.innerHTML = `<span class="rh-note">${cur.z ? '這個韻母在這組條件下沒有詞' : '這個韻部沒有詞'}</span>`;
       else out.innerHTML = parts.join('');

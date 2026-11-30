@@ -53,6 +53,16 @@ f.addEventListener('load', () => {
       say(`從嚴（注音韻母）：${zsecs.slice(0, 5).join('／')}｜提示 ${d.querySelector('.rh-cur')?.textContent?.trim()}`);
       st.value = '0'; st.dispatchEvent(new Event('change', { bubbles: true }));
       await new Promise(r => setTimeout(r, 400));
+      // 掃過 14 個韻部，確認沒有 undefined 或未展開的樣板字串
+      const gsel = d.querySelector('.rh-group');
+      const bad = [];
+      for (const g of [...gsel.options].map(o => o.value)) {
+        gsel.value = g; gsel.dispatchEvent(new Event('change', { bubbles: true }));
+        await new Promise(r => setTimeout(r, 320));
+        const heads = [...d.querySelectorAll('.rh-sec > b')].map(b => b.textContent);
+        if (heads.some(h => /undefined|\$\{/.test(h))) bad.push(g + ':' + heads.join('/'));
+      }
+      say(bad.length ? 'FAIL 韻部標題：' + bad.join('｜') : '掃過 14 個韻部：標題都正常 ✓');
       say(errs.length ? 'FAIL 頁面錯誤：' + errs.join(' | ') : 'OK');
     } catch (e) { say('FAIL ' + e.stack); }
     say('DONE');
