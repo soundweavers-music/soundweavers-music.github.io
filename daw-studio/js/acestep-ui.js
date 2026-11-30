@@ -26,7 +26,7 @@ const EXAMPLES = [
   { caption: 'traditional Chinese folk, guzheng and dizi, gentle percussion, cinematic, instrumental', lyrics: '[Instrumental]', lang: 'unknown', bpm: 90, key: 'D', minor: false },
 ];
 
-let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto', instrumental: false };
+let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, autoDur: true, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto', instrumental: false };
 try { P = { ...P, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) { /* noop */ }
 const save = () => localStorage.setItem(KEY, JSON.stringify(P));
 
@@ -93,7 +93,8 @@ function build() {
 
       <div class="aiw-row acs-params">
         <label class="f">語言 <select data-p="lang">${LANGS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
-        <label class="f">長度 <span class="acs-dur-v"></span><input type="range" min="10" max="240" step="5" data-p="duration"></label>
+        <label class="f">長度 <span class="acs-dur-v"></span><input type="range" min="10" max="240" step="5" data-p="duration">
+          <label class="acs-rand"><input type="checkbox" data-p="autoDur" title="讓 AI 自己決定什麼時候結束（官方預設：先自己想 bpm／長度／調性／拍號）">交給 AI</label></label>
         <label class="f">BPM <input type="number" min="40" max="220" data-p="bpm"></label>
         <label class="f">調性 <span class="acs-keyrow"><select data-p="key">${KEYS.map(k => `<option>${k}</option>`).join('')}</select>
           <select data-p="minor"><option value="false">大調</option><option value="true">小調</option></select></span></label>
@@ -185,12 +186,15 @@ function insertSection(s) {
   ta.focus(); P.lyrics = ta.value; save();
 }
 function renderEst() {
-  $('.acs-dur-v').textContent = `${P.duration} 秒`;
+  const slider = root.querySelector('[data-p="duration"]');
+  slider.disabled = !!P.autoDur; slider.style.opacity = P.autoDur ? .4 : 1;
+  $('.acs-dur-v').textContent = P.autoDur ? '交給 AI（自動）' : `${P.duration} 秒`;
   // 實測（Intel Iris Xe 內顯）：作曲 ≈ 0.7 秒／每秒音樂、編曲 ≈ 6 秒／每秒音樂；獨立顯卡約快 5–10 倍
   const gpu = 'gpu' in navigator && P.prefer !== 'cpu';
   const m = gpu ? [0.5, 4] : [3, 30];
-  const lo = Math.round(P.duration * m[0] * 0.4 / 60 + P.duration * m[1] * 0.25 / 60), hi = Math.round(P.duration * (m[0] + m[1]) / 60) + 1;
-  $('.acs-est').innerHTML = `${P.duration} 秒的歌大約要 <b>${Math.max(1, lo)}–${hi} 分鐘</b>（${gpu ? '顯示卡越好越快' : '<b>沒有 WebGPU，只能用 CPU，會非常慢</b>'}）。產生時可以繼續編輯專案。`;
+  const sec = (P.autoDur ? 45 : P.duration) + (P.autoDur ? 20 : 0);     // 自動長度：還要一段「思考」，抓 20 秒的量
+  const lo = Math.round(sec * m[0] * 0.4 / 60 + sec * m[1] * 0.25 / 60), hi = Math.round(sec * (m[0] + m[1]) / 60) + 1;
+  $('.acs-est').innerHTML = `${P.autoDur ? '長度由 AI 決定（通常 20–60 秒）' : `${P.duration} 秒的歌`}大約要 <b>${Math.max(1, lo)}–${hi} 分鐘</b>（${gpu ? '顯示卡越好越快' : '<b>沒有 WebGPU，只能用 CPU，會非常慢</b>'}）。產生時可以繼續編輯專案。`;
 }
 
 async function renderModel() {
@@ -236,8 +240,10 @@ async function generate() {
   }
   const opts = {
     caption: P.caption.trim(), lyrics: P.instrumental ? '[Instrumental]' : (P.lyrics.trim() || '[Instrumental]'), language: P.lang,
-    duration: P.duration, bpm: P.bpm || Math.round(p.bpm), keyscale: `${P.key || 'C'} ${P.minor ? 'minor' : 'major'}`,
-    timesignature: (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''), seed: P.seed, prefer: P.prefer,
+    autoDuration: !!P.autoDur, duration: P.autoDur ? 0 : P.duration,
+    bpm: P.autoDur ? 0 : (P.bpm || Math.round(p.bpm)), keyscale: P.autoDur ? '' : `${P.key || 'C'} ${P.minor ? 'minor' : 'major'}`,
+    timesignature: P.autoDur ? '' : (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''),
+    seed: P.seed, prefer: P.prefer,
   };
   job = { id: uid('ace'), t0: performance.now(), opts, startSec: engine.currentTime() || 0 };
   $('.acs-run').hidden = false; $('.acs-go').disabled = true; $('.acs-cancel').hidden = false;
@@ -274,7 +280,11 @@ function finish(err, res, aborted) {
   history.unshift({ name, seed: j.opts.seed, caption: j.opts.caption, sec: buf.duration, ms: res.ms, ep: res.ep });
   history = history.slice(0, 6);
   renderHist();
-  $('.acs-st').textContent = `完成：${buf.duration.toFixed(0)} 秒的歌，用了 ${fmtS(res.ms / 1000)}（${res.ep === 'webgpu' ? '顯示卡' : 'CPU'}）。已放進新軌道「${name}」。`;
+  const m = res.meta || {};
+  const ms = m.duration
+    ? `AI 決定：${Math.round(m.duration)} 秒${m.bpm ? `、${m.bpm} BPM` : ''}${m.keyscale ? `、${m.keyscale}` : ''}${m.timesignature ? `、${m.timesignature}/4` : ''}。`
+    : '';
+  $('.acs-st').textContent = `完成：${buf.duration.toFixed(0)} 秒的歌，用了 ${fmtS(res.ms / 1000)}（${res.ep === 'webgpu' ? '顯示卡' : 'CPU'}）。${ms}已放進新軌道「${name}」。`;
   toast(`AI 作曲完成，已放進新軌道「${name}」（可以 Ctrl+Z 復原）`);
 }
 

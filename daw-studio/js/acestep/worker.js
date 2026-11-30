@@ -55,7 +55,7 @@ self.onmessage = async ({ data: m }) => {
     e.onVaeBackend = ep => self.postMessage({ type: 'vae-ep', id: m.id, ep });
     const r = await e.generate({ ...m.opts, signal: ctrl.signal,
       onProgress: p => self.postMessage({ type: 'progress', id: m.id, ...p }) });
-    self.postMessage({ type: 'done', id: m.id, left: r.left, right: r.right, peak: r.peak, codes: r.codes,
+    self.postMessage({ type: 'done', id: m.id, left: r.left, right: r.right, peak: r.peak, codes: r.codes, meta: r.meta,
       ms: performance.now() - t0, ep: e.ep, vaeEp: e._vaeEp }, [r.left.buffer, r.right.buffer]);
   } catch (err) {
     await (eng && eng.close().catch(() => {}));

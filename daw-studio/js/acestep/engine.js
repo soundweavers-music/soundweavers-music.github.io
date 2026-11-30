@@ -13,7 +13,7 @@
 //   5. VAE 分段解碼（256 格、左右各 64 格重疊）→ 48 kHz 立體聲；峰值 > 1 整段縮小
 //
 // 記憶體：不要同時載入全部（3.5 GB）。每一段用完就 release，只有 DiT 的 26 張圖在擴散時一起留著。
-import { QwenTokenizer, chatPrompt } from './tokenizer.js';
+import { QwenTokenizer, chatPrompt, IM_END, EOT } from './tokenizer.js';
 
 export const SR = 48000, LAT_HZ = 25, CODE_HZ = 5, MAX_CODE = 64000;
 const SCHED = [1.0, 0.875, 0.75, 0.625, 0.5, 0.375, 0.25, 0.125];
@@ -45,7 +45,7 @@ export function randn(n, rnd) {
 
 // 官方 _format_metadata_as_cot：timesignature "x/4" 只留分子；純數字字串先轉 int 再 PyYAML dump（sort_keys）
 // 跟 Python 對照過：work/acestep_spike/browser/unit_check.html（yaml_golden.json）
-export function cotYaml({ bpm, duration, keyscale, timesignature }) {
+export function cotYaml({ bpm, duration, keyscale, timesignature, caption, language }) {
   const items = [];
   const val = v => {
     if (typeof v === 'number') return String(Math.round(v));
@@ -53,8 +53,10 @@ export function cotYaml({ bpm, duration, keyscale, timesignature }) {
     return /^\d+$/.test(s) ? String(parseInt(s, 10)) : yamlStr(s);     // Python 的 str.isdigit() → int
   };
   if (bpm) items.push(['bpm', val(+bpm)]);
+  if (caption) items.push(['caption', yamlStr(String(caption).trim())]);   // 只有自動模式（CoT 重寫過的描述）才會有
   if (duration) items.push(['duration', val(+duration)]);
   if (keyscale) items.push(['keyscale', val(keyscale)]);
+  if (language) items.push(['language', yamlStr(String(language).trim())]);
   if (timesignature) {
     const ts = String(timesignature).trim();
     items.push(['timesignature', val(ts.endsWith('/4') ? ts.split('/')[0] : ts)]);
@@ -67,6 +69,45 @@ function yamlStr(s) {
   const needs = s === '' || /^[-?:,\[\]{}#&*!|>'"%@`\s]/.test(s) || /:\s|:$|\s#|\s$/.test(s) ||
     /^(true|false|yes|no|on|off|null|~|y|n)$/i.test(s) || /^[-+]?(\d[\d_]*)?\.?\d+([eE][-+]?\d+)?$/.test(s);
   return needs ? `'${s.replace(/'/g, "''")}'` : s;
+}
+// 自動長度時，LM 自己「想」出來的那段 <think>…</think>：把 key: value 抓出來（官方 parse_lm_output）。
+// 注意 caption：官方 use_cot_caption 會用 LM 重寫過的那段描述去當 DiT 的文字條件，
+// 它比使用者短短的 "solo piano" 具體得多（樂器、織體、情緒、結尾），語意跟隨主要靠這個。
+export function parseThought(text) {
+  const out = {};
+  let cur = null;                                   // 多行的 caption：後面縮排的行要接回去
+  for (const raw of text.split('\n')) {
+    const line = raw.replace(/\r$/, '');
+    const m = line.match(/^\s*([A-Za-z_]+)\s*:\s*(.*)$/);
+    if (m && !/^\s+\S/.test(line)) {
+      const k = m[1].toLowerCase(), v = m[2].replace(/^['"]|['"]$/g, '').trim();
+      cur = null;
+      if (k === 'bpm') { const n = parseInt(v, 10); if (n > 0) out.bpm = n; }
+      else if (k === 'duration') { const n = parseInt(v, 10); if (n > 0) out.duration = n; }
+      else if (k === 'keyscale') out.keyscale = v;
+      else if (k === 'timesignature') out.timesignature = v.replace(/\/\d+$/, '').trim();
+      else if (k === 'language' && v && !/^(unknown|n\/a)$/i.test(v)) out.language = v;
+      else if (k === 'caption' && v) { out.caption = v; cur = 'caption'; }
+      continue;
+    }
+    if (cur === 'caption' && !/<\/think>|<think>/.test(line)) {
+      const add = line.trim();
+      if (add) out.caption = `${out.caption} ${add}`.replace(/\s+/g, ' ');
+    }
+  }
+  return out;
+}
+// 使用者自己填的優先；沒填的欄位才用 LM 想的（自動長度時 duration 一律用 LM 的）
+export function mergeMeta(user, thought, autoDuration) {
+  const dur = autoDuration ? (thought.duration || user.duration || 30) : (user.duration || thought.duration || 30);
+  return {
+    bpm: user.bpm || thought.bpm || 120,
+    keyscale: user.keyscale || thought.keyscale || '',
+    timesignature: user.timesignature || thought.timesignature || 4,
+    duration: dur,
+    ...(thought.caption ? { caption: thought.caption } : {}),
+    ...(thought.language ? { language: thought.language } : {}),
+  };
 }
 export function metasText({ bpm, timesignature, keyscale, duration }) {
   return `- bpm: ${bpm || 'N/A'}\n- timesignature: ${timesignature || 'N/A'}\n- keyscale: ${keyscale || 'N/A'}\n- duration: ${Math.round(duration)} seconds\n`;
@@ -187,11 +228,11 @@ export class AceStep {
   }
 
   // 2. 作曲 LM：回傳 Int32Array 音樂碼（0..63999）
-  async compose({ caption, lyrics, bpm, keyscale, timesignature, duration, seed = 0, temperature = 0.85, topP = 0.9, cfgScale = 2.0, onCode, signal }) {
+  async compose({ caption, lyrics, bpm, keyscale, timesignature, duration, autoDuration, cotOnly, seed = 0, temperature = 0.85, topP = 0.9, cfgScale = 2.0, onCode, onThink, signal }) {
     await this.init();
     const cfg = this.lmCfg, E = await this.embedLM();
-    const cot = cotYaml({ bpm, duration, keyscale, timesignature });
-    const cIds = this.tok.encode(chatPrompt(LM_SYSTEM, `# Caption\n${caption}\n\n# Lyric\n${lyrics}\n`) + `<think>\n${cot}\n</think>\n\n`);
+    let meta = { bpm, keyscale, timesignature, duration };
+    const user = `# Caption\n${caption}\n\n# Lyric\n${lyrics}\n`;
     const uIds = this.tok.encode(chatPrompt(LM_SYSTEM, 'NO USER INPUT') + '<think>\n\n</think>\n\n');
     const nb = 4, blocks = [];
     // KV cache 留在 GPU：圖有 present_k/v（＝past＋new 串好）就讓它們輸出成 gpu-buffer、直接餵下一步。
@@ -241,38 +282,73 @@ export class AceStep {
     };
     const freeKv = kv => kv.forEach(x => x.gpu.forEach(t => t.dispose()));
     this.log(`作曲 LM：KV cache ${onGpu ? '留在顯示卡' : '在 CPU 串接'}`);
-    const n = Math.round(duration * CODE_HZ), rnd = mulberry32(seed ^ 0x5eed);
+    const rnd = mulberry32(seed ^ 0x5eed);
+    // 取樣一個 token：top-p（官方：在溫度之前，用原始 logits 的 softmax）→ 溫度。
+    // 機率小於 1e-9 的不可能擠進 top-p 的累積，先篩掉再排序（整串 15 萬個排序會慢很多）。
+    const takePick = (lg, offset, count, gp, ip) => {
+      let mx = -Infinity;
+      for (let i = 0; i < count; i++) { const v = lg[offset + i]; gp[i] = v; if (v > mx) mx = v; }
+      let z = 0, m = 0;
+      const floor = mx - 20.7;                         // exp(-20.7) ≈ 1e-9
+      for (let i = 0; i < count; i++) { const v = gp[i]; if (v > floor) { z += Math.exp(v - mx); ip[m++] = i; } }
+      if (!m) return 0;
+      const cand = ip.subarray(0, m).sort((a, b) => gp[b] - gp[a]);
+      let cum = 0, keep = 0;
+      while (keep < m) { cum += Math.exp(gp[cand[keep]] - mx) / z; keep++; if (cum > topP) break; }
+      let zt = 0;
+      const top = gp[cand[0]];
+      for (let i = 0; i < keep; i++) zt += Math.exp((gp[cand[i]] - top) / temperature);
+      let r = rnd() * zt, out = cand[keep - 1];
+      for (let i = 0; i < keep; i++) { r -= Math.exp((gp[cand[i]] - top) / temperature); if (r <= 0) { out = cand[i]; break; } }
+      return out;
+    };
+
+    // 第一階段（自動長度）：官方 CoT——讓 LM 自己想 bpm／長度／調性／拍號，停止於 </think>。
+    // CFG 這一段一定要關（cfg_scale > 1 會扭曲文字 logits：斷行、caption 被截斷）。
+    if (autoDuration) {
+      const kv = newKv();
+      let lg = await step(this.tok.encode(chatPrompt(LM_SYSTEM, user)), kv);
+      const gp = new Float64Array(lg.length), ip = new Int32Array(lg.length), out = [];
+      for (let i = 0; i < 220; i++) {
+        if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
+        const id = takePick(lg, 0, lg.length, gp, ip);
+        if (id === IM_END || id === EOT) break;
+        out.push(id);
+        if (onThink) onThink(Math.min(1, i / 60));
+        if (this.tok.decode(out).includes('</think>')) break;
+        lg = await step([id], kv);
+      }
+      freeKv(kv);
+      const thought = this.tok.decode(out);
+      this.thought = thought;                      // 測試用：把 LM 想的那段留下來
+      meta = mergeMeta(meta, parseThought(thought), true);
+      this.log(`AI 決定：${meta.duration} 秒、${meta.bpm} BPM、${meta.keyscale || '（調性未知）'}、${meta.timesignature}/4`);
+      if (cotOnly) {                            // 測試用：只想看「想」了什麼，不跑後面的音樂碼
+        await this.close('lm_'); this.embL = null;
+        return { codes: new Int32Array(0), meta };
+      }
+    }
+    const dur = Math.max(8, Math.min(240, Math.round(meta.duration || duration || 30)));
+    meta.duration = dur;
+    const cIds = this.tok.encode(chatPrompt(LM_SYSTEM, user) + `<think>\n${cotYaml(meta)}\n</think>\n\n`);
+    const n = Math.round(dur * CODE_HZ);
     const kc = newKv(), ku = newKv();
     let lc = await step(cIds, kc), lu = await step(uIds, ku);
     const codes = new Int32Array(n), g = new Float64Array(MAX_CODE), idx = new Int32Array(MAX_CODE);
     for (let t = 0; t < n; t++) {
       if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
       // CFG（只在 64000 個有效碼上；EOS 在到達目標數量前被擋掉，所以不用算）
-      let mx = -Infinity;
-      for (let i = 0; i < MAX_CODE; i++) { const v = lu[first + i] + cfgScale * (lc[first + i] - lu[first + i]); g[i] = v; if (v > mx) mx = v; }
-      // top-p（官方：在溫度之前，用原始 logits 的 softmax）。不用整串排序 64000 個：
-      // 機率小於 1e-9 的碼對累積 0.9 不可能有貢獻，先篩掉，只排剩下的（通常幾百到幾千個）
-      let z = 0, m = 0;
-      const floor = mx - 20.7;                         // exp(-20.7) ≈ 1e-9
-      for (let i = 0; i < MAX_CODE; i++) { const v = g[i]; if (v > floor) { z += Math.exp(v - mx); idx[m++] = i; } }
-      const cand = idx.subarray(0, m).sort((a, b) => g[b] - g[a]);
-      let cum = 0, keep = 0;
-      while (keep < m) { cum += Math.exp(g[cand[keep]] - mx) / z; keep++; if (cum > topP) break; }
-      // 溫度取樣（保留下來的那些）
-      let zt = 0;
-      const top = g[cand[0]];
-      for (let i = 0; i < keep; i++) zt += Math.exp((g[cand[i]] - top) / temperature);
-      let r = rnd() * zt, pick = cand[keep - 1];
-      for (let i = 0; i < keep; i++) { r -= Math.exp((g[cand[i]] - top) / temperature); if (r <= 0) { pick = cand[i]; break; } }
-      codes[t] = pick;
+      for (let i = 0; i < MAX_CODE; i++) g[i] = lu[first + i] + cfgScale * (lc[first + i] - lu[first + i]);
+      const code = takePick(g, 0, MAX_CODE, g, idx);
+      codes[t] = code;
       if (onCode) onCode(t + 1, n);
-      if (t + 1 < n) { const tid = [first + pick]; lc = await step(tid, kc); lu = await step(tid, ku); }
+      if (t + 1 < n) { const tid = [first + code]; lc = await step(tid, kc); lu = await step(tid, ku); }
     }
     void eos;
     freeKv(kc); freeKv(ku);
     await this.close('lm_');
     this.embL = null;                                  // LM 嵌入表 222 MB
-    return { codes, cIds, uIds };
+    return { codes, cIds, uIds, meta };
   }
 
   // 3. 音樂碼 → 25 Hz 提示 [T,64]
@@ -367,20 +443,26 @@ export class AceStep {
     return { left: l, right: r, peak: pk };
   }
 
-  // 一條龍：文字 → 整首歌
+  // 一條龍：文字 → 整首歌。
+  // 自動長度（autoDuration）：先讓 LM 自己想長度（CoT），文字條件要用「想出來的」那組 metas 編碼，
+  // 所以順序是 compose（含 CoT＋音樂碼）→ encode → DiT。長度不是使用者給的，T 要等 compose 回來才知道。
   async generate(o) {
-    const duration = Math.max(10, Math.min(240, +o.duration || 30));
-    const T = Math.max(Math.round(duration * LAT_HZ), 128);
     const prog = o.onProgress || (() => {});
     prog({ stage: 'encode', f: 0 });
-    const enc = await this.encode({ ...o, duration });
     prog({ stage: 'compose', f: 0 });
-    const { codes } = await this.compose({ ...o, duration, signal: o.signal, onCode: (i, n) => prog({ stage: 'compose', f: i / n }) });
+    const { codes, meta } = await this.compose({ ...o, signal: o.signal,
+      onThink: f => prog({ stage: 'encode', f: 0.7 * f }),
+      onCode: (i, n) => prog({ stage: 'compose', f: i / n }) });
+    const duration = Math.max(8, Math.min(240, Math.round(meta.duration || o.duration || 30)));
+    const T = Math.max(Math.round(duration * LAT_HZ), 128);
+    prog({ stage: 'encode', f: 0.7 });
+    const enc = await this.encode({ ...o, ...meta, duration });
+    prog({ stage: 'encode', f: 1 });
     const hints = await this.hints(codes, T);
     const noise = o.noise || randn(T * 64, mulberry32((o.seed || 0) ^ 0xd17));
     const lat = await this.diffuse({ ehs: enc.ehs, Le: enc.Le, hints, T, noise, signal: o.signal, onStep: (s, n) => prog({ stage: 'diffuse', f: s / n }) });
     const wav = await this.decode(lat, T, { onChunk: (i, n) => prog({ stage: 'decode', f: i / n }) });
     prog({ stage: 'done', f: 1 });
-    return { ...wav, codes, sampleRate: SR, duration: wav.left.length / SR };
+    return { ...wav, codes, meta, sampleRate: SR, duration: wav.left.length / SR };
   }
 }

@@ -43,6 +43,14 @@ f.addEventListener('load', () => {
       inst.checked = false; inst.dispatchEvent(new w.Event('change', { bubbles: true }));
       await new Promise(r => setTimeout(r, 100));
       say(`取消勾選：歌詞框 ${ly.disabled ? 'FAIL 還鎖著' : '解鎖 ✓'}`);
+      // 長度自動（預設）：勾著時滑桿鎖住、說明改成「交給 AI」
+      const auto = d.querySelector('[data-p="autoDur"]'), dur = d.querySelector('[data-p="duration"]');
+      say(`長度自動：預設 ${auto.checked ? '開 ✓' : 'FAIL 沒開'}｜滑桿 ${dur.disabled ? '鎖住 ✓' : 'FAIL 還能拉'}｜${d.querySelector('.acs-dur-v').textContent}`);
+      auto.checked = false; auto.dispatchEvent(new w.Event('change', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 100));
+      say(`關掉自動：滑桿 ${dur.disabled ? 'FAIL 還鎖著' : '可拉 ✓'}｜${d.querySelector('.acs-dur-v').textContent}`);
+      auto.checked = true; auto.dispatchEvent(new w.Event('change', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 100));
       // 等模型卡從「檢查中…」變成真正狀態（讀 IndexedDB 的 45 筆 meta，headless 下要幾秒）
       const card = d.querySelector('.acs-model');
       say(`剛開窗時產生按鈕 disabled（檢查中應該是 true）：${d.querySelector('.acs-go').disabled}`);

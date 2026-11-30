@@ -2632,5 +2632,12 @@ export const EN = {
  "勾了就不管下面寫什麼，一律送": "When checked, sends regardless of what's below",
  "・1 個音色・2.9 MB": "・1 instrument・2.9 MB",
  "・8 個音色・8.4 MB": "・8 instruments・8.4 MB",
- "純音樂（不要人聲）": "Instrumental (no vocals)"
+ "純音樂（不要人聲）": "Instrumental (no vocals)",
+ "長度由 AI 決定（通常 20–60 秒）大約要 1–6 分鐘 (Faster with a better GPU). You can keep editing the project while it generates.": "Length determined by AI (usually 20–60 sec), takes about 1–6 min. Faster with a better GPU. You can keep editing the project while it generates.",
+ "讓 AI 自己決定什麼時候結束（官方預設：先自己想 bpm／長度／調性／拍號）": "Let AI decide when to end (default: AI figures out BPM, length, key, and time signature on its own)",
+ "長度由 AI 決定（通常 20–60 秒）大約要": "Length determined by AI (usually 20–60 sec), takes about",
+ "已暫存 上午09:29": "Saved at 9:29 AM",
+ "交給 AI（自動）": "Let AI handle it (auto)",
+ "1–6 分鐘": "1–6 min",
+ "交給 AI": "Let AI handle it"
 };
