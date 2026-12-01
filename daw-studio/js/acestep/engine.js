@@ -232,7 +232,12 @@ export class AceStep {
     const { caption, lyrics, language = 'unknown', bpm, keyscale, timesignature, duration } = o;
     await this.init();
     const E = await this.embedText();
-    const tIds = this.tok.encode(SFT(INSTR_DIT, caption, metasText({ bpm, timesignature, keyscale, duration })), { eos: true }).slice(0, 256);
+    // 文字編碼器的序列長度被寫死在匯出的圖裡（68＝匯出時那句 caption 的 token 數），
+    // 餵別的長度會噴 "cannot be reshaped ... requested shape:{68,1}"。
+    // caption 都是短句，所以統一截斷／補齊到 68（用 <|endoftext|> 補）。
+    const TEXT_LEN = 68, PAD_ID = 151643;
+    const tIds = this.tok.encode(SFT(INSTR_DIT, caption, metasText({ bpm, timesignature, keyscale, duration })), { eos: true }).slice(0, TEXT_LEN);
+    while (tIds.length < TEXT_LEN) tIds.push(PAD_ID);
     const lIds = this.tok.encode(`# Languages\n${language}\n\n# Lyric\n${lyrics}<|endoftext|>`, { eos: true }).slice(0, 2048);
     let th;
     if (o.textHidden) th = this.f32(o.textHidden, [1, tIds.length, 1024]);          // 測試用：直接給文字向量
