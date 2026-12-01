@@ -142,10 +142,10 @@
   "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v2/ar_enc.onnx"
  },
  "ace-qwen3-text-f16": {
-  "name": "ACE-Step qwen3_text_f16.onnx（onnxconverter 版）",
+  "name": "ACE-Step qwen3_text_f16.onnx",
   "file": "qwen3_text_f16.onnx",
-  "size": 882599135,
-  "sha256": "bad6e897867da5d9b829f6622c625928671f8da57b08eceeb86052061780d968",
+  "size": 999538136,
+  "sha256": "d62f763e5a0bcbea9e8cf7cb98f4fa0642fb9291869d8ba71f6c284ce0932b66",
   "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/qwen3_text_f16.onnx",
   "license": "Apache-2.0（ACE-Step 1.5）",
   "group": "acestep-core",
