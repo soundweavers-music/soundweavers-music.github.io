@@ -792,17 +792,23 @@ def build_vocal_pages():
     ch_lookup = {c["num"]: c for c in chapters}
 
     def ch_range_html(start, end):
-        """Generate chapter list items for a range, with 'writing' placeholders."""
+        """Generate chapter list items for a range, with 'writing' placeholders.
+
+        右側標的是「這一章建議花幾小時」（字數換算，公式見 course_hours），
+        不是「已上線」——上不上線看有沒有連結就知道，讀者想先知道要投入多少時間。
+        """
         items = []
         idx_path = out_dir / "index.html"
+        factor = course_hours.factor_for("vocal")
         for num in range(start, end + 1):
             if num in ch_lookup:
                 c = ch_lookup[num]
+                hours = course_hours.study_hours(course_hours.cjk_count(c["raw"]), factor)
                 items.append(f"""<li class="chapter-item has-link">
           <a href="{resolve_url(idx_path, f'/vocal/{num}/')}">
             <span class="ch-num done">{num}</span>
             <span class="ch-title">第 {num} 章：{escape(c["title"])}</span>
-            <span class="ch-status ch-status-done">可閱讀</span>
+            <span class="ch-status ch-status-done">約 {hours:g} 小時</span>
           </a>
         </li>""")
             else:
@@ -816,31 +822,25 @@ def build_vocal_pages():
     bh = ch_range_html(1, 15)
     ah = ch_range_html(16, 50)
 
-    # Research columns: (filename, fallback_title)
-    research_columns = [
-        ("人聲共鳴聲學分析研究.md", "人聲頻率與共鳴的聲學分析 (Formants & Harmonics)"),
-        ("人聲修音聲學標準研究.md", "錄音室人聲後製與修音 (Vocal Tuning) 的聲學標準：歌手該如何配合？"),
-        ("Contemporary Pop Harmony Research.md", "當代流行音樂的和聲編排邏輯：從主旋律到多聲部交織"),
-        (None, "不同麥克風種類（動圈 vs 電容）對歌手發聲技巧的影響與反饋"),
-        (None, "流行聲樂教學的系統化與個人化：如何為不同音色的歌手制定訓練菜單"),
+    # 研究專欄：清單裡的編號就是 detail 頁的網址（/vocal/research/N/），所以
+    # 只放真的寫好的稿。還沒動筆的題目以前會印成「撰寫中」，等於把缺的東西
+    # 掛在牆上，現在直接不列。
+    research_drafts = [
+        "人聲共鳴聲學分析研究.md",
+        "人聲修音聲學標準研究.md",
+        "Contemporary Pop Harmony Research.md",
     ]
 
     research_items = []
     research_count = 0
-    for idx, (fname, fallback_title) in enumerate(research_columns, 1):
-        if fname:
-            rf = vocal_dir / fname
-            has_content = rf.exists()
-        else:
-            has_content = False
-
-        if has_content:
-            research_count += 1
-            raw = rf.read_text(encoding="utf-8")
-            title_line = raw.strip().split("\n")[0].lstrip("#").strip().strip("*")
-            research_items.append(f'<div class="research-item has-link"><a href="{resolve_url(out_dir / "index.html", f"/vocal/research/{idx}/")}" class="research-link"><div class="research-num">專欄{idx}</div><div class="research-title">{escape(title_line)}</div><span class="ch-status ch-status-done">可閱讀</span></a></div>')
-        else:
-            research_items.append(f'<div class="research-item"><div class="research-num">專欄{idx}</div><div class="research-title">{escape(fallback_title)}</div><span class="ch-status ch-status-writing" style="display:inline-block;margin-top:8px;">撰寫中</span></div>')
+    for idx, fname in enumerate(research_drafts, 1):
+        rf = vocal_dir / fname
+        if not rf.exists():
+            continue
+        research_count += 1
+        raw = rf.read_text(encoding="utf-8")
+        title_line = raw.strip().split("\n")[0].lstrip("#").strip().strip("*")
+        research_items.append(f'<div class="research-item has-link"><a href="{resolve_url(out_dir / "index.html", f"/vocal/research/{idx}/")}" class="research-link"><div class="research-num">專欄{idx}</div><div class="research-title">{escape(title_line)}</div><span class="ch-status ch-status-done">可閱讀</span></a></div>')
     research = "\n".join(research_items)
     vocal_ch, vocal_h = course_hours.course_stats("vocal")
 
@@ -858,7 +858,7 @@ def build_vocal_pages():
       <div class="vocal-tab-bar">
         <button class="vocal-tab-btn is-active" data-tab="beginner">🌱 初階篇 ({len(beginner)}/15)</button>
         <button class="vocal-tab-btn" data-tab="advanced">🌲 進階篇 ({len(advanced)}/35)</button>
-        <button class="vocal-tab-btn" data-tab="research">🔬 研究專欄 ({research_count}/5)</button>
+        <button class="vocal-tab-btn" data-tab="research">🔬 研究專欄 ({research_count})</button>
       </div>
 
       <div id="tab-beginner" class="vocal-tab-pane is-active">
@@ -1020,15 +1020,17 @@ def build_digitalmusic_pages():
     def lesson_range_html(start, end):
         items = []
         idx_path = out_dir / "index.html"
+        factor = course_hours.factor_for("digitalmusic")
         for n in range(start, end + 1):
             if n in lookup:
                 c = lookup[n]
                 if c["published"]:
+                    hours = course_hours.study_hours(course_hours.cjk_count(c["raw"]), factor)
                     items.append(f"""<li class="chapter-item has-link">
               <a href="{resolve_url(idx_path, f'/digitalmusic/{n}/')}">
                 <span class="ch-num done">{n}</span>
                 <span class="ch-title">{escape(c["title"])}</span>
-                <span class="ch-status ch-status-done">可閱讀</span>
+                <span class="ch-status ch-status-done">約 {hours:g} 小時</span>
               </a>
             </li>""")
                 else:
