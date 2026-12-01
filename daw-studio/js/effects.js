@@ -59,6 +59,26 @@ export const FX_TYPES = {
       listen: { label: '只聽齒音', min: 0, max: 1, step: 1, def: 0, toggle: true },
     },
   },
+  voice: {
+    name: 'Vocal 人聲／口播（綜合）', short: 'Vocal', custom: 'voice',
+    params: {
+      sex: { label: '聲線', min: 0, max: 1, step: 1, def: 1, choices: ['男聲', '女聲'] },
+      lowcut: { label: '低切', min: 40, max: 200, step: 5, def: 90, unit: 'Hz' },
+      body: { label: '厚度', min: -8, max: 8, step: 0.5, def: 0, unit: 'dB' },
+      presence: { label: '清楚度', min: -8, max: 8, step: 0.5, def: 0, unit: 'dB' },
+      air: { label: '空氣感', min: -8, max: 8, step: 0.5, def: 0, unit: 'dB' },
+      denoise: { label: '降噪', min: 0, max: 100, step: 1, def: 35, unit: '%' },
+      breath: { label: '去呼吸聲', min: 0, max: 100, step: 1, def: 35, unit: '%' },
+      deess: { label: '去齒音', min: 0, max: 18, step: 0.5, def: 6, unit: 'dB' },
+      deessFreq: { label: '齒音頻率', min: 3000, max: 11000, step: 100, def: 6500, unit: 'Hz' },
+      comp: { label: '壓縮', min: 0, max: 100, step: 1, def: 40, unit: '%' },
+      makeup: { label: '補償增益', min: 0, max: 18, step: 0.5, def: 3, unit: 'dB' },
+      vary: { label: '變音', min: 0, max: 7, step: 1, def: 0, choices: ['關', '機器人', '娃娃音', '男→女', '女→男', '低沉', '巨人', '外星'] },
+      varyMix: { label: '變音量', min: 0, max: 100, step: 1, def: 100, unit: '%' },
+      varyHQ: { label: '高品質（較慢、更準）', min: 0, max: 1, step: 1, def: 0, toggle: true },
+      output: { label: '輸出', min: -18, max: 6, step: 0.5, def: 0, unit: 'dB' },
+    },
+  },
   tune: {
     name: '人聲修音（音高校正）', short: '修音', custom: 'tune',
     params: {
@@ -443,7 +463,7 @@ export const FX_TYPES = {
 
 // 分類：新增效果器的選單照這個順序排；FX_ORDER 由分類攤平而來
 export const FX_CATS = [
-  { key: 'vocal', name: '人聲', types: ['tune', 'harm'] },
+  { key: 'vocal', name: '人聲', types: ['voice', 'tune', 'harm'] },
   { key: 'eq', name: '等化與濾波', types: ['eq', 'autofilter'] },
   { key: 'dyn', name: '動態（壓縮／限制／閘）', types: ['comp', 'mbcomp', 'limiter', 'gate', 'transient', 'deess'] },
   { key: 'dist', name: '破音與音色', types: ['sat', 'drive', 'bitcrush', 'ringmod', 'exciter'] },
@@ -779,6 +799,124 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
           // 這裡讀到的是「線性增益」訊號，換算成 dB 才是衰減量
           let m = 1; for (const v of probeBuf) if (v < m) m = v;
           return m > 0.0001 ? 20 * Math.log10(m) : -80;
+        },
+      };
+      break;
+    }
+    case 'voice': {
+      // 人聲／口播綜合：低切 → 降噪 → 去呼吸聲 → 去齒音 → 壓縮 → 三段 EQ →（變音）→ 輸出。
+      // 順序固定、參數少，使用者只要調「多重」就好；每個子效果都是既有的節點／worklet，
+      // 所以即時播放與離線輸出結果一致，延遲也由 fxLatency() 一併補償。
+      const input = ctx.createGain(), out = ctx.createGain();
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.Q.value = qDb(0.7071);
+      const mkGate = () => {
+        const g = { input: ctx.createGain(), output: ctx.createGain(), node: null };
+        try {
+          g.node = new AudioWorkletNode(ctx, 'zy-gate', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2] });
+          g.input.connect(g.node).connect(g.output);
+        } catch (_) { g.input.connect(g.output); }        // worklet 還沒好：直通，鏈不要斷
+        return g;
+      };
+      const dn = mkGate();                                // 降噪（全頻偵測）
+      const br = mkGate();                                // 去呼吸聲（偵測鏈只聽高頻）
+      // 去齒音：直接沿用獨立效果器那一套動態 EQ（偵測 → peaking 的 gain），相位乾淨
+      const de = buildFx(ctx, { id: 'voice-deess', type: 'deess', on: true,
+        params: { freq: 6500, range: 1.2, threshold: -30, amount: 6, listen: 0 } }, bpm, info);
+      const comp = ctx.createDynamicsCompressor();
+      const makeup = ctx.createGain();
+      const body = ctx.createBiquadFilter(); body.type = 'lowshelf'; body.frequency.value = 220;
+      const pres = ctx.createBiquadFilter(); pres.type = 'peaking'; pres.frequency.value = 3000; pres.Q.value = 1.0;
+      const air = ctx.createBiquadFilter(); air.type = 'highshelf'; air.frequency.value = 9000;
+      const outG = ctx.createGain();
+      const analyser = ctx.createAnalyser(); analyser.fftSize = 4096; analyser.smoothingTimeConstant = 0.75;
+      // 「自動對 EQ」要分析「還沒處理」的聲音，不然會追著自己的輸出跑
+      const pre = ctx.createAnalyser(); pre.fftSize = 4096; pre.smoothingTimeConstant = 0.7;
+      input.connect(pre);
+
+      input.connect(hp).connect(dn.input);
+      dn.output.connect(br.input);
+      br.output.connect(de.input);
+      de.output.connect(comp).connect(makeup).connect(body).connect(pres).connect(air);
+
+      // ── 變音 ──
+      // 只有「變音」不是關的時候才建（chainShape 會帶 V，開關時重建鏈，延遲補償才對得起來）。
+      // 串法：air → pitch worklet（顆粒移調）→ ring（乘上正弦波）→ 濕聲；
+      //       乾聲走同樣長度的延遲再交叉淡入，混 50% 不會有梳狀濾波。
+      // 高品質 = 更長的顆粒窗（100 ms）：音準更穩、代價是延遲更長。
+      const VARY = [
+        null,
+        { semis: 0, ring: 1.0, hz: 60 },      // 機器人：純環形調變
+        { semis: 7, ring: 0, hz: 60 },        // 娃娃音：整顆往上，共振峰跟著跑
+        { semis: 5, ring: 0, hz: 60 },        // 男→女
+        { semis: -5, ring: 0, hz: 60 },       // 女→男
+        { semis: -3, ring: 0, hz: 60 },       // 低沉
+        { semis: -7, ring: 0, hz: 60 },       // 巨人
+        { semis: 3, ring: 0.55, hz: 25 },     // 外星
+      ];
+      const varyWin = (P.varyHQ ? 0.10 : 0.045);
+      let vnode = null, ring = null, osc = null, oscG = null, dryDelay = null, dryG = null, wetG = null, varyOut = air;
+      if ((P.vary | 0) > 0) {
+        try {
+          vnode = new AudioWorkletNode(ctx, 'zy-pitch', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2] });
+        } catch (_) { vnode = null; }
+        if (vnode) {
+          ring = ctx.createGain();
+          osc = ctx.createOscillator(); osc.type = 'sine'; osc.frequency.value = 60;
+          oscG = ctx.createGain(); oscG.gain.value = 0;
+          osc.connect(oscG).connect(ring.gain); osc.start();
+          dryDelay = ctx.createDelay(0.5); dryDelay.delayTime.value = varyWin;
+          dryG = ctx.createGain(); wetG = ctx.createGain();
+          varyOut = ctx.createGain();
+          air.connect(dryDelay).connect(dryG).connect(varyOut);
+          air.connect(vnode).connect(ring).connect(wetG).connect(varyOut);
+        }
+      }
+      varyOut.connect(outG).connect(out);
+      out.connect(analyser);
+
+      fx = {
+        input, output: out, analyser, preAnalyser: pre,
+        set(p) {
+          hp.frequency.value = Math.max(20, p.lowcut);
+          // 降噪：門檻越低、比例越高＝壓得越乾淨
+          if (dn.node) {
+            const m = Math.max(0, Math.min(1, (p.denoise ?? 0) / 100));
+            const s = (k, v) => dn.node.parameters.get(k).setValueAtTime(v, 0);
+            s('threshold', -60 + m * 35); s('ratio', m < 0.02 ? 1 : 1 + m * 19); s('range', m * 60);
+            s('attack', 1); s('hold', 30); s('release', 150); s('sc_hp', 0);
+          }
+          // 去呼吸聲：偵測鏈高通 1.6 kHz，只在「安靜但有氣音」時往下壓
+          if (br.node) {
+            const m = Math.max(0, Math.min(1, (p.breath ?? 0) / 100));
+            const s = (k, v) => br.node.parameters.get(k).setValueAtTime(v, 0);
+            s('sc_hp', 1600); s('threshold', -55 + m * 18); s('ratio', 1.5 + m * 6); s('range', m * 20);
+            s('attack', 2); s('hold', 20); s('release', 220);
+          }
+          de.set({ freq: p.deessFreq, range: 1.2, threshold: -32, amount: p.deess, listen: 0 });
+          const c = Math.max(0, Math.min(1, (p.comp ?? 0) / 100));
+          comp.threshold.value = c < 0.02 ? 0 : -12 - c * 30;
+          comp.ratio.value = 1.5 + c * 6;
+          comp.knee.value = 6;
+          comp.attack.value = 0.005;
+          comp.release.value = 0.12;
+          makeup.gain.value = dbg(p.makeup || 0);
+          body.gain.value = p.body || 0;
+          pres.gain.value = p.presence || 0;
+          air.frequency.value = (p.sex | 0) === 0 ? 8000 : 9000;
+          air.gain.value = p.air || 0;
+          outG.gain.value = dbg(p.output || 0);
+          if (vnode) {
+            const v = VARY[Math.max(0, Math.min(VARY.length - 1, p.vary | 0))] || VARY[1];
+            vnode.parameters.get('semitones').value = v.semis;
+            vnode.parameters.get('cents').value = 0;
+            vnode.parameters.get('window').value = varyWin;
+            osc.frequency.value = v.hz;
+            ring.gain.value = 1 - v.ring;              // 環形調變深度：0 = 直通
+            oscG.gain.value = v.ring;
+            const mix = Math.max(0, Math.min(1, (p.varyMix ?? 100) / 100));
+            dryG.gain.value = Math.cos(mix * Math.PI / 2);
+            wetG.gain.value = Math.sin(mix * Math.PI / 2);
+          }
         },
       };
       break;
@@ -1993,6 +2131,11 @@ export function fxLatency(d) {
     return d.params.live ? TUNE_LIVE_LATENCY : AUTOTUNE_LATENCY;
   }
   if (d.type === 'harm') return HARMONY_LATENCY;
+  // 人聲綜合：壓縮固定 6 ms；開變音時再加上顆粒窗的延遲（乾聲也延同樣長度）
+  if (d.type === 'voice') {
+    const v = (d.params.vary | 0) > 0 ? (d.params.varyHQ ? 0.10 : 0.045) : 0;
+    return COMP_LATENCY + v;
+  }
   if (d.type === 'limiter') return LIMITER_LATENCY;   // look-ahead 5 ms
   // 瀏覽器的 DynamicsCompressor 固定有 6 ms 的預看延遲（實測 6.00 ms）
   if (d.type === 'comp' || d.type === 'mbcomp' || d.type === 'drumglue') return COMP_LATENCY;
@@ -2003,7 +2146,7 @@ export function fxLatency(d) {
 export const LIMITER_LATENCY = 0.005;
 // DynamicsCompressorNode 的固定延遲（Chrome 的 m_preDelayFrames = 6 ms）
 export const COMP_LATENCY = 0.006;
-export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver', 'sub']);
+export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver', 'sub', 'voice']);
 
 // ---------- Harmony 人聲和聲 ----------
 export const HARMONY_LATENCY = 0.032;
@@ -2097,7 +2240,9 @@ export function buildChain(ctx, list, bpm) {
 // 描述的「形狀」（有哪些效果器、開關狀態）：形狀變了要重建鏈，只有參數變就直接 set
 // 延遲長度也決定了鏈要不要重建（現場模式 16 ms ↔ 標準 32 ms）
 export const chainShape = list => (list || []).map(d => d.id + (d.on ? '+' : '-')
-  + (d.type === 'tune' && d.params.live ? 'L' : '')).join(',');
+  + (d.type === 'tune' && d.params.live ? 'L' : '')
+  // 人聲綜合：變音開關與「高品質」都會改變延遲，形狀要跟著變，鏈才會重建
+  + (d.type === 'voice' && (d.params.vary | 0) > 0 ? 'V' + (d.params.varyHQ ? 'H' : '') : '')).join(',');
 
 export function fmtParam(def, v, bpm) {
   if (def.toggle) return v ? '開' : '關';

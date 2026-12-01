@@ -16,6 +16,9 @@ class Gate extends AudioWorkletProcessor {
       { name: 'hold', defaultValue: 40, minValue: 0, maxValue: 500, automationRate: 'k-rate' },
       { name: 'release', defaultValue: 120, minValue: 1, maxValue: 3000, automationRate: 'k-rate' },
       { name: 'range', defaultValue: 60, minValue: 0, maxValue: 120, automationRate: 'k-rate' },
+      // 偵測鏈的高通：0 = 全頻（一般噪音閘）。人聲的「去呼吸聲」設 1500 Hz 左右，
+      // 只看氣音那種高頻成分，才不會把講話的低頻尾音一起關掉。
+      { name: 'sc_hp', defaultValue: 0, minValue: 0, maxValue: 8000, automationRate: 'k-rate' },
     ];
   }
   constructor() {
@@ -25,6 +28,7 @@ class Gate extends AudioWorkletProcessor {
     this.holdLeft = 0;
     this.grMax = 0;
     this.frames = 0;
+    this.hp = [{ x1: 0, y1: 0 }, { x1: 0, y1: 0 }];   // 偵測用的高通狀態（左右各一）
   }
   process(inputs, outputs, p) {
     const inp = inputs[0], out = outputs[0];
@@ -36,11 +40,20 @@ class Gate extends AudioWorkletProcessor {
     const holdN = Math.round(p.hold[0] / 1000 * sampleRate);
     // ratio ≥ 19.5 視為硬閘；否則衰減比例 = 1 − 1/ratio
     const slope = ratio >= 19.5 ? 1 : 1 - 1 / ratio;
+    // 一階高通係數（只在 sc_hp > 0 時作用）
+    const hpf = p.sc_hp[0];
+    const aHp = hpf > 0 ? 1 / (1 + 2 * Math.PI * hpf / sampleRate) : 1;
     for (let i = 0; i < len; i++) {
       let peak = 0;
       for (let c = 0; c < nCh; c++) {
         // 單聲道輸入時，第二聲道沿用第一聲道（不能當成 0，否則右邊會變靜音）
-        const x = inp.length ? inp[Math.min(c, inp.length - 1)][i] : 0;
+        let x = inp.length ? inp[Math.min(c, inp.length - 1)][i] : 0;
+        if (hpf > 0) {
+          const st = this.hp[Math.min(c, 1)];
+          const y = aHp * (st.y1 + x - st.x1);
+          st.x1 = x; st.y1 = y;
+          x = y;
+        }
         const a = x < 0 ? -x : x;
         if (a > peak) peak = a;
       }

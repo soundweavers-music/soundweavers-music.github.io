@@ -84,6 +84,9 @@ const PATHS = {
   stereodelay: `<path d="M2.4 4.2v4M5 4.2v2.6M7.6 4.2v1.4"/>
               <path d="M8.4 11.8v-4M11 11.8v-2.6M13.6 11.8V10" stroke-opacity=".75"/>
               <path d="M1.6 8h12.8" stroke-opacity=".22"/>`,
+  // 人聲／口播：麥克風＋底座
+  voice: `<rect x="6" y="1.8" width="4" height="7" rx="2"/>
+          <path d="M3.6 7.4a4.4 4.4 0 0 0 8.8 0M8 11.8v2.4M5.6 14.2h4.8"/>`,
   // 工具：推桿與箭頭
   utility: `<path d="M3.4 12.6V3.4M8 12.6V3.4M12.6 12.6V3.4"/>
            <path d="M1.8 9h3.2M6.4 6h3.2M11 10.6h3.2" stroke-opacity=".9"/>`,

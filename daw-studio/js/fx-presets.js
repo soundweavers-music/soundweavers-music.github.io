@@ -9,6 +9,11 @@ const eq = (over, output = 0) => {
   return { bands, output };
 };
 
+// 人聲／口播：預設值是「整組覆蓋」，所以從完整的一份出發，只覆蓋要動的欄位
+const VOICE_BASE = { sex: 1, lowcut: 90, body: 0, presence: 0, air: 0, denoise: 35, breath: 35,
+  deess: 6, deessFreq: 6500, comp: 40, makeup: 3, vary: 0, varyMix: 100, varyHQ: 0, output: 0 };
+const vx = over => ({ ...VOICE_BASE, ...over });
+
 export const PRESETS = {
   eq: [
     { group: '基本', name: '平直（重設）', params: eq({}), tip: '所有頻段歸零。' },
@@ -249,6 +254,28 @@ export const PRESETS = {
     { group: '常用', name: '單聲道檢查', params: { gain: 0, pan: 0, phase: 0, mono: 1 }, tip: '按鈕開著就是在聽 MONO，關掉就恢復。' },
     { group: '常用', name: '左右相位反轉（找問題）', params: { gain: 0, pan: 0, phase: 3, mono: 0 }, tip: '兩邊都反相時，跟其他軌疊在一起會互相抵消 → 用來檢查相位。' },
     { group: '常用', name: '衰減 6 dB', params: { gain: -6, pan: 0, phase: 0, mono: 0 }, tip: '' },
+  ],
+  // ── 人聲／口播綜合 ────────────────────────────────────────
+  voice: [
+    { group: '口播', name: '男聲口播', params: vx({ sex: 0, lowcut: 80, body: 2, presence: 1.5, air: 1, comp: 45, makeup: 4 }),
+      tip: '低頻留一點胸腔厚度，壓縮 45% 把句子的落差收整齊。' },
+    { group: '口播', name: '女聲口播', params: vx({ sex: 1, lowcut: 100, body: 0, presence: 2.5, air: 2, comp: 40, makeup: 3 }),
+      tip: '女聲的清楚度在 3 kHz 附近，空氣感多一點會更近。' },
+    { group: '口播', name: '電台／播客', params: vx({ comp: 80, makeup: 7, presence: 3, denoise: 45 }),
+      tip: '壓得很平、音量很穩，適合長時間聽的節目。' },
+    { group: '口播', name: '訪談（兩人一麥）', params: vx({ comp: 55, makeup: 5, denoise: 50, breath: 45, deess: 7 }),
+      tip: '距離不固定時壓縮多一些，降噪與去呼吸也開重一點。' },
+    { group: '歌唱', name: '乾淨人聲', params: vx({ denoise: 15, breath: 20, deess: 5, comp: 30, makeup: 2, air: 1.5 }),
+      tip: '唱歌不要壓太扁；只處理底噪與齒音，其他留給混音。' },
+    { group: '效果', name: '電話／對講機', params: vx({ lowcut: 300, air: -8, presence: 4, body: -4, comp: 70 }),
+      tip: '300 Hz 以下與高頻都切掉，只留 300 Hz–4 kHz 的「話筒聲」。' },
+    { group: '變音', name: '機器人', params: vx({ vary: 1 }), tip: '環形調變把音高抹掉，只剩金屬感的機械聲。' },
+    { group: '變音', name: '娃娃音', params: vx({ sex: 1, vary: 2 }), tip: '整顆往上 7 個半音，共振峰跟著跑（像卡通人物）。' },
+    { group: '變音', name: '男→女', params: vx({ sex: 1, vary: 3, lowcut: 100 }), tip: '往上 5 個半音；再用低切與清楚度修掉原本男聲的厚度。' },
+    { group: '變音', name: '女→男', params: vx({ sex: 0, vary: 4, body: 3 }), tip: '往下 5 個半音，厚度加一點會更像男生。' },
+    { group: '變音', name: '低沉旁白', params: vx({ sex: 0, vary: 5, lowcut: 70, body: 4 }), tip: '往下 3 個半音＋厚度，電影預告那種旁白。' },
+    { group: '變音', name: '巨人', params: vx({ sex: 0, vary: 6, body: 6, lowcut: 60 }), tip: '往下 7 個半音，怪獸或巨人。' },
+    { group: '變音', name: '外星人', params: vx({ vary: 7 }), tip: '上 3 個半音＋一點環形調變，聽起來像科幻片的通訊。' },
   ],
 };
 

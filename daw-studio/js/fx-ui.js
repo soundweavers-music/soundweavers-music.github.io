@@ -10,6 +10,7 @@ import { harmEditor } from './harmony-ui.js';
 import { widthEditor } from './width-ui.js';
 import { reverbEditor } from './reverb-ui.js';
 import { mbcompEditor } from './mbcomp-ui.js';
+import { voiceEditor } from './voice-ui.js';
 import { showMenu, showMenuCols } from './menu.js';
 import { fxIcon } from './fx-icons.js';
 import { fxVisual } from './fx-visual.js';
@@ -181,9 +182,9 @@ export function openFxPanel(owner, fxId) {
   panels.set(fxId, panel);
   raise(panel);
   panel.addEventListener('pointerdown', () => raise(panel), true);
-  const wide = d.type === 'eq' || d.type === 'tune' || d.type === 'harm' || d.type === 'reverb' || d.type === 'width' || d.type === 'mbcomp';
+  const wide = d.type === 'eq' || d.type === 'tune' || d.type === 'harm' || d.type === 'reverb' || d.type === 'width' || d.type === 'mbcomp' || d.type === 'voice';
   panel.className = 'fx-panel' + (wide ? ' wide' : T.custom ? '' : ' vis')
-    + (d.type === 'tune' ? ' tune' : d.type === 'harm' ? ' harm' : d.type === 'reverb' ? ' reverb' : d.type === 'width' ? ' width' : d.type === 'mbcomp' ? ' mb' : '');
+    + (d.type === 'tune' ? ' tune' : d.type === 'harm' ? ' harm' : d.type === 'reverb' ? ' reverb' : d.type === 'width' ? ' width' : d.type === 'mbcomp' ? ' mb' : d.type === 'voice' ? ' voice' : '');
   panel.innerHTML = `
     <div class="fx-head"><span class="fx-title">${T.name}</span><span class="fx-owner"></span>
       <button class="tbtn ghost fx-onoff">${d.on ? '啟用中' : '已停用'}</button><button class="tbtn ghost fx-x" title="關閉 (Esc)">✕</button></div>
@@ -211,7 +212,8 @@ export function openFxPanel(owner, fxId) {
     ${d.type === 'reverb' ? '<p class="fx-note">左邊是空間剖面（音源、聽者、第一次反射），右邊是衰減曲線：綠色是低頻、藍色是高頻，兩條分開就是「高頻衰減」在做的事。放在 <b>Bus</b> 上、濕度 100% 可以讓好幾軌共用同一個空間，比每軌各掛一個省電腦資源。</p>' : ''}
     ${d.type === 'harm' ? '<p class="fx-note">和聲只適合<b>單一旋律</b>的人聲（獨唱、清唱），延遲約 32 ms，播放與輸出時自動補償。<b>依和弦</b>時和聲只會落在和弦音上，最不容易唱到「不和諧」的音；<b>段落模式</b>開啟後，只有在時間軸上的段落裡才有和聲。這個效果器自己會輸出主唱，不要再另外加濕度。</p>' : ''}
     ${d.type === 'pitch' ? '<p class="fx-note">即時移調適合做和聲、雙重人聲、八度疊加等效果，音準會有輕微顫動。<b>要把整段伴奏或人聲轉調</b>，請在片段上按右鍵選「升降音…」，用高品質演算法重新計算，音準準確。</p>' : ''}
-    ${d.type === 'deess' ? '<p class="fx-note">打開「只聽齒音」，邊播放邊調「齒音頻率」，找到最刺耳的位置後再關掉。衰減量通常 3–8 dB 就夠，壓太多會像大舌頭。</p>' : ''}`;
+    ${d.type === 'deess' ? '<p class="fx-note">打開「只聽齒音」，邊播放邊調「齒音頻率」，找到最刺耳的位置後再關掉。衰減量通常 3–8 dB 就夠，壓太多會像大舌頭。</p>' : ''}
+    ${d.type === 'voice' ? '<p class="fx-note">一台抵一整排：低切、降噪、去呼吸聲、去齒音、壓縮、三段 EQ 與變音都照固定順序接好，只要調「多重」。<b>自動對 EQ</b> 要在播放這段聲音時按（分析的是還沒處理的輸入）。記得把它放在這一軌效果器的<b>第一格</b>。</p>' : ''}`;
   panel.querySelector('.fx-owner').textContent = ownerName(owner) || '';
   document.body.appendChild(panel);
   // 可以拉大：右下角的把手；大小依效果器類型記住
@@ -242,7 +244,7 @@ export function openFxPanel(owner, fxId) {
   if (saved && !keepPos) panel.classList.add('sized');
   if (keepPos) { Object.assign(panel.style, keepPos); if (keepPos.height) panel.classList.add('sized'); }
   else {
-    const w = d.type === 'eq' ? 640 : d.type === 'tune' ? 720 : d.type === 'harm' ? 780 : d.type === 'reverb' ? 620 : d.type === 'width' ? 600 : d.type === 'mbcomp' ? 660 : T.custom ? 420 : 488;
+    const w = d.type === 'eq' ? 640 : d.type === 'tune' ? 720 : d.type === 'harm' ? 780 : d.type === 'reverb' ? 620 : d.type === 'width' ? 600 : d.type === 'mbcomp' ? 660 : d.type === 'voice' ? 660 : T.custom ? 420 : 488;
     // 新開的面板錯開一點，不要整個疊在前一個上面
     const n = panels.size - 1, off = (n % 8) * 28;
     panel.style.left = Math.max(10, Math.min(innerWidth - w - 10, innerWidth / 2 - w / 2 + off)) + 'px';
@@ -311,6 +313,12 @@ export function openFxPanel(owner, fxId) {
   }
   if (T.custom === 'mbcomp') {
     const ed = mbcompEditor(owner, d, live => { store.dirty = true; if (live) store.emit('fx-live', {}); else store.changed('fx'); });
+    panel.querySelector('.fx-custom').appendChild(ed);
+    panel._eq = ed;
+    panel._params = d.params; panel._on = d.on;
+  }
+  if (T.custom === 'voice') {
+    const ed = voiceEditor(owner, d, live => { store.dirty = true; if (live) store.emit('fx-live', {}); else store.changed('fx'); });
     panel.querySelector('.fx-custom').appendChild(ed);
     panel._eq = ed;
     panel._params = d.params; panel._on = d.on;
