@@ -25,12 +25,13 @@ const SFT = (instr, cap, metas) => `# Instruction\n${instr}\n\n# Caption\n${cap}
 export const INSTR_COVER = 'Generate audio semantic tokens based on the given conditions:';
 export const INSTR_DIT = INSTR_COVER;   // 別名：呼叫端沿用 INSTR_DIT 這個名字
 const LM_SYSTEM = '# Instruction\nGenerate audio semantic tokens based on the given conditions:\n\n';
-// 文字編碼器：int8（q8，474 MB）。原本用 fp16（953 MB，2026-11-30 重匯、cosine 驗過），
-// 但瀏覽器建 session 時要的 arena 約是檔案大小 × 2（≈1.9 GB），實機與 headless 都配不出來、
-// onnxruntime-web 只丟一個數字。換成 int8 後需求降到約 0.95 GB，再撐不住還有 open() 的
-// 省記憶體模式（關掉 memPattern／CPU arena）可以再砍半。
-// 換檔前一定要跑 work/_textenc_f16_check.py／q8_check.py（Python + 官方 Qwen3 對照）。
-export const TEXT_ENCODER = 'qwen3_text_q8.onnx';
+// 文字編碼器：fp16，882 MB，**用 onnxconverter／onnxruntime 轉出來的**（keep_io_types，
+// I/O 保持 fp32、邊界插 Cast）。先前兩顆都不能用：
+//   - torch 內直接 .half() 匯出的 f16：onnxruntime-web 1.22 建不起 session（只回一串數字）
+//   - int8（q8，474 MB）：同樣建不起來
+// 實機驗證：舊的 converter 版 f16 在瀏覽器跑得起來，所以回到這個寫法。
+// 換檔前一定要跑 work/_textenc_f16_check.py（Python + 官方 Qwen3 對照，cosine > 0.999）。
+export const TEXT_ENCODER = 'qwen3_text_f16.onnx';
 
 // ── 小工具 ──
 export function mulberry32(seed) {

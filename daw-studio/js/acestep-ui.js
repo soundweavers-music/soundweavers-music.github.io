@@ -230,9 +230,10 @@ async function renderModel() {
       why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
   }
   const keys = await ZM.groupKeys(GROUP);
-  // 舊的 fp16 文字編碼器（953 MB）已經不在清單裡，改成 int8：清掉它，別讓它繼續佔空間。
+  // 不在清單裡的舊文字編碼器（q8／舊 f16）清掉，別讓它們繼續佔空間。
   // 只在「清單裡真的沒有它」時才刪，避免又出現上次那種刪掉剛裝好的檔的狀況。
-  if (!keys.includes('ace-qwen3-text-f16')) await ZM.del('ace-qwen3-text-f16').catch(() => {});
+  for (const k of ['ace-qwen3-text-q8', 'ace-qwen3-text-f16'])
+    if (!keys.includes(k)) await ZM.del(k).catch(() => {});
   // 這裡以前會刪掉 ace-qwen3-text-f16（q8 時期留下的清理）。但清單現在又回到 f16，
   // 結果每次打開視窗都把剛裝好的 953 MB 砍掉，卡片永遠停在「繼續安裝」。
   // 版本對不上時 status() 會自己判成「要更新」，不需要在這裡硬刪。
