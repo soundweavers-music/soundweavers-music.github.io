@@ -64,6 +64,24 @@ export async function saveProject(saveAs = false) {
   store.emit('saved', {});
 }
 
+// 自動存檔：使用者按過一次「儲存」（有 fileHandle）之後，改動停手幾秒就寫回同一個檔案。
+// 沒有 fileHandle（還沒存過、或瀏覽器不支援）就什麼都不做——IndexedDB 暫存本來就會接手。
+export async function autoSave() {
+  if (!fileHandle || !store.dirty || store.saving) return;
+  store.saving = true;
+  try {
+    const blob = await packProject();
+    const w = await fileHandle.createWritable();
+    await w.write(blob); await w.close();
+    store.dirty = false;
+    store.emit('autosaved', {});
+  } catch (e) {
+    console.warn('自動存檔失敗', e);       // 權限被收回、檔案被搬走…下一次改動會再試
+  } finally {
+    store.saving = false;
+  }
+}
+
 async function decodeWav(ctx, arrayBuf) {
   return ctx.decodeAudioData(arrayBuf);
 }

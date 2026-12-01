@@ -6,7 +6,7 @@ import { initArrange, render as renderArrange, updatePlayhead, followPlayhead, d
   duplicateSelected, selectAll, nudgeSelected, consumeImportAt, toggleTrackFlag } from './arrange.js';
 import { initMixer, showMixer, tickMeters, stripFor, relayoutFaders } from './mixer.js';
 import { saveProject, pickAndOpenProject, openProjectFile, autosave, readAutosave, restoreAutosave,
-  clearAutosave, importAudioFiles, resetHandle, canSaveInPlace } from './project-io.js';
+  clearAutosave, importAudioFiles, resetHandle, canSaveInPlace, autoSave } from './project-io.js';
 import { exportAudio } from './exporter.js';
 import { importChordFile } from './chord-import.js';
 import { exportVideoMp4 } from './video-export.js';
@@ -1168,3 +1168,8 @@ setTimeout(function tryStart() {
   if (d && d.open) { setTimeout(tryStart, 400); return; }
   maybeShowStart();
 }, 700);
+
+// 自動存檔（寫回你上次選的 .zyproj 檔）：改動停手 5 秒就存一次。
+// 只在「用檔案選擇器存過一次」之後有效；沒有的話本來就有 IndexedDB 暫存接手。
+let _autoSaveT = 0;
+store.on('changed', () => { clearTimeout(_autoSaveT); _autoSaveT = setTimeout(autoSave, 5000); });
