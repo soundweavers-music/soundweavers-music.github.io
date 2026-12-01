@@ -307,6 +307,12 @@ function finish(err, res, aborted) {
   if (err) {
     $('.acs-st').textContent = ''; $('.acs-run').hidden = true;
     const raw = String(err.message || err);
+    // 模型檔不在這台瀏覽器裡（例如清單換過檔）：重新整理上面的安裝卡，直接叫使用者按安裝
+    if (raw.includes('還沒安裝')) {
+      renderModel().catch(() => {});
+      toast('AI 作曲需要先下載模型：按視窗上方那張卡片的一鍵安裝，裝完再產生一次', 'warn');
+      return;
+    }
     // onnxruntime-web 的 wasm 後端出錯時常常只丟一串數字，補一句人看得懂的話
     const hint = /(?:^|：)\s*\d{6,}$/.test(raw)
       ? '（瀏覽器只回了錯誤碼：多半是這個後端跑不動這個模型或記憶體不足，請把整行訊息回報給我們）' : '';
