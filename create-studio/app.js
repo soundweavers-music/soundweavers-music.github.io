@@ -94,8 +94,10 @@
       box.dataset.mounted = '1';
       await ZM.mountSet(box, GROUP, {
         title: '音樂創作模型（ACE-Step 1.5）',
+        titleEn: 'Music creation model (ACE-Step 1.5)',
         license: 'Apache-2.0',
         why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。',
+        whyEn: 'Downloaded once; afterwards it lives in this browser and nothing connects. Chrome or Edge recommended, with at least 5 GB of free disk space.',
       });
     }
     const keys = await ZM.groupKeys(GROUP);

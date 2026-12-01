@@ -7,6 +7,8 @@
   "url": "https://huggingface.co/nextdoor20250726/zhiyin-models/resolve/main/funasr_nano.onnx",
   "license": "Apache-2.0（FunAudioLLM）",
   "note": "歌詞自動辨識（/tools/lrc/）與配音剪輯（/tools/dubbing/）共用同一顆模型。",
+  "nameEn": "Fun-ASR-Nano speech recognition",
+  "noteEn": "One model shared by the lyrics tool (/tools/lrc/) and the dubbing editor (/tools/dubbing/).",
   "mirror": "https://github.com/soundweavers-music/soundweavers-music.github.io/releases/download/models-v1/funasr_nano.onnx"
  },
  "melotts-zh": {

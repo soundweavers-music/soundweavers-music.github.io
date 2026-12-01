@@ -21,6 +21,13 @@
   var PARALLEL = 2;              // 同時下載幾個檔：太多會吃記憶體（每個檔下載完整個留在記憶體裡驗雜湊）
   var dbp = null, manp = null;
 
+  // 英文頁（<html lang="en">，例如 /en/tools/create/）用英文介面；中文頁與 /hans/ 維持中文。
+  // 這裡自己判斷、而不是交給 assets/i18n-runtime.js：那支只換靜態文字節點，
+  // 換不到進度、錯誤訊息這種當場組出來的句子。
+  // 呼叫端可以另外給 titleEn／whyEn；manifest 的模型名稱可用 nameEn。
+  var EN = /^en\b/i.test(document.documentElement.lang || "");
+  function T(zh, en) { return EN ? en : zh; }
+
   // ── IndexedDB ──
   function db() {
     if (dbp) return dbp;
@@ -137,7 +144,7 @@
   function download(key, entry, onBytes, signal) {
     var urls = [entry.url].concat(entry.mirror ? [entry.mirror] : []);
     function tryUrl(i) {
-      if (i >= urls.length) return Promise.reject(new Error("連不上下載伺服器"));
+      if (i >= urls.length) return Promise.reject(new Error(T("連不上下載伺服器", "Cannot reach the download server")));
       return fetch(urls[i], { signal: signal, cache: "no-store" }).then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);
         if (!r.body || !r.body.getReader) return r.arrayBuffer().then(function (b) { onBytes(b.byteLength); return b; });
@@ -168,11 +175,15 @@
     }
     return tryUrl(0).then(function (b) {
       if (entry.size && b.byteLength !== entry.size)
-        throw new Error(entry.file + " 下載不完整（" + fmtSize(b.byteLength) + " / " + fmtSize(entry.size) + "）");
+        throw new Error(entry.file + T(" 下載不完整（", " — download incomplete (")
+          + fmtSize(b.byteLength) + " / " + fmtSize(entry.size) + T("）", ")"));
       return sha256(b).then(function (h) {
-        if (entry.sha256 && h !== entry.sha256) throw new Error(entry.file + " 的 SHA-256 不符（檔案壞了），請再按一次安裝");
+        if (entry.sha256 && h !== entry.sha256)
+          throw new Error(entry.file + T(" 的 SHA-256 不符（檔案壞了），請再按一次安裝",
+                                          " — SHA-256 mismatch (the file is damaged); press install again"));
         return put(key, b, { size: b.byteLength, sha256: h }).catch(function (e) {
-          throw new Error("存不進瀏覽器（空間不足？）：" + (e && e.message ? e.message : e));
+          throw new Error(T("存不進瀏覽器（空間不足？）：", "Could not store it in this browser (out of space?): ")
+            + (e && e.message ? e.message : e));
         });
       });
     });
@@ -194,7 +205,10 @@
       return Promise.all([pre, est]).then(function (y) {
         var e = y[1];
         if (e && e.quota && e.quota - (e.usage || 0) < totalBytes * 1.05)
-          throw new Error("瀏覽器可用空間不夠：需要 " + fmtSize(totalBytes) + "，只剩 " + fmtSize(e.quota - (e.usage || 0)) + "。請清出硬碟空間，或改用 Chrome／Edge。");
+          throw new Error(T("瀏覽器可用空間不夠：需要 " + fmtSize(totalBytes) + "，只剩 " + fmtSize(e.quota - (e.usage || 0))
+              + "。請清出硬碟空間，或改用 Chrome／Edge。",
+              "Not enough free space in the browser: " + fmtSize(totalBytes) + " needed, only "
+              + fmtSize(e.quota - (e.usage || 0)) + " left. Free up disk space, or use Chrome / Edge."));
         var errors = [];
         function worker() {
           var k = todo.shift();
@@ -222,7 +236,10 @@
         for (var i = 0; i < Math.min(PARALLEL, total); i++) ws.push(worker());
         return Promise.all(ws).then(function () {
           onProgress2({ done: done, total: total, bytes: bytes, totalBytes: totalBytes, phase: errors.length ? "error" : "done" });
-          if (errors.length) throw new Error("有 " + errors.length + " 個檔沒裝好（已裝好的會保留，再按一次只補缺的）：\n" + errors.slice(0, 4).join("\n"));
+          if (errors.length) throw new Error(T(
+            "有 " + errors.length + " 個檔沒裝好（已裝好的會保留，再按一次只補缺的）：\n",
+            errors.length + " file(s) did not install (what is already installed is kept; pressing again only fetches what is missing):\n")
+            + errors.slice(0, 4).join("\n"));
           return status(keys);
         });
       });
@@ -241,10 +258,10 @@
           var k = byName[f.name];
           if (!k) { skipped++; return; }
           var e = all[k];
-          if (e.size && f.size !== e.size) { bad.push(f.name + " 大小不對"); return; }
+          if (e.size && f.size !== e.size) { bad.push(f.name + T(" 大小不對", " — wrong file size")); return; }
           return f.arrayBuffer().then(function (b) {
             return sha256(b).then(function (h) {
-              if (e.sha256 && h !== e.sha256) { bad.push(f.name + " 的 SHA-256 不符"); return; }
+              if (e.sha256 && h !== e.sha256) { bad.push(f.name + T(" 的 SHA-256 不符", " — SHA-256 mismatch")); return; }
               return put(k, b, { size: b.byteLength, sha256: h }).then(function () { ok++; emit({ key: k, installed: true }); });
             });
           });
@@ -291,13 +308,13 @@
     el.classList.add("zmodel");
     el.innerHTML = '' +
       '<div class="zmodel-top"><b class="zmodel-name"></b><span class="zmodel-meta"></span>' +
-      '<span class="zmodel-state">檢查中…</span></div>' +
+      '<span class="zmodel-state">' + T("檢查中…", "Checking…") + '</span></div>' +
       '<div class="zmodel-bar" hidden><i></i></div><div class="zmodel-prog" hidden></div>' +
       '<div class="zmodel-act">' +
-      '  <button type="button" class="zmodel-btn primary zmodel-go" hidden>一鍵安裝</button>' +
-      '  <button type="button" class="zmodel-btn zmodel-stop" hidden>暫停</button>' +
-      '  <button type="button" class="zmodel-btn zmodel-del" hidden>移除</button>' +
-      '  <button type="button" class="zmodel-btn link zmodel-pick">連不上？改用已下載的檔案…</button>' +
+      '  <button type="button" class="zmodel-btn primary zmodel-go" hidden>' + T("一鍵安裝", "Install") + '</button>' +
+      '  <button type="button" class="zmodel-btn zmodel-stop" hidden>' + T("暫停", "Pause") + '</button>' +
+      '  <button type="button" class="zmodel-btn zmodel-del" hidden>' + T("移除", "Remove") + '</button>' +
+      '  <button type="button" class="zmodel-btn link zmodel-pick">' + T("連不上？改用已下載的檔案…", "Can’t connect? Use files you already have…") + '</button>' +
       '</div>' +
       '<p class="zmodel-err" hidden></p><p class="zmodel-note"></p>' +
       '<input type="file" class="zmodel-file" multiple hidden>';
@@ -316,20 +333,29 @@
         var ready = !st.missing.length;
         var partial = st.have.length && !ready;
         if (!busy) {
-          setState(ready ? "已安裝" : st.stale.length ? "要更新" : partial ? "裝了 " + st.have.length + "/" + keys.length : "未安裝",
+          setState(ready ? T("已安裝", "Installed")
+            : st.stale.length ? T("要更新", "Update available")
+            : partial ? T("裝了 ", "") + st.have.length + "/" + keys.length + T("", " installed")
+            : T("未安裝", "Not installed"),
                    ready ? "ok" : st.stale.length || partial ? "busy" : "");
           goB.hidden = ready;
-          goB.textContent = st.stale.length ? "更新（" + fmtSize(st.missingBytes) + "）"
-            : partial ? "繼續安裝（還要 " + fmtSize(st.missingBytes) + "）" : "一鍵安裝（" + fmtSize(st.missingBytes) + "）";
+          goB.textContent = st.stale.length ? T("更新（" + fmtSize(st.missingBytes) + "）", "Update (" + fmtSize(st.missingBytes) + ")")
+            : partial ? T("繼續安裝（還要 " + fmtSize(st.missingBytes) + "）", "Resume (" + fmtSize(st.missingBytes) + " left)")
+            : T("一鍵安裝（" + fmtSize(st.missingBytes) + "）", "Install (" + fmtSize(st.missingBytes) + ")");
           delB.hidden = !st.have.length;
           bar.hidden = prog.hidden = true;
         }
-        metaEl.textContent = (keys.length > 1 ? keys.length + " 個檔・" : "") + fmtSize(st.bytes) + (opts.license ? "・" + opts.license : "");
+        metaEl.textContent = (keys.length > 1 ? T(keys.length + " 個檔・", keys.length + " files · ") : "")
+          + fmtSize(st.bytes) + (opts.license ? T("・", " · ") + opts.license : "");
+        var why = (EN && opts.whyEn) || opts.why || "";
         note.innerHTML = ready
-          ? "已存在這個瀏覽器裡（IndexedDB），之後開啟不用再下載，也不會連網。"
-          : (opts.why ? opts.why + "<br>" : "") +
-            "第一次使用要下載一次（" + fmtSize(st.missingBytes) + "，來源 Hugging Face），每個檔都會驗證 SHA-256。" +
-            "中途斷線沒關係，再按一次只補沒裝好的。";
+          ? T("已存在這個瀏覽器裡（IndexedDB），之後開啟不用再下載，也不會連網。",
+              "Stored in this browser (IndexedDB). Next time nothing is downloaded and nothing connects.")
+          : (why ? why + "<br>" : "")
+            + T("第一次使用要下載一次（" + fmtSize(st.missingBytes) + "，來源 Hugging Face），每個檔都會驗證 SHA-256。"
+                + "中途斷線沒關係，再按一次只補沒裝好的。",
+                "Downloaded once on first use (" + fmtSize(st.missingBytes) + ", from Hugging Face); every file is "
+                + "verified against its SHA-256. If the connection drops, pressing again only fetches what is missing.");
         emit({ group: opts.group, keys: keys, ready: ready });
         return st;
       });
@@ -341,7 +367,7 @@
       showErr("");
       goB.hidden = true; stopB.hidden = false; delB.hidden = true; pickB.hidden = true;
       bar.hidden = prog.hidden = false;
-      setState("下載中…", "busy");
+      setState(T("下載中…", "Downloading…"), "busy");
       ctrl = window.AbortController ? new AbortController() : null;
       var t0 = Date.now();
       install(keys, function (p) {
@@ -349,8 +375,11 @@
         barI.style.width = (f * 100).toFixed(1) + "%";
         var sec = (Date.now() - t0) / 1000, rate = sec > 2 ? p.bytes / sec : 0;
         var left = rate ? (p.totalBytes - p.bytes) / rate : 0;
-        prog.textContent = fmtSize(p.bytes) + " / " + fmtSize(p.totalBytes) + "　" + p.done + "/" + p.total + " 個檔" +
-          (rate ? "　" + fmtSize(rate) + "/s　約剩 " + (left > 90 ? Math.ceil(left / 60) + " 分鐘" : Math.ceil(left) + " 秒") : "");
+        prog.textContent = fmtSize(p.bytes) + " / " + fmtSize(p.totalBytes) + "　" + p.done + "/" + p.total
+          + T(" 個檔", " files") +
+          (rate ? "　" + fmtSize(rate) + "/s　"
+            + T("約剩 " + (left > 90 ? Math.ceil(left / 60) + " 分鐘" : Math.ceil(left) + " 秒"),
+                "~" + (left > 90 ? Math.ceil(left / 60) + " min" : Math.ceil(left) + " s") + " left") : "");
       }, ctrl && ctrl.signal).then(function () {
         busy = false;
         stopB.hidden = true; pickB.hidden = false;
@@ -360,20 +389,25 @@
         stopB.hidden = true; pickB.hidden = false;
         var aborted = ctrl && ctrl.signal.aborted;
         showErr(aborted ? "" : (err && err.message ? err.message : String(err)));
-        refresh().then(function () { if (!aborted) setState("沒有裝完", "err"); });
+        refresh().then(function () { if (!aborted) setState(T("沒有裝完", "Not finished"), "err"); });
       });
     };
     stopB.onclick = function () { if (ctrl) ctrl.abort(); };
     delB.onclick = function () {
-      if (!confirm("要把" + (keys.length > 1 ? "這組 " + keys.length + " 個模型檔" : "這個模型") + "從瀏覽器移除嗎？下次使用要重新下載。")) return;
-      setState("移除中…", "busy");
+      var msg = keys.length > 1
+        ? T("要把這組 " + keys.length + " 個模型檔從瀏覽器移除嗎？下次使用要重新下載。",
+            "Remove these " + keys.length + " model files from the browser? They will have to be downloaded again next time.")
+        : T("要把這個模型從瀏覽器移除嗎？下次使用要重新下載。",
+            "Remove this model from the browser? It will have to be downloaded again next time.");
+      if (!confirm(msg)) return;
+      setState(T("移除中…", "Removing…"), "busy");
       Promise.all(keys.map(del)).then(function () { keys.forEach(function (k) { emit({ key: k, installed: false }); }); refresh(); });
     };
     pickB.onclick = function () { fileIn.click(); };
     fileIn.onchange = function () {
       var files = fileIn.files;
       if (!files || !files.length) return;
-      setState("驗證中…", "busy");
+      setState(T("驗證中…", "Verifying…"), "busy");
       installFiles(keys, files).then(function (r) {
         fileIn.value = "";
         showErr(r.bad.length ? r.bad.join("\n") : "");
@@ -385,13 +419,18 @@
       return manifest().then(function (m) {
         all = m;
         keys = ks.filter(function (k) { return all[k]; });
-        if (!keys.length) { setState("找不到模型", "err"); note.textContent = "ai-models.json 裡沒有這個模型。"; return null; }
+        if (!keys.length) {
+          setState(T("找不到模型", "Model not found"), "err");
+          note.textContent = T("ai-models.json 裡沒有這個模型。", "ai-models.json does not list this model.");
+          return null;
+        }
         var first = all[keys[0]];
-        nameEl.textContent = opts.title || first.name || keys[0];
+        nameEl.textContent = (EN && opts.titleEn) || opts.title || (EN && first.nameEn) || first.name || keys[0];
         if (!opts.license && keys.length === 1) opts.license = first.license;
-        if (!opts.why && keys.length === 1) opts.why = first.note;
+        if (!opts.why && keys.length === 1) opts.why = (EN && first.noteEn) || first.note;
         var links = keys.map(function (k) { return all[k].url; }).join("\n");
-        pickB.title = "到 Hugging Face 下載這些檔案、放在同一個資料夾，再一次選進來（可多選）";
+        pickB.title = T("到 Hugging Face 下載這些檔案、放在同一個資料夾，再一次選進來（可多選）",
+                        "Download these files from Hugging Face into one folder, then select them all here (multi-select)");
         pickB.dataset.links = links;
         return refresh().then(function () { return { keys: keys, refresh: refresh, get: get, entry: first }; });
       });
