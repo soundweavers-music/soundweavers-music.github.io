@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>織音AI線上音樂創作</title>
+<style>
+/* ── 織音AI線上音樂創作 ─────────────────────────────────────
+   類名一律 mc-（music creation）開頭，避免與 site.css / site-refresh.css 衝突；
+   顏色全部走既有 token，深色模式自動跟著變。
+   建置時只抽出這塊 <style> 與 <main> 的內容，外層會被 page() 換掉。 */
+
+.mc-lead-badges { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 16px 0 0; }
+.mc-lead-badges li {
+  font-size: 12.5px; color: var(--ink2); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px;
+}
+
+.mc-app { display: grid; gap: 18px; margin: 4px 0 56px; }
+
+.mc-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px 22px;
+}
+.mc-card-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 4px; flex-wrap: wrap; }
+.mc-card-head h2 { font-family: var(--font-serif); font-size: 16.5px; font-weight: 700; margin: 0; }
+.mc-num {
+  display: inline-grid; place-items: center; flex: none;
+  width: 21px; height: 21px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: 12px; font-weight: 700; font-family: var(--font-sans);
+}
+.mc-hint { margin: 0 0 12px; color: var(--muted); font-size: 12.5px; line-height: 1.7; }
+
+/* 兩欄（風格／歌詞） */
+.mc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+@media (max-width: 880px) { .mc-grid { grid-template-columns: 1fr; } }
+
+.mc-ta {
+  display: block; width: 100%; box-sizing: border-box;
+  border: 1px solid var(--line-strong); border-radius: var(--radius);
+  padding: 10px 12px; background: var(--paper); color: var(--ink);
+  font-family: var(--font-sans); font-size: 14px; line-height: 1.7;
+  resize: vertical; transition: border-color .15s, box-shadow .15s;
+}
+.mc-ta:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.mc-ta:disabled { opacity: .45; }
+
+/* 標籤 */
+.mc-tags { display: grid; gap: 6px; margin: 12px 0 0; }
+.mc-tagrow { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+/* 標籤的分組小標留固定欄寬，中英文都要對齊：英文最長的是 Instruments */
+.mc-tagrow > b { width: 68px; flex: none; font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: .04em; }
+.mc-tag {
+  font-family: inherit; font-size: 12px; line-height: 1;
+  padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink2);
+  transition: border-color .12s, color .12s, background .12s;
+}
+.mc-tag:hover { border-color: var(--line-strong); color: var(--ink); }
+.mc-tag[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
+
+/* 範例與段落小按鈕 */
+.mc-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 12px; }
+.mc-chips-label { font-size: 12px; color: var(--muted); margin-right: 2px; }
+.mc-chip {
+  font-family: inherit; font-size: 12.5px; line-height: 1;
+  padding: 6px 11px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink2);
+}
+.mc-chip:hover { border-color: var(--accent); color: var(--ink); }
+.mc-chip.is-code { font-family: var(--font-mono, ui-monospace, Menlo, Consolas, monospace); font-size: 11.5px; }
+.mc-chip:disabled { opacity: .4; cursor: default; }
+
+/* 純音樂開關 */
+.mc-switch {
+  display: flex; gap: 9px; align-items: flex-start;
+  margin: 0 0 12px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--soft);
+  font-size: 13px; color: var(--ink2); cursor: pointer;
+}
+.mc-switch input { margin: 2px 0 0; accent-color: var(--accent); flex: none; }
+.mc-switch b { color: var(--ink); font-weight: 600; }
+.mc-switch small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+
+/* 參數列 */
+.mc-params { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 14px 18px; align-items: end; }
+.mc-f { display: grid; gap: 6px; font-size: 12.5px; color: var(--ink2); min-width: 0; }
+.mc-f > span { display: flex; align-items: center; gap: 6px; }
+.mc-f select, .mc-f input[type="number"] {
+  height: 34px; min-width: 0; width: 100%;
+  padding: 0 9px; border-radius: 8px;
+  border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink);
+  font-family: inherit; font-size: 13.5px;
+}
+.mc-f select:focus, .mc-f input[type="number"]:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.mc-pair { display: flex; gap: 6px; }
+.mc-range-row { display: flex; align-items: center; gap: 8px; }
+.mc-range-row input[type="range"] { flex: 1; accent-color: var(--accent); min-width: 0; }
+.mc-mini { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; color: var(--muted); white-space: nowrap; cursor: pointer; }
+.mc-mini input { accent-color: var(--accent); margin: 0; }
+.mc-val { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* 產生列 */
+.mc-go-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.mc-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  height: 42px; padding: 0 22px; border-radius: 999px; cursor: pointer;
+  font-family: inherit; font-size: 14.5px; font-weight: 600; text-decoration: none;
+  border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink);
+  transition: background .15s, border-color .15s, transform .1s;
+}
+.mc-btn:hover { border-color: var(--accent); }
+.mc-btn:active { transform: translateY(1px); }
+.mc-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.mc-btn.primary:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+.mc-btn.big { height: 48px; padding: 0 30px; font-size: 15.5px; }
+.mc-btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; }
+.mc-btn[hidden] { display: none; }
+.mc-btn.ghost { border-color: transparent; background: transparent; font-weight: 500; }
+.mc-est { font-size: 12.5px; color: var(--muted); line-height: 1.7; margin: 0; }
+
+/* 進度 */
+.mc-progress { display: grid; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.mc-progress[hidden] { display: none; }
+.mc-stages { display: flex; flex-wrap: wrap; gap: 6px; }
+.mc-stage {
+  font-size: 12px; padding: 4px 11px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--paper); color: var(--muted);
+}
+.mc-stage.on { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+.mc-stage.done { border-color: var(--line-strong); color: var(--accent); }
+.mc-stage.done::before { content: '✓ '; }
+.mc-bar { height: 8px; border-radius: 99px; background: var(--soft); overflow: hidden; }
+.mc-bar > i {
+  display: block; height: 100%; width: 0; border-radius: 99px;
+  background: linear-gradient(90deg, var(--accent2), var(--accent));
+  transition: width .35s ease;
+}
+.mc-status { margin: 0; font-size: 12.5px; color: var(--ink2); font-variant-numeric: tabular-nums; min-height: 1.4em; }
+
+/* 結果 */
+.mc-result[hidden] { display: none; }
+.mc-result-top { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+.mc-result-title { font-family: var(--font-serif); font-size: 16.5px; font-weight: 700; margin: 0; }
+.mc-result-meta { font-size: 12.5px; color: var(--muted); margin: 6px 0 0; line-height: 1.7; }
+.mc-audio { width: 100%; margin: 16px 0 4px; }
+.mc-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mc-note { font-size: 12px; color: var(--muted); line-height: 1.7; margin: 14px 0 0; }
+
+/* 紀錄 */
+.mc-hist[hidden] { display: none; }
+.mc-hrow {
+  display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+  padding: 10px 0; border-top: 1px solid var(--line);
+}
+.mc-hrow:first-child { border-top: 0; }
+.mc-hrow b { font-size: 13.5px; }
+.mc-hrow .mc-hmeta { flex: 1; min-width: 180px; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mc-hrow .mc-btn { height: 30px; padding: 0 12px; font-size: 12.5px; font-weight: 500; }
+
+/* 模型卡：model-store.js 自己會長出 .zmodel 內容，這裡只管外框間距 */
+.mc-model .zmodel { margin: 0; }
+.mc-model-empty { margin: 0; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="compact-hero">
+    <p class="eyebrow">Tool</p>
+    <h1>織音AI線上音樂創作</h1>
+    <p class="lead">用一句話描述風格、寫好歌詞，AI 直接在瀏覽器裡做出整首歌——有人聲、有編曲、有長度。做完可以下載 WAV／MP3，或一鍵送進編曲工具繼續修。</p>
+    <ul class="mc-lead-badges">
+      <li>免費・免登入</li>
+      <li>在你的電腦上算</li>
+      <li>音檔不會上傳</li>
+      <li>可下載 WAV／MP3</li>
+    </ul>
+  </section>
+
+  <div class="mc-app">
+    <!-- 模型安裝 -->
+    <section class="mc-card mc-model" aria-label="模型安裝">
+      <div class="mc-card-head"><span class="mc-num">0</span><h2>先裝模型（只有第一次）</h2></div>
+      <p class="mc-hint">模型存在你的瀏覽器裡，之後開啟不用再下載，也不會連網。建議用 Chrome 或 Edge，硬碟留 5 GB 以上。</p>
+      <div id="mc-model"><p class="mc-model-empty">正在檢查模型…</p></div>
+    </section>
+
+    <div class="mc-grid">
+      <!-- 風格 -->
+      <section class="mc-card">
+        <div class="mc-card-head"><span class="mc-num">1</span><h2>風格描述</h2></div>
+        <p class="mc-hint">寫英文效果最好（例如 warm C-pop ballad, female vocal, piano and strings）；也可以直接點下面的標籤。</p>
+        <textarea id="mc-caption" class="mc-ta" rows="3" spellcheck="false"
+          placeholder="warm C-pop ballad, female vocal, piano and strings, emotional"></textarea>
+        <div id="mc-tags" class="mc-tags"></div>
+        <div id="mc-examples" class="mc-chips"></div>
+      </section>
+
+      <!-- 歌詞 -->
+      <section class="mc-card">
+        <div class="mc-card-head"><span class="mc-num">2</span><h2>歌詞</h2></div>
+        <label class="mc-switch">
+          <input type="checkbox" id="mc-instrumental">
+          <span><b>純音樂（不要人聲）</b>
+            <small>勾了就不管下面寫什麼，一律當成純演奏曲送出去。</small></span>
+        </label>
+        <textarea id="mc-lyrics" class="mc-ta" rows="9" spellcheck="false"
+          placeholder="[Verse]&#10;夜裡的燈還亮著&#10;&#10;[Chorus]&#10;如果風能帶我走"></textarea>
+        <div id="mc-sections" class="mc-chips"></div>
+      </section>
+    </div>
+
+    <!-- 設定 -->
+    <section class="mc-card">
+      <div class="mc-card-head"><span class="mc-num">3</span><h2>設定</h2></div>
+      <p class="mc-hint">不確定就留著「交給 AI」——它會自己決定長度、速度、調性與拍號。之後在編曲工具裡都還能改。</p>
+      <div class="mc-params">
+        <label class="mc-f"><span>語言</span>
+          <select id="mc-lang"></select></label>
+        <label class="mc-f"><span>長度 <span id="mc-durval" class="mc-val"></span></span>
+          <span class="mc-range-row">
+            <input type="range" id="mc-dur" min="10" max="240" step="5">
+            <label class="mc-mini"><input type="checkbox" id="mc-autodur">交給 AI</label>
+          </span></label>
+        <label class="mc-f"><span>BPM</span>
+          <input type="number" id="mc-bpm" min="40" max="220" placeholder="自動"></label>
+        <label class="mc-f"><span>調性</span>
+          <span class="mc-pair">
+            <select id="mc-key"></select>
+            <select id="mc-minor"><option value="false">大調</option><option value="true">小調</option></select>
+          </span></label>
+        <label class="mc-f"><span>拍號</span>
+          <select id="mc-ts"><option value="">自動</option><option>4/4</option><option>3/4</option><option>6/8</option><option>2/4</option></select></label>
+        <label class="mc-f"><span>種子</span>
+          <span class="mc-pair">
+            <input type="number" id="mc-seed" min="0" max="999999">
+            <label class="mc-mini"><input type="checkbox" id="mc-randseed">每次換</label>
+          </span></label>
+        <label class="mc-f"><span>處理器</span>
+          <select id="mc-prefer">
+            <option value="auto">顯示卡優先</option>
+            <option value="cpu">只用 CPU（很慢）</option>
+          </select></label>
+      </div>
+    </section>
+
+    <!-- 產生 -->
+    <section class="mc-card">
+      <div class="mc-go-row">
+        <button type="button" id="mc-go" class="mc-btn primary big" disabled>✦ 開始創作</button>
+        <button type="button" id="mc-cancel" class="mc-btn ghost" hidden>停止</button>
+        <p id="mc-est" class="mc-est"></p>
+      </div>
+      <div id="mc-progress" class="mc-progress" hidden>
+        <div id="mc-stages" class="mc-stages"></div>
+        <div class="mc-bar"><i id="mc-bar"></i></div>
+        <p id="mc-status" class="mc-status"></p>
+      </div>
+    </section>
+
+    <!-- 結果 -->
+    <section id="mc-result" class="mc-card mc-result" hidden>
+      <div class="mc-result-top">
+        <div>
+          <h2 class="mc-result-title">完成了</h2>
+          <p id="mc-meta" class="mc-result-meta"></p>
+        </div>
+        <div class="mc-acts" style="margin:0">
+          <a id="mc-dl-wav" class="mc-btn primary" download>⬇ 下載 WAV</a>
+          <a id="mc-dl-mp3" class="mc-btn" download>⬇ 下載 MP3</a>
+        </div>
+      </div>
+      <audio id="mc-audio" class="mc-audio" controls preload="metadata"></audio>
+      <div class="mc-acts">
+        <button type="button" id="mc-todaw" class="mc-btn">🎚️ 送進編曲工具</button>
+        <button type="button" id="mc-again" class="mc-btn ghost">↻ 換個種子再產生</button>
+      </div>
+      <p class="mc-note">
+        「送進編曲工具」會下載一個 <code>.zyproj</code> 專案檔，打開「織音AI線上編曲製作」→ 檔案 → 開啟 就有了，
+        可以繼續加軌、剪接、混音與母帶。
+      </p>
+    </section>
+
+    <!-- 這次產生過的 -->
+    <section id="mc-hist-card" class="mc-card" hidden>
+      <div class="mc-card-head"><h2>這次開啟產生過的</h2></div>
+      <div id="mc-hist" class="mc-hist"></div>
+    </section>
+
+    <p class="mc-note">
+      推論在你的瀏覽器裡跑（ACE-Step 1.5，Apache-2.0），音檔與歌詞都不會離開這台電腦。
+      AI 產生的音樂請自行確認用途是否符合當地法規與平台規範。
+    </p>
+  </div>
+</main>
+</body>
+</html>

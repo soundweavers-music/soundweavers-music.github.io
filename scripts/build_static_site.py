@@ -3745,6 +3745,70 @@ def build_dubbing_tool():
     ))
 
 
+def build_create_tool():
+    """Build 織音AI線上音樂創作 at /tools/create/.
+
+    Source is ``create-studio/`` — ``index.html``（<style> ＋ <main>）加上 ``app.js``。
+    跟其他工具頁一樣，只有 <style> 與 <main> 的內容被抽出，頁首、導覽、頁尾、SEO
+    與主題切換都由 ``page()`` 提供，導覽列才不會跟其他頁不同步。
+
+    推論引擎與 DAW 內建的「AI 作曲」是同一份程式碼：``daw-studio/js/acestep/``
+    複製到 ``/tools/create/acestep/``，只留一份原始碼（改引擎兩邊一起生效）。
+    模型一樣走全站共用的 assets/model-store.js，所以 CSP 需要 Hugging Face 與
+    'wasm-unsafe-eval'（只允許編譯 wasm，不開放 JS eval）。
+    """
+    src_dir = BASE_DIR / "create-studio"
+    if not src_dir.exists():
+        return
+    page_dir = OUTPUT_DIR / "tools" / "create"
+    page_dir.mkdir(parents=True, exist_ok=True)
+    out = page_dir / "index.html"
+
+    raw = (src_dir / "index.html").read_text(encoding="utf-8")
+    style_m = re.search(r"<style[^>]*>(.*?)</style>", raw, re.DOTALL)
+    inline_css = style_m.group(1).strip() if style_m else ""
+
+    opening = list(re.finditer(r"<main[^>]*>", raw))
+    main_content = ""
+    if opening:
+        start = opening[-1].end()
+        end = raw.find("</main>", start)
+        if end > start:
+            main_content = raw[start:end].strip()
+
+    inline_js = (src_dir / "app.js").read_text(encoding="utf-8")
+
+    # 引擎：跟 DAW 共用同一份來源，複製過來才找得到 worker
+    ace_src = BASE_DIR / "daw-studio" / "js" / "acestep"
+    ace_out = page_dir / "acestep"
+    if ace_src.exists():
+        if ace_out.exists():
+            shutil.rmtree(ace_out)
+        shutil.copytree(str(ace_src), str(ace_out), ignore=shutil.ignore_patterns("*.md", "_*"))
+
+    csp = (
+        "default-src 'self'; "
+        "img-src 'self' data: blob:; "
+        "media-src 'self' blob:; "
+        "style-src 'self' 'unsafe-inline'; "
+        "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; "
+        "connect-src 'self' " + MODEL_HOSTS + "; "
+        "worker-src 'self' blob:; "
+        "base-uri 'self'; form-action 'self'; object-src 'none'"
+    )
+
+    body = f'<main class="page">\n{main_content}\n</main>\n<script>\n{inline_js}\n</script>\n'
+    write(out, page(
+        "織音AI線上音樂創作",
+        body,
+        out,
+        extra_head=f"<style>{inline_css}</style>",
+        csp=csp,
+        meta_description="用一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。完成後可直接試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。模型只下載到你的電腦，音檔與歌詞不會上傳。",
+        meta_keywords="AI作曲,AI音樂生成,線上音樂創作,文字生成音樂,AI唱歌,免費AI作曲,瀏覽器AI,不用安裝,ACE-Step,下載WAV,下載MP3",
+    ))
+
+
 def build_tuner_tool():
     """Build 線上調音器與節拍器 at /tools/tuner/.
 
@@ -3971,6 +4035,7 @@ def build_daw_tool():
 # 全站工具清單：/tools/ 總覽頁與各工具頁的「相關工具」都用這一份，新增工具只要改這裡
 TOOLS = [
     ("/tools/daw/", "🎚️", "織音AI線上編曲製作", "", "免安裝的瀏覽器編曲軟體：16 軌起跳的多軌錄音、MIDI 編曲與音色庫、效果器、混音、母帶與輸出 WAV／FLAC／MP3。檔案不會上傳。", "/tools/daw/guide/"),
+    ("/tools/create/", "🎵", "織音AI線上音樂創作", "New", "一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。可試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。", "/tools/create/guide/"),
     ("/chord-detection/", "🎼", "織音AI自動轉譜", "", "上傳歌曲，AI 自動轉成簡譜：旋律、和弦、歌詞一次排好，可即時編輯、播放、移調、列印成出版譜。", "/chord-detection/guide/"),
     ("/tools/tuner/", "🎯", "線上調音器與節拍器", "", "麥克風即時測音高與音分偏差，內建 15 種樂器調弦與參考音，右欄還有節拍器。", "/tools/tuner/guide/"),
     ("/tools/lrc/", "📝", "織音AI歌詞自動辨識", "", "沒有歌詞也能用：AI 直接聽出歌詞與每句的時間，再邊聽邊微調，輸出 .lrc 或 .srt。", "/tools/lrc/guide/"),
@@ -3980,6 +4045,8 @@ TOOLS = [
 
 
 TOOL_GUIDES = [
+    ("create", "/tools/create/", "織音AI線上音樂創作", "AI Music Creation",
+     "用一句話與歌詞做出整首歌，在瀏覽器裡下載 WAV／MP3，或送進編曲工具。"),
     ("fretboard", "/tools/fretboard/", "世界樂器指版與和弦圖", "Fretboard & Chord Charts",
      "19 種彈撥樂器的調弦、和弦與指版音位，全部在瀏覽器裡算。"),
     ("chord-detection", "/chord-detection/", "織音AI自動轉譜", "AI Score Transcription",
@@ -4277,6 +4344,7 @@ def main():
     build_dubbing_tool()
     build_tuner_tool()
     build_daw_tool()
+    build_create_tool()
     build_tools_index()
     # Copy sitemap and robots.txt to project root for local development
     shutil.copy2(OUTPUT_DIR / "sitemap.xml", BASE_DIR / "sitemap.xml")
