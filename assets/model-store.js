@@ -101,10 +101,21 @@
   }
   function emit(detail) { document.dispatchEvent(new CustomEvent("zhiyin-model-changed", { detail: detail })); }
 
+  // 小抄在、本體不在（換檔或瀏覽器回收時可能只消失一邊）：用 getKey 只查鍵，
+  // 不會把幾百 MB 的 buffer 讀進記憶體。查不到就當成沒裝，順手把小抄清掉。
+  function alive(name, r) {
+    if (!r) return Promise.resolve(null);
+    return req("readonly", function (s) { return s.getKey(name); }).then(function (k) {
+      if (k !== undefined) return r;
+      req("readwrite", function (s) { return s.delete(META + name); }).catch(function () {});
+      return null;
+    }).catch(function () { return r; });
+  }
+
   // ── 狀態 ──
   function status(keys) {
     return manifest().then(function (all) {
-      return Promise.all(keys.map(function (k) { return metaOf(k); })).then(function (recs) {
+      return Promise.all(keys.map(function (k) { return metaOf(k).then(function (r) { return alive(k, r); }); })).then(function (recs) {
         var out = { have: [], missing: [], stale: [], bytes: 0, missingBytes: 0 };
         keys.forEach(function (k, i) {
           var e = all[k] || {}, r = recs[i];
