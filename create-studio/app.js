@@ -549,6 +549,35 @@
   renderSections();
   bind();
   fill();
+  mountRhyme();
+
+  // 押韻小幫手：跟 DAW 的 AI 作曲視窗共用同一支（建置時複製到 /tools/create/rhyme-ui.js），
+  // 資料在 assets/rhyme/，第一次用到才抓。
+  async function mountRhyme() {
+    const box = $('#mc-rhyme');
+    if (!box) return;
+    try {
+      const mod = await import(new URL('rhyme-ui.js', document.baseURI).href);
+      const panel = mod.createRhyme({
+        base,
+        ta: '#mc-lyrics',
+        getLines: () => $('#mc-lyrics').value,
+        insert: text => {
+          const ta = $('#mc-lyrics');
+          const a = ta.selectionStart == null ? ta.value.length : ta.selectionStart;
+          const v = ta.value;
+          ta.value = v.slice(0, a) + text + v.slice(ta.selectionEnd == null ? a : ta.selectionEnd);
+          ta.selectionStart = ta.selectionEnd = a + text.length;
+          ta.focus();
+          P.lyrics = ta.value; save();
+        },
+      });
+      panel.mount(box);
+      panel.refresh().catch(() => {});
+    } catch (e) {
+      box.innerHTML = '';
+    }
+  }
 
   // 英文頁的字典是這支 script 之後才注入的，等它到位再把示範歌詞換成英文
   document.addEventListener('DOMContentLoaded', () => {

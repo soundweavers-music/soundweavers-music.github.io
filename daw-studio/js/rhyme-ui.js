@@ -16,7 +16,9 @@ const RHYME_HINT = {
 const POS_ORDER = ['名詞', '動詞', '形容詞', '副詞', '擬聲詞'];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-export function createRhyme({ getLines, insert, base }) {
+// ta：歌詞框的選擇器（「用上一行句尾」要讀游標在哪一行）。預設是 DAW 的 AI 作曲視窗，
+// 其他頁面（例如 /tools/create/）傳自己的選擇器進來。
+export function createRhyme({ getLines, insert, base, ta: taSel = '.acs-lyrics' }) {
   let root = null, data = null, cur = { group: '寒', pos: '全部', len: 0, swap: false, strict: true, query: '' }   // 預設從嚴（注音韻母）;
   const cache = new Map();
 
@@ -70,8 +72,8 @@ export function createRhyme({ getLines, insert, base }) {
     root.querySelector('.rh-prev').onclick = () => {
       const ls = lines();
       // 游標在哪一行就取「那一行的上一行」；沒有游標才取最後一行
-      const ta = document.querySelector('.acs-lyrics');
-      const pos = ta && ta.selectionStart != null ? ta.value.slice(0, ta.selectionStart).split(String.fromCharCode(10)).length - 1 : ls.length - 1;
+      const box = taSel ? document.querySelector(taSel) : null;
+      const pos = box && box.selectionStart != null ? box.value.slice(0, box.selectionStart).split(String.fromCharCode(10)).length - 1 : ls.length - 1;
       const from = Math.min(Math.max(pos, 0), ls.length - 1);
       for (let i = from - 1; i >= 0; i--) {
         const w = lastWord(ls[i]);

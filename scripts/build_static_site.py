@@ -636,6 +636,7 @@ def site_header(page_path):
         <a href="{resolve_url(page_path, '/tools/')}" class="dropdown-trigger">工具</a>
         <div class="dropdown-menu">
           <a href="{resolve_url(page_path, '/tools/daw/')}">🎚️ 織音AI線上編曲製作</a>
+          <a href="{resolve_url(page_path, '/tools/create/')}">🎵 織音AI線上音樂創作</a>
           <a href="{resolve_url(page_path, '/tools/fretboard/')}">🎸 世界樂器指版和弦圖</a>
           <a href="{resolve_url(page_path, '/tools/tuner/')}">🎯 線上調音器與節拍器</a>
           <a href="{resolve_url(page_path, '/chord-detection/')}">🎼 織音AI自動轉譜</a>
@@ -3785,6 +3786,11 @@ def build_create_tool():
         if ace_out.exists():
             shutil.rmtree(ace_out)
         shutil.copytree(str(ace_src), str(ace_out), ignore=shutil.ignore_patterns("*.md", "_*"))
+
+    # 押韻小幫手：跟 DAW 的 AI 作曲視窗同一支（app.js 用動態 import 載入）
+    rhyme_src = BASE_DIR / "daw-studio" / "js" / "rhyme-ui.js"
+    if rhyme_src.exists():
+        shutil.copy2(str(rhyme_src), str(page_dir / "rhyme-ui.js"))
 
     csp = (
         "default-src 'self'; "

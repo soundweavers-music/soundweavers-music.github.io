@@ -164,6 +164,53 @@
 /* 模型卡：model-store.js 自己會長出 .zmodel 內容，這裡只管外框間距 */
 .mc-model .zmodel { margin: 0; }
 .mc-model-empty { margin: 0; font-size: 13px; color: var(--muted); }
+
+/* 押韻小幫手（共用 daw-studio/js/rhyme-ui.js；那支的樣式原本寫在 DAW 的深色主題裡，
+   這裡照站上的 token 重寫一份，深色模式自動跟著變） */
+.mc-rhyme { margin-top: 16px; padding-top: 13px; border-top: 1px dashed var(--line); }
+.mc-rhyme .rh-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.mc-rhyme .rh-head > b { font-size: 13px; color: var(--ink); }
+.mc-rhyme .rh-note { font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+.mc-rhyme .spacer { flex: 1; }
+.mc-rhyme.rh-min .rh-body { display: none; }
+.mc-rhyme .rh-body { display: grid; gap: 9px; margin-top: 9px; }
+.mc-rhyme .rh-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.mc-rhyme .tbtn {
+  font-family: inherit; font-size: 12.5px; line-height: 1; cursor: pointer;
+  padding: 7px 11px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--paper); color: var(--ink2);
+}
+.mc-rhyme .tbtn:hover { border-color: var(--accent); color: var(--ink); }
+.mc-rhyme .rh-toggle { padding: 4px 9px; font-size: 11.5px; }
+.mc-rhyme .rh-q {
+  flex: 1; min-width: 150px; height: 34px; padding: 0 11px;
+  border-radius: 8px; border: 1px solid var(--line-strong);
+  background: var(--paper); color: var(--ink); font-family: inherit; font-size: 13px;
+}
+.mc-rhyme .rh-q:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.mc-rhyme .rh-sel, .mc-rhyme .rh-swap { display: inline-flex; gap: 5px; align-items: center; font-size: 12px; color: var(--ink2); }
+.mc-rhyme .rh-sel select {
+  height: 30px; padding: 0 7px; border-radius: 7px;
+  border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); font-size: 12.5px;
+}
+.mc-rhyme .rh-cur { font-size: 12.5px; color: var(--ink2); line-height: 1.6; }
+.mc-rhyme .rh-cur b { color: var(--accent); }
+.mc-rhyme .rh-pos { display: flex; gap: 4px; flex-wrap: wrap; }
+.mc-rhyme .rh-pb {
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink2);
+  border-radius: 999px; padding: 3px 10px; font-family: inherit; font-size: 12px; cursor: pointer;
+}
+.mc-rhyme .rh-pb.on { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); }
+.mc-rhyme .rh-out { display: grid; gap: 8px; max-height: 200px; overflow: auto; }
+.mc-rhyme .rh-sec > b { font-size: 12px; color: var(--muted); margin-right: 6px; }
+.mc-rhyme .rh-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.mc-rhyme .rh-chip {
+  display: inline-flex; align-items: baseline; gap: 3px;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  border-radius: 7px; padding: 4px 9px; font-family: inherit; font-size: 13px; cursor: pointer;
+}
+.mc-rhyme .rh-chip:hover { border-color: var(--accent); background: var(--accent-soft); }
+.mc-rhyme .rh-chip > i { font-style: normal; font-size: 10px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -210,6 +257,7 @@
         <textarea id="mc-lyrics" class="mc-ta" rows="9" spellcheck="false"
           placeholder="[Verse]&#10;夜裡的燈還亮著&#10;&#10;[Chorus]&#10;如果風能帶我走"></textarea>
         <div id="mc-sections" class="mc-chips"></div>
+        <div id="mc-rhyme" class="mc-rhyme"></div>
       </section>
     </div>
 

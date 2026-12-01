@@ -394,6 +394,7 @@ EN_TOOLS = [
     ("/en/tools/tuner/", "🎯 Tuner and metronome"),
     ("/en/tools/lrc/", "📝 AI lyric recognition"),
     ("/en/tools/daw/", "🎛 Zhiyin AI online DAW"),
+    ("/en/tools/create/", "🎵 Zhiyin AI music creation"),
 ]
 
 
