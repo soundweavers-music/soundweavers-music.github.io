@@ -198,7 +198,8 @@ export class AceStep {
       buf = null;            // 放掉 JS 這邊的整份模型，讓 GC 收得掉（大模型同時留兩份會爆）
     } catch (err) {
       // onnxruntime-web 有時只丟一個數字（wasm 內的例外），沒有檔名根本不知道是哪一顆
-      throw new Error(`模型檔 ${name} 載不起來（後端 ${this.ep || '自動'}${sparse ? '、省記憶體模式' : ''}）：${err && err.message ? err.message : err}`);
+      // 印「這一次實際用的後端」，不是主後端（this.ep）；否則 wasm 的嘗試也會寫 webgpu
+      throw new Error(`模型檔 ${name} 載不起來（後端 ${providers.join('+')}${sparse ? '、省記憶體模式' : ''}）：${err && err.message ? err.message : err}`);
     }
     this.sess.set(key, s);
     return s;

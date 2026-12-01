@@ -143,7 +143,7 @@
   "name": "ACE-Step qwen3_text_f16.onnx（onnxconverter 版）",
   "file": "qwen3_text_f16.onnx",
   "size": 882599135,
-  "sha256": "43f4e407544ad7e98a34177b10ef0f8da38bf721e17f4d7831cab6c33a82de51",
+  "sha256": "bad6e897867da5d9b829f6622c625928671f8da57b08eceeb86052061780d968",
   "url": "https://huggingface.co/nextdoor20250726/zhiyin-acestep/resolve/main/qwen3_text_f16.onnx",
   "license": "Apache-2.0（ACE-Step 1.5）",
   "group": "acestep-core",
