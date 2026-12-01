@@ -8,6 +8,8 @@
 // 「自動對 EQ」會讀播放中的輸入頻譜（preAnalyser），把三段拉到接近說話／唱歌的平衡。
 import { store } from './state.js';
 import { engine } from './engine.js';
+import { pitchShiftClips } from './pitch-render.js';
+import { toast } from './util.js';
 
 const VARY_NAMES = ['關', '機器人', '娃娃音', '男→女', '女→男', '低沉', '巨人', '外星'];
 const VARY_SEMIS = [0, 0, 7, 5, -5, -3, -7, 3];
@@ -63,6 +65,9 @@ export function voiceEditor(owner, desc, onChange) {
     <div class="vfx-varyhead"><b>③ 變音</b><span class="vfx-hint">即時處理；「高品質」用更長的顆粒窗，音準更穩但延遲更長</span></div>
     <div class="vfx-chips"></div>
     <figure class="vfx-fig vfx-wide"><canvas class="vfx-vary"></canvas><figcaption>④ 音高位移</figcaption></figure>
+    <div class="vfx-varyhead"><b>不即時（運算後音質更好）</b>
+      <button type="button" class="tbtn vfx-render">算進選取的片段…</button>
+      <span class="vfx-hint">用 WSOLA 真的重算音高，音準準確、不會有顆粒感的顫動；要幾秒到幾十秒。</span></div>
     <p class="vfx-hint vfx-foot">順序固定：低切 → 降噪 → 去呼吸聲 → 去齒音 → 壓縮 → 三段 EQ → 變音。播放與輸出檔案結果一致，延遲會自動補償。</p>`;
   const $ = s => root.querySelector(s);
   const box = $('.vfx-params');
@@ -123,6 +128,16 @@ export function voiceEditor(owner, desc, onChange) {
     };
   });
   hq.addEventListener('change', () => { store.checkpoint(); P.varyHQ = hq.checked ? 1 : 0; changed(); drawAll(); });
+
+  // ── 不即時：把選取的片段用 WSOLA 真的重算音高（跟片段右鍵「升降音…」同一條路） ──
+  $('.vfx-render').onclick = async () => {
+    const semis = VARY_SEMIS[P.vary | 0] || 0;
+    if (!semis) { toast('先選一個有音高位移的變音（機器人、外星沒有位移，請用即時）', 'warn'); return; }
+    const ids = [...(store.selection && store.selection.clipIds ? store.selection.clipIds : [])];
+    if (!ids.length) { toast('先在時間軸上選取要處理的片段', 'warn'); return; }
+    toast(`開始高品質變音：${semis > 0 ? '+' : ''}${semis} 半音（${ids.length} 個片段）`);
+    await pitchShiftClips(ids, semis, 0);
+  };
 
   // ── 自動對 EQ ──
   const autoB = $('.vfx-auto');
