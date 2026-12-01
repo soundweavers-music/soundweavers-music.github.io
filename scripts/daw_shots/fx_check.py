@@ -19,6 +19,7 @@ import re
 import socketserver
 import subprocess
 import sys
+import tempfile
 import threading
 
 BASE = pathlib.Path(__file__).resolve().parent.parent.parent
@@ -27,6 +28,8 @@ PORT = 8791
 PAGE = "/daw-studio/_fxtest.html"
 
 READY = threading.Event()
+RESULT = {}
+DONE = threading.Event()
 GIF = bytes.fromhex(
     "47494638396101000100800000000000ffffff21f90401000000002c00000000010001000002024401003b"
 )
@@ -52,6 +55,16 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         return super().do_GET()
 
+    def do_POST(self):  # noqa: N802
+        if self.path != "/__RESULT__":
+            self.send_response(404); self.end_headers(); return
+        n = int(self.headers.get("Content-Length") or 0)
+        body = self.rfile.read(n).decode("utf-8", "replace")
+        RESULT["body"] = body
+        self.send_response(204); self.end_headers()
+        if body.rstrip().endswith("DONE"):
+            DONE.set()
+
     def log_message(self, *args):
         pass
 
@@ -60,22 +73,23 @@ def main():
     socketserver.TCPServer.allow_reuse_address = True
     srv = socketserver.ThreadingTCPServer(("127.0.0.1", PORT), Handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
+    proc = subprocess.Popen(
+        [CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", "--mute-audio",
+         f"--user-data-dir={tempfile.mkdtemp()}", f"http://127.0.0.1:{PORT}{PAGE}"],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace",
+    )
     try:
-        proc = subprocess.run(
-            [CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", "--mute-audio",
-             "--dump-dom", f"http://127.0.0.1:{PORT}{PAGE}"],
-            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=240,
-        )
+        # 不要用 --dump-dom：它在 load 之後就 dump，非同步的離線算圖還沒跑完，
+        # 以前這裡一直印「running…」再誤判成全部通過。改成等頁面自己 POST 結果。
+        DONE.wait(timeout=240)
     finally:
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)], capture_output=True)
         srv.shutdown()
 
-    dom = proc.stdout or ""
-    m = re.search(r'<pre id="out">(.*?)</pre>', dom, re.S)
-    if not m:
-        print("找不到測試輸出，Chrome 的 stderr：")
-        print(proc.stderr[-3000:])
+    body = (RESULT.get("body") or "").replace("DONE", "").strip()
+    if not body:
+        print("找不到測試輸出（頁面沒有回報結果）")
         return 2
-    body = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
     print(body)
     fails = len(re.findall(r"^FAIL", body, re.M))
     print()
