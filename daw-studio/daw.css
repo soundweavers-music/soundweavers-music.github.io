@@ -2402,6 +2402,18 @@ dialog input[type=checkbox], dialog input[type=radio],
 .acs-hrow .note { flex: 1; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .aiw .acs-hrow .tbtn { height: 26px; font-size: 11.5px; }
 .acs-foot { margin: 0; font-size: 11px; color: var(--tx2); line-height: 1.6; }
+/* 關於 AI 作曲（授權、硬體建議、預期成效）：收起來的說明，預設不擋版面 */
+.acs-about { margin-top: 10px; border-top: 1px dashed var(--line2); padding-top: 8px; }
+.acs-about > summary {
+  cursor: pointer; font-size: 11.5px; color: var(--tx2); list-style: none;
+  display: flex; align-items: center; gap: 6px; user-select: none;
+}
+.acs-about > summary::-webkit-details-marker { display: none; }
+.acs-about > summary::before { content: "▸"; font-size: 10px; color: var(--tx3); transition: transform .15s; }
+.acs-about[open] > summary::before { transform: rotate(90deg); }
+.acs-about > summary:hover { color: var(--tx0); }
+.acs-about p { margin: 8px 0 0; font-size: 11px; line-height: 1.7; color: var(--tx2); }
+.acs-about b { color: var(--tx1); font-weight: 600; }
 /* 押韻小幫手（AI 作曲視窗內） */
 .rhyme { display: grid; gap: 8px; margin-top: 4px; border-top: 1px dashed var(--line2); padding-top: 10px; }
 .rh-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
