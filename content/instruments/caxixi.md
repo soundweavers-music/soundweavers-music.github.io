@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.13）；依據：Wikidata P1762=112.13；英文維基分類 Idiophones
 source_url: https://soundweavers-music.github.io/instruments/caxixi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Caxixi.jpg/500px-Caxixi.jpg
-youtube_ids: 4MYMO5KQyDo qgLxc6OkCBU
+youtube_ids: 4MYMO5KQyDo ACzox7ROVnQ
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.222）；依據：來源一標為 Plucked Hindustani string instrument 且分類含 Chordophones
 source_url: https://soundweavers-music.github.io/instruments/rudra-veena/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Rudraveena1.JPG/500px-Rudraveena1.JPG
-youtube_ids: jYnubAMWWs0 q5trNs7M3MU
+youtube_ids: q5trNs7M3MU qGutd8VAUec
 ---
 
 ## 介紹

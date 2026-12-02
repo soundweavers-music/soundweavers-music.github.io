@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.2）；依據：英文維基稱其為 slit drum；infobox 與 Wikidata 標為 Hornbostel–Sachs 111
 source_url: https://soundweavers-music.github.io/instruments/teponaztli/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Two_Teponaztli.jpg/500px-Two_Teponaztli.jpg
-youtube_ids: I7yahW58tQc EYvjyNGbqn8
+youtube_ids: EYvjyNGbqn8 CwnBZFEUmVE
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一開頭稱 fipple 為術語，指一類 end-blown flute；來源三 P31 類型為 musical co
 source_url: https://soundweavers-music.github.io/instruments/fipple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Embouchure_fipple_flute.jpg/500px-Embouchure_fipple_flute.jpg
-youtube_ids: hLYc9YSldXk qyanSeUhxvw
+youtube_ids: dCZcpbEWeJQ
 ---
 
 ## 介紹

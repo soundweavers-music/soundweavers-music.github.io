@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：複合（321.322-4）；依據：來源二與來源三：Hornbostel–Sachs 321.322-4 / Composite chordophone
 source_url: https://soundweavers-music.github.io/instruments/tenor-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/d/df/Item-tenor-guitar-503_lg.jpg
-youtube_ids: s9rOtdmtzJ4 XElNHYfiqiw
+youtube_ids: s9rOtdmtzJ4 zGSeWI2Jo-U
 ---
 
 ## 介紹

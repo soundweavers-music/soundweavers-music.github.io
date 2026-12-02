@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.212.12）；依據：英文維基開頭：large double-headed drum；Wikidata P1762 Hornbostel–Sa；與「Davul」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tapan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Mehter_davul.jpg/500px-Mehter_davul.jpg
-youtube_ids: gviGwkafYHs lzzMHoi3r2w
+youtube_ids: GVhEbXrkjLQ 0OiPR2NJsiI
 ---
 
 ## 介紹

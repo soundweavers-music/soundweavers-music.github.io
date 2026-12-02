@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Kenyan bowl lyre；來源五：large bass bowl lyre from Kenya
 source_url: https://soundweavers-music.github.io/instruments/obokano/
 image: https://upload.wikimedia.org/wikipedia/commons/0/09/Obokano_001_M.jpg
-youtube_ids: JkODhmxCTRk SUOo0IgP9Zk
+youtube_ids: K9QNuCeWUGk wftV_beTEHk
 ---
 
 ## 介紹

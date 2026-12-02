@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：Javanese siter and celempung are plucked string instrume
 source_url: https://soundweavers-music.github.io/instruments/celempung/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Traditional_indonesian_stringed_instrument.jpg/500px-Traditional_indonesian_stringed_instrument.jpg
-youtube_ids: HtMqi5F-zrM Xb4_V4T_wTI
+youtube_ids: Xb4_V4T_wTI WCFnGhWjkZQ
 ---
 
 ## 介紹

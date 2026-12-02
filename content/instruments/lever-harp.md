@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.221）；依據：來源二/三/五均指 harp / frame harp / stringed instrument
 source_url: https://soundweavers-music.github.io/instruments/lever-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg/500px-Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg
-youtube_ids: r3xzJbXy1eU g-qnBRZnk5w
+youtube_ids: d2b6msaXjAk nLaatGxyUD8
 ---
 
 ## 介紹

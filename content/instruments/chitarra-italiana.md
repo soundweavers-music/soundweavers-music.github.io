@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤：Composite chordophones、Necked bowl lutes
 source_url: https://soundweavers-music.github.io/instruments/chitarra-italiana/
 image: https://upload.wikimedia.org/wikipedia/commons/f/f4/Chitarra-italiana.jpg
-youtube_ids: inBKFMB-yPg xpRgR-tZEpk
+youtube_ids: xpRgR-tZEpk
 ---
 
 ## 介紹

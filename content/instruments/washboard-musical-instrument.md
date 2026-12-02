@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.25）；依據：Wikidata P1762 Hornbostel–Sachs 112.25；英文維基百科分類 Scraped idio
 source_url: https://soundweavers-music.github.io/instruments/washboard-musical-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/2/27/WashboardPiano.JPG
-youtube_ids: J6s-xqSv94U D4BcfkKLgpY
+youtube_ids: D4BcfkKLgpY VlOSjA7bg5M
 ---
 
 ## 介紹

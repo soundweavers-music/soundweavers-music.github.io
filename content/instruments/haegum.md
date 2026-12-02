@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Korean traditional string instrument；Huqin family instru
 source_url: https://soundweavers-music.github.io/instruments/haegum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Haegeum.jpg/500px-Haegeum.jpg
-youtube_ids: OfsFoUell4Y cl2pf05P7rQ
+youtube_ids: OfsFoUell4Y
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.1）；依據：來源五：kettledrum 為膜張於半球形碗上的打擊樂器，並列 H-S 211.1；來源一分類含 Directly s
 source_url: https://soundweavers-music.github.io/instruments/kettle-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Nagara%2C_a_percussion_instrument%2C_Rajasthan.jpg/500px-Nagara%2C_a_percussion_instrument%2C_Rajasthan.jpg
-youtube_ids: 05h_NFY7fLc mEOSy9lysj8
+youtube_ids: h0QJdx9b19w kRiBM1AfPWI
 ---
 
 ## 介紹

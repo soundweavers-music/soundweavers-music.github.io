@@ -14,7 +14,6 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源二與來源三均給出 Hornbostel–Sachs 422.112；來源一分類為 Double-reed instr
 source_url: https://soundweavers-music.github.io/instruments/surma-horn/
-youtube_ids: 7OTqIPpJlss pYg72ZdCBHM
 ---
 
 ## 介紹

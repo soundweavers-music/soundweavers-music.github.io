@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（23）；依據：Wikidata P1762=23；英文維基全文：friction drum 為單膜張於音箱、以摩擦發聲；與「Friction drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/zambomba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Zambomba-Pe%C3%B1aAmigosCa%C3%B1izo-Jerez-P1010344.JPG/500px-Zambomba-Pe%C3%B1aAmigosCa%C3%B1izo-Jerez-P1010344.JPG
-youtube_ids: MK7kRgZpoJU 1yyfUMyijX8
+youtube_ids: 3QRJjvOgSPo ipzbWBDVWc4
 ---
 
 ## 介紹

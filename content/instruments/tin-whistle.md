@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.12）；依據：來源二與來源三 H-S 421.221.12；來源一分類 Internal fipple flutes
 source_url: https://soundweavers-music.github.io/instruments/tin-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Tin_Whistles.jpg/500px-Tin_Whistles.jpg
-youtube_ids: JO1F6eMTDS4 fTA2nY_5Qio
+youtube_ids: JO1F6eMTDS4 8ACtll_t6go
 ---
 
 ## 介紹

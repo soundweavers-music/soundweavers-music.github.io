@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（531.1）；依據：來源一簡述為 Electronic musical instrument；來源五稱 Trautonium is an e
 source_url: https://soundweavers-music.github.io/instruments/trautonium/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Volkstrautonium_MIM.jpg/500px-Volkstrautonium_MIM.jpg
-youtube_ids: -QgTF8p-284 -tQQEChMq1A
+youtube_ids: fpU3v8ISczc vYSxlO3cCQ8
 ---
 
 ## 介紹

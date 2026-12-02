@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（313）；依據：Wikidata P1762 Hornbostel–Sachs 為 313；英文維基全文稱 Raft zither 為 
 source_url: https://soundweavers-music.github.io/instruments/raft-zither/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/COLLECTIE_TROPENMUSEUM_Vlotciter_van_bamboe_TMnr_3911-61.jpg/500px-COLLECTIE_TROPENMUSEUM_Vlotciter_van_bamboe_TMnr_3911-61.jpg
-youtube_ids: 7Yp22F53snc CtzGBpFiwVs
+youtube_ids: CtzGBpFiwVs
 ---
 
 ## 介紹

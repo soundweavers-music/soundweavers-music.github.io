@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.11）；依據：Wikidata P1762 為 111.11；英文維基分類含 Plaque concussion idiophones
 source_url: https://soundweavers-music.github.io/instruments/paiban/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/A_palace_concert.jpg/500px-A_palace_concert.jpg
-youtube_ids: lfZcIe4s0C4 -Q4l-DnqdMo
 ---
 
 ## 介紹

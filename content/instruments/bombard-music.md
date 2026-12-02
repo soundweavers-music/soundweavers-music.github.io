@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：英文維基 infobox 與 Wikidata 均列 Hornbostel–Sachs 422.112（雙簧氣鳴）
 source_url: https://soundweavers-music.github.io/instruments/bombard-music/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Bombarde_und_Biniou.JPG/500px-Bombarde_und_Biniou.JPG
-youtube_ids: 3HNc_y2-XNc -wwv9MU1yXA
+youtube_ids: 3HNc_y2-XNc EcY0B5i6wMw
 ---
 
 ## 介紹

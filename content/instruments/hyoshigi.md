@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：英文維基百科分類標籤含「Concussion idiophones」
 source_url: https://soundweavers-music.github.io/instruments/hyoshigi/
 image: https://upload.wikimedia.org/wikipedia/commons/2/22/Hyoshigi01.jpg
-youtube_ids: jNEp84PVYes o36ykVEOYxs
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（122.1）；依據：來源二與來源三均列 Hornbostel–Sachs 122.1 / Plucked idiophone；來源五亦稱其為
 source_url: https://soundweavers-music.github.io/instruments/mbira/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mbira_dzavadzimu_1.jpg/500px-Mbira_dzavadzimu_1.jpg
-youtube_ids: kd7KC3PaEaA ADD7hqnmO4E
+youtube_ids: ADD7hqnmO4E buVBRF5IZDM
 ---
 
 ## 介紹

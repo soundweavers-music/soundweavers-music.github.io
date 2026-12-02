@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：Traditional Middle Eastern woodwind instrument；來源二：singl
 source_url: https://soundweavers-music.github.io/instruments/arghul/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Arghul_Egypt_Kopie.jpg/500px-Arghul_Egypt_Kopie.jpg
-youtube_ids: wYQ_ol3L9Ag aI7YwJ1jBhY
+youtube_ids: LDQGgtFHbss G6Ix9mkx6GU
 ---
 
 ## 介紹

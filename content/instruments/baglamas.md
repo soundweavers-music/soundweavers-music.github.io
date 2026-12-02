@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：來源二：Hornbostel–Sachs 321.321 / Composite chordophone sounded
 source_url: https://soundweavers-music.github.io/instruments/baglamas/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Greek_baglama_in_opened_case.jpg/500px-Greek_baglama_in_opened_case.jpg
-youtube_ids: h1sUEQLC7f8 JLpb_9vWfXY
+youtube_ids: OPgRZZWjs8c
 ---
 
 ## 介紹

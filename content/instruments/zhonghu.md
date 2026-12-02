@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.313）；依據：英文維基全文：Chinese bowed string instrument, two strings, huqin f
 source_url: https://soundweavers-music.github.io/instruments/zhonghu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Zhonghuplayer.jpg/500px-Zhonghuplayer.jpg
-youtube_ids: -vpT6wgUO2c algwi6TzUdU
+youtube_ids: hmFZ8usnu-A _IHXGXh_wsg
 ---
 
 ## 介紹

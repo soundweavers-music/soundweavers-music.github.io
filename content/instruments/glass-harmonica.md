@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（133.2）；依據：來源三 Wikidata P1762 為 133.2；來源五稱其以摩擦發聲，屬 friction idiophones；Hydrodaktulopsychicharmonica 為同一樂器的冗長別名；兩列並存。
 source_url: https://soundweavers-music.github.io/instruments/glass-harmonica/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b5/Glassharmonica.png
-youtube_ids: cVqqNigImtU gDm4IphrlYg
+youtube_ids: gDm4IphrlYg W62DE8oIkEM
 ---
 
 ## 介紹

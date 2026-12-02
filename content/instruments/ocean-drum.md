@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 與「geophone」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/ocean-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Geophonephoto.jpg/500px-Geophonephoto.jpg
-youtube_ids: FmTwS4pSl94 Ds_3kyh0Zfg
+youtube_ids: cmTUmz0uHnA TVj888Yge7c
 ---
 
 ## 介紹

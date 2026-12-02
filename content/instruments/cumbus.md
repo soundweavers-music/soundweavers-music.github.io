@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Turkish stringed instrument；來源三：string instrument
 source_url: https://soundweavers-music.github.io/instruments/cumbus/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Cumbus.jpg/500px-Cumbus.jpg
-youtube_ids: PhJsBjKHpuE 8sBmYd3n3sA
+youtube_ids: PhJsBjKHpuE MrldnJ5E4SY
 ---
 
 ## 介紹

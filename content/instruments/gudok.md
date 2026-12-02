@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述：Russian bowed string musical instrument；來源一分類標籤：String
 source_url: https://soundweavers-music.github.io/instruments/gudok/
 image: https://upload.wikimedia.org/wikipedia/commons/3/35/Russ_instr_gudok.gif
-youtube_ids: 31Md--7tVL0 6F7-f9Y1L5M
+youtube_ids: 31Md--7tVL0 w9fgaWKA7jA
 ---
 
 ## 介紹

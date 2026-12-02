@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：Sardinian woodwind instrument made of three pipes；來源五：th
 source_url: https://soundweavers-music.github.io/instruments/launeddas/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Launeddas_lleng%C3%BCeta.JPG/500px-Launeddas_lleng%C3%BCeta.JPG
-youtube_ids: EsVTImENF-Y 9Z1YTJZSGf4
+youtube_ids: 9Z1YTJZSGf4 E7vJGqEiw9Y
 ---
 
 ## 介紹

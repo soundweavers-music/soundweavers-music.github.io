@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.13）；依據：來源一標示 Vessel rattles；Wikidata P1762 為 112.13
 source_url: https://soundweavers-music.github.io/instruments/hosho-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kofi%27s_Hosho_2008.jpg/500px-Kofi%27s_Hosho_2008.jpg
-youtube_ids: Wlbf2w6ZCPg 3Z1TX-N1lAk
+youtube_ids: Wlbf2w6ZCPg
 ---
 
 ## 介紹

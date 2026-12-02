@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-8）；依據：英文全文：Japanese stringed musical instrument；Wikidata P1762：314
 source_url: https://soundweavers-music.github.io/instruments/taish-goto/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Taishogoto.jpg/500px-Taishogoto.jpg
-youtube_ids: 1JP2nAoRgl0 i-X6-Kox9_M
+youtube_ids: 4X5YELFY-Xw EjzUc0XbizI
 ---
 
 ## 介紹

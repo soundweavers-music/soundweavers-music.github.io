@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.24）；依據：Wikidata P1762 Hornbostel–Sachs 211.24；英文維基分類 Drums
 source_url: https://soundweavers-music.github.io/instruments/kotsuzumi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Japanese_Drum.jpg/500px-Japanese_Drum.jpg
-youtube_ids: z47Xt6M7m50 AEdfX0OVn68
+youtube_ids: AF4jH6Yi9qU zzn6a3poIak
 ---
 
 ## 介紹

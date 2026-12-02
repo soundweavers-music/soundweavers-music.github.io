@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.252.12）；依據：Wikidata P1762 為 211.252.12；英文維基簡述為 Indonesian traditional d
 source_url: https://soundweavers-music.github.io/instruments/kendang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Traditional_indonesian_drums.jpg/500px-Traditional_indonesian_drums.jpg
-youtube_ids: z3D-6Ahm9tQ xtfJe16XcxA
+youtube_ids: xtfJe16XcxA Q9Ls0GmHo-k
 ---
 
 ## 介紹

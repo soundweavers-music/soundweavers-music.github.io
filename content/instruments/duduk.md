@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111）；依據：英文維基：Armenian double reed woodwind instrument；Wikidata P1762
 source_url: https://soundweavers-music.github.io/instruments/duduk/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kids_Playing_duduk.jpg/500px-Kids_Playing_duduk.jpg
-youtube_ids: tKVzm0SBYtQ iSBd88ZleyM
+youtube_ids: Nm_Y9agkPlU 7H5xc8H6dNM
 ---
 
 ## 介紹

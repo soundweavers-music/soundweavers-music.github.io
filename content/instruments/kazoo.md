@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（242）；依據：來源一分類標籤含 Singing membranophones
 source_url: https://soundweavers-music.github.io/instruments/kazoo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Kazoo.jpg/500px-Kazoo.jpg
-youtube_ids: 3N7Ie3IVGtU gbL5Tp8-two
+youtube_ids: ikJKSqnTylI B0ms5cTvbBE
 ---
 
 ## 介紹

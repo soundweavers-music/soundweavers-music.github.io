@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.12）；依據：來源三 Wikidata P1762=111.12；來源一分類標籤 Plaque concussion idiophon
 source_url: https://soundweavers-music.github.io/instruments/slapstick-musical-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Ludwig_Slapstick.JPG/500px-Ludwig_Slapstick.JPG
-youtube_ids: WCLavUoX7Sc jkjnq1eECTA
+youtube_ids: WCLavUoX7Sc RDstSMQKS70
 ---
 
 ## 介紹

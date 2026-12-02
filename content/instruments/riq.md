@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二/三：H-S 211.311 handle-less frame drum with one usable mem；與「Daf」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/riq/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pair_of_dafs.jpg/500px-Pair_of_dafs.jpg
-youtube_ids: dBK8c_8rdQg crcw7DFL7Bw
+youtube_ids: xbXMcemeuOE 7BqZoCzyZ6I
 ---
 
 ## 介紹

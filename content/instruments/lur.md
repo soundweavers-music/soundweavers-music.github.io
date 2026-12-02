@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.22）；依據：英文維基全文：long natural horn ... played with brass-type embouchu
 source_url: https://soundweavers-music.github.io/instruments/lur/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/-1300_Lure_Brudevaelte_anagoria.JPG/500px--1300_Lure_Brudevaelte_anagoria.JPG
-youtube_ids: nLjGH_Ml3O0 PjLtNo3FKFM
+youtube_ids: nLjGH_Ml3O0
 ---
 
 ## 介紹

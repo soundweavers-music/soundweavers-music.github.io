@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-5）；依據：來源一：Plucked string instrument；來源二：H-S 321.321 composite chor
 source_url: https://soundweavers-music.github.io/instruments/angelique-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ang%C3%A9lique_Bonnard-Robert_.jpeg/500px-Ang%C3%A9lique_Bonnard-Robert_.jpeg
-youtube_ids: EdI_pvpMSJY RfMta1kMGj8
+youtube_ids: RfMta1kMGj8
 ---
 
 ## 介紹

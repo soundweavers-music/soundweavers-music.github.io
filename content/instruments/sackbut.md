@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三：Hornbostel–Sachs 423.22，sliding aerophone sounded by；與「trombone」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/sackbut/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Sacabutxs%2C_conjunt_al_Museu_de_la_M%C3%BAsica.jpg/500px-Sacabutxs%2C_conjunt_al_Museu_de_la_M%C3%BAsica.jpg
-youtube_ids: jpQaGJTh2mU jPJNJr6iBrs
+youtube_ids: RPw_4I6ayc4 XO4ciBWblx0
 ---
 
 ## 介紹

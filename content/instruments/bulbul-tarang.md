@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述：Indian string instrument
 source_url: https://soundweavers-music.github.io/instruments/bulbul-tarang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/THE_KAMLESH_Bulbul_Tarang_TKB-29.jpg/500px-THE_KAMLESH_Bulbul_Tarang_TKB-29.jpg
-youtube_ids: A8as1Fshyus Qwvsf31C7q8
+youtube_ids: A8as1Fshyus LemM_AOZLrc
 ---
 
 ## 介紹

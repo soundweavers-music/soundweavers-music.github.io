@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.24）；依據：來源五：Hourglass drums are a sub-category of membranophone, or 
 source_url: https://soundweavers-music.github.io/instruments/hourglass-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Janggu.jpg/500px-Janggu.jpg
-youtube_ids: KXxbD1VhlLY gMEjkCsbCLU
+youtube_ids: hkhjlzR3I10
 ---
 
 ## 介紹

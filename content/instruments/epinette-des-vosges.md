@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122）；依據：英文維基開頭稱其為 traditional plucked-string instrument of the zithe
 source_url: https://soundweavers-music.github.io/instruments/epinette-des-vosges/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Epinette.PNG/500px-Epinette.PNG
-youtube_ids: pO2ax3TBAE4 t81Tr3F7oqo
+youtube_ids: FbN0w2PpW4o l41clwwXTkE
 ---
 
 ## 介紹

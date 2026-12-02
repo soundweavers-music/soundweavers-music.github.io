@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：six-string acoustic bass guitar... pluck thick strings
 source_url: https://soundweavers-music.github.io/instruments/guitarron-mexicano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Guitarron2.jpg/500px-Guitarron2.jpg
-youtube_ids: QL6QWbreHHA SQ6Ot3twpSU
+youtube_ids: WpGS5024ymk
 ---
 
 ## 介紹

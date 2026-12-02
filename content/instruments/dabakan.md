@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.261.2）；依據：Wikidata P1762 Hornbostel–Sachs 211.261.2；英文維基百科分類 Drums、Gob
 source_url: https://soundweavers-music.github.io/instruments/dabakan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Dabakan_2.jpg/500px-Dabakan_2.jpg
-youtube_ids: Czh1oqx0Bpw 7b7iDVjvxPs
+youtube_ids: Czh1oqx0Bpw
 ---
 
 ## 介紹

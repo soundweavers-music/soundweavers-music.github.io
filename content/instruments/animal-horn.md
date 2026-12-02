@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.2）；依據：Wikidata P1762 Hornbostel–Sachs 423.121.2；英文維基 Blowing horn ；與「Blowing horn」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/animal-horn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shofar-16-Zachi-Evenor.jpg/500px-Shofar-16-Zachi-Evenor.jpg
-youtube_ids: 9Xd8xq06FCw gekvMh0ZeGY
 ---
 
 ## 介紹

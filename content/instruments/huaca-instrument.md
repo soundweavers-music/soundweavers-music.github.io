@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一簡述為 Wind instrument；來源二為 Vessel flute with duct and finge
 source_url: https://soundweavers-music.github.io/instruments/huaca-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2016-01_Ocarina_front.jpg/500px-2016-01_Ocarina_front.jpg
-youtube_ids: XDjZ3BCVlXA j2c_J3YvE7s
+youtube_ids: XDjZ3BCVlXA
 ---
 
 ## 介紹

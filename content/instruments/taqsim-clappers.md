@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：They are idiophones, meaning that their sound comes from
 source_url: https://soundweavers-music.github.io/instruments/taqsim-clappers/
 image: https://upload.wikimedia.org/wikipedia/commons/2/26/Tahyea05.jpg
-youtube_ids: qbkNNTkmJQ4 WWBCa4KSkXQ
+youtube_ids: qbkNNTkmJQ4
 ---
 
 ## 介紹

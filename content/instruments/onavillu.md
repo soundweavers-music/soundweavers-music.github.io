@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Musical bows；來源五稱其為 Keralite string instrument，且以 b
 source_url: https://soundweavers-music.github.io/instruments/onavillu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%E0%B4%93%E0%B4%A3%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D_%E0%B4%89%E0%B4%AA%E0%B4%AF%E0%B5%8B%E0%B4%97%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3_%E0%B4%AA%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D%E0%B5%A7.resized.jpg/500px-%E0%B4%93%E0%B4%A3%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D_%E0%B4%89%E0%B4%AA%E0%B4%AF%E0%B5%8B%E0%B4%97%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3_%E0%B4%AA%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D%E0%B5%A7.resized.jpg
-youtube_ids: TWtuaJUj4Vc iIMvPU4_9Vk
+youtube_ids: TWtuaJUj4Vc
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源二：Hornbostel–Sachs 422.112 / Double reed aerophone with ke
 source_url: https://soundweavers-music.github.io/instruments/baritone-sarrusophone/
 image: https://upload.wikimedia.org/wikipedia/commons/a/a8/MET_baritone_sarrusophone.png
-youtube_ids: J4iks3jSNF4 51lcyVGorYQ
+youtube_ids: J4iks3jSNF4
 ---
 
 ## 介紹

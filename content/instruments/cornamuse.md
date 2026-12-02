@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111）；依據：來源一/五稱其為 double reed instrument；Wikidata P1762 Hornbostel–Sa
 source_url: https://soundweavers-music.github.io/instruments/cornamuse/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Cornamuse_text.jpg/500px-Cornamuse_text.jpg
-youtube_ids: rpBw0oCO4C8 VxAvx0DKj5A
+youtube_ids: SgdXARuLTLA IUQPvg08JyE
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（23）；依據：英文維基全文稱 putipù 為 friction drum，以張緊膜振動發聲；Wikidata P1762 給出 Ho
 source_url: https://soundweavers-music.github.io/instruments/putipu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Pu-ti-p%C3%BA_-_Vista_de_arriba.jpg/500px-Pu-ti-p%C3%BA_-_Vista_de_arriba.jpg
-youtube_ids: NVOtE1qSymU Z9c3wthzubo
+youtube_ids: Z9c3wthzubo
 ---
 
 ## 介紹

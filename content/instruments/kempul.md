@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241.11）；依據：Wikidata P1762=111.241.11；英文維基分類 Gongs
 source_url: https://soundweavers-music.github.io/instruments/kempul/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Traditional_indonesian_instruments04.jpg/500px-Traditional_indonesian_instruments04.jpg
-youtube_ids: Cefeb2q4KSE FRIjS714zBk
 ---
 
 ## 介紹

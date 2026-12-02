@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.212）；依據：來源二與來源三均給出 Hornbostel–Sachs 111.212；來源五稱其木條為 idiophone
 source_url: https://soundweavers-music.github.io/instruments/xylophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Xylophone.jpg/500px-Xylophone.jpg
-youtube_ids: lzzMHoi3r2w mPr_SvnJ_z0
+youtube_ids: rDGqBJNU6t0 aBJ7iXFjg7U
 ---
 
 ## 介紹

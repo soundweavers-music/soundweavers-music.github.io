@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源一：Chinese double-reeded horn；來源三：H-S 422.112
 source_url: https://soundweavers-music.github.io/instruments/suona/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/B-Suonas.JPG/500px-B-Suonas.JPG
-youtube_ids: iMlHPv8XGXw FYbNqSXZPd0 QdICkMsgmMI wU5hoFYRCok
+youtube_ids: -EWHW672PwY 3KOJnj6S2p8
 ---
 
 ## 介紹

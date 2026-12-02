@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：來源一分類為 Percussion idiophones；來源五稱 metallophones 為 percussion
 source_url: https://soundweavers-music.github.io/instruments/metallophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Traditional_indonesian_instruments.jpg/500px-Traditional_indonesian_instruments.jpg
-youtube_ids: lzzMHoi3r2w mPr_SvnJ_z0
+youtube_ids: 7sYsxcdTcXY EgxdJrice1Q
 ---
 
 ## 介紹

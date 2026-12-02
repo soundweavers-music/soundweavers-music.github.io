@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：英文維基簡述 Wind instrument；全文 vessel flute；infobox H-S 421.221.4
 source_url: https://soundweavers-music.github.io/instruments/ocarina/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2016-01_Ocarina_front.jpg/500px-2016-01_Ocarina_front.jpg
-youtube_ids: Ys8ReXj1Ygw Nad5AJaIcBI
+youtube_ids: jNUwYjYVgro W4v6FMUbu3A
 ---
 
 ## 介紹

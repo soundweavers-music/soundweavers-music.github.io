@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：簡述 Ancient string instrument；分類標籤 Ancient Greek musical 
 source_url: https://soundweavers-music.github.io/instruments/pandura/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Muse_with_%CE%A0%CE%B1%CE%BD%CE%B4%CE%BF%CF%8D%CF%81%CE%B1_Pandura_Pandora_Panduris_ancient_Greece_old_guitar_Athens_IV_BCE_siglo_IV_AEC.jpg/500px-Muse_with_%CE%A0%CE%B1%CE%BD%CE%B4%CE%BF%CF%8D%CF%81%CE%B1_Pandura_Pandora_Panduris_ancient_Greece_old_guitar_Athens_IV_BCE_siglo_IV_AEC.jpg
-youtube_ids: ZlayI0WKX40 f605gDO91Gs
 ---
 
 ## 介紹

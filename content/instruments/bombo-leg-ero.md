@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211）；依據：來源一：Bombo legüero 為 Argentine drum，以動物皮蒙面且有 drumheads；來源三：Wi
 source_url: https://soundweavers-music.github.io/instruments/bombo-leg-ero/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Bombo_leg%C3%BCero.jpg/500px-Bombo_leg%C3%BCero.jpg
-youtube_ids: jo6E56_eBbE gL_pKBw-co8
+youtube_ids: jo6E56_eBbE
 ---
 
 ## 介紹

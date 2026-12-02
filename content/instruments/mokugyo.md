@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：Idiophones；來源五：type of woodblock / percussion instrument；與「Wooden fish」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/mokugyo/
 image: https://upload.wikimedia.org/wikipedia/commons/1/11/Mokugyo.jpg
-youtube_ids: tC8Ifi6abP8 fr5ErON2494
+youtube_ids: uDJSxzygPE8
 ---
 
 ## 介紹

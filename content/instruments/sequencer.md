@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述與來源五全文均指 music sequencer 為記錄、編輯、播放或控制音樂資訊的裝置或軟體，而非直接發聲的
 source_url: https://soundweavers-music.github.io/instruments/sequencer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Yamaha_QY10.jpg/500px-Yamaha_QY10.jpg
-youtube_ids: Ww-1cql-iYo 8iSfhPSAcg8
+youtube_ids: fDEWodkztUo
 ---
 
 ## 介紹

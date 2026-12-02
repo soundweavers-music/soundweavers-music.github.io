@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一與來源五均標示為 idiophone / Shaken idiophones or rattles
 source_url: https://soundweavers-music.github.io/instruments/egg-shaker/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ganza_10cm.JPG/500px-Ganza_10cm.JPG
-youtube_ids: d-al92f9Vig GGfrTQ8IPfc
+youtube_ids: 64SeqxJeZL8 xSVP06mbVaE
 ---
 
 ## 介紹

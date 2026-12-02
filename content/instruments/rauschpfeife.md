@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111）；依據：英文維基分類 Double-reed instruments；Wikidata P1762 Hornbostel–Sac
 source_url: https://soundweavers-music.github.io/instruments/rauschpfeife/
 image: https://upload.wikimedia.org/wikipedia/commons/5/50/Musicista_di_Rauschpfeife.jpg
-youtube_ids: 5GhnhbE1QEE ebGUhmkKF9Q
+youtube_ids: LgSXE7mRWY0 nyV1HueSW8c
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：英文維基與 Wikidata：plucked string instrument，H-S 321.322 necked 
 source_url: https://soundweavers-music.github.io/instruments/waldzither/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Hamburger_waldzither.jpg/500px-Hamburger_waldzither.jpg
-youtube_ids: C9t0gNZAcAc i0zP08VZ2OQ
+youtube_ids: i0zP08VZ2OQ j428N1EiHOo
 ---
 
 ## 介紹

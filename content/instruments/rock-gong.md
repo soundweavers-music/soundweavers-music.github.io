@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.25）；依據：來源二：Hornbostel–Sachs 111 directly struck idiophone；來源三：111.2
 source_url: https://soundweavers-music.github.io/instruments/rock-gong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Ethiopian_Lithophones_with_Stand%2C_Monastery_of_Na%E2%80%99akuto_La%E2%80%99ab_%283425530734%29.jpg/500px-Ethiopian_Lithophones_with_Stand%2C_Monastery_of_Na%E2%80%99akuto_La%E2%80%99ab_%283425530734%29.jpg
-youtube_ids: rq0DjwSZzkc 3kr1D5-GW44
 ---
 
 ## 介紹

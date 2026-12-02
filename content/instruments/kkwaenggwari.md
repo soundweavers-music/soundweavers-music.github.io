@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：簡述為 Small, flat Korean traditional gong，分類標籤含 Gongs、Idio
 source_url: https://soundweavers-music.github.io/instruments/kkwaenggwari/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Korea-Ggaenggwari-01.jpg/500px-Korea-Ggaenggwari-01.jpg
-youtube_ids: iJpyLWwLDjc or2JVVdGyY4
+youtube_ids: Z8DaHEFRFbM
 ---
 
 ## 介紹

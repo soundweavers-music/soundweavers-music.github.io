@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源五：shells of this species were used as a wind instruments..
 source_url: https://soundweavers-music.github.io/instruments/pututu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Naturalis_Biodiversity_Center_-_ZMA.MOLL.45298_-_Lobatus_galeatus_Swainson%2C_1823_-_Strombidae_-_Mollusc_shell.jpeg/500px-Naturalis_Biodiversity_Center_-_ZMA.MOLL.45298_-_Lobatus_galeatus_Swainson%2C_1823_-_Strombidae_-_Mollusc_shell.jpeg
-youtube_ids: Elgs4fHh284 9Z_dATKJCMA
+youtube_ids: gK42mPw_r6o
 ---
 
 ## 介紹

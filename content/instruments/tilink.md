@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.111-1）；依據：來源一／五稱 telenka／tilinca／tilinko 為 overtone flute、end-blown fl
 source_url: https://soundweavers-music.github.io/instruments/tilink/
-youtube_ids: KnjPJIVnKsA FK2LClvGbKY
+youtube_ids: FK2LClvGbKY
 ---
 
 ## 介紹

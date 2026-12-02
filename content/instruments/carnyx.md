@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.12）；依據：Wikidata P1762 Hornbostel–Sachs 423.121.12；英文維基分類標籤含 Brass i
 source_url: https://soundweavers-music.github.io/instruments/carnyx/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/CarnyxDeTintignac2.jpg/500px-CarnyxDeTintignac2.jpg
-youtube_ids: 1IlZgj2FAHA auR-lJfzTeY
+youtube_ids: u844hBAWcV4 jRIQp4qZrrE
 ---
 
 ## 介紹

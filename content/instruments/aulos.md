@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：Ancient Greek wind instrument；來源二：Reed aerophones
 source_url: https://soundweavers-music.github.io/instruments/aulos/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Banquet_Euaion_Louvre_G467_n2_cropped.jpg/500px-Banquet_Euaion_Louvre_G467_n2_cropped.jpg
-youtube_ids: hpjV962DLWs aI7YwJ1jBhY
+youtube_ids: aI7YwJ1jBhY EtYRaXeUpPU
 ---
 
 ## 介紹

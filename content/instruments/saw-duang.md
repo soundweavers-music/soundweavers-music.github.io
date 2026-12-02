@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一開頭稱其為 two-stringed vertical fiddle，分類標籤含 Bowed string ins
 source_url: https://soundweavers-music.github.io/instruments/saw-duang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Saw_duang_%28back%29.png/500px-Saw_duang_%28back%29.png
-youtube_ids: Pud2huHpkLY XFf27b6yOS0
+youtube_ids: uDfI-8CIil4
 ---
 
 ## 介紹

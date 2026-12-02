@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：電鳴（531.1）；依據：來源一簡述「Electronic musical keyboard instrument」；來源三 Wikidata P
 source_url: https://soundweavers-music.github.io/instruments/clavioline/
-youtube_ids: ac49JnVFYKM tsZ22OMb9ns
+youtube_ids: 3EWs6WluQxs vEBv-CTDxV4
 ---
 
 ## 介紹

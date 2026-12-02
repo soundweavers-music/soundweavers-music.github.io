@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（133.2）；依據：Wikidata P1762 133.2；英文維基分類 Crystallophones、Sets of friction；本名實為 Glass harmonica 的別名；兩列並存，此列保留別名。
 source_url: https://soundweavers-music.github.io/instruments/hydrodaktulopsychicharmonica/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Page_674_%28A_Dictionary_of_Music_and_Musicians-Volume_1%29.jpg/500px-Page_674_%28A_Dictionary_of_Music_and_Musicians-Volume_1%29.jpg
-youtube_ids: B7Tqj9sCQQY 80gxGnm1vMU
+youtube_ids: 80gxGnm1vMU
 ---
 
 ## 介紹

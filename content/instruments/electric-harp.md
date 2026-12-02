@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Composite chordophones、Harps，且描述 electric harp 為基於 
 source_url: https://soundweavers-music.github.io/instruments/electric-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Electric_harp.jpg/500px-Electric_harp.jpg
-youtube_ids: RigyRr5B_gY dCvEgqePl84
+youtube_ids: RigyRr5B_gY -stQgDO5ZRM
 ---
 
 ## 介紹

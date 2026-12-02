@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.312）；依據：英文維基簡述與全文稱其為 Chinese bowed string instrument，且 infobox 與 Wik
 source_url: https://soundweavers-music.github.io/instruments/gaohu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gaohu_1.jpg/500px-Gaohu_1.jpg
-youtube_ids: thqUc1bf8IU YJ2O7vQfeiE
+youtube_ids: 0rGgDXzpL2g khs25QjATYg
 ---
 
 ## 介紹

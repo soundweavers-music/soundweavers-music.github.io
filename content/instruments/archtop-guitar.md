@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：steel-stringed acoustic or semi-acoustic guitar；來源五：six 
 source_url: https://soundweavers-music.github.io/instruments/archtop-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/c/c8/Super400ces.png
-youtube_ids: Yg4WJ09PtI4 T-3BbsDuTnA
+youtube_ids: t3Fx01GQQqY 1ReF1BXcx0s
 ---
 
 ## 介紹

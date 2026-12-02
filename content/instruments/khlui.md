@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.12）；依據：Wikidata P1762 為 421.221.12；英文維基全文稱 khlui 為 vertical duct ba
 source_url: https://soundweavers-music.github.io/instruments/khlui/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Khluimouthpiece.jpg/500px-Khluimouthpiece.jpg
-youtube_ids: t7Z3xAwuTm8 Fiy5OWIB5qY
+youtube_ids: FwWw_uqyHHM fduvXYuIO2E
 ---
 
 ## 介紹

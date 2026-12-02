@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-4-8）；依據：來源二與來源三均給出 Hornbostel–Sachs 314.122-4-8，並描述為 simple chordoph
 source_url: https://soundweavers-music.github.io/instruments/piano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Two_pianos_-_grand_piano_and_upright_piano.jpg/500px-Two_pianos_-_grand_piano_and_upright_piano.jpg
-youtube_ids: 3NycM9lYdRI WJ3-F02-F_Y
+youtube_ids: WJ3-F02-F_Y fNU-XAZjhzA
 ---
 
 ## 介紹

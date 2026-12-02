@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：來源一分類 Plaque percussion idiophones；來源五描述為 metallophone，以琴槌敲擊
 source_url: https://soundweavers-music.github.io/instruments/gender/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Traditional_indonesian_instruments03.jpg/500px-Traditional_indonesian_instruments03.jpg
-youtube_ids: xJNGfPmjQLw UVeJZCUJREo
+youtube_ids: vAKxCX3l9oc MzPc3QyPYXM
 ---
 
 ## 介紹

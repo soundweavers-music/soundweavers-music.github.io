@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：來源二與來源三均標記 Hornbostel–Sachs 412.132，為使用風箱的自由簧樂器
 source_url: https://soundweavers-music.github.io/instruments/shruti-box/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Shruti_box_top_quality.jpg
-youtube_ids: MZf2Q8Y-xpo LvGwSqHYHnc
+youtube_ids: Ae_wQ2zXU18 m9YOFlHjqrc
 ---
 
 ## 介紹

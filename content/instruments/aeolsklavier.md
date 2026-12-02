@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源五：aeolsklavier 為 aeolodion 的 modification，具鍵盤與風箱，且 aeolodi；與「aeolodion」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/aeolsklavier/
 image: 
-youtube_ids: Ncom7FWjLmw MHl4A7cYK7U
 ---
 
 ## 介紹

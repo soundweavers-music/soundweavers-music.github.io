@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.3）；依據：英文維基 infobox 與 Wikidata 均標記 Hornbostel–Sachs 211.3 / Membran
 source_url: https://soundweavers-music.github.io/instruments/frame-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Bebny_szama%C5%84skie.jpg/500px-Bebny_szama%C5%84skie.jpg
-youtube_ids: 1M6QvpxbB7E oQ1UI6F1zGA
+youtube_ids: oQ1UI6F1zGA u6Yw6zWJlEc
 ---
 
 ## 介紹

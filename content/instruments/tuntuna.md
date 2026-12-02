@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/tuntuna/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Pulluvan_pattu_in_Ashtamudi_temple1.JPG/500px-Pulluvan_pattu_in_Ashtamudi_temple1.JPG
-youtube_ids: QtGSDINpFC4 DYLCFE7xtCg
 ---
 
 ## 介紹

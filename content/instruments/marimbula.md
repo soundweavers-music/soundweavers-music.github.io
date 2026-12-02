@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一簡述為「Lamellophone from the Caribbean」，且分類標籤含「Comb lamellop
 source_url: https://soundweavers-music.github.io/instruments/marimbula/
 image: https://upload.wikimedia.org/wikipedia/commons/6/63/Marimbula.png
-youtube_ids: Zhl3rofJ-Rw hDAwWxPG39A
+youtube_ids: RpqOiW4GoUM CvzLA8c_D5A
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（242）；依據：英文維基全文：is a membranophone；Wikidata P1762=242；分類 Singing memb
 source_url: https://soundweavers-music.github.io/instruments/eunuch-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/1/10/Enfant_jouant_du_mirliton.jpg
-youtube_ids: hu1SECQu8sw y9IpDENmOAo
+youtube_ids: y9IpDENmOAo
 ---
 
 ## 介紹

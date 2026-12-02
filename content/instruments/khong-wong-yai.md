@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：英文維基開頭：khong wong yai 是 circle with gongs，有 16 tuned bossed 
 source_url: https://soundweavers-music.github.io/instruments/khong-wong-yai/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Khong_wong_yai.jpg/500px-Khong_wong_yai.jpg
-youtube_ids: aWMc8PGVoNk VOSbMjtRkd8
+youtube_ids: aWMc8PGVoNk EFtew3bDwTQ
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二 H-S 211.311 directly struck membranophone；來源五 single hea
 source_url: https://soundweavers-music.github.io/instruments/mazhar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/20251224_Mazhar.jpg/500px-20251224_Mazhar.jpg
-youtube_ids: fr85t_rrsTo LuRnzCsZCec
+youtube_ids: khzFuSl426A JgFz7g6L0R0
 ---
 
 ## 介紹

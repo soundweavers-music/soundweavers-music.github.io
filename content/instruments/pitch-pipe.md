@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.131）；依據：英文維基分類標籤 Free reed aerophones；Wikidata H-S 412.131
 source_url: https://soundweavers-music.github.io/instruments/pitch-pipe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/PitchPipes.JPG/500px-PitchPipes.JPG
-youtube_ids: KaDT3z1scIE -JOLb24SQJ8
+youtube_ids: zP98kBvSkXo 4jZQ5g3Gn34
 ---
 
 ## 介紹

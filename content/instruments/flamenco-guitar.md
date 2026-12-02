@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：Wikidata P1762 321.322-5；英文維基簡述 Acoustic guitar used in Flam
 source_url: https://soundweavers-music.github.io/instruments/flamenco-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e8/Tapplates1.jpg
-youtube_ids: ovgfMxs6cdI oVYX1Kox1y0
+youtube_ids: I3jWsoQ8W8g zEUGx6Cmmqc
 ---
 
 ## 介紹

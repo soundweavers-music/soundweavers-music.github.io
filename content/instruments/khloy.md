@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.12）；依據：Wikidata P1762 Hornbostel–Sachs 421.221.12；英文維基全文稱其為 traditi
 source_url: https://soundweavers-music.github.io/instruments/khloy/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Khloy.jpg/500px-Khloy.jpg
-youtube_ids: njSbIQ3NJL4 Rexe2FWKl3Q
+youtube_ids: Rexe2FWKl3Q
 ---
 
 ## 介紹

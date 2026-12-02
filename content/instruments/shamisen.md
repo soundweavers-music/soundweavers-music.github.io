@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.312-6）；依據：英文維基：Japanese plucked stringed instrument；Wikidata：321.312-6
 source_url: https://soundweavers-music.github.io/instruments/shamisen/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Tokyo_Geisha_with_Shamisen_c1870s%2C.jpg/500px-Tokyo_Geisha_with_Shamisen_c1870s%2C.jpg
-youtube_ids: RcqO0zkyQRo tWzZhZU3sOI
+youtube_ids: RcqO0zkyQRo iJhlX6Lkq_Y
 ---
 
 ## 介紹

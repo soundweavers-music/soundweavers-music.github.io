@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（122.1）；依據：來源二、三、五：Hornbostel–Sachs 122.1 / Plucked idiophone；與「Mbira」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/kalimba/
 image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Ene_mbira.jpg
-youtube_ids: kd7KC3PaEaA ILmlT1ea3dU
+youtube_ids: ILmlT1ea3dU miEE3vA6wGM
 ---
 
 ## 介紹

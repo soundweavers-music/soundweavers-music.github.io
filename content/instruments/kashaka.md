@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/kashaka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg/500px-Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg
-youtube_ids: qbkNNTkmJQ4 zwEDOWZ6w5c
+youtube_ids: zwEDOWZ6w5c n62xKTelWs4
 ---
 
 ## 介紹

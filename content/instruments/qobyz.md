@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-7）；依據：Wikidata P1762 Hornbostel–Sachs 321.321-7；英文維基簡述 Turkic bowe
 source_url: https://soundweavers-music.github.io/instruments/qobyz/
 image: https://upload.wikimedia.org/wikipedia/commons/5/55/Musical_instruments_on_display_at_the_MIM_%2814351816715%29.jpg
-youtube_ids: Icge48M9aT0 SckivMOKGQg
+youtube_ids: SckivMOKGQg gXmKNdOZEKc
 ---
 
 ## 介紹

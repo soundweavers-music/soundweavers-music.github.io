@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：來源三 Wikidata P1762 給出 321.321-6；來源五稱 barbat 為 lute
 source_url: https://soundweavers-music.github.io/instruments/barbat-lute/
 image: https://upload.wikimedia.org/wikipedia/commons/7/79/Barbat.jpg
-youtube_ids: Z1YVclM9BwQ IyGoppj31Ao
+youtube_ids: Z1YVclM9BwQ AUsV7W4vRiQ
 ---
 
 ## 介紹

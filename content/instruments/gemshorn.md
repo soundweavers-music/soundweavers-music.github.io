@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.4）；依據：Wikidata P1762=421.221.4；英文維基分類 Fipple flutes, Vessel flutes
 source_url: https://soundweavers-music.github.io/instruments/gemshorn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Gemshorn_Alt.jpg/500px-Gemshorn_Alt.jpg
-youtube_ids: lhgmQVweo-w 25Y4tG9saIE
+youtube_ids: lhgmQVweo-w rdgv5G_QmVQ
 ---
 
 ## 介紹

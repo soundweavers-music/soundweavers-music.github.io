@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一分類標籤含 Membranophone instrument stubs、Drums
 source_url: https://soundweavers-music.github.io/instruments/barrel-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Thai_taphon.jpg/500px-Thai_taphon.jpg
-youtube_ids: i0kZgt6tTE0 RPsIMu4yPN4
 ---
 
 ## 介紹

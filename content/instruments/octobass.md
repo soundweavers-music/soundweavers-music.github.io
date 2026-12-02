@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基全文稱其為 bowed string instrument；Wikidata P1762 給出 Hornbost
 source_url: https://soundweavers-music.github.io/instruments/octobass/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Octobass-Paris-2016.png/500px-Octobass-Paris-2016.png
-youtube_ids: 12X-i9YHzmE 0esCcp7pOj8
+youtube_ids: 0esCcp7pOj8 jCEYPyUBDAU
 ---
 
 ## 介紹

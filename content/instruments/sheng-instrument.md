@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：英文維基全文摘錄稱 sheng 為 Chinese mouth-blown polyphonic free reed i
 source_url: https://soundweavers-music.github.io/instruments/sheng-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Sheng_MET_DP216617.jpg/500px-Sheng_MET_DP216617.jpg
-youtube_ids: lfZcIe4s0C4 _iR-KrbeFs0
+youtube_ids: _iR-KrbeFs0 Xios4KtjG2A
 ---
 
 ## 介紹

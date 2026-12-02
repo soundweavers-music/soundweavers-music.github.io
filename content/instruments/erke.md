@@ -14,7 +14,7 @@ ensemble_links: 安地斯合奏
 verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一分類標籤：Natural horns and trumpets
 source_url: https://soundweavers-music.github.io/instruments/erke/
-youtube_ids: 8GNar2UQFmQ WjLzmb02yAE
+youtube_ids: 6b8fkm_XKgk
 ---
 
 ## 介紹

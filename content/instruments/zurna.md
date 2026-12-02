@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源三 Wikidata P1762 為 422.112；來源一稱 wind instrument
 source_url: https://soundweavers-music.github.io/instruments/zurna/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/BOUTKA2.jpg/500px-BOUTKA2.jpg
-youtube_ids: vq4hVTax_yI -fLmv4Ph_BA
+youtube_ids: -fLmv4Ph_BA
 ---
 
 ## 介紹

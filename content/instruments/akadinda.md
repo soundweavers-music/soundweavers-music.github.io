@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/akadinda/
-youtube_ids: x8_Z8upsC-o IMkI52odgoo
+youtube_ids: xIgXDjI9bMU TVn9lSixQCA
 ---
 
 ## 介紹

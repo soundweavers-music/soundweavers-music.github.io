@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：英文維基簡述 two-stringed lute；Wikidata H-S 321.322
 source_url: https://soundweavers-music.github.io/instruments/dotar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Joueur_de_dutar_ouzbek.jpg/500px-Joueur_de_dutar_ouzbek.jpg
-youtube_ids: XwOulLctLe4 c_m0jRR0s1E
+youtube_ids: c_m0jRR0s1E
 ---
 
 ## 介紹

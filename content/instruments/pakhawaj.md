@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一：Two-headed drum；Hand drums
 source_url: https://soundweavers-music.github.io/instruments/pakhawaj/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Pakhavaj_Mrudang_Rathaava_Community_Gujrat.jpg/500px-Pakhavaj_Mrudang_Rathaava_Community_Gujrat.jpg
-youtube_ids: DYEh5uXrL4w 4msjtMLm3Sw
+youtube_ids: 4msjtMLm3Sw W4rcEWZKNyI
 ---
 
 ## 介紹

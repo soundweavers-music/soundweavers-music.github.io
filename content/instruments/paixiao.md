@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源四稱排簫為吹奏樂器，來源一分類標籤含 Panpipes；中國古代排簫；與泛稱 Pan Flute 同屬排簫家族但形制有別，兩列並存。
 source_url: https://soundweavers-music.github.io/instruments/paixiao/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Shakuhachi_and_Paixiao_of_theTang_Dynasty_2011-07.JPG/500px-Shakuhachi_and_Paixiao_of_theTang_Dynasty_2011-07.JPG
-youtube_ids: iMdtOGNGgFo A9kZKQeZTIo
+youtube_ids: A9kZKQeZTIo
 ---
 
 ## 介紹

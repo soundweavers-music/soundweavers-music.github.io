@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述為 Electric stringed musical instrument，且分類標籤含 Zithers、B
 source_url: https://soundweavers-music.github.io/instruments/harpejji/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Harpejji.jpg/500px-Harpejji.jpg
-youtube_ids: V5T-9RPW4pg NFzW9rnaR7w
+youtube_ids: V5T-9RPW4pg RL50VnZY1Kk
 ---
 
 ## 介紹

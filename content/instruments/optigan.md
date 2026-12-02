@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一：Electronic keyboard instrument；來源五：analogue samplers / e
 source_url: https://soundweavers-music.github.io/instruments/optigan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Optigan_keyboard.jpg/500px-Optigan_keyboard.jpg
-youtube_ids: G89vIy8Guj4 dO8PRTcfO6E
+youtube_ids: 8dABqhs4DQE XENTbr1fajo
 ---
 
 ## 介紹

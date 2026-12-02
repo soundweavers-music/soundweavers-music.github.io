@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述「Vietnamese plucked string instrument」及分類標籤「String inst
 source_url: https://soundweavers-music.github.io/instruments/an-ty-ba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/C%C3%A2y_%C4%90%C3%A0n_T%E1%BB%B3_B%C3%A0.jpg/500px-C%C3%A2y_%C4%90%C3%A0n_T%E1%BB%B3_B%C3%A0.jpg
-youtube_ids: kc672b2A97Q camP3rPbC40
+youtube_ids: camP3rPbC40 ZZ9U2JyB_ME
 ---
 
 ## 介紹

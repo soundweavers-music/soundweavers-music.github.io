@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一：Brazilian drum、Membranophones；來源五：a type of bass drum
 source_url: https://soundweavers-music.github.io/instruments/zabumba/
 image: https://upload.wikimedia.org/wikipedia/commons/9/9b/Zabumba_Coral.jpg
-youtube_ids: BOSkO5_Q__A VMxdDt41A9M
+youtube_ids: dBVMgdjJXxo 12GEIZluo6o
 ---
 
 ## 介紹

@@ -14,7 +14,6 @@ ensemble_links:
 verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴（111.243）；依據：Wikidata P1762 為 111.243；英文全文稱其為 slit drums，由空心原木開槽敲擊發聲；內文段落來源不足未改寫：聆聽示範
 source_url: https://soundweavers-music.github.io/instruments/huiringua/
-youtube_ids: OD9SpB1Z5Eo 20d7atZIbDQ
 ---
 
 ## 介紹

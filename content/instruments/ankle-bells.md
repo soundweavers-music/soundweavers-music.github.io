@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一／五：many small metallic bells strung together, a musical a
 source_url: https://soundweavers-music.github.io/instruments/ankle-bells/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Ankle_Bells_MET_DP163317.jpg/500px-Ankle_Bells_MET_DP163317.jpg
-youtube_ids: hrh7B6mZ97g Isf0TxRsG3c
+youtube_ids: TXqv7oqOl3c ytkK3gugV0w
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/yehu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Dangaoback.jpg/500px-Dangaoback.jpg
-youtube_ids: thqUc1bf8IU gMSiGY736AI
+youtube_ids: loiclIkjDqw -KIxO7vmZf4
 ---
 
 ## 介紹

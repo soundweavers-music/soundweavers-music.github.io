@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（323.2）；依據：來源一簡述與來源五全文稱 stringed instrument；Wikidata P1762 為 323.2（弦鳴）
 source_url: https://soundweavers-music.github.io/instruments/kora-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kora_DSC_0355.JPG/500px-Kora_DSC_0355.JPG
-youtube_ids: -cLAwAOi-hA PTWpoZITraE
+youtube_ids: -cLAwAOi-hA nqai_IREfxk
 ---
 
 ## 介紹

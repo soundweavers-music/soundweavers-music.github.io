@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.232）；依據：來源二與來源三：Hornbostel–Sachs 423.232 / Valved aerophone sounded 
 source_url: https://soundweavers-music.github.io/instruments/cornet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Cornet-Bb-large.jpg/500px-Cornet-Bb-large.jpg
-youtube_ids: faWtz1VJG8U ycS_P01S2-Q
+youtube_ids: faWtz1VJG8U eQz5llzOF9E
 ---
 
 ## 介紹

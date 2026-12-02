@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/electric-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Fender_Highway_1_Stratocaster.jpg/500px-Fender_Highway_1_Stratocaster.jpg
-youtube_ids: WSdEuYDztvw UuMn2S-3rwE
+youtube_ids: hKEcLUZ8xV8
 ---
 
 ## 介紹

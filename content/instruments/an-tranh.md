@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.22）；依據：來源一：plucked zither；來源二：H-S 312.22–6 half-tube zither
 source_url: https://soundweavers-music.github.io/instruments/an-tranh/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flickr_-_dalbera_-_Huong_Thanh_Trio%2C_%28mus%C3%A9e_Guimet%2C_Paris%29.jpg/500px-Flickr_-_dalbera_-_Huong_Thanh_Trio%2C_%28mus%C3%A9e_Guimet%2C_Paris%29.jpg
-youtube_ids: gf6v59c5yuY d2snVgXI0rY
+youtube_ids: Af_cuXSlcCc O18CCfyGKaU
 ---
 
 ## 介紹

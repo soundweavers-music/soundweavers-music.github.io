@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.1）；依據：英文維基分類 Shaken idiophones or rattles；Wikidata P1762=112.1
 source_url: https://soundweavers-music.github.io/instruments/rattle-percussion-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/PNG_Rattle_QM-r.jpg/500px-PNG_Rattle_QM-r.jpg
-youtube_ids: qbkNNTkmJQ4 N6xBthcGwnw
+youtube_ids: jTbixoiTT64 ytHV9pM6IPA
 ---
 
 ## 介紹

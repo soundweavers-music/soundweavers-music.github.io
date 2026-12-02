@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241）；依據：來源五：steel tongue drum, tank drum... in the idiophone family；；與「Steel tongue drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tank-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Whale_drum_%28from_Emil_Richards_Collection%29.jpg/500px-Whale_drum_%28from_Emil_Richards_Collection%29.jpg
-youtube_ids: K7IbAv6qOlI c0hx_T6ztbs
+youtube_ids: VC7ZBx02eyQ ilTQWBaTG3M
 ---
 
 ## 介紹

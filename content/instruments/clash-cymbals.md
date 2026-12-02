@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.142）；依據：來源二/三：Hornbostel–Sachs 111.142；來源一：Vessel concussion idiopho
 source_url: https://soundweavers-music.github.io/instruments/clash-cymbals/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Suworow-Kadetten_in_Bern_024.jpg/500px-Suworow-Kadetten_in_Bern_024.jpg
-youtube_ids: CHwJ3kJLC-E 11rzoHgB6_k
+youtube_ids: 11rzoHgB6_k
 ---
 
 ## 介紹

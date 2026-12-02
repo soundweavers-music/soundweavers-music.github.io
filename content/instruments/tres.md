@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：英文維基開頭：three-course chordophone of Cuban origin；infobox Horn
 source_url: https://soundweavers-music.github.io/instruments/tres/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tres_cubano.jpg/500px-Tres_cubano.jpg
-youtube_ids: XSs2cR2Tvuk rZRrkAWJuTQ
+youtube_ids: rZRrkAWJuTQ
 ---
 
 ## 介紹

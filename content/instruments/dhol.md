@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一簡述為 Double-headed Indian drum，且分類標籤含 Drums
 source_url: https://soundweavers-music.github.io/instruments/dhol/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Bhangra_at_Vasakhi.jpg/500px-Bhangra_at_Vasakhi.jpg
-youtube_ids: Ng1rwl1EwiI 8OK8jq-1oUE
+youtube_ids: 8OK8jq-1oUE KfPl34YNDWk
 ---
 
 ## 介紹

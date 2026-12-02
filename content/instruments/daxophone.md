@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（132.1）；依據：來源一開頭稱其為 friction idiophones；來源二與來源三均給出 Hornbostel–Sachs 132
 source_url: https://soundweavers-music.github.io/instruments/daxophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Deutsches_Jazzfestival_2015_-_Hope_-_Kazuhisa_Uchihashi_-_03.jpg/500px-Deutsches_Jazzfestival_2015_-_Hope_-_Kazuhisa_Uchihashi_-_03.jpg
-youtube_ids: 447yaU_4DF8 cLmCJKT5ssw
 ---
 
 ## 介紹

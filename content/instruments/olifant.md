@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/olifant/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Olifant%2C_Aachener_Domschatz.jpg/500px-Olifant%2C_Aachener_Domschatz.jpg
-youtube_ids: yD0lgva_qdE ZJqsH2XhoeE
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：來源一：long-necked fretted lute；來源二：H-S 321.321-6 necked bowl l；與「Bağlama」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/saz/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Tamburasaz-Baglamasaz.jpg/500px-Tamburasaz-Baglamasaz.jpg
-youtube_ids: FqxAvVWfvPM JLpb_9vWfXY
+youtube_ids: JLpb_9vWfXY
 ---
 
 ## 介紹

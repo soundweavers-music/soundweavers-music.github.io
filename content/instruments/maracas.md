@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.13）；依據：來源二：Hornbostel–Sachs 112.1 / Shaken idiophones or rattles；來源
 source_url: https://soundweavers-music.github.io/instruments/maracas/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Colorful_Maracas.JPG/500px-Colorful_Maracas.JPG
-youtube_ids: fUgj-aL6EXg Hrhkn4QqhXs
+youtube_ids: Hrhkn4QqhXs 4wX1xjNv07s
 ---
 
 ## 介紹

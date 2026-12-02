@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一稱其為 metallophone，且分類標籤含 Idiophone、Plaque percussion idiop
 source_url: https://soundweavers-music.github.io/instruments/ranat-ek-lek/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ranat_ek_lek.jpg/500px-Ranat_ek_lek.jpg
-youtube_ids: lIdleRSML-o xYWKd11RjDo
+youtube_ids: peoo7am6GaI EfgcrrjoAyM
 ---
 
 ## 介紹

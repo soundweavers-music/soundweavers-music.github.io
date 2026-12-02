@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Plaque percussion idiophones；來源五描述為 Philippine meta
 source_url: https://soundweavers-music.github.io/instruments/kulintang-a-tiniok/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Sarunay.jpg/500px-Sarunay.jpg
-youtube_ids: Rfr3MK8MNjI v3NQDhv6gXc
+youtube_ids: Rfr3MK8MNjI
 ---
 
 ## 介紹

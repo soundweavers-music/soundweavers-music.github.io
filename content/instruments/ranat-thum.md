@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一／五：Idiophone、metallophone、plaque percussion idiophones
 source_url: https://soundweavers-music.github.io/instruments/ranat-thum/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ranat_thum_lek.jpg/500px-Ranat_thum_lek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
-youtube_ids: lIdleRSML-o xYWKd11RjDo
+youtube_ids: hGeIYr2_xTU E2xAmSEStK8
 ---
 
 ## 介紹

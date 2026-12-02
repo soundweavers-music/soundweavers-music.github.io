@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（323-5）；依據：來源一：Traditional Akan harp-lute；來源五：harp-lute chordophones
 source_url: https://soundweavers-music.github.io/instruments/seperewa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Seperewa.jpg/500px-Seperewa.jpg
-youtube_ids: l6y2NRHwMqg sxOoHWltCcg
+youtube_ids: l6y2NRHwMqg fJy0ffiHX3c
 ---
 
 ## 介紹

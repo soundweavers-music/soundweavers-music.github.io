@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：英文維基稱 nagara 為 drum，並描述 skin-covered hand drum、goatskin memb
 source_url: https://soundweavers-music.github.io/instruments/nagara/
 image: https://upload.wikimedia.org/wikipedia/commons/8/8e/%D0%97%D1%83%D1%80%D0%BD%D0%B0_%D0%B3%D0%BE%D1%88%D0%B0_%D0%BD%D0%B0%D0%B3%D0%B0%D1%80%D0%B0_%D0%BD%D0%B0%D0%B3%D0%B0%D1%80%D0%B0.jpg
-youtube_ids: zX2PJ25i1kc T_Iil2ntHZA
+youtube_ids: r7Uy4UdNcOg AbGrCbdibC4
 ---
 
 ## 介紹

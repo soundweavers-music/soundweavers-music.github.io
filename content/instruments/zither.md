@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Class of stringed musical instruments；來源二：H-S 314.122-5,
 source_url: https://soundweavers-music.github.io/instruments/zither/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/2012-03-04-Trachselwald_%28Foto_Dietrich_Michael_Weidmann%29_002.JPG/500px-2012-03-04-Trachselwald_%28Foto_Dietrich_Michael_Weidmann%29_002.JPG
-youtube_ids: 8ezhD4uLRQY 62Y7BXIuX6Y
+youtube_ids: h5TLSs60bkM AX7hD1ht2ys
 ---
 
 ## 介紹

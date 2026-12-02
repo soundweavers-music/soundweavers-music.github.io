@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：來源一開頭稱其為 Vietnamese bowed string instrument with two strings
 source_url: https://soundweavers-music.github.io/instruments/n-nh/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Dan_nhi-_ken-_trong.jpg/500px-Dan_nhi-_ken-_trong.jpg
-youtube_ids: camP3rPbC40 Orwp7GbUsbk
+youtube_ids: Orwp7GbUsbk kU2FLcODIqk
 ---
 
 ## 介紹

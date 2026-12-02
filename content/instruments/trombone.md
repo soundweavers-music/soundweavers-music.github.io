@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三均列 Hornbostel–Sachs 423.22，為滑管氣鳴、唇振；來源一稱 Brass instru
 source_url: https://soundweavers-music.github.io/instruments/trombone/
 image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Posaune.jpg
-youtube_ids: z9WAH0ZaKTw 51beOlNC0qo
+youtube_ids: z9WAH0ZaKTw MPMDfHla00I
 ---
 
 ## 介紹

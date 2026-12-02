@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一簡述為 Brass musical instrument；來源五稱 bugle 為 brass instrumen
 source_url: https://soundweavers-music.github.io/instruments/keyed-bugle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bugle_in_C_MET_DP-12679-123.jpg/500px-Bugle_in_C_MET_DP-12679-123.jpg
-youtube_ids: A-Mhfq_OwcQ yuVdFgkukj8
+youtube_ids: A-Mhfq_OwcQ Ggclmknla8I
 ---
 
 ## 介紹

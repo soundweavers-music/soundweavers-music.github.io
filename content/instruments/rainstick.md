@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.13+133.1）；依據：來源一標籤含 Idiophone；來源二與來源三均給 Hornbostel–Sachs 112.13+133.1（ves
 source_url: https://soundweavers-music.github.io/instruments/rainstick/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Cactus_rain_sticks.jpg/500px-Cactus_rain_sticks.jpg
-youtube_ids: ixAWrA0mTG0 sXLP6z8B0i4
+youtube_ids: ixAWrA0mTG0
 ---
 
 ## 介紹

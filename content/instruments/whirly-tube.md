@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.22）；依據：來源二與來源三均給出 Hornbostel–Sachs 412.22，來源二標示為 Whirling non-idiop
 source_url: https://soundweavers-music.github.io/instruments/whirly-tube/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Whirlytube.png/500px-Whirlytube.png
-youtube_ids: eCOZxzO3FvE EAaMXj2Q4ls
+youtube_ids: hN3iEzpNrWA 9CYA21bxPvQ
 ---
 
 ## 介紹

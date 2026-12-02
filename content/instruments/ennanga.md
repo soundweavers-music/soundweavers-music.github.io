@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.11）；依據：來源一簡述為 Plucked string instrument；來源五描述 harps 以 strings 發聲
 source_url: https://soundweavers-music.github.io/instruments/ennanga/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/AX8A4551.jpg/500px-AX8A4551.jpg
-youtube_ids: 9tLXef8WEeA 5HlQiD5Y0VI
+youtube_ids: 9tLXef8WEeA
 ---
 
 ## 介紹

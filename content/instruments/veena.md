@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.322）；依據：英文維基簡述 Various chordophone instruments 與分類 Chordophones；Wiki
 source_url: https://soundweavers-music.github.io/instruments/veena/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Veena.png/500px-Veena.png
-youtube_ids: q5trNs7M3MU 4yv4ea1pFp4
+youtube_ids: q5trNs7M3MU 1ayq6oS16jw
 ---
 
 ## 介紹

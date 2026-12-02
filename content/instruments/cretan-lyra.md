@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 321.321-71；來源一分類標籤含 Bowed instru
 source_url: https://soundweavers-music.github.io/instruments/cretan-lyra/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Lyres-creta.jpg/500px-Lyres-creta.jpg
-youtube_ids: OWFhJJ0V-Yc TRl0MAyacAw
+youtube_ids: OWFhJJ0V-Yc qf2_Vkrqig4
 ---
 
 ## 介紹

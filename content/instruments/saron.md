@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：Wikidata P1762 給出 Hornbostel–Sachs 111.222；英文維基分類標籤含 Percuss
 source_url: https://soundweavers-music.github.io/instruments/saron/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Traditional_indonesian_instruments.jpg/500px-Traditional_indonesian_instruments.jpg
-youtube_ids: 3bsr07qSi-4 hs0Hq_sFVAs
+youtube_ids: 3bsr07qSi-4
 ---
 
 ## 介紹

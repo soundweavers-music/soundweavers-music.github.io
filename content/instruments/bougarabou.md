@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一簡述與分類標籤：Set of drums / African drums, Goblet-shaped drums
 source_url: https://soundweavers-music.github.io/instruments/bougarabou/
 image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Bougarabou_der_Firma_www.djembe-shop_com.jpg
-youtube_ids: A-cW2XTQgJ4 G3PohBnRmGk
+youtube_ids: 0fbvTJILhbw B4wbkwIUzt0
 ---
 
 ## 介紹

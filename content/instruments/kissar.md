@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：英文維基百科分類標籤「Lyres」；來源二：infobox「* lyre」
 source_url: https://soundweavers-music.github.io/instruments/kissar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kissar.JPG/500px-Kissar.JPG
-youtube_ids: WjdWVNRVO1I 5RTFLpmSMVA
 ---
 
 ## 介紹

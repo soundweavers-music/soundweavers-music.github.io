@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.13）；依據：來源一分類標籤 Aerophones；來源二/三 H-S 421.13 vessel flute
 source_url: https://soundweavers-music.github.io/instruments/jug-musical-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Jugplayer.jpg/500px-Jugplayer.jpg
-youtube_ids: ip5gXXHxMaE quk12NRfe1c
+youtube_ids: k2Ntl1uIHVc RjuU5uSLO3Q
 ---
 
 ## 介紹

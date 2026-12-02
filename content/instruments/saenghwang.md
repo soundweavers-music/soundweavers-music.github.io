@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一分類標籤 Free reed aerophones；來源五 free reed mouth organ
 source_url: https://soundweavers-music.github.io/instruments/saenghwang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hyewon-Juyu.cheonggang.jpg/500px-Hyewon-Juyu.cheonggang.jpg
-youtube_ids: yNKeFgzYvJk aFoih6gjcBs
+youtube_ids: yNKeFgzYvJk nWm6aH-KwTc
 ---
 
 ## 介紹

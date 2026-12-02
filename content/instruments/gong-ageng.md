@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：largest of the bronze gongs... struck by a padded mallet
 source_url: https://soundweavers-music.github.io/instruments/gong-ageng/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gong_Ageng.jpg/500px-Gong_Ageng.jpg
-youtube_ids: FRIjS714zBk ji5b4fmdNek
+youtube_ids: ji5b4fmdNek
 ---
 
 ## 介紹

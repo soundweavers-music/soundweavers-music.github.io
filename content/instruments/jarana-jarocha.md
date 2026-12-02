@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：Wikidata P1762 321.322-5；英文維基分類 Guitar family instruments
 source_url: https://soundweavers-music.github.io/instruments/jarana-jarocha/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jarana_primera.jpg/500px-Jarana_primera.jpg
-youtube_ids: HobhdL0dFko xvslRi_4b08
+youtube_ids: HobhdL0dFko
 ---
 
 ## 介紹

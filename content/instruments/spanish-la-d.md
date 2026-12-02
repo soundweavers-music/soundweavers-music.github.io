@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：plectrum-plucked chordophone / plucked string instrument
 source_url: https://soundweavers-music.github.io/instruments/spanish-la-d/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b4/La%C3%BAd_espa%C3%B1ol.jpg
-youtube_ids: ovgfMxs6cdI _n7LW0CuZAI
+youtube_ids: t9qsXA6kH40 aWZoI0GTbUM
 ---
 
 ## 介紹

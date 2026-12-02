@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：Wind instrument；來源五：keyed wind instrument resembling the
 source_url: https://soundweavers-music.github.io/instruments/aeolodion/
 image: 
-youtube_ids: Ncom7FWjLmw 2mGeTtktG80
+youtube_ids: Ncom7FWjLmw
 ---
 
 ## 介紹

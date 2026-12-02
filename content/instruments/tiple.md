@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：來源一：Fretted string instrument；來源二：Hornbostel–Sachs 321.322；來
 source_url: https://soundweavers-music.github.io/instruments/tiple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Tiple.jpg/500px-Tiple.jpg
-youtube_ids: rCEhENHOvQs pwQ6-E2uSEI
+youtube_ids: rCEhENHOvQs 0RhHA3rsG4Y
 ---
 
 ## 介紹

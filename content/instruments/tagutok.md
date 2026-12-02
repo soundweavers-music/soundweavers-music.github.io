@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.2）；依據：來源一分類標籤含 Scraped idiophones、Slit drums；來源三 P1762 為 112.2
 source_url: https://soundweavers-music.github.io/instruments/tagutok/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagul.jpg/500px-Kagul.jpg
-youtube_ids: 8IhXdjb3Q-Y OD9SpB1Z5Eo
 ---
 
 ## 介紹

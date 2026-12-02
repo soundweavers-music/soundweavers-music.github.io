@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.212）；依據：來源五：The marimba is a type of idiophone；來源一分類：Stick percussio
 source_url: https://soundweavers-music.github.io/instruments/marimba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Marimba_One_4000_Series.jpg/500px-Marimba_One_4000_Series.jpg
-youtube_ids: lzzMHoi3r2w 3v7QC6Bl_7E
+youtube_ids: 3v7QC6Bl_7E NIuZ4aLXzbk
 ---
 
 ## 介紹

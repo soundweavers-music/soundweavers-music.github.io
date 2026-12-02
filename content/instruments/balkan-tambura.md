@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：英文維基簡述與全文稱其為 stringed instrument，infobox 與 Wikidata 給 H-S 32
 source_url: https://soundweavers-music.github.io/instruments/balkan-tambura/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bulgarian_Tambura.png/500px-Bulgarian_Tambura.png
-youtube_ids: JRZM0sIf1_M hb2hiwYCGMk
 ---
 
 ## 介紹

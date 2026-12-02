@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.22）；依據：來源二與來源三均標為 Hornbostel–Sachs 321.22；來源五稱其為 two- or three-stri
 source_url: https://soundweavers-music.github.io/instruments/jouhikko/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Jouhikko_player.jpg/500px-Jouhikko_player.jpg
-youtube_ids: bPXR2i7trMM 9PAzlWxOWGQ
+youtube_ids: bPXR2i7trMM pJ0LxpfssHY
 ---
 
 ## 介紹

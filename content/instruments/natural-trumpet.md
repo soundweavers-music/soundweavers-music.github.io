@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121）；依據：來源二：Hornbostel–Sachs 423.121 Natural trumpets；來源三：Wikidata P
 source_url: https://soundweavers-music.github.io/instruments/natural-trumpet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Natural_Trumpet_in_D_MET_DP-12679-012.jpg/500px-Natural_Trumpet_in_D_MET_DP-12679-012.jpg
-youtube_ids: b24w_ykmwD4 a6pExaRPg84
+youtube_ids: a6pExaRPg84
 ---
 
 ## 介紹

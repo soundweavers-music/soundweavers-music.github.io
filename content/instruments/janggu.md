@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一：Korean traditional drum；分類標籤 Drums
 source_url: https://soundweavers-music.github.io/instruments/janggu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Janggu.jpg/500px-Janggu.jpg
-youtube_ids: FDb5I-w4YUo 3lpaXZNRnLk
+youtube_ids: FDb5I-w4YUo mul6vz-nfd4
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：traditional bowed string instrument / three-stringed fid
 source_url: https://soundweavers-music.github.io/instruments/saw-sam-sai/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/S%C5%8D_S%C4%81m_S%C4%81i%2C_Thailand%2C_19th_century.jpg/500px-S%C5%8D_S%C4%81m_S%C4%81i%2C_Thailand%2C_19th_century.jpg
-youtube_ids: wGp5ps4sZ5A B4XIa-e5Wrs
+youtube_ids: wGp5ps4sZ5A h2GJF3ZJ1k8
 ---
 
 ## 介紹

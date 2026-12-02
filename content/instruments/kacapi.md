@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122）；依據：Wikidata P1762 Hornbostel–Sachs 314.122；英文維基百科分類 Box zithers
 source_url: https://soundweavers-music.github.io/instruments/kacapi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kacapi-suling-full.jpg/500px-Kacapi-suling-full.jpg
-youtube_ids: gf6v59c5yuY rekY0dcB0nw
+youtube_ids: rekY0dcB0nw IbzQqy1dlMo
 ---
 
 ## 介紹

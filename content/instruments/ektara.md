@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：one-stringed musical instrument, plucked, drone lute；來源一
 source_url: https://soundweavers-music.github.io/instruments/ektara/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ektara_2.jpg/500px-Ektara_2.jpg
-youtube_ids: vLA2YPTqOv4 4Em10yVQHos
+youtube_ids: 1_AR7525lx8
 ---
 
 ## 介紹

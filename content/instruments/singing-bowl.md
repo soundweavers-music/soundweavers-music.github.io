@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（133.2）；依據：來源三 Wikidata P1762=133.2；來源五描述為 bowl-shaped bell，以敲擊或摩擦外緣發聲；與「Standing bell」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/singing-bowl/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Rin_gong_at_Kiyomizu-dera%2C_Kyoto.JPG/500px-Rin_gong_at_Kiyomizu-dera%2C_Kyoto.JPG
-youtube_ids: eNmjWjpxUOM 6Kj-ye-aYBA
+youtube_ids: VATSDzMxB4U vEqvOCTdT5A
 ---
 
 ## 介紹

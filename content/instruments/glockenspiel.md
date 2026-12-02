@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類含 Plaque percussion idiophones；來源二 Hornbostel–Sachs 111
 source_url: https://soundweavers-music.github.io/instruments/glockenspiel/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Glockenspiel-malletech.jpg/500px-Glockenspiel-malletech.jpg
-youtube_ids: IvUU8joBb1Q lzzMHoi3r2w
+youtube_ids: 7sYsxcdTcXY ceipHxS_E-0
 ---
 
 ## 介紹

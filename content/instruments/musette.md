@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.12-62）；依據：來源一/五：baroque bagpipe, double reed, blown by bellows；來源三：H-S
 source_url: https://soundweavers-music.github.io/instruments/musette/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Musette_MIM_5262.jpg/500px-Musette_MIM_5262.jpg
-youtube_ids: AGbGbzHLpz8 HOstLd2p7J4
+youtube_ids: HOstLd2p7J4
 ---
 
 ## 介紹

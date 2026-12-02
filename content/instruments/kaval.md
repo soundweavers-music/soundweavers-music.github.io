@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.111.12）；依據：Wikidata P1762 Hornbostel–Sachs 421.111.12；英文維基百科分類含 End-blo
 source_url: https://soundweavers-music.github.io/instruments/kaval/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Bulgarian_kaval_in_key_of_D%2C_African_blackwood.jpg/500px-Bulgarian_kaval_in_key_of_D%2C_African_blackwood.jpg
-youtube_ids: HE4pItxKYSU pfneqMZNNPA
+youtube_ids: HE4pItxKYSU frN5edOSg_E
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.141.12）；依據：英文維基：Philippine bamboo flute；Wikidata P1762：421.141.12；全文：li
 source_url: https://soundweavers-music.github.io/instruments/palendag/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Palendag.jpg/500px-Palendag.jpg
-youtube_ids: poo0LuJeYUI 2BSktj9zR7o
+youtube_ids: poo0LuJeYUI
 ---
 
 ## 介紹

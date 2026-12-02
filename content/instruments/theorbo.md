@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-5）；依據：來源五：plucked string instrument；來源一：String instruments
 source_url: https://soundweavers-music.github.io/instruments/theorbo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Theorbo-ref-white.jpg/500px-Theorbo-ref-white.jpg
-youtube_ids: FnpaMm_2QYc eVabz8LneI4
+youtube_ids: qeUcGD4rRRc SD4b6-h5ngw
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.112.11）；依據：來源一：traditional Andean panpipe；來源三：Wikidata P1762 Hornbostel；與「Siku」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/antara/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Zampo%C3%B1a.jpg/500px-Zampo%C3%B1a.jpg
-youtube_ids: rUPjsHD5cTw AQ5g-Q9gaP8
+youtube_ids: AQ5g-Q9gaP8
 ---
 
 ## 介紹

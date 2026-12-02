@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：英文維基 infobox 與 Wikidata 均標為 Hornbostel–Sachs 422.112 Double-
 source_url: https://soundweavers-music.github.io/instruments/sarrusophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Soprano_Sarrusophone_in_B-flat_MET_mus350a.jpeg/500px-Soprano_Sarrusophone_in_B-flat_MET_mus350a.jpeg
-youtube_ids: 51lcyVGorYQ n6Y2uiydezE
+youtube_ids: n6Y2uiydezE zItjLzXkvG8
 ---
 
 ## 介紹

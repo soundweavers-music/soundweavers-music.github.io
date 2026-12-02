@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二/三：Hornbostel–Sachs 422.112-71，double-reeded aerophone；與「Bass oboe」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/baritone-oboe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bass_oboe_-_St_Cecilia%27s_Hall.webm/500px--Bass_oboe_-_St_Cecilia%27s_Hall.webm.jpg
-youtube_ids: _2Y1hCgDvNE VCqlMcUiFSk
 ---
 
 ## 介紹

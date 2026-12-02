@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Stringed musical instrument；來源二：Hornbostel–Sachs：Composi
 source_url: https://soundweavers-music.github.io/instruments/cuatro-venezolano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hombre_cantando_por_dinero_en_las_cercan%C3%ADas_del_Hotel_Humbodlt.jpg/500px-Hombre_cantando_por_dinero_en_las_cercan%C3%ADas_del_Hotel_Humbodlt.jpg
-youtube_ids: OxQ3cRGBmO0 3SA5unJ_Yrs
+youtube_ids: OxQ3cRGBmO0 STYDcGxquDs
 ---
 
 ## 介紹

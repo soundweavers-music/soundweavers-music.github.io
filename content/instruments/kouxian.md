@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（121.2）；依據：來源二：plucked idiophone；來源三：H-S 121.2；與「jaw harp」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/kouxian/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/5_Leaf_Kouxian.jpg/500px-5_Leaf_Kouxian.jpg
-youtube_ids: Br-0gYtT-s0 M9PltC5awOM
+youtube_ids: M9PltC5awOM yBtDT6Cvwts
 ---
 
 ## 介紹

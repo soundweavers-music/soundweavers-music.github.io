@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（212）；依據：來源五：Pellet drums are a class of membranophone, or drum；來源三：W
 source_url: https://soundweavers-music.github.io/instruments/pellet-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Damaru.jpg/500px-Damaru.jpg
-youtube_ids: 0GPEKuBQqqY Sj6bpSejPvo
+youtube_ids: 4U3TVEkZEsE
 ---
 
 ## 介紹

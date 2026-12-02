@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：traditional Minahasan percussion instrument ... consisti
 source_url: https://soundweavers-music.github.io/instruments/kolintang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Kolintang_Ensemble.jpg/500px-Kolintang_Ensemble.jpg
-youtube_ids: Czh1oqx0Bpw pZK3K6f6obQ
+youtube_ids: qEERrx3-9Es 8nP8F1VqCmY
 ---
 
 ## 介紹

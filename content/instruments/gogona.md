@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤：Idioglot guimbardes and jaw harps；簡述：Assamese jaw ha
 source_url: https://soundweavers-music.github.io/instruments/gogona/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/%E0%A6%97%E0%A6%97%E0%A6%A3%E0%A6%BE.JPG/500px-%E0%A6%97%E0%A6%97%E0%A6%A3%E0%A6%BE.JPG
-youtube_ids: 357WhxbU36c WG1_joyeTuw
+youtube_ids: BM5ctfOQfu8 o2Lx1SfHBwo
 ---
 
 ## 介紹

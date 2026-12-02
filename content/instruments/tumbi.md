@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Monochords
 source_url: https://soundweavers-music.github.io/instruments/tumbi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Toonba_and_algoza.JPG/500px-Toonba_and_algoza.JPG
-youtube_ids: QtGSDINpFC4 Er7MRG33BkA
+youtube_ids: Er7MRG33BkA c2pKHxhs71Y
 ---
 
 ## 介紹

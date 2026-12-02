@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.121.32）；依據：來源一與來源五均稱 bansuri 為 side-blown flute / aerophone；來源三 Wikidat
 source_url: https://soundweavers-music.github.io/instruments/bansuri/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Bansuri_bamboo_flute_23inch.jpg/500px-Bansuri_bamboo_flute_23inch.jpg
-youtube_ids: J65GxJ2v9Wg tF4z5kntXAA
+youtube_ids: tF4z5kntXAA e9cefe-xD04
 ---
 
 ## 介紹

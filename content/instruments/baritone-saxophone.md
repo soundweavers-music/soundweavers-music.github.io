@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.212-71）；依據：Wikidata P1762 Hornbostel–Sachs 422.212-71；來源一分類標籤 Saxophone
 source_url: https://soundweavers-music.github.io/instruments/baritone-saxophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Baritone_Saxophone_Amati.png/500px-Baritone_Saxophone_Amati.png
-youtube_ids: XBWyE1v8--I iwJhDOX0M6c
+youtube_ids: UBC4_jERj6U
 ---
 
 ## 介紹

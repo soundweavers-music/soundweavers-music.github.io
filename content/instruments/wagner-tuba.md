@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.231-12）；依據：Wikidata P1762 Hornbostel–Sachs 423.231-12；英文維基簡述 brass inst
 source_url: https://soundweavers-music.github.io/instruments/wagner-tuba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/MIMEd_5973._Wagner_Tuba_in_Bb-F_Alexander.jpg/500px-MIMEd_5973._Wagner_Tuba_in_Bb-F_Alexander.jpg
-youtube_ids: BNcajRV4sfc SlU7PMlSOkU
+youtube_ids: xWkfuyFzGcQ UNTmBDAgotQ
 ---
 
 ## 介紹

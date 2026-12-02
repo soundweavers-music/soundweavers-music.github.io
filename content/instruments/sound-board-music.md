@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述為 Musical instrument part，且分類標籤為 Guitar parts and acces
 source_url: https://soundweavers-music.github.io/instruments/sound-board-music/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg/500px-Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg
-youtube_ids: xa17zHJhNhA 2awbKQ2DLRE
 ---
 
 ## 介紹

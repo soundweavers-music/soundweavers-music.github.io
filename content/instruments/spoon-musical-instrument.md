@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.141）；依據：Wikidata P1762 給出 Hornbostel–Sachs 111.141；英文維基全文稱其為 idiopho
 source_url: https://soundweavers-music.github.io/instruments/spoon-musical-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Moore_Theatre_100_Years_-_Artis_05B.jpg/500px-Moore_Theatre_100_Years_-_Artis_05B.jpg
-youtube_ids: OOXB7348RPk X5e0TVUC_ko
+youtube_ids: OOXB7348RPk vGqo-4TMTEI
 ---
 
 ## 介紹

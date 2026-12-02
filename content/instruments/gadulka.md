@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：英文維基簡述「Bulgarian bowed string instrument」、分類「Bulgarian music
 source_url: https://soundweavers-music.github.io/instruments/gadulka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Toulouse_musician.jpg/500px-Toulouse_musician.jpg
-youtube_ids: PHCfLAAG4dM FKBxvxdcuMs
+youtube_ids: PHCfLAAG4dM zZYRy4iJwOY
 ---
 
 ## 介紹

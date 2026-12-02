@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：Roneat 被描述為 xylophones/metallophones，且 Garland 稱其為 idiop
 source_url: https://soundweavers-music.github.io/instruments/roneat/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pierre_Dieulefils_postcard_1662_crop-Roneats.jpg/500px-Pierre_Dieulefils_postcard_1662_crop-Roneats.jpg
-youtube_ids: lIdleRSML-o -EEKM19fehg
+youtube_ids: lIdleRSML-o
 ---
 
 ## 介紹

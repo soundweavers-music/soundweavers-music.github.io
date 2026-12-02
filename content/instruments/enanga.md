@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一/二/五：String instruments、strings are plucked、East African ；與「Inanga」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/enanga/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Inanga%2Ctraditional_Rwandan_instrument_during_the_introduction_wedding_in_Kigali%2C_Rwanda.jpg/500px-Inanga%2Ctraditional_Rwandan_instrument_during_the_introduction_wedding_in_Kigali%2C_Rwanda.jpg
-youtube_ids: idyyg0THLVc enyh2P66K5U
+youtube_ids: lTJ0zrhBkFY rWQHz1ZKBKU
 ---
 
 ## 介紹

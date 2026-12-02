@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-6-8）；依據：Wikidata P1762 314.122-6-8；英文維基：plucked-string keyboard inst
 source_url: https://soundweavers-music.github.io/instruments/harpsichord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Deless-10.jpg/500px-Deless-10.jpg
-youtube_ids: 2unB-S9JXV8 LbrKmwZGynE
+youtube_ids: emkJ0A7IfkY XpNP0cYcJPE
 ---
 
 ## 介紹

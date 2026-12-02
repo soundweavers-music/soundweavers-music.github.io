@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：Wikidata P31 plucked string instrument；英文維基分類標籤 Guitars, Str；與「hollow-body electric guitar」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/semi-acoustic-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Gibson_ES-150.png/500px-Gibson_ES-150.png
-youtube_ids: NyuRqKgP2T4 dti_jVVbgaM
+youtube_ids: NyuRqKgP2T4
 ---
 
 ## 介紹

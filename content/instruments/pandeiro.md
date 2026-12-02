@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二英文維基 infobox：Hornbostel–Sachs 211.311 / Directly struck m
 source_url: https://soundweavers-music.github.io/instruments/pandeiro/
 image: https://upload.wikimedia.org/wikipedia/commons/6/65/Pandeiro.jpg
-youtube_ids: uEz-o12QX4Y FRNfkVVKe30
+youtube_ids: uEz-o12QX4Y qOKMskS-EQY
 ---
 
 ## 介紹

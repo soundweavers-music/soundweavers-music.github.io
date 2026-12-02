@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：複合（321.321-6）；依據：來源二英文維基 infobox 標為 Composite chordophone；來源三 Wikidata H-S 為 
 source_url: https://soundweavers-music.github.io/instruments/mandocello/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Redhead_Mandocello_by_Nevin_Fahs_%28luthier%29_-_1.jpg/500px-Redhead_Mandocello_by_Nevin_Fahs_%28luthier%29_-_1.jpg
-youtube_ids: DooLKnS0ztw G4ocnT2RMWc
+youtube_ids: G4ocnT2RMWc pUa_ROOA7jg
 ---
 
 ## 介紹

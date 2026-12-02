@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.212.1）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.212.1，且來源五描述為雙面牛皮鼓
 source_url: https://soundweavers-music.github.io/instruments/bedug/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bedug_at_Istiqlal_Mosque.jpg/500px-Bedug_at_Istiqlal_Mosque.jpg
-youtube_ids: 77Wy4Lup6Sg fbvzoo_aTes
+youtube_ids: fbvzoo_aTes c89XC00nY0Y
 ---
 
 ## 介紹

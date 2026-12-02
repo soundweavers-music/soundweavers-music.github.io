@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：metallophone、flat metal slabs；來源一分類：Plaque percussion id
 source_url: https://soundweavers-music.github.io/instruments/ranat-thum-lek/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ranat_thum_lek.jpg/500px-Ranat_thum_lek.jpg
-youtube_ids: lIdleRSML-o xYWKd11RjDo
 ---
 
 ## 介紹

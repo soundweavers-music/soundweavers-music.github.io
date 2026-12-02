@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二與來源三均標示 Hornbostel–Sachs 422.112-71，且來源二描述為 Double-reeded
 source_url: https://soundweavers-music.github.io/instruments/oboe/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Oboj.jpg
-youtube_ids: 2WJhax7Jmxs _xOj9bLkYVQ
+youtube_ids: 2WJhax7Jmxs uroq1f8Dt5U
 ---
 
 ## 介紹

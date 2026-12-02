@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：Wikidata P1762 為 211.311；英文維基全文稱其為 Brazilian frame drum，且分類標
 source_url: https://soundweavers-music.github.io/instruments/tamborim/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tamborim.JPG/500px-Tamborim.JPG
-youtube_ids: idlXh_udWug 89C_KnkcFR4
+youtube_ids: hZpv8bcKAMI xRmTOLgONBM
 ---
 
 ## 介紹

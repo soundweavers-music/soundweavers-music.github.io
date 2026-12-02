@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.11）；依據：英文維基 infobox 標為 Hornbostel–Sachs Harps (322)，Wikidata P1762 ；與「Saung」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/saung-gauk/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Burmese_Harp_in_Manihoto.jpg/500px-Burmese_Harp_in_Manihoto.jpg
-youtube_ids: NP8GTDEIpmc 6bgmCdigVNU
+youtube_ids: 6bgmCdigVNU SyPBc4Sk9Xk
 ---
 
 ## 介紹

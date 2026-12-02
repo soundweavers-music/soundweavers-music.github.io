@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：英文維基 infobox：321.321-6 / Composite chordophone sounded with 
 source_url: https://soundweavers-music.github.io/instruments/cobza/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kobza_001.jpg/500px-Kobza_001.jpg
-youtube_ids: Fww-C8QWSPw y77p_FtDPEM
+youtube_ids: Fww-C8QWSPw cz8UEFEsP1c
 ---
 
 ## 介紹

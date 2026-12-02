@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-6）；依據：來源二/三：Hornbostel–Sachs 314.122-6 Board zither sounded by a p
 source_url: https://soundweavers-music.github.io/instruments/tremoloa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/TremoloaEscanabaMichigan.jpg/500px-TremoloaEscanabaMichigan.jpg
-youtube_ids: GT49qjTkxGc Ufrz_IVR3Ac
+youtube_ids: Ufrz_IVR3Ac -VGRFa0LiIQ
 ---
 
 ## 介紹

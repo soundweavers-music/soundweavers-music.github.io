@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一簡述為 Wooden xylophone from the Isan region of Thailand，且來源
 source_url: https://soundweavers-music.github.io/instruments/pong-lang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Pong_lang_%28Thai_xylophone%29.jpg/500px-Pong_lang_%28Thai_xylophone%29.jpg
-youtube_ids: LiwD7fOmMhE 2K00Ea7mdrE
+youtube_ids: xcf9nCX9KkE n_ViHdF49TQ
 ---
 
 ## 介紹

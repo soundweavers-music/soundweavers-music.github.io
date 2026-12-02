@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：Wikidata P1762 Hornbostel–Sachs：321.322-5；英文維基簡述：plucked str
 source_url: https://soundweavers-music.github.io/instruments/cavaquinho/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Vea.cavaquinho.png/500px-Vea.cavaquinho.png
-youtube_ids: cILU9TpQwxA xK06kCdyXfg
+youtube_ids: cILU9TpQwxA UiF-aNVGt78
 ---
 
 ## 介紹

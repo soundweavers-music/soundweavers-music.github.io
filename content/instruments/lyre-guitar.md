@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：來源一：chordophone family；來源三：H-S 321.322-5
 source_url: https://soundweavers-music.github.io/instruments/lyre-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Lyre-guitar-Gaetano_Vinaccia-MAHG_9360-IMG_9272-gradient.jpg/500px-Lyre-guitar-Gaetano_Vinaccia-MAHG_9360-IMG_9272-gradient.jpg
-youtube_ids: jyUxmqXAFjo g-qnBRZnk5w
+youtube_ids: RG8P2Q39kPo
 ---
 
 ## 介紹

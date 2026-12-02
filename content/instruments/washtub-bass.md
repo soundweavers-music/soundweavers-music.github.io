@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Stringed musical instrument；來源五：stringed instrument... s
 source_url: https://soundweavers-music.github.io/instruments/washtub-bass/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1d/Washtub-bass-Kianti-Ecolove.png
-youtube_ids: CRhlh7YJM2Y BkTdwdv5G4w
+youtube_ids: jEjRB0ayikI ks13pSW9b-U
 ---
 
 ## 介紹

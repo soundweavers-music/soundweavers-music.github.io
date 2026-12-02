@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：英文維基開頭：double reed wind instrument
 source_url: https://soundweavers-music.github.io/instruments/k-n-b-u/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Kenbau.jpg/500px-Kenbau.jpg
-youtube_ids: e-YSnT_7nKw mC0PWpWlFTM
+youtube_ids: mC0PWpWlFTM r_am2UR5NJA
 ---
 
 ## 介紹

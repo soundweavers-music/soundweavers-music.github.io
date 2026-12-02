@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241）；依據：來源五：gong 為金屬敲擊打擊樂器，tam-tam 為平面 gong 類型；來源一分類 Idiophones；與「Gong」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tam-tam/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COLLECTIE_TROPENMUSEUM_Gong_hangend_in_een_standaard_onderdeel_van_gamelan_Semar_Pagulingan_TMnr_1340-13.jpg/500px-COLLECTIE_TROPENMUSEUM_Gong_hangend_in_een_standaard_onderdeel_van_gamelan_Semar_Pagulingan_TMnr_1340-13.jpg
-youtube_ids: Ezchb2IUSzo KER5LEA8gDM
+youtube_ids: Ezchb2IUSzo AVFsIdAxVt8
 ---
 
 ## 介紹

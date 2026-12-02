@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.12）；依據：來源五：reedpipe instrument, double chanter with single reeds, b
 source_url: https://soundweavers-music.github.io/instruments/diple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sviranje_dipli.JPG/500px-Sviranje_dipli.JPG
-youtube_ids: BJKWPKH_EcM 9t4TUeBD6xE
+youtube_ids: 9t4TUeBD6xE
 ---
 
 ## 介紹

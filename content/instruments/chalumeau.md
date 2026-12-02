@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.211.2）；依據：英文維基全文：single-reed woodwind instrument；infobox Hornbostel–Sa
 source_url: https://soundweavers-music.github.io/instruments/chalumeau/
 image: https://upload.wikimedia.org/wikipedia/commons/4/44/JAP_3_Klappen_Chalumeau.jpg
-youtube_ids: 1J1bv959Has riIpboxWv3U
+youtube_ids: 1J1bv959Has AyJ3-QvZvI0
 ---
 
 ## 介紹

@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.243）；依據：來源二：Hornbostel–Sachs 111.24 / Percussion vessels - slit drum
 source_url: https://soundweavers-music.github.io/instruments/agung-a-tamlang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Agung_a_Tamlang.jpg/500px-Agung_a_Tamlang.jpg
-youtube_ids: 8PQlwXZQhoI ZYqACdZebJg
 ---
 
 ## 介紹

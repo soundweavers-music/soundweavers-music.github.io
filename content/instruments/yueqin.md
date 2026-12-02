@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/yueqin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/%E6%A1%83%E5%9C%92%E6%99%AF%E7%A6%8F%E5%AE%AE%E9%88%9E%E5%A4%A9%E7%A4%BE%E6%9C%88%E7%90%B4.jpg/500px-%E6%A1%83%E5%9C%92%E6%99%AF%E7%A6%8F%E5%AE%AE%E9%88%9E%E5%A4%A9%E7%A4%BE%E6%9C%88%E7%90%B4.jpg
-youtube_ids: lqQhHqtN2RU ZrttPkk8f38
+youtube_ids: lqQhHqtN2RU 9LD77hHTvow
 ---
 
 ## 介紹

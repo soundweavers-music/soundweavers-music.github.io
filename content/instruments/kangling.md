@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.11）；依據：Wikidata P1762=423.121.11；英文維基分類含 Aerophone、Natural horns an
 source_url: https://soundweavers-music.github.io/instruments/kangling/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kangling_example.jpg/500px-Kangling_example.jpg
-youtube_ids: 0wQwroHIz1o CZWSc3cEqnI
+youtube_ids: 0wQwroHIz1o ZWGTp6miW_w
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：來源二與來源三均列 Hornbostel–Sachs 111.222（Sets of percussion plaque
 source_url: https://soundweavers-music.github.io/instruments/vibraphone/
 image: https://upload.wikimedia.org/wikipedia/commons/5/5c/Vibes_joelocke_koeln2007.jpg
-youtube_ids: IvUU8joBb1Q lzzMHoi3r2w
+youtube_ids: aVL_pdrqX0A wiAG68p6PTE
 ---
 
 ## 介紹

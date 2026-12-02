@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：英文維基百科分類標籤含 String instruments 與 Piano
 source_url: https://soundweavers-music.github.io/instruments/fortepiano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/FortepianoByMcNultyAfterWalter1805.jpg/500px-FortepianoByMcNultyAfterWalter1805.jpg
-youtube_ids: fNU-XAZjhzA 1elGqARTb1Q
+youtube_ids: fNU-XAZjhzA
 ---
 
 ## 介紹

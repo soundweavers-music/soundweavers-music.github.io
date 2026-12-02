@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤 Idiophones struck directly；來源五：falls into the idioph；與 Steel drum 指同一樂器；兩列並存，此列保留千里達原名。
 source_url: https://soundweavers-music.github.io/instruments/steelpan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg/500px-Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg
-youtube_ids: uwEaQk5VeS4 mw4k1tCnAuE
+youtube_ids: TWko0__qPpc
 ---
 
 ## 介紹

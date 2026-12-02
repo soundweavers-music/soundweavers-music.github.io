@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.251.1）；依據：來源二與來源三均列 Hornbostel–Sachs 211.251.1（open ended conical drum
 source_url: https://soundweavers-music.github.io/instruments/ashiko/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ashiko.jpg/500px-Ashiko.jpg
-youtube_ids: ux-J5_TWHnc 1_x6gvHyWbA
+youtube_ids: 1_x6gvHyWbA 9ybLuFf_sck
 ---
 
 ## 介紹

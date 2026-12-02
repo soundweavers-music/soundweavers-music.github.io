@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.11）；依據：英文維基簡述 Stringed musical instrument；Wikidata P1762 Hornbostel
 source_url: https://soundweavers-music.github.io/instruments/valiha/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Valiha_player_in_Ambohimahasoa.jpg/500px-Valiha_player_in_Ambohimahasoa.jpg
-youtube_ids: OT9KNRDVXY4 4iNkNs_wnm8
+youtube_ids: OT9KNRDVXY4 rHTBbjjB5uA
 ---
 
 ## 介紹

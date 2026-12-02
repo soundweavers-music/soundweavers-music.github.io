@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.26）；依據：來源五：goblet drum (also darbuka) is a single-head membranophon；與「Goblet drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/darbuka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Goblet_drum_01.jpg/500px-Goblet_drum_01.jpg
-youtube_ids: Ng1rwl1EwiI qZw6Z8Oug1s
+youtube_ids: qZw6Z8Oug1s Y_ZFCDVhS-4
 ---
 
 ## 介紹

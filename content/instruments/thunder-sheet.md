@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：英文維基分類 Percussion idiophones、Shaken idiophones or rattles；in
 source_url: https://soundweavers-music.github.io/instruments/thunder-sheet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Macchina_del_tuono.jpg/500px-Macchina_del_tuono.jpg
-youtube_ids: YKVzfaRrsDc SDUK-kIDlEc
+youtube_ids: KFbTz5qAaFs 3C6Z9T8KN0k
 ---
 
 ## 介紹

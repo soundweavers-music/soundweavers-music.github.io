@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（53）；依據：來源三 Wikidata P1762 Hornbostel–Sachs 為 53；來源五稱 electrophones ；與「Electronic musical instrument」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/electrophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bob_Moog3.jpg/500px-Bob_Moog3.jpg
-youtube_ids: Y_ILdh1K0Fk D8942Db1U5U
+youtube_ids: iMl21NSXCZs Rdcj48NSjQw
 ---
 
 ## 介紹

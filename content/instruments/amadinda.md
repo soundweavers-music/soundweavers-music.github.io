@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/amadinda/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Xylophone_rn.jpg/500px-Xylophone_rn.jpg
-youtube_ids: 6KrYB9f9fsw oTrdbsyV1gI
+youtube_ids: 6KrYB9f9fsw oAaNSJ_XnxA
 ---
 
 ## 介紹

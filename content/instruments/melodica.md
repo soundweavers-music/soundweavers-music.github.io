@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：來源一分類標籤 Free reed aerophones；來源二 H-S 412.132 Free reed aerop
 source_url: https://soundweavers-music.github.io/instruments/melodica/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Melodica.jpg/500px-Melodica.jpg
-youtube_ids: FT0RSXGLPpw cKxRFlXYquo
+youtube_ids: FT0RSXGLPpw 36-dCqsr7hc
 ---
 
 ## 介紹

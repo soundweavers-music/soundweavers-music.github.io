@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-7）；依據：英文維基全文稱 bladder fiddle 為 stringed fiddle/musical bow，有 gut s；與「Bladder fiddle」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/boom-ba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Bumbass_or_bladder_fiddle.jpg/500px-Bumbass_or_bladder_fiddle.jpg
-youtube_ids: cLmCJKT5ssw URLT-wQVy1U
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴；依據：來源五稱 kubing 為 Philippine jaw harp，並見 Lamellophone；來源一分類含 Idi；內文段落來源不足未改寫：音色描述
 source_url: https://soundweavers-music.github.io/instruments/kubing/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Kubing.jpg/500px-Kubing.jpg
-youtube_ids: -nN6zmrQYyA iVCd1n2fXm8
+youtube_ids: -nN6zmrQYyA
 ---
 
 ## 介紹

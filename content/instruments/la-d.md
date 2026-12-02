@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源一「Plucked string instrument from Spain」與來源五「plectrum-pluck；內文段落來源不足未改寫：樂器材質
 source_url: https://soundweavers-music.github.io/instruments/la-d/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b4/La%C3%BAd_espa%C3%B1ol.jpg
-youtube_ids: rUPjsHD5cTw FnpaMm_2QYc
+youtube_ids: fUuDFZKmUrM hvWdn7eQZBk
 ---
 
 ## 介紹

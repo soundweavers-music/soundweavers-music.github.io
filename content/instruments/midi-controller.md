@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（542）；依據：來源一稱 MIDI controller 為 electronic musical instrument；來源三 H-S
 source_url: https://soundweavers-music.github.io/instruments/midi-controller/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Evolution_X-Session_MIDI_controller_%28cropped%29.jpg/500px-Evolution_X-Session_MIDI_controller_%28cropped%29.jpg
-youtube_ids: eJFfnTkyj-g 9zFecOaD4CU
 ---
 
 ## 介紹

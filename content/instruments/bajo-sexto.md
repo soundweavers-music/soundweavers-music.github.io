@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：來源一稱 Mexican string instrument；來源三 H-S 321.322-5；來源五稱 plucke
 source_url: https://soundweavers-music.github.io/instruments/bajo-sexto/
 image: https://upload.wikimedia.org/wikipedia/commons/8/81/Bajo_sexto.jpg
-youtube_ids: fZdOItR4d-I 6NwmjvMxFSo
+youtube_ids: _d_I7ZGv3fc YcwUMzt83D8
 ---
 
 ## 介紹

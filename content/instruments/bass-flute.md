@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.121.12）；依據：來源二與來源三：Hornbostel–Sachs 421.121.12(-71)，side-blown aerophon
 source_url: https://soundweavers-music.github.io/instruments/bass-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Paas_floote.jpg/500px-Paas_floote.jpg
-youtube_ids: 77yqxFx9x04 ouJDvdg7EZI
+youtube_ids: mKa9QOst14Y ZDZc4QSTmu4
 ---
 
 ## 介紹

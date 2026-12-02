@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.3）；依據：來源一與來源五稱 hulusi 為 free reed wind instrument / free reed aero
 source_url: https://soundweavers-music.github.io/instruments/hulusi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hu_Lu_Si.jpg/500px-Hu_Lu_Si.jpg
-youtube_ids: 2LX7QoL1Dxk QUvh4xTID5s
+youtube_ids: fijEDOacdzk iKU65MMS9xA
 ---
 
 ## 介紹

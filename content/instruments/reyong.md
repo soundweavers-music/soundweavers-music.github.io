@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241.2）；依據：Wikidata P1762 Hornbostel–Sachs 111.241.2；英文維基全文摘錄稱其為 metal 
 source_url: https://soundweavers-music.github.io/instruments/reyong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Gamelan_of_Bali_200507-4.jpg/500px-Gamelan_of_Bali_200507-4.jpg
-youtube_ids: bm59-MZsawU W-jBhFL3WMU
+youtube_ids: W-jBhFL3WMU
 ---
 
 ## 介紹

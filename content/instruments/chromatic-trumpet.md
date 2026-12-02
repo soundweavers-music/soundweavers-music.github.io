@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/chromatic-trumpet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Yamaha_Trumpet_YTR-8335LA_crop.jpg/500px-Yamaha_Trumpet_YTR-8335LA_crop.jpg
-youtube_ids: MQ44-lI__uE ujOcH7PHff8
+youtube_ids: mLXyeYTvIjk
 ---
 
 ## 介紹

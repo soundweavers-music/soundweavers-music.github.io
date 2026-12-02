@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一：「It is thus a membranophone of the kettle drum variety」
 source_url: https://soundweavers-music.github.io/instruments/naqareh/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1f/Iraqi_Naqqarat.jpg
-youtube_ids: YwsTwU-2QJM JPdM9d0k5I4
+youtube_ids: YwsTwU-2QJM
 ---
 
 ## 介紹

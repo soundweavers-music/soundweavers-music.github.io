@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述：One-stringed guitar（單弦吉他）
 source_url: https://soundweavers-music.github.io/instruments/unitar-instrument/
-youtube_ids: WYwKDjpGpDE SyVGkyM-zkc
+youtube_ids: SyVGkyM-zkc
 ---
 
 ## 介紹

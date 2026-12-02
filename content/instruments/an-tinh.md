@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述為 Stringed musical instrument，且分類含 String instruments；來
 source_url: https://soundweavers-music.github.io/instruments/an-tinh/
 image: https://upload.wikimedia.org/wikipedia/commons/4/45/Thai_tinh_tau.png
-youtube_ids: ZiBpEJXFm6U YqJnaIKT7IY
+youtube_ids: qlZosrtZmyc yxuVHZkgUeE
 ---
 
 ## 介紹

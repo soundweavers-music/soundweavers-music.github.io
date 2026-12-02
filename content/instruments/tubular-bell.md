@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.232）；依據：來源二與來源三均列 Hornbostel–Sachs 111.232；來源一分類含 Tube percussion id
 source_url: https://soundweavers-music.github.io/instruments/tubular-bell/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tubular-bells.JPG/500px-Tubular-bells.JPG
-youtube_ids: nbYQYOM66MA mjACsPhDJDE
+youtube_ids: nbYQYOM66MA
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：複合（111.24+413.2）；依據：英文全文稱 Udu 為 plosive aerophone and idiophone；Wikidata H-S 為 1
 source_url: https://soundweavers-music.github.io/instruments/udu/
 image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Udu.jpg
-youtube_ids: sC9sojiMQAc MLFNUDsMbAM
+youtube_ids: MLFNUDsMbAM HgKkF1tHOXs
 ---
 
 ## 介紹

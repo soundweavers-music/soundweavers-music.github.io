@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/khomus/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Kyrgyz_7_tuned_temir_komuz.jpg/500px-Kyrgyz_7_tuned_temir_komuz.jpg
-youtube_ids: 3cAZg_zjH4s 5mdvajc9cHU
+youtube_ids: 3cAZg_zjH4s sCbpuEola04
 ---
 
 ## 介紹

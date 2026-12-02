@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（513）；依據：Wikidata P1762 Hornbostel–Sachs 513；來源五稱 Clavinet 為 electrom
 source_url: https://soundweavers-music.github.io/instruments/clavinet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wurlitzer_model_112_electric_piano_1956.JPG/500px-Wurlitzer_model_112_electric_piano_1956.JPG
-youtube_ids: c7CY6aJtegc ILYf3D4PEvU
+youtube_ids: leIcGcVqzbw O8dEEfyDWZ4
 ---
 
 ## 介紹

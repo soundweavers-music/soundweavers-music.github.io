@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一簡述 Philippine xylophone、分類 Stick percussion idiophones；來源
 source_url: https://soundweavers-music.github.io/instruments/gandingan-a-kayo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Gandingan_a_Kayo_01.jpg/500px-Gandingan_a_Kayo_01.jpg
-youtube_ids: Ok83kx17aXg Rfr3MK8MNjI
+youtube_ids: Rfr3MK8MNjI
 ---
 
 ## 介紹

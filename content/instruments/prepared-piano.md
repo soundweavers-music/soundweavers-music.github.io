@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：prepared piano is a piano... between the strings
 source_url: https://soundweavers-music.github.io/instruments/prepared-piano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Prepared_piano_board_Neumann.jpg/500px-Prepared_piano_board_Neumann.jpg
-youtube_ids: jRHoKZRYBlY Yi_iefmmuu4
+youtube_ids: jRHoKZRYBlY 34I5iW3vlUo
 ---
 
 ## 介紹

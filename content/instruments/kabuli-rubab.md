@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：英文維基 infobox 標 H-S 321.321 Necked bowl lutes；全文述及弦、共鳴弦；與「Rubab」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/kabuli-rubab/
 image: https://upload.wikimedia.org/wikipedia/commons/f/f7/Rubab.jpg
-youtube_ids: VnXi6RMY1YE BT2fx-sSVzM
+youtube_ids: BT2fx-sSVzM EcSZ-MLnl4Y
 ---
 
 ## 介紹

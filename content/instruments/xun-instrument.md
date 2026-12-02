@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.42）；依據：來源二與來源三均列 Hornbostel–Sachs 421.221.42 vessel flute；來源四稱氣鳴樂器器
 source_url: https://soundweavers-music.github.io/instruments/xun-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Xunfront.jpg/500px-Xunfront.jpg
-youtube_ids: NjFKoCkaQIs H5JK-uWsufg
+youtube_ids: NjFKoCkaQIs PNI2f8heCeE
 ---
 
 ## 介紹

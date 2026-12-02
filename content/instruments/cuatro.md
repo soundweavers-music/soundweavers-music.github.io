@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：Cuatro (instruments) 為拉丁美洲弦樂器家族
 source_url: https://soundweavers-music.github.io/instruments/cuatro/
 image: https://upload.wikimedia.org/wikipedia/commons/3/3b/Cuatro_Ramon_Blanco.jpg
-youtube_ids: GRxofEmo3HA ZPdk5GaIDjo
 ---
 
 ## 介紹

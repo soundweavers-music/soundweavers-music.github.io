@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121-12）；依據：英文維基 infobox 與 Wikidata 均列 H-S 423.121-12（天然號角／唇振氣鳴）
 source_url: https://soundweavers-music.github.io/instruments/trembita/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hutsul_-_Ivano-Frankivsk_region.jpg/500px-Hutsul_-_Ivano-Frankivsk_region.jpg
-youtube_ids: Pn6YWq0FOPs i-qMeXBBNss
+youtube_ids: Pn6YWq0FOPs
 ---
 
 ## 介紹

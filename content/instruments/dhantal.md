@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤：Stick percussion idiophones
 source_url: https://soundweavers-music.github.io/instruments/dhantal/
-youtube_ids: IZc911eG1vQ CYFHUZhsHIc
+youtube_ids: CYFHUZhsHIc
 ---
 
 ## 介紹

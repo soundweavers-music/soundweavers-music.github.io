@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一/五：Cornu 為 ancient Roman brass instrument，分類標籤含 Brass ins
 source_url: https://soundweavers-music.github.io/instruments/cornu/
 image: https://upload.wikimedia.org/wikipedia/commons/2/24/Hydraulis_001.jpg
-youtube_ids: 1IlZgj2FAHA auR-lJfzTeY
+youtube_ids: Ss57MwcSSLw eC0LJaqTXDQ
 ---
 
 ## 介紹

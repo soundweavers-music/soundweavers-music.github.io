@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.142）；依據：來源一分類標籤含 Idiophones；來源二 H-S 為 111.142；來源五描述為 cymbals
 source_url: https://soundweavers-music.github.io/instruments/bock-a-da-bock/
-youtube_ids: vLY6gMiJWCk 7RF0fuDFi3s
+youtube_ids: aQfhpF39Csc
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.211.12）；依據：來源一簡述為 Southeast Asian bamboo ring flute，且 Wikidata P1762 為 
 source_url: https://soundweavers-music.github.io/instruments/suling/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kacapi-suling.JPG/500px-Kacapi-suling.JPG
-youtube_ids: uOIHHMnI_Ig 93wGaGFUnTs
+youtube_ids: 9FIrlpQaA2E
 ---
 
 ## 介紹

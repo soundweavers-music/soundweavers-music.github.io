@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.22）；依據：來源五：cithara 為 ancient Greek musical instrument in the yoke l；與「Kithara」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/cithara/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg/500px-Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg
-youtube_ids: 6adj7Xoo9Us TjX2REPthNA
+youtube_ids: TjX2REPthNA 8t1itGJ8Zpc
 ---
 
 ## 介紹

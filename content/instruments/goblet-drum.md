@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.26）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.26；來源一分類含 Drums
 source_url: https://soundweavers-music.github.io/instruments/goblet-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Goblet_drum_01.jpg/500px-Goblet_drum_01.jpg
-youtube_ids: FYlWrI9C-pI _1N-K__Mgok
+youtube_ids: FYlWrI9C-pI
 ---
 
 ## 介紹

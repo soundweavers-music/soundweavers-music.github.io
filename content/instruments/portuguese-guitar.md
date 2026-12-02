@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：英文維基簡述：Plucked string instrument with twelve steel strings；W
 source_url: https://soundweavers-music.github.io/instruments/portuguese-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/2_Portuguese_guitars.jpg/500px-2_Portuguese_guitars.jpg
-youtube_ids: wzlZ68ts-IU 5rBm9lZ7-ko
+youtube_ids: 5rBm9lZ7-ko tTiTbaJWlsc
 ---
 
 ## 介紹

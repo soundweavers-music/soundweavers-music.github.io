@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.22）；依據：來源一標為 wind instrument；來源三 H-S 為 422.22；來源五描述為吹氣經簧管發聲
 source_url: https://soundweavers-music.github.io/instruments/pungi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/India-6784_-_No_Money_-_No_Picture_...._A_Real_Charmer_-_Flickr_-_archer10_%28Dennis%29.jpg/500px-India-6784_-_No_Money_-_No_Picture_...._A_Real_Charmer_-_Flickr_-_archer10_%28Dennis%29.jpg
-youtube_ids: e-E1-Xv2Vsg qKrCy0T25uw
+youtube_ids: qKrCy0T25uw
 ---
 
 ## 介紹

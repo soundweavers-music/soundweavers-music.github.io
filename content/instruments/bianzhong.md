@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242.221）；依據：Wikidata P1762 Hornbostel–Sachs 111.242.221；英文維基百科分類 Bells (
 source_url: https://soundweavers-music.github.io/instruments/bianzhong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Wuhanbells.jpg/500px-Wuhanbells.jpg
-youtube_ids: KrLjz7D8jwQ kJaMCKVOFJM
+youtube_ids: KrLjz7D8jwQ RVbpZim_9tw
 ---
 
 ## 介紹

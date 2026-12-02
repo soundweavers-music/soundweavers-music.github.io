@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.1）；依據：Wikidata P1762=112.1；英文維基全文稱 jingle bell 為 bell/percussion i
 source_url: https://soundweavers-music.github.io/instruments/jingle-bell/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sleigh_Bells.jpg/500px-Sleigh_Bells.jpg
-youtube_ids: R1gskElaLNo Z8-jYQhqK3s
+youtube_ids: R1gskElaLNo
 ---
 
 ## 介紹

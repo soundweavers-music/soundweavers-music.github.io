@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源二/三：Hornbostel–Sachs 321.321；來源五：plucked stringed instrume
 source_url: https://soundweavers-music.github.io/instruments/bouzouki/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bouzouki_tetrachordo.jpg/500px-Bouzouki_tetrachordo.jpg
-youtube_ids: e_WEjAnslGc zx-a_17OVc4
+youtube_ids: zx-a_17OVc4 0kY-AD72W3Y
 ---
 
 ## 介紹

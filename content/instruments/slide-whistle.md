@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.312）；依據：來源一：Wind instrument with piston；來源三：Wikidata P1762 Hornboste
 source_url: https://soundweavers-music.github.io/instruments/slide-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Fl%C3%BBte_%C3%A0_coulisse.PNG/500px-Fl%C3%BBte_%C3%A0_coulisse.PNG
-youtube_ids: UyiDr8SrsMQ NvyAqL3H4Js
+youtube_ids: UyiDr8SrsMQ WgGTdZT1dgA
 ---
 
 ## 介紹

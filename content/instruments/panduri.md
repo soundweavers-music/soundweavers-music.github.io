@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-5）；依據：英文維基全文：traditional Georgian three-string plucked instrument 
 source_url: https://soundweavers-music.github.io/instruments/panduri/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Georgia_2011_052_%285681237150%29.jpg/500px-Georgia_2011_052_%285681237150%29.jpg
-youtube_ids: mHAkrp6Wuqg W38eUJTXcYI
+youtube_ids: W38eUJTXcYI O8YavolxkG8
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312）；依據：英文維基全文稱 tube zither 為 stringed musical instrument；infobox 與 
 source_url: https://soundweavers-music.github.io/instruments/tube-zither/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Kong_ring_%28%E1%9E%82%E1%9E%84%E1%9F%8B%E1%9E%9A%E1%9F%81%E1%9E%84%29.jpg/500px-Kong_ring_%28%E1%9E%82%E1%9E%84%E1%9F%8B%E1%9E%9A%E1%9F%81%E1%9E%84%29.jpg
-youtube_ids: B3Z9XBAw4cU 0dyTyphiYd0
+youtube_ids: B3Z9XBAw4cU
 ---
 
 ## 介紹

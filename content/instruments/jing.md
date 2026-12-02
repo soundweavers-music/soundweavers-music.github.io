@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：Jing (instrument) 為 Korean traditional gong instrument，開
 source_url: https://soundweavers-music.github.io/instruments/jing/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Jing.jpg/500px-Jing.jpg
-youtube_ids: IvUU8joBb1Q RIz3klPET3o
 ---
 
 ## 介紹

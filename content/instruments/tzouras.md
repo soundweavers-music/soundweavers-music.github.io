@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源二：Hornbostel–Sachs 321.321；來源一：Greek stringed musical inst
 source_url: https://soundweavers-music.github.io/instruments/tzouras/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Tzouras.jpg/500px-Tzouras.jpg
-youtube_ids: VH8Pg5_sq3U B0e4lhsCKNw
+youtube_ids: B0e4lhsCKNw nTuP3ktw1aw
 ---
 
 ## 介紹

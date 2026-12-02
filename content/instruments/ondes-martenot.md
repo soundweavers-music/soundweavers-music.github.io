@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（531.1）；依據：來源一簡述與分類標籤：Early electronic musical instrument / Electronic 
 source_url: https://soundweavers-music.github.io/instruments/ondes-martenot/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Ondes_martenot.jpg/500px-Ondes_martenot.jpg
-youtube_ids: Yy9UBjrUjwo v0aflcF0-ys
+youtube_ids: v0aflcF0-ys JST-V9lFcyY
 ---
 
 ## 介紹

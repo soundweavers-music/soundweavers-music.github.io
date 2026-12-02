@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Plaque percussion idiophones；來源五描述為 bronze metallop
 source_url: https://soundweavers-music.github.io/instruments/ugal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/12-08_Wacken_Chthonic_06.jpg/500px-12-08_Wacken_Chthonic_06.jpg
-youtube_ids: pJ6J3slxnRY ahHuvfL8cPQ
 ---
 
 ## 介紹

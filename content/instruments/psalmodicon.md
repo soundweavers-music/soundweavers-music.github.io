@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122）；依據：來源一：stringed musical instrument a type of Monochord；來源三：Wiki
 source_url: https://soundweavers-music.github.io/instruments/psalmodicon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Salmodikon_og_boge.JPG/500px-Salmodikon_og_boge.JPG
-youtube_ids: go0p9avBaKU Z0mbv9_4M4o
+youtube_ids: gy6rou03lGY
 ---
 
 ## 介紹

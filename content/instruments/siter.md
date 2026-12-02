@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Box zithers、Zither instrument stubs；來源三 P31 為 strin
 source_url: https://soundweavers-music.github.io/instruments/siter/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Traditional_indonesian_stringed_instrument.jpg/500px-Traditional_indonesian_stringed_instrument.jpg
-youtube_ids: CY47coVwhek -QgTF8p-284
+youtube_ids: CY47coVwhek
 ---
 
 ## 介紹

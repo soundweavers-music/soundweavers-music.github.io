@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Concussion idiophones；與「Krakeb」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/qraqeb/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Qaraqib.jpg/500px-Qaraqib.jpg
-youtube_ids: RJxgREhIrMM XRyPpvDKKNA
+youtube_ids: f9tT_lgoMwE
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.22）；依據：Wikidata P1762=112.22；英文維基分類 Scraped idiophones；全文稱 scraper
 source_url: https://soundweavers-music.github.io/instruments/reco-reco/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Reco-reco_metal.JPG/500px-Reco-reco_metal.JPG
-youtube_ids: KzoOLePJrbE UQqOlJDsBFI
+youtube_ids: hNqtLmVuxXI
 ---
 
 ## 介紹

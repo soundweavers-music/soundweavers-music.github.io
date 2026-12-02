@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源二、來源三、來源五均標示 Hornbostel–Sachs 422.112 且為 double reed woodw；與「tenor bassoon」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tenoroon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tenoroon_%28Tenor_Bassoon%29_in_F_MET_DP221405.jpg/500px-Tenoroon_%28Tenor_Bassoon%29_in_F_MET_DP221405.jpg
-youtube_ids: v_PtfAUzG1c FpJ9wmiCpeo
+youtube_ids: HLt3ybtOW1A XkCS2vo28qU
 ---
 
 ## 介紹

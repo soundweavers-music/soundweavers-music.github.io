@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二 H-S 211.311；來源五 South Indian frame drum, drumhead
 source_url: https://soundweavers-music.github.io/instruments/kanjira/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Kanjira.jpg/500px-Kanjira.jpg
-youtube_ids: 5FqfplZcvys 8UEgt2A-twg
+youtube_ids: 5FqfplZcvys 1Z6HadSZecI
 ---
 
 ## 介紹

@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一與來源三顯示 Nabal 為聖經人物（Biblical figure / human biblical figur
 source_url: https://soundweavers-music.github.io/instruments/nabal/
 image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Abigail_tends_Nabal_Fitzwilliam_MS_38-1950_f_78.jpg
-youtube_ids: bDtK6iyPeAE l1-w-KTGzVw
 ---
 
 ## 介紹

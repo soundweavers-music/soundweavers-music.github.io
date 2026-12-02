@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.22）；依據：Wikidata P1762=312.22；英文全文稱其為 Korean string instrument、wide 
 source_url: https://soundweavers-music.github.io/instruments/ajaeng/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ajaeng_player.JPG/500px-Ajaeng_player.JPG
-youtube_ids: UXA_NbtWKvk JPc0UfKvUHw
+youtube_ids: UXA_NbtWKvk GnvdnzznPq4
 ---
 
 ## 介紹

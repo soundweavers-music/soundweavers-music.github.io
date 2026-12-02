@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.1）；依據：Wikidata P1762=112.1；英文維基分類標籤 Comb lamellophones
 source_url: https://soundweavers-music.github.io/instruments/music-box/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Caja_musica.jpg/500px-Caja_musica.jpg
-youtube_ids: IvUU8joBb1Q aLZun0gxXII
+youtube_ids: aLZun0gxXII
 ---
 
 ## 介紹

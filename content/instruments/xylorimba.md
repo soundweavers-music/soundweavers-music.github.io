@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.21）；依據：來源一分類為 Stick percussion idiophones；來源三 H-S 為 111.21；來源五描述為 w
 source_url: https://soundweavers-music.github.io/instruments/xylorimba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Xylorimba_%28from_Emil_Richards_Collection%29.jpg/500px-Xylorimba_%28from_Emil_Richards_Collection%29.jpg
-youtube_ids: 3v7QC6Bl_7E SWi5EGygvEc
+youtube_ids: ygSwMZByu_g
 ---
 
 ## 介紹

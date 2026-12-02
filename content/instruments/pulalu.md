@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.141.12）；依據：來源一：Bamboo flutes, End-blown flutes；來源三：H-S 421.141.12；來源五：P；與「Palendag」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/pulalu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Palendag.jpg/500px-Palendag.jpg
-youtube_ids: URLT-wQVy1U SQkjte4v4bM
 ---
 
 ## 介紹

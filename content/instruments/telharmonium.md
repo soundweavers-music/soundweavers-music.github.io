@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（52）；依據：Wikidata P1762 Hornbostel–Sachs：52；英文維基簡述 electrical organ；全
 source_url: https://soundweavers-music.github.io/instruments/telharmonium/
 image: https://upload.wikimedia.org/wikipedia/commons/5/56/Teleharmonium1897.jpg
-youtube_ids: K6KbEnGnymk w5qf9O6c20o
 ---
 
 ## 介紹

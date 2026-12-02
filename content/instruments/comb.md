@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/comb/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Plastic_comb%2C_2015-06-07.jpg/500px-Plastic_comb%2C_2015-06-07.jpg
-youtube_ids: CkGwVO6KuMI K0Yq8DOGgF4
+youtube_ids: 4jhy5NsIr1Q
 ---
 
 ## 介紹

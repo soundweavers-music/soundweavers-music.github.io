@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：Wikidata P1762 Hornbostel–Sachs：321.322；英文維基全文：有四條弦的 bass in
 source_url: https://soundweavers-music.github.io/instruments/acoustic-bass-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Vea.guitarra.baixa.png/500px-Vea.guitarra.baixa.png
-youtube_ids: 9iseV6yyHlE MiidbkgDiBc
+youtube_ids: Ggoa6pSdzUg pDhsTTMfoKI
 ---
 
 ## 介紹

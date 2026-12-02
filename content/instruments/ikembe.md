@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（122.1）；依據：來源一標為 lamellophone；來源三 Wikidata P1762 為 122.1；來源五描述為 iron la
 source_url: https://soundweavers-music.github.io/instruments/ikembe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Ikembe-sanza-mbira.JPG/500px-Ikembe-sanza-mbira.JPG
-youtube_ids: r5fz0J_aiLo ZPyT7ZWN9Eg
+youtube_ids: ZPyT7ZWN9Eg jPA2kRg7ezs
 ---
 
 ## 介紹

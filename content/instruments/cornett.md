@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.212）；依據：來源二 H-S 423.212 標為 lip-reed aerophone；來源五稱 cornett 為 lip-ree
 source_url: https://soundweavers-music.github.io/instruments/cornett/
 image: https://upload.wikimedia.org/wikipedia/commons/8/86/Three_cornetts.jpg
-youtube_ids: qFVNdp4XiQY 4GKO8MaXxr8
+youtube_ids: qFVNdp4XiQY 5q5AGcq3_kc
 ---
 
 ## 介紹

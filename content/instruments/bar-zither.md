@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴（311）；依據：來源五：Bar zither is class of musical instruments ... for a typ；內文段落來源不足未改寫：聆聽示範、歷史背景
 source_url: https://soundweavers-music.github.io/instruments/bar-zither/
-youtube_ids: 8BJHsgyNeEQ k5wIWaUNbS4
+youtube_ids: 8BJHsgyNeEQ
 ---
 
 ## 介紹

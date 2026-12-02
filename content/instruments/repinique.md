@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.212.11）；依據：英文維基全文稱其為 two-headed drum，分類標籤含 Membranophones；Wikidata P176
 source_url: https://soundweavers-music.github.io/instruments/repinique/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Repique.JPG/500px-Repique.JPG
-youtube_ids: 7UnGrB3Ezo0 HJ1zIcXaUfI
+youtube_ids: 1GHhfu1QbzA fVxWRA6b3Yg
 ---
 
 ## 介紹

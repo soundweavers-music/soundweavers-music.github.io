@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤 'Hammered box zithers'；來源五 'stringed musical instrum
 source_url: https://soundweavers-music.github.io/instruments/khim/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Kim_Thai_Instrument.jpg/500px-Kim_Thai_Instrument.jpg
-youtube_ids: Zqb3fEP3A3I MQGhmI4ol6k
+youtube_ids: Zqb3fEP3A3I QRxHUgIvjbk
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.12）；依據：英文維基開頭稱其為 indigenous flute、fipple、blockflute；Wikidata P1762 
 source_url: https://soundweavers-music.github.io/instruments/tarka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/20131205_Istanbul_321_cropped.jpg/500px-20131205_Istanbul_321_cropped.jpg
-youtube_ids: wD0tvZiDysM 0Ztg-bKYBvs
+youtube_ids: wD0tvZiDysM
 ---
 
 ## 介紹

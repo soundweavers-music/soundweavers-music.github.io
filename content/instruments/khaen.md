@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：來源三 Wikidata P1762 為 412.132；來源五稱 khaen 為 Lao mouth organ 且使
 source_url: https://soundweavers-music.github.io/instruments/khaen/
 image: https://upload.wikimedia.org/wikipedia/commons/5/58/Khene.jpg
-youtube_ids: DIfi9wDDpUQ jcutNFPwXPE
+youtube_ids: DIfi9wDDpUQ Rr5RTHDj9RE
 ---
 
 ## 介紹

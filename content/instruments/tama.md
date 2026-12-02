@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三：H-S 211.242.11；來源一：hourglass-shaped drum with two drum；與「Talking drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tama/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/TalkingDrum.jpg/500px-TalkingDrum.jpg
-youtube_ids: lJJdHgFgFPU Ue7JGBTCK6I
+youtube_ids: hebEY3LGR_s RiU_Toi8PeE
 ---
 
 ## 介紹

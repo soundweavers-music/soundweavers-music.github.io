@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.142）；依據：來源二與來源三均給出 Hornbostel–Sachs 111.142；來源一分類含 Idiophones
 source_url: https://soundweavers-music.github.io/instruments/finger-cymbals/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Finger_cymbals.jpg/500px-Finger_cymbals.jpg
-youtube_ids: Dt6nyCLf45s lLwGE1X6Mes
+youtube_ids: KbXvsyzI_u4 wYWbHoR5tHs
 ---
 
 ## 介紹

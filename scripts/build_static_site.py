@@ -287,6 +287,9 @@ def read_instruments():
         )
         body_html = markdown.markdown(body_without_tutorial, extensions=["extra", "tables", "fenced_code"], output_format="html5")
         body_html = strip_wiki_links(body_html)
+        # 影片要在「移除空標題」之前注入：有些樂器的「## 聆聽示範」底下是空的，
+        # 先移除就會連插入點一起消失，那件樂器的影片永遠不會出現在頁面上。
+        body_html = inject_youtube_into_body(body_html, parse_youtube_ids(meta.get("youtube_ids", "")))
         body_html = remove_empty_headings(body_html)
         body_html = strip_intro_heading(body_html)
 
@@ -1269,8 +1272,8 @@ def build_detail_pages(instruments):
         orig = f'<p class="original-name">{escape(item["original_name"])}</p>' if item["original_name"] and item["original_name"] != item["title"] else ""
         soundscape_val = item.get("soundscape", "")
         soundscape_html = f'<p class="soundscape-tag">{escape(soundscape_val)}</p>' if soundscape_val else ""
-        # Inject YouTube iframes into the 聆聽示範 section in the article body
-        body_html = inject_youtube_into_body(item['html'], item.get("youtube_ids", []))
+        # 影片已經在 read_instruments 階段注入過了（要早於移除空標題），這裡直接用
+        body_html = item["html"]
         # Extract plain-text description from first paragraph of HTML body
         desc_match = re.search(r'<p>(.*?)</p>', body_html, re.DOTALL)
         desc_text = re.sub(r'<[^>]+>', '', desc_match.group(1))[:160] if desc_match else ""

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（131.21）；依據：Wikidata P1762=131.21；英文維基infobox指向Friction idiophones (13)/
 source_url: https://soundweavers-music.github.io/instruments/nail-violin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Nail_violin%2CBohemia.jpg/500px-Nail_violin%2CBohemia.jpg
-youtube_ids: LOIHVexAg88 k82aY_hT8tU
+youtube_ids: q2XN6xmGBWE Pn7kvZ5ZZ8I
 ---
 
 ## 介紹

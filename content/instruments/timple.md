@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-5）；依據：英文維基全文：traditional five-string plucked string instrument；Wik
 source_url: https://soundweavers-music.github.io/instruments/timple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Timple.jpg/500px-Timple.jpg
-youtube_ids: HlnM5beJ94A BE42Kovuvto
+youtube_ids: HlnM5beJ94A
 ---
 
 ## 介紹

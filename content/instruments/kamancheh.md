@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.311-7）；依據：Wikidata P1762 Hornbostel–Sachs 321.311-7；英文維基簡述 Iranian bow
 source_url: https://soundweavers-music.github.io/instruments/kamancheh/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/2_Kam%C4%81nches%2C_Persia%2C_ca._1880.jpg/500px-2_Kam%C4%81nches%2C_Persia%2C_ca._1880.jpg
-youtube_ids: 5MbdEcg0Xyg vAYb_GU7Vcs
+youtube_ids: vAYb_GU7Vcs H3IQM6O3fjE
 ---
 
 ## 介紹

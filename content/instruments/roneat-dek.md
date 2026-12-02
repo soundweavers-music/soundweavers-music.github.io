@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：英文維基：Cambodian metallophone, 21 blackened-iron bars, played 
 source_url: https://soundweavers-music.github.io/instruments/roneat-dek/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cambodia_xylophone_by_%C3%89mile_Gsell_from_his_book_Voyage_de_l%27%C3%89gypte_%C3%A0_l%27Indochine.jpg/500px-Cambodia_xylophone_by_%C3%89mile_Gsell_from_his_book_Voyage_de_l%27%C3%89gypte_%C3%A0_l%27Indochine.jpg
-youtube_ids: RaGs8Nl71aU mc_VjN-54nA
+youtube_ids: RaGs8Nl71aU
 ---
 
 ## 介紹

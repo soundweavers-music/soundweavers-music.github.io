@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源五：digital synthesizer, music sampler, and digital audio wo
 source_url: https://soundweavers-music.github.io/instruments/fairlight-cmi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Fairlight_green_screen.jpg/500px-Fairlight_green_screen.jpg
-youtube_ids: n6QsusDS_8A jkiYy0i8FtA
+youtube_ids: JqINGYxJs6Q 9SHh6zOb1iQ
 ---
 
 ## 介紹

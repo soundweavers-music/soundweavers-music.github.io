@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/siren-noisemaker/
 image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Electronic_Sirens_Pavian_by_Telegrafia.jpg
-youtube_ids: QfWJbtmXOfQ 2oxlyUrO9es
+youtube_ids: 2oxlyUrO9es
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源五：double reed instrument；來源三：Wikidata P1762 Hornbostel–Sac
 source_url: https://soundweavers-music.github.io/instruments/rhaita/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Rhaita_or_ghaita.jpg/500px-Rhaita_or_ghaita.jpg
-youtube_ids: r6ZAu4guJj4 LYCqEXZNASM
+youtube_ids: LYCqEXZNASM
 ---
 
 ## 介紹

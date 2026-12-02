@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一英文維基 Tape recorder 開頭稱 tape machine 為 sound recording and；與「Tape recorder」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tape-machine/
 image: https://upload.wikimedia.org/wikipedia/commons/1/13/Women_in_Waldorf-Astoria.jpg
-youtube_ids: vaG5tVnpkwc oI7S5bwxX8w
 ---
 
 ## 介紹

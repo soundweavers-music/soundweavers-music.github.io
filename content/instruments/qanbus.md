@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：英文維基簡述為 Chordophone，H-S 321.321 necked-bowl lute，全文稱其以撥片撥弦發聲
 source_url: https://soundweavers-music.github.io/instruments/qanbus/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86.webm/500px--%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86.webm.jpg
-youtube_ids: 192DuYioAF8 mVgTcT3AseQ
+youtube_ids: 192DuYioAF8 ZyjkpmH0Qxk
 ---
 
 ## 介紹

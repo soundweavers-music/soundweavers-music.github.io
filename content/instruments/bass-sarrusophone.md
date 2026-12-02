@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源二：Hornbostel–Sachs 422.112 / Double-reed aerophone with ke
 source_url: https://soundweavers-music.github.io/instruments/bass-sarrusophone/
 image: https://upload.wikimedia.org/wikipedia/commons/4/4b/MET_bass_sarrusophone.png
-youtube_ids: 51lcyVGorYQ n6Y2uiydezE
+youtube_ids: n6Y2uiydezE
 ---
 
 ## 介紹

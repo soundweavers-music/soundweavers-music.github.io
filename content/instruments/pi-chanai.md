@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一與來源五：pi chanai 屬 pi，pi 為泰國四簧雙簧管類氣鳴樂器；與「Pi」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/pi-chanai/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Taepyeongso.jpg/500px-Taepyeongso.jpg
-youtube_ids: u3F7kcLrGvA ta-hciM3oFY
+youtube_ids: u3F7kcLrGvA
 ---
 
 ## 介紹

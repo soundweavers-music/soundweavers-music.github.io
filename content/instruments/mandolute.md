@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（32）；依據：來源二標為 Composite chordophone；來源五稱其實際為八弦曼陀林；與「Mandolin」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/mandolute/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e3/Weymann_mandolute.jpg
-youtube_ids: 4x7c5KQLz64 OTsRYUKEIog
+youtube_ids: lIiCqbqCec0 7bJAub4sn5A
 ---
 
 ## 介紹

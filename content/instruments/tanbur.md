@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源一：long-necked string instruments／Necked bowl lutes；來源三：HS 
 source_url: https://soundweavers-music.github.io/instruments/tanbur/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ghobad_ghobadi45677.jpg/500px-Ghobad_ghobadi45677.jpg
-youtube_ids: cTo36W8MM2I kERZz5aisJI
+youtube_ids: cTo36W8MM2I XbdwIX_JTu0
 ---
 
 ## 介紹

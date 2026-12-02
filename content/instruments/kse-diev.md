@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.211）；依據：來源一分類標籤 Chordophones、Stick zithers；來源二 H-S 311.211；來源五單弦 gou
 source_url: https://soundweavers-music.github.io/instruments/kse-diev/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Yoeun_Mek_tries_kse_diev_2001.jpg/500px-Yoeun_Mek_tries_kse_diev_2001.jpg
-youtube_ids: sGrNEeLLCk4 3lTfcBvwIkI
+youtube_ids: 3lTfcBvwIkI
 ---
 
 ## 介紹

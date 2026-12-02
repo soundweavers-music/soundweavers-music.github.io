@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242.11）；依據：來源二：Hornbostel–Sachs 111.242 / Externally struck percussive 
 source_url: https://soundweavers-music.github.io/instruments/cowbell-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/4/46/Koebel.jpg
-youtube_ids: -5xJW-jHI24 hOblXebJoMY
+youtube_ids: -5xJW-jHI24 3wIqw_sVxkE
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：來源一：European bowed string instrument；來源三：Wikidata H-S 321.32
 source_url: https://soundweavers-music.github.io/instruments/lira-da-braccio/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Lira_da_braccio_%281511%29.jpg/500px-Lira_da_braccio_%281511%29.jpg
-youtube_ids: 0Wcir1WCZus 0cwkvYZuMuo
+youtube_ids: 0Wcir1WCZus fLPdjOC3pyE
 ---
 
 ## 介紹

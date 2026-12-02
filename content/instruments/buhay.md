@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（232.11-92）；依據：來源五：buhay 被描述為 friction drum，且構造有羊皮膜；來源二與來源五均給出 Hornbostel–S
 source_url: https://soundweavers-music.github.io/instruments/buhay/
 image: https://upload.wikimedia.org/wikipedia/commons/c/cb/%D0%91%D1%83%D0%B3%D0%B0%D0%B9_%28%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D1%96%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%29.jpg
-youtube_ids: MCgJYah3GPQ tPJu0fhBW1E
 ---
 
 ## 介紹

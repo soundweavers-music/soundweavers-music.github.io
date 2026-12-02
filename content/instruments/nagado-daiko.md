@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（21）；依據：來源一分類標籤含 Directly struck membranophones；來源三 Wikidata P1762 H
 source_url: https://soundweavers-music.github.io/instruments/nagado-daiko/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Miya_Daiko_drum_-_Taiko_drums.jpg/500px-Miya_Daiko_drum_-_Taiko_drums.jpg
-youtube_ids: C7HL5wYqAbU BHA3LtBW6GA
+youtube_ids: C7HL5wYqAbU
 ---
 
 ## 介紹

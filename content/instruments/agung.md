@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241.2）；依據：來源二/三：Hornbostel–Sachs 111.241.2 / Sets of gongs；來源五：a set o；與 Agong 為同一類樂器的不同拼法；此列保留印尼／菲律賓用名。
 source_url: https://soundweavers-music.github.io/instruments/agung/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Agung_08.jpg/500px-Agung_08.jpg
-youtube_ids: pZK3K6f6obQ 7b7iDVjvxPs
+youtube_ids: pZK3K6f6obQ
 ---
 
 ## 介紹

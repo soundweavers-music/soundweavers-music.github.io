@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.111.12）；依據：來源二與來源三均給出 Hornbostel–Sachs 421.111.12，來源五描述為 end-blown flut
 source_url: https://soundweavers-music.github.io/instruments/quena/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Quena01.jpg/500px-Quena01.jpg
-youtube_ids: 93wGaGFUnTs ndUCNnhH03Q
+youtube_ids: khs0OpOSdpI o4mcMUva8os
 ---
 
 ## 介紹

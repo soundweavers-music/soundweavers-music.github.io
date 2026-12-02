@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：來源一/五：double reed woodwind instrument；來源二/三：Hornbostel–Sachs
 source_url: https://soundweavers-music.github.io/instruments/oboe-da-caccia/
 image: https://upload.wikimedia.org/wikipedia/commons/3/3f/Oboe_da_caccia.jpg
-youtube_ids: cPvpyI-bmEM M5gPcBqtDt4
+youtube_ids: 2g20gceMIqQ
 ---
 
 ## 介紹

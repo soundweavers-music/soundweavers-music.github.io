@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：來源五：A gangsa is a type of metallophone... idiophone；來源一分類：Pl
 source_url: https://soundweavers-music.github.io/instruments/gangsa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Gamelan_of_Bali_200507-1.jpg/500px-Gamelan_of_Bali_200507-1.jpg
-youtube_ids: 7EKTS4Tx8fw obKAgNXOAgE
+youtube_ids: Zp6EdGFsoOM XGAlFesUF6Y
 ---
 
 ## 介紹

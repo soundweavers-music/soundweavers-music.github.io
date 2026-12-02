@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.11）；依據：來源二：Hornbostel–Sachs 111.11 / Concussion sticks；來源一：Concussi
 source_url: https://soundweavers-music.github.io/instruments/bones/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Left_femur_of_extinct_elephant%2C_Alaska%2C_Ice_Age_Wellcome_L0057714.jpg/500px-Left_femur_of_extinct_elephant%2C_Alaska%2C_Ice_Age_Wellcome_L0057714.jpg
-youtube_ids: qbkNNTkmJQ4 iMokBr9cTxM
 ---
 
 ## 介紹

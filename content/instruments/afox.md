@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.122）；依據：來源一分類標籤 Idiophones；來源二 H-S 112.122 Sliding rattles
 source_url: https://soundweavers-music.github.io/instruments/afox/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Abe_agbe_afoxe.jpg/500px-Abe_agbe_afoxe.jpg
-youtube_ids: CJv7Y7cupqA WCah-JgDktA
+youtube_ids: CJv7Y7cupqA Yr5wmGJK5qs
 ---
 
 ## 介紹

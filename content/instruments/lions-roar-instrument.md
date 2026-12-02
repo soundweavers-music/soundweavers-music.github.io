@@ -15,7 +15,6 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：膜鳴；依據：來源一簡述與來源五全文均稱其為 membranophone instrument，且來源一分類標籤含 Friction ；內文段落來源不足未改寫：聆聽示範
 source_url: https://soundweavers-music.github.io/instruments/lions-roar-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Lion%E2%80%99s_Roar_instrument.png/500px-Lion%E2%80%99s_Roar_instrument.png
-youtube_ids: 9VTDUfxCYxU RDoPvh-U1xI
 ---
 
 ## 介紹

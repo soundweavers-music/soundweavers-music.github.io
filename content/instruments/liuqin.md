@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一全文稱其為 Chinese plucked string instrument，且分類標籤為 Necked bow
 source_url: https://soundweavers-music.github.io/instruments/liuqin/
 image: https://upload.wikimedia.org/wikipedia/commons/f/f8/Liuqin.jpg
-youtube_ids: _pO7BRNdJdc rugRfbgCkl4
+youtube_ids: LQzd_4QUdFc kWikOBz2tZs
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.1）；依據：來源一、二、三、五：West African string instrument / lute / Hornbostel
 source_url: https://soundweavers-music.github.io/instruments/pluriarc/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/COLLECTIE_TROPENMUSEUM_Meervoudige_muziekboog_TMnr_A-10433.jpg/500px-COLLECTIE_TROPENMUSEUM_Meervoudige_muziekboog_TMnr_A-10433.jpg
-youtube_ids: reujrD8iKD4 C-MUwPOrMp4
+youtube_ids: reujrD8iKD4
 ---
 
 ## 介紹

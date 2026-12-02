@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（122.1）；依據：來源二/三 H-S 122.1 Plucked idiophone；來源五 plucked idiophone/lame
 source_url: https://soundweavers-music.github.io/instruments/thumb-piano/
 image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Ene_mbira.jpg
-youtube_ids: kd7KC3PaEaA ADD7hqnmO4E
+youtube_ids: ADD7hqnmO4E Yr-P5sWx-V0
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Tube percussion idiophones、Unpitched percussion ins
 source_url: https://soundweavers-music.github.io/instruments/woodblock-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Dos_bloques.JPG/500px-Dos_bloques.JPG
-youtube_ids: gTwikHRdsuY CsuU2ONO4mU
+youtube_ids: S4P_ymodXUs o_gXjc2KsPc
 ---
 
 ## 介紹

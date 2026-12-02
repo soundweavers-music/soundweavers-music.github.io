@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：英文維基簡述「Fretted string instrument」；infobox Hornbostel–Sachs 3
 source_url: https://soundweavers-music.github.io/instruments/resonator-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Resonator_Style0.jpg/500px-Resonator_Style0.jpg
-youtube_ids: J46sRuj99Cw OvqJGBopcwc
+youtube_ids: J46sRuj99Cw T0gEShdmeWk
 ---
 
 ## 介紹

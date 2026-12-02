@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤「Idioglot guimbardes and jaw harps」及來源五「a kind of jew
 source_url: https://soundweavers-music.github.io/instruments/genggong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/COLLECTIE_TROPENMUSEUM_Mondharp_van_bamboe_TMnr_A-979.jpg/500px-COLLECTIE_TROPENMUSEUM_Mondharp_van_bamboe_TMnr_A-979.jpg
-youtube_ids: VDDRaEYYukU 8Dj2O9DxYuM
+youtube_ids: 8Dj2O9DxYuM AQvtR7MmDVg
 ---
 
 ## 介紹

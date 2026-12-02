@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一簡述為 Philippine xylophone，來源五描述 eight tuned slabs，且分類標籤含 S
 source_url: https://soundweavers-music.github.io/instruments/kulintang-a-kayo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Kulintang_a_Kayo_01.jpg/500px-Kulintang_a_Kayo_01.jpg
-youtube_ids: 8PQlwXZQhoI Rfr3MK8MNjI
+youtube_ids: Rfr3MK8MNjI
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：small metallic bells strung together；Ghunghroo vadan foc
 source_url: https://soundweavers-music.github.io/instruments/ghungroo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Ghungroo.jpg/500px-Ghungroo.jpg
-youtube_ids: A8HUeyZc-fw hg5-QiQk6Pc
+youtube_ids: A8HUeyZc-fw
 ---
 
 ## 介紹

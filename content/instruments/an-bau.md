@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一稱其為 Vietnamese stringed instrument；來源五稱其為 monochord (one-
 source_url: https://soundweavers-music.github.io/instruments/an-bau/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Musicians_from_Hanoi.jpg/500px-Musicians_from_Hanoi.jpg
-youtube_ids: IvkoTQQKZh4 BCFJKBorvMk
+youtube_ids: IvkoTQQKZh4 tNQ6mvbnIOA
 ---
 
 ## 介紹

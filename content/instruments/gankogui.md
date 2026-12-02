@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/gankogui/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Modern-Agogo.jpg/500px-Modern-Agogo.jpg
-youtube_ids: EEU_NjM4n2k RWMbPl7cJ4I
+youtube_ids: h-a-QiAoQ1c
 ---
 
 ## 介紹

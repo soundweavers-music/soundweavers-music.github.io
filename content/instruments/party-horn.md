@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.131）；依據：英文維基分類標籤 Free reed aerophones；Wikidata P1762 Hornbostel–Sach
 source_url: https://soundweavers-music.github.io/instruments/party-horn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Party_Horn.jpg/500px-Party_Horn.jpg
-youtube_ids: VUYN96aKsbg OQi2RXX1ZTA
 ---
 
 ## 介紹

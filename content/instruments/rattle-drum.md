@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（212）；依據：來源一分類標籤含 Membranophone instrument stubs、Shaken membranophone
 source_url: https://soundweavers-music.github.io/instruments/rattle-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Damaru.jpg/500px-Damaru.jpg
-youtube_ids: SVCx_mMKo_k Sj6bpSejPvo
 ---
 
 ## 介紹

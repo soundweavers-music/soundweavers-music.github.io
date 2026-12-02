@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：來源一：Fretted string instrument；來源五：string family；來源二：Hornbost
 source_url: https://soundweavers-music.github.io/instruments/acoustic-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/5/5d/AcousticGuitar.jpg
-youtube_ids: T-U3c1nU3eM xpRgR-tZEpk
+youtube_ids: xpRgR-tZEpk 9wniwSCyDoA
 ---
 
 

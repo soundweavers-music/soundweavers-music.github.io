@@ -14,7 +14,6 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.111）；依據：來源二：Hornbostel–Sachs 311.111 / Mono-idiochord musical bow；來源
 source_url: https://soundweavers-music.github.io/instruments/ahardin/
-youtube_ids: -bW6VZi0ICs d2RnZT10fWc
 ---
 
 ## 介紹

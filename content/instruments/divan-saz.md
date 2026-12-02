@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一：Stringed musical instrument；來源二：H-S 321.321-6 / Necked b
 source_url: https://soundweavers-music.github.io/instruments/divan-saz/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/IranianMusicGroup.jpg/500px-IranianMusicGroup.jpg
-youtube_ids: 8d6rzdPXV_s lVdD3sWaq3o
+youtube_ids: lVdD3sWaq3o WH6_IU7kYrI
 ---
 
 ## 介紹

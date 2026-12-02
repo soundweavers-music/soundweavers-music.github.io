@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-5）；依據：來源一開頭：traditional five-string plucked string instrument；來源三 
 source_url: https://soundweavers-music.github.io/instruments/timple-canario/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Tiple.jpg/500px-Tiple.jpg
-youtube_ids: MlrzxCY62jk JdJCLrI7pDs
+youtube_ids: MlrzxCY62jk KLHrsNDwfgg
 ---
 
 ## 介紹

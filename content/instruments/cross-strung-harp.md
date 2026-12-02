@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.212.2）；依據：Wikidata P1762 Hornbostel–Sachs 322.212.2；英文維基全文稱 cross-stru
 source_url: https://soundweavers-music.github.io/instruments/cross-strung-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/9/9a/Chromatic_Harp.jpg
-youtube_ids: azYjQ4SEAaY fucHzk1IS8Q
+youtube_ids: CKWSFlEf9UQ fDBjjzaT4rg
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一：Keyboard electronic music synthesizer；來源三：polyphonic syn
 source_url: https://soundweavers-music.github.io/instruments/novachord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Novachord_frontS.jpg/500px-Novachord_frontS.jpg
-youtube_ids: dMEuibX4c04 Rm3RBAZChrQ
+youtube_ids: dMEuibX4c04 WjZz8OipGNY
 ---
 
 ## 介紹

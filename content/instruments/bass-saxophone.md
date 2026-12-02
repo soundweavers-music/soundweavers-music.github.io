@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.212-71）；依據：Wikidata P1762 Hornbostel–Sachs 422.212-71（4=氣鳴）；英文維基簡述 Wind
 source_url: https://soundweavers-music.github.io/instruments/bass-saxophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/WANZ_Instrument_2024-09_IMG_7848_bass_saxophone_%28edit%29.png/500px-WANZ_Instrument_2024-09_IMG_7848_bass_saxophone_%28edit%29.png
-youtube_ids: v62YjjV-Roo 8_yGpdup6Gw
+youtube_ids: e4yuxAVZdUI
 ---
 
 ## 介紹

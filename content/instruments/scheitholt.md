@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一稱 Traditional German stringed instrument；來源五稱 drone zithe
 source_url: https://soundweavers-music.github.io/instruments/scheitholt/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Scheitholt_instrument.jpg/500px-Scheitholt_instrument.jpg
-youtube_ids: TqhrzROShJk 2gS68v-7hY0
+youtube_ids: TqhrzROShJk gO9qETrov5c
 ---
 
 ## 介紹

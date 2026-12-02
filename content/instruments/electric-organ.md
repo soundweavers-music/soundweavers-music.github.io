@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（52）；依據：英文維基簡述 Electronic keyboard instrument；Wikidata P1762 Hornbos
 source_url: https://soundweavers-music.github.io/instruments/electric-organ/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Yamaha_GX-1_%28clip%29_%40_Yamaha_Design_Masterworks.png/500px-Yamaha_GX-1_%28clip%29_%40_Yamaha_Design_Masterworks.png
-youtube_ids: wdkKL-9cTOU ir-PVSRx3_8
+youtube_ids: Kt8_u_i-anQ 5KtE37mrtHY
 ---
 
 ## 介紹

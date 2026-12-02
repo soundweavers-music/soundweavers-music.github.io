@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.111）；依據：來源二 infobox：311.111 / Mono-idiochord musical bow；來源三 Wikidat
 source_url: https://soundweavers-music.github.io/instruments/umuduri/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Instrument_musical_traditionnel_Burundais.jpg/500px-Instrument_musical_traditionnel_Burundais.jpg
-youtube_ids: uQxTHeofQXU yBhDJqXiKto
+youtube_ids: yBhDJqXiKto jrret7wfxVI
 ---
 
 ## 介紹

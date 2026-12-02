@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：英文維基百科開頭稱其為 wind instrument，分類標籤含 Edge-blown instrument 
 source_url: https://soundweavers-music.github.io/instruments/nose-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Nose_whistle.jpg/500px-Nose_whistle.jpg
-youtube_ids: nOQuo_44unA 3kC3oy6utss
+youtube_ids: zAEqS1pqK1k xP25ATzN0nA
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.22）；依據：Wikidata P1762 Hornbostel–Sachs 422.22；英文維基百科：Traditional Ba
 source_url: https://soundweavers-music.github.io/instruments/alboka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Alboka._Euskal_Herria.jpg/500px-Alboka._Euskal_Herria.jpg
-youtube_ids: mpzKux6qkYk jJt9MHt0TJo
+youtube_ids: jJt9MHt0TJo ZCVHwZTul6U
 ---
 
 ## 介紹

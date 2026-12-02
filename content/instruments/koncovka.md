@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源五：Slovak duct-blown overtone fipple flute；來源一：Fipple flute
 source_url: https://soundweavers-music.github.io/instruments/koncovka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Finfajfilo%2C_tuto.jpg/500px-Finfajfilo%2C_tuto.jpg
-youtube_ids: KXnAXsMyCFU hJNgQm5F5j4
+youtube_ids: VbNoqhdSjAQ eZ2OFDaH9eM
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.1）；依據：Wikidata P1762 Hornbostel–Sachs 112.1；英文全文稱 jingle/sleigh be；與「Jingle bell」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/sleigh-bell/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sleigh_Bells.jpg/500px-Sleigh_Bells.jpg
-youtube_ids: WCLavUoX7Sc f1IACEDRTss
+youtube_ids: WCLavUoX7Sc
 ---
 
 ## 介紹

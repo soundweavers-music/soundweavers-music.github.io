@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：來源一簡述 Mechanical stringed musical instrument；來源二 H-S 321.322
 source_url: https://soundweavers-music.github.io/instruments/hurdy-gurdy/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Louvet_Drehleier.JPG/500px-Louvet_Drehleier.JPG
-youtube_ids: bvNZeh6f8vE gYJg9cLk1us
+youtube_ids: bvNZeh6f8vE 9o87BlGd18I
 ---
 
 ## 介紹

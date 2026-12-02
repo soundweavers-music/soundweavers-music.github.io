@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112）；依據：來源二 infobox：Hornbostel–Sachs 422.112 / Double-reed aerophone
 source_url: https://soundweavers-music.github.io/instruments/soprano-sarrusophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MIMEd_4057._Soprano_sarrusophone_in_B%E2%99%AD_%28white_background%29.png/500px-MIMEd_4057._Soprano_sarrusophone_in_B%E2%99%AD_%28white_background%29.png
-youtube_ids: J4iks3jSNF4 gw7mXpGgf3Q
+youtube_ids: J4iks3jSNF4
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-4-8）；依據：來源二/三 H-S 314.122-4-8；來源一分類 String instruments/Box zithers
 source_url: https://soundweavers-music.github.io/instruments/clavichord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Deless-10.jpg/500px-Deless-10.jpg
-youtube_ids: GWOhzki9TGg hcfl3lYQy9M
+youtube_ids: GWOhzki9TGg
 ---
 
 ## 介紹

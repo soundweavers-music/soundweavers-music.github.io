@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（121.2）；依據：來源一與來源五：morsing 被歸類為 lamellophones，屬 plucked idiophones；來源二 ；與「Jew's harp」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/morsing/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Morsing2.jpg/500px-Morsing2.jpg
-youtube_ids: VE1GIINVvqg tcKN55h2KFM
+youtube_ids: VE1GIINVvqg lmC4P287pp8
 ---
 
 ## 介紹

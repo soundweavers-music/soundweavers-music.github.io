@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（513）；依據：來源一簡述「Twelve-string electric zither」與分類「Zithers」；來源三 Wikidat
 source_url: https://soundweavers-music.github.io/instruments/moodswinger/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Moodswinger.jpg/500px-Moodswinger.jpg
-youtube_ids: CN-wj5MKD1E IJ-YNPbM0Fo
+youtube_ids: HziFf2-45LQ qc_0CIPz6qI
 ---
 
 ## 介紹

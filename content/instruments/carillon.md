@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242.222）；依據：Wikidata P1762 Hornbostel–Sachs 111.242.222；英文全文指 carillon 由
 source_url: https://soundweavers-music.github.io/instruments/carillon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Carillon_of_PeterAndPaulCathedral_1.JPG/500px-Carillon_of_PeterAndPaulCathedral_1.JPG
-youtube_ids: IvUU8joBb1Q VkRIMgTU7cA
+youtube_ids: VkRIMgTU7cA wFcRUZXQu4Q
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.24）；依據：來源二 infobox 標注 Hornbostel–Sachs 111.24 / Percussion vessels；
 source_url: https://soundweavers-music.github.io/instruments/ghatam/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ghatam.jpg/500px-Ghatam.jpg
-youtube_ids: DYEh5uXrL4w vssRXO8j5YQ
+youtube_ids: DYEh5uXrL4w owirfUKg9eM
 ---
 
 ## 介紹

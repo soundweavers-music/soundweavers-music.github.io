@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二/三：H-S 211.311 handle-less frame drum with one usable mem；與「Daf」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/dayereh/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pair_of_dafs.jpg/500px-Pair_of_dafs.jpg
-youtube_ids: mb59wYSv7dk SDFjwB8MPwI
+youtube_ids: sG-2EIGEexw d2fuA5q3S1A
 ---
 
 ## 介紹

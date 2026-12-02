@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Lamellophones（體鳴類）
 source_url: https://soundweavers-music.github.io/instruments/wobble-board/
-youtube_ids: lofgud4wLLo 9M_Zh_Azz-4
+youtube_ids: lofgud4wLLo
 ---
 
 ## 介紹

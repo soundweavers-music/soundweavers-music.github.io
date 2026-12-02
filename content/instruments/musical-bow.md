@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.1）；依據：Wikidata P1762 Hornbostel–Sachs：311.1；英文全文稱 musical bow 為 st
 source_url: https://soundweavers-music.github.io/instruments/musical-bow/
 image: https://upload.wikimedia.org/wikipedia/commons/2/2e/MusicalBow.gif
-youtube_ids: e4McVxHYg24 Faj6qVhIaxY
+youtube_ids: f5Sl-WFL-_c LyLhj_A0Ntw
 ---
 
 ## 介紹

@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122）；依據：英文全文指出以弦發聲且傳統為木箱上張弦；Wikidata 給 H-S 314.122，英文分類含 Box zithers
 source_url: https://soundweavers-music.github.io/instruments/aeolian-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/BloomfieldAeolianHarp.JPG/500px-BloomfieldAeolianHarp.JPG
-youtube_ids: 7MxFWmr8Wck lWShKUPpaAw
 ---
 
 ## 介紹

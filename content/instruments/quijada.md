@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.211）；依據：來源五稱其為 idiophone percussion instrument；來源二/三 H-S 112.211 為間接
 source_url: https://soundweavers-music.github.io/instruments/quijada/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Quijada.jpg/500px-Quijada.jpg
-youtube_ids: TSqJdaBYa0I PiDfVLyD1P8
+youtube_ids: TSqJdaBYa0I
 ---
 
 ## 介紹

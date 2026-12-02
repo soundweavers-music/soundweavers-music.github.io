@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二/三 H-S 422.112-71 Double-reeded aerophone；來源五 double-reed
 source_url: https://soundweavers-music.github.io/instruments/oboe-damore/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Oboe_d%27Amore_in_A_MET_202997.jpg/500px-Oboe_d%27Amore_in_A_MET_202997.jpg
-youtube_ids: 3ULYfFVohOc nm5i6-uZVtI
+youtube_ids: nm5i6-uZVtI 2DyzkJ6HKUo
 ---
 
 ## 介紹

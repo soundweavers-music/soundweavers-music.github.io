@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：Chinese bowed two-stringed musical instrument in the huq
 source_url: https://soundweavers-music.github.io/instruments/daguangxian/
-youtube_ids: thqUc1bf8IU ddZILSJfRuk
+youtube_ids: vUIJWumrz2w L0ONFDJLKsA
 ---
 
 ## 介紹

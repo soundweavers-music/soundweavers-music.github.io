@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：kashaka 由兩個裝豆子的空心葫蘆以繩連接，搖動撞擊發聲，屬搖奏／敲奏體鳴。；與「Kashaka」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/asalato/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg/500px-Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg
-youtube_ids: og06ebBKe6k YhkbI77BnlU
+youtube_ids: qIpvglNQKMo whk6yVDfqac
 ---
 
 ## 介紹

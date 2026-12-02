@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源五：The term dulcimer refers to two families of musical stri
 source_url: https://soundweavers-music.github.io/instruments/dulcimer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dulcimer_%28UP%29.jpg/500px-Dulcimer_%28UP%29.jpg
-youtube_ids: 4MmokTsYWnA QN3KWbpBsvg
+youtube_ids: QN3KWbpBsvg mewXe8K_iws
 ---
 
 ## 介紹

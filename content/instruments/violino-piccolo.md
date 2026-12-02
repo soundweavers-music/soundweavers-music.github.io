@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基開頭：stringed instrument；Wikidata P1762 Hornbostel–Sachs：3
 source_url: https://soundweavers-music.github.io/instruments/violino-piccolo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Piccolo-violin-met.jpg/500px-Piccolo-violin-met.jpg
-youtube_ids: ivQpiJos1Sw v_EXhaiNGdg
+youtube_ids: fZHgZXVFPxQ
 ---
 
 ## 介紹

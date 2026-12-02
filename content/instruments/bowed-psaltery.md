@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：複合（314.122-71）；依據：Wikidata P1762 314.122-71；英文維基分類標籤 Composite chordophones
 source_url: https://soundweavers-music.github.io/instruments/bowed-psaltery/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Streichpsalter-spielerin.jpg/500px-Streichpsalter-spielerin.jpg
-youtube_ids: sotvgwFm-MI aD_dsfp1Uyk
+youtube_ids: sotvgwFm-MI z4wDHMPfuR8
 ---
 
 ## 介紹

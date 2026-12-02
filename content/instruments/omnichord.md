@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：英文維基簡述稱其為 Electronic musical instrument，且分類標籤含 Electronic mu
 source_url: https://soundweavers-music.github.io/instruments/omnichord/
 image: https://upload.wikimedia.org/wikipedia/commons/4/41/Omnichord.jpg
-youtube_ids: jfuSEdOdNz0 pAIar0O-yvg
+youtube_ids: Q5i9a5k9SZo iwbl9ZdC7-I
 ---
 
 ## 介紹

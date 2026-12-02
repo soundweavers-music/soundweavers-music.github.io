@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：Wikidata P1762 321.321-5 與英文維基 'Chinese plucked lute' 支持琵琶為弦
 source_url: https://soundweavers-music.github.io/instruments/electric-pipa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Pipa_MET_DP216710.jpg/500px-Pipa_MET_DP216710.jpg
-youtube_ids: gf6v59c5yuY 1GJiliDvXhk
+youtube_ids: -1lln4v8lOg
 ---
 
 ## 介紹

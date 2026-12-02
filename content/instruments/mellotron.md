@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（524）；依據：Wikidata P1762=524；英文維基分類含 Electric and electronic keyboard 
 source_url: https://soundweavers-music.github.io/instruments/mellotron/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mellotron.jpg/500px-Mellotron.jpg
-youtube_ids: HdkixaxjZCM N07-YAKtRAw
+youtube_ids: N07-YAKtRAw 8WzxBv-ZMrM
 ---
 
 ## 介紹

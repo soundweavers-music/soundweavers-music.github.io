@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.211.2）；依據：Wikidata P1762 Hornbostel–Sachs 422.211.2；英文維基百科簡述為 Woodwind
 source_url: https://soundweavers-music.github.io/instruments/basset-clarinet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/3_Bassett-Klarinetten.jpg/500px-3_Bassett-Klarinetten.jpg
-youtube_ids: D3NCGSvKHCQ HqGeU4PT1TI
+youtube_ids: Z7fiYDqpY_I cCmQqG8xHD8
 ---
 
 ## 介紹

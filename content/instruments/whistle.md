@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.221.11）；依據：Wikidata P1762 Hornbostel–Sachs 421.221.11；英文維基簡述「produces s
 source_url: https://soundweavers-music.github.io/instruments/whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Tin_Whistles.jpg/500px-Tin_Whistles.jpg
-youtube_ids: JO1F6eMTDS4 fTA2nY_5Qio
+youtube_ids: JO1F6eMTDS4 WgGTdZT1dgA
 ---
 
 ## 介紹

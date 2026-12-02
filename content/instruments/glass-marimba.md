@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：Type of idiophone；來源五：glass marimba is a type of idiopho
 source_url: https://soundweavers-music.github.io/instruments/glass-marimba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Glass_Marimba_%28from_Emil_Richards_Collection%29.jpg/500px-Glass_Marimba_%28from_Emil_Richards_Collection%29.jpg
-youtube_ids: v4SxhKNopxA L-eSmt2jR-U
+youtube_ids: v4SxhKNopxA vQUtQ5e7SEk
 ---
 
 ## 介紹

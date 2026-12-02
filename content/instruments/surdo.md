@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.212.11）；依據：英文維基分類標籤含 Membranophones；全文描述為 bass drum，有 goatskin/plastic 
 source_url: https://soundweavers-music.github.io/instruments/surdo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Olodum-drummers.jpg/500px-Olodum-drummers.jpg
-youtube_ids: mmlK94QvwiA idlXh_udWug
+youtube_ids: 8IWdnUW30OE
 ---
 
 ## 介紹

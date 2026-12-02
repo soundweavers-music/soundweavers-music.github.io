@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（323.1）；依據：Wikidata P1762=323.1；英文維基分類標籤 Drumhead lutes，且全文稱 ngoni 為弦樂器；與「Ngoni」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/kamale-ngoni/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kamele_ngoni.jpg/500px-Kamele_ngoni.jpg
-youtube_ids: dhdlmcHP7KA W0O_6kmUMws
+youtube_ids: W0O_6kmUMws jWPYut-4t14
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 321.322-71，且來源一稱其為 Bowed string 
 source_url: https://soundweavers-music.github.io/instruments/double-bass/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/AGK_bass1_full.jpg/500px-AGK_bass1_full.jpg
-youtube_ids: SRIIO408ats nUUVSxZ4ohI
+youtube_ids: SRIIO408ats n4FEV3uVGDc
 ---
 
 ## 介紹

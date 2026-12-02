@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.241.1）；依據：來源二 Hornbostel–Sachs 111.241.1 / Gong；來源一 Philippine gong、Go
 source_url: https://soundweavers-music.github.io/instruments/babendil/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Babendil_01.jpg/500px-Babendil_01.jpg
-youtube_ids: Czh1oqx0Bpw HY9FIjQTarc
+youtube_ids: Czh1oqx0Bpw
 ---
 
 ## 介紹

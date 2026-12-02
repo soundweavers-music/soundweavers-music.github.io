@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源二：Hornbostel–Sachs 321.321 / Chordophone with permanently 
 source_url: https://soundweavers-music.github.io/instruments/mandolin/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1b/Gibson-mandolin-orchestra.jpg
-youtube_ids: zBFvHDdh7oo OGXOhs3IgiM
+youtube_ids: zBFvHDdh7oo rQifBFeAFEc
 ---
 
 ## 介紹

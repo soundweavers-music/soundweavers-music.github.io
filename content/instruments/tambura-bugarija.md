@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：來源一開頭稱其為 stringed instrument；來源二與來源三均給出 Hornbostel–Sachs 321
 source_url: https://soundweavers-music.github.io/instruments/tambura-bugarija/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Dangubica.jpg/500px-Dangubica.jpg
-youtube_ids: _RvIfpsul10 5tjzmMYzPm8
+youtube_ids: 1OMjo9FFJl8 qCZo1NTytZg
 ---
 
 ## 介紹

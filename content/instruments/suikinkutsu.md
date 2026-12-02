@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/suikinkutsu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/EnkoujiSuikinkutsu.jpg/500px-EnkoujiSuikinkutsu.jpg
-youtube_ids: IcrxaS0iCv8 R9KEKUMIXDQ
 ---
 
 ## 介紹

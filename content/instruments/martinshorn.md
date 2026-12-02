@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：來源一：German free reed instrument；來源二/三：Hornbostel–Sachs 412.1
 source_url: https://soundweavers-music.github.io/instruments/martinshorn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Souffle_et_fleurs_%283316237250%29.jpg/500px-Souffle_et_fleurs_%283316237250%29.jpg
-youtube_ids: p2d-6SY2Uqg 8PccpyKsj6U
+youtube_ids: p2d-6SY2Uqg
 ---
 
 ## 介紹

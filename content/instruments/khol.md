@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.23）；依據：英文維基全文：terracotta two-sided drum, drumheads at both ends；Wik
 source_url: https://soundweavers-music.github.io/instruments/khol/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mridanga_1.jpg/500px-Mridanga_1.jpg
-youtube_ids: sc_ZfldLBr4 l8RA8lQ7gsg
+youtube_ids: n6u_t26CDAo 390pEjq4OQw
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.232）；依據：來源二與來源三：Hornbostel–Sachs 423.232 / 423.232.2，valved aerophon
 source_url: https://soundweavers-music.github.io/instruments/saxhorn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Saxhornbasse.jpg/500px-Saxhornbasse.jpg
-youtube_ids: v62YjjV-Roo y6QpdhM5tAM
+youtube_ids: Ej9SzYBivVI Q8-3lhTT9WI
 ---
 
 ## 介紹

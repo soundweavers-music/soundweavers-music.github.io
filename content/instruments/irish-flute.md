@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.121.12）；依據：來源二與來源三均給出H-S 421.121.12 open side-blown flute with fingerho
 source_url: https://soundweavers-music.github.io/instruments/irish-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/1/15/Matt_Molloy.jpg
-youtube_ids: 3zwIaIC3_MA LnmY5Rgpb1Y
+youtube_ids: kbrzzx1jZsU CxrssKu2Uyk
 ---
 
 ## 介紹

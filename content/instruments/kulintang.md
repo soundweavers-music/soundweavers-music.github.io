@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：idiophone of metal gong kettles... played by striking th
 source_url: https://soundweavers-music.github.io/instruments/kulintang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Mindanao_Bangsamoro_Islamic_Musical_Instruments.jpg/500px-Mindanao_Bangsamoro_Islamic_Musical_Instruments.jpg
-youtube_ids: Czh1oqx0Bpw B_acS1s_cZM
+youtube_ids: Czh1oqx0Bpw SQz7O4QTQpY
 ---
 
 ## 介紹

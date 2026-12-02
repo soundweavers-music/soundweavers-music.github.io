@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.111.12）；依據：英文維基全文摘錄稱 hotchiku 為 Japanese aerophone, an end-blown bamboo
 source_url: https://soundweavers-music.github.io/instruments/hocchiku/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/YUNGhocchiku_utagchi.jpg/500px-YUNGhocchiku_utagchi.jpg
-youtube_ids: Js-MeLKpl-Y SF3tZSH8yC0
+youtube_ids: QW84zVJKq78 0Ue4RbnYuxY
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源一：Russian string musical instrument；來源五：long-necked Russia
 source_url: https://soundweavers-music.github.io/instruments/domra/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Domra-topview2.png/500px-Domra-topview2.png
-youtube_ids: 4ZhRAF9kyOg C_cw68yDFb4
+youtube_ids: C_cw68yDFb4 DoEE73zP-AM
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122）；依據：來源五：pantalon was a very large type of hammered dulcimer, wit
 source_url: https://soundweavers-music.github.io/instruments/pantalon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pantaleon-Clavier_%28Nachbau%29.jpg/500px-Pantaleon-Clavier_%28Nachbau%29.jpg
-youtube_ids: j7sKRPv2gDI fqksK15Bv20
+youtube_ids: j7sKRPv2gDI
 ---
 
 ## 介紹

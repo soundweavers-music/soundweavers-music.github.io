@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：英文維基 infobox 與 Wikidata 均列 Hornbostel–Sachs 422.112-71（雙簧氣鳴）
 source_url: https://soundweavers-music.github.io/instruments/bass-oboe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bass_oboe_-_St_Cecilia%27s_Hall.webm/500px--Bass_oboe_-_St_Cecilia%27s_Hall.webm.jpg
-youtube_ids: QgNoTOgVxSg hpih19nv6VM
+youtube_ids: 2Eaf0Bv2VMg D09HnL7UYxc
 ---
 
 ## 介紹

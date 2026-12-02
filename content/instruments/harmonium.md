@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.132）；依據：來源二與來源三均列 Hornbostel–Sachs 412.132 Free reed aerophone；來源五稱其；與「Pump organ」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/harmonium/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e8/John_Church_and_Co._reed_organ.jpg
-youtube_ids: dn6iRIN4BkQ yJg1NNyke2E
+youtube_ids: OLvhW9M1QS8 SFIrNjovkow
 ---
 
 ## 介紹

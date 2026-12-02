@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：Wikidata P1762 Hornbostel–Sachs 321.322-5；英文維基百科分類標籤含 Guitar
 source_url: https://soundweavers-music.github.io/instruments/ten-string-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Guitar_Decacorde.webm/500px--Guitar_Decacorde.webm.jpg
-youtube_ids: tH_dfASP0UI YedRfQoAyf0
+youtube_ids: tH_dfASP0UI 4QTFoBM1B60
 ---
 
 ## 介紹

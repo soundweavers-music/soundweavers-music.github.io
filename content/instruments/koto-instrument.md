@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.22-6）；依據：英文維基簡述 Japanese plucked string instrument；infobox 與 Wikidata
 source_url: https://soundweavers-music.github.io/instruments/koto-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Japanese_Koto.jpg/500px-Japanese_Koto.jpg
-youtube_ids: yr3f5FCIFMI 3K6KpkFXKdM
+youtube_ids: yr3f5FCIFMI JDTp_YQizqE
 ---
 
 ## 介紹

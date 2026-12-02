@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314-122-5）；依據：來源五：Appalachian dulcimer is a fretted string instrument of t
 source_url: https://soundweavers-music.github.io/instruments/appalachian-dulcimer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dulcimer_%28UP%29.jpg/500px-Dulcimer_%28UP%29.jpg
-youtube_ids: QN3KWbpBsvg UurHbXwVo04
+youtube_ids: Fovk6uPt-JM
 ---
 
 ## 介紹

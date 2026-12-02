@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：an indirectly struck idiophone；來源一分類 Idiophones
 source_url: https://soundweavers-music.github.io/instruments/flexatone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flexatone_2005.jpg/500px-Flexatone_2005.jpg
-youtube_ids: 91ooFzlKlto YKVzfaRrsDc
+youtube_ids: Du5_0xcbCn4 ACyXnZEJ-U8
 ---
 
 ## 介紹

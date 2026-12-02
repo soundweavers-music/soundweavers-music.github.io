@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴（111.22）；依據：來源二與來源三均列 Hornbostel–Sachs 111.22 / Percussion plaques；來源一分類；內文段落來源不足未改寫：聆聽示範
 source_url: https://soundweavers-music.github.io/instruments/crotales/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Crotales_-_Paiste_brand.jpg/500px-Crotales_-_Paiste_brand.jpg
-youtube_ids: LGrAwQnZ6Bs t8pzlONvxNU
+youtube_ids: 701rKIiurk8 IDgJnI_bQTs
 ---
 
 ## 介紹

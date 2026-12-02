@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.1）；依據：來源一、二、三均標示為 rattle / shaken idiophones，Hornbostel–Sachs 112.
 source_url: https://soundweavers-music.github.io/instruments/chajchas/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chajchas.jpg/500px-Chajchas.jpg
-youtube_ids: zhGUvZLO0KY N6xBthcGwnw
 ---
 
 ## 介紹

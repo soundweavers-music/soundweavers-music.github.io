@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源四：塔布拉鼓是一件膜鳴樂器；來源一：Directly struck membranophones
 source_url: https://soundweavers-music.github.io/instruments/tabla-bayan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Instrument_perkusyjny_TABLA_firmy_Meinl.jpg/500px-Instrument_perkusyjny_TABLA_firmy_Meinl.jpg
-youtube_ids: sUn5UOsmGSM fwyhuRwaRwM
+youtube_ids: 54oZ9tj-UaQ L7MXPjfARiE
 ---
 
 ## 介紹

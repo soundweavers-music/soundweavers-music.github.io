@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.11）；依據：英文維基 infobox 與 Wikidata 均標為 111.11 Concussion idiophone；全文描述；與 Rhythm Sticks 同指成對短木棒；此列保留古巴傳統用名。
 source_url: https://soundweavers-music.github.io/instruments/claves/
 image: https://upload.wikimedia.org/wikipedia/commons/4/44/Claves.jpg
-youtube_ids: nCv1Zu9Iocw BODYFCnWLC0
 ---
 
 ## 介紹

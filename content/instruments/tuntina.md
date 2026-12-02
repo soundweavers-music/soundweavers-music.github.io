@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述為 Stringed musical instrument；來源五描述 ektara 為 one-string
 source_url: https://soundweavers-music.github.io/instruments/tuntina/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ektara_2.jpg/500px-Ektara_2.jpg
-youtube_ids: e0GVixJvt-g etlODMNW4uk
 ---
 
 ## 介紹

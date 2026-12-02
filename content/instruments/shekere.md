@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源二與來源五：idiophone、gourd rattle、shaken or hit
 source_url: https://soundweavers-music.github.io/instruments/shekere/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Shekere.jpg/500px-Shekere.jpg
-youtube_ids: SnE50Ho7RYM tYFHXmPfJt4
+youtube_ids: mmJm91UPGfs 6iQUd3S0me4
 ---
 
 ## 介紹

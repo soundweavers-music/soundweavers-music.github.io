@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（21）；依據：英文維基全文：animal skin drumheads on both upper and bottom sides；
 source_url: https://soundweavers-music.github.io/instruments/shime-daiko/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Shime_Daiko_drum_-_Shime_Taiko_Trommel.jpg/500px-Shime_Daiko_drum_-_Shime_Taiko_Trommel.jpg
-youtube_ids: m8DYgfFG4w4 TetAO0z_JZg
+youtube_ids: m8DYgfFG4w4 NZMjEls-4T0
 ---
 
 ## 介紹

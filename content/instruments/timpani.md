@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.11-922）；依據：來源二/三/五：H-S 211.11 kettledrums、directly struck membranophone
 source_url: https://soundweavers-music.github.io/instruments/timpani/
 image: https://upload.wikimedia.org/wikipedia/commons/0/02/USAFE_Band_timpanist.jpg
-youtube_ids: 1hQ5ptEWw8Y Arqvnp6yUCg
+youtube_ids: PRTxPJfCKhY 4ePVC0Tk5JQ
 ---
 
 ## 介紹

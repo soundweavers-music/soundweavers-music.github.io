@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314-122-5）；依據：英文維基全文：fretted string instrument of the zither family；Wikida；與「Appalachian dulcimer」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/mountain-dulcimer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dulcimer_%28UP%29.jpg/500px-Dulcimer_%28UP%29.jpg
-youtube_ids: UurHbXwVo04 fgJCPx-_pbA
+youtube_ids: fgJCPx-_pbA 2yP_0Esa5nY
 ---
 
 ## 介紹

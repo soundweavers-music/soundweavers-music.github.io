@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一分類標籤含 Electric and electronic keyboard instruments，簡述為 Mu
 source_url: https://soundweavers-music.github.io/instruments/continuum-fingerboard/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Continuum-Side-view.jpg/500px-Continuum-Side-view.jpg
-youtube_ids: 0uINw9IW57c Vg8_cXquAfs
+youtube_ids: B9bO4javuyk
 ---
 
 ## 介紹

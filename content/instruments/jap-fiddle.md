@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤：Bowed monochords（弓拉單弦）
 source_url: https://soundweavers-music.github.io/instruments/jap-fiddle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Japfiddle.jpg/500px-Japfiddle.jpg
-youtube_ids: lSCHU3kwrm8 MzgMBrtrFc4
+youtube_ids: _R6hnSIyjTE 0oscrl9SrQ4
 ---
 
 ## 介紹

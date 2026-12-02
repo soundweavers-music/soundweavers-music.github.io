@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴（531.1）；依據：Wikidata P1762 Hornbostel–Sachs 531.1；英文維基全文稱其為 electronic a
 source_url: https://soundweavers-music.github.io/instruments/ondioline/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Classic50sModelOndioline-1-A6A1448-Cleaned--Sam-Valle-Retouch.jpg/500px-Classic50sModelOndioline-1-A6A1448-Cleaned--Sam-Valle-Retouch.jpg
-youtube_ids: 7pOqkn9JgO8 3-ysWwOeFXA
+youtube_ids: H65X0-BNOWk
 ---
 
 ## 介紹

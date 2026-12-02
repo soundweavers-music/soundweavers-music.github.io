@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.23）；依據：來源一/三：scraped idiophone；來源二：112.23 Scraped idiophone, vessel
 source_url: https://soundweavers-music.github.io/instruments/guiro/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/180_Museu_de_la_M%C3%BAsica%2C_el_Bosc.jpg/500px-180_Museu_de_la_M%C3%BAsica%2C_el_Bosc.jpg
-youtube_ids: LTiwSVmR8ow bSItOIS0k5w
+youtube_ids: LTiwSVmR8ow gPdsZ22Dv8o
 ---
 
 ## 介紹

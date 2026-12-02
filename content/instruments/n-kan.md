@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一與來源五均指 Nohkan 為 Japanese bamboo flute / transverse bamboo
 source_url: https://soundweavers-music.github.io/instruments/n-kan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Uta-you_Shinobue_and_Nohkan.jpg/500px-Uta-you_Shinobue_and_Nohkan.jpg
-youtube_ids: aW4z0xS5cUQ m74nweoCah8
+youtube_ids: aW4z0xS5cUQ WUfaf5_jlBs
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423）；依據：Wikidata P1762 Hornbostel–Sachs=423；英文維基全文摘錄：brass instrumen
 source_url: https://soundweavers-music.github.io/instruments/brass-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Trumpets02262006.jpg/500px-Trumpets02262006.jpg
-youtube_ids: xZO5KTJTwhE tb0gHAzpQPE
+youtube_ids: xZO5KTJTwhE
 ---
 
 ## 介紹

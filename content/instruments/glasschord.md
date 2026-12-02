@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含「Stick percussion idiophones」，簡述為「French crystalloph
 source_url: https://soundweavers-music.github.io/instruments/glasschord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/1786_Beyer_Glasschord_with_key_hammers_striking_glass_bars.jpg/500px-1786_Beyer_Glasschord_with_key_hammers_striking_glass_bars.jpg
-youtube_ids: lAEXH9DAH98 eEKlRUvk9zc
 ---
 
 ## 介紹

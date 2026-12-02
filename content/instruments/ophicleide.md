@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.21）；依據：來源二與來源三均給出 Hornbostel–Sachs 423.21，並描述為 aerophone sounded by
 source_url: https://soundweavers-music.github.io/instruments/ophicleide/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Ophicleide_instruments%2C_bass_alto_and_soprano.png/500px-Ophicleide_instruments%2C_bass_alto_and_soprano.png
-youtube_ids: Qt0W1Keaqtk GG5pbPcXnC0
+youtube_ids: GG5pbPcXnC0 lGiqo5EtqMI
 ---
 
 ## 介紹

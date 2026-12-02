@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：tiqin 是 Chinese bowed string musical instruments in the 
 source_url: https://soundweavers-music.github.io/instruments/tiqin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tiqin_in_the_Mets_01.jpg/500px-Tiqin_in_the_Mets_01.jpg
-youtube_ids: ARQZO5odmdk UpZJh8VgZCE
+youtube_ids: usf5vMcdoDA
 ---
 
 ## 介紹

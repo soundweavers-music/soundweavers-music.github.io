@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：英文維基簡述與全文均稱 Saw u 為 Thai bowed string instrument，並描述有兩條絲弦以弓拉
 source_url: https://soundweavers-music.github.io/instruments/saw-u/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Saw_u.jpg/500px-Saw_u.jpg
-youtube_ids: IvUU8joBb1Q R0JKCYZ8hng
 ---
 
 ## 介紹

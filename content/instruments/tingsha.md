@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.142）；依據：來源一與來源五稱 Tingsha 為 small cymbals；來源三 Wikidata P1762 給出 Hornb
 source_url: https://soundweavers-music.github.io/instruments/tingsha/
 image: https://upload.wikimedia.org/wikipedia/commons/a/a3/Tingsha1.jpg
-youtube_ids: zhGUvZLO0KY Ze9Ws0SgE7A
+youtube_ids: C6REngsLo0o
 ---
 
 ## 介紹

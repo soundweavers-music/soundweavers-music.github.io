@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤：Comb lamellophones, Idiophone instrument stubs
 source_url: https://soundweavers-music.github.io/instruments/space-harp/
-youtube_ids: RiOkbM1fGrM A1t09tkeXgc
+youtube_ids: A1t09tkeXgc
 ---
 
 ## 介紹

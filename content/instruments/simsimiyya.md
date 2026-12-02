@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：The simsimiyya is a box or bowl lyre used in Egypt；來源一分類
 source_url: https://soundweavers-music.github.io/instruments/simsimiyya/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Joueur_de_Simsimiyya_%28Institut_du_Monde_Arabe%2C_Paris%29_%288237760204%29.jpg/500px-Joueur_de_Simsimiyya_%28Institut_du_Monde_Arabe%2C_Paris%29_%288237760204%29.jpg
-youtube_ids: 5RTFLpmSMVA OSavg0aDscE
+youtube_ids: OSavg0aDscE
 ---
 
 ## 介紹

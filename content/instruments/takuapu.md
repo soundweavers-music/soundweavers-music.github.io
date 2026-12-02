@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴（1.11.231）；依據：英文維基全文：takuara is a type of idiophone and can be classified 
 source_url: https://soundweavers-music.github.io/instruments/takuapu/
-youtube_ids: lrUrpwUOA8s j8dcPn4F4jw
+youtube_ids: j8dcPn4F4jw
 ---
 
 ## 介紹

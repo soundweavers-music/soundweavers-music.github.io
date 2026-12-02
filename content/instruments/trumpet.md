@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.233）；依據：英文維基 infobox 與 Wikidata 均標記 Hornbostel–Sachs 423.233（valved 
 source_url: https://soundweavers-music.github.io/instruments/trumpet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Yamaha_Trumpet_YTR-8335LA_crop.jpg/500px-Yamaha_Trumpet_YTR-8335LA_crop.jpg
-youtube_ids: xa17zHJhNhA 2nPwkb9ZyPQ
+youtube_ids: 2nPwkb9ZyPQ As7hSqKSmDg
 ---
 
 ## 介紹

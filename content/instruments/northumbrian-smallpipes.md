@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111.2+422.22-62）；依據：來源三 Wikidata P1762 給 422.111.2+422.22-62；來源一與來源五稱 bellows-bl
 source_url: https://soundweavers-music.github.io/instruments/northumbrian-smallpipes/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/BewickPipesDunn.jpg/500px-BewickPipesDunn.jpg
-youtube_ids: fBwwWFGd9qE 13WszW4X80Q
+youtube_ids: 13WszW4X80Q ny7ZWDqNBTE
 ---
 
 ## 介紹

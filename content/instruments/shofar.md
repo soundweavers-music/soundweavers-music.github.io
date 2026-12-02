@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.2）；依據：英文維基簡述為 wind instrument 且分類含 Aerophones；Wikidata P1762 為 423
 source_url: https://soundweavers-music.github.io/instruments/shofar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shofar-16-Zachi-Evenor.jpg/500px-Shofar-16-Zachi-Evenor.jpg
-youtube_ids: wXrt6S9aGUI Rnkb7M3dKTg
+youtube_ids: Rnkb7M3dKTg 2TWQv16JvlE
 ---
 
 ## 介紹

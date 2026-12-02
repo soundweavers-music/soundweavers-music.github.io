@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111）；依據：來源二與來源三均給出 Hornbostel–Sachs 422.111；來源一稱其為 double reeded woo
 source_url: https://soundweavers-music.github.io/instruments/hirtenschalmei/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Hirtenschalmei.jpg
-youtube_ids: UTtWZcTAJNY JoaiLceiFZA
+youtube_ids: UTtWZcTAJNY
 ---
 
 ## 介紹

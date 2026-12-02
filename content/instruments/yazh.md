@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.11）；依據：來源二標注 Hornbostel–Sachs 322.11 / arched harp，且來源一分類含 Harps
 source_url: https://soundweavers-music.github.io/instruments/yazh/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2024-03-22_Burmis_Swam%2C_Villadi_Yaaz%2C_Villadi_Naadmandal_in_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg/500px-2024-03-22_Burmis_Swam%2C_Villadi_Yaaz%2C_Villadi_Naadmandal_in_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg
-youtube_ids: dCvEgqePl84 31ZksEch0OE
+youtube_ids: -YW9QON7RNM
 ---
 
 ## 介紹

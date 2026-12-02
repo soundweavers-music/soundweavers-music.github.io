@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴（111.241.21）；依據：Wikidata P1762 Hornbostel–Sachs 111.241.21；英文維基全文稱 Kenong 為 ；內文段落來源不足未改寫：樂器材質
 source_url: https://soundweavers-music.github.io/instruments/kenong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Gamelan_Jawa_-_Set_Kenong.jpg/500px-Gamelan_Jawa_-_Set_Kenong.jpg
-youtube_ids: vgJpRf4uZX0 VXXyiGoAtrA
+youtube_ids: 0WciFUIoiuQ 24fNVI6ZRPo
 ---
 
 ## 介紹

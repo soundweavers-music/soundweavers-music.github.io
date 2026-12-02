@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一/五：Electronic drums are an electronic musical instrument.
 source_url: https://soundweavers-music.github.io/instruments/electronic-drums/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Digital_Drum_%284715894559%29.jpg/500px-Digital_Drum_%284715894559%29.jpg
-youtube_ids: FQWVzHX0Vlc lo1_kChUB3E
+youtube_ids: lo1_kChUB3E
 ---
 
 ## 介紹

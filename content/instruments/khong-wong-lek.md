@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一：khong wong lek 為 gong circle，有 18 tuned bossed gongs
 source_url: https://soundweavers-music.github.io/instruments/khong-wong-lek/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Khong_wong_lek.jpg/500px-Khong_wong_lek.jpg
-youtube_ids: uhHX-t1CEAU q58u8yEhlzU
+youtube_ids: uhHX-t1CEAU
 ---
 
 ## 介紹

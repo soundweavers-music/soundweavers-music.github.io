@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（311.121.222）；依據：H-S 311.121.222 single-stringed heterochord musical bow；全文：m
 source_url: https://soundweavers-music.github.io/instruments/lesiba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Lesiba_quill.JPG/500px-Lesiba_quill.JPG
-youtube_ids: BLbI0OCMKhE 8iu4jIQlk5w
+youtube_ids: BLbI0OCMKhE bGmIKl03lSM
 ---
 
 ## 介紹

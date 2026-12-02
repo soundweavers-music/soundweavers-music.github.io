@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-5,6）；依據：來源二：Hornbostel–Sachs 314.122-5,6 / Resonated box zither, plu
 source_url: https://soundweavers-music.github.io/instruments/swarmandal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Jasraj_001.jpg/500px-Jasraj_001.jpg
-youtube_ids: 8dGy0mQRncQ rzsSxfLKWdA
 ---
 
 ## 介紹

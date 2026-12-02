@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一與來源五均稱 Otamatone 為 electronic musical synthesizer，支持電鳴。
 source_url: https://soundweavers-music.github.io/instruments/otamatone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/MaywaDenki_OtamaTone.jpg/500px-MaywaDenki_OtamaTone.jpg
-youtube_ids: mHQXadp_OcI 9w5ZHMwIzvY
+youtube_ids: 9w5ZHMwIzvY _I7nCZVky40
 ---
 
 ## 介紹

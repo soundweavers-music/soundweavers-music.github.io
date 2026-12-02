@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：名稱「Stone Chimes」中 Chimes 指敲擊發音的編鐘/編磬類體鳴樂器，Stone 指石製材料
 source_url: https://soundweavers-music.github.io/instruments/stone-chimes/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/%E9%AD%9A%E5%BD%A2%E7%9F%B3%E7%A3%AC%EF%BC%88%E7%B7%A8%E7%A3%AC%EF%BC%89.jpg/500px-%E9%AD%9A%E5%BD%A2%E7%9F%B3%E7%A3%AC%EF%BC%88%E7%B7%A8%E7%A3%AC%EF%BC%89.jpg
-youtube_ids: 6gKxXnUeHCc wKWqZLQDuKo
+youtube_ids: 6gKxXnUeHCc
 ---
 
 ## 介紹

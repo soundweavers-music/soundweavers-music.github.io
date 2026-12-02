@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：Wikidata P31 plucked string instrument；Wikipedia 分類 Guitars,
 source_url: https://soundweavers-music.github.io/instruments/electric-acoustic-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Gibson_ES-150.png/500px-Gibson_ES-150.png
-youtube_ids: 63hdfvqiIV8 NyuRqKgP2T4
+youtube_ids: NyuRqKgP2T4
 ---
 
 ## 介紹

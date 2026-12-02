@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一：Brass musical instrument；來源二/三：Hornbostel–Sachs 423 唇振氣鳴
 source_url: https://soundweavers-music.github.io/instruments/sousaphone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Yamaha_Sousaphone_YSH-411.jpg/500px-Yamaha_Sousaphone_YSH-411.jpg
-youtube_ids: jft3BVoxqjo xZO5KTJTwhE
+youtube_ids: jft3BVoxqjo ZVlS64b_4K8
 ---
 
 ## 介紹

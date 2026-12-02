@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.23）；依據：來源二/三：H-S 112.23 scraped idiophone, vessel；來源四：刮瓜屬於體鳴樂器
 source_url: https://soundweavers-music.github.io/instruments/frog-guiro/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Duo_Carillon_II.png/500px-Duo_Carillon_II.png
-youtube_ids: zIqmslzk8OM X32OXzj6pPo
+youtube_ids: m7QCgQzN9cQ 99nb1E_QJ-Q
 ---
 
 ## 介紹

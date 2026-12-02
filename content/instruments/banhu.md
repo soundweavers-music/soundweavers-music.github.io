@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源四：板胡為中國弓弦樂器；來源五：Chinese traditional bowed string instrumen
 source_url: https://soundweavers-music.github.io/instruments/banhu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Banhu.jpg/500px-Banhu.jpg
-youtube_ids: thqUc1bf8IU kwUAEoWBO6k
+youtube_ids: kwUAEoWBO6k 4T_0rcFPtg4
 ---
 
 ## 介紹

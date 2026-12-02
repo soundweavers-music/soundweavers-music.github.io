@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源二：Hornbostel–Sachs 321.321 / Necked bowl lute；來源三：321.321-
 source_url: https://soundweavers-music.github.io/instruments/classical-kemen-e/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Kemence_Sezgin_%281%29.jpg/500px-Kemence_Sezgin_%281%29.jpg
-youtube_ids: t1VoAwhkYvU wzQ__rDdC9w
+youtube_ids: wzQ__rDdC9w
 ---
 
 ## 介紹

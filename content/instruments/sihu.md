@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.313-71）；依據：來源一：Chinese bowed string instrument；來源二：Hornbostel–Sachs 321
 source_url: https://soundweavers-music.github.io/instruments/sihu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/OFB-Qin2DiSihu.JPG/500px-OFB-Qin2DiSihu.JPG
-youtube_ids: O40MNBwEjeo -Q4l-DnqdMo
 ---
 
 ## 介紹

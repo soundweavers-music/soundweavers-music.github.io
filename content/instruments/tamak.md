@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源五：stick-struck double-headed drum；來源一分類：Directly struck me
 source_url: https://soundweavers-music.github.io/instruments/tamak/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Traditional_Instruments_of_Odisha_-_Tamak_02.jpg/500px-Traditional_Instruments_of_Odisha_-_Tamak_02.jpg
-youtube_ids: DVPKldOnoKw 2SUOONTZcvY
+youtube_ids: 2SUOONTZcvY
 ---
 
 ## 介紹

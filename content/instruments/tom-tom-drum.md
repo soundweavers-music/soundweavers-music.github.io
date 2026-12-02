@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五描述為 cylindrical dr；與「Tom drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tom-tom-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TomTom.JPG/500px-TomTom.JPG
-youtube_ids: otC6v27h0DQ U3qMyc1G3XE
+youtube_ids: 6Kqin_fuBrc dy6B4lNixi4
 ---
 
 ## 介紹

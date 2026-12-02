@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一：Akai MPC 為 music workstation，具 sampling and sequencing f
 source_url: https://soundweavers-music.github.io/instruments/akai-mpc/
 image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Akai_MPC60.jpg
-youtube_ids: ZJWe9nQJkK8 Bkj6NoiXld8
+youtube_ids: nN_FxQP3GIY
 ---
 
 ## 介紹

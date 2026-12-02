@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（231.11）；依據：英文維基簡述為 Brazilian friction drum；Wikidata P1762 為 231.11
 source_url: https://soundweavers-music.github.io/instruments/cuica/
 image: https://upload.wikimedia.org/wikipedia/commons/7/79/Cuica.jpg
-youtube_ids: mmlK94QvwiA NVOtE1qSymU
+youtube_ids: mmlK94QvwiA cCeVYdb8OjU
 ---
 
 ## 介紹

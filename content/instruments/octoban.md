@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五 single-head tom-t；與「tube toms」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/octoban/
 image: https://upload.wikimedia.org/wikipedia/commons/a/aa/Octobans.jpg
-youtube_ids: iN3jyXHJmTs mlUMRRBpkfc
+youtube_ids: iN3jyXHJmTs ik-wNOM58aQ
 ---
 
 ## 介紹

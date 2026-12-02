@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源五：bowed string instrument；來源二與來源三：Hornbostel–Sachs 321.321；內文段落來源不足未改寫：樂器材質
 source_url: https://soundweavers-music.github.io/instruments/lira-calabrese/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Lira_Calabrese_-_Francesco_Staltari.ogv/330px--Lira_Calabrese_-_Francesco_Staltari.ogv.jpg
-youtube_ids: 9x9MxNqdLKI wNoUEE8loDA
+youtube_ids: wNoUEE8loDA nLk9vxfZ814
 ---
 
 ## 介紹

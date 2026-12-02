@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：來源三 Wikidata P1762 給 321.321-6；來源一分類為 Necked bowl lutes / Mandolins。中文名依本站曼陀林專區統一用「曼陀拉」（原「曼陀」）。
 source_url: https://soundweavers-music.github.io/instruments/mandola/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Mandos.jpg/500px-Mandos.jpg
-youtube_ids: zBFvHDdh7oo OGXOhs3IgiM
+youtube_ids: OGXOhs3IgiM
 ---
 
 ## 介紹

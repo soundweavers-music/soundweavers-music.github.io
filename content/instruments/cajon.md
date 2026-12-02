@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Struck idiophones played by hand；來源二 Hornbostel–Sac
 source_url: https://soundweavers-music.github.io/instruments/cajon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Cajon_musician.jpg/500px-Cajon_musician.jpg
-youtube_ids: 6vaJiSlguBg -3kKtIc5ynI
+youtube_ids: y6Q3l8t2XdU -aZH6-Xpsyw
 ---
 
 ## 介紹

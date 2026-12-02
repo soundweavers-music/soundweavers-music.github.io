@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：英文維基開頭稱其為 guitar-shaped fretted stringed instrument，且 Wikida
 source_url: https://soundweavers-music.github.io/instruments/jarana/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1a/Jarana_huasteca.jpg
-youtube_ids: anHkbWZ-ANw iN9zIAWRw94
+youtube_ids: f4gOmznzR0A CTXB33n90Gc
 ---
 
 ## 介紹

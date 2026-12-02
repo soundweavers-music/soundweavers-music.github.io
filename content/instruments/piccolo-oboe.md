@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 422.112-71，並描述為 double-reeded ae
 source_url: https://soundweavers-music.github.io/instruments/piccolo-oboe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/MUSETTE.jpg/500px-MUSETTE.jpg
-youtube_ids: 8nNilTdpDiE ivQpiJos1Sw
+youtube_ids: mZfvKAGU-GM
 ---
 
 ## 介紹

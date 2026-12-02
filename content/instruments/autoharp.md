@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-5）；依據：Wikidata P1762 Hornbostel–Sachs 314.122-5；英文維基簡述 Musical str
 source_url: https://soundweavers-music.github.io/instruments/autoharp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Autoharp_today.jpg/500px-Autoharp_today.jpg
-youtube_ids: B3Z9XBAw4cU 468Xn6KwIvw
+youtube_ids: 468Xn6KwIvw nbKApkQe2Jk
 ---
 
 ## 介紹

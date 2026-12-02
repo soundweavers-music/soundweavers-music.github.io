@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源五：falls into the idiophone family of instruments, and so i；與「Steelpan」互為別名／變體；與 Steelpan 指同一樂器；兩列並存，此列保留英文俗名。
 source_url: https://soundweavers-music.github.io/instruments/steel-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg/500px-Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg
-youtube_ids: mw4k1tCnAuE MnqnQHcfnno
+youtube_ids: woBZME7sN3E YySsRyRHWew
 ---
 
 ## 介紹

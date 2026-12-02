@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.221.1）；依據：英文維基 infobox 與 Wikidata 均標 H-S 211.221.1（Barrel drum）
 source_url: https://soundweavers-music.github.io/instruments/atabaque/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Atabaque_%28confeccionado_por_Pancho_Pi%C3%B1ones%29.JPG/500px-Atabaque_%28confeccionado_por_Pancho_Pi%C3%B1ones%29.JPG
-youtube_ids: mmlK94QvwiA 0TAGc1c6CTs
+youtube_ids: mGfr5Kp0cs4 tMqhtdY1tzs
 ---
 
 ## 介紹

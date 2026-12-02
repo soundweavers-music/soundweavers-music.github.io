@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.12）；依據：來源二/三 H-S 423.121.12；來源五稱 traditional lip-reed wind instrume
 source_url: https://soundweavers-music.github.io/instruments/alphorn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Musikinstrumenten-Museum_Berlin_-_Alphorn_in_Fis_-_1108187.jpg/500px-Musikinstrumenten-Museum_Berlin_-_Alphorn_in_Fis_-_1108187.jpg
-youtube_ids: K_qp26NHyTg ybighdGqHpk
+youtube_ids: K_qp26NHyTg KnWBF9botX8
 ---
 
 ## 介紹

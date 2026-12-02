@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一分類標籤「Idiophones struck directly」與來源五「West African xylopho
 source_url: https://soundweavers-music.github.io/instruments/gyil/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Gyil.JPG/500px-Gyil.JPG
-youtube_ids: a71aACAWri4 O_1JdoK885A
+youtube_ids: O_1JdoK885A E2CGxZ0YMU4
 ---
 
 ## 介紹

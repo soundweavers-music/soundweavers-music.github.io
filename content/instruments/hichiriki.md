@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.111.2）；依據：來源三 Wikidata P1762 422.111.2；來源一英文維基分類 Double-reed instrumen
 source_url: https://soundweavers-music.github.io/instruments/hichiriki/
 image: https://upload.wikimedia.org/wikipedia/commons/0/00/Hichiriki.JPG
-youtube_ids: jNEp84PVYes QRZ1eNlzhoA
+youtube_ids: kQ6F1_9lYOk PvRCvw93J88
 ---
 
 ## 介紹

@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（2）；依據：來源五：Tubular drums 被列於 Membranophone 條目下，並稱其為依長寬劃分的鼓類，且 H-S 定
 source_url: https://soundweavers-music.github.io/instruments/tubular-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Civic_Orchestra_of_Chicago_Timpani.jpg/500px-Civic_Orchestra_of_Chicago_Timpani.jpg
-youtube_ids: IvUU8joBb1Q EDQgU1CPpis
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.212-71）；依據：來源三 Wikidata P1762 給出 Hornbostel–Sachs 422.212-71；來源一稱其為 woo
 source_url: https://soundweavers-music.github.io/instruments/c-melody-saxophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Conn_C_Melody_Saxophone_1921.jpg/500px-Conn_C_Melody_Saxophone_1921.jpg
-youtube_ids: f9f8_3cCGJo CkfZuhDo1Ps
+youtube_ids: f9f8_3cCGJo e5KRJMZky9g
 ---
 
 ## 介紹

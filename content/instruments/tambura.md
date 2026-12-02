@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：來源一/五：stringed instrument、Necked lutes；來源二/三：H-S 321.322；與「Balkan tambura」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/tambura/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bulgarian_Tambura.png/500px-Bulgarian_Tambura.png
-youtube_ids: fCtMNklEQKM F7tlqXix_eo
+youtube_ids: QFzXcDPD1Fk peOlIEIFfZo
 ---
 
 ## 介紹

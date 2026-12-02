@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.261.1）；依據：英文維基 infobox 與 Wikidata 均列 Hornbostel–Sachs 211.261.1（direct
 source_url: https://soundweavers-music.github.io/instruments/djembe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Lenke_djembe_from_Mali.jpeg/500px-Lenke_djembe_from_Mali.jpeg
-youtube_ids: FMs3LTtgwY8 lIbRuIm9MxI
+youtube_ids: inDGZmbsZW4 _Xxs0r8eO4U
 ---
 
 ## 介紹

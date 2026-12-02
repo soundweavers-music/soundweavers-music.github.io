@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一簡述為 Chinese bowed string instrument，且分類標籤含 Chinese musica
 source_url: https://soundweavers-music.github.io/instruments/erxian/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Erxian_19th_century_Chinese%2C_possibly_Chaozhu_sub-culture%2C_from_the_Metropolitan_Museum_of_Art.jpg/500px-Erxian_19th_century_Chinese%2C_possibly_Chaozhu_sub-culture%2C_from_the_Metropolitan_Museum_of_Art.jpg
-youtube_ids: rLovdpQry7E 4ZBSZcqnh40
+youtube_ids: SRfGxTEhRmY ybNG1MswZ5Q
 ---
 
 ## 介紹

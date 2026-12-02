@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基分類 Bowed string instruments、Necked lutes、Violin family i
 source_url: https://soundweavers-music.github.io/instruments/vielle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Viella2.jpg/500px-Viella2.jpg
-youtube_ids: wwyznoWJDHI 2HXT4hLeatM
+youtube_ids: jPKhBkLgFLk 9E0mtklyzxg
 ---
 
 ## 介紹

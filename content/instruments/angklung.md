@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴；依據：來源一英文維基開頭稱竹管敲擊/搖動發音且分類標籤含 Idiophones；來源二 H-S 111.232 sets of
 source_url: https://soundweavers-music.github.io/instruments/angklung/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Eight-pitch_Angklung%2C_Mitchell_Park%2C_Milwaukee.jpg/500px-Eight-pitch_Angklung%2C_Mitchell_Park%2C_Milwaukee.jpg
-youtube_ids: 2hhzmcHC2HY 9yeEBoiQaN4
+youtube_ids: 2hhzmcHC2HY 9sLPB26LJXU
 ---
 
 ## 介紹

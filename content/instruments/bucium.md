@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.11）；依據：Wikidata P1762 給 423.121.11；英文維基全文稱吹入 trumpet-shaped wooden 
 source_url: https://soundweavers-music.github.io/instruments/bucium/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bucium-Vorone%C5%A3.JPG/500px-Bucium-Vorone%C5%A3.JPG
-youtube_ids: vEfPHrBxtWA 0ssiZo5B1Kc
+youtube_ids: 0MzrXd8CUCg 6HVNpeLwNLI
 ---
 
 ## 介紹

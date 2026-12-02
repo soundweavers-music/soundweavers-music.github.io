@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴（321.321-5）；依據：來源五：archlute 為 European plucked string instrument；來源一分類含 Lut；內文段落來源不足未改寫：樂器材質
 source_url: https://soundweavers-music.github.io/instruments/archlute/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Archlute_MET_DT5914.jpg/500px-Archlute_MET_DT5914.jpg
-youtube_ids: 1JYjcwW9MmM FnpaMm_2QYc
+youtube_ids: FnpaMm_2QYc Rxt60AYe0t4
 ---
 
 ## 介紹

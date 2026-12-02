@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一將 Timbau 標為 Type of drum，且分類含 Membranophones；與「Timbau」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/timbal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Timbal.JPG/500px-Timbal.JPG
-youtube_ids: Z5M_41IJE8g 4pRlRU-LLDE
+youtube_ids: yvdzZJESEzg 3QtHorU1RuA
 ---
 
 ## 介紹

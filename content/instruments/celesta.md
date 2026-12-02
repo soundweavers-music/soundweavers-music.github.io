@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：來源一：Struck idiophone operated by a keyboard；來源二/三：H-S 111.22
 source_url: https://soundweavers-music.github.io/instruments/celesta/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Celesta.jpg/500px-Celesta.jpg
-youtube_ids: 10B3e3k6CVs faHXQugcz9A
+youtube_ids: faHXQugcz9A g6-RT1v5fgQ
 ---
 
 ## 介紹

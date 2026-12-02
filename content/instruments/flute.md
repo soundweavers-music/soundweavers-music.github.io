@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421）；依據：Wikidata P1762=421；英文全文：flutes are edge-blown aerophones
 source_url: https://soundweavers-music.github.io/instruments/flute/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Shinobue_and_other_flutes.jpg/500px-Shinobue_and_other_flutes.jpg
-youtube_ids: ndUCNnhH03Q J65GxJ2v9Wg
+youtube_ids: be1jJCH32OU AWdQJlFXl1g
 ---
 
 ## 介紹

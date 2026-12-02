@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴（311）；依據：英文維基百科開頭：「classified as a chordophone」
 source_url: https://soundweavers-music.github.io/instruments/ground-bow/
-youtube_ids: JkODhmxCTRk jBlmunFVGuc
+youtube_ids: jBlmunFVGuc
 ---
 
 ## 介紹

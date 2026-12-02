@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-6）；依據：英文維基 infobox 與 Wikidata 均給 H-S 321.321-6（Composite chordopho
 source_url: https://soundweavers-music.github.io/instruments/oud/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Oud2.jpg/500px-Oud2.jpg
-youtube_ids: jRuyMhUy_n8 osf1gckzf70
+youtube_ids: osf1gckzf70 WgSiQMPBzPQ
 ---
 
 ## 介紹

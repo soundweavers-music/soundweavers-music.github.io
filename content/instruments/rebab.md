@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源一簡述 String instrument；來源三 P31 string instrument；來源五 string
 source_url: https://soundweavers-music.github.io/instruments/rebab/
 image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Rebab-Tiga_tali_%28cropped%29.png
-youtube_ids: r7_uR-kdJR0 VnXi6RMY1YE
+youtube_ids: r7_uR-kdJR0 nJfQIJj8Pu0
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.313-71）；依據：英文維基簡述為 Chinese two-stringed bowed musical instrument；Wikida
 source_url: https://soundweavers-music.github.io/instruments/erhu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Erhu_in_the_Mets.jpg/500px-Erhu_in_the_Mets.jpg
-youtube_ids: lSCHU3kwrm8 MzgMBrtrFc4
+youtube_ids: lSCHU3kwrm8 UZLQh5EEakc
 ---
 
 ## 介紹

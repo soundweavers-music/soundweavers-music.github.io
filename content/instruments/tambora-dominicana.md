@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：英文維基開頭稱其為 two headed drum，且分類標籤含 Membranophone instrument st
 source_url: https://soundweavers-music.github.io/instruments/tambora-dominicana/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Tambora_dominicana.jpg/500px-Tambora_dominicana.jpg
-youtube_ids: kBkS5gHO7uI 91AsKGGEHHc
 ---
 
 ## 介紹

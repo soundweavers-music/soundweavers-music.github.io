@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（315）；依據：來源二：Hornbostel–Sachs 315.1/315.2；來源三：P1762 315；來源一：stringed 
 source_url: https://soundweavers-music.github.io/instruments/trough-zither/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Inanga_Torobeka.jpg/500px-Inanga_Torobeka.jpg
-youtube_ids: bqi9B4vtZNo RWzHkps8iSM
+youtube_ids: bqi9B4vtZNo
 ---
 
 ## 介紹

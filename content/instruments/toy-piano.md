@@ -15,7 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴；依據：來源五：hammers hitting metal bars or rods；來源一分類標籤：Plaque percus；內文段落來源不足未改寫：聆聽示範
 source_url: https://soundweavers-music.github.io/instruments/toy-piano/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Schoenhut_379_Concert_Grand.jpg/500px-Schoenhut_379_Concert_Grand.jpg
-youtube_ids: NLq8-7Mspb4 h4keFqktC-c
+youtube_ids: NLq8-7Mspb4 7wGPN2K5jUM
 ---
 
 ## 介紹

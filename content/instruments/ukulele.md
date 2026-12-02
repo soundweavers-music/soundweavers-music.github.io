@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：來源二/三/五：H-S 321.322(-5)，且全文稱其為 lute family、四弦撥弦樂器
 source_url: https://soundweavers-music.github.io/instruments/ukulele/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kumalae_ukulele_of_c._1910.webm/500px--Kumalae_ukulele_of_c._1910.webm.jpg
-youtube_ids: NVRk0MN_2xI 6HLnETzM3Rs
+youtube_ids: XMfhyMlBw40 UxxqJeF6kQI
 ---
 
 ## 介紹

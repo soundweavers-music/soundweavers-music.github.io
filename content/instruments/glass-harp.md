@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（133.2）；依據：Wikidata P1762 Hornbostel–Sachs 為 133.2；英文維基分類含 Sets of fric
 source_url: https://soundweavers-music.github.io/instruments/glass-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_tiso_glass_harp.jpg/500px-Robert_tiso_glass_harp.jpg
-youtube_ids: cVqqNigImtU lAEXH9DAH98
+youtube_ids: lAEXH9DAH98 QdoTdG_VNV4
 ---
 
 ## 介紹

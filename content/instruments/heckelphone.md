@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112-71）；依據：英文 infobox 標為 Hornbostel–Sachs 422.112 / Double reed；Wikidat
 source_url: https://soundweavers-music.github.io/instruments/heckelphone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Heckelphone_-_St_Cecilia%27s_Hall.webm/500px--Heckelphone_-_St_Cecilia%27s_Hall.webm.jpg
-youtube_ids: PBhkaL6z82M 8R0n9fLjf-Y
+youtube_ids: RcxLtk96ryo NmnKEgH3j5o
 ---
 
 ## 介紹

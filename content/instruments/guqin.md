@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.22）；依據：來源一：Chinese stringed musical instrument；來源二/三：Hornbostel–Sac
 source_url: https://soundweavers-music.github.io/instruments/guqin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ZhongNiShi.jpg/500px-ZhongNiShi.jpg
-youtube_ids: h0AAFhx3RmA XmBji07OtwA
+youtube_ids: h0AAFhx3RmA 0KVmcb4YAgs
 ---
 
 ## 介紹

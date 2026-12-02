@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：來源二：Hornbostel–Sachs 321.321 / Composite chordophone sounded
 source_url: https://soundweavers-music.github.io/instruments/laouto/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Laghouto.jpg/500px-Laghouto.jpg
-youtube_ids: 4BQ3O14T-gM ks_iFiP-2tM
+youtube_ids: 4BQ3O14T-gM jMhOKrR7FUM
 ---
 
 ## 介紹

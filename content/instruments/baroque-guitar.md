@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5）；依據：來源一：Fretted string instrument；來源二/三：H-S 321.322（chordophone）
 source_url: https://soundweavers-music.github.io/instruments/baroque-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Guitar_MET_DP232758.jpg/500px-Guitar_MET_DP232758.jpg
-youtube_ids: inBKFMB-yPg e26zZ83Oh6Y
+youtube_ids: 3P6nsozwTTo bu02p8yPpJc
 ---
 
 ## 介紹

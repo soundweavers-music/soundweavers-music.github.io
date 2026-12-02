@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-7）；依據：Wikidata P1762 Hornbostel–Sachs 321.321-7；英文維基分類含 Bass monoc
 source_url: https://soundweavers-music.github.io/instruments/bladder-fiddle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Bumbass_or_bladder_fiddle.jpg/500px-Bumbass_or_bladder_fiddle.jpg
-youtube_ids: hMrumB7xMWE ZmxMcabPMPU
+youtube_ids: hMrumB7xMWE je7CcoAkk74
 ---
 
 ## 介紹

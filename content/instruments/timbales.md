@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：膜鳴；依據：來源一分類標籤含 Membranophones；來源二 infobox 標為 percussion / membrano
 source_url: https://soundweavers-music.github.io/instruments/timbales/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Timbalesy_HLTBR-1011_firmy_Hayman.jpg/500px-Timbalesy_HLTBR-1011_firmy_Hayman.jpg
-youtube_ids: ths6YHITLTU 4pRlRU-LLDE
+youtube_ids: ths6YHITLTU 3QtHorU1RuA
 ---
 
 ## 介紹

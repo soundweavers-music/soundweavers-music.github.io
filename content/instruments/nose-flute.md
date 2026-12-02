@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（421.111.22）；依據：來源一：鼻笛為 flute，以鼻吹氣；來源二：Hornbostel–Sachs 421
 source_url: https://soundweavers-music.github.io/instruments/nose-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b3/NoseFlute.jpg
-youtube_ids: nOQuo_44unA 3kC3oy6utss
+youtube_ids: 8FV6sFnsITc ro7xlF57cc4
 ---
 
 ## 介紹

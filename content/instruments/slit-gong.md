@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.243）；依據：來源一簡述為 idiophone；來源五明確說 slit drum/slit gong 屬 idiophone，整體振動；與「Slit drum」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/slit-gong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TamTam.jpg/500px-TamTam.jpg
-youtube_ids: yt0J8sLgXmA Mp2HL6pC_PU
+youtube_ids: Mp2HL6pC_PU
 ---
 
 ## 介紹

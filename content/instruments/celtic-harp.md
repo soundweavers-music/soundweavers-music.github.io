@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（322.221）；依據：英文維基開頭稱 triangular frame harp，infobox 與 Wikidata 均列 Hornbost
 source_url: https://soundweavers-music.github.io/instruments/celtic-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg/500px-Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg
-youtube_ids: 9Xd8xq06FCw 2-M9-6OSYMY
+youtube_ids: 9Xd8xq06FCw qvyijUMqp_U
 ---
 
 ## 介紹

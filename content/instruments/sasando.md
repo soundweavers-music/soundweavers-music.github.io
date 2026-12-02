@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源五：sasando is a tube zither, a harp-like traditional music 
 source_url: https://soundweavers-music.github.io/instruments/sasando/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Alat_Musik_Sasando.jpg/500px-Alat_Musik_Sasando.jpg
-youtube_ids: iDo7Nys9KSM hJRj2cIhl-w
+youtube_ids: hJRj2cIhl-w 6i4m-xHb6VU
 ---
 
 ## 介紹

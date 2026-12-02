@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（412.131）；依據：英文維基分類 Free reed aerophones；Wikidata P1762 為 412.131；中文維基稱自由
 source_url: https://soundweavers-music.github.io/instruments/bawu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Bawuphoto.jpg/500px-Bawuphoto.jpg
-youtube_ids: Im6JQ_aQk_s U0C3fL3i8bc
+youtube_ids: U0C3fL3i8bc 1gGx_jpR_zU
 ---
 
 ## 介紹

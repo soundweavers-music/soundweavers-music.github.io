@@ -15,7 +15,6 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321-71）；依據：來源一：Medieval string instrument／Bowed string instruments；來源二、
 source_url: https://soundweavers-music.github.io/instruments/byzantine-lyra/
 image: https://upload.wikimedia.org/wikipedia/commons/3/30/Byzantine_Lyra_Museo_Nazionale.jpg
-youtube_ids: muRr8WqrU48 OWFhJJ0V-Yc
 ---
 
 ## 介紹

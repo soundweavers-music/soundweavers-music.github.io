@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.321）；依據：英文維基開頭：The cura ... is a Turkish plucked string folk instrum
 source_url: https://soundweavers-music.github.io/instruments/cura/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cura.png/500px-Cura.png
-youtube_ids: KpLpD4HT6L0 Si8yoqOMs3M
+youtube_ids: KpLpD4HT6L0 ib6523io3_o
 ---
 
 ## 介紹

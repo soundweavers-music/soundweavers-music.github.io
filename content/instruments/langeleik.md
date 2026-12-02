@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（314.122-6）；依據：英文維基 infobox 標 chordophone / box zither，Wikidata P1762 為 314
 source_url: https://soundweavers-music.github.io/instruments/langeleik/
 image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Langeleik.jpg
-youtube_ids: -i9h28DcTV0 Y3eu92EhhYg
+youtube_ids: Y3eu92EhhYg Gww9axbu44U
 ---
 
 ## 介紹

@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（112.13）；依據：來源二/三標為 Hornbostel–Sachs 112.1/112.13 shaken idiophones；來源五稱
 source_url: https://soundweavers-music.github.io/instruments/cabasa/
 image: https://upload.wikimedia.org/wikipedia/commons/6/62/Cabasa.jpg
-youtube_ids: weMXR0xtEXA cW_xLgjbnBI
+youtube_ids: weMXR0xtEXA OZ-ZK9ZEwGM
 ---
 
 ## 介紹

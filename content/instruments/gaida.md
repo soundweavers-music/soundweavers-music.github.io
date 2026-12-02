@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（422.112+422.22-62）；依據：來源一：Bagpipes；來源三：中文標籤風笛
 source_url: https://soundweavers-music.github.io/instruments/gaida/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Scotland_Independence_March%2C_28_March_2026_%2832%29.jpg/500px-Scotland_Independence_March%2C_28_March_2026_%2832%29.jpg
-youtube_ids: ImtjPPBSr8I KaB2ugJJYCo
+youtube_ids: ImtjPPBSr8I 8GkBgMXhfGQ
 ---
 
 ## 介紹

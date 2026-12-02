@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.111.2）；依據：Wikidata P1762=423.111.2；英文維基：End-blown conch trumpet / Natu
 source_url: https://soundweavers-music.github.io/instruments/shankha/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Carved_Conch.jpg/500px-Carved_Conch.jpg
-youtube_ids: fuZhaHIThnM 3Vv98x4iSCA
+youtube_ids: fuZhaHIThnM HcBtJSe2H0A
 ---
 
 ## 介紹

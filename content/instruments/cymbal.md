@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：體鳴（111.142）；依據：英文維基分類標籤含 Idiophones、Metal percussion instruments；infobox 標為
 source_url: https://soundweavers-music.github.io/instruments/cymbal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/2006-07-06_Crash_Zildjian_14.jpg/500px-2006-07-06_Crash_Zildjian_14.jpg
-youtube_ids: opiMHTaUEaA DdYULBK8vGQ
+youtube_ids: opiMHTaUEaA 11rzoHgB6_k
 ---
 
 ## 介紹
