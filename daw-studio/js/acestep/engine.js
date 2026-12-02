@@ -484,6 +484,28 @@ export class AceStep {
     return this._vaeEp;
   }
 
+  // 4b. 翻唱／重繪：音檔（48 kHz 立體聲）→ VAE 編碼 → 音樂碼
+  //     vae_encoder：audio [1,2,S] → latents [1,64,S/1920]
+  //     audio_tokenizer：latents [1,W,64] → codes [1,W/5]（25 Hz 提示 → 5 Hz 音樂碼）
+  async audioCodes(left, right, { maxFrames = 240 * LAT_HZ, signal } = {}) {
+    await this.init();
+    const W = Math.max(64, Math.min(maxFrames, Math.floor(Math.min(left.length, right.length) / 1920)));
+    const S = W * 1920;
+    const buf = new Float32Array(2 * S);
+    buf.set(left.subarray(0, S), 0);
+    buf.set(right.subarray(0, S), S);
+    const enc = await this.open('vae_encoder.onnx', await this.vaeBackend());
+    if (signal && signal.aborted) throw new DOMException('已取消', 'AbortError');
+    const lat = (await enc.run({ audio: this.f32(buf, [1, 2, S]) })).latents;   // [1,64,W]
+    await this.close('vae_encoder');
+    const x = new Float32Array(W * 64);
+    for (let t = 0; t < W; t++) for (let c = 0; c < 64; c++) x[t * 64 + c] = lat.data[c * W + t];
+    const tk = await this.open('audio_tokenizer.onnx');
+    const out = (await tk.run({ latents: this.f32(x, [1, W, 64]) })).codes;      // [1,N]
+    await this.close('audio_tokenizer');
+    return { codes: Int32Array.from(out.data, v => v), frames: W };
+  }
+
   // 5. VAE 分段解碼 → [L, R] 兩個 Float32Array（48 kHz）
   async decode(lat, T, { chunk = 256, overlap = 64, onChunk } = {}) {
     const vae = await this.open('vae_decoder.onnx', await this.vaeBackend());
@@ -513,9 +535,21 @@ export class AceStep {
     const prog = o.onProgress || (() => {});
     prog({ stage: 'encode', f: 0 });
     prog({ stage: 'compose', f: 0 });
-    const { codes, meta } = await this.compose({ ...o, signal: o.signal,
-      onThink: f => prog({ stage: 'encode', f: 0.7 * f }),
-      onCode: (i, n) => prog({ stage: 'compose', f: i / n }) });
+    let codes, meta;
+    if (o.ref && o.ref.left && o.ref.right) {
+      // 翻唱：不跑 LM，直接拿參考音軌的音樂碼當 DiT 的條件（官方 cover = 「有音樂碼、沒有 src_audio」）
+      const r = await this.audioCodes(o.ref.left, o.ref.right, { signal: o.signal });
+      codes = r.codes;
+      const refSec = Math.min(240, Math.max(8, r.frames / LAT_HZ));
+      meta = { duration: (o.duration && o.duration >= 8) ? o.duration : refSec, bpm: o.bpm, keyscale: o.keyscale,
+               timesignature: o.timesignature, language: o.language };
+      this.log(`翻唱參考：${(r.frames / LAT_HZ).toFixed(1)} 秒、${codes.length} 個音樂碼`);
+      prog({ stage: 'compose', f: 1 });
+    } else {
+      ({ codes, meta } = await this.compose({ ...o, signal: o.signal,
+        onThink: f => prog({ stage: 'encode', f: 0.7 * f }),
+        onCode: (i, n) => prog({ stage: 'compose', f: i / n }) }));
+    }
     const duration = Math.max(8, Math.min(240, Math.round(meta.duration || o.duration || 30)));
     const T = Math.max(Math.round(duration * LAT_HZ), 128);
     prog({ stage: 'encode', f: 0.7 });

@@ -9,6 +9,7 @@ import { createRhyme } from './rhyme-ui.js';
 
 const KEY = 'zhiyin-daw-acestep';
 const GROUP = 'acestep-core';
+const GROUP_EDIT = 'acestep-edit';   // 翻唱：audio_tokenizer ＋ vae_encoder（沒裝也能純文字生成）
 const TAGS = {
   曲風: ['pop', 'rock', 'ballad', 'electronic', 'hip hop', 'R&B', 'folk', 'jazz', 'lo-fi', 'anime', 'C-pop', 'orchestral', 'cinematic', 'EDM'],
   情緒: ['uplifting', 'emotional', 'melancholic', 'energetic', 'dreamy', 'dark', 'romantic', 'calm', 'epic', 'nostalgic'],
@@ -27,11 +28,11 @@ const EXAMPLES = [
   { caption: 'traditional Chinese folk, guzheng and dizi, gentle percussion, cinematic, instrumental', lyrics: '[Instrumental]', lang: 'unknown', bpm: 90, key: 'D', minor: false },
 ];
 
-let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, autoDur: true, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto', instrumental: false };
+let P = { caption: EXAMPLES[0].caption, lyrics: EXAMPLES[0].lyrics, lang: 'zh', duration: 30, autoDur: true, bpm: 0, key: '', minor: false, ts: '', seed: 0, randomSeed: true, prefer: 'auto', instrumental: false, refTrack: '' };
 try { P = { ...P, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) { /* noop */ }
 const save = () => localStorage.setItem(KEY, JSON.stringify(P));
 
-let root = null, open = false, worker = null, job = null, ready = false, history = [], rhyme = null;
+let root = null, open = false, worker = null, job = null, ready = false, readyEdit = false, history = [], rhyme = null;
 const $ = s => root.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // 站台根不能只靠 import.meta.url 往上數層：來源是 /daw-studio/js/（上一層就是根），
@@ -75,6 +76,7 @@ function build() {
 
     <section class="aiw-pane acs-pane">
       <div class="acs-model"></div>
+      <div class="acs-model acs-model-edit"></div>
 
       <div class="acs-main">
         <div class="acs-col">
@@ -94,6 +96,8 @@ function build() {
       </div>
 
       <div class="aiw-row acs-params">
+        <label class="f" title="選專案裡的一條音軌當參考：AI 會用它的旋律與節奏重新配器與配唱，不是把原曲照抄">翻唱參考
+          <select data-p="refTrack"></select></label>
         <label class="f">語言 <select data-p="lang">${LANGS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
         <label class="f">長度 <span class="acs-dur-v"></span><input type="range" min="10" max="240" step="5" data-p="duration">
           <label class="acs-rand"><input type="checkbox" data-p="autoDur" title="讓 AI 自己決定什麼時候結束（官方預設：先自己想 bpm／長度／調性／拍號）">交給 AI</label></label>
@@ -144,6 +148,7 @@ function build() {
         if (P.instrumental && !/\binstrumental\b/i.test(P.caption)) { P.caption = [P.caption.trim(), 'instrumental'].filter(Boolean).join(', '); $('.acs-caption').value = P.caption; markTags(); }
         applyInstrumental();
       }
+      if (k === 'autoDur') applyAutoDur();
       save(); renderEst();
     });
   });
@@ -174,13 +179,50 @@ function build() {
   $('.acs-cancel').onclick = () => { if (job && worker) worker.postMessage({ type: 'cancel', id: job.id }); };
 }
 
+// 翻唱參考：列出專案裡「有音檔的軌」（音訊軌或取樣音色軌都可以）
+function fillRefTracks() {
+  const sel = $('[data-p="refTrack"]'); if (!sel) return;
+  const opts = ['<option value="">不翻唱（純文字生成）</option>'];
+  for (const t of store.project.tracks) {
+    const hasAudio = t.clips.some(c => c.bufferId && store.buffers.get(c.bufferId));
+    if (!hasAudio) continue;
+    opts.push(`<option value="${esc(t.id)}">${esc(t.name)}</option>`);
+  }
+  sel.innerHTML = opts.join('');
+  if (P.refTrack && !store.track(P.refTrack)) P.refTrack = '';
+  sel.value = P.refTrack || '';
+}
+// 「交給 AI」：長度、BPM、調性、拍號都由模型自己想，不該讓使用者填
+function applyAutoDur() {
+  if (!root) return;
+  const on = !!P.autoDur;
+  for (const k of ['bpm', 'key', 'minor', 'ts']) {
+    const el = root.querySelector(`[data-p="${k}"]`); if (!el) continue;
+    el.disabled = on; el.style.opacity = on ? .4 : 1;
+  }
+  $('.acs-params').classList.toggle('autodur', on);
+}
+
+
+// 線性重取樣到 48 kHz（模型固定的取樣率）
+function resample48(x, sr) {
+  if (sr === 48000) return x;
+  const n = Math.floor(x.length * 48000 / sr), y = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * sr / 48000, k = Math.floor(t), f = t - k;
+    y[i] = k + 1 < x.length ? x[k] * (1 - f) + x[k + 1] * f : x[k] || 0;
+  }
+  return y;
+}
+
 function fill() {
   $('.acs-caption').value = P.caption; $('.acs-lyrics').value = P.lyrics;
+  fillRefTracks();
   root.querySelectorAll('[data-p]').forEach(el => {
     const v = P[el.dataset.p];
     if (el.type === 'checkbox') el.checked = !!v; else el.value = String(v);
   });
-  markTags(); renderEst(); applyInstrumental();
+  markTags(); renderEst(); applyInstrumental(); applyAutoDur();
   if (rhyme) rhyme.refresh().catch(() => {});
 }
 // 純音樂：歌詞框與段落按鈕不能填（模型收到的是 [Instrumental]）
@@ -236,6 +278,17 @@ async function renderModel() {
     await ZM.mountSet(box, GROUP, { title: 'AI 作曲模型（ACE-Step 1.5）', license: 'Apache-2.0',
       why: '只有第一次要下載；之後存在這個瀏覽器裡，不會再連網。建議用 Chrome 或 Edge，硬碟至少留 5 GB。' });
   }
+  // 翻唱要用「音檔轉音樂碼」與「聲音編碼器」兩個檔（約 760 MB），沒裝也能純文字生成
+  const ebox = $('.acs-model-edit');
+  if (ebox && !ebox.dataset.mounted) {
+    ebox.dataset.mounted = '1';
+    await ZM.mountSet(ebox, GROUP_EDIT, { title: '翻唱用的模型（要翻唱才裝）', license: 'Apache-2.0',
+      why: '把專案裡的音軌轉成音樂碼，AI 才能「照著原曲重做」。不翻唱的話不用下載。' });
+  }
+  const ekeys = ebox ? await ZM.groupKeys(GROUP_EDIT) : [];
+  const est = ekeys.length ? await ZM.status(ekeys) : { missing: [] };
+  readyEdit = !est.missing.length;
+  if (ebox) ebox.hidden = readyEdit;
   const keys = await ZM.groupKeys(GROUP);
   // 不在清單裡的舊文字編碼器（q8／舊 f16）清掉，別讓它們繼續佔空間。
   // 只在「清單裡真的沒有它」時才刪，避免又出現上次那種刪掉剛裝好的檔的狀況。
@@ -264,11 +317,17 @@ function stageUI(stage, f) {
   return g;
 }
 
+
 async function generate() {
   if (job || !ready) return;
+  try { await startJob(); } catch (e) { toast('產生失敗：' + (e && e.message ? e.message : e), 'error'); console.error(e); }
+}
+
+async function startJob() {
   const p = store.project;
   if (p.tracks.length >= MAX_TRACKS) { toast(`軌道已經 ${p.tracks.length} 條（最多 ${MAX_TRACKS}），請先刪掉不用的軌道`, 'warn'); return; }
   if (!P.caption.trim()) { toast('先寫一句風格描述，或點幾個標籤', 'warn'); return; }
+  if (P.refTrack && !readyEdit) { toast('翻唱要先在上面安裝「翻唱用的模型」（2 個檔，約 760 MB）', 'warn'); return; }
   if (P.randomSeed) { P.seed = Math.floor(Math.random() * 1e6); save(); fill(); }
   const ZM = await loadStore();
   if (!worker) {
@@ -285,6 +344,20 @@ async function generate() {
     timesignature: P.autoDur ? '' : (P.ts || `${p.sigNum}/${p.sigDen}`).replace(/\/4$/, ''),
     seed: P.seed, prefer: P.prefer,
   };
+  // 翻唱：把參考軌第一段音檔的左右聲道交給引擎（它會算成音樂碼當條件）
+  if (P.refTrack) {
+    const t = store.track(P.refTrack);
+    const clip = t && t.clips.find(c => c.bufferId && store.buffers.get(c.bufferId));
+    const buf = clip && store.buffers.get(clip.bufferId);
+    if (!buf) { toast('這條軌沒有可用的音檔，換一條或先取消翻唱', 'warn'); return; }
+    // 模型讀 48 kHz；專案的 AudioContext 不是 48k 就先做線性重取樣
+    const L0 = buf.getChannelData(0), R0 = buf.numberOfChannels > 1 ? buf.getChannelData(1) : L0;
+    const L = resample48(L0, buf.sampleRate), R = L0 === R0 ? L : resample48(R0, buf.sampleRate);
+    const from = Math.floor((clip.start ? (clip.offset || 0) : (clip.offset || 0)) * buf.sampleRate);
+    const len = Math.min(buf.length - from, Math.max(8, P.autoDur ? 60 : P.duration) * buf.sampleRate);
+    opts.ref = { left: L.slice(from, from + len), right: R.slice(from, from + len) };
+    opts.refName = t.name;
+  }
   job = { id: uid('ace'), t0: performance.now(), opts, startSec: engine.currentTime() || 0 };
   $('.acs-run').hidden = false; $('.acs-go').disabled = true; $('.acs-cancel').hidden = false;
   $('.acs-st').textContent = '載入模型…';
@@ -299,7 +372,8 @@ function onMsg({ data: m }) {
   if (m.type === 'progress') {
     const g = stageUI(m.stage, m.f);
     const el = (performance.now() - job.t0) / 1000, eta = g > 0.05 ? el / g - el : 0;
-    $('.acs-st').textContent = `${STAGES[m.stage] || ''}${m.f > 0 && m.f < 1 ? ` ${Math.round(m.f * 100)}%` : ''} · 已經 ${fmtS(el)}${eta > 0 ? `，大約還要 ${fmtS(eta)}` : ''}`;
+    const lbl = (job.opts.ref && m.stage === 'compose') ? '讀取參考音軌（翻唱）' : (STAGES[m.stage] || '');
+    $('.acs-st').textContent = `${lbl}${m.f > 0 && m.f < 1 ? ` ${Math.round(m.f * 100)}%` : ''} · 已經 ${fmtS(el)}${eta > 0 ? `，大約還要 ${fmtS(eta)}` : ''}`;
   } else if (m.type === 'done') finish(null, m);
   else if (m.type === 'error') finish(m.aborted ? null : new Error(m.message), null, m.aborted);
 }

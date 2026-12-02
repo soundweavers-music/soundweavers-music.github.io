@@ -152,7 +152,16 @@
     $('#mc-randseed').checked = !!P.randomSeed;
     $('#mc-prefer').value = P.prefer;
     $('#mc-instrumental').checked = !!P.instrumental;
-    markTags(); applyInstrumental(); renderEst();
+    markTags(); applyInstrumental(); applyAutoDur(); renderEst();
+  }
+
+  // 「交給 AI」時 BPM／調性／拍號由模型決定，不該讓使用者填
+  function applyAutoDur() {
+    const on = !!P.autoDur;
+    for (const id of ['#mc-bpm', '#mc-key', '#mc-minor', '#mc-ts']) {
+      const el = $(id); if (!el) continue;
+      el.disabled = on; el.style.opacity = on ? .4 : 1;
+    }
   }
 
   function markTags() {
@@ -505,7 +514,7 @@
     });
     $('#mc-lang').addEventListener('change', e => { P.lang = e.target.value; save(); });
     $('#mc-dur').addEventListener('input', e => { P.duration = +e.target.value; save(); renderEst(); });
-    $('#mc-autodur').addEventListener('change', e => { P.autoDur = e.target.checked; save(); renderEst(); });
+    $('#mc-autodur').addEventListener('change', e => { P.autoDur = e.target.checked; save(); applyAutoDur(); renderEst(); });
     $('#mc-bpm').addEventListener('input', e => { P.bpm = e.target.value; save(); });
     $('#mc-key').addEventListener('change', e => { P.key = e.target.value; save(); });
     $('#mc-minor').addEventListener('change', e => { P.minor = e.target.value === 'true'; save(); });
