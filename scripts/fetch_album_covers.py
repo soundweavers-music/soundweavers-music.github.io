@@ -30,8 +30,16 @@ def main():
     force = "--force" in sys.argv
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     albums = json.loads(DATA.read_text(encoding="utf-8"))["released"]
+    skipped = []
     for a in albums:
-        out = OUT_DIR / f"{a['apple']}.webp"
+        # 封面檔名有兩種：`{apple}.webp`（iTunes 抓的）與 md_to_discography 指派的
+        # `kkbox-{id}.webp`。只上架 KKBOX、還沒上 Apple Music 的專輯沒有 collectionId
+        # 可查，這裡先跳過，封面檔放進 assets/brand/albums/ 之後就會自動被引用。
+        name = a.get("cover") or (f"{a['apple']}.webp" if a.get("apple") else "")
+        if not name:
+            skipped.append(a["title"])
+            continue
+        out = OUT_DIR / name
         if out.exists() and not force:
             continue
         info = json.loads(fetch(f"https://itunes.apple.com/lookup?id={a['apple']}&country=tw"))
@@ -39,6 +47,8 @@ def main():
         img = Image.open(io.BytesIO(fetch(art))).convert("RGB").resize((SIZE, SIZE), Image.LANCZOS)
         img.save(out, "WEBP", quality=82, method=6)
         print(f"{out.name}  {out.stat().st_size // 1024}KB  {a['title']}")
+    for t in skipped:
+        print(f"（略過，還沒有 Apple Music id）{t}")
 
 
 if __name__ == "__main__":

@@ -209,6 +209,12 @@ def main() -> None:
                 item["ytm"] = m.group(1) if m else url
         if not item.get("kkbox"):
             item["kkbox"] = alias_kkbox.get(norm(a["title"]), "")
+        # 還沒上 Apple Music 的專輯沒有 collectionId 可以抓封面（近年新作常常先上
+        # KKBOX）。封面檔如果已經放在 assets/brand/albums/kkbox-{id}.webp 就直接用，
+        # 不用每次重新產生 json 都把「封面待補」蓋回去。
+        if not item.get("cover") and item.get("kkbox"):
+            if (BASE / "assets" / "brand" / "albums" / f"kkbox-{item['kkbox']}.webp").exists():
+                item["cover"] = f"kkbox-{item['kkbox']}.webp"
         item = {k: v for k, v in item.items() if v not in ("", [])}
         (released if item["date"] and item["date"] <= today else upcoming).append(item)
 

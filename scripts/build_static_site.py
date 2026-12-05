@@ -2836,8 +2836,10 @@ def discography_section(page_path: Path) -> str:
         else:
             cover_html = '<span class="album-cover-pending">封面待補</span>'
         # 還沒上架的專輯沒有連結可指，就不要包成 <a>：about:blank 會讓連結檢查
-        # 抓到一个壞連結，按下去也是一片空白。
-        href = ytm or apple
+        # 抓到一個壞連結，按下去也是一片空白。只上架 KKBOX 的專輯（近年新作常常先
+        # 上 KKBOX、Apple Music 還沒開賣）封面就指向 KKBOX，不然點了沒反應。
+        kkbox_url = f"https://www.kkbox.com/tw/tc/album/{kkbox_id}" if kkbox_id else ""
+        href = ytm or apple or kkbox_url
         if href:
             cover_open = (f'<a class="album-cover" href="{href}" target="_blank" '
                           f'rel="noopener" aria-label="播放《{title}》">')
@@ -2890,7 +2892,7 @@ def discography_section(page_path: Path) -> str:
                  if kkbox_artist else "")
     return f"""    <section class="about-section discography">
       <h2>歷年作品 Discography</h2>
-      <p class="discography-lead">自 2024 年起已發行 {len(released)} 張作品（專輯 {n_album} 張、單曲 {len(released) - n_album} 張），橫跨療癒純音樂、兒童音樂與華語、日語流行歌曲。點封面即可在 YouTube Music 播放。</p>
+      <p class="discography-lead">自 2024 年起已發行 {len(released)} 張作品（專輯 {n_album} 張、單曲 {len(released) - n_album} 張），橫跨療癒純音樂、兒童音樂與華語、日語流行歌曲。點封面即可播放（YouTube Music 或 KKBOX）。</p>
       <p class="discography-artist">
         <a class="btn-ghost" href="{data["apple_artist"]}" target="_blank" rel="noopener">Apple Music 歌手頁 ↗</a>
         <a class="btn-ghost" href="{data["ytm_artist"]}" target="_blank" rel="noopener">YouTube Music 歌手頁 ↗</a>{kkbox_btn}
