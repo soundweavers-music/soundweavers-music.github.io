@@ -17,6 +17,9 @@ JS = BASE / "content" / "discography.json"
 
 SKIP_TITLES = ("人聲（", "純音樂（", "發行節奏", "系列作品", "曲目命名")
 
+CJK = re.compile(r"[一-鿿]")
+ASCII_WORD = re.compile(r"[A-Za-z][A-Za-z'’-]+")
+
 # md 還是後台記的 2027-03-05，但 KKBOX／Apple Music／Spotify／YouTube Music
 # 都已經是 2026-03-05 上架，使用者 2026-11-21 確認以 2026-03-05 為準。
 # md 改好之後這行就可以刪掉。
@@ -119,6 +122,12 @@ def parse_sections(md: str) -> list[dict]:
                 # 下一個標題（`## 2026`、`## 人聲／純音樂分類總表`…）不是簡介的一部分：
                 # 以前一年最後一張專輯會把下一個年度的標題吃進簡介，頁面上就多出一段「## 2025」。
                 if re.match(r"^#{1,6}\s", line):
+                    break
+                # md 有些專輯在中文簡介後面直接接著英文版簡介（沒有標記），
+                # 混在一起會讓中文頁的簡介前半中文、後半英文。純英文的段落就當作
+                # 英文版內容，中文頁不收；英文頁的字在 content/en/_pages/about__works.json。
+                t = line.strip()
+                if t and not CJK.search(t) and len(ASCII_WORD.findall(t)) >= 3:
                     break
                 keep.append(line)
             paras, cur = [], []

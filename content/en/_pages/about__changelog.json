@@ -156,5 +156,11 @@
  "需要 AI 模型的功能，第一次使用時會自己把模型下載到你的瀏覽器，不用再自己找檔案。": "The first time you use an AI feature, it downloads its model into your browser — no more hunting for files.",
  "音樂理論擴編成 8 階段 40 章": "Music theory expands to 8 stages and 40 chapters",
  "音色庫用內容雜湊判斷版本，改版後會自動換新，不會拿到舊檔": "The sound bank checks a content hash, so updates replace old files automatically",
- "頁首的語言選單可以隨時切換，會停在同一個頁面": "Switch language from the header menu at any time and stay on the same page"
+ "頁首的語言選單可以隨時切換，會停在同一個頁面": "Switch language from the header menu at any time and stay on the same page",
+ "歷年作品補到 30 張，兩張聖誕新作上架": "Discography Reaches 30 Releases With Two New Christmas Albums",
+ "歷年作品頁跟著後台重新同步：作品 30 張、曲目 394 首，其中兩張聖誕專輯是新上架的。": "The discography page is back in sync with the backend: 30 works and 394 tracks, including two newly released Christmas albums.",
+ "歷年作品重新同步後台，已發行 27 張、即將發行 3 張，合計 30 張、394 首曲目": "Discography re-synced: 27 released and 3 upcoming works, 30 in total, with 394 tracks",
+ "新增《聖誕，輕輕彈》：以烏克麗麗為核心的十首原創聖誕純音樂": "New album 《聖誕，輕輕彈》: ten original Christmas instrumentals built around the ukulele",
+ "新增《織一場聖誕：鐘聲捎來的禮物》：手鐘、曼陀林、烏克麗麗串起從晨鐘到夜晚的一天": "New album 《織一場聖誕：鐘聲捎來的禮物》: handbells, mandolin, and ukulele carry a day from morning bells to evening",
+ "新專輯的封面與平台連結等各平台上架後再補，卡片上會先標「封面待補」": "Covers and platform links for the new albums will follow once each platform lists them; the cards say “Cover pending” for now"
 }
