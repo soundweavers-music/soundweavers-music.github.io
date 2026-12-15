@@ -53,7 +53,7 @@ STUDY_FACTOR = {
 def study_hours(ch: dict) -> float:
     """Suggested hours, rounded up to the half hour (min 0.5)."""
     minutes = ch["chars"] / READ_CHARS_PER_MIN * STUDY_FACTOR.get(ch["part_key"], 1.0)
-    halves = max(1, -(-int(minutes) // 30))
+    halves = max(1, round(minutes / 30))  # 取最近半小時；45 章若無條件進位會虛增約 10 小時
     return halves / 2
 
 
@@ -115,7 +115,7 @@ def build_index(chapters: list[dict]) -> None:
   <section class="vocal-hero">
     <p class="eyebrow">Mandolin Handbook</p>
     <h1>曼陀林專區</h1>
-    <p class="lead">從八根弦、五度調弦到顫音與跨弦，再到選琴、製琴與專輯導聆——22 章完整的中文曼陀林知識庫，全書內容均經多來源查證並改寫為易讀版本。</p>
+    <p class="lead">從八根弦、五度調弦到顫音與跨弦，再到選琴、製琴與專輯導聆——45 章完整的中文曼陀林知識庫，全書內容均經多來源查證並改寫為易讀版本。</p>
     <p class="hero-stats" style="text-align:left;margin-top:20px">
       <span><strong>{len(chapters)}</strong> 章</span>
       <span><strong>5</strong> 大部分</span>
@@ -129,7 +129,7 @@ def build_index(chapters: list[dict]) -> None:
 </main>"""
     bve.write(OUT_DIR / "index.html", bve.page(
         "曼陀林專區", body, OUT_DIR / "index.html",
-        meta_description="22 章完整的中文曼陀林知識庫：弦組、調弦、構造、製琴、演奏技法、曲風合奏與專輯導聆。"))
+        meta_description="45 章完整的中文曼陀林知識庫：弦組、調弦、構造、製琴、演奏技法、曲風合奏與專輯導聆。"))
 
 
 def build_chapters(chapters: list[dict]) -> None:

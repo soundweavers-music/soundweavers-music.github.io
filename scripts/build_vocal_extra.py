@@ -705,7 +705,7 @@ def build_portal_homepage(instruments):
     <a class="portal-card card-mandolin" href="{resolve_url(index_path, '/mandolin/')}">
       <div class="card-icon">🪕</div>
       <div class="card-label">曼陀林專區</div>
-      <div class="card-desc">22 章完整知識庫：從八根弦與五度調弦，到製琴、顫音技法、各地琴型與專輯導聆。全書經多來源查證並改寫為易讀版本。</div>
+      <div class="card-desc">45 章完整知識庫：從八根弦與五度調弦，到製琴、顫音技法、各地琴型與專輯導聆。全書經多來源查證並改寫為易讀版本。</div>
       <span class="card-badge badge-new">新登場</span>
     </a>
     <a class="portal-card card-about" href="{resolve_url(index_path, '/about/')}">

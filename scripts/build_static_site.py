@@ -459,6 +459,22 @@ def en_url_for(dir_path: str) -> str:
     return "/en/%s" % (d + "/" if d else "")
 
 
+_MANDOLIN_URLS = None
+
+
+def _mandolin_url_map() -> dict:
+    """舊章號（英文版仍用）→ 新中文章 slug；讀 content/redirects.json，只讀一次。"""
+    global _MANDOLIN_URLS
+    if _MANDOLIN_URLS is None:
+        _MANDOLIN_URLS = {}
+        path = BASE_DIR / "content" / "redirects.json"
+        if path.exists():
+            for k, v in json.loads(path.read_text(encoding="utf-8")).items():
+                if k.startswith("mandolin/"):
+                    _MANDOLIN_URLS[int(k.split("/")[1])] = v.split("/")[-1]
+    return _MANDOLIN_URLS
+
+
 def zh_url_for(en_dir: str) -> str:
     """英文版路徑 → 中文版路徑（en_url_for 的反函數）。
 
@@ -480,7 +496,9 @@ def zh_url_for(en_dir: str) -> str:
         if slug in {"vocal", "digitalmusic"}:
             return "/%s/%d/" % (slug, n)
         if slug == "mandolin":
-            return "/%s/%02d/" % (slug, n)
+            # 2026-12-15 拆章：英文仍是舊的 22 章，中文已改成 45 章的 chNN
+            target = _mandolin_url_map().get(n, "ch%02d" % n)
+            return "/%s/%s/" % (slug, target)
         return "/%s/ch%02d/" % (slug, n)
     return "/" + (d + "/" if d else "")
 
@@ -559,11 +577,14 @@ def course_chapters(slug):
     it had 25)."""
     if slug not in _COURSE_CHAPTERS:
         folder = BASE_DIR / "content" / slug
-        _COURSE_CHAPTERS[slug] = (
-            sum(1 for p in folder.glob("*.md") if re.fullmatch(r"\d+\.md", p.name))
-            if folder.exists()
-            else 0
-        )
+        index = folder / "_index.json"
+        if index.exists():
+            # 曼陀林有 _index.json（章號與 slug 都在裡面，chNN 命名）
+            _COURSE_CHAPTERS[slug] = len(json.loads(index.read_text(encoding="utf-8")))
+        elif folder.exists():
+            _COURSE_CHAPTERS[slug] = sum(1 for p in folder.glob("*.md") if re.fullmatch(r"\d+\.md", p.name))
+        else:
+            _COURSE_CHAPTERS[slug] = 0
     return _COURSE_CHAPTERS[slug]
 
 
@@ -2388,9 +2409,13 @@ def build_redirects():
     mapping = json.loads(REDIRECTS_FILE.read_text(encoding="utf-8"))
     site = f"{SITE_DOMAIN}{SITE_BASE_PATH}"
     for old, new in mapping.items():
-        out = OUTPUT_DIR / "instruments" / old / "index.html"
+        # key 沒有斜線＝樂器 slug；有斜線＝站內完整路徑（例如 mandolin/01）
+        old_path = f"instruments/{old}" if "/" not in old else old
+        new_path = f"instruments/{new}" if "/" not in new else new
+        out = OUTPUT_DIR / old_path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        target = f"../{new}/"
+        depth = len(old_path.split("/")) - 1   # 同層轉址：只往上退到共同父目錄
+        target = "../" * depth + new_path.split("/")[-1] + "/"
         out.write_text(
             f"""<!doctype html>
 <html lang="zh-Hant">
@@ -2398,14 +2423,14 @@ def build_redirects():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>頁面已移動｜世界聲音</title>
-<link rel="canonical" href="{site}/instruments/{new}/">
+<link rel="canonical" href="{site}/{new_path}/">
 <meta name="robots" content="noindex, follow">
 <meta http-equiv="refresh" content="0; url={target}">
 <script>location.replace({json.dumps(target)});</script>
 </head>
 <body style="font-family:system-ui,sans-serif;max-width:34em;margin:12vh auto;padding:0 1.2em;line-height:1.7">
 <p>這一頁已經移到新的網址。</p>
-<p>正在前往 <a href="{target}">../{new}/</a>；如果沒有自動跳轉，請點連結。</p>
+<p>正在前往 <a href="{target}">{new_path}/</a>；如果沒有自動跳轉，請點連結。</p>
 </body>
 </html>
 """,
@@ -3294,7 +3319,7 @@ def build_learn_page():
         ("/vocal/", "🎤", "人聲與歌唱", "從發聲啟蒙、身體覺察到混聲技術，系統化的流行歌唱教學，搭配研究專欄深入聲學與製作觀點。", meta("vocal")),
         ("/digitalmusic/", "🎛", "錄音後製", "從宅錄建置、錄音與混音基礎，到音色雕塑、曲風實戰與母帶後期的完整課程。", meta("digitalmusic")),
         ("/theory/", "🎼", "音樂理論", "聲音物理、五線譜、節奏、音程、音階、和弦與和聲、旋律曲式到樂器合奏，八個階段四十章，把樂理從聽覺一路教到能自己寫和弦進行。", meta("theory")),
-        ("/mandolin/", "🪕", "曼陀林專區", "22 章中文曼陀林知識庫：琴型歷史、構造製琴、演奏技法、曲風合奏與專輯導聆，附學習建議時數。", meta("mandolin")),
+        ("/mandolin/", "🪕", "曼陀林專區", "45 章中文曼陀林知識庫：琴型歷史、構造製琴、演奏技法、曲風合奏與專輯導聆，附學習建議時數。", meta("mandolin")),
         ("/guitar/", "🎸", "流行吉他彈唱指南", "從挑琴、調音、看懂六線譜，到刷奏、和弦與彈唱協調，寫給零基礎成人的流行吉他彈唱教材。", meta("guitar")),
         ("/ukulele/", "🎵", "烏克麗麗流行彈唱與演奏指南", "四條弦的大小事：選琴、調音、和弦家族、刷奏節奏型到指彈與打板，以華語流行歌為練習材料。", meta("ukulele")),
         ("/songwriting/", "✍️", "流行歌曲詞曲創作", "六堂課走完一首歌：拆結構、寫詞、寫旋律、配和弦、詞曲合一、寫完拿出去。每堂都有一個可以帶走的產出。", meta("songwriting")),
@@ -3381,7 +3406,7 @@ def build_llms_txt():
 - [音樂理論]({site}/theory/)：8 階段 40 章，從聲音與節拍、五線譜，到音程、音階、和弦、曲式與對位。
 - [人聲與歌唱]({site}/vocal/)：50 章（初階 15、進階 35），含發聲、共鳴、真假音、混聲與錄音室實務。
 - [錄音後製]({site}/digitalmusic/)：30 堂，從宅錄設備到混音與母帶。
-- [吉他]({site}/guitar/) 25 章、[烏克麗麗]({site}/ukulele/) 25 章、[曼陀林]({site}/mandolin/) 22 章、[詞曲創作]({site}/songwriting/) 6 章。
+- [吉他]({site}/guitar/) 25 章、[烏克麗麗]({site}/ukulele/) 25 章、[曼陀林]({site}/mandolin/) 45 章、[詞曲創作]({site}/songwriting/) 6 章。
 - [聲音旅圖]({site}/sound-journey/)：六條主題路線，帶你依情境聽世界樂器。
 
 ## 線上工具（免費、免登入、免安裝）

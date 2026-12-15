@@ -190,5 +190,9 @@
  "10 個分類頁／零件頁／合奏組合／聲音裝置頁（例如哨口、音板、簧片、鹿威、水琴窟）不再計入樂器總數，頁面上會標明它們不是單一樂器": "Ten classification, part, ensemble and sound-device pages (fipple, sound board, reed, shishi-odoshi, suikinkutsu and others) no longer count as instruments, and each says so at the top",
  "全站樂器條目由 826 件調整為 812 件；舊網址都會自動跳到新頁": "The instrument count went from 826 to 812; old URLs redirect to the new pages",
  "接下來": "Coming next",
- "曼陀林 22 章拆成 45 章的結構調整，會動到網址與每日摘要排程，另行處理": "Splitting the mandolin course from 22 into 45 chapters touches URLs and the daily digest schedule, so it will be handled separately"
+ "曼陀林由 22 章拆成 45 章，舊章網址全部轉到新章；全站教學章數 233 變 256": "The mandolin course was split from 22 into 45 chapters; every old chapter URL redirects to the new one. The teaching material now totals 256 chapters instead of 233",
+ "依外部稽核建議逐件複核 58 件樂器，修正分類與 Hornbostel–Sachs 編號、把查證標籤改成與頁面實際狀態相符，合併同名樂器、把分類頁與零件頁移出樂器總數，並把曼陀林 22 章拆成 45 章。": "Following an outside audit we re-checked 58 instruments, corrected their classification and Hornbostel–Sachs numbers, made the verification labels match the pages, merged entries that were the same instrument, moved classification and part pages out of the instrument count, and split the mandolin course from 22 into 45 chapters.",
+ "曼陀林拆章": "Mandolin split",
+ "每章控制在 3,000–5,000 字，原本近 10,000 字的長章不再需要一次讀完": "Each chapter now runs 3,000–5,000 characters, so the near-10,000-character chapters no longer have to be read in one sitting",
+ "題庫與查證來源跟著原本的章節走，沒有遺失；建議時數改為取最近半小時，全站總時數由 138 小時校正為 134 小時": "Quizzes and sources stayed with the chapter they belong to and nothing was lost. Suggested hours now round to the nearest half hour, which corrects the site-wide total from 138 to 134 hours"
 }

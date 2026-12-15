@@ -1,154 +1,315 @@
 [
  {
   "num": 1,
-  "slug": "01",
-  "title": "認識曼陀林",
+  "slug": "ch01",
+  "title": "認識曼陀林：四組複弦與五度調弦",
   "part": "入門",
-  "chars": 12721
+  "chars": 6754
  },
  {
   "num": 2,
-  "slug": "02",
-  "title": "早期曼陀林的起源與演變",
-  "part": "Part B　歷史、家族與琴型",
-  "chars": 10074
+  "slug": "ch02",
+  "title": "聲音傳遞路徑與手感設定",
+  "part": "入門",
+  "chars": 5965
  },
  {
   "num": 3,
-  "slug": "03",
-  "title": "那不勒斯曼陀林的形成",
+  "slug": "ch03",
+  "title": "早期曼陀林的起源與歷史規格",
   "part": "Part B　歷史、家族與琴型",
-  "chars": 10133
+  "chars": 5945
  },
  {
   "num": 4,
-  "slug": "04",
-  "title": "曼陀林的世界傳播",
+  "slug": "ch04",
+  "title": "弦材、地域傳統與現代曼陀林的形成",
   "part": "Part B　歷史、家族與琴型",
-  "chars": 11286
+  "chars": 4127
  },
  {
   "num": 5,
-  "slug": "05",
-  "title": "曼陀林家族與音域",
+  "slug": "ch05",
+  "title": "那不勒斯曼陀林與 Vinaccia 家族",
   "part": "Part B　歷史、家族與琴型",
-  "chars": 12790
+  "chars": 6042
  },
  {
   "num": 6,
-  "slug": "06",
-  "title": "各地琴型與結構特色",
+  "slug": "ch06",
+  "title": "顫音、擴散與國際曼陀林熱潮",
   "part": "Part B　歷史、家族與琴型",
-  "chars": 14549
+  "chars": 4089
  },
  {
   "num": 7,
-  "slug": "07",
-  "title": "樂器構造與零件功能",
-  "part": "Part C　構造、材料與製作",
-  "chars": 13796
+  "slug": "ch07",
+  "title": "曼陀林傳播：歐洲與美國熱潮",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 6841
  },
  {
   "num": 8,
-  "slug": "08",
-  "title": "發聲原理與聲音特性",
-  "part": "Part C　構造、材料與製作",
-  "chars": 11793
+  "slug": "ch08",
+  "title": "曼陀林傳播：日本、戰間與戰後",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 4443
  },
  {
   "num": 9,
-  "slug": "09",
-  "title": "製琴木材與材料",
-  "part": "Part C　構造、材料與製作",
-  "chars": 13343
+  "slug": "ch09",
+  "title": "曼陀林家族：Mandola 與 Octave Mandolin",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 7334
  },
  {
   "num": 10,
-  "slug": "10",
-  "title": "曼陀林製作工藝",
-  "part": "Part C　構造、材料與製作",
-  "chars": 15470
+  "slug": "ch10",
+  "title": "曼陀林家族：低音成員、弦長與記譜",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 5454
  },
  {
   "num": 11,
-  "slug": "11",
-  "title": "琴弦、調音與演奏設定",
-  "part": "Part C　構造、材料與製作",
-  "chars": 12119
+  "slug": "ch11",
+  "title": "各地琴型 I：歐洲傳統琴型",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 9962
  },
  {
   "num": 12,
-  "slug": "12",
-  "title": "讀譜、樂理與指板",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 11667
+  "slug": "ch12",
+  "title": "各地琴型 II：日本、美式與電曼陀林",
+  "part": "Part B　歷史、家族與琴型",
+  "chars": 4585
  },
  {
   "num": 13,
-  "slug": "13",
-  "title": "持琴與右手基礎",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 10440
+  "slug": "ch13",
+  "title": "樂器構造 I：零件、受力與指板",
+  "part": "Part C　構造、材料與製作",
+  "chars": 8116
  },
  {
   "num": 14,
-  "slug": "14",
-  "title": "顫音、跨弦與節奏技法",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 8781
+  "slug": "ch14",
+  "title": "樂器構造 II：面板、共鳴與琴橋",
+  "part": "Part C　構造、材料與製作",
+  "chars": 5678
  },
  {
   "num": 15,
-  "slug": "15",
-  "title": "左手按弦與進階技法",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 9250
+  "slug": "ch15",
+  "title": "發聲原理 I：弦振動與複弦拍頻",
+  "part": "Part C　構造、材料與製作",
+  "chars": 6281
  },
  {
   "num": 16,
-  "slug": "16",
-  "title": "和弦、和聲與伴奏",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 9666
+  "slug": "ch16",
+  "title": "發聲原理 II：琴體模態、頻譜與輻射",
+  "part": "Part C　構造、材料與製作",
+  "chars": 5510
  },
  {
   "num": 17,
-  "slug": "17",
-  "title": "音樂表現與練習方法",
-  "part": "Part D　演奏 技法與音樂表現",
-  "chars": 8756
+  "slug": "ch17",
+  "title": "製琴木材 I：木材性質與面板材料",
+  "part": "Part C　構造、材料與製作",
+  "chars": 7694
  },
  {
   "num": 18,
-  "slug": "18",
-  "title": "世界曲風與樂團合奏",
-  "part": "Part E　曲風與樂團合奏",
-  "chars": 11070
+  "slug": "ch18",
+  "title": "製琴木材 II：琴體材料、乾燥與判讀",
+  "part": "Part C　構造、材料與製作",
+  "chars": 5647
  },
  {
   "num": 19,
-  "slug": "19",
-  "title": "製琴師、品牌與經典琴款",
-  "part": "Part E　曲風與樂團合奏",
-  "chars": 11238
+  "slug": "ch19",
+  "title": "製作工藝 I：設計、選材與三種琴體工法",
+  "part": "Part C　構造、材料與製作",
+  "chars": 10371
  },
  {
   "num": 20,
-  "slug": "20",
-  "title": "型號規格與資料查證",
-  "part": "Part E　曲風與樂團合奏",
-  "chars": 30045
+  "slug": "ch20",
+  "title": "製作工藝 II：力木、琴頸、塗裝與完工設定",
+  "part": "Part C　構造、材料與製作",
+  "chars": 5097
  },
  {
   "num": 21,
-  "slug": "21",
-  "title": "選琴、保養與實務應用",
-  "part": "Part E　曲風與樂團合奏",
-  "chars": 14369
+  "slug": "ch21",
+  "title": "琴弦、張力與換弦檢查",
+  "part": "Part C　構造、材料與製作",
+  "chars": 6162
  },
  {
   "num": 22,
-  "slug": "22",
+  "slug": "ch22",
+  "title": "弦高、琴橋定位與音準診斷",
+  "part": "Part C　構造、材料與製作",
+  "chars": 5955
+ },
+ {
+  "num": 23,
+  "slug": "ch23",
+  "title": "讀譜與指板：五線譜、TAB 與音名",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 5171
+ },
+ {
+  "num": 24,
+  "slug": "ch24",
+  "title": "把位、調號與樂譜移植",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 6494
+ },
+ {
+  "num": 25,
+  "slug": "ch25",
+  "title": "持琴、左手支撐與撥片",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 5681
+ },
+ {
+  "num": 26,
+  "slug": "ch26",
+  "title": "下撥上撥、跨弦與撥奏位置",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 4757
+ },
+ {
+  "num": 27,
+  "slug": "ch27",
+  "title": "顫音：單弦組、跨弦與和弦顫音",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 4297
+ },
+ {
+  "num": 28,
+  "slug": "ch28",
+  "title": "交叉撥弦與節奏技法",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 4482
+ },
+ {
+  "num": 29,
+  "slug": "ch29",
+  "title": "左手基礎：按弦、手指分配與換把",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 3911
+ },
+ {
+  "num": 30,
+  "slug": "ch30",
+  "title": "左手進階：裝飾、雙音、泛音與同步",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 5337
+ },
+ {
+  "num": 31,
+  "slug": "ch31",
+  "title": "和弦構造：三和弦、轉位與七和弦",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 4372
+ },
+ {
+  "num": 32,
+  "slug": "ch32",
+  "title": "和弦指型、伴奏與和聲應用",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 5292
+ },
+ {
+  "num": 33,
+  "slug": "ch33",
+  "title": "音樂表現：音色、強弱與樂句",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 4984
+ },
+ {
+  "num": 34,
+  "slug": "ch34",
+  "title": "練習方法、聽覺訓練與舞台準備",
+  "part": "Part D　演奏 技法與音樂表現",
+  "chars": 3770
+ },
+ {
+  "num": 35,
+  "slug": "ch35",
+  "title": "曲風 I：古典、那不勒斯與藍草",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 6428
+ },
+ {
+  "num": 36,
+  "slug": "ch36",
+  "title": "曲風 II：世界曲風與曼陀林樂團",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 4640
+ },
+ {
+  "num": 37,
+  "slug": "ch37",
+  "title": "製琴師與品牌 I：義大利工坊與 Calace",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 5881
+ },
+ {
+  "num": 38,
+  "slug": "ch38",
+  "title": "製琴師與品牌 II：Gibson、Loar 與現代琴",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 5355
+ },
+ {
+  "num": 39,
+  "slug": "ch39",
+  "title": "型號查證方法：規格、木材、尺寸與價格",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 5516
+ },
+ {
+  "num": 40,
+  "slug": "ch40",
+  "title": "官方規格覆核案例與資料庫閱讀",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 4377
+ },
+ {
+  "num": 41,
+  "slug": "ch41",
+  "title": "世界型號主資料表與待確認型號（查閱頁）",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 20148
+ },
+ {
+  "num": 42,
+  "slug": "ch42",
+  "title": "選琴與檢查：新琴、中古琴與真偽",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 7219
+ },
+ {
+  "num": 43,
+  "slug": "ch43",
+  "title": "保養、維修、濕度與運輸",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 3407
+ },
+ {
+  "num": 44,
+  "slug": "ch44",
+  "title": "拾音、舞台音控與錄音",
+  "part": "Part E　曲風與樂團合奏",
+  "chars": 3739
+ },
+ {
+  "num": 45,
+  "slug": "ch45",
   "title": "曼陀林音樂專輯導聆",
   "part": "Part G　專輯欣賞與聆聽應用",
   "chars": 6669
