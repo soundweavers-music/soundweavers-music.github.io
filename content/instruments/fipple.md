@@ -1,22 +1,25 @@
 ---
-class_code: A4
-frontend_class: 電子與電聲樂器
-subcategory: 電聲改造樂器
+class_code: A1
+frontend_class: 吹奏與氣息樂器
+subcategory: 零件
 title_zh: 哨口
 title_original: Fipple
 family_std: 電聲改造樂器家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 按鍵／控制器／電子控制（待細分）
 interface_tags: 
 region_culture: 歐洲｜地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一開頭稱 fipple 為術語，指一類 end-blown flute；來源三 P31 類型為 musical co
 source_url: https://soundweavers-music.github.io/instruments/fipple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Embouchure_fipple_flute.jpg/500px-Embouchure_fipple_flute.jpg
 youtube_ids: dCZcpbEWeJQ
+entry_type: reference
+reference_kind: 零件
 ---
+> 這是**零件**，不是單一樂器，不計入樂器總數。哨口（fipple／塞塊）是導管笛吹口裡的構造，單獨不能發聲。
 
 ## 介紹
 

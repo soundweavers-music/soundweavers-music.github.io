@@ -2,12 +2,12 @@
 class_code: A2
 frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
-title_zh: 長弦樂器
-title_original: Long-string instrument
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+title_zh: 長弦聲音裝置（Long String Instrument）
+title_original: Long String Instrument
+family_std: Ellen Fullman 長弦裝置、實驗弦鳴
+sound_hs: 31
+playing_method: 松香手指縱向摩擦長弦，演奏者沿弦行走
+interface_tags: 手指、空間裝置、共鳴器
 region_culture: 美洲／北美
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 

@@ -1,22 +1,25 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 簧片樂器
+subcategory: 零件
 title_zh: 簧片
 title_original: Reed (mouthpiece)
 family_std: 簧片樂器家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 吹奏
 interface_tags: 
 region_culture: 全球／多地｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一英文維基簡述為 Sound-producing part of some musical instruments，
 source_url: https://soundweavers-music.github.io/instruments/reed-mouthpiece/
 image: https://upload.wikimedia.org/wikipedia/commons/6/65/Saxophone_reeds-alto%2C_tenor.jpeg
 youtube_ids: 5MJKxosqbGQ
+entry_type: reference
+reference_kind: 零件
 ---
+> 這是**零件**，不是單一樂器，不計入樂器總數。簧片與吹嘴是木管的發聲部件，本身不是完整樂器。
 
 ## 介紹
 

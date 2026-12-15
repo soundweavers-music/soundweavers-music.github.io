@@ -1,24 +1,26 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 簧片樂器
+subcategory: 號角與唇振
 title_zh: 迪吉里杜管
-title_original: Aboriginal Trumpet
-family_std: 待確認
+title_original: Didgeridoo
+family_std: 唇振氣鳴／天然號角
 sound_hs: 423.121.11
-playing_method: 吹奏／端吹／橫吹／容器共鳴
-interface_tags: 
-region_culture: 全球／亞洲／歐洲／美洲／大洋洲
+playing_method: 唇振吹奏、循環呼吸
+interface_tags: 吹口（無指孔、無活塞、無簧片）
+region_culture: 大洋洲／澳洲｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
 issue_note: 分類查證：氣鳴（423.121.11）；依據：英文維基 infobox 與 Wikidata 均標為 Hornbostel–Sachs 423.121.11 end-；與「Didgeridoo」互為別名／變體
-source_url: https://soundweavers-music.github.io/instruments/aboriginal-trumpet/
+source_url: https://soundweavers-music.github.io/instruments/didgeridoo/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Australia_Aboriginal_Culture_009.jpg/500px-Australia_Aboriginal_Culture_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 youtube_ids: cLu9GmV2vF0 yG9ZX1FS20A
 ---
 
 ## 介紹
+
+本頁原名「Aboriginal Trumpet」，2026-12-15 改為 **Didgeridoo（迪吉里杜管）**：它是端吹的唇振號角，不是簧片樂器，早期條目把它歸在簧片類是錯的。
 
 迪吉里杜管是氣鳴樂器，霍恩博斯特尔–薩克斯編號423.121.11，通常呈圓柱或圓錐形，長約一至三公尺，多數約一點二公尺；較長者音高較低，末端外張者音高較高。演奏者以嘴唇振動產生持續低音，並用循環呼吸維持聲音。它由澳洲北部原住民發展，至少一千年前已存在，現亦在世界各地使用，但仍最與澳洲原住民音樂相關。岩畫顯示曾用於烏巴爾儀式。傳統以被白蟻蛀空的硬木製成，吹口可加蜂蠟。
 

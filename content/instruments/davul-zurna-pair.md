@@ -1,11 +1,11 @@
 ---
-class_code: A1
-frontend_class: 吹奏與氣息樂器
-subcategory: 簧片樂器
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 合奏組合
 title_zh: 達夫鼓-祖爾納管組合
 title_original: Davul-Zurna Pair
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
-sound_hs: 21 膜鳴鼓類
+sound_hs: 不適用
 playing_method: 手拍／槌擊／皮膜振動
 interface_tags: 
 region_culture: 中東／土耳其／伊朗／巴爾幹｜地區／文化圈
@@ -15,7 +15,10 @@ verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源五稱 zurna 為 other instruments，且待查名稱為 Davul-Zurna Pair，表示兩樂器
 source_url: https://soundweavers-music.github.io/instruments/davul-zurna-pair/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Davul_zurna_izmir.jpg/500px-Davul_zurna_izmir.jpg
+entry_type: reference
+reference_kind: 合奏組合
 ---
+> 這是**合奏組合**，不是單一樂器，不計入樂器總數。達夫鼓與祖爾納管是兩件固定的合奏搭檔，拆開各自都是獨立樂器。
 
 ## 介紹
 

@@ -318,6 +318,10 @@ def read_instruments():
                 "listening_sound_tags": listening_raw,
                 "ensemble_links": meta.get("ensemble_links", ""),
                 "verification_status": meta.get("verification_status", ""),
+                # reference：分類頁／零件頁／合奏組合／聲音裝置。頁面照樣建，
+                # 但不計入「樂器條目數」，也不進列表、篩選器、搜尋索引與 sitemap。
+                "entry_type": meta.get("entry_type", "instrument"),
+                "reference_kind": meta.get("reference_kind", ""),
                 "issue_note": meta.get("issue_note", ""),
                 "source_url": meta.get("source_url", ""),
                 # Backward-compat aliases for un-updated functions
@@ -576,6 +580,8 @@ def verification_breakdown():
     counts = {"已查證": 0, "partial": 0, "pending": 0}
     for path in CONTENT_DIR.glob("*.md"):
         head = path.read_text(encoding="utf-8")[:1200]
+        if re.search(r"^entry_type:\s*reference", head, re.M):
+            continue  # 分類／零件／裝置頁不計入樂器查證數
         m = re.search(r"^verification_status:\s*(.*)$", head, re.M)
         status = (m.group(1).strip() if m else "")
         if status.startswith("已查證") and "待" not in status:
@@ -2366,6 +2372,47 @@ def build_404(instruments):
         meta_extra='<meta name="robots" content="noindex">'))
 
 
+REDIRECTS_FILE = BASE_DIR / "content" / "redirects.json"
+
+
+def build_redirects():
+    """舊網址轉址（2026-12-15）。
+
+    合併或改名的樂器頁要保留舊網址，否則外部連結與每日貼文會斷。
+    GitHub Pages 是純靜態，沒有 301，只能在舊路徑放一張 meta refresh 頁：
+    先宣告 canonical 指向新頁（搜尋引擎不會把轉址頁當內容），再 refresh。
+    連結用相對路徑，子路徑部署（/soundweavers-music-wiki/）也適用。
+    """
+    if not REDIRECTS_FILE.exists():
+        return
+    mapping = json.loads(REDIRECTS_FILE.read_text(encoding="utf-8"))
+    site = f"{SITE_DOMAIN}{SITE_BASE_PATH}"
+    for old, new in mapping.items():
+        out = OUTPUT_DIR / "instruments" / old / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        target = f"../{new}/"
+        out.write_text(
+            f"""<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>頁面已移動｜世界聲音</title>
+<link rel="canonical" href="{site}/instruments/{new}/">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url={target}">
+<script>location.replace({json.dumps(target)});</script>
+</head>
+<body style="font-family:system-ui,sans-serif;max-width:34em;margin:12vh auto;padding:0 1.2em;line-height:1.7">
+<p>這一頁已經移到新的網址。</p>
+<p>正在前往 <a href="{target}">../{new}/</a>；如果沒有自動跳轉，請點連結。</p>
+</body>
+</html>
+""",
+            encoding="utf-8",
+        )
+
+
 def build_sitemap(instruments):
     """sitemap 索引 ＋ 分片（2026-11-30）。
 
@@ -2934,7 +2981,7 @@ def discography_section(page_path: Path) -> str:
 def build_about_page():
     """/about/ (the site), /about/author/ (隔壁織音人) and /about/works/ (歷年作品) as tabs."""
     about_path = OUTPUT_DIR / "about" / "index.html"
-    n_inst = content_count("instruments")
+    n_inst = _TOTAL_INSTRUMENTS  # 分類／零件／裝置頁不計入
     v = verification_breakdown()
     n_ens = content_count("ensembles", exclude=("_STYLE.md",))
     n_vocal = content_count("vocal", "vocal_ch*.md")
@@ -3318,7 +3365,7 @@ def build_llms_txt():
     這裡只寫確定的事實（規模、免費、免登入、不上傳）與主要入口，不寫形容詞。
     """
     site = f"{SITE_DOMAIN}{SITE_BASE_PATH}"
-    n_inst = content_count("instruments")
+    n_inst = _TOTAL_INSTRUMENTS  # 分類／零件／裝置頁不計入
     txt = f"""# 世界聲音（World Sound Encyclopedia）
 
 > 世界聲音是隔壁織音人（Next Door Music）製作的免費音樂網站，{site}
@@ -4323,7 +4370,8 @@ def build_tools_index():
 
 def main():
     global _TOTAL_INSTRUMENTS
-    instruments = read_instruments()
+    all_instruments = read_instruments()
+    instruments = [i for i in all_instruments if i.get("entry_type", "instrument") == "instrument"]
     _TOTAL_INSTRUMENTS = len(instruments)
     # nav subcategory links must come from real data, not a hard-coded list
     set_nav_subcategories(instruments)
@@ -4343,7 +4391,8 @@ def main():
     build_sound_journey_pages()
     build_theory_page()
     build_manager_page(instruments)
-    build_detail_pages(instruments)
+    build_detail_pages(all_instruments)
+    build_redirects()
     build_special_pages(instruments)
     build_instruments_list_page(instruments)
     build_category_detail_pages(instruments)

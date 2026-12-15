@@ -1,22 +1,25 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 術語
 title_zh: 梳子琴
 title_original: Comb
 family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 撥奏／擦奏／擊弦（待細分）
 interface_tags: 
 region_culture: 中東／地中海地區｜地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 待考（來源不足）
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/comb/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Plastic_comb%2C_2015-06-07.jpg/500px-Plastic_comb%2C_2015-06-07.jpg
 youtube_ids: 4jhy5NsIr1Q
+entry_type: reference
+reference_kind: 術語
 ---
+> 這是**術語**，不是單一樂器，不計入樂器總數。「梳子」是日常物件被拿來發聲，本身沒有單一形制；梳子加紙的具體樂器另見「紙梳」條目。
 
 ## 介紹
 

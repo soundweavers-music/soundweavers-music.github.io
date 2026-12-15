@@ -1,17 +1,17 @@
 ---
-class_code: A1
-frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 沙鈴、刮器與小打擊
 title_zh: 卡沙卡連珠搖響器
 title_original: Kashaka
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
-sound_hs: 11 小型體鳴／搖奏刮奏敲奏
-playing_method: 搖奏／刮奏／敲擊／身體打擊
-interface_tags: 
+family_std: 搖奏體鳴／沙鈴
+sound_hs: 112.1
+playing_method: 搖奏、甩動使兩顆葫蘆相撞
+interface_tags: 繩連雙葫蘆、手持
 region_culture: 西非
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/kashaka/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg/500px-Asalato_%28Kashaka%29%2C_percussion_instrument_of_West_Africa_%28photozou_29416265%29_by_Ludwig_D._Omen.jpg
@@ -21,6 +21,8 @@ youtube_ids: zwEDOWZ6w5c n62xKTelWs4
 ## 介紹
 
 卡沙卡是一種簡單的打擊樂器，由兩個裝有豆類的小葫蘆組成（本質上是由繩子連接的兩個小搖響器）。一個葫蘆握在手中，另一個則在手周圍快速左右搖擺，在撞擊時發出「咔噠」聲。它起源於西非，但已在各個國家以不同名稱重現：帕蒂卡（日本）、科西卡（美國）。其他名稱還包括阿薩拉托、克斯克斯、特昌戈特切、科什卡及許多其他名稱。
+
+熟練者可以雙手各持一件，讓兩手的拍號不同，形成多層節奏；這也是它在日本以「帕蒂卡」流行起來的原因。
 ## 聆聽示範
 ## 歷史背景
 

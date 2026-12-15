@@ -1,21 +1,24 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 沙鈴、刮器與小打擊
+subcategory: 聲音裝置
 title_zh: 鹿威
 title_original: Shishi-odoshi
 family_std: 沙鈴、刮器與小打擊家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源五：sōzu 為日本庭園水泉裝置，以水積累使竹管旋轉撞石發聲；來源一：Japanese devices made t；與「sōzu」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/shishi-odoshi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Higashiyama_Botanical_Garden_Shishiodoshi_20170617.gif/500px-Higashiyama_Botanical_Garden_Shishiodoshi_20170617.gif
+entry_type: reference
+reference_kind: 聲音裝置
 ---
+> 這是**聲音裝置**，不是單一樂器，不計入樂器總數。鹿威是水力驅動的庭園裝置，用來驅獸與製造聲響，不是供人演奏的樂器。
 
 ## 介紹
 

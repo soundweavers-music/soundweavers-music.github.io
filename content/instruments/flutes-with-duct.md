@@ -1,11 +1,11 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+subcategory: 分類總類
 title_zh: 有導管長笛
 title_original: Flutes with duct
 family_std: 弦樂器類
-sound_hs: 3 弦鳴樂器
+sound_hs: 不適用
 playing_method: 撥弦／擦弦／擊弦
 interface_tags: 
 region_culture: 全球／多地
@@ -16,7 +16,10 @@ issue_note: 分類查證：氣鳴；依據：來源一指出 Hornbostel–Sachs 
 source_url: https://soundweavers-music.github.io/instruments/flutes-with-duct/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Embouchure_fipple_flute.jpg/500px-Embouchure_fipple_flute.jpg
 youtube_ids: u-getBrwvVo
+entry_type: reference
+reference_kind: 分類總類
 ---
+> 這是**分類總類**，不是單一樂器，不計入樂器總數。421.2 本身就是「有導管長笛」這一上層分類，底下包含哨笛、直笛、陶笛等不同樂器。
 
 ## 介紹
 

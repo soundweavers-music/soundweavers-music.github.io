@@ -1,22 +1,25 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 分類總類
 title_zh: 自鳴弦琴
 title_original: Idiochord
 family_std: 無簧吹管家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 吹奏
 interface_tags: 
 region_culture: 印度洋地區／非洲／歐洲和北美
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 String instruments, Zithers；來源五稱 idiochord 的「弦」由共鳴體
 source_url: https://soundweavers-music.github.io/instruments/idiochord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Phillipine_Tube_zither.jpg/500px-Phillipine_Tube_zither.jpg
 youtube_ids: bqi9B4vtZNo
+entry_type: reference
+reference_kind: 分類總類
 ---
+> 這是**分類總類**，不是單一樂器，不計入樂器總數。自鳴弦（弦由共鳴體本身切出）是一個構造總類，跨齊特、豎琴、樂弓等多種樂器。
 
 ## 介紹
 

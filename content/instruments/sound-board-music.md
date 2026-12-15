@@ -1,21 +1,24 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 零件
 title_zh: 音板
 title_original: Sound board (music)
 family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 撥奏／擦奏／擊弦（待細分）
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
+verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述為 Musical instrument part，且分類標籤為 Guitar parts and acces
 source_url: https://soundweavers-music.github.io/instruments/sound-board-music/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg/500px-Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg
+entry_type: reference
+reference_kind: 零件
 ---
+> 這是**零件**，不是單一樂器，不計入樂器總數。音板是弦樂器的共鳴板，屬零件，不是獨立樂器。
 
 ## 介紹
 

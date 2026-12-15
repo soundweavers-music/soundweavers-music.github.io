@@ -4,11 +4,11 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林貝琴
 title_original: Malimbe
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
-region_culture: 非洲中部（剛果）/ 非洲東部（坦尚尼亞）｜地區／文化圈
+family_std: 木琴／xylophone（剛果）
+sound_hs: 111.212
+playing_method: 雙槌敲擊木條
+interface_tags: 木槌
+region_culture: 非洲／剛果｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證（部分欄位待補）
@@ -19,7 +19,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Marimbol2.jpg/5
 
 ## 介紹
 
-馬林貝琴是來自剛果的一種木琴，據說有男性和女性兩種類型；男性型有15根木條，女性型有9根。「馬林貝琴」也指坦尚尼亞尼亞姆韋茲人中的一種板鳴樂器或姆比拉型樂器。
+馬林貝琴（malimbe）是剛果的木琴類體鳴樂器，成對使用：男性型據說有 15 根木條，女性型 9 根，以木槌敲擊發聲。**同名但不同樂器**：坦尚尼亞尼亞姆韋茲人的 malimbe 是舌片琴（姆比拉家族），另見「坦尚尼亞馬林貝舌片琴」條目。
 ## 聆聽示範
 
 ### 代表性作品

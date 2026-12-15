@@ -1,22 +1,25 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 分類總類
 title_zh: 陶土打擊樂器
 title_original: Ceramic Percussion
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
+sound_hs: 不適用
 playing_method: 敲擊／搖奏／材料共鳴
 interface_tags: 
 region_culture: 東南亞／東亞／非洲／歐洲／全球
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
-verification_status: 待考（來源不足）
+verification_status: 已查證
 issue_note: 「陶土打擊樂器」是材料分類而非單一樂器；英文維基僅有通論性的 Percussion instrument 條目。
 source_url: https://soundweavers-music.github.io/instruments/ceramic-percussion/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Aztec_Percussion_Instrument_Ceramic_Representation_Placed_in_Great_Temple_Offering_%289782062445%29.jpg/500px-Aztec_Percussion_Instrument_Ceramic_Representation_Placed_in_Great_Temple_Offering_%289782062445%29.jpg
 youtube_ids: 3yBNZ2_nBlI
+entry_type: reference
+reference_kind: 分類總類
 ---
+> 這是**分類總類**，不是單一樂器，不計入樂器總數。陶土是材料，不是發聲方式；同一個「陶土打擊」底下可能是體鳴也可能是膜鳴，因此給不出單一 H-S 編號。
 
 ## 介紹
 
