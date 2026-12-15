@@ -1,18 +1,18 @@
 ---
-class_code: A1
-frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 沙鈴、刮器與小打擊
 title_zh: 雷鳴管
 title_original: Thunder Tube
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
-sound_hs: 11 小型體鳴／搖奏刮奏敲奏
-playing_method: 搖奏／刮奏／敲擊／身體打擊
-interface_tags: 
-region_culture: 拉丁美洲／非洲／歐洲／亞洲／全球
+family_std: 搖奏彈簧體鳴
+sound_hs: 待確認
+playing_method: 搖晃管身使彈簧振動，可配合手掌開合管口
+interface_tags: 手持管身、彈簧、膜面共鳴
+region_culture: 全球
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 
+verification_status: 已查證（部分欄位待補）
+issue_note: P0 複核（9）：雷鳴管為搖奏彈簧體鳴，原「無簧吹管」不成立。建議表所引「17」查無此碼（H-S 只有 1–5 主類，15＝金屬片：151 擦奏／152 直擊／153 搖奏／154 間接擊）；候選 112.1 或 15x，暫標待補，不硬寫。
 source_url: https://soundweavers-music.github.io/instruments/thunder-tube/
 image: /assets/instruments/thunder-tube.webp
 youtube_ids: QyZkmjWAH10

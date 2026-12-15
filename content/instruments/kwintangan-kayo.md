@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 菲律賓／棉蘭老地區｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴；依據：來源一簡述與分類標籤稱其為 Philippine xylophone / Stick percussion idioph；與「Luntang」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/kwintangan-kayo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Kulintang_a_Kayo_01.jpg/500px-Kulintang_a_Kayo_01.jpg

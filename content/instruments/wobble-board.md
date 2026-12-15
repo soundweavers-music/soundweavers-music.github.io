@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 搖晃板
 title_original: Wobble board
-family_std: 沙鈴、刮器與小打擊家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 搖晃板、雷聲板類
+sound_hs: 153
+playing_method: 雙手彎折並搖晃彈性板
+interface_tags: 雙手掌
 region_culture: 大洋洲／澳洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Lamellophones（體鳴類）
+issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Lamellophones（體鳴類）｜P0 複核（29）：靠板體彎折振動，H-S 153，不是 lamellophone。｜來源：https://en.wikipedia.org/wiki/Wobble_board
 source_url: https://soundweavers-music.github.io/instruments/wobble-board/
 youtube_ids: lofgud4wLLo
 ---

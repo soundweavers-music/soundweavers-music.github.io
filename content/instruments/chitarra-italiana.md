@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 義大利吉他
 title_original: Chitarra Italiana
-family_std: 電聲改造樂器家族
-sound_hs: 待確認
-playing_method: 按鍵／控制器／電子控制（待細分）
-interface_tags: 
+family_std: 文藝復興頸魯特／早期吉他系
+sound_hs: 321.32
+playing_method: 撥弦／刷弦
+interface_tags: 手指或羽管撥片
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一分類標籤：Composite chordophones、Necked bowl lutes
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一分類標籤：Composite chordophones、Necked bowl lutes｜P0 複核（37）：頸魯特而非電聲改造；精確分支不一致，先用父級。｜來源：https://en.wikipedia.org/wiki/List_of_chordophones_by_Hornbostel%E2%80%93Sachs_number
 source_url: https://soundweavers-music.github.io/instruments/chitarra-italiana/
 image: https://upload.wikimedia.org/wikipedia/commons/f/f4/Chitarra-italiana.jpg
 youtube_ids: xpRgR-tZEpk

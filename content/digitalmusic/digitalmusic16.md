@@ -206,7 +206,7 @@ Mid-Side EQ（簡稱 M/S EQ）是一種更精密的 EQ 處理方式，它允許�
 
 ### 如何使用 M/S EQ
 
-大多數專業 EQ 插件都支援 M/S 模式（如 FabFilter Pro-Q 3、iZotope Neutron、Waves API 2500 等）。啟用 M/S 模式後，你會看到每個 EQ 節點可以選擇作用於 Mid、Side 或雙聲道（Stereo）。
+大多數專業 EQ 插件都支援 M/S 模式（如 FabFilter Pro-Q 3、iZotope Neutron、Waves API 550 等）。啟用 M/S 模式後，你會看到每個 EQ 節點可以選擇作用於 Mid、Side 或雙聲道（Stereo）。
 
 **實戰聚合範例：**
 

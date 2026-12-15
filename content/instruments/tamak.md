@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 塔馬克鼓
 title_original: Tamak'
-family_std: 鼓皮與鼓類家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 鼓槌
+family_std: 單面碗形／鍋形鼓、膜鳴
+sound_hs: 211.11
+playing_method: 雙鼓棒敲擊單面鼓皮
+interface_tags: 一對鼓棒
 region_culture: 印度｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源五：stick-struck double-headed drum；來源一分類：Directly struck me
+issue_note: 分類查證：膜鳴；依據：來源五：stick-struck double-headed drum；來源一分類：Directly struck me｜P0 複核（53）：單面碗形鼓，不是雙面鼓；內文需同步修正。｜來源：https://artsandculture.google.com/asset/tamak/XwHxrV4eePAZ_g?hl=en
 source_url: https://soundweavers-music.github.io/instruments/tamak/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Traditional_Instruments_of_Odisha_-_Tamak_02.jpg/500px-Traditional_Instruments_of_Odisha_-_Tamak_02.jpg
 youtube_ids: 2SUOONTZcvY

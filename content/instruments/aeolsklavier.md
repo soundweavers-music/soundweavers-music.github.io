@@ -4,15 +4,15 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 風琴鋼琴
 title_original: Aeolsklavier
-family_std: 無簧吹管家族
-sound_hs: 待確認
-playing_method: 吹奏
-interface_tags: 
+family_std: 自由簧鍵盤樂器、簧風琴前身
+sound_hs: 412.132-8
+playing_method: 鍵盤選音，風箱供氣
+interface_tags: 鍵盤、風箱
 region_culture: 德國｜單一地區／文化圈
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：氣鳴；依據：來源五：aeolsklavier 為 aeolodion 的 modification，具鍵盤與風箱，且 aeolodi；與「aeolodion」互為別名／變體
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：氣鳴；依據：來源五：aeolsklavier 為 aeolodion 的 modification，具鍵盤與風箱，且 aeolodi；與「aeolodion」互為別名／變體｜P0 複核（22）：Aeolodion 木簧改型，鍵盤自由簧氣鳴，不是無簧吹管。｜來源：https://en.Wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/%C3%86olodion
 source_url: https://soundweavers-music.github.io/instruments/aeolsklavier/
 image: 
 ---

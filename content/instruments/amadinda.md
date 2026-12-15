@@ -1,18 +1,18 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 阿馬丁達木琴
 title_original: Amadinda
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
-playing_method: 敲擊／搖奏／材料共鳴
-interface_tags: 
-region_culture: 東南亞／東亞／非洲／歐洲／全球
+family_std: 定音體鳴／木琴
+sound_hs: 111.212
+playing_method: 三人以槌敲擊木鍵、交錯演奏
+interface_tags: 雙槌
+region_culture: 烏干達／東非｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 
+issue_note: P0 複核（3）：布干達木琴體鳴，MIMO 修訂 H-S 111.212。｜來源：https://omeka-s.grinnell.edu/s/MusicalInstruments/item/2394
 source_url: https://soundweavers-music.github.io/instruments/amadinda/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Xylophone_rn.jpg/500px-Xylophone_rn.jpg
 youtube_ids: 6KrYB9f9fsw oAaNSJ_XnxA

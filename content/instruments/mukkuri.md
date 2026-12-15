@@ -1,18 +1,18 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 沙鈴、刮器與小打擊
+subcategory: 鑼鐘與金屬敲擊
 title_zh: Mukkuri（暫譯）
 title_original: Mukkuri
-family_std: 沙鈴、刮器與小打擊家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 口簧琴／lamellophone
+sound_hs: 121.21
+playing_method: 拉繩振動竹簧，口腔作共鳴腔
+interface_tags: 拉繩、口腔
 region_culture: 日本（阿伊努民族）｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一簡述為「Ainu plucked idiophone」，分類標籤含「Idioglot guimbardes and
+issue_note: 分類查證：體鳴；依據：來源一簡述為「Ainu plucked idiophone」，分類標籤含「Idioglot guimbardes and｜P0 複核（40）：竹製撥奏體鳴，不是沙鈴小打擊。｜來源：https://en.wikipedia.org/wiki/Mukkuri
 source_url: https://soundweavers-music.github.io/instruments/mukkuri/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Mukkuri_%28Ainu%27s_Jaw_Harp%29_made_with_brass_%28photozou_29416375%29_by_Ludwig_D._Omen.jpg/500px-Mukkuri_%28Ainu%27s_Jaw_Harp%29_made_with_brass_%28photozou_29416375%29_by_Ludwig_D._Omen.jpg
 youtube_ids: uO9uDMB94M0 oZiPBSJRESA

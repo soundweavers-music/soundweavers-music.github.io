@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 卡恰皮琴
 title_original: Kacapi
-family_std: 待確認
-sound_hs: 弦鳴｜314.122
-playing_method: 撥弦／刷弦／撥片
-interface_tags: 撥片
+family_std: 巽他船形箱齊特琴
+sound_hs: 314.122
+playing_method: 雙手手指撥弦
+interface_tags: 手指／指甲（撥片非主要）
 region_culture: 亞洲／印尼／西爪哇
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122）；依據：Wikidata P1762 Hornbostel–Sachs 314.122；英文維基百科分類 Box zithers
+issue_note: 分類查證：弦鳴（314.122）；依據：Wikidata P1762 Hornbostel–Sachs 314.122；英文維基百科分類 Box zithers｜P0 複核（36）：船形共鳴箱、多弦可動琴柱、雙手撥弦。｜來源：https://www.merriam-webster.com/dictionary/kecapi
 source_url: https://soundweavers-music.github.io/instruments/kacapi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kacapi-suling-full.jpg/500px-Kacapi-suling-full.jpg
 youtube_ids: rekY0dcB0nw IbzQqy1dlMo

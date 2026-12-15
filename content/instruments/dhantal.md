@@ -1,18 +1,18 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 丹塔爾
 title_original: Dhantal
-family_std: 鼓皮與鼓類家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 弓
+family_std: 敲擊體鳴、三角鐵類
+sound_hs: 111.211
+playing_method: 馬蹄形金屬敲棒敲擊長鋼棒
+interface_tags: 金屬敲棒
 region_culture: 加勒比海地區｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤：Stick percussion idiophones
+issue_note: 分類查證：體鳴；依據：來源一分類標籤：Stick percussion idiophones｜P0 複核（24）：長鋼棒敲擊體鳴，不是鼓皮樂器。｜來源：https://en.wikipedia.org/wiki/Dhantal
 source_url: https://soundweavers-music.github.io/instruments/dhantal/
 youtube_ids: CYFHUZhsHIc
 ---

@@ -1,18 +1,18 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 木製甘汀安木琴
 title_original: Gandingan a kayo
-family_std: 鼓皮與鼓類家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 菲律賓木琴、木製 gandingan
+sound_hs: 111.212
+playing_method: 木槌敲擊木條
+interface_tags: 木槌
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
-verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一簡述 Philippine xylophone、分類 Stick percussion idiophones；來源
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：體鳴；依據：來源一簡述 Philippine xylophone、分類 Stick percussion idiophones；來源｜P0 複核（27）：木製版 gandingan 木琴，不是鼓皮樂器。｜來源：https://en.wikipedia.org/wiki/List_of_idiophones_by_Hornbostel%E2%80%93Sachs_number
 source_url: https://soundweavers-music.github.io/instruments/gandingan-a-kayo/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Gandingan_a_Kayo_01.jpg/500px-Gandingan_a_Kayo_01.jpg
 youtube_ids: Rfr3MK8MNjI

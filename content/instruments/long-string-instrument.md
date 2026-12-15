@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 美洲／北美
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：英文維基開頭與全文均描述其以弦振動發聲，並提及 monochord、strings、string vibration。
 source_url: https://soundweavers-music.github.io/instruments/long-string-instrument/
 image: /assets/instruments/long-string-instrument.webp

@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 提琴
 title_original: Tiqin
-family_std: 擦弦、鍵控與輪弦家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 胡琴、尖杆擦弦樂器
+sound_hs: 321.31-71
+playing_method: 弓擦雙弦
+interface_tags: 弓
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：tiqin 是 Chinese bowed string musical instruments in the 
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源五：tiqin 是 Chinese bowed string musical instruments in the｜P0 複核（49）：提琴同時是多種中國胡琴名，也泛指西洋提琴家族，須消歧。｜來源：https://en.wikipedia.org/wiki/tiqin
 source_url: https://soundweavers-music.github.io/instruments/tiqin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tiqin_in_the_Mets_01.jpg/500px-Tiqin_in_the_Mets_01.jpg
 youtube_ids: usf5vMcdoDA

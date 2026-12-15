@@ -14,8 +14,8 @@
 <text x="230.0" y="112.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="92" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="112.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">G</text>
-<text x="28.0" y="140.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**刷法** ↓ X X ↑ X X ↓ X ｜ X ↑ X X ↓ X ↓ ↑ ｜ ↓ X</text>
-<text x="28.0" y="156.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> X ↑ X X ↓ X ｜ X ↑ X X ↓ X ↓ ↑&lt;br&gt;**拍數** 1 e &amp;</text>
+<text x="28.0" y="140.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">刷法 ↓ X X ↑ X X ↓ X ｜ X ↑ X X ↓ X ↓ ↑ ｜ ↓ X</text>
+<text x="28.0" y="156.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> X ↑ X X ↓ X ｜ X ↑ X X ↓ X ↓ ↑　拍數 1 e &amp;</text>
 <rect x="28.0" y="176" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="54.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">F</text>
 <text x="86.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>

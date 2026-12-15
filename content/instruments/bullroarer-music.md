@@ -1,18 +1,18 @@
 ---
-class_code: A3
-frontend_class: 鼓與打擊樂器
-subcategory: 鑼鐘與金屬敲擊
+class_code: A1
+frontend_class: 吹奏與氣息樂器
+subcategory: 無簧吹管
 title_zh: 牛吼器
 title_original: Bullroarer (music)
-family_std: 電聲改造樂器家族
+family_std: 旋轉自由氣鳴
 sound_hs: 412.22
-playing_method: 按鍵／控制器／電子控制（待細分）
-interface_tags: 
-region_culture: 大洋洲／澳洲
+playing_method: 繫繩甩動旋轉
+interface_tags: 繩索、手持
+region_culture: 全球／多地
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（412.22）；依據：Wikidata P1762 Hornbostel–Sachs 412.22（4開頭體鳴）
+issue_note: 分類查證：體鳴（412.22）；依據：Wikidata P1762 Hornbostel–Sachs 412.22（4開頭體鳴）｜P0 複核（20）：412.22 whirling aerophone，不是打擊或電聲改造。｜來源：https://omeka-s.grinnell.edu/s/MusicalInstruments/item/7436
 source_url: https://soundweavers-music.github.io/instruments/bullroarer-music/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bull_roarers.jpg/500px-Bull_roarers.jpg
 youtube_ids: ZgveIjgBnYk PIKEfSKk-JY

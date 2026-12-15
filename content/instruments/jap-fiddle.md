@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤：Bowed monochords（弓拉單弦）
 source_url: https://soundweavers-music.github.io/instruments/jap-fiddle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Japfiddle.jpg/500px-Japfiddle.jpg

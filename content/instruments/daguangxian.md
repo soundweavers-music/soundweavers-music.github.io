@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 大廣弦
 title_original: Daguangxian
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 胡琴家族、尖柱魯特琴
+sound_hs: 321.31
+playing_method: 弓擦
+interface_tags: 弓
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：Chinese bowed two-stringed musical instrument in the huq
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源五：Chinese bowed two-stringed musical instrument in the huq｜P0 複核（25）：二弦弓擦胡琴，不應歸撥弦，地區不宜只寫中國。｜來源：https://en.wikipedia.org/wiki/Daguangxian
 source_url: https://soundweavers-music.github.io/instruments/daguangxian/
 youtube_ids: vUIJWumrz2w L0ONFDJLKsA
 ---

@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 特莫洛亞琴
 title_original: Tremoloa
-family_std: 待確認
+family_std: 無品板形／箱形齊特琴
 sound_hs: 314.122-6
-playing_method: 撥弦／擊弦／按鍵擊弦
-interface_tags: 鍵盤／按鍵
+playing_method: 撥片撥弦，滾輪沿旋律弦滑動
+interface_tags: 撥片、滾輪搖臂
 region_culture: 美國
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122-6）；依據：來源二/三：Hornbostel–Sachs 314.122-6 Board zither sounded by a p
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴（314.122-6）；依據：來源二/三：Hornbostel–Sachs 314.122-6 Board zither sounded by a p｜P0 複核（23）：H-S 正確，重點是刪除鍵盤與擊弦標籤。｜來源：https://en.wikipedia.org/wiki/Tremoloa
 source_url: https://soundweavers-music.github.io/instruments/tremoloa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/TremoloaEscanabaMichigan.jpg/500px-TremoloaEscanabaMichigan.jpg
 youtube_ids: Ufrz_IVR3Ac -VGRFa0LiIQ

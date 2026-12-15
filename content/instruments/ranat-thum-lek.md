@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 泰國低音金屬琴
 title_original: Ranat thum lek
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: Metallophone／低音金屬琴
+sound_hs: 111.222
+playing_method: 雙槌敲擊金屬片
+interface_tags: 軟頭竹槌
 region_culture: 泰國｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源五：metallophone、flat metal slabs；來源一分類：Plaque percussion id
+issue_note: 分類查證：體鳴；依據：來源五：metallophone、flat metal slabs；來源一分類：Plaque percussion id｜P0 複核（34）：金屬片置於木共鳴箱雙槌敲擊，不是撥弦家族。｜來源：https://en.wikipedia.org/wiki/Ranat_thum_lek
 source_url: https://soundweavers-music.github.io/instruments/ranat-thum-lek/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ranat_thum_lek.jpg/500px-Ranat_thum_lek.jpg
 ---

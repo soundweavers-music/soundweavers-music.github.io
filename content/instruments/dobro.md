@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 美洲／北美｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源五：Dobro is an American brand of resonator guitars；來源一分類標籤：；與「resonator guitar」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/dobro/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Dobro_style37_tenor_guitar.jpg/500px-Dobro_style37_tenor_guitar.jpg

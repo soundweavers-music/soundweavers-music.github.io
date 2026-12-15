@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 越南｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源一簡述為 Stringed musical instrument，且分類含 String instruments；來
 source_url: https://soundweavers-music.github.io/instruments/an-tinh/
 image: https://upload.wikimedia.org/wikipedia/commons/4/45/Thai_tinh_tau.png

@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 菲律賓／東南亞｜地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Plaque percussion idiophones；來源五稱其為 Philippine meta；與「Kulintang a tiniok」互為別名／變體
 source_url: https://soundweavers-music.github.io/instruments/sarunay/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Sarunay.jpg/500px-Sarunay.jpg

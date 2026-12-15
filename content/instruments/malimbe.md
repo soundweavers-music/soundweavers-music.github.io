@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 非洲中部（剛果）/ 非洲東部（坦尚尼亞）｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：體鳴；依據：來源一：Malimbe 為 xylophone，且分類標籤含 Idiophone instrument stubs
 source_url: https://soundweavers-music.github.io/instruments/malimbe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Marimbol2.jpg/500px-Marimbol2.jpg

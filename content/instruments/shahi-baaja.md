@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 沙希巴傑琴
 title_original: Shahi baaja
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: Bulbul tarang／鍵盤齊特琴、電聲弦鳴
+sound_hs: 314.1-8
+playing_method: 撥片撥弦或刷弦，打字機式按鍵按弦
+interface_tags: 鍵盤按鍵、撥片、拾音器
 region_culture: 印度／南亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一分類標籤含「Typewriter zithers」，zither 屬弦鳴類
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一分類標籤含「Typewriter zithers」，zither 屬弦鳴類｜P0 複核（52）：發聲主體仍是弦，拾音器是擴音改造。｜來源：https://en.wikipedia.org/wiki/Shahi_baaja
 source_url: https://soundweavers-music.github.io/instruments/shahi-baaja/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Shahi_Baaja.jpg/500px-Shahi_Baaja.jpg
 youtube_ids: 0rIkyKJiXhg ZNeIiPGfM7o

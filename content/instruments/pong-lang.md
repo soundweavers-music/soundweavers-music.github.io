@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 橫衝直闖
 title_original: Pong lang
-family_std: 沙鈴、刮器與小打擊家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 懸掛式木條琴、定音體鳴
+sound_hs: 111.212
+playing_method: 雙硬木槌敲擊木條
+interface_tags: 一對硬木槌
 region_culture: 泰國東北部（依善地區）｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一簡述為 Wooden xylophone from the Isan region of Thailand，且來源
+issue_note: 分類查證：體鳴；依據：來源一簡述為 Wooden xylophone from the Isan region of Thailand，且來源｜P0 複核（56）：「橫衝直闖」是錯誤意譯；伊善懸掛木琴。｜來源：https://schoolofmusic.ucla.edu/event/the-uniqueness-of-isan-performing-arts-and-the-emergence-of-the-pong-lang-ensemble/
 source_url: https://soundweavers-music.github.io/instruments/pong-lang/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Pong_lang_%28Thai_xylophone%29.jpg/500px-Pong_lang_%28Thai_xylophone%29.jpg
 youtube_ids: xcf9nCX9KkE n_ViHdF49TQ

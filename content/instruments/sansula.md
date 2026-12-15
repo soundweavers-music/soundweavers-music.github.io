@@ -1,18 +1,18 @@
 ---
-class_code: A1
-frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 桑蘇拉
 title_original: Sansula
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
-sound_hs: 12 體鳴／舌片琴／金屬共鳴
-playing_method: 手敲／拇指撥片／近身共鳴
-interface_tags: 撥片
-region_culture: 全球／非洲／亞洲／現代療癒與街頭音樂
+family_std: 撥奏體鳴／梳狀舌片琴，卡林巴改良型
+sound_hs: 122.1
+playing_method: 拇指撥金屬舌片，可用手掌改變共鳴
+interface_tags: 金屬舌片
+region_culture: 德國｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 
+issue_note: P0 複核（13）：製造者明說為專利改良卡林巴，不是吹管。｜來源：https://www.hokema.de/en/pages/sansula-spielen-lernen
 source_url: https://soundweavers-music.github.io/instruments/sansula/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sansula_delux.JPG/500px-Sansula_delux.JPG
 youtube_ids: wSHAHAh-0I0 t5m6ukwmfS4

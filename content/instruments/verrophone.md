@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃音管琴
 title_original: Verrophone
-family_std: 無簧吹管家族
-sound_hs: 待確認
-playing_method: 吹奏
-interface_tags: 
+family_std: 玻璃管摩擦體鳴、crystallophone 類
+sound_hs: 133.2
+playing_method: 濕手摩擦玻璃管口，也可用特殊槌摩擦或敲擊
+interface_tags: 手指、特殊槌
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Idiophone instrument stubs、Crystallophones、Sets of 
+issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Idiophone instrument stubs、Crystallophones、Sets of｜P0 複核（57）：不是無簧吹管，不靠吹奏發聲。｜來源：https://en.wikipedia.org/wiki/Verrophone
 source_url: https://soundweavers-music.github.io/instruments/verrophone/
 youtube_ids: ztHO_ZYSguY 8IHUMl0k93Y
 ---

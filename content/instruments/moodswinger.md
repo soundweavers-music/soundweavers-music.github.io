@@ -1,18 +1,18 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A4
+frontend_class: 電子與電聲樂器
+subcategory: 電聲改造樂器
 title_zh: 十二弦電齊特琴
 title_original: Moodswinger
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 513
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 電齊特琴、第三琴橋泛音琴
+sound_hs: 31
+playing_method: 撥弦／刷弦，移動第三琴橋改變泛音
+interface_tags: 拾音器、可移第三琴橋
 region_culture: 歐洲／荷蘭｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴（513）；依據：來源一簡述「Twelve-string electric zither」與分類「Zithers」；來源三 Wikidat
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴（513）；依據：來源一簡述「Twelve-string electric zither」與分類「Zithers」；來源三 Wikidat｜P0 複核（17）：拾音放大的弦鳴不宜逕用 513，依主要振動來源歸弦鳴。｜來源：https://en.wikipedia.org/wiki/Moodswinger
 source_url: https://soundweavers-music.github.io/instruments/moodswinger/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Moodswinger.jpg/500px-Moodswinger.jpg
 youtube_ids: HziFf2-45LQ qc_0CIPz6qI

@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 低音
 title_original: Washtub bass
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 地弓／單弦低音弦鳴
+sound_hs: 32
+playing_method: 手指撥弦，推拉木桿改變張力
+interface_tags: 木桿、單弦
 region_culture: 美洲／北美｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一：Stringed musical instrument；來源五：stringed instrument... s
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一：Stringed musical instrument；來源五：stringed instrument... s｜P0 複核（46）：單弦加洗衣盆共鳴體，不宜硬套魯特琴精確碼。｜來源：https://en.wikipedia.org/wiki/Washtub_bass｜Wikipedia／博物館目錄未給編號，32 為建議表的推定父級，標部分待補。
 source_url: https://soundweavers-music.github.io/instruments/washtub-bass/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1d/Washtub-bass-Kianti-Ecolove.png
 youtube_ids: jEjRB0ayikI ks13pSW9b-U

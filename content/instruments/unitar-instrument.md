@@ -1,18 +1,18 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A4
+frontend_class: 電子與電聲樂器
+subcategory: 電聲改造樂器
 title_zh: 單弦吉他
 title_original: Unitar (instrument)
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 單弦電吉他、diddley bow 衍生
+sound_hs: 321.322
+playing_method: 撥弦，常用滑音
+interface_tags: 拾音器、滑管／瓶身滑音
 region_culture: 美國南方（美國南部）｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一簡述：One-stringed guitar（單弦吉他）
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一簡述：One-stringed guitar（單弦吉他）｜P0 複核（19）：單弦電吉他，常見壓電拾音器與外接音箱。｜來源：https://en.wikipedia.org/wiki/Unitar_(instrument)
 source_url: https://soundweavers-music.github.io/instruments/unitar-instrument/
 youtube_ids: SyVGkyM-zkc
 ---

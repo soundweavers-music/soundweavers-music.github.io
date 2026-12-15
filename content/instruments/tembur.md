@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 庫爾德坦布林琴
 title_original: Tembûr
-family_std: 電聲改造樂器家族
-sound_hs: 待確認
-playing_method: 按鍵／控制器／電子控制（待細分）
-interface_tags: 
+family_std: 長頸碗形魯特琴、tanbur 家族
+sound_hs: 321.321-5
+playing_method: 手指撥弦／刷弦
+interface_tags: 手指
 region_culture: 中東／庫爾德地區｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一：Fretted string instrument；分類標籤：Necked bowl lutes；與「Kurdish tanbur」互為別名／變體
+issue_note: 分類查證：弦鳴；依據：來源一：Fretted string instrument；分類標籤：Necked bowl lutes；與「Kurdish tanbur」互為別名／變體｜P0 複核（21）：庫爾德長頸有品魯特琴，與電聲、按鍵無關。｜來源：https://en.wikipedia.org/wiki/Kurdish_tanbur
 source_url: https://soundweavers-music.github.io/instruments/tembur/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Tambur.jpg/500px-Tambur.jpg
 youtube_ids: Dd9x4D1ovhA

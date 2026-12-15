@@ -1,18 +1,18 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 沙鈴、刮器與小打擊
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 果果納
 title_original: Gogona
-family_std: 沙鈴、刮器與小打擊家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 竹製口簧、撥奏體鳴
+sound_hs: 121.21
+playing_method: 手指撥／擊竹舌，口腔共鳴
+interface_tags: 牙齒咬持、手指
 region_culture: 印度｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤：Idioglot guimbardes and jaw harps；簡述：Assamese jaw ha
+issue_note: 分類查證：體鳴；依據：來源一分類標籤：Idioglot guimbardes and jaw harps；簡述：Assamese jaw ha｜P0 複核（51）：竹製 jaw harp，不是沙鈴。｜來源：https://artsandculture.google.com/asset/gogona/VwFoQgkGB9vlRA
 source_url: https://soundweavers-music.github.io/instruments/gogona/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/%E0%A6%97%E0%A6%97%E0%A6%A3%E0%A6%BE.JPG/500px-%E0%A6%97%E0%A6%97%E0%A6%A3%E0%A6%BE.JPG
 youtube_ids: BM5ctfOQfu8 o2Lx1SfHBwo

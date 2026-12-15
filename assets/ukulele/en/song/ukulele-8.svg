@@ -33,8 +33,8 @@
 <text x="230.0" y="220.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="200" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="220.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">Em</text>
-<text x="28.0" y="248.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**Strum** ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑</text>
-<text x="28.0" y="264.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ｜ ↓ ↓ ↑ ↓ ↓ ↑&lt;br&gt;**Beats** 1 2 3 4 5 6 ｜ 1 2 3 4</text>
+<text x="28.0" y="248.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">Strum ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑</text>
+<text x="28.0" y="264.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ｜ ↓ ↓ ↑ ↓ ↓ ↑　Beats 1 2 3 4 5 6 ｜ 1 2 3 4</text>
 <rect x="28.0" y="284" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="54.0" y="304.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">F</text>
 <text x="86.0" y="304.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
@@ -46,7 +46,7 @@
 <text x="230.0" y="304.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="284" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="304.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">G</text>
-<text x="28.0" y="332.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**Strum** ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑</text>
+<text x="28.0" y="332.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">Strum ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑ ｜ ↓ ↓ ↑ ↓ ↓ ↑</text>
 <text x="28.0" y="348.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ｜ ↓ ↓ ↑ ↓ ↓ ↑</text>
 <text x="28.0" y="374.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">Loop it; when the chord changes the right hand never stops, only the left hand moves</text>
 </svg>

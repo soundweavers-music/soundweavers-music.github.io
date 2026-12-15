@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 貝亞恩手鼓
 title_original: Tambourine de Bearn
-family_std: 鼓類
-sound_hs: 2 膜鳴樂器
-playing_method: 敲擊鼓面
-interface_tags: 
+family_std: 弦鼓／長箱齊特琴
+sound_hs: 314.122
+playing_method: 單槌擊弦奏持續音，常與三孔笛同奏
+interface_tags: 包布小槌
 region_culture: 法國／比利牛斯地區｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一簡述為 Rectangular box zither beaten with a mallet，且分類標籤含 Bo
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一簡述為 Rectangular box zither beaten with a mallet，且分類標籤含 Bo｜P0 複核（35）：長方形箱齊特琴以槌擊弦，無鼓皮，不能標膜鳴。｜來源：https://en.wikipedia.org/wiki/Tambourine_de_Bearn
 source_url: https://soundweavers-music.github.io/instruments/tambourine-de-bearn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Espartenhas_-_Campestral_2016_au_Passage_d%27Agen_%281%29.jpg/500px-Espartenhas_-_Campestral_2016_au_Passage_d%27Agen_%281%29.jpg
 youtube_ids: WmTcE0G1JT8 ZY4mHbqUt3w

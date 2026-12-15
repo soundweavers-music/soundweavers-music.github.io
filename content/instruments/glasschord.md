@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃弦琴
 title_original: Glasschord
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: Crystallophone／玻璃條琴
+sound_hs: 111.212
+playing_method: 鍵盤帶動布包木槌敲擊玻璃條
+interface_tags: 鍵盤、內置小槌
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤含「Stick percussion idiophones」，簡述為「French crystalloph
+issue_note: 分類查證：體鳴；依據：來源一分類標籤含「Stick percussion idiophones」，簡述為「French crystalloph｜P0 複核（33）：Yale 分類為 idiophone，家族不能寫撥弦。｜來源：https://music.yale.edu/browse-collection/glasschord-10071960
 source_url: https://soundweavers-music.github.io/instruments/glasschord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/1786_Beyer_Glasschord_with_key_hammers_striking_glass_bars.jpg/500px-1786_Beyer_Glasschord_with_key_hammers_striking_glass_bars.jpg
 ---

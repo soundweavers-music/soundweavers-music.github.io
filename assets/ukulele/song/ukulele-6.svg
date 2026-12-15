@@ -14,8 +14,8 @@
 <text x="230.0" y="112.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="92" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="112.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">Am</text>
-<text x="28.0" y="140.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**刷法** ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ -</text>
-<text x="28.0" y="156.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑&lt;br&gt;**拍數** 1 &amp; 2</text>
+<text x="28.0" y="140.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">刷法 ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ -</text>
+<text x="28.0" y="156.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑　拍數 1 &amp; 2</text>
 <rect x="28.0" y="176" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="54.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">C</text>
 <text x="86.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
@@ -27,7 +27,7 @@
 <text x="230.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="176" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="196.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">G7</text>
-<text x="28.0" y="224.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**刷法** ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ -</text>
-<text x="28.0" y="240.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑&lt;br&gt;**拍數** 1 &amp; 2</text>
+<text x="28.0" y="224.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">刷法 ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑ ｜ ↓ -</text>
+<text x="28.0" y="240.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> ↓ ↑ - ↑ ↓ ↑ ｜ ↓ - ↓ ↑ - ↑ ↓ ↑　拍數 1 &amp; 2</text>
 <text x="28.0" y="266.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">整段反覆；換和弦時右手不要停，只換左手。</text>
 </svg>

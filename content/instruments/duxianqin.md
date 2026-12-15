@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 獨弦琴
 title_original: Duxianqin
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 獨弦齊特琴／đàn bầu 系
+sound_hs: 31
+playing_method: 右手撥弦取泛音，左手搖杆改變弦張力
+interface_tags: 撥片或小棒、張力搖杆
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一簡述「Chinese plucked string instrument」及來源五「plucked string 
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一簡述「Chinese plucked string instrument」及來源五「plucked string｜P0 複核（38）：單弦撥弦並以搖杆控制音高，地區不能只寫中國。｜來源：https://en.wikipedia.org/wiki/Duxianqin
 source_url: https://soundweavers-music.github.io/instruments/duxianqin/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cmglee_London_Covent_Garden_duxianqin_left.jpg/500px-Cmglee_London_Covent_Garden_duxianqin_left.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
 youtube_ids: v6_Vfwi6lhA L9UNN2F7yns

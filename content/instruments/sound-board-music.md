@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述為 Musical instrument part，且分類標籤為 Guitar parts and acces
 source_url: https://soundweavers-music.github.io/instruments/sound-board-music/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg/500px-Resonance_Chladni_Soundboard_Harpsichord_Clavecin.jpg

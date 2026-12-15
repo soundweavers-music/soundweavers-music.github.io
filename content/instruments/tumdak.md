@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 坦姆達克鼓
 title_original: Tumdak'
-family_std: 鼓皮與鼓類家族
-sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
-interface_tags: 
+family_std: 雙面手擊鼓、膜鳴
+sound_hs: 211.2
+playing_method: 雙手與手指直接敲擊雙面鼓皮
+interface_tags: 手
 region_culture: 印度東部／孟加拉國｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源一分類標籤：Directly struck membranophones；簡述：Type of drum
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：膜鳴；依據：來源一分類標籤：Directly struck membranophones；簡述：Type of drum｜P0 複核（55）：形制介於圓柱、錐形與雙錐，先用父級。｜來源：https://en.wikipedia.org/wiki/Tumdak%27
 source_url: https://soundweavers-music.github.io/instruments/tumdak/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Santal_drummer_playing_Tumda.jpg/500px-A_Santal_drummer_playing_Tumda.jpg
 youtube_ids: FiGLZSr2HZI 7hOto4GbsPs

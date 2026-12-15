@@ -4,15 +4,15 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風袋樂器
 title_zh: 中部法國風笛
 title_original: Cornemuse du Centre
-family_std: 風袋樂器家族
-sound_hs: 待確認
-playing_method: 吹奏
-interface_tags: 
+family_std: 法國中部風笛、雙簧旋律管加單簧持續音管
+sound_hs: 422.112
+playing_method: 口吹充氣、擠壓風袋，指孔演奏旋律
+interface_tags: 風袋、吹管、指孔
 region_culture: 法國中部（波旁地區、貝里地區、涅韋爾內地區、莫凡地區）
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴；依據：來源一稱 French bagpipe；來源五稱 type of bagpipes，drones 有 single re
+issue_note: 分類查證：氣鳴；依據：來源一稱 French bagpipe；來源五稱 type of bagpipes，drones 有 single re｜P0 複核（58）：旋律管錐形雙簧，持續音管單簧；備註需補完整。｜來源：https://www.metmuseum.org/art/collection/search/501471
 source_url: https://soundweavers-music.github.io/instruments/cornemuse-du-centre/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Cornemuse_du_centre_26p.jpg/500px-Cornemuse_du_centre_26p.jpg
 youtube_ids: xWOQf7td5HM 28ndt17xgeY

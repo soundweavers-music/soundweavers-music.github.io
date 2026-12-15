@@ -1,18 +1,18 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 阿卡丁達木琴
 title_original: Akadinda
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
-playing_method: 敲擊／搖奏／材料共鳴
-interface_tags: 
-region_culture: 東南亞／東亞／非洲／歐洲／全球
+family_std: 定音體鳴／木琴
+sound_hs: 111.212
+playing_method: 多人以槌敲擊木鍵、交錯節奏
+interface_tags: 雙槌
+region_culture: 烏干達／東非｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 
+issue_note: P0 複核（2）：布干達大型木琴，不是弦樂器。｜來源：https://en.wikipedia.org/wiki/Xylophones
 source_url: https://soundweavers-music.github.io/instruments/akadinda/
 youtube_ids: xIgXDjI9bMU TVn9lSixQCA
 ---

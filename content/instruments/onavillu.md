@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: Onavillu（暫譯）
 title_original: Onavillu
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 弓
+family_std: 樂弓／棒齊特琴
+sound_hs: 311.1
+playing_method: 以細竹棒擊弦
+interface_tags: 擊弦小棒（移除弓介面）
 region_culture: 印度／南亞｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Musical bows；來源五稱其為 Keralite string instrument，且以 b
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Musical bows；來源五稱其為 Keralite string instrument，且以 b｜P0 複核（31）：弦以細棒敲擊，不是弓擦弦。｜來源：https://en.wikipedia.org/wiki/Onavillu｜Wikipedia 僅寫擊弦、未給編號，311.1 為樂弓父級，標部分待補。
 source_url: https://soundweavers-music.github.io/instruments/onavillu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%E0%B4%93%E0%B4%A3%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D_%E0%B4%89%E0%B4%AA%E0%B4%AF%E0%B5%8B%E0%B4%97%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3_%E0%B4%AA%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D%E0%B5%A7.resized.jpg/500px-%E0%B4%93%E0%B4%A3%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%8D_%E0%B4%89%E0%B4%AA%E0%B4%AF%E0%B5%8B%E0%B4%97%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3_%E0%B4%AA%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D%E0%B5%A7.resized.jpg
 youtube_ids: TWtuaJUj4Vc

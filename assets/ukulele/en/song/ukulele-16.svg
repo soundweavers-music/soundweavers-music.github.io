@@ -55,7 +55,7 @@
 <text x="230.0" y="328.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#8C8078" text-anchor="start">→</text>
 <rect x="244.0" y="308" width="52" height="30" rx="8" fill="#F3E9DC" stroke="#C9BCAA"/>
 <text x="270.0" y="328.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="12" fill="#3D3229" text-anchor="middle" font-weight="700">F</text>
-<text x="28.0" y="356.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">**Strum** ↓ - X ↑ - ↑ X ↑ ｜ ↓ - X ↑ - ↑ X ↑ ｜ ↓ -</text>
-<text x="28.0" y="372.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> X ↑ - ↑ X ↑ ｜ ↓ - X ↑ - ↑ X ↑&lt;br&gt;**Degrees** 6m ｜ </text>
+<text x="28.0" y="356.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">Strum ↓ - X ↑ - ↑ X ↑ ｜ ↓ - X ↑ - ↑ X ↑ ｜ ↓ -</text>
+<text x="28.0" y="372.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start"> X ↑ - ↑ X ↑ ｜ ↓ - X ↑ - ↑ X ↑　Degrees 6m ｜ </text>
 <text x="28.0" y="398.0" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-size="10" fill="#8C8078" text-anchor="start">Loop it; when the chord changes the right hand never stops, only the left hand moves</text>
 </svg>

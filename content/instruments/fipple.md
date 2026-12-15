@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 歐洲｜地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一開頭稱 fipple 為術語，指一類 end-blown flute；來源三 P31 類型為 musical co
 source_url: https://soundweavers-music.github.io/instruments/fipple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Embouchure_fipple_flute.jpg/500px-Embouchure_fipple_flute.jpg

@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 小西奧爾博琴
 title_original: Tiorbino
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 小型西奧爾博琴、長頸碗背魯特琴
+sound_hs: 321.321-5
+playing_method: 手指撥弦
+interface_tags: 指板、雙琴頭
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：tiorbino is a rare stringed instrument, a type of long-n
+issue_note: 分類查證：弦鳴；依據：來源五：tiorbino is a rare stringed instrument, a type of long-n｜P0 複核（54）：小型 theorbo，有頸碗背魯特琴。｜來源：https://www.horniman.ac.uk/object/L2013.37.10/
 source_url: https://soundweavers-music.github.io/instruments/tiorbino/
 image: https://commons.wikimedia.org/wiki/Special:FilePath/Italy%2C_probably_made_in_the_mid-17th_century%2C_but_modified_by_later_repair_-_Lute_or_Tiorbino_-_1918.368_-_Cleveland_Museum_of_Art.tif?width=500
 youtube_ids: fMvq0jIKmlI 6ZGlGhFeKUs

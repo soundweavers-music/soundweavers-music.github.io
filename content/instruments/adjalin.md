@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 阿賈林琴
 title_original: Adjalin
-family_std: 撥弦與抱持弦樂家族
-sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
-interface_tags: 
+family_std: 筏形齊特琴
+sound_hs: 313.1-5
+playing_method: 手指撥弦
+interface_tags: 手指
 region_culture: 非洲西部｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一與來源五均稱 adjalin 為 zither（弦鳴樂器）
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源一與來源五均稱 adjalin 為 zither（弦鳴樂器）｜P0 複核（16）：貝南竹製筏形齊特琴。｜來源：https://en.wikipedia.org/wiki/Adjalin｜Wikipedia 未給編號；Met 藏品為筏形齊特，保留 313.1-5 但標部分待補。
 source_url: https://soundweavers-music.github.io/instruments/adjalin/
 ---
 

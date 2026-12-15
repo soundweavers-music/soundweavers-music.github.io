@@ -4,15 +4,15 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 交叉弦豎琴
 title_original: Cross-strung harp
-family_std: 待確認
-sound_hs: 322.212.2
-playing_method: 撥弦／擦弦／擊弦
-interface_tags: 踏板
+family_std: 框架式半音豎琴、交叉弦豎琴
+sound_hs: 322.212.2-5
+playing_method: 雙手手指撥弦
+interface_tags: 無踏板、無調音機械
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.212.2）；依據：Wikidata P1762 Hornbostel–Sachs 322.212.2；英文維基全文稱 cross-stru
+issue_note: 分類查證：弦鳴（322.212.2）；依據：Wikidata P1762 Hornbostel–Sachs 322.212.2；英文維基全文稱 cross-stru｜P0 複核（48）：半音來自兩排交叉弦，而非踏板。｜來源：https://en.wikipedia.org/wiki/Harp
 source_url: https://soundweavers-music.github.io/instruments/cross-strung-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/9/9a/Chromatic_Harp.jpg
 youtube_ids: CKWSFlEf9UQ fDBjjzaT4rg

@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鐘琴 (銅鐘)
 title_original: Carillon
-family_std: 待確認
+family_std: 懸掛鐘組、鍵盤體鳴
 sound_hs: 111.242.222
-playing_method: 待確認
-interface_tags: 鍵盤／按鍵
+playing_method: 鍵盤敲擊鐘舌
+interface_tags: 槓桿式鍵盤、踏板
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.242.222）；依據：Wikidata P1762 Hornbostel–Sachs 111.242.222；英文全文指 carillon 由
+issue_note: 分類查證：體鳴（111.242.222）；依據：Wikidata P1762 Hornbostel–Sachs 111.242.222；英文全文指 carillon 由｜P0 複核（45）：地區中國錯誤；至少 23 口固定銅鐘的鍵盤打擊樂器。｜來源：https://www.britannica.com/print/article/95912
 source_url: https://soundweavers-music.github.io/instruments/carillon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Carillon_of_PeterAndPaulCathedral_1.JPG/500px-Carillon_of_PeterAndPaulCathedral_1.JPG
 youtube_ids: VkRIMgTU7cA wFcRUZXQu4Q

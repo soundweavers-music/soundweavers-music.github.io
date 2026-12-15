@@ -11,7 +11,7 @@ interface_tags:
 region_culture: 印度洋地區／非洲／歐洲和北美
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
-verification_status: 已查證
+verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 String instruments, Zithers；來源五稱 idiochord 的「弦」由共鳴體
 source_url: https://soundweavers-music.github.io/instruments/idiochord/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Phillipine_Tube_zither.jpg/500px-Phillipine_Tube_zither.jpg

@@ -4,15 +4,15 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 太空豎琴
 title_original: Space Harp
-family_std: 弦樂器類
-sound_hs: 3 弦鳴樂器
-playing_method: 撥弦／擦弦／擊弦
-interface_tags: 
-region_culture: 非洲｜單一地區／文化圈
+family_std: 撥奏體鳴／梳狀舌片琴
+sound_hs: 122.1
+playing_method: 拇指與手指撥金屬舌片
+interface_tags: 金屬舌片；拾音／擴音
+region_culture: 美洲／美國｜單一地區／文化圈
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤：Comb lamellophones, Idiophone instrument stubs
+issue_note: 分類查證：體鳴；依據：來源一分類標籤：Comb lamellophones, Idiophone instrument stubs｜P0 複核（8）：電氣化舌片琴，發聲體是舌片不是弦，也不是非洲傳統樂器本身。｜來源：https://en.wikipedia.org/wiki/Space_Harp
 source_url: https://soundweavers-music.github.io/instruments/space-harp/
 youtube_ids: A1t09tkeXgc
 ---
