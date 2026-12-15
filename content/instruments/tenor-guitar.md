@@ -24,7 +24,7 @@ youtube_ids: s9rOtdmtzJ4 zGSeWI2Jo-U
 
 ## 聆聽示範
 
-次中音吉他主要出現在美國爵士樂團與舞蹈管弦樂團，供原奏次中音班卓琴者兼奏；也見於早期鄉村二重唱、中西部鄉村爵士、迪克西兰爵士復興、民謠、咆勃與節奏藍調，以及新金屬。Tiny Grimes 在咆勃與節奏藍調中作為主音吉他手使用；Limp Bizkit 在〈Nookie〉、〈The One〉、〈Full Nelson〉與〈Stalemate〉使用四弦次中音吉他。
+次中音吉他主要出現在美國爵士樂團與舞蹈管弦樂團，供原奏次中音班卓琴者兼奏；也見於早期鄉村二重唱、中西部鄉村爵士、迪克西蘭爵士復興、民謠、咆勃與節奏藍調，以及新金屬。Tiny Grimes 在咆勃與節奏藍調中作為主音吉他手使用；Limp Bizkit 在〈Nookie〉、〈The One〉、〈Full Nelson〉與〈Stalemate〉使用四弦次中音吉他。
 
 ## 歷史背景
 

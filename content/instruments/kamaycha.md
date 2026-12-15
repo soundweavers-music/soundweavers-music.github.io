@@ -8,7 +8,7 @@ family_std: 擦弦、輪弦與提琴家族
 sound_hs: 弦鳴｜321.3 擦弦／輪弦／提琴家族
 playing_method: 弓擦／輪擦
 interface_tags: 弓
-region_culture: 亞洲／歐洲／中東／南亞／中亞｜地區／文化圈
+region_culture: 亞洲／歐洲｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 待考（來源不足）

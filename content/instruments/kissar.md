@@ -8,7 +8,7 @@ family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 弦鳴｜322 豎琴與里拉類
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
-region_culture: 非洲／歐洲／亞洲／美洲｜地區／文化圈
+region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
@@ -23,7 +23,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kissar.JPG/500p
 
 ## 聆聽示範
 
-基薩爾里拉琴属弦鸣乐器，Hornbostel–Sachs编号321.21，传统上见于埃及、苏丹、厄立特里亚与衣索比亚。其演奏场合主要与北苏丹的努比亚及沙伊吉亚音乐相关，也在努巴人与贝贾人之间使用。右手以拨子弹奏旋律，左手有时拨弦形成柔和持续音伴奏，显示它在演奏中承担旋律与持续音功能。来源未提供具体曲目或作曲家，故不列作品。
+基薩爾里拉琴屬弦鳴樂器，Hornbostel–Sachs編號321.21，傳統上見于埃及、蘇丹、厄立特里亞與衣索比亞。其演奏場合主要與北蘇丹的努比亞及沙伊吉亞音樂相關，也在努巴人與貝賈人之間使用。右手以撥子彈奏旋律，左手有時撥弦形成柔和持續音伴奏，顯示它在演奏中承擔旋律與持續音功能。來源未提供具體曲目或作曲家，故不列作品。
 
 ## 歷史背景
 

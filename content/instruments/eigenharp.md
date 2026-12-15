@@ -8,7 +8,7 @@ family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱、電子控制
-region_culture: 英國／全球｜現代／電子音樂
+region_culture: 英國｜現代／電子音樂
 listening_sound_tags: 多維控制、現場電子表情｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

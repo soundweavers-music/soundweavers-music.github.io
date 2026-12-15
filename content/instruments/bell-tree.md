@@ -8,7 +8,7 @@ family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.242.221
 playing_method: 敲擊／搖奏／材料共鳴
 interface_tags: 
-region_culture: 東南亞／東亞／非洲／歐洲／全球
+region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

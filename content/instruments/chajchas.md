@@ -8,7 +8,7 @@ family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 112.1
 playing_method: 搖奏／刮奏／敲擊／身體打擊
 interface_tags: 
-region_culture: 拉丁美洲／非洲／歐洲／亞洲／全球
+region_culture: 拉丁美洲／非洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 安地斯合奏
 verification_status: 已查證
@@ -19,7 +19,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chajchas.jpg/50
 
 ## 介紹
 
-查查斯蹄鈴（Chajchas，亦作 chapchas；西班牙語 uñas，意為蹄甲）是小型搖鈴類打擊樂器，霍恩博斯特尔—薩克斯編號112.1。它以乾燥的山羊或綿羊蹄串於彩色布料上，布料常具彈性，可戴在手腕或腳踝；演奏時通常成對使用，透過搖動發聲。樂器起源於安地斯中部，用於傳統儀式與典禮，也常見於哥倫比亞、玻利維亞、秘魯、智利、厄瓜多等地的民間音樂，並可用於儀式舞蹈。
+查查斯蹄鈴（Chajchas，亦作 chapchas；西班牙語 uñas，意為蹄甲）是小型搖鈴類打擊樂器，霍恩博斯特爾—薩克斯編號112.1。它以乾燥的山羊或綿羊蹄串於彩色布料上，布料常具彈性，可戴在手腕或腳踝；演奏時通常成對使用，透過搖動發聲。樂器起源於安地斯中部，用於傳統儀式與典禮，也常見於哥倫比亞、玻利維亞、秘魯、智利、厄瓜多等地的民間音樂，並可用於儀式舞蹈。
 
 ## 聆聽示範
 

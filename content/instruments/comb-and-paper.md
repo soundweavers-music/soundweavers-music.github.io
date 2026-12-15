@@ -8,7 +8,7 @@ family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 241
 playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
 interface_tags: 
-region_culture: 全球／多地
+region_culture: 多地
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

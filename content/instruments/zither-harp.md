@@ -8,7 +8,7 @@ family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122
 playing_method: 撥弦／擊弦／按鍵擊弦
 interface_tags: 鍵盤／按鍵
-region_culture: 亞洲／歐洲／全球
+region_culture: 亞洲／歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
@@ -25,7 +25,7 @@ youtube_ids: B3Z9XBAw4cU Md9hJrkYMhs
 ## 聆聽示範
 ## 歷史背景
 
-吉他齊特琴屬弦鳴樂器，Hornbostel–Sachs編號314.122，為詩特琴一種。1894年5月29日由Friederich Menzenhauer取得專利，19世紀末開始使用，後在美國與德國大量生產，並由奥斯卡·施密特公司及其他廠商延續。1902年西爾斯目錄宣傳杜威林豎琴為無品齊特琴一種，稱其結合曼陀林、吉他與齊特琴。它與自動豎琴不同，無制音條；與音樂會齊特琴不同，無指板；名稱來自音色。
+吉他齊特琴屬弦鳴樂器，Hornbostel–Sachs編號314.122，為詩特琴一種。1894年5月29日由Friederich Menzenhauer取得專利，19世紀末開始使用，後在美國與德國大量生產，並由奧斯卡·施密特公司及其他廠商延續。1902年西爾斯目錄宣傳杜威林豎琴為無品齊特琴一種，稱其結合曼陀林、吉他與齊特琴。它與自動豎琴不同，無制音條；與音樂會齊特琴不同，無指板；名稱來自音色。
 
 ## 音色描述
 

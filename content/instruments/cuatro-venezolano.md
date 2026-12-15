@@ -8,7 +8,7 @@ family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 弦鳴｜321/322 魯特琴類／撥弦
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
-region_culture: 中東／歐洲／亞洲／美洲｜地區／文化圈
+region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 安地斯合奏
 verification_status: 已查證
@@ -20,7 +20,7 @@ youtube_ids: OxQ3cRGBmO0 STYDcGxquDs
 
 ## 介紹
 
-委內瑞拉四弦琴（Cuatro Venezolano）是四條單尼龍弦的撥弦魯特琴，屬弦鳴樂器，霍恩博斯特尔–薩克斯分類 321/322。其形狀與調音近似烏克麗麗，但演奏技術不同，最常見調音為 A、D、F♯、B。琴身設計便於刷弦，指板與面板齊平，上半面板常覆硬木護板。委內瑞拉及加勒比地區音樂家常以它作為節奏與和聲基礎，用於霍羅波（Joropo）、蓋塔（Gaita）、加列隆（Galerón）、卡利普索（calypso）、帕朗（parang）及荷屬小安地列斯的傳統音樂。
+委內瑞拉四弦琴（Cuatro Venezolano）是四條單尼龍弦的撥弦魯特琴，屬弦鳴樂器，霍恩博斯特爾–薩克斯分類 321/322。其形狀與調音近似烏克麗麗，但演奏技術不同，最常見調音為 A、D、F♯、B。琴身設計便於刷弦，指板與面板齊平，上半面板常覆硬木護板。委內瑞拉及加勒比地區音樂家常以它作為節奏與和聲基礎，用於霍羅波（Joropo）、蓋塔（Gaita）、加列隆（Galerón）、卡利普索（calypso）、帕朗（parang）及荷屬小安地列斯的傳統音樂。
 
 ## 聆聽示範
 

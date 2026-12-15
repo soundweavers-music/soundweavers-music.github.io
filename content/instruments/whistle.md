@@ -8,7 +8,7 @@ family_std: 管樂器類
 sound_hs: 421.221.11
 playing_method: 吹奏
 interface_tags: 
-region_culture: 全球／多地
+region_culture: 多地
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

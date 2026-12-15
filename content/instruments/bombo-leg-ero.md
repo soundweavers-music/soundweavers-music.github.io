@@ -8,7 +8,7 @@ family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211
 playing_method: 手拍／槌擊／皮膜振動
 interface_tags: 
-region_culture: 非洲／中東／亞洲／歐洲／美洲｜地區／文化圈
+region_culture: 非洲／中東｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
@@ -20,7 +20,7 @@ youtube_ids: jo6E56_eBbE
 
 ## 介紹
 
-邦博鼓（Bombo Legüero）是阿根廷鼓，屬膜鳴鼓類，霍恩博斯特尔—薩克斯分類211。鼓身以掏空原木製成，內部刮鑿，雙面鼓皮多取牛、羊、原駝等熟皮，因留毛而音色深沉；其名指稱可在一里格外聽見。它源自舊歐洲軍鼓，以鼓圈、皮條與環緊繃鼓面。演奏時懸於鼓手側邊，一臂搭鼓，手持軟頭槌與鼓棒交替擊打鼓面與木邊。它用於阿根廷民俗音樂，如薩姆巴、恰卡雷拉，並由 Los Chalchaleros、Tremor、Los Fronterizos、Carlos Rivero、Soledad Pastorutti、Mercedes Sosa等音樂人普及。
+邦博鼓（Bombo Legüero）是阿根廷鼓，屬膜鳴鼓類，霍恩博斯特爾—薩克斯分類211。鼓身以掏空原木製成，內部刮鑿，雙面鼓皮多取牛、羊、原駝等熟皮，因留毛而音色深沉；其名指稱可在一里格外聽見。它源自舊歐洲軍鼓，以鼓圈、皮條與環緊繃鼓面。演奏時懸於鼓手側邊，一臂搭鼓，手持軟頭槌與鼓棒交替擊打鼓面與木邊。它用於阿根廷民俗音樂，如薩姆巴、恰卡雷拉，並由 Los Chalchaleros、Tremor、Los Fronterizos、Carlos Rivero、Soledad Pastorutti、Mercedes Sosa等音樂人普及。
 
 ## 聆聽示範
 

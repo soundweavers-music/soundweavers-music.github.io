@@ -8,7 +8,7 @@ family_std: 鼓類
 sound_hs: 膜鳴｜21
 playing_method: 敲擊鼓面
 interface_tags: 
-region_culture: 全球／多地｜單一地區／文化圈
+region_culture: 多地｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

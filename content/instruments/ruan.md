@@ -12,7 +12,7 @@ region_culture: 中國／東亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：英文維基：Chinese plucked string instrument；全文：plucked string (弹拨
+issue_note: 分類查證：弦鳴；依據：英文維基：Chinese plucked string instrument；全文：plucked string (彈撥
 source_url: https://soundweavers-music.github.io/instruments/ruan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Picture_of_Ruanjian.jpg/500px-Picture_of_Ruanjian.jpg
 youtube_ids: S9cbs6oSyxU g4sewPWjTn8

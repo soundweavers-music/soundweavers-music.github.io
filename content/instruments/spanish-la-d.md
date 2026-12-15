@@ -8,7 +8,7 @@ family_std: 短頸魯特琴
 sound_hs: Chordophone／弦鳴樂器
 playing_method: 撥弦
 interface_tags: 
-region_culture: 中東／歐洲／亞洲／美洲｜地區／文化圈
+region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

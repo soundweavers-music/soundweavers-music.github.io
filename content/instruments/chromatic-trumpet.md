@@ -5,7 +5,7 @@ subcategory: 號角與唇振
 title_zh: 半音小號
 title_original: Chromatic trumpet
 family_std: 管樂器類
-sound_hs: 4 气鳴樂器
+sound_hs: 4 氣鳴樂器
 playing_method: 吹奏
 interface_tags: 
 region_culture: 中東／地中海地區｜地區／文化圈

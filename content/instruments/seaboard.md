@@ -8,7 +8,7 @@ family_std: MPE 表情鍵盤
 sound_hs: 複合／電鳴｜Electrophone／電鳴與複合鍵盤
 playing_method: 觸控滑動
 interface_tags: 鍵盤／按鍵、觸控
-region_culture: 英國／全球｜現代／電子音樂
+region_culture: 英國｜現代／電子音樂
 listening_sound_tags: 連續音高、壓力、電子聲身體化｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 體鳴｜121.2
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
-region_culture: 亞洲／歐洲／中東／全球
+region_culture: 亞洲／歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證

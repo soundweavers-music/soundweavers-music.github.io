@@ -8,7 +8,7 @@ family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 弦鳴｜322.222
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 踏板
-region_culture: 非洲／歐洲／亞洲／美洲｜地區／文化圈
+region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

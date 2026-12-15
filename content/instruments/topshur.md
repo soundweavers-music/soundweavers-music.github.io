@@ -2,7 +2,7 @@
 class_code: A2
 frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
-title_zh: 托布秀尔
+title_zh: 托布秀爾
 title_original: Topshur
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 321.321

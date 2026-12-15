@@ -8,7 +8,7 @@ family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421 邊棱氣鳴／無簧笛類
 playing_method: 吹奏／端吹／橫吹／容器共鳴
 interface_tags: 
-region_culture: 全球／多地
+region_culture: 多地
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

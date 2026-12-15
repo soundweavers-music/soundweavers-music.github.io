@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林巴風琴
 title_original: Marimbaphone
 family_std: 體鳴打擊樂器類
-sound_hs: 1 体鳴樂器
+sound_hs: 1 體鳴樂器
 playing_method: 敲擊／搖晃／撥彈
 interface_tags: 
 region_culture: 美洲／北美｜單一地區／文化圈

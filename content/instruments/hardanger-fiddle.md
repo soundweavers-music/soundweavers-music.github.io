@@ -2,7 +2,7 @@
 class_code: A2
 frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
-title_zh: 哈当厄小提琴
+title_zh: 哈當厄小提琴
 title_original: Hardanger Fiddle
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 弦鳴｜321.322-71

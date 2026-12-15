@@ -24,7 +24,7 @@ youtube_ids: FbN0w2PpW4o l41clwwXTkE
 
 ## 聆聽示範
 
-沃日山區撥弦琴見於法國沃日山區的传统撥弦音樂，在 Jean-François Dutertre、Christophe Toussaint 與普隆比耶爾萊班沃日山區撥弦琴協會的錄音中可聽見。演奏者通常坐著，將琴置於桌面或腿上，以撥片、鵝羽管或拇指撥奏，也可用指彈、擊弦或弓拉。
+沃日山區撥弦琴見於法國沃日山區的傳統撥弦音樂，在 Jean-François Dutertre、Christophe Toussaint 與普隆比耶爾萊班沃日山區撥弦琴協會的錄音中可聽見。演奏者通常坐著，將琴置於桌面或腿上，以撥片、鵝羽管或拇指撥奏，也可用指彈、擊弦或弓拉。
 
 ## 歷史背景
 

@@ -24,7 +24,7 @@ youtube_ids: QW84zVJKq78 0Ue4RbnYuxY
 
 ## 聆聽示範
 
-法竹笛常见于吹禅场合，用于禅修中的吹奏；传统本曲的演奏通常只由高水平尺八演奏者尝试，因吹奏与指法需大幅调整。由于乐器多不依标准音阶调音，较少与其他乐器合奏。可留意 Watazumi Doso、Nishimura Koku、Atsuya Okuda等演奏者。
+法竹笛常見于吹禪場合，用于禪修中的吹奏；傳統本曲的演奏通常只由高水平尺八演奏者嘗試，因吹奏與指法需大幅調整。由于樂器多不依標准音階調音，較少與其他樂器合奏。可留意 Watazumi Doso、Nishimura Koku、Atsuya Okuda等演奏者。
 
 ## 歷史背景
 

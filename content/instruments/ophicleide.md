@@ -8,7 +8,7 @@ family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.21
 playing_method: 唇振吹奏
 interface_tags: 
-region_culture: 歐洲／全球
+region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

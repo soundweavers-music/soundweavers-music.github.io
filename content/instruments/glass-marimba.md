@@ -5,10 +5,10 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃馬林巴琴
 title_original: Glass Marimba
 family_std: 體鳴打擊樂器類
-sound_hs: 1 体鳴樂器
+sound_hs: 1 體鳴樂器
 playing_method: 敲擊／搖晃／撥彈
 interface_tags: 
-region_culture: 非洲／全球
+region_culture: 非洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
