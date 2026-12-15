@@ -163,5 +163,20 @@
  "新增《聖誕，輕輕彈》：以烏克麗麗為核心的十首原創聖誕純音樂": "New album 《聖誕，輕輕彈》: ten original Christmas instrumentals built around the ukulele",
  "新增《織一場聖誕：鐘聲捎來的禮物》：手鐘、曼陀林、烏克麗麗串起從晨鐘到夜晚的一天": "New album 《織一場聖誕：鐘聲捎來的禮物》: handbells, mandolin, and ukulele carry a day from morning bells to evening",
  "三張新作都已上架 KKBOX，卡片上的 KKBOX 按鈕可以直接連過去": "All three new works are live on KKBOX; the KKBOX button on each card opens it",
- "封面已經補上（取自官方影片的專輯圖），Apple Music／Spotify／YouTube Music 的連結等上架後再加": "Covers are in place, taken from the official album artwork; Apple Music / Spotify / YouTube Music links will follow once those platforms list the albums"
+ "封面已經補上（取自官方影片的專輯圖），Apple Music／Spotify／YouTube Music 的連結等上架後再加": "Covers are in place, taken from the official album artwork; Apple Music / Spotify / YouTube Music links will follow once those platforms list the albums",
+ "樂器資料回頭複核：38 件分類與查證狀態修正": "Instrument data re-checked: 38 classifications and verification labels corrected",
+ "依外部稽核建議逐件複核 58 件樂器，先修正其中 38 件的分類與 Hornbostel–Sachs 編號，並把查證標籤改成與頁面實際狀態相符。": "Following an outside audit, we re-checked 58 instruments, corrected the classification and Hornbostel–Sachs number on 38 of them, and made the verification labels match what the pages actually show.",
+ "阿卡丁達木琴、阿馬丁達木琴原本歸在弦樂器，改回鼓與打擊樂器；雷鳴管、sansula 也從吹管類移回打擊類": "Akadinda and amadinda were filed under chordophones; they are back under drums and percussion, as are the thunder tube and the sansula, which had been filed as wind instruments",
+ "35 件的 Hornbostel–Sachs 欄位原本是「11/12 定音體鳴／鑼鐘木琴石琴系統」這類混著中文說明的暫填值，改成可查證的編號，例如阿卡丁達 111.212、塔鐘琴 111.242.222、交叉弦豎琴 322.212.2": "Thirty-five Hornbostel–Sachs fields held placeholders mixed with Chinese notes; they now carry checkable numbers, e.g. akadinda 111.212, carillon 111.242.222, cross-strung harp 322.212.2",
+ "演奏方式與操作介面同步改寫：玻璃弦琴是鍵盤帶動布包木槌、丹塔爾是馬蹄形金屬敲棒，不再沿用「撥奏／擦奏／擊弦（待細分）」的套版文字": "Playing method and interface text were rewritten to match: the glasschord is played by a keyboard driving cloth-covered hammers, the dhantal by a horseshoe-shaped metal striker, no longer the boilerplate “plucked / bowed / struck (to be subdivided)”",
+ "6 件地區欄位原本掛著「東南亞／東亞／非洲／歐洲／全球」這種全選模板，收窄到實際起源地或使用地": "Six region fields listed four or five continents at once; they now name where the instrument actually comes from or is used",
+ "Hornbostel–Sachs 還查不到權威編號的頁面，標籤由「已查證」改為「已查證（部分欄位待補）」": "Pages whose Hornbostel–Sachs number has no authoritative source moved from “verified” to “verified, some fields pending”",
+ "全站 826 件：768 件完成查證、51 件部分欄位待補、7 件待考": "Of 826 entries: 768 verified, 51 with some fields pending, 7 still unconfirmed",
+ "雷鳴管的彈簧體鳴編號查無可靠來源，寧可標「待確認」也不硬寫一個不存在的分類號": "No reliable source gives a classification for the thunder tube's shaken spring, so it stays “to be confirmed” rather than invented",
+ "烏克麗麗 6 張歌曲練習圖把 Markdown 的粗體與換行記號畫成文字，已重繪": "Six ukulele song diagrams showed Markdown bold and line-break marks as literal text; they have been redrawn",
+ "DAW 第 17 堂的反斜線讓粗體解析失效，後半句外露，已修": "A backslash in DAW lesson 17 broke bold parsing and left half a sentence exposed; fixed",
+ "錄音後製第 16 堂把 Waves API 2500 列為 EQ 插件；API 2500 是總線壓縮器，改為 API 550": "Recording lesson 16 listed the Waves API 2500 as an EQ plug-in; the API 2500 is a bus compressor, so it now reads API 550",
+ "樂理第 13 章多餘的粗體標記造成句子外露，已修": "A stray bold marker in theory chapter 13 exposed part of a sentence; fixed",
+ "合併、改名與移出計數共 19 件，要等舊網址轉址做好才動，避免外部連結失效": "Nineteen entries still need merging, renaming or removal from the count; those wait until old URLs can redirect, so outside links keep working",
+ "其餘 3,000 多筆待查證項目會分批處理": "The remaining 3,000-plus items to check will be handled in batches"
 }
