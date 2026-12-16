@@ -194,5 +194,6 @@
  "依外部稽核建議逐件複核 58 件樂器，修正分類與 Hornbostel–Sachs 編號、把查證標籤改成與頁面實際狀態相符，合併同名樂器、把分類頁與零件頁移出樂器總數，並把曼陀林 22 章拆成 45 章。": "Following an outside audit we re-checked 58 instruments, corrected their classification and Hornbostel–Sachs numbers, made the verification labels match the pages, merged entries that were the same instrument, moved classification and part pages out of the instrument count, and split the mandolin course from 22 into 45 chapters.",
  "曼陀林拆章": "Mandolin split",
  "每章控制在 3,000–5,000 字，原本近 10,000 字的長章不再需要一次讀完": "Each chapter now runs 3,000–5,000 characters, so the near-10,000-character chapters no longer have to be read in one sitting",
- "題庫與查證來源跟著原本的章節走，沒有遺失；建議時數改為取最近半小時，全站總時數由 138 小時校正為 134 小時": "Quizzes and sources stayed with the chapter they belong to and nothing was lost. Suggested hours now round to the nearest half hour, which corrects the site-wide total from 138 to 134 hours"
+ "題庫與查證來源跟著原本的章節走，沒有遺失；建議時數改為取最近半小時，全站總時數由 138 小時校正為 134 小時": "Quizzes and sources stayed with the chapter they belong to and nothing was lost. Suggested hours now round to the nearest half hour, which corrects the site-wide total from 138 to 134 hours",
+ "52 件撥弦、擊弦與打擊樂器移除誤標的「鍵盤」介面，49 件演奏方式由「待細分」補成實際動作": "Fifty-two plucked, struck and percussion instruments lost the incorrect “keyboard” interface tag, and 49 playing-method fields were filled in with the real action instead of “to be subdivided”"
 }
