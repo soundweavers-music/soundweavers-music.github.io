@@ -30,7 +30,7 @@ source_url: https://soundweavers-music.github.io/instruments/malimbe-tanzania/
 
 ## 樂器材質
 
-舌片多為金屬（現代常見彈簧鋼或回收金屬），亦有竹製；固定舌片的板或箱體為木材，共鳴箱大小不一。其餘構造細節來源未載明。
+舌片多為金屬（現代常見彈簧鋼或回收金屬），亦有竹製；固定舌片的板或箱體為木材，共鳴箱大小不一。
 
 ## 教學
 

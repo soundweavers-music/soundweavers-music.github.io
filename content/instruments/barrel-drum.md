@@ -19,7 +19,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Thai_taphon.jpg
 
 ## 介紹
 
-桶鼓是一類膜鳴樂器，來源引用 H-S 編號 534m；構造為桶形鼓身、中段鼓起，可單面開口或兩端蒙皮。分布涵蓋非洲、中東、亞洲、歐洲與美洲，例子包括越南 trong chau、布吉納法索莫西族 bendre，以及韓國 buk、古巴 conga、印度 dholak、泰國 taphon、印尼 kendhang、中國 tanggu。來源未載具體演奏方式與使用場合。
+桶鼓是一類膜鳴樂器，來源引用 H-S 編號 534m；構造為桶形鼓身、中段鼓起，可單面開口或兩端蒙皮。分布涵蓋非洲、中東、亞洲、歐洲與美洲，例子包括越南 trong chau、布吉納法索莫西族 bendre，以及韓國 buk、古巴 conga、印度 dholak、泰國 taphon、印尼 kendhang、中國 tanggu。
 
 ## 聆聽示範
 ## 歷史背景
