@@ -36,7 +36,7 @@ youtube_ids: iMl21NSXCZs Rdcj48NSjQw
 
 ## 樂器材質
 
-早期電子樂器中，Elisha Gray的 Musical Telegraph 使用鋼製簧片，由電磁鐵使其振動；後期型號並含在磁場中振動的振膜。Denis d'or 鍵盤具七百條以上弦，clavecin électrique 具撥子，但來源未載明弦與撥子材質。其餘電子樂器的琴身、發聲體與其他部件材質，來源未載明。
+早期電子樂器中，Elisha Gray的 Musical Telegraph 使用鋼製簧片，由電磁鐵使其振動；後期型號並含在磁場中振動的振膜。Denis d'or 鍵盤具七百條以上弦，clavecin électrique 具撥子。
 
 ## 教學
 
