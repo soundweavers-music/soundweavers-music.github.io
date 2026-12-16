@@ -6,7 +6,7 @@ title_zh: 豬膀胱提琴
 title_original: Bladder fiddle
 family_std: 擦弦、鍵控與輪弦家族
 sound_hs: 321.321-7
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 弓擦
 interface_tags: 弓
 region_culture: 歐洲和美洲｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

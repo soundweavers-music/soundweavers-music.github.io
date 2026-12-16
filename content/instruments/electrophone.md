@@ -6,7 +6,7 @@ title_zh: 電子樂器
 title_original: Electrophone
 family_std: 電聲改造樂器家族
 sound_hs: 53
-playing_method: 按鍵／控制器／電子控制（待細分）
+playing_method: 電子拾音／擴音
 interface_tags: 
 region_culture: 歐洲／美洲
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

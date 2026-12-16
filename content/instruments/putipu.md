@@ -6,7 +6,7 @@ title_zh: 普蒂普鼓
 title_original: Putipù
 family_std: 鼓皮與鼓類家族
 sound_hs: 23
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 敲擊鼓面
 interface_tags: 
 region_culture: 義大利南部／地中海地區｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

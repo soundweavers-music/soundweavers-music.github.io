@@ -6,7 +6,7 @@ title_zh: 庫賓琴
 title_original: Kubing
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 撥奏簧片，口腔共鳴
 interface_tags: 
 region_culture: 菲律賓及東南亞｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

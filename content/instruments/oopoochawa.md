@@ -6,7 +6,7 @@ title_zh: Oopoochawa（暫譯）
 title_original: Oopoochawa
 family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 待確認
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 搖奏／敲擊
 interface_tags: 
 region_culture: 非洲｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

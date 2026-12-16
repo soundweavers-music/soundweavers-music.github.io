@@ -6,7 +6,7 @@ title_zh: 竹製裂鼓
 title_original: Agung a tamlang
 family_std: 鼓皮與鼓類家族
 sound_hs: 111.243
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 敲擊鼓面
 interface_tags: 
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

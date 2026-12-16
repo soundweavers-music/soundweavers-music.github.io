@@ -7,7 +7,7 @@ title_original: Khim
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
 playing_method: 撥弦／擊弦／按鍵擊弦
-interface_tags: 鍵盤／按鍵
+interface_tags: 
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 

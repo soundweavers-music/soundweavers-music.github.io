@@ -6,7 +6,7 @@ title_zh: 伯林巴烏琴
 title_original: Berimbau
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 311.121.221
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 以棒擊弦，鐵片搖響
 interface_tags: 弓
 region_culture: 非洲（安哥拉）／巴西｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

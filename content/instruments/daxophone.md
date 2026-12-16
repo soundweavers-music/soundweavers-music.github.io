@@ -6,7 +6,7 @@ title_zh: 達克索風琴
 title_original: Daxophone
 family_std: 電聲改造樂器家族
 sound_hs: 132.1
-playing_method: 按鍵／控制器／電子控制（待細分）
+playing_method: 弓擦木片
 interface_tags: 
 region_culture: 德國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

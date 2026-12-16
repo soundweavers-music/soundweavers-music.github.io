@@ -6,7 +6,7 @@ title_zh: 卡古爾鼓
 title_original: Kagul
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 112.2
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 刮奏竹管
 interface_tags: 鼓槌
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

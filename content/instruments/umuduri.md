@@ -6,7 +6,7 @@ title_zh: 烏姆杜裡琴
 title_original: Umuduri
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 311.111
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 撥弦
 interface_tags: 弓
 region_culture: 東非（布隆迪／盧旺達）｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

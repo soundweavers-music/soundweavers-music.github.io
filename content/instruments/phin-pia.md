@@ -7,7 +7,7 @@ title_original: Phin Pia
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 311.221
 playing_method: 撥弦／擊弦／按鍵擊弦
-interface_tags: 鍵盤／按鍵
+interface_tags: 
 region_culture: 亞洲／泰國北部
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 

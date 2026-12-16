@@ -6,7 +6,7 @@ title_zh: 巴班迪爾鑼
 title_original: Babendil
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 111.241.1
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 敲擊
 interface_tags: 
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

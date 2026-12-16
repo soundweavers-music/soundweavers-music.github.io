@@ -7,7 +7,7 @@ title_original: Hummel
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
 playing_method: 撥弦／擊弦／按鍵擊弦
-interface_tags: 鍵盤／按鍵、撥片
+interface_tags: 撥片
 region_culture: 瑞典／北歐｜區域／多國
 listening_sound_tags: 持續音、鄉村舞曲、木質簡樸感｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 

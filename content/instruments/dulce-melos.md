@@ -6,7 +6,7 @@ title_zh: 甜蜜琴
 title_original: Dulce melos
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 待確認
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 按鍵帶動小槌擊弦
 interface_tags: 鍵盤／按鍵、琴槌
 region_culture: 歐洲（中世紀歐洲）｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

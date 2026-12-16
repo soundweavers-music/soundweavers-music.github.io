@@ -6,7 +6,7 @@ title_zh: 紙梳
 title_original: Comb and paper
 family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 241
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 哼唱使紙膜振動
 interface_tags: 
 region_culture: 多地
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

@@ -7,7 +7,7 @@ title_original: Xylophone
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.212
 playing_method: 敲擊／搖奏／材料共鳴
-interface_tags: 鍵盤／按鍵
+interface_tags: 
 region_culture: 亞洲／東南亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏

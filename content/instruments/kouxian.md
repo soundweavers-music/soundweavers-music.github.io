@@ -6,7 +6,7 @@ title_zh: 口弦
 title_original: Kouxian
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 121.2
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 撥奏簧片
 interface_tags: 
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

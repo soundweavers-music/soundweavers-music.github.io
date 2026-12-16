@@ -7,7 +7,7 @@ title_original: Gottuvadyam
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
 playing_method: 撥弦／擊弦／按鍵擊弦
-interface_tags: 鍵盤／按鍵
+interface_tags: 
 region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 

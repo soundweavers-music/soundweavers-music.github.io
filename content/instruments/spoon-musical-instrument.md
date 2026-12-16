@@ -6,7 +6,7 @@ title_zh: 勺子
 title_original: Spoon (musical instrument)
 family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 111.141
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 搖奏／敲擊
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

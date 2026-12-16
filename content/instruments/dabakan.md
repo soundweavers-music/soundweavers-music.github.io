@@ -6,7 +6,7 @@ title_zh: 達巴幹鼓
 title_original: Dabakan
 family_std: 鼓皮與鼓類家族
 sound_hs: 211.261.2
-playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
+playing_method: 敲擊鼓面
 interface_tags: 
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

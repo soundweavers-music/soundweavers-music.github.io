@@ -6,7 +6,7 @@ title_zh: 低音薩魯梭風
 title_original: Bass sarrusophone
 family_std: 電聲改造樂器家族
 sound_hs: 422.112
-playing_method: 按鍵／控制器／電子控制（待細分）
+playing_method: 吹奏（簧片）
 interface_tags: 
 region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

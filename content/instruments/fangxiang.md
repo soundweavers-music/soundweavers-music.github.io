@@ -6,7 +6,7 @@ title_zh: 方響
 title_original: Fangxiang
 family_std: 電聲改造樂器家族
 sound_hs: 111.222
-playing_method: 按鍵／控制器／電子控制（待細分）
+playing_method: 敲擊
 interface_tags: 
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

@@ -6,7 +6,7 @@ title_zh: 三線
 title_original: Sanshin
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 321.312-6
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 撥弦
 interface_tags: 
 region_culture: 琉球國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 托布秀爾
 title_original: Topshur
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 321.321
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 撥弦
 interface_tags: 
 region_culture: 蒙古（西蒙古／衛拉特地區）｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

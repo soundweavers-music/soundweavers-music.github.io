@@ -6,7 +6,7 @@ title_zh: 一弦日本式琴（Japanese fiddle）
 title_original: Japanese fiddle
 family_std: 英美音樂廳單弦弓擦樂器、phonofiddle 前身
 sound_hs: 321.3-71
-playing_method: 撥奏／擦奏／擊弦（待細分）
+playing_method: 弓擦
 interface_tags: 
 region_culture: 歐洲／英國／美洲／美國｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
