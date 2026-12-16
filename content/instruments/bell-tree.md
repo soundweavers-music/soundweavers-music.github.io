@@ -27,7 +27,7 @@ youtube_ids: tdLtlwUsjHA F4aAfHWjc7Q
 
 ## 歷史背景
 
-※本段來源不足，待補考：來源未提供起源、發展、傳播與重要變化，僅記載現代音樂中的使用。Chick Corea與其樂團Return To Forever在專輯Hymn of the Seventh Galaxy偶爾使用樹鈴，Santana亦曾使用。Isaac Howie有時在作品中使用。搖滾樂團America在1975年專輯Hearts的歌曲「Bell Tree」使用；Rush的Neil Peart在1978年專輯Hemispheres的歌曲「The Trees」使用，並見於該曲官方音樂錄影帶與現場專輯Exit... Stage Left。
+※此段資料有限：僅見樹鈴在現代音樂中的使用。Chick Corea與其樂團Return To Forever在專輯Hymn of the Seventh Galaxy偶爾使用樹鈴，Santana亦曾使用。Isaac Howie有時在作品中使用。搖滾樂團America在1975年專輯Hearts的歌曲「Bell Tree」使用；Rush的Neil Peart在1978年專輯Hemispheres的歌曲「The Trees」使用，並見於該曲官方音樂錄影帶與現場專輯Exit... Stage Left。
 
 ## 音色描述
 
@@ -35,7 +35,7 @@ youtube_ids: tdLtlwUsjHA F4aAfHWjc7Q
 
 ## 樂器材質
 
-樹鈴的發聲體為金屬製倒置碗，垂直嵌套於一根豎直棒上；來源僅明確指出碗為金屬，未載明棒、支架或其他部件材質。演奏時以三角鐵槌、鐘琴槌或木琴槌滑動，槌頭材質亦未說明。Hornbostel–Sachs 編號 111.242.221，屬體鳴敲擊樂器。
+樹鈴的發聲體為金屬製的倒置碗，垂直嵌套在一根豎直棒上。演奏時以三角鐵槌、鐘琴槌或木琴槌滑動。Hornbostel–Sachs 編號 111.242.221，屬體鳴敲擊樂器。
 
 ## 教學
 
