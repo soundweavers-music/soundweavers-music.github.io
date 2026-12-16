@@ -195,5 +195,7 @@
  "曼陀林拆章": "Mandolin split",
  "每章控制在 3,000–5,000 字，原本近 10,000 字的長章不再需要一次讀完": "Each chapter now runs 3,000–5,000 characters, so the near-10,000-character chapters no longer have to be read in one sitting",
  "題庫與查證來源跟著原本的章節走，沒有遺失；建議時數改為取最近半小時，全站總時數由 138 小時校正為 134 小時": "Quizzes and sources stayed with the chapter they belong to and nothing was lost. Suggested hours now round to the nearest half hour, which corrects the site-wide total from 138 to 134 hours",
- "52 件撥弦、擊弦與打擊樂器移除誤標的「鍵盤」介面，49 件演奏方式由「待細分」補成實際動作": "Fifty-two plucked, struck and percussion instruments lost the incorrect “keyboard” interface tag, and 49 playing-method fields were filled in with the real action instead of “to be subdivided”"
+ "52 件撥弦、擊弦與打擊樂器移除誤標的「鍵盤」介面，49 件演奏方式由「待細分」補成實際動作": "Fifty-two plucked, struck and percussion instruments lost the incorrect “keyboard” interface tag, and 49 playing-method fields were filled in with the real action instead of “to be subdivided”",
+ "647 句「來源未載明…」這類編輯語言改寫：只講資料缺口的句子刪掉，帶事實的改寫成讀者語述，全站內文不再出現這種寫法": "Rewrote 647 sentences of editorial language of the “the source does not record…” kind: sentences that only talked about missing data were dropped, and those that carried facts were rewritten for readers. The instrument text no longer uses that voice",
+ "內文改寫": "Text rewrite"
 }
