@@ -1,5 +1,11 @@
 # **第 06 堂：Gain Staging：訊號增益階段與 Headroom 管理**
 
+> **本堂學習目標**
+> 1. 說明 Gain Staging 在訊號鏈各階段的意義。
+> 2. 比較類比與數位在 Headroom 觀念上的差異。
+> 3. 將錄音電平控制在 -18 dBFS 到 -12 dBFS 之間。
+> 4. 使用 VU Meter 與 dBFS Meter 觀察兩種不同的電平視角。
+
 ## 一、什麼是 Gain Staging？
 
 Gain Staging（增益階段管理）是錄音與混音中最基本卻最常被忽略的核心觀念。它指的是在音訊訊號從源頭（麥克風、樂器 DI）一路通過前級、類比／數位轉換器、DAW 內的每一軌道、插入的每顆插件、aux send／return，最終抵達 master bus 的過程中，**在每一個環節控制訊號的電平大小**，確保訊號既不 clipping（削波），也不低到被噪聲淹沒。
