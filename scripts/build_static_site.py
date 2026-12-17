@@ -459,22 +459,6 @@ def en_url_for(dir_path: str) -> str:
     return "/en/%s" % (d + "/" if d else "")
 
 
-_MANDOLIN_URLS = None
-
-
-def _mandolin_url_map() -> dict:
-    """舊章號（英文版仍用）→ 新中文章 slug；讀 content/redirects.json，只讀一次。"""
-    global _MANDOLIN_URLS
-    if _MANDOLIN_URLS is None:
-        _MANDOLIN_URLS = {}
-        path = BASE_DIR / "content" / "redirects.json"
-        if path.exists():
-            for k, v in json.loads(path.read_text(encoding="utf-8")).items():
-                if k.startswith("mandolin/"):
-                    _MANDOLIN_URLS[int(k.split("/")[1])] = v.split("/")[-1]
-    return _MANDOLIN_URLS
-
-
 def zh_url_for(en_dir: str) -> str:
     """英文版路徑 → 中文版路徑（en_url_for 的反函數）。
 
@@ -495,10 +479,6 @@ def zh_url_for(en_dir: str) -> str:
         slug, n = m.group(1), int(m.group(2))
         if slug in {"vocal", "digitalmusic"}:
             return "/%s/%d/" % (slug, n)
-        if slug == "mandolin":
-            # 2026-12-15 拆章：英文仍是舊的 22 章，中文已改成 45 章的 chNN
-            target = _mandolin_url_map().get(n, "ch%02d" % n)
-            return "/%s/%s/" % (slug, target)
         return "/%s/ch%02d/" % (slug, n)
     return "/" + (d + "/" if d else "")
 

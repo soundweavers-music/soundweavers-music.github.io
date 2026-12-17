@@ -198,5 +198,7 @@
  "52 件撥弦、擊弦與打擊樂器移除誤標的「鍵盤」介面，49 件演奏方式由「待細分」補成實際動作": "Fifty-two plucked, struck and percussion instruments lost the incorrect “keyboard” interface tag, and 49 playing-method fields were filled in with the real action instead of “to be subdivided”",
  "647 句「來源未載明…」這類編輯語言改寫：只講資料缺口的句子刪掉，帶事實的改寫成讀者語述，全站內文不再出現這種寫法": "Rewrote 647 sentences of editorial language of the “the source does not record…” kind: sentences that only talked about missing data were dropped, and those that carried facts were rewritten for readers. The instrument text no longer uses that voice",
  "內文改寫": "Text rewrite",
- "347 句「來源指出／來源記載／來源提到」的轉述語氣也改寫成直述，內文只剩「名稱來源」「靈感來源」這類語源用法": "Another 347 sentences of attribution (“the source notes / mentions…”) were rewritten as direct statements; only word-origin uses such as “the origin of the name” remain in the text"
+ "347 句「來源指出／來源記載／來源提到」的轉述語氣也改寫成直述，內文只剩「名稱來源」「靈感來源」這類語源用法": "Another 347 sentences of attribution (“the source notes / mentions…”) were rewritten as direct statements; only word-origin uses such as “the origin of the name” remain in the text",
+ "章內互相參照的章號（如「第 20 章的型號資料庫」「閱讀範圍 第 7 章至第 11 章」）一併改指新的 45 章編號": "In-text cross-references such as \"the model database in chapter 20\" or \"reading range: chapters 7 to 11\" now point to the new 45-chapter numbering",
+ "英文版曼陀林同步由 22 章拆成 45 章，章名與中文章號一一對應，中英文切換直接對到同一章": "The English mandolin course was split from 22 into 45 chapters to match the Chinese one chapter for chapter, so switching languages lands on the same chapter"
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the /mandolin/ section: index + 22 chapter pages.
+"""Build the /mandolin/ section: index + 45 chapter pages.
 
 Content comes from content/mandolin/*.md (produced by prepare_mandolin.py).
 Layout mirrors the vocal/digitalmusic course pages so the whole "學習" area
