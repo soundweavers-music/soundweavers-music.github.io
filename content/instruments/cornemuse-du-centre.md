@@ -24,7 +24,7 @@ youtube_ids: xWOQf7td5HM 28ndt17xgeY
 
 ## 聆聽示範
 
-中部法國風笛在波旁、貝里、涅韋爾內、莫凡等法國中部地區的傳統演奏中出現，同一調性可奏不同調式，例如二十英寸樂器可奏 D 大調、D 小調、D 混合利底亞。演奏時通常與無法改調的持續音配合，因此實際可奏的調性受限於主音或屬音；來源所列著名演奏者包括 Eric Montbel、Jean Blanchard、Robert Amyott、Julien Barbances。
+中部法國風笛在波旁、貝里、涅韋爾內、莫凡等法國中部地區的傳統演奏中出現，同一調性可奏不同調式，例如二十英寸樂器可奏 D 大調、D 小調、D 混合利底亞。演奏時通常與無法改調的持續音配合，因此實際可奏的調性受限於主音或屬音；著名演奏者包括 Eric Montbel、Jean Blanchard、Robert Amyott、Julien Barbances。
 
 ## 歷史背景
 

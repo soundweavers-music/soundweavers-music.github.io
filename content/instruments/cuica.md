@@ -28,7 +28,7 @@ youtube_ids: mmlK94QvwiA cCeVYdb8OjU
 
 ## 歷史背景
 
-奎卡鼓的起源存在爭議，來源指出不同說法將其追溯至被奴役的班圖人，也與安哥拉、西班牙及穆斯林貿易者有關的 pwita/kipuita等樂器相連。其結構與葡萄牙 sarronca、西班牙 zambomba、加泰隆尼亞 simbomba、巴利亞里 ximbomba 相同，顯示同類摩擦膜鳴樂器在這些地區存在。Hornbostel–Sachs 編號為 231.11。
+奎卡鼓的起源存在爭議：不同說法將其追溯至被奴役的班圖人，也與安哥拉、西班牙及穆斯林貿易者有關的 pwita/kipuita 等樂器相連。其結構與葡萄牙 sarronca、西班牙 zambomba、加泰隆尼亞 simbomba、巴利亞里 ximbomba 相同，顯示同類摩擦膜鳴樂器在這些地區存在。Hornbostel–Sachs 編號為 231.11。
 
 ## 音色描述
 

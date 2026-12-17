@@ -24,7 +24,7 @@ Chitarra Italiana 是義大利的撥弦樂器，發聲分類屬弦鳴。其外�
 
 ## 歷史背景
 
-義大利吉他為魯特形撥弦樂器，調音近似吉他，文藝復興時期在義大利常見。Renato Meucci 指出，「italiana」稱呼出現在平背的 chitarra alla spagnola 傳入義大利後，用以區分兩種版本。來源指出，它可能源自古代地中海的 panduras，並與北非 kwitra 有關。其低音變體 chitarrone 從13世紀至18世紀存在，後期較少；Laurence Wright 在1976年提到，chitarrone 意為「大吉他」，圓背，易被視為較小魯特，且在曼陀拉流行時偶爾與曼陀拉混淆。
+義大利吉他為魯特形撥弦樂器，調音近似吉他，文藝復興時期在義大利常見。Renato Meucci 指出，「italiana」稱呼出現在平背的 chitarra alla spagnola 傳入義大利後，用以區分兩種版本。它可能源自古代地中海的 panduras，並與北非 kwitra 有關。其低音變體 chitarrone 從13世紀至18世紀存在，後期較少；Laurence Wright 在1976年提到，chitarrone 意為「大吉他」，圓背，易被視為較小魯特，且在曼陀拉流行時偶爾與曼陀拉混淆。
 
 ## 音色描述
 

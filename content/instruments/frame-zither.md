@@ -24,7 +24,7 @@ youtube_ids: 1ox3M9fqpZU w9mxS6DBZIg
 
 ## 聆聽示範
 
-聆聽示範可參考來源所列錄音「Belly Harp」，收錄於《Folk Music of Liberia》（利比里亞民俗音樂）Folkways FE 4465 第二面第三首。此錄音呈現利比里亞民俗音樂場合中的框式箏演奏。
+聆聽示範可參考錄音「Belly Harp」，收錄於《Folk Music of Liberia》（利比里亞民俗音樂）Folkways FE 4465 第二面第三首。此錄音呈現利比里亞民俗音樂場合中的框式箏演奏。
 
 ## 歷史背景
 

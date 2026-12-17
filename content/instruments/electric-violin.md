@@ -24,7 +24,7 @@ youtube_ids: jvipPYFebWc XSs2cR2Tvuk
 
 ## 聆聽示範
 
-電小提琴可見於爵士、藍調、搖滾、流行、前衛、當代古典、金屬、嘻哈、電子、鄉村、新世紀與實驗音樂，也用於民謠搖滾、民謠金屬、現代音樂劇與愛爾蘭小提琴演奏。來源提及 Stuff Smith 與 Andrew Lloyd Webber《Whistle Down the Wind》等場合或作品。
+電小提琴可見於爵士、藍調、搖滾、流行、前衛、當代古典、金屬、嘻哈、電子、鄉村、新世紀與實驗音樂，也用於民謠搖滾、民謠金屬、現代音樂劇與愛爾蘭小提琴演奏。例如爵士小提琴家 Stuff Smith 的演奏，以及安德魯·洛伊·韋伯《Whistle Down the Wind》等作品。
 
 ## 歷史背景
 
