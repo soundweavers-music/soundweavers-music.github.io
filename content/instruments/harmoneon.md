@@ -24,7 +24,7 @@ youtube_ids: O7NwegzA2qs AVH9D1FfTZM
 
 ## 聆聽示範
 
-和聲手風琴為法國自由簧氣鳴樂器，Hornbostel–Sachs 編號 412.132。來源提到它設計為與交響樂團合奏，也曾以二重奏演出，主要在法國、荷蘭與德國使用。首次音樂會由 Monique Lecoq-Taupin 演奏 Mozart的 The Marriage of Figaro；Alain Abbot等法國作曲家曾為其寫作。
+和聲手風琴為法國自由簧氣鳴樂器，Hornbostel–Sachs 編號 412.132。它設計為與交響樂團合奏，也曾以二重奏演出，主要在法國、荷蘭與德國使用。首次音樂會由 Monique Lecoq-Taupin 演奏 Mozart的 The Marriage of Figaro；Alain Abbot等法國作曲家曾為其寫作。
 
 ## 歷史背景
 

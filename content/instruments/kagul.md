@@ -24,7 +24,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagul.jpg/500px
 ## 聆聽示範
 ## 歷史背景
 
-卡古爾鼓的起源年代未見於來源資料，但其作為菲律賓竹製刮奏鑼／裂鼓，已見於 Maguindanaon 與 Visayans等族群，並在 Maranao、Bukidnon、Banuwaen等族群中另有 tagutok、bantula、tagungtung、kuratung等名稱。其用途曾隨生活場合改變：Maguindanaon 與 Banuwaen 過去在稻田使用它，以聲音驅趕鳥類，此項用法已不再實踐；Maguindanaon 與 Bukidnon 原住民亦曾於社交場合用它奏出簡單舞蹈節奏，節奏多為單一模式，有時與另一模式結合。
+卡古爾鼓作為菲律賓竹製刮奏鑼／裂鼓，已見於 Maguindanaon 與 Visayans等族群，並在 Maranao、Bukidnon、Banuwaen等族群中另有 tagutok、bantula、tagungtung、kuratung等名稱。其用途曾隨生活場合改變：Maguindanaon 與 Banuwaen 過去在稻田使用它，以聲音驅趕鳥類，此項用法已不再實踐；Maguindanaon 與 Bukidnon 原住民亦曾於社交場合用它奏出簡單舞蹈節奏，節奏多為單一模式，有時與另一模式結合。
 
 ## 音色描述
 
