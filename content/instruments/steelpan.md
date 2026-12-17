@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 鋼鐵鼓（Steelpan）
 title_original: Steelpan
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
+sound_hs: 111.241.2
 playing_method: 敲擊／搖奏／材料共鳴
 interface_tags: 
 region_culture: 美洲／加勒比（千里達）

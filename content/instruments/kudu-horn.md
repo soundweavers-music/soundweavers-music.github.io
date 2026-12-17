@@ -5,7 +5,7 @@ subcategory: 號角與唇振
 title_zh: 庫杜號角
 title_original: Kudu Horn
 family_std: 唇振氣鳴、天然號角與銅管
-sound_hs: 423 唇振氣鳴／號角與銅管
+sound_hs: 423.121.2
 playing_method: 唇振吹奏
 interface_tags: 
 region_culture: 中東／歐洲

@@ -5,14 +5,14 @@ subcategory: 風箱與自由簧
 title_zh: 蓋塔笛/風笛
 title_original: Gaita
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜412/422 簧鳴與自由簧／單簧雙簧
+sound_hs: 待確認
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 西班牙／葡萄牙／拉丁美洲｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：非樂器／非單一樂器；依據：來源一與來源三顯示 Gaita 為消歧義頁；來源五列出多個不同樂器／類型（bagpipe、flute、hornpipe、；內文段落來源不足未改寫：音色描述、樂器材質
+issue_note: 分類查證：非樂器／非單一樂器；依據：來源一與來源三顯示 Gaita 為消歧義頁；來源五列出多個不同樂器／類型（bagpipe、flute、hornpipe、；內文段落來源不足未改寫：音色描述、樂器材質｜H-S 分類待確認：原群組候選無法對應單一標準編號
 source_url: https://soundweavers-music.github.io/instruments/gaita/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gaita_nafarra.jpg/500px-Gaita_nafarra.jpg
 youtube_ids: OJi-uKOlLV4 1ELybx8Efow

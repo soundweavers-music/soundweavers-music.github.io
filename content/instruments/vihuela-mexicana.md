@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 墨西哥維瑞拉琴
 title_original: Vihuela Mexicana
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321/322 魯特琴類／撥弦
+sound_hs: 321.322-5
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 中東／歐洲｜地區／文化圈

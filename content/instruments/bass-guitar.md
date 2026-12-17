@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 貝斯吉他
 title_original: Bass Guitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321/322 魯特琴類／撥弦
+sound_hs: 513
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 中東／歐亞

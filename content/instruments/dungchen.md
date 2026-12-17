@@ -5,7 +5,7 @@ subcategory: 號角與唇振
 title_zh: 藏傳長號
 title_original: Dungchen
 family_std: 唇振氣鳴、天然號角與銅管
-sound_hs: 423 唇振氣鳴／號角與銅管
+sound_hs: 423.121.12
 playing_method: 唇振吹奏
 interface_tags: 
 region_culture: 亞洲／西藏

@@ -5,7 +5,7 @@ subcategory: 平放弦與擊弦
 title_zh: 墨西哥揚琴
 title_original: Salterio Mexicano
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
-sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
+sound_hs: 314.122-5
 playing_method: 撥弦／擊弦／按鍵擊弦
 interface_tags: 琴槌
 region_culture: 美洲／墨西哥

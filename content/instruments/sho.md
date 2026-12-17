@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 笙（日本）
 title_original: Sho
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜412/422 簧鳴與自由簧／單簧雙簧
+sound_hs: 412.13
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 日本｜單一國家或文化源流

@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡吉塔
 title_original: Cajita
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
-sound_hs: 11 小型體鳴／搖奏刮奏敲奏
+sound_hs: 111.2
 playing_method: 搖奏／刮奏／敲擊／身體打擊
 interface_tags: 
 region_culture: 拉丁美洲

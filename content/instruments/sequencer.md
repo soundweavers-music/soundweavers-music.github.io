@@ -5,14 +5,14 @@ subcategory: 取樣與磁帶
 title_zh: 音序器
 title_original: Sequencer
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面
+sound_hs: 待確認
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述與來源五全文均指 music sequencer 為記錄、編輯、播放或控制音樂資訊的裝置或軟體，而非直接發聲的
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡述與來源五全文均指 music sequencer 為記錄、編輯、播放或控制音樂資訊的裝置或軟體，而非直接發聲的｜H-S 分類待確認：原群組候選無法對應單一標準編號
 source_url: https://soundweavers-music.github.io/instruments/sequencer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Yamaha_QY10.jpg/500px-Yamaha_QY10.jpg
 youtube_ids: fDEWodkztUo

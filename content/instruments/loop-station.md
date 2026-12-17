@@ -5,14 +5,14 @@ subcategory: 取樣與磁帶
 title_zh: 迴圈站
 title_original: Loop Station
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面
+sound_hs: 待確認
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱、踏板
 region_culture: 美洲／北美
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 
+verification_status: 已查證（部分欄位待補）
+issue_note:｜H-S 分類待確認：原群組候選無法對應單一標準編號 
 source_url: https://soundweavers-music.github.io/instruments/loop-station/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Boss_RC-50_Loop_Station.jpg/500px-Boss_RC-50_Loop_Station.jpg
 ---

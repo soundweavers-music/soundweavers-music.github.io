@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 海浪鼓
 title_original: Ocean Drum
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
-sound_hs: 11 小型體鳴／搖奏刮奏敲奏
+sound_hs: 211.3
 playing_method: 搖奏／刮奏／敲擊／身體打擊
 interface_tags: 
 region_culture: 歐洲／法國

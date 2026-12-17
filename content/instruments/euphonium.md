@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 上低音號
 title_original: Euphonium
 family_std: 唇振氣鳴、天然號角與銅管
-sound_hs: 423 唇振氣鳴／號角與銅管
+sound_hs: 423.232
 playing_method: 唇振吹奏
 interface_tags: 
 region_culture: 歐洲／德國

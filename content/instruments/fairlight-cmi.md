@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 費爾萊特CMI
 title_original: Fairlight CMI
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面
+sound_hs: 544
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 澳洲／全球取樣器文化

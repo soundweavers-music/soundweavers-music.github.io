@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 陶笛
 title_original: Ocarina
 family_std: 無簧吹管、長音與氣息樂器
-sound_hs: 421 邊棱氣鳴／無簧笛類
+sound_hs: 421.221.422
 playing_method: 吹奏／端吹／橫吹／容器共鳴
 interface_tags: 
 region_culture: 多地

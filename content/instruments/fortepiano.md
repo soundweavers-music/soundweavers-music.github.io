@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 早期鋼琴
 title_original: Fortepiano
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面
+sound_hs: 314.122-4-8
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／義大利

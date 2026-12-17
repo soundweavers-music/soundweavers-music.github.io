@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 二弦
 title_original: Erxian
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.3 擦弦／輪弦／提琴家族
+sound_hs: 321.313-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 中國／廣東

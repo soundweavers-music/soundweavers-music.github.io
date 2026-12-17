@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 巴西橫笛
 title_original: Pífano
 family_std: 無簧吹管、長音與氣息樂器
-sound_hs: 421 邊棱氣鳴／無簧笛類
+sound_hs: 421.121.12
 playing_method: 吹奏／端吹／橫吹／容器共鳴
 interface_tags: 
 region_culture: 亞洲／歐洲

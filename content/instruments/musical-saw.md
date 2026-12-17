@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 鋸琴
 title_original: Musical saw
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
+sound_hs: 132.1
 playing_method: 敲擊／搖奏／材料共鳴
 interface_tags: 
 region_culture: 美洲／北美

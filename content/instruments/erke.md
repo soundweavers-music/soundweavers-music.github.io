@@ -5,7 +5,7 @@ subcategory: 號角與唇振
 title_zh: 埃爾克角號
 title_original: Erke
 family_std: 唇振氣鳴、天然號角與銅管
-sound_hs: 423 唇振氣鳴／號角與銅管
+sound_hs: 423.121.11
 playing_method: 唇振吹奏
 interface_tags: 
 region_culture: 中東／歐洲

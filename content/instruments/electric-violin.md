@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 電小提琴
 title_original: Electric Violin
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.3 擦弦／輪弦／提琴家族
+sound_hs: 513
 playing_method: 弓擦／輪擦
 interface_tags: 弓、拾音／擴音
 region_culture: 美洲／北美

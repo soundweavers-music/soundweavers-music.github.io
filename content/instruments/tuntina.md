@@ -5,7 +5,7 @@ subcategory: 平放弦與擊弦
 title_zh: 印度單弦樂器
 title_original: Tuntina
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
-sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
+sound_hs: 311.2
 playing_method: 撥弦／擊弦／按鍵擊弦
 interface_tags: 
 region_culture: 亞洲／南亞（孟加拉、印度東部、尼泊爾）

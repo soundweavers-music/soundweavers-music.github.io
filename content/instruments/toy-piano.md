@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 玩具鋼琴
 title_original: Toy piano
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
-sound_hs: 12 體鳴／舌片琴／金屬共鳴
+sound_hs: 111.222
 playing_method: 手敲／拇指撥片／近身共鳴
 interface_tags: 撥片
 region_culture: 美洲／北美

@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林布拉
 title_original: Marímbula
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
-sound_hs: 12 體鳴／舌片琴／金屬共鳴
+sound_hs: 122.12
 playing_method: 手敲／拇指撥片／近身共鳴
 interface_tags: 撥片
 region_culture: 非洲／亞洲／現代療癒與街頭音樂

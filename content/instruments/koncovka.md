@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 斯洛伐克竹笛
 title_original: Koncovka
 family_std: 無簧吹管、長音與氣息樂器
-sound_hs: 421 邊棱氣鳴／無簧笛類
+sound_hs: 421.221.11
 playing_method: 吹奏／端吹／橫吹／容器共鳴
 interface_tags: 指孔
 region_culture: 歐洲／斯洛伐克

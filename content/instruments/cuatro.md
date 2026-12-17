@@ -5,14 +5,14 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 夸特羅
 title_original: Cuatro
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321/322 魯特琴類／撥弦
+sound_hs: 待確認
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 美洲
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
-verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：Cuatro (instruments) 為拉丁美洲弦樂器家族
+verification_status: 已查證（部分欄位待補）
+issue_note: 分類查證：弦鳴；依據：來源五：Cuatro (instruments) 為拉丁美洲弦樂器家族｜H-S 分類待確認：原群組候選無法對應單一標準編號
 source_url: https://soundweavers-music.github.io/instruments/cuatro/
 image: https://upload.wikimedia.org/wikipedia/commons/3/3b/Cuatro_Ramon_Blanco.jpg
 ---

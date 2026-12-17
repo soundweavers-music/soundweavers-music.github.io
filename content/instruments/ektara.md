@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 艾克塔拉
 title_original: Ektara
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
-sound_hs: 314/315/316 齊特琴／擊弦／鍵盤化弦鳴
+sound_hs: 321.311
 playing_method: 撥弦／擊弦／按鍵擊弦
 interface_tags: 
 region_culture: 伊朗／亞塞拜然／高加索｜地區／文化圈

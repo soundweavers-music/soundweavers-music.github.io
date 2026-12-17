@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 彈音器
 title_original: Flexatone
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
-sound_hs: 11/12 定音體鳴／鑼鐘木琴石琴系統
+sound_hs: 112.12
 playing_method: 敲擊／搖奏／材料共鳴
 interface_tags: 
 region_culture: 英國／美國
