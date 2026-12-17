@@ -254,6 +254,18 @@ Hall，Decay 2.0~3.0 秒，Pre-delay 20~40ms（比主唱短，使其位於主唱
 
 ![實用 Reverb 設定：從這裡開始調](../../assets/digitalmusic/cmp-reverb-presets.svg)
 
+## 給你的「練習作業」
+
+請拿一份至少五軌的混音，把殘響從「每軌自己掛」改成三層 Send/Return：
+
+1. 新增三條 Aux 軌，命名 Room、Plate、Hall，各掛內建 Reverb，Mix 設成純濕訊號。
+2. 三層 Decay：Room 約 0.4–0.8 秒、Plate 約 1.5–2.5 秒、Hall 約 2.0–4.0 秒。
+3. 每條 Return 掛內建 EQ 做低切與高切，低切約 200–400Hz、高切 8kHz 到 16kHz。
+4. 所有音軌的 Send 先歸零，依前景、中景、背景慢慢加：主唱與大鼓只送一點，節奏吉他與鋼琴送中等，和聲與 Pad 才多送 Hall。
+5. 主唱的 Reverb 上把 Pre-delay 設在 20–60ms，聽清晰度與深度的變化。
+
+完成判準：你能切換 Solo 與全部播放，指認各樂器的前後層次，並說出哪條 Return 的 EQ 做了什麼。
+
 ## 結語
 
 Reverb 是混音中建構三維聲場的核心工具。透過 Send/Return 架構，我們能高效、靈活地使用多種殘響，分別掌控音場的寬度、深度與高度。掌握 Pre-delay、Decay Time、EQ 以及 Early Reflections 與 Tail 的關係，就能精準設計出每首歌獨特的聽覺空間。

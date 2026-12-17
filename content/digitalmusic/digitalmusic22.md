@@ -388,6 +388,18 @@ Depth 的變化直接影響效果的「強度」，適合用來強化歌曲的�
 
 ![調變效果在訊號鏈的哪裡](../../assets/digitalmusic/flow-signal-chain-position.svg)
 
+## 給你的「練習作業」
+
+調變效果的分別，用耳朵聽一次勝過讀十遍說明。請用同一段乾淨的人聲或吉他（約 15 秒）當素材：
+
+1. 複製成三軌，分別插入內建的 Chorus、Flanger、Phaser，Mix 先都設在 20–30%。
+2. 三軌的 Rate 都調到最快，逐軌 solo：Flanger 像噴射機引擎的急促掃掠，Phaser 像旋轉音箱，Chorus 是快速顫抖但沒有明顯掃掠。
+3. Rate 調回慢速（0.1–0.5Hz 一帶），只動 Depth，聽深度由淺到深的差別。
+4. 在 Flanger 上慢慢推高 Feedback，聽聲音從溫和掃掠轉為金屬感，再切回低 Feedback 比較。
+5. 選你最喜歡的一種，對副歌段落畫 Rate 或 Depth 自動化，讓效果隨段落變化。
+
+完成判準：你能不看插件名稱、只憑聽感分辨三者，並說出你的 Mix 為何停在目前的數值。
+
 ## 結語
 
 Chorus、Flanger 與 Phaser 是音樂製作中最富有創造力的效果之一。它們能將靜態的音色轉化為充滿生命力的聲音，為混音注入流動感與動態層次。理解三者的原理差異——Chorus 是音高調變、Flanger 是極短延遲的 Comb Filter、Phaser 是全通濾波器的 Notch 掃掠——是正確選擇與運用它們的基礎。

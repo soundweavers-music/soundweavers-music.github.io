@@ -260,6 +260,18 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 
 **核心原則**：先透過 gain staging 維持健康電平與動態範圍，再透過 compressor 和 limiter 有意識地控制動態——而不是被動地被 plugin 的電平變化牽著走。
 
+## 給你的「練習作業」
+
+這堂課的觀念要自己量過才會記住。請準備一段已錄好的音軌，或重錄 30 秒人聲／吉他：
+
+1. 看峰值表播放整段，記下最高峰值；若高於 -12 dBFS，用 clip gain 或前級增益重調到峰值 -12 到 -6 dBFS、平均靠近 -18 dBFS。
+2. 插入內建 EQ 做一點提升，再用 output trim 把電平調回與 bypass 接近。
+3. 接著插入內建壓縮器，用 makeup gain 或 output trim 讓 bypass 與開啟時的音量接近。
+4. 把 VU 表掛在插件前，調 input trim 到指針約 0 VU（對應 -18 dBFS）。
+5. 全部軌道一起播放，檢查總線的 peak 是否落在 -6 到 -3 dBFS。
+
+完成判準：你能說出每顆插件 bypass 前後的電平差並調到聽不出音量差，總線也沒亮 clip 燈。
+
 ## 十、總結
 
 | 觀念 | 重點 |

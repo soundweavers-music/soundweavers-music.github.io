@@ -269,6 +269,18 @@ Delay Throw（又稱 Delay Dump 或 Echo Throw）是一種常見於現代流行�
 
 ![Delay 的創意用法](../../assets/digitalmusic/cmp-delay-creative.svg)
 
+## 給你的「練習作業」
+
+請開一個空白專案，把 BPM 設為 120，匯入一段錄好的人聲或吉他：
+
+1. 用「60,000 ÷ BPM × 音符倍數」算出四分 500ms、八分 250ms、附點八分 375ms。
+2. 在人聲軌掛內建 Delay，用 Tempo Sync 設成附點八分、Ping-Pong、Feedback 約 20–30%、Mix 約 30%，聽回聲是否落在拍點上。
+3. 複製一軌做 Slapback：Delay Time 80–100ms、Feedback 5–10%，聽它與原聲疊起來的厚度。
+4. 再複製一軌做 Haas：原軌與複製軌聲像分置左右，複製軌加 5–20ms 短延遲且不回授，切到 mono 聽聲音是否變空。
+5. 每一步都用 bypass 比對，只留下比乾聲更好的設定。
+
+完成判準：你能不看插件說出拍點對應的毫秒數，並聽出 Ping-Pong 與 Slapback 的差別。
+
 ## 結語
 
 Delay 遠不止是「讓聲音變大變寬」的工具。當你理解了它在時間、空間、頻率、節奏四個維度上的運用方式，延遲效果就會成為你混音與編曲中最強大的武器之一。從 Haas Effect 的微妙寬度、Slapback 的復古魅力，到多層 Delay 堆疊的壯闊音牆，每一種用法都值得反覆試驗。
