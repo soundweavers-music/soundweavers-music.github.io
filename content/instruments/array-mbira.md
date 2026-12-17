@@ -24,7 +24,7 @@ youtube_ids: Z3b1bz_9gEo ADD7hqnmO4E
 
 ## 聆聽示範
 
-陣列姆比拉琴的聆聽場合包括多位音樂家的演奏，例如 Sting、Ry Cooder、Emil Richards、Pharoah Sanders、Zakir Hussain、Greg Kurstin、Mileece、Shannon Terry 與 Imogen Heap。它也出現在電視與電影配樂中，來源提到美國電視影集《Breaking Bad》、《True Blood》與丹麥電影《In a Better World》。空心琴體可作原聲樂器聆聽，實心琴體較適合現場擴音演出，因擴音時較不易產生回授。
+陣列姆比拉琴的聆聽場合包括多位音樂家的演奏，例如 Sting、Ry Cooder、Emil Richards、Pharoah Sanders、Zakir Hussain、Greg Kurstin、Mileece、Shannon Terry 與 Imogen Heap。它也出現在電視與電影配樂中，例如美國電視影集《Breaking Bad》、《True Blood》與丹麥電影《In a Better World》。空心琴體可作原聲樂器聆聽，實心琴體較適合現場擴音演出，因擴音時較不易產生回授。
 
 ## 歷史背景
 
