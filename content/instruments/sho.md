@@ -24,7 +24,7 @@ youtube_ids: yUpr1F1dZt0 8Cmwz2pS3Nc
 
 ## 聆聽示範
 
-笙實際見於日本雅樂，是三種主要木管之一，傳統演奏以合竹音簇為旋律伴奏。來源也明確提到它用於當代音樂獨奏、與日本及西方樂器合奏，並出現在歌劇、電影原聲帶、即興音樂與專輯錄音中；例如 John Cage 為 Miyata 寫的 Number Pieces、Lachenmann 歌劇 Das Mädchen mit den Schwefelhölzern、Björk的 Drawing Restraint 9 原聲帶，以及 Sharafyan的 My Lofty Moon。
+笙實際見於日本雅樂，是三種主要木管之一，傳統演奏以合竹音簇為旋律伴奏。它用於當代音樂獨奏、與日本及西方樂器合奏，並出現在歌劇、電影原聲帶、即興音樂與專輯錄音中；例如 John Cage 為 Miyata 寫的 Number Pieces、Lachenmann 歌劇 Das Mädchen mit den Schwefelhölzern、Björk的 Drawing Restraint 9 原聲帶，以及 Sharafyan的 My Lofty Moon。
 
 ## 歷史背景
 

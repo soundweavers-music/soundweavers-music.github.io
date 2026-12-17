@@ -24,7 +24,7 @@ youtube_ids: muRr8WqrU48 BR18eEPT_Nk
 
 ## 聆聽示範
 
-塔爾哈帕弓琴在現代主要出現於民間音樂與新民間音樂（nu-folk）場合，例如愛沙尼亞二人組 Puuluup 以塔爾哈帕搭配即時迴圈錄音進行現場演奏。來源也列出多位使用弓弦里拉家族樂器的音樂人與樂團，包括 Sofia Joons、Strand...Rand、Pekko Käppi、Styrbjörn Bergelt、Krista Sildoja、Metsatöll、Wardruna、Per Runberg、Janne Mängli 與 A Tergo Lupi，顯示其可作為獨奏、二人組合或樂團編制中的弓弦樂器。
+塔爾哈帕弓琴在現代主要出現於民間音樂與新民間音樂（nu-folk）場合，例如愛沙尼亞二人組 Puuluup 以塔爾哈帕搭配即時迴圈錄音進行現場演奏。使用弓弦里拉家族樂器的音樂人與樂團包括 Sofia Joons、Strand...Rand、Pekko Käppi、Styrbjörn Bergelt、Krista Sildoja、Metsatöll、Wardruna、Per Runberg、Janne Mängli 與 A Tergo Lupi，顯示其可作為獨奏、二人組合或樂團編制中的弓弦樂器。
 
 ## 歷史背景
 
