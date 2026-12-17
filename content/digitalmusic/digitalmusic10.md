@@ -286,3 +286,13 @@ Double-click 在 Warp Marker 上，將其拖動至正確的 Grid 位置。對於
 時間彈性變形（Elastic/Warp）是現代數位音樂製作中最強大的工具之一。它讓我們擁有前所未有的節奏控制力，但同時也對製作人的音樂品味提出了更高的要求。學會**何時使用 Warp、何時不使用 Warp**，以及**量化到什麼程度才是恰到好處**，是區分專業製作人與業餘者的關鍵分水嶺。
 
 請記住：Warp 的最終目標不是讓每一毫秒都對齊網格，而是讓音樂聽起來**自然、動人、有生命力**。工具只是手段，音樂性才是目的。下一堂課，我們將探討如何將這項技術與更進階的編曲技巧結合，創造出更具層次感的聲音作品。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Audio time stretching and pitch scaling](https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling) —— 支撐第一、二節彈性音訊與時間拉伸在不改變音高下改變長度的原理及演算法差異。
+- [Wikipedia：Quantization (music)](https://en.wikipedia.org/wiki/Quantization_(music)) —— 支撐第四、八節將音訊量化至節奏網格，以及完美量化與保留 groove 的取捨。
+- [Wikipedia：Transient (acoustics)](https://en.wikipedia.org/wiki/Transient_(acoustics)) —— 支撐第一、五節以瞬態偵測建立 Warp Marker 並微調瞬態標記收緊演奏的做法。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

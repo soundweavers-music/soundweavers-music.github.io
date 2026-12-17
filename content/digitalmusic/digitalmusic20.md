@@ -271,3 +271,13 @@ Hall，Decay 2.0~3.0 秒，Pre-delay 20~40ms（比主唱短，使其位於主唱
 Reverb 是混音中建構三維聲場的核心工具。透過 Send/Return 架構，我們能高效、靈活地使用多種殘響，分別掌控音場的寬度、深度與高度。掌握 Pre-delay、Decay Time、EQ 以及 Early Reflections 與 Tail 的關係，就能精準設計出每首歌獨特的聽覺空間。
 
 請記住：好的殘響是「聽不出來」的殘響——它不應該被注意到，而是讓整體混音感覺更自然、更立體、更有情感。花時間仔細調整每一條 Send Level，你會發現混音從 2D 平面變成 3D 立體的關鍵，就在於這些看不見的空間細節。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第一節殘響的自然聲學成因與空間特徵。
+- [Wikipedia：Reverb effect](https://en.wikipedia.org/wiki/Reverb_effect) —— 支撐第二節演算法殘響與 convolution 等數位殘響類型的原理。
+- [Wikipedia：Impulse response](https://en.wikipedia.org/wiki/Impulse_response) —— 支撐第二節 convolution reverb 以脈衝響應取樣真實空間的概念。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

@@ -71,6 +71,13 @@
 
 例如按到 G，你要說「五度，七個半音」。按到 B，你要說「七度，十一個半音」。這個練習做十分鐘，後面所有關於音階與和弦的內容都會輕鬆很多。
 
+## 延伸查證
+
+- [Wikipedia：Interval (music)](https://en.wikipedia.org/wiki/Interval_(music)) —— 音程度數的算法：起點和終點都要算進去，對應 16.1。
+- [Wikipedia：Semitone](https://en.wikipedia.org/wiki/Semitone) —— 以半音數計算兩音之間真正聽到的距離，對應 16.2。
+- [Wikipedia：音程](https://zh.wikipedia.org/wiki/音程) —— 以中文同時對照度數算法與半音距離兩套算法，對應 16.1–16.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 17 章：音程的品質——大、小、純、增、減
 
 > **本章學習目標**
@@ -145,6 +152,13 @@
 
 然後換一個起點，從 D 出發再做一次。你會發現白鍵上的音程並不對稱——D 到 F 是小三度，D 到 F♯ 才是大三度。這個不對稱，正是下一階段「為什麼需要調號」的起點。
 
+## 延伸查證
+
+- [Wikipedia：Interval (music)](https://en.wikipedia.org/wiki/Interval_(music)) —— 音程品質（大、小、純、增、減）的定義與各度數的搭配規則，對應 17.1–17.4。
+- [Wikipedia：Major and minor](https://en.wikipedia.org/wiki/Major_and_minor) —— 大、小只用在二、三、六、七度，一、四、五、八度用「純」，對應 17.2–17.3。
+- [Wikipedia：音程](https://zh.wikipedia.org/wiki/音程) —— 中文音程列表把度數與半音數交叉排出純、大、小、增、減，對應 17.5 的一覽表。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 18 章：音程的轉位、協和度與聽辨
 
 > **本章學習目標**
@@ -207,3 +221,11 @@
 1. 拿一段你喜歡的旋律，把它的音程一一標出來（可以先寫簡譜再換算）。
 2. 找出這段旋律裡最寬的跳躍。它通常落在情緒最強的那一句。
 3. 把那個音程轉位，唱唱看——你會發現轉位之後距離變了，情緒也跟著換了。
+
+## 延伸查證
+
+- [Wikipedia：Interval (music)](https://en.wikipedia.org/wiki/Interval_(music)) —— 音程轉位的規則（度數相加為 9，大↔小、純↔純、增↔減），對應 18.1–18.2。
+- [Wikipedia：Consonance and dissonance](https://en.wikipedia.org/wiki/Consonance_and_dissonance) —— 協和與不協和的分類與歷史觀點，對應 18.3。
+- [Wikipedia：Inversion (music)](https://en.wikipedia.org/wiki/Inversion_(music)) —— 把下方音移高八度、上方音移低八度的轉位概念，對應 18.1。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

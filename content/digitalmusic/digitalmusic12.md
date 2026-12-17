@@ -360,3 +360,12 @@ Z 軸處理的是「前後」——也就是聽覺上的距離感。這是最容
 
 ![10. 總結的重點整理](../../assets/digitalmusic/kp-12-11.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Panning (audio)](https://en.wikipedia.org/wiki/Panning_(audio)) —— 支撐第二節 X 軸：聲像位置與立體聲寬度的規劃。
+- [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 支撐第三節 Y 軸：以 EQ 與頻譜分區管理頻率分佈。
+- [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第四節 Z 軸：以殘響與乾濕比例塑造深度與距離感。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

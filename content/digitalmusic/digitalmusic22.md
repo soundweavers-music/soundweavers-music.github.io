@@ -417,3 +417,13 @@ Depth 的變化直接影響效果的「強度」，適合用來強化歌曲的�
 Chorus、Flanger 與 Phaser 是音樂製作中最富有創造力的效果之一。它們能將靜態的音色轉化為充滿生命力的聲音，為混音注入流動感與動態層次。理解三者的原理差異——Chorus 是音高調變、Flanger 是極短延遲的 Comb Filter、Phaser 是全通濾波器的 Notch 掃掠——是正確選擇與運用它們的基礎。
 
 在實際應用中，請記住「少即是多」的原則。好的調變效果應該是為聲音增添魅力而非喧賓奪主。從微妙的設定開始，仔細聆聽每一項調整帶來的變化，並善用參數自動化讓效果隨著音樂的進行而自然演變。當你能夠精準控制 Rate 的律動、Depth 的深淺、Feedback 的強弱與 Mix 的平衡，你的混音將會從靜態的二維平面躍升為動態的三維聽覺體驗。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Chorus (audio effect)](https://en.wikipedia.org/wiki/Chorus_(audio_effect)) —— 支撐第二、六節 Chorus 的加倍與音色增厚原理及實際應用。
+- [Wikipedia：Flanging](https://en.wikipedia.org/wiki/Flanging) —— 支撐第三、七節 Flanger 的動態梳狀濾波與噴射機聲特性。
+- [Wikipedia：Phaser (effect)](https://en.wikipedia.org/wiki/Phaser_(effect)) —— 支撐第四、八節 Phaser 的 notch 濾波掃掠與水漾空間感原理。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

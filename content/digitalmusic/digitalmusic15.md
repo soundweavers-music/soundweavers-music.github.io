@@ -330,3 +330,13 @@ Release 決定壓縮器「訊號低於 Threshold 後，多快停止壓縮」。�
 最後送給各位一個黃金原則：**關掉螢幕，打開耳朵。** 當你不再依賴視覺指針和波形，而是真正用耳朵去感受壓縮器對聲音的影響時，你就從一個「操作員」蛻變成了一個真正的「聲音工程師」。
 
 下一堂課，我們將探討限制器（Limiter）與 Mastering 的基礎概念，敬請期待！
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression) —— 支撐第一至三節壓縮器 Threshold、Ratio、Attack、Release 與 Makeup Gain 的原理。
+- [Wikipedia：1176 Peak Limiter](https://en.wikipedia.org/wiki/1176_Peak_Limiter) —— 支撐第五節 FET 壓縮器（UREI 1176）的代表機型與特性。
+- [Wikipedia：Fairchild 660](https://en.wikipedia.org/wiki/Fairchild_660) —— 支撐第五節 Vari-Mu 電子管壓縮器（Fairchild 660，廠方另出立體版 670）的電路背景與特性。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

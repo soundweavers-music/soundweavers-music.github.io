@@ -330,3 +330,13 @@ LUFS 是科學工具，但音樂終歸是藝術。**不要讓數字綁架你的�
 | **最終檢查** | 確認 Integrated LUFS、True Peak、LRA 符合規範 |
 
 掌握 LUFS 和 Limiter，你就掌握了音樂製作的「最後一哩路」。在串流時代，智慧地使用響度工具，才能在保留音樂感動的同時，滿足所有播放環境的技術要求。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：LUFS](https://en.wikipedia.org/wiki/LUFS) —— 支撐第一、三節 LUFS 的定義、K 加權，以及整合式／短期／瞬時三種測量方式。
+- [ITU-R BS.1770 (Algorithms to measure audio programme loudness and true-peak audio level)](https://www.itu.int/rec/R-REC-BS.1770/en) —— 支撐第一、四節關於響度與 True Peak 量測的國際標準依據。
+- [Wikipedia：Loudness war](https://en.wikipedia.org/wiki/Loudness_war) —— 支撐第九節響度戰爭與過度限縮為何不再有利的討論。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

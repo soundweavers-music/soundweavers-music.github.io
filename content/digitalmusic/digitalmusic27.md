@@ -301,3 +301,12 @@
 
 ![總結的重點整理](../../assets/digitalmusic/kp-27-11.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Mastering (audio)](https://en.wikipedia.org/wiki/Mastering_(audio)) —— 支撐第一、二節母帶後期的定義與從類比母帶到數位母帶的演變。
+- [Wikipedia：LUFS](https://en.wikipedia.org/wiki/LUFS) —— 支撐第二、三節依發行平台設定目標響度與 Master Bus 最終限縮的依據。
+- [Wikipedia：Loudness war](https://en.wikipedia.org/wiki/Loudness_war) —— 支撐響度競爭與母帶過度壓縮之間的取捨。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

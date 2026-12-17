@@ -80,6 +80,13 @@
 
 ![等響曲線：40／60／80 方的三條曲線](../../assets/theory/equal-loudness.svg)
 
+## 延伸查證
+
+- [Wikipedia：Sound](https://en.wikipedia.org/wiki/Sound) —— 聲音是物體振動造成的空氣壓力波，振動快慢決定頻率與音高，對應 1.1–1.2。
+- [Wikipedia：Hearing range](https://en.wikipedia.org/wiki/Hearing_range) —— 人耳可聽的頻率範圍（約 20 Hz 至 20 kHz），對應 1.3。
+- [Wikipedia：Equal-loudness contour](https://en.wikipedia.org/wiki/Equal-loudness_contour) —— 等響曲線說明人耳對不同頻率的敏感度不同，對應 1.4。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 2 章：同一顆音，為什麼聽得出是小提琴還是長笛——音色與泛音列
 
 > **本章學習目標**
@@ -140,6 +147,13 @@
 
 找一個安靜的地方，用耳機聽同一段旋律的兩個版本：一次是鋼琴獨奏，一次是弦樂合奏。不要管旋律，只注意「同一個音聽起來的材質」。你會發現自己其實一直都在做這件事——只是以前沒有名字可以叫它。
 
+## 延伸查證
+
+- [Wikipedia：Timbre](https://en.wikipedia.org/wiki/Timbre) —— 音色的定義與決定音色的因素（泛音組成、頻譜等），對應 2.1 與 2.3。
+- [Wikipedia：Harmonic series (music)](https://en.wikipedia.org/wiki/Harmonic_series_(music)) —— 振動弦的泛音列與各分音的頻率比，對應 2.2 的泛音列與 2.4 泛音列如何規定音階。
+- [Wikipedia：音色](https://zh.wikipedia.org/wiki/音色) —— 以中文說明音色的概念與影響音色的物理因素，對應 2.1。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 3 章：命名聲音的階梯——基本音級與音高系統
 
 > **本章學習目標**
@@ -224,6 +238,13 @@
 
 最後說出音區：中央 C 是 C4，往右一個八度是 C5，往左一個八度是 C3；中央 C 上方的 A 是 A4，也就是調音器對準的 440 Hz。能自己數完一圈「全、全、半、全、全、全、半」就算過關。
 
+## 延伸查證
+
+- [Wikipedia：音名](https://zh.wikipedia.org/wiki/音名) —— 基本音級 C、D、E、F、G、A、B 與唱名的對應，對應 3.1。
+- [Wikipedia：Semitone](https://en.wikipedia.org/wiki/Semitone) —— 全音與半音是音階樓梯上的兩種基本距離，對應 3.2。
+- [Wikipedia：Scientific pitch notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation) —— 以音名字母加數字標示八度的寫法（如 A4），對應 3.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 4 章：音樂的心跳——節拍的定義與本質
 
 > **本章學習目標**
@@ -291,6 +312,13 @@
 
 再坐下做強弱實驗：唸「1、2、3、4」循環，1 用力拍桌、3 次強輕拍、2 和 4 彈指，得到 4/4 的「強—弱—次強—弱」；改成「1、2」循環就是二拍子的「強—弱」；改成「1、2、3」循環就是三拍子的「強—弱—弱」，像華爾滋的「碰—恰—恰」。檢查方式：不看筆記說出三種拍子的強弱順序，並能用一句話說明節拍與節奏的差別。
 
+## 延伸查證
+
+- [Wikipedia：Beat (music)](https://en.wikipedia.org/wiki/Beat_(music)) —— 節拍作為音樂的無形脈搏，以及強拍與弱拍的交替，對應 4.1 與 4.3。
+- [Wikipedia：Metre (music)](https://en.wikipedia.org/wiki/Metre_(music)) —— 強弱拍如何循環分組成拍子，對應 4.3–4.4。
+- [Wikipedia：Rhythm](https://en.wikipedia.org/wiki/Rhythm) —— 節奏與節拍的區別（音的長短安排 vs 等距的脈搏），對應 4.2。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 5 章：感受時間的流動——節拍速度（Tempo）
 
 > **本章學習目標**
@@ -364,3 +392,11 @@ BPM 的計算方式非常直觀：在一分鐘（60 秒）的時間內，節拍�
 先做 BPM 體感練習：看著時鐘秒針，每秒拍一下手，這就是 BPM 60；改成每秒拍兩下，是 BPM 120；每秒拍三下，是 BPM 180。接著用計時器數 15 秒內你自然拍手的次數，再乘以 4，就是你自己的 BPM。
 
 然後把術語配對到數字：Largo 約 40–60、Adagio 約 66–76、Andante 約 76–108、Moderato 約 108–120、Allegro 約 120–168、Presto 約 168–200。例如你數到 BPM 96，落在 76–108，就是 Andante（行板），像在公園散步；BPM 140 落在 120–168，屬於 Allegro。最後挑一段你熟的旋律，先用 BPM 60 唱一次，再用 BPM 120 唱一次，體會同一段旋律情緒的變化；也可以在句尾刻意放慢，這叫 Ritardando（漸慢）。檢查：能默寫六個術語由慢到快的順序與大致範圍，就過關。
+
+## 延伸查證
+
+- [Wikipedia：Tempo](https://en.wikipedia.org/wiki/Tempo) —— BPM（每分鐘拍數）的定義與常用速度範圍，對應 5.1。
+- [Wikipedia：Glossary of music terminology](https://en.wikipedia.org/wiki/Glossary_of_music_terminology) —— Largo、Andante、Allegro 等義大利語速度術語的定義，對應 5.2。
+- [Wikipedia：速度 (音樂)](https://zh.wikipedia.org/wiki/%E9%80%9F%E5%BA%A6_(%E9%9F%B3%E6%A8%82)) —— 以中文對照義大利語速度術語與 BPM 的用法，對應 5.1–5.2。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

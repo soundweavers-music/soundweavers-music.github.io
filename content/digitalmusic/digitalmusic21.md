@@ -302,3 +302,12 @@ Delay 遠不止是「讓聲音變大變寬」的工具。當你理解了它在�
 
 ![結語的重點整理](../../assets/digitalmusic/kp-21-12.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Delay (audio effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)) —— 支撐第一、二、四、五節 delay 的基本參數、Ping-Pong 與 Slapback 等類型。
+- [Wikipedia：Precedence effect](https://en.wikipedia.org/wiki/Precedence_effect) —— 支撐第三節 Haas Effect 以極短延遲創造立體聲寬度的心理聲學基礎。
+- [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第六節 Delay 與 Reverb 在空間感塑造上何時選用的比較。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

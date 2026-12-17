@@ -171,6 +171,13 @@
 
 把吸管一頭壓扁含著吹出聲音，然後用剪刀一段一段剪短再吹：管子越短，音越高；管子越長，音越低。想一想長笛和單簧管：兩者長度差不多，但單簧管吹口被簧片封死、屬於閉管，最低音比長笛低將近一個八度（小七度）。檢查方式：不看筆記說出弦的三個變數（長度、張力、質量）各往哪個方向讓音變高，以及「管子越長、音越低」，就過關了。
 
+## 延伸查證
+
+- [Wikipedia：Hornbostel–Sachs](https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs) —— 弦鳴與氣鳴兩大類的定義與在分類法中的位置，對應 35 章的樂器分類架構。
+- [Wikipedia：String instrument](https://en.wikipedia.org/wiki/String_instrument) —— 弦的長度、張力與質量如何決定音高，對應 35.1。
+- [Wikipedia：Aerophone](https://en.wikipedia.org/wiki/Aerophone) —— 氣鳴樂器以振動的空氣柱發聲，音高隨管長與開閉孔改變，對應 35.2。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 36 章：敲擊與電聲——膜鳴、體鳴與電鳴樂器
 
 > **本章學習目標**
@@ -251,6 +258,13 @@
 
 然後找三個不同大小的鍋子或碗，用筷子敲：大而厚的聲音低沉、小而短的聲音高，這是體鳴樂器靠材質與大小決定音高。最後分類：小鼓、定音鼓屬膜鳴；木琴、銅鑼、三角鐵屬體鳴；合成器、電吉他屬電鳴。檢查：能說出鼓靠張力、木琴靠木條長短、電子樂器靠電路改變聲音，並答出定音鼓是能精準調出音高的膜鳴樂器，就過關了。
 
+## 延伸查證
+
+- [Wikipedia：Membranophone](https://en.wikipedia.org/wiki/Membranophone) —— 膜鳴樂器的定義：以繃緊的膜振動發聲，代表樂器是各種鼓，對應 36.1。
+- [Wikipedia：Idiophone](https://en.wikipedia.org/wiki/Idiophone) —— 體鳴樂器以樂器本身的木、金屬等材質振動發聲，對應 36.2。
+- [Wikipedia：Electronic musical instrument](https://en.wikipedia.org/wiki/Electronic_musical_instrument) —— 電鳴樂器以電路與振盪器產生並放大聲音，對應 36.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 37 章：探索聲音的邊界——音域的定義與分類
 
 > **本章學習目標**
@@ -312,6 +326,14 @@
 
 接著在紙上畫一條數線，由外到內標出三層：理論音域（極限）、實用音域（能穩定演出、音準良好）、舒適音域（最省力、共鳴最好），並各舉一例：鋼琴從 A0 到 C8、小提琴約 G3 到 E7。再想一想：歌手偶爾碰一次高音，和整段副歌都卡在高音區，哪一種比較危險？答案是後者，整段都卡在舒適音域之外，聲帶容易疲勞。檢查方式：能用自己的最低音與最高音寫出一個科學音高範圍，並說出三層次的名稱與差別，就完成了。
 
+## 延伸查證
+
+- [Wikipedia：Range (music)](https://en.wikipedia.org/wiki/Range_(music)) —— 音域的定義與以音名標示上下限的寫法，對應 37.1。
+- [Wikipedia：Vocal range](https://en.wikipedia.org/wiki/Vocal_range) —— 人聲常見音域的上限與下限，可與樂器音域互相對照，對應 37 章的人聲與樂器比較。
+- [Wikipedia：音域](https://zh.wikipedia.org/wiki/音域) —— 以中文說明音域的定義與不同人聲、樂器的音域範圍，對應 37.1。
+- [Wikipedia：Tessitura](https://en.wikipedia.org/wiki/Tessitura) —— 支撐 37.2 舒適音域（Tessitura）：音域三層次中最省力的那一段。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 38 章：人聲的奧秘——六大聲部與自然音域
 
 > **本章學習目標**
@@ -415,6 +437,13 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 
 再唱一首你喜歡的歌的副歌：若整段都落在你覺得最不費力的區段，就是在你的舒適音域內；若整段一直卡在極高音，可以試著降 Key。最後用一句話說明人聲為什麼屬於氣鳴樂器：肺部氣流讓聲帶振動。檢查：能說出六個聲部與人聲的分類，就完成了。
 
+## 延伸查證
+
+- [Wikipedia：Voice type](https://en.wikipedia.org/wiki/Voice_type) —— 女高、女低、男高、男中、男低等聲部的劃分與音域，對應 38.1 與章內的聲部音域表。
+- [Wikipedia：Tessitura](https://en.wikipedia.org/wiki/Tessitura) —— 舒適音域（tessitura）的定義，以及它與整體音域的差別，對應 38.2。
+- [Wikipedia：Human voice](https://en.wikipedia.org/wiki/Human_voice) —— 人聲以聲帶振動、再經咽喉與口腔鼻腔共鳴發聲的原理，對應 38 章開頭。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 39 章：管弦樂團的音色光譜——樂器音域的實務配置
 
 > **本章學習目標**
@@ -490,6 +519,13 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 
 再對照管弦樂團：低音提琴、低音管在一樓；中提琴、法國號在二樓；小提琴高把位、雙簧管、小號在三樓；短笛與鈸的泛音在四樓。檢查：能不看表說出四個樓層的大致頻率與至少一件樂器，並解釋頻譜空間分配為什麼能避免樂器互相掩蓋，就過關了。
 
+## 延伸查證
+
+- [Wikipedia：Orchestration](https://en.wikipedia.org/wiki/Orchestration) —— 編曲時如何把高、中、低音域分配給不同樂器，對應 39.1–39.2。
+- [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 混音時以等化調整各頻段的能量，對應 39.3 的頻譜空間分配。
+- [Wikipedia：配器法](https://zh.wikipedia.org/wiki/配器法) —— 以中文說明配器法的原則與樂器音域的運用，對應 39.1–39.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 40 章：世界的音調——同一個八度，不同的切法
 
 > **本章學習目標**
@@ -555,3 +591,13 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 所以，如果這四十章只能帶走一句話，就帶這句：**樂理不是規定，是描述。** 它描述的是人類幾百年來發現「怎樣的聲音會讓人有什麼感覺」，而這張地圖還有許多空白的地方。
 
 現在，換你去填了。
+
+## 延伸查證
+
+- [Wikipedia：Equal temperament](https://en.wikipedia.org/wiki/Equal_temperament) —— 十二平均律把八度等分為十二個半音，是為了方便轉調而做的取捨，對應 40.1。
+- [Wikipedia：Shruti (music)](https://en.wikipedia.org/wiki/Shruti_(music)) —— 印度音樂理論把一個八度細分為 22 個非等分的什魯蒂，對應 40.2。
+- [Wikipedia：Gamelan](https://en.wikipedia.org/wiki/Gamelan) —— 甘美朗的 Slendro 與 Pelog 音階，以及各套樂團調音彼此不同的現象，對應 40.3。
+- [Wikipedia：Pythagorean tuning](https://en.wikipedia.org/wiki/Pythagorean_tuning) —— 支撐 40.4 五度相生：以純五度疊出音階的調律法。
+- [Wikipedia：Pentatonic scale](https://en.wikipedia.org/wiki/Pentatonic_scale) —— 支撐 40.4 由五度相生得到的五聲音階。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

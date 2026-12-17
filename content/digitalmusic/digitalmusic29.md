@@ -302,3 +302,13 @@ A/B 測試（也稱為參考曲目對比）是混音最後階段最重要的品�
 養成習慣：每次混音結束前，花 20-30 分鐘做一次完整的分析檢查，包括頻譜掃描、單聲道兼容性檢驗、以及音量匹配的 A/B 對比。隨著經驗累積，你會越來越快發現問題，並精準地進行修正。
 
 **本堂作業**：選一首你正在製作的混音，依照本堂介紹的六個步驟（初步聆聽、頻譜分析、相位檢查、A/B 對比、跨系統驗證、最終確認）進行一次完整的分析。記錄每個階段的發現與對應的調整。同時選三首商業發行的參考曲目，在音量匹配後進行 A/B 對比，寫下你的混音與參考曲目的具體差異。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Spectrum analyzer](https://en.wikipedia.org/wiki/Spectrum_analyzer) —— 支撐第二節以頻譜圖閱讀頻率分佈、找出問題頻段。
+- [Wikipedia：Goniometer (audio)](https://en.wikipedia.org/wiki/Goniometer_(audio)) —— 支撐第三、四節以相位關係與測角儀（Lissajous 圖形）判讀左右聲道關係與立體聲寬度。
+- [Wikipedia：Vectorscope](https://en.wikipedia.org/wiki/Vectorscope) —— 支撐第四節測角儀以 X-Y 圖形呈現雙聲道訊號關係的顯示原理。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

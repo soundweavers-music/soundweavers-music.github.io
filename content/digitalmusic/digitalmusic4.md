@@ -139,3 +139,12 @@
 
 下一堂課，我們要進一步探討麥克風的「兄弟姊妹」——原聲樂器收音技術。如果你覺得錄人聲已經很有挑戰性，那準備好迎接錄製木吉他時，那一整片「充滿空氣感的立體空間」吧！我們第 05 堂見！
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Proximity effect (audio)](https://en.wikipedia.org/wiki/Proximity_effect_(audio)) —— 支撐第三節近接效應——心形指向麥克風靠近聲源時低頻增強的成因與運用。
+- [Wikipedia：Pop filter](https://en.wikipedia.org/wiki/Pop_filter) —— 支撐第二節噴麥的成因與防噴罩等減緩方式。
+- [Wikipedia：Microphone](https://en.wikipedia.org/wiki/Microphone) —— 支撐第一節指向性與擺位距離的基本邏輯。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

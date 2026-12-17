@@ -255,3 +255,12 @@ Master Bus 是整首歌曲的最後一道關卡。在這裡使用多頻段壓縮
 
 ![結語：多頻段壓縮的正確心態的重點整理](../../assets/digitalmusic/kp-18-11.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression) —— 支撐第一、二節多頻段壓縮與一般壓縮的差異及何時該用哪一種。
+- [Wikipedia：Audio crossover](https://en.wikipedia.org/wiki/Audio_crossover) —— 支撐第三節分頻點（crossover）如何將訊號切分為多個頻段再處理。
+- [Wikipedia：De-essing](https://en.wikipedia.org/wiki/De-essing) —— 支撐第四、七節齒音所在頻段與多頻帶去齒音的處理原理。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

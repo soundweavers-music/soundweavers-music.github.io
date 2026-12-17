@@ -152,3 +152,12 @@
 
 當你學會聽出「駐波」轟轟的低鳴，學會分辨「梳狀濾波」金屬般的乾癟聲，你就已經擁有了專業混音師的耳朵。下一堂課，我們將打開軟體，正式進入數位音樂工作站（DAW）的世界，教你如何設定正確的專案規格，為你的第一首作品打下最堅固的地基。我們下堂課見！
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Standing wave](https://en.wikipedia.org/wiki/Standing_wave) —— 支撐第二節駐波的形成原因，以及房間低頻峰谷如何影響混音判斷。
+- [Wikipedia：Comb filter](https://en.wikipedia.org/wiki/Comb_filter) —— 支撐第三節梳狀濾波與相位抵消的成因及頻譜上一排凹槽的特徵。
+- [Wikipedia：Soundproofing](https://en.wikipedia.org/wiki/Soundproofing) —— 支撐第四、五節吸音（吸收能量）與隔音（阻隔傳播）的差異，以及房間模態與阻尼處理。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

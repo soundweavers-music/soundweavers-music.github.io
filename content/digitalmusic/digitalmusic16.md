@@ -434,3 +434,13 @@ Notch Filter（陷波濾波器）是一種極窄的 EQ 衰減（極高的 Q 值�
 頻率遮蔽是混音中最大的挑戰之一，但只要掌握了互補式 EQ、動態 EQ、M/S EQ 這些工具，你就能將一團混亂的聲音整理成層次分明、細節豐富的專業混音。而 Tone Shaping 則是將混音從「聽得清楚」提升到「有特色有個性」的關鍵——你不再只是消除問題，而是積極地為每個樂器賦予獨特的聲音性格。
 
 下一堂課，我們將探討壓縮器的進階應用——從基礎的動態控制到平行壓縮、多頻段壓縮與側鏈壓縮的深度技巧。到了那個階段，你將擁有混音中最核心的兩項工具：EQ 與壓縮器。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Auditory masking](https://en.wikipedia.org/wiki/Auditory_masking) —— 支撐第一、二節關於同時遮蔽與時間遮蔽的成因，以及如何辨識被遮蔽頻段的說明。
+- [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 支撐第三、四節以互補式 EQ、動態 EQ 與頻率簽名進行 Tone Shaping 的原理。
+- [Wikipedia：Linear phase](https://en.wikipedia.org/wiki/Linear_phase) —— 支撐第六節線性相位與最小相位 EQ 在相位失真與群延遲上的差異。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

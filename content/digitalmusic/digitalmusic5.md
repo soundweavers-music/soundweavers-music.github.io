@@ -282,3 +282,12 @@ Overheads 負責捕捉鈸（cymbal）與整體鼓組的立體感。通常使用�
 
 ![八、總結與實戰口訣的重點整理](../../assets/digitalmusic/kp-5-9.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Microphone practice](https://en.wikipedia.org/wiki/Microphone_practice) —— 支撐第七節 3:1 規則、XY／A-B／M-S 立體聲收音與單聲道相容性的說明。
+- [Wikipedia：Microphone](https://en.wikipedia.org/wiki/Microphone) —— 支撐第一節指向性與收音距離關係的通用原則。
+- [Wikipedia：Comb filter](https://en.wikipedia.org/wiki/Comb_filter) —— 支撐第七節多麥克風相位相關性——延遲疊加造成相位抵消的原理。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

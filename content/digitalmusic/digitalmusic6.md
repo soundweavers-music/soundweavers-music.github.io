@@ -298,3 +298,13 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 Gain staging 不是 glamorous 的技術——它不會讓你的混音瞬間變好聽。但它是一切的基礎。沒有正確的 gain staging，再好的 EQ 曲線、再昂貴的 compressor 插件、再精緻的 reverb，都會因為 clipping、噪聲累積或不必要的動態壓縮而失去效果。就像蓋房子要先打地基一樣，**把 gain staging 做對，你的混音之路就成功了一半。**
 
 下次打開 DAW 時，試著用這堂課的方法重新審視每一軌的電平與 plugin chain。你會發現，當你不再被 clip light 嚇到、不再盲目追 loudness 時，混音變得前所未有的清晰與可控。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Gain stage](https://en.wikipedia.org/wiki/Gain_stage) —— 支撐第一節 Gain Staging 的定義，以及訊號鏈各環節控制電平、避免噪聲與失真的原理。
+- [Wikipedia：Headroom (audio signal processing)](https://en.wikipedia.org/wiki/Headroom_(audio_signal_processing)) —— 支撐第二、四節類比與數位 Headroom 觀念的差異，以及錄音時預留 headroom 的理由。
+- [Wikipedia：VU meter](https://en.wikipedia.org/wiki/VU_meter) —— 支撐第六節 VU 表與 dBFS 表兩種不同電平視角的比較。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

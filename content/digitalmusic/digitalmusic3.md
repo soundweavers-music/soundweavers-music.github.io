@@ -142,3 +142,12 @@
 
 ![總結：你的第一個完美專案地基的重點整理](../../assets/digitalmusic/kp-3-5.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Nyquist–Shannon sampling theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem) —— 支撐第二節取樣率需高於訊號最高頻率兩倍，以及 44.1 kHz 標準由來的理論。
+- [Wikipedia：Audio bit depth](https://en.wikipedia.org/wiki/Audio_bit_depth) —— 支撐第三節 16-bit、24-bit 與 32-bit float 的量化階梯與動態範圍比較。
+- [Wikipedia：Latency (engineering)](https://en.wikipedia.org/wiki/Latency_(engineering)) —— 支撐第四節 Buffer Size 在延遲與 CPU 效能之間的取捨。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

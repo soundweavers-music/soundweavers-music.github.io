@@ -109,8 +109,7 @@ def markdown_to_html(md_text, strip_first_h1=True):
     # broken images pointing at example.com, so drop them until real art lands.
     md_text = re.sub(r"!\[[^\]]*\]\((?:你的圖片連結[^)]*|https?://(?:www\.)?example\.com/[^)]*)\)\s*\n?", "", md_text)
     raw = markdown.markdown(md_text, extensions=["extra", "toc", "tables", "fenced_code", "nl2br"], output_format="html5")
-    # Remove wiki links
-    raw = re.sub(r'<a\b[^>]*href=["\'](?:https?://)?(?:[^/]+\.)?(?:wikipedia|wikidata|wikimedia)\.org[^"\']*["\'][^>]*>(.*?)</a>', r'\1', raw, flags=re.IGNORECASE | re.DOTALL)
+    # 以前會把維基百科連結拆成純文字；現在課程的「延伸查證」要能點，保留連結。
     raw = autolink(raw)
     # 寬表格在手機上會撐破版面：包一層可橫向捲動的容器（CSS 見 assets/site.css）
     raw = re.sub(r'<table\b', '<div class="table-wrap"><table', raw)
@@ -147,6 +146,8 @@ def autolink(html):
             url = m.group(0)
             tail = ""
             while url and url[-1] in ".,;:!?)]":
+                if url[-1] == ")" and url.count("(") >= url.count(")"):
+                    break   # 網址本身帶括號（例如 Chord_diagram_(music)）不切
                 tail = url[-1] + tail
                 url = url[:-1]
             if not url or url in ("http://", "https://"):
@@ -1272,6 +1273,9 @@ def build_theory_pages(lang="zh"):
             head = _re.sub(r"[*#]", "", head).strip()
             m = _re.search(r"第\s*(\d+)\s*章|Chapter\s+(\d+)", head)
             if not m:
+                # 不是章標題的 `## `（例如章內的「## 延伸查證」）接回上一章，別丟掉
+                if chapters:
+                    chapters[-1]["body"] += "\n\n## " + p.strip()
                 continue
             ch_num = int(m.group(1) or m.group(2))
             chapters.append({"num": ch_num, "title": head, "body": body.strip()})

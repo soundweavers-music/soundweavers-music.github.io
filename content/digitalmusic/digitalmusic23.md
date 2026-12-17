@@ -256,3 +256,13 @@ Mandopop 的和聲編排有幾種常見模式：
 Mandopop 的人聲處理是一門融合技術與藝術的學問。這堂課所講述的 EQ、壓縮、去齒音和空間效果，是每一位 Mandopop 混音師必備的核心工具。然而，最重要的還是你的耳朵——參數只是參考起點，最終的判斷標準是「聽起來對不對」。當你用這些工具反覆練習，你會逐漸建立起屬於自己的混音直覺，每一次的調整都會更精準、更有效率。
 
 下一堂課，我們將進入 K-pop 的世界，探討韓式流行音樂那種極致乾淨、充滿能量感的人聲製作密技。敬請期待！
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Mandopop](https://en.wikipedia.org/wiki/Mandopop) —— 支撐第一節華語流行音樂的風格脈絡與以人聲為核心的製作傳統。
+- [Wikipedia：De-essing](https://en.wikipedia.org/wiki/De-essing) —— 支撐第五節 Mandopop 人聲去齒音的關鍵處理。
+- [Wikipedia：Overdubbing](https://en.wikipedia.org/wiki/Overdubbing) —— 支撐第七、八節雙軌錄音加寬與和聲編排的疊錄做法。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

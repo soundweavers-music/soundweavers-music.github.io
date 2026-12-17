@@ -319,3 +319,13 @@
 飽和度是最被低估的混音工具——它同時是**動態處理器**、**頻率塑形器**、**諧波產生器**和**立體聲加寬器**。學會使用它，你的混音將從「數位樣板」進化成「類比質感的完整作品」。
 
 下一堂課，我們將探討壓縮器的進階應用——從平行壓縮到多頻帶壓縮，讓你對動態的控制更上一層樓。
+
+---
+
+## 延伸查證
+
+- [Wikipedia：Distortion (music)](https://en.wikipedia.org/wiki/Distortion_(music)) —— 支撐第一、二節飽和、失真與破音的程度差別及諧波生成。
+- [Wikipedia：Tube sound](https://en.wikipedia.org/wiki/Tube_sound) —— 支撐第三節真空管飽和以偶次諧波為主的聽感特性。
+- [Wikipedia：Clipping (audio)](https://en.wikipedia.org/wiki/Clipping_(audio)) —— 支撐第九節軟剪輯與硬剪輯的波形差異，以及數位削波為何刺耳。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

@@ -152,6 +152,14 @@ C → G → D → A → E → B → F♯（＝G♭）→ D♭ → A♭ → E♭ 
 **動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
 
 <div class="cw" data-cw="circle" data-json='{}'></div>
+
+## 延伸查證
+
+- [Wikipedia：Key signature](https://en.wikipedia.org/wiki/Key_signature) —— 說明調號的意義，以及升、降記號在調號裡固定的出現順序，對應 20.1–20.2。
+- [Wikipedia：Circle of fifths](https://en.wikipedia.org/wiki/Circle_of_fifths) —— 五度圈把十二個調排成一圈，對應 20.3 的「所有調的地圖」與 20.4 的快速認調。
+- [Wikipedia：五度圈](https://zh.wikipedia.org/wiki/五度圈) —— 以中文說明五度圈的排列方式與升降記號的對應，對應 20.3–20.5。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 21 章：小調的三種面貌——自然、和聲、旋律
 
 > **本章學習目標**
@@ -275,6 +283,14 @@ C → G → D → A → E → B → F♯（＝G♭）→ D♭ → A♭ → E♭ 
 2. 把其中一首的副歌移調 +2（升一個全音），唱唱看。你會發現同一段旋律，換了音域之後身體的感受完全不同。
 3. 用級數（I–V–vi–IV）而不是和弦名稱，寫下那首歌的進行。
 
+## 延伸查證
+
+- [Wikipedia：Relative key](https://en.wikipedia.org/wiki/Relative_key) —— 關係小調與大調共用同一副調號、主音相差小三度，對應 22.1。
+- [Wikipedia：Parallel key](https://en.wikipedia.org/wiki/Parallel_key) —— 平行調（同主音大小調）主音相同但結構不同，對應 22.2。
+- [Wikipedia：Transposing instrument](https://en.wikipedia.org/wiki/Transposing_instrument) —— 移調樂器譜上記的音與實際響出的音高不一致，對應 22.4。
+- [Wikipedia：Transposition (music)](https://en.wikipedia.org/wiki/Transposition_(music)) —— 支撐 22.3 移調：把整首歌整體搬到另一個調的做法與概念。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 23 章：調式、五聲音階與藍調——走出大小調的兩條路
 
 > **本章學習目標**
@@ -340,3 +356,11 @@ D E F G A B C D ——間隔變成「全半全全全半全」。這一組音不�
 1. 在鍵盤上只彈白鍵，但每次都從不同的音開始，把七個調式各彈一次。注意哪一個讓你最不舒服（通常是 Locrian）。
 2. 用 D Dorian 彈一段 8 小節的即興，配上 Dm7–G7 兩個和弦循環。
 3. 用 A 小調五聲音階彈一段，再加進 E♭，聽那個音怎麼「卡」在裡面。
+
+## 延伸查證
+
+- [Wikipedia：Mode (music)](https://en.wikipedia.org/wiki/Mode_(music)) —— 同一組音從不同音開始排就得到多利安等調式，對應 23.1 與 23.4。
+- [Wikipedia：五聲音階](https://zh.wikipedia.org/wiki/五聲音階) —— 五聲音階的構成方式與在各地音樂中的使用，對應 23.2。
+- [Wikipedia：Blues scale](https://en.wikipedia.org/wiki/Blues_scale) —— 藍調音階在五聲音階上加入降五度等藍調音，對應 23.3 的「多一個不准的音」。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

@@ -478,3 +478,12 @@ Project_TrackName/
 
 ![十二、總結：最後一步的策略的重點整理](../../assets/digitalmusic/kp-30-13.svg)
 
+---
+
+## 延伸查證
+
+- [Wikipedia：Dither](https://en.wikipedia.org/wiki/Dither) —— 支撐第一至四節 dither 打破量化誤差規律的原理，以及只在降轉位元深度時使用的時機。
+- [Wikipedia：Audio bit depth](https://en.wikipedia.org/wiki/Audio_bit_depth) —— 支撐第一、六節位元深度與量化階梯數、動態範圍（16-bit／24-bit／32-bit float）的對應關係。
+- [Wikipedia：FLAC](https://en.wikipedia.org/wiki/FLAC) —— 支撐第五、八節無失真壓縮格式與母帶存檔備份的取捨。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

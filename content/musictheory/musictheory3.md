@@ -142,6 +142,14 @@
 **動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
 
 <div class="cw" data-cw="rhythm" data-json='{"bpm":80,"beats":8}'></div>
+
+## 延伸查證
+
+- [Wikipedia：Time signature](https://en.wikipedia.org/wiki/Time_signature) —— 拍號上下兩個數字的真正意義（每小節幾拍、以哪種音符為一拍），對應 12.3。
+- [Wikipedia：Bar (music)](https://en.wikipedia.org/wiki/Bar_(music)) —— 小節與小節線如何把時間切成一格一格，對應 12.2。
+- [Wikipedia：拍號](https://zh.wikipedia.org/wiki/拍號) —— 以中文說明拍號的寫法、讀法與在譜首的位置，對應 12.1–12.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 13 章：規律與整齊的步伐——單拍子與常見應用
 
 > **本章學習目標**
@@ -205,6 +213,13 @@
 
 最後檢查單拍子的條件：每一拍都能平均切成兩半，例如四分音符可以切成兩個八分音符。做到不看譜也能說出重音循環的長度，就過關了。
 
+## 延伸查證
+
+- [Wikipedia：Time signature](https://en.wikipedia.org/wiki/Time_signature) —— 說明拍號上下數字的意義，並區分單拍子與複拍子，對應 13.1。
+- [Wikipedia：March (music)](https://en.wikipedia.org/wiki/March_(music)) —— 2/4 拍與行進、軍隊音樂的關係，對應 13.2。
+- [Wikipedia：Waltz](https://en.wikipedia.org/wiki/Waltz) —— 3/4 拍華爾滋的旋轉律動與強—弱—弱三拍循環，對應 13.3。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 14 章：搖曳與流動的律動——複拍子解析
 
 > **本章學習目標**
@@ -287,6 +302,13 @@
 
 接著確認附點的算法：四分音符等於 2 個八分音符，右邊加一點就再加一半（1 個），所以附點四分音符＝3 個八分音符。最後拿同一串 6 個八分音符，分成「2+2+2」拍手，重音是強—弱—弱，這是 3/4 拍；改分成「3+3」，重音是強—弱—弱—次強—弱—弱，這是 6/8 拍。檢查：能說出 6/8 實際上是兩拍、3/4 是三拍，而且兩者總長度相同，你就抓到本章重點了。
 
+## 延伸查證
+
+- [Wikipedia：Dotted note](https://en.wikipedia.org/wiki/Dotted_note) —— 附點的定義（原時值再加一半），對應 14.1。
+- [Wikipedia：Time signature](https://en.wikipedia.org/wiki/Time_signature) —— 6/8 拍的分子與分母如何讀，以及它和 3/4 拍在分組上的差別，對應 14.2–14.3。
+- [Wikipedia：附點音符](https://zh.wikipedia.org/wiki/附點音符) —— 以中文說明附點音符的時值怎麼算，對應 14.1。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 15 章：特殊的時間魔法——二二拍與不對稱拍號
 
 > **本章學習目標**
@@ -364,3 +386,11 @@
 先在紙上寫下 2/2 與 4/4，各數一次一小節：4/4 數「1-2-3-4」（四個四分音符），2/2 數「1——2——」（兩個二分音符）。同一串音改用二分音符當一拍，步幅會變得寬廣，這就是 Cut Time 要解決的「速度太快」問題。
 
 接著拍不對稱拍號：5/4 用「3+2」分組，嘴巴唸「長——長——短、短」，代表前三個四分音符一組、後兩個一組；再把 7/8 的七個八分音符分成「3+2+2」，用腳踩出三步、兩步、兩步。檢查方式：說出 2/2 的一拍是二分音符、每小節兩拍；5/4 每小節五個四分音符，可拆成 3+2 或 2+3；7/8 每小節七個八分音符，可拆成 3+2+2。能一邊拍一邊數出分組，就完成了。
+
+## 延伸查證
+
+- [Wikipedia：Alla breve](https://en.wikipedia.org/wiki/Alla_breve) —— 2/2 拍（Alla breve）以二分音符為一拍，以及那個被直線切開的 C 符號，對應 15.1。
+- [Wikipedia：Quintuple meter](https://en.wikipedia.org/wiki/Quintuple_meter) —— 5/4、5/8 等五拍子不對稱拍號的分組與效果，對應 15.2。
+- [Wikipedia：Septuple meter](https://en.wikipedia.org/wiki/Septuple_meter) —— 7/8 等七拍子不對稱拍號的常見分組方式，對應 15.2。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

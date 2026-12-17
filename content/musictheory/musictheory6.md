@@ -70,6 +70,13 @@
 
 四個和弦都按一次，注意「顏色」怎麼一格格變化。這個練習比背表格有用得多。
 
+## 延伸查證
+
+- [Wikipedia：Triad (music)](https://en.wikipedia.org/wiki/Triad_(music)) —— 三和弦由根音往上疊兩個三度，並分為大、小、增、減四種，對應 24.1–24.2。
+- [Wikipedia：Major chord](https://en.wikipedia.org/wiki/Major_chord) —— 大三和弦（根音、大三度、純五度）的構造與聲響，對應 24.2。
+- [Wikipedia：三和弦](https://zh.wikipedia.org/wiki/三和弦) —— 以中文說明三和弦的構造與四種分類，對應 24.1–24.2。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 25 章：七和弦與延伸和弦——從三個音到四個音，再到更多
 
 > **本章學習目標**
@@ -127,6 +134,13 @@ C–E–G–B♭（C7）→ C–E–G–B（Cmaj7）→ C–E–G–C（七度�
 
 每一次只動一個音，你就會清楚聽到「哪一個音在決定什麼」。
 
+## 延伸查證
+
+- [Wikipedia：Seventh chord](https://en.wikipedia.org/wiki/Seventh_chord) —— 在三和弦上再疊一個三度形成七和弦，以及五種常見的七和弦，對應 25.1–25.2。
+- [Wikipedia：Suspended chord](https://en.wikipedia.org/wiki/Suspended_chord) —— sus 和弦以二度或四度取代三度，對應 25.3。
+- [Wikipedia：Extended chord](https://en.wikipedia.org/wiki/Extended_chord) —— 九、十一、十三和弦是一路往上疊三度的延伸和弦，對應 25.4。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 26 章：轉位、斜線和弦與數字低音——誰在最低音
 
 > **本章學習目標**
@@ -186,6 +200,13 @@ C 和弦是 C–E–G。但如果我把 E 放到最低音，聽起來還是 C �
 
 找一首你喜歡的歌，把它的和弦全部改寫成斜線和弦：每一次都問「如果低音改成三度會怎樣？」先只彈低音，聽聽那條線是往上還是往下。**好的和聲進行，低音幾乎都可以單獨唱成一首歌。**
 
+## 延伸查證
+
+- [Wikipedia：Inversion (music)](https://en.wikipedia.org/wiki/Inversion_(music)) —— 三和弦第一轉位與第二轉位的定義與效果，對應 26.2。
+- [Wikipedia：Figured bass](https://en.wikipedia.org/wiki/Figured_bass) —— 數字低音的 6、6/4、7、6/5、4/3、4/2 如何標示和弦與轉位，對應 26.3。
+- [Wikipedia：Slash chord](https://en.wikipedia.org/wiki/Slash_chord) —— 以斜線標出最低音的寫法（如 C/E、C/G），對應 26.1 與 26.4 的斜線和弦。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 27 章：順階和弦——一個調裡的七個和弦
 
 > **本章學習目標**
@@ -262,6 +283,13 @@ C 和弦是 C–E–G。但如果我把 E 放到最低音，聽起來還是 C �
 
 拿一首歌，查出它的調，把每個和弦換成級數。然後把整首歌搬到另一個調，用級數重新推算和弦。做過一次之後，你就再也不會害怕「這首歌是什麼調」了。
 
+## 延伸查證
+
+- [Wikipedia：Roman numeral analysis](https://en.wikipedia.org/wiki/Roman_numeral_analysis) —— 用羅馬數字 I–vii° 標記級數的寫法，對應 27.3。
+- [Wikipedia：Diatonic and chromatic](https://en.wikipedia.org/wiki/Diatonic_and_chromatic) —— 自然音與變化音的區別，以及只用調內音堆出來的和弦，對應 27.1–27.2。
+- [Wikipedia：Minor scale](https://en.wikipedia.org/wiki/Minor_scale) —— 小調音階的音程排列，用來推出小調的順階和弦，對應 27.4。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 28 章：功能和聲與終止式——和弦在做什麼事
 
 > **本章學習目標**
@@ -337,6 +365,14 @@ C 和弦是 C–E–G。但如果我把 E 放到最低音，聽起來還是 C �
 2. 把同一段進行的小節數減半（和聲節奏加快），再彈一次。
 3. 找一首你喜歡的歌，標出它的終止式在哪裡——通常就是段落結束的那一兩小節。
 
+## 延伸查證
+
+- [Wikipedia：Function (music)](https://en.wikipedia.org/wiki/Function_(music)) —— 主（T）、下屬（S）、屬（D）三種功能和聲的分類，對應 28.1–28.2。
+- [Wikipedia：Cadence](https://en.wikipedia.org/wiki/Cadence) —— 正格、變格、半終止與阻礙終止等終止式的定義與效果，對應 28.3。
+- [Wikipedia：Dominant (music)](https://en.wikipedia.org/wiki/Dominant_(music)) —— 屬和弦（尤其屬七和弦）為什麼傾向解決到主和弦，對應 28.2。
+- [Wikipedia：Harmonic rhythm](https://en.wikipedia.org/wiki/Harmonic_rhythm) —— 支撐 28.4 和聲節奏：和弦更換的速率。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 29 章：副屬和弦、借用和弦與轉調——把別的調借來用
 
 > **本章學習目標**
@@ -399,3 +435,12 @@ C 大調的屬和弦是 G7，它想回到 C。但如果我今天想讓 Dm 和弦
 1. 在 C 大調的 I–vi–ii–V 進行裡，把每個和弦前面都加一個副屬和弦，聽起來會變得非常「爵士」。
 2. 把 I–IV–V–I 的 IV 換成 iv（Fm），感受那個突然轉暗的瞬間。
 3. 寫一段 8 小節，前 4 小節在 C、後 4 小節在 G，試著用 Am 當樞紐，讓轉調聽起來不突兀。
+
+## 延伸查證
+
+- [Wikipedia：Secondary chord](https://en.wikipedia.org/wiki/Secondary_chord) —— 副屬和弦（V/ii、V/V 等）的構造與解決方式，對應 29.1。
+- [Wikipedia：Borrowed chord](https://en.wikipedia.org/wiki/Borrowed_chord) —— 借用和弦與調式互換：把別的調的和弦借過來用，對應 29.2。
+- [Wikipedia：Neapolitan chord](https://en.wikipedia.org/wiki/Neapolitan_chord) —— 拿坡里和弦（降二級大和弦，常以第一轉位出現）的構造與用法，對應 29.3。
+- [Wikipedia：Modulation (music)](https://en.wikipedia.org/wiki/Modulation_(music)) —— 支撐 29.4 轉調：與借用和弦不同，真的把調中心搬走。
+
+> 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
