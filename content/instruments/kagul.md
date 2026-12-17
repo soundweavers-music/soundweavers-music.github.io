@@ -21,7 +21,6 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagul.jpg/500px
 
 卡古爾鼓（Kagul）是菲律賓的竹製刮奏裂鼓，屬體鳴樂器，Hornbostel–Sachs 編號 112.2。其構造為一側帶鋸齒邊的竹製發聲體，演奏時使用兩根鼓棒，一根刮鋸齒邊，另一根敲擊節奏。馬京達瑙人與維薩亞人使用此鼓；馬京達瑙人與巴努瓦人曾把它置於稻田，以聲音驅趕鳥類，此用法已不再實踐。馬京達瑙人與布基農原住民也在社交場合以它伴奏簡單舞蹈節奏，通常由一個節奏型偶爾搭配另一個節奏型構成。
 
-## 聆聽示範
 ## 歷史背景
 
 卡古爾鼓作為菲律賓竹製刮奏鑼／裂鼓，已見於 Maguindanaon 與 Visayans等族群，並在 Maranao、Bukidnon、Banuwaen等族群中另有 tagutok、bantula、tagungtung、kuratung等名稱。其用途曾隨生活場合改變：Maguindanaon 與 Banuwaen 過去在稻田使用它，以聲音驅趕鳥類，此項用法已不再實踐；Maguindanaon 與 Bukidnon 原住民亦曾於社交場合用它奏出簡單舞蹈節奏，節奏多為單一模式，有時與另一模式結合。

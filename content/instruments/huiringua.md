@@ -20,7 +20,6 @@ source_url: https://soundweavers-music.github.io/instruments/huiringua/
 
 刮葫（Huiringua）是墨西哥的體鳴打擊樂器，屬於裂縫鼓一類，Hornbostel–Sachs 編號為 111.243。其構造為一段中空且兩端封閉的原木，沿器身開有一道裂縫；外殼本身即成為共鳴腔。演奏時以一對木槌敲擊裂縫，使木體振動發聲。
 
-## 聆聽示範
 ## 歷史背景
 
 此器在墨西哥被歸入裂鼓一類，見於1984年 Arturo Chamorro 與1988年 INAH 的墨西哥音樂文獻。

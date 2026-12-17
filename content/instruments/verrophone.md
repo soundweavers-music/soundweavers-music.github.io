@@ -21,7 +21,6 @@ youtube_ids: ztHO_ZYSguY 8IHUMl0k93Y
 
 玻璃音管琴是歐洲體鳴樂器，1983年由 Sascha Reckert 發明，屬於玻璃樂器。它以調音玻璃管構成，管端開口，依大小排成半音階。演奏時摩擦管端發聲，也可敲擊或以特殊琴槌摩擦；多管相鄰，能同時奏出和弦。它比玻璃琴等部分玻璃樂器音量較大，音域約自G3至F6，可用酒杯延伸至D7。演奏者包括 Sascha Reckert等，可演奏原為玻璃琴而作的曲目。
 
-## 聆聽示範
 ## 歷史背景
 
 玻璃音管琴一詞原指玻璃豎琴；1983年由Sascha Reckert發明為調音玻璃管樂器。先前玻璃樂器包括玻璃harmonica（玻璃琴）與普通飲酒杯排列。Verrophone因輻射面較大，音量可超過玻璃豎琴，且原為玻璃琴創作之曲皆可演奏。現代藝術家Barry Prophet製作類似鐘琴、石琴的敲擊式玻璃管樂器，作品Crystal Bones使用其微分音調音玻璃樂器。重要演奏者包括Friedrich Heinrich Kern、Philipp Alexander Marguerre、Sascha Reckert與Sebastian Reckert。

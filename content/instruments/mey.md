@@ -21,7 +21,6 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Duduk-view.jpg/5
 
 梅依管是一種雙簧氣鳴樂器，用於土耳其民間音樂。其主體呈圓柱形，以木製成，正面有七個指孔，背面有一個指孔，音域約一個八度；另有三種尺寸，由小到大音高遞減。演奏時透過簧片發聲，簧片末端裝有可上下移動的調音夾，用以調音並穩定音高。它與杜杜克、巴拉班近似，但歷史與地理背景不同。
 
-## 聆聽示範
 ## 歷史背景
 
 梅依管是土耳其民間音樂的雙簧氣鳴樂器，與 duduk、balaban 幾乎相同，差別在歷史與地理。歐亞多地有相似樂器，包括歐洲 aulos、douçaine，亞塞拜然、伊朗 balaban，維吾爾 balaman，喬治亞 duduki，亞美尼亞 duduk，日本 hichiriki，韓國 piri，中國 guanzi、houguan，柬埔寨 pey au。法默（1936）與皮肯（1975）認為 mait、monaulos、auloi 與梅依管有重大相似；希臘化埃及有 mait 或 monaulos，安納托利亞有 auloi，並見於陶瓶。

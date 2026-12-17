@@ -22,7 +22,6 @@ youtube_ids: IypC-ow50uc WB_EPacMunw
 
 朗羅科琴是安地斯弦鳴樂器，Hornbostel–Sachs 編號 321.321-5，為 charango 家族的低音或上低音成員。其有效弦長約 44 至 50 公分，有 10 條弦、分成 5 組；琴身以雕刻木料或彎曲側板製成，不同於早期 charango 使用犰狳殼。它由玻利維亞科恰班巴的 Los Kjarkas 成員 Gonzalo 與 Wilson Hermosa 於 1968 年創製，1980 年代常見使用，後由阿根廷音樂家與作曲家 Gustavo Santaolalla 推廣。
 
-## 聆聽示範
 ## 歷史背景
 
 朗羅科琴為安地斯弦鳴樂器，H-S編號321.321-5，屬恰朗戈琴家族的低音或上低音成員，有效弦長44至50公分。1968年由玻利維亞科恰班巴的Los Kjarkas樂團成員Gonzalo與Wilson Hermosa兄弟創製，1980年代普及，1990至2000年代經阿根廷音樂家兼作曲家Gustavo Santaolalla推廣。其重要變化在於以雕刻木或彎側板製作，不同於舊式恰朗戈使用犰狳殼。
