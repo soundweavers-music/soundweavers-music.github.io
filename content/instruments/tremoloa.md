@@ -24,7 +24,7 @@ youtube_ids: Ufrz_IVR3Ac -VGRFa0LiIQ
 
 ## 聆聽示範
 
-聆聽示範方面，來源提到這件美國無品齊特琴家族樂器，因1920年代夏威夷音樂流行而出現。在來源提到的錄音中，音樂團體 Broken Social Scene的曲目「Tremoloa Debut」使用它；The Magnetic Fields的專輯「69 Love Songs」也零星出現。其名稱來自顫音效果：以擺臂穩定加重量滾輪沿旋律弦移動，撥弦後再移動滾輪產生顫音，另有C、G、F、D大調四和弦可掃出和聲。
+特莫洛亞琴為美國無品齊特琴家族樂器，因 1920 年代夏威夷音樂流行而出現。音樂團體 Broken Social Scene的曲目「Tremoloa Debut」使用它；The Magnetic Fields的專輯「69 Love Songs」也零星出現。其名稱來自顫音效果：以擺臂穩定加重量滾輪沿旋律弦移動，撥弦後再移動滾輪產生顫音，另有C、G、F、D大調四和弦可掃出和聲。
 
 ## 歷史背景
 
