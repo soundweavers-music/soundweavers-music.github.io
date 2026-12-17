@@ -200,5 +200,10 @@
  "內文改寫": "Text rewrite",
  "347 句「來源指出／來源記載／來源提到」的轉述語氣也改寫成直述，內文只剩「名稱來源」「靈感來源」這類語源用法": "Another 347 sentences of attribution (“the source notes / mentions…”) were rewritten as direct statements; only word-origin uses such as “the origin of the name” remain in the text",
  "章內互相參照的章號（如「第 20 章的型號資料庫」「閱讀範圍 第 7 章至第 11 章」）一併改指新的 45 章編號": "In-text cross-references such as \"the model database in chapter 20\" or \"reading range: chapters 7 to 11\" now point to the new 45-chapter numbering",
- "英文版曼陀林同步由 22 章拆成 45 章，章名與中文章號一一對應，中英文切換直接對到同一章": "The English mandolin course was split from 22 into 45 chapters to match the Chinese one chapter for chapter, so switching languages lands on the same chapter"
+ "英文版曼陀林同步由 22 章拆成 45 章，章名與中文章號一一對應，中英文切換直接對到同一章": "The English mandolin course was split from 22 into 45 chapters to match the Chinese one chapter for chapter, so switching languages lands on the same chapter",
+ "課程內文裸寫的網址（曼陀林與人聲的來源清單）現在會自動變成可點的連結": "Bare URLs in course text (the mandolin and vocal source lists) now turn into clickable links automatically",
+ "曼陀林 21 章的自我學習題庫答案改為摺疊，先作答再點開核對": "Quiz answers in 21 mandolin chapters are now folded away: answer first, then open to check",
+ "課程頁的寬表格加上可橫向捲動的容器，手機不再撐破版面": "Wide tables on course pages now scroll sideways inside their own container instead of breaking the layout on phones",
+ "歌詞創作第 4、6 堂、烏克麗麗第 3、14 章與人聲第 35 章各有一處簡體字，已改回繁體": "One simplified character each in songwriting lessons 4 and 6, ukulele chapters 3 and 14, and vocal chapter 35 has been corrected to traditional Chinese",
+ "烏克麗麗第 20 章補上雙音演奏的常見錯誤與修正": "Ukulele chapter 20 now adds common double-stop mistakes and how to fix them"
 }

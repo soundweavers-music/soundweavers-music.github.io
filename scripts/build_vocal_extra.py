@@ -111,7 +111,50 @@ def markdown_to_html(md_text, strip_first_h1=True):
     raw = markdown.markdown(md_text, extensions=["extra", "toc", "tables", "fenced_code", "nl2br"], output_format="html5")
     # Remove wiki links
     raw = re.sub(r'<a\b[^>]*href=["\'](?:https?://)?(?:[^/]+\.)?(?:wikipedia|wikidata|wikimedia)\.org[^"\']*["\'][^>]*>(.*?)</a>', r'\1', raw, flags=re.IGNORECASE | re.DOTALL)
+    raw = autolink(raw)
+    # 寬表格在手機上會撐破版面：包一層可橫向捲動的容器（CSS 見 assets/site.css）
+    raw = re.sub(r'<table\b', '<div class="table-wrap"><table', raw)
+    raw = re.sub(r'</table>', '</table></div>', raw)
     return raw
+
+
+_URL_RE = re.compile(r'https?://[^\s<>"\'　-〿＀-￯]+')
+
+
+def autolink(html):
+    """把內文裡裸寫的網址（來源清單常見）變成可點的連結。
+
+    只處理標籤以外的文字，且不在 <a>、<code>、<pre> 裡面；網址尾端的
+    英文標點（句號、逗號、右括號）不算網址的一部分。
+    """
+    if "http" not in html:
+        return html
+    parts = re.split(r'(<[^>]+>)', html)
+    inside = {"a": 0, "code": 0, "pre": 0}
+    out = []
+    for p in parts:
+        if p.startswith("<") and p.endswith(">"):
+            m = re.match(r'<(/?)\s*(a|code|pre)\b', p, re.IGNORECASE)
+            if m:
+                inside[m.group(2).lower()] += -1 if m.group(1) else 1
+            out.append(p)
+            continue
+        if any(v > 0 for v in inside.values()) or "http" not in p:
+            out.append(p)
+            continue
+
+        def repl(m):
+            url = m.group(0)
+            tail = ""
+            while url and url[-1] in ".,;:!?)]":
+                tail = url[-1] + tail
+                url = url[:-1]
+            if not url or url in ("http://", "https://"):
+                return m.group(0)
+            return '<a href="%s" rel="noopener">%s</a>%s' % (url, url, tail)
+
+        out.append(_URL_RE.sub(repl, p))
+    return "".join(out)
 
 
 def relativize(html, page_path):
