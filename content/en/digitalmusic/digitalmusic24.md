@@ -1,5 +1,7 @@
 # Lesson 24: Post-rock in Practice: Handling Wide Dynamics and Stacking a Wall of Sound
 
+[TOC]
+
 ## 1. The core aesthetic of post-rock
 
 Post-rock was founded in the mid-1990s by pioneers like Talk Talk and Slint, and carried further by Explosions in the Sky, Sigur Rós, Mogwai and Godspeed You! Black Emperor. Unlike traditional rock, post-rock deliberately breaks the verse-chorus pop structure and goes after **emotional narrative** and **soundscape** instead. Its most obvious signature is extreme **quiet-loud dynamics**: a passage of several minutes of whispered softness can explode into an overwhelming wall of sound within seconds. The mixer's job is to keep every layer clear and emotionally forceful across that huge dynamic span.
@@ -311,6 +313,16 @@ Once the mix is done, run through this list to see whether it is at a profession
 - [ ] A/B against a reference track (something by Explosions in the Sky, say): does it hold up?
 
 ![Key points: a post-rock mix checklist](/assets/digitalmusic/en/kp-24-12.svg)
+
+## Section checkpoints
+
+- [ ] After reading "1. The core aesthetic of post-rock" and "2. Managing extreme dynamics: from whisper to explosion", I can describe the core post-rock aesthetic as the chapter puts it, and outline ways to manage dynamics that run from a whisper to an explosion.
+- [ ] After reading "3. Building a guitar wall of sound", "4. Space: the art of reverb and delay" and "5. Drum production: huge, spacious, powerful", I can describe how a guitar wall is built, what reverb and delay do within it, and how drums are made to feel huge, spacious and powerful at once.
+- [ ] After reading "6. Building a crescendo: from whisper to roar" and "7. Compression strategy: gentle vs aggressive", I can lay out how the stages of a crescendo are arranged, and compare what gentle and aggressive compression do to the dynamics.
+- [ ] After reading "8. Reverse reverb, swells and sound design" and "9. The role of silence and empty space", I can explain what reverse reverb and swells are used for, and say what part silence and empty space play in a section.
+- [ ] After reading "10. A practical mix: quiet verse to explosive climax", "11. Reference bands and what their mixes sound like" and "12. A post-rock mix checklist", I can work through the chapter's flow on a quiet verse building to a climax, describe the mix traits of the reference bands, and check my own mix item by item against the checklist.
+
+---
 
 ## Closing
 

@@ -1,5 +1,7 @@
 # Lesson 9: Track Editing: Comping and Crossfades
 
+[TOC]
+
 In modern digital music production you rarely get a perfect performance in one pass. A singer recording a lead melody, a guitarist recording a solo, any instrument that has to carry emotion: you usually record several takes and then choose the best parts to build one perfect track. The whole process is **comping** (from "composite"). And to make the edited pieces sound smooth and seamless, the **crossfade** is essential. This lesson covers both core editing techniques in full.
 
 ---
@@ -361,6 +363,15 @@ Play it from beginning to end and confirm the joins are smooth, there is no nois
 ---
 
 ![The full vocal comping workflow](/assets/digitalmusic/en/flow-comping.svg)
+
+## Section checkpoints
+
+- [ ] After reading "What is comping? Extracting the best performance from several takes", "Setting up a comping workflow in the DAW" and "How to organise takes and build a comp track", I can say what comping is for, list the steps for setting up the workflow in my DAW, and describe how to organise takes and build a comp track.
+- [ ] After reading "Listening for the right take: emotion, timing and pitch" and "Crossfade basics", I can compare several takes on emotion, timing and pitch and write down why I chose one, and explain the basic idea of a crossfade and what it does at an edit point.
+- [ ] After reading "Crossfade types: equal power vs equal gain" and "Editing the crossfade by hand", I can explain how equal power and equal gain crossfades differ, and say what I adjust when I edit a crossfade by hand.
+- [ ] After reading "Dealing with clicks and pops at edit points", "Strip Silence: removing the silence between phrases", "Consolidating the comp: the final clean track" and "A full worked example: comping a lead vocal", I can name what causes clicks and pops at edit points and how to deal with them, explain what Strip Silence is for, and follow the chapter's walkthrough to turn a comp into a final track (including the vocal example).
+
+---
 
 ## Recap
 

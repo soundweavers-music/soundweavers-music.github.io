@@ -1147,7 +1147,7 @@ document.addEventListener('DOMContentLoaded', function() {{
         import bleach
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS, ALLOWED_ATTRIBUTES as BATTRS
         allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
-        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
+        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"], "h2": ["id"], "h3": ["id"], "h4": ["id"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
         html_body = inline_figures(cw.inject(html_body, "digitalmusic", c["num"], c.get("title", ""), "zh"),
                                    ch_dir / "index.html")

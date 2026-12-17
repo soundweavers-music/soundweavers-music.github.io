@@ -1,5 +1,7 @@
 # Lesson 15: The Compressor: Dynamics Control and Ear Training
 
+[TOC]
+
 ## 1. What is compression? The art of controlling dynamic range
 
 The compressor is one of the most important dynamic processing tools in music production. Its core job is to **shrink the dynamic range of a signal**, that is, to make the gap between the loudest and the quietest part smaller. Why bother? Because the human hearing system and the recording medium both have physical limits: too quiet a sound is buried in noise, too loud a sound distorts. A compressor holds a sound on a line that is just right.
@@ -309,6 +311,15 @@ Get three plug-ins of different types (a VCA, an optical, an FET) and set them t
 
 
 ![Key points: ear training, hearing the traces of compression](/assets/digitalmusic/en/kp-15-8.svg)
+
+## Section checkpoints
+
+- [ ] After reading "1. What is compression? The art of controlling dynamic range" and "2. The four core parameters: threshold, ratio, attack, release", I can say what a compressor does, and explain in my own words which part of the sound threshold, ratio, attack and release each change.
+- [ ] After reading "3. Make-up gain: the art of compensation" and "4. Eyes vs. ears: learn to hear compression", I can explain why make-up gain is there and how it relates to perceived loudness, and say what compression cues I hear when I am not looking at a meter.
+- [ ] After reading "5. Compressor types: VCA, FET, optical, vari-mu" and "6. Practical compression settings by instrument", I can describe how VCA, FET, optical and vari-mu compressors differ in character, and outline a practical approach to settings for at least one instrument.
+- [ ] After reading "7. Common problems and fixes" and "8. Ear training: hearing the traces of compression", I can list at least two common problems with their fixes, and finish the chapter's ear-training exercise, writing down the traces of compression I heard.
+
+---
 
 ## 9. Closing: the compressor is your sound sculptor
 

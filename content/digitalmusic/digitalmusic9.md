@@ -6,6 +6,8 @@
 > 3. 依情感、節奏與音準三個面向評選 Take。
 > 4. 運用 Crossfade 讓片段接點自然過渡。
 
+[TOC]
+
 在現代數位音樂製作中，我們很少只錄一次就得到完美的演出。無論是歌手錄製主旋律、吉他手錄製獨奏、或是錄製任何需要情感表現的樂器，通常都會錄製多個「Take」（錄音版本），然後從中選出最好的片段組合成一條完美的音軌。這整個流程稱為 **Comping**（Comp 源自 Composite，意即「合成」）。而為了讓剪輯後的片段間聽起來平滑無縫，**Crossfade（交叉淡入淡出）** 是不可或缺的工具。本堂課將完整解析這兩個核心音軌編輯技巧，幫助你打造專業級的錄音作品。
 
 ---
@@ -376,6 +378,15 @@ Strip Silence 後的新邊界同樣需要 Crossfade。遍歷所有新產生的�
 
 
 ![人聲 Comping 的完整流程](../../assets/digitalmusic/flow-comping.svg)
+
+## 分段檢核
+
+- [ ] 讀完「什麼是 Comping？從多個 Take 中提煉最佳演出」、「在 DAW 中設定 Comping 工作流程」與「如何組織 Take 並建立 Comp Track」，我能說明 Comping 的目的，說出在 DAW 裡設定工作流程的步驟，並描述如何組織 Take、建立 Comp Track。
+- [ ] 讀完「聆聽的關鍵：從情感、節奏與音準三個面向評選」與「交叉淡入淡出（Crossfade）的基礎概念」，我能從情感、節奏與音準三個面向比較多個 Take 並寫下選擇理由，並解釋 Crossfade 的基本概念與它在剪輯中的作用。
+- [ ] 讀完「交叉淡入淡出的類型：Equal Power vs Equal Gain」與「手動編輯 Crossfade：打造無縫銜接」，我能說出 Equal Power 與 Equal Gain 兩種類型的差別，並說明手動編輯交叉淡入淡出時我會調整哪些項目。
+- [ ] 讀完「處理剪輯邊界的 Click 與 Pop」、「Strip Silence：移除樂句間的靜音段落」、「統整 Comping 段落：打造最終乾淨音軌」與「實戰綜合案例：人聲 Comping 完整流程」，我能指出剪輯邊界出現 Click 或 Pop 的原因與處理方式，說明 Strip Silence 的用途，並照著章節流程把一個 Comp 整理成最終音軌（含人聲案例）。
+
+---
 
 ## 小結
 

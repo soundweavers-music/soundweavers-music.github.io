@@ -1869,6 +1869,10 @@ h2 { margin:0; font-weight:700; }
 .markdown-body blockquote { margin:1em 0; padding:.5em 1em; border-left:3px solid var(--accent); color:var(--muted); background:var(--soft); border-radius:0 6px 6px 0; }
 .markdown-body table { width:100%; border-collapse:collapse; margin-bottom:1.2em; font-size:15px; }
 .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.markdown-body .toc { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:12px 16px; margin-bottom:1.4em; font-size:14px; }
+.markdown-body .toc ul { margin:0; padding-left:1.2em; }
+.markdown-body .toc li { margin:2px 0; }
+.markdown-body .toc ul ul { display:none; }
 .markdown-body th { text-align:left; border-bottom:2px solid var(--line); padding:8px 12px; color:var(--muted); font-size:12px; text-transform:uppercase; }
 .markdown-body td { border-bottom:1px solid var(--line); padding:9px 12px; }
 .listen-button { display:inline-flex; align-items:center; min-height:42px; padding:0 18px; border-radius:7px; background:var(--accent); color:white; text-decoration:none; font-weight:700; font-size:14px; transition:background .15s; }

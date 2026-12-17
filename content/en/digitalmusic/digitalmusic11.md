@@ -1,5 +1,7 @@
 # Lesson 11: Vocal Correction: Pitch Detection and the Basics of Pitch Correction
 
+[TOC]
+
 Vocal correction has become a core skill in modern production. Whether you record pop songs, covers or a podcast, learning to detect pitch problems accurately and correct them effectively takes your work from "not bad" amateur level up to professional quality. This lesson starts from the acoustics and goes all the way to a working workflow, so you can see the whole technical system and how to use it.
 
 ## Why vocal correction: the gap between a good take and a great one
@@ -259,6 +261,15 @@ Mistake four: correcting passages that should not be corrected. Some effects a s
 Mistake five: trusting the eyes and not the ears. Many people lean on the visual without noticing: they stare at the Melodyne waveform, see a small deviation and want to fix it, and forget that the final judge should be the ear. The fix: close your eyes and listen, and let your ears decide. If you cannot hear a problem with your eyes closed, it does not need correcting.
 
 ![The three most common EQ mistakes beginners make](/assets/digitalmusic/en/cmp-eq-errors.svg)
+
+## Section checkpoints
+
+- [ ] After reading "Why vocal correction: the gap between a good take and a great one", "Understanding pitch: notes, cents and equal temperament" and "The tools: Melodyne, Auto-Tune and the DAW's own correction", I can describe the gap that vocal correction deals with, explain in my own words how notes, cents and equal temperament relate, and say what each of these three tools is like.
+- [ ] After reading "Manual tuning vs automatic correction: when to use which" and "Recognising pitch problems in a vocal", I can say when manual tuning and when automatic correction make sense, and point out where I hear a pitch problem in a vocal I listen to.
+- [ ] After reading "Gentle vs aggressive correction: keeping the performance natural", "Formant correction: keeping the voice natural" and "Correcting vibrato without killing the emotion", I can compare gentle and aggressive correction, explain why formant correction affects how natural a voice sounds, and list ways to keep the emotion while working on vibrato.
+- [ ] After reading "Pitch correction as a creative effect: the T-Pain effect", "A working workflow: from the raw recording to perfect pitch" and "Common mistakes and how to avoid them", I can describe how the T-Pain effect is made and when to reach for it, follow the chapter's workflow once from a raw recording to a corrected take, and list at least two common mistakes with a way to avoid each.
+
+---
 
 ## Closing
 

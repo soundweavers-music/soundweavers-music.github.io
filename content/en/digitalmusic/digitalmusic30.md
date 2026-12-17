@@ -1,5 +1,7 @@
 # Lesson 30: The Final Product: Dither and Export Formats, with Archiving
 
+[TOC]
+
 ## Course goals
 
 After the long journey of the previous twenty-nine lessons, from recording and editing to mixing and mastering, you are finally standing at the final output gate. This last step looks simple: press Export and you are done. But if you do not understand how dither (noise shaping) works, or you are not familiar with the characteristics of the various audio formats, your work may be rejected by the release platform or lose sound quality because of a wrong format, a mismatched bit depth or double dithering. This lesson lays out the digital audio theory behind dither, when to use it and when not to, and the file export and archiving workflow a professional release needs.
@@ -419,6 +421,16 @@ If the goal is a high-resolution audio release, note:
 
 
 ![Key points: common questions and pitfalls](/assets/digitalmusic/en/kp-30-12.svg)
+
+## Section checkpoints
+
+- [ ] After reading "Course goals" and "1. What is dither?", I can state what this lesson sets out to cover, and explain in my own words what dither is and which problem it addresses.
+- [ ] After reading "2. When should you use dither?", "3. Types of dither" and "4. When should you not use dither?", I can judge which situations call for dither and which do not, and describe how the types of dither the chapter covers differ.
+- [ ] After reading "5. Export formats in full" and "6. Export settings in practice", I can compare the export formats the chapter covers and what each is suited to, and say which export settings I would choose and why.
+- [ ] After reading "7. Professional file naming and metadata" and "8. Archiving and a production backup strategy", I can write out a readable file-naming scheme and a set of metadata fields, and describe how I would back up and archive a production.
+- [ ] After reading "9. The final checklist before release", "10. How the final output is released" and "11. Common questions and pitfalls", I can run the chapter's checklist item by item before release, describe the ways the final output is released, and list at least two pitfalls.
+
+---
 
 ## 12. Recap: the strategy of the last step
 

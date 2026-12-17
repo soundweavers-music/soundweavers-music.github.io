@@ -1,5 +1,7 @@
 # Lesson 22: Modulation Effects: Using Chorus, Flanger and Phaser for Movement
 
+[TOC]
+
 ## 1. What are modulation effects?
 
 Modulation effects are a family of processing techniques that produce change over time by continuously altering a signal's timing, frequency or phase. The core idea is to bring in a low-frequency oscillator (LFO) to control some parameter, such as pitch, delay time or phase offset, so the sound changes periodically and a static tone gains movement and life.
@@ -371,6 +373,16 @@ With modulation before the time effects, the reverb and delay process a signal t
 Less common, but useful for a strange wobbling-space effect: the space itself keeps changing, which feels like weightlessness.
 
 ![Where modulation effects sit in the signal chain](/assets/digitalmusic/en/flow-signal-chain-position.svg)
+
+## Section checkpoints
+
+- [ ] After reading "1. What are modulation effects?" and "2. Chorus: doubling and thickening", I can explain the basic idea behind modulation effects, and say why chorus sounds like doubling and thickening.
+- [ ] After reading "3. Flanger: a moving comb filter and the jet-plane sound", "4. Phaser: a sweeping notch filter and a watery space" and "5. How chorus, flanger and phaser differ technically", I can describe the technical feature and the sound of flanger and of phaser, and compare how chorus, flanger and phaser differ technically.
+- [ ] After reading "6. Chorus in practice", "7. Flanger in practice" and "8. Phaser in practice", I can give a real use from the chapter for chorus, for flanger and for phaser, and say which material I would put each on.
+- [ ] After reading "9. The four parameters: rate, depth, feedback and mix" and "10. Combining several modulation effects", I can say what rate, depth, feedback and mix each change, and describe what to watch when stacking several modulation effects.
+- [ ] After reading "11. Creative modulation: parameter automation and moving texture" and "12. Where modulation goes in the signal chain", I can explain how to use parameter automation for moving texture, and say how the position of a modulation effect in the chain changes the result.
+
+---
 
 ## Closing
 

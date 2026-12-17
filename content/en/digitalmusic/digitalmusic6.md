@@ -1,5 +1,7 @@
 # Lesson 6: Gain Staging: Signal Gain Stages and Headroom Management
 
+[TOC]
+
 ## 1. What is gain staging?
 
 Gain staging is the most basic and the most often ignored core idea in recording and mixing. It means controlling the level at **every stage** as the signal travels from the source (microphone, instrument DI) through the preamp, the analogue-to-digital converter, every track in the DAW, every plug-in inserted, the aux sends and returns, and finally to the master bus — so the signal neither clips nor drops so low that it is buried in noise.
@@ -247,6 +249,15 @@ Crest factor = peak level - RMS level (in dB). It describes how dynamic a piece 
 Good gain staging preserves the original crest factor. Many beginners squash the crest factor very low without noticing during the mix, because constant boosting raises the RMS, and by the time they want to make the mix loud they find the dynamics have already been flattened.
 
 **Core principle:** first keep healthy levels and dynamic range through gain staging, then control dynamics deliberately with compressor and limiter — rather than being dragged along passively by whatever the plug-ins do to the level.
+
+## Section checkpoints
+
+- [ ] After reading "1. What is gain staging?" and "2. Analogue vs digital: two philosophies of headroom", I can explain in my own words what gain staging is and how the analogue and digital views of headroom differ.
+- [ ] After reading "3. The ideal recording level: -18 dBFS to -12 dBFS" and "4. Why keeping the recording level low preserves headroom", I can say why the recording level is suggested to sit between -18 dBFS and -12 dBFS, and explain how keeping the level low leaves headroom for later processing.
+- [ ] After reading "5. Gain staging inside plug-ins: input / output trim" and "6. VU meters and dBFS meters: two different views", I can tell what input trim and output trim each do, and describe what a VU meter and a dBFS meter are each showing me.
+- [ ] After reading "7. Common mistakes", "8. A practical gain staging workflow" and "9. An advanced idea: crest factor and dynamic range", I can name at least two common mistakes, walk through the chapter's workflow once to set my gains, and explain in my own words how crest factor relates to dynamic range.
+
+---
 
 ## 10. Summary
 

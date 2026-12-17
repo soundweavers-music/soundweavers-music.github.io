@@ -6,6 +6,8 @@
 > 3. 將錄音電平控制在 -18 dBFS 到 -12 dBFS 之間。
 > 4. 使用 VU Meter 與 dBFS Meter 觀察兩種不同的電平視角。
 
+[TOC]
+
 ## 一、什麼是 Gain Staging？
 
 Gain Staging（增益階段管理）是錄音與混音中最基本卻最常被忽略的核心觀念。它指的是在音訊訊號從源頭（麥克風、樂器 DI）一路通過前級、類比／數位轉換器、DAW 內的每一軌道、插入的每顆插件、aux send／return，最終抵達 master bus 的過程中，**在每一個環節控制訊號的電平大小**，確保訊號既不 clipping（削波），也不低到被噪聲淹沒。
@@ -271,6 +273,15 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 5. 全部軌道一起播放，檢查總線的 peak 是否落在 -6 到 -3 dBFS。
 
 完成判準：你能說出每顆插件 bypass 前後的電平差並調到聽不出音量差，總線也沒亮 clip 燈。
+
+## 分段檢核
+
+- [ ] 讀完「一、什麼是 Gain Staging？」與「二、類比 vs 數位：不同的 Headroom 哲學」，我能用自己的話說明 Gain Staging 指的是什麼，並說出類比與數位對 headroom 的看法有何差別。
+- [ ] 讀完「三、錄音階段的理想電平：-18 dBFS 到 -12 dBFS」與「四、為什麼錄音時保持低電平可以保留 Headroom？」，我能說明為何錄音電平建議落在 -18 dBFS 到 -12 dBFS 之間，並解釋保持低電平如何替後續處理留下餘裕。
+- [ ] 讀完「五、插件內的 Gain Staging：Input / Output Trim」與「六、VU Meter 與 dBFS Meter：兩種不同的視角」，我能分辨 Input Trim 與 Output Trim 各自的作用，並說出 VU Meter 與 dBFS Meter 分別在看什麼。
+- [ ] 讀完「七、常見錯誤」、「八、Gain Staging 實戰工作流程」與「九、進階觀念：Crest Factor 與 Dynamic Range」，我能列出至少兩個常見錯誤，照著章節的工作流程走完一次增益設定，並用自己的話解釋 Crest Factor 與 Dynamic Range 的關係。
+
+---
 
 ## 十、總結
 

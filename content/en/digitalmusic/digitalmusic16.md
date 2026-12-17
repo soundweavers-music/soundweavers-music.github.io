@@ -1,5 +1,7 @@
 # Lesson 16: Advanced EQ: Fixing Frequency Masking and Tone Shaping
 
+[TOC]
+
 In the lessons so far we have learned the basics of EQ: cutting, boosting, sweeping to find problem frequencies. But when your arrangement grows from three or five instruments to fifteen or twenty tracks, you find that no matter how you EQ each instrument, the mix still sounds unclear. Your EQ technique is not the problem. You have run into the commonest and most stubborn enemy in mixing: **frequency masking**. This lesson looks at where masking comes from, how to identify it, and how to solve it with advanced EQ. It also turns EQ from a repair tool into a real tone-shaping instrument.
 
 ---
@@ -409,6 +411,15 @@ Large amounts of EQ (especially multiband minimum phase EQ) can cause phase prob
 
 
 ![Key points: the exercises](/assets/digitalmusic/en/kp-16-10.svg)
+
+## Section checkpoints
+
+- [ ] After reading "What is frequency masking?" and "How to identify masking", I can explain frequency masking in my own words, and name the listening or spectrum clues that tell me masking is happening.
+- [ ] After reading "The core techniques for solving masking" and "Tone shaping: using EQ as a creative tool", I can describe the core techniques the chapter gives for solving masking, and explain how tone shaping differs in purpose from fixing masking.
+- [ ] After reading "Mid-side EQ: working on the frequency content of a stereo signal" and "Linear phase vs. minimum phase EQ", I can explain what mid-side EQ works on, and describe how linear phase and minimum phase EQ differ and when each is useful.
+- [ ] After reading "A complete workflow for solving masking", "Advanced technique: the art of notch filtering" and "Common mistakes and things to watch", I can follow the chapter's workflow on a pair of tracks that mask each other, say when notch filtering is the right call, and list at least two common mistakes to watch for.
+
+---
 
 ## Conclusion
 
