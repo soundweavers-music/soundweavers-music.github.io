@@ -24,7 +24,7 @@ Moodswinger 是十二弦電齊特琴，Hornbostel–Sachs 編號 513。它由 Yu
 
 ## 聆聽示範
 
-來源明確提到，Moodswinger 曾為噪音樂團 Liars 製作，其中一份交由吉他手／鼓手 Aaron Hemphill 使用，另一份由設計者 Yuri Landman 保留。2008 年量產版本之後，The Luyas 成員 Jessie Stein 也擁有此琴。2009 年衍生版本 Home Swinger 則用於音樂節工作坊，參與者在四小時內自製。
+Moodswinger 曾為噪音樂團 Liars 製作，其中一份交由吉他手／鼓手 Aaron Hemphill 使用，另一份由設計者 Yuri Landman 保留。2008 年量產版本之後，The Luyas 成員 Jessie Stein 也擁有此琴。2009 年衍生版本 Home Swinger 則用於音樂節工作坊，參與者在四小時內自製。
 
 ## 歷史背景
 

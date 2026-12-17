@@ -28,7 +28,7 @@ youtube_ids: Tuzl9-WqiAM hr0om5G4dRw
 
 ## 歷史背景
 
-擂琴為中國弓弦樂器。來源記載，它由山東傳統民間音樂家 Wang Dianyu 於 1920 年代末創造，並由更早的傳統樂器 zhuihu 改編而來。
+擂琴為中國弓弦樂器。它由山東傳統民間音樂家 Wang Dianyu 於 1920 年代末創造，並由更早的傳統樂器 zhuihu 改編而來。
 
 ## 音色描述
 
