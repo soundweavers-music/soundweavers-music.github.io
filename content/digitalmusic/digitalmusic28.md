@@ -256,7 +256,7 @@ Limiter 偵測到超標訊號後，多快開始壓制。
 
 ### 第四步：True Peak Limiter（備選）
 
-某些 DAW 或母帶插件提供專門的 True Peak Limiter（如 FabFilter Pro-L 2、iZotope Ozone Maximizer），它們使用更高的超取樣率來保證 True Peak 不超標。
+某些 DAW 或母帶插件提供專門的 True Peak Limiter（如 FabFilter Pro-L 2、iZotope Ozone Maximizer），它們使用更高的超取樣率來盡量避免 True Peak 超標。
 
 - 在主 Limiter 後可再加一個輕度 True Peak Limiter，Ceiling 設為 -1.0 dBTP。
 - 注意：不要讓兩個 Limiter 各自壓制總和超過 6 dB，否則動態會嚴重受損。
@@ -273,7 +273,7 @@ Limiter 偵測到超標訊號後，多快開始壓制。
 1. **Integrated LUFS**：整首曲目的平均響度。確認落在目標範圍內（一般建議 −14 到 −16 LUFS，但仍以聽感為主）。
 2. **Short-term LUFS Range**：主歌與副歌的落差。落差過大（> 6 LU）可能需要調整 Automation 或壓縮參數。
 3. **Momentary LUFS Max**：整曲中最響亮處。確保沒有突發的極端響度（例如意外的大鼓擊）。
-4. **True Peak Max**：整曲中的 True Peak 最大值，絕對不能超過 Ceiling 設定。
+4. **True Peak Max**：整曲中的 True Peak 最大值，不應超過 Ceiling 設定。
 5. **LRA（Loudness Range）**：描述整首曲目的動態範圍。古典樂 LRA 可達 10-20 LU，電子樂可能只有 3-8 LU。LRA 本身沒有好壞，但應與曲風匹配。
 
 ### 使用 LUFS 表頭的建議工具

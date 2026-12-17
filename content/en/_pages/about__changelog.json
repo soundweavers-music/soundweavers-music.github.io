@@ -205,5 +205,6 @@
  "曼陀林 21 章的自我學習題庫答案改為摺疊，先作答再點開核對": "Quiz answers in 21 mandolin chapters are now folded away: answer first, then open to check",
  "課程頁的寬表格加上可橫向捲動的容器，手機不再撐破版面": "Wide tables on course pages now scroll sideways inside their own container instead of breaking the layout on phones",
  "歌詞創作第 4、6 堂、烏克麗麗第 3、14 章與人聲第 35 章各有一處簡體字，已改回繁體": "One simplified character each in songwriting lessons 4 and 6, ukulele chapters 3 and 14, and vocal chapter 35 has been corrected to traditional Chinese",
- "烏克麗麗第 20 章補上雙音演奏的常見錯誤與修正": "Ukulele chapter 20 now adds common double-stop mistakes and how to fix them"
+ "烏克麗麗第 20 章補上雙音演奏的常見錯誤與修正": "Ukulele chapter 20 now adds common double-stop mistakes and how to fix them",
+ "課程內文 141 項「絕對化／數據無來源」措辭逐行檢查：140 行改成「通常／多半／盡量」等保守說法或拿掉沒有來源的數字；定義、物理必然與測驗引文保持原樣（Sonnet 與 Opus 兩個模型對抗審查）": "We reviewed the 141 flagged absolutist or unsourced quantitative claims in the course text line by line: 140 lines were softened to cautious wording such as \"usually\" or \"most\", or had unsourced numbers removed; definitions, physical necessities and quoted quiz options were left as they were (adversarial review by two models, Sonnet and Opus)"
 }

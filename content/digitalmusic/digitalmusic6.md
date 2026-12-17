@@ -6,7 +6,7 @@ Gain Staging（增益階段管理）是錄音與混音中最基本卻最常被�
 
 想像一條水管系統：源頭的水壓（樂器輸出）經過第一道閥門（麥克風前級增益），再流經第二道閥門（DAW 軌道 fader）、第三道閥門（插件內部增益）、第四道閥門（aux send 電平）⋯⋯如果任意一道閥門開得太大，水就會噴出來（clipping）；開得太小，後面又得拼命加壓（boost），反而把水管裡原本的沙粒噪聲放得更大。Gain staging 的目的就是讓每一道閥門都處在最佳開度，讓水流（訊號）順暢、乾淨地流到終點。
 
-在數位領域，gain staging 的意義又比類比時代更微妙。類比設備在過載時會產生諧波失真（harmonic distortion），有時是「好聽的 saturation」；但數位系統在 0 dBFS 以上就是毫無妥協的硬 clipping——方波、爆音、資訊永久丟失。因此數位 gain staging 的首要原則就是：**永遠不要讓訊號在類比數位轉換器或 DAW 內部超過 0 dBFS。**
+在數位領域，gain staging 的意義又比類比時代更微妙。類比設備在過載時會產生諧波失真（harmonic distortion），有時是「好聽的 saturation」；但數位系統在 0 dBFS 以上就是毫無妥協的硬 clipping——方波、爆音、資訊永久丟失。因此數位 gain staging 的首要原則就是：**不要讓訊號在類比數位轉換器或 DAW 內部超過 0 dBFS。**
 
 
 ![Gain Staging 的順序：每個環節都留一樣的空間](../../assets/digitalmusic/flow-gain-staging.svg)
