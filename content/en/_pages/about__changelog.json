@@ -171,7 +171,7 @@
  "演奏方式與操作介面同步改寫：玻璃弦琴是鍵盤帶動布包木槌、丹塔爾是馬蹄形金屬敲棒，不再沿用「撥奏／擦奏／擊弦（待細分）」的套版文字": "Playing method and interface text were rewritten to match: the glasschord is played by a keyboard driving cloth-covered hammers, the dhantal by a horseshoe-shaped metal striker, no longer the boilerplate “plucked / bowed / struck (to be subdivided)”",
  "6 件地區欄位原本掛著「東南亞／東亞／非洲／歐洲／全球」這種全選模板，收窄到實際起源地或使用地": "Six region fields listed four or five continents at once; they now name where the instrument actually comes from or is used",
  "Hornbostel–Sachs 還查不到權威編號的頁面，標籤由「已查證」改為「已查證（部分欄位待補）」": "Pages whose Hornbostel–Sachs number has no authoritative source moved from “verified” to “verified, some fields pending”",
- "全站 812 件：763 件完成查證、42 件部分欄位待補、7 件待考": "Of 812 entries: 763 verified, 42 with some fields pending, 7 still unconfirmed",
+ "全站 812 件：762 件完成查證、43 件部分欄位待補、7 件待考": "Of 812 entries: 762 verified, 43 with some fields pending, 7 still unconfirmed",
  "雷鳴管的彈簧體鳴編號查無可靠來源，寧可標「待確認」也不硬寫一個不存在的分類號": "No reliable source gives a classification for the thunder tube's shaken spring, so it stays “to be confirmed” rather than invented",
  "烏克麗麗 6 張歌曲練習圖把 Markdown 的粗體與換行記號畫成文字，已重繪": "Six ukulele song diagrams showed Markdown bold and line-break marks as literal text; they have been redrawn",
  "DAW 第 17 堂的反斜線讓粗體解析失效，後半句外露，已修": "A backslash in DAW lesson 17 broke bold parsing and left half a sentence exposed; fixed",
