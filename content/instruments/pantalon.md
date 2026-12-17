@@ -24,7 +24,7 @@ youtube_ids: j7sKRPv2gDI
 
 ## 聆聽示範
 
-潘塔隆琴的聆聽線索主要來自十八世紀法國與德國音樂圈，以及為演奏家 Maximilian Hellmann 創作的曲目。來源提到 Caldara 三首、Johann Georg Reutter 八首，以及 Johann Joseph Fux 在《Giunone placata》（劇場慶典）中的一首詠嘆調，顯示它曾進入當時的聲樂與劇場編制。實際演奏場合則以 Pantaleon Hebenstreit 及其學生的演出為主。
+潘塔隆琴的聆聽線索主要來自十八世紀法國與德國音樂圈，以及為演奏家 Maximilian Hellmann 創作的曲目。Caldara 三首、Johann Georg Reutter 八首，以及 Johann Joseph Fux 在《Giunone placata》（劇場慶典）中的一首詠嘆調，顯示它曾進入當時的聲樂與劇場編制。實際演奏場合則以 Pantaleon Hebenstreit 及其學生的演出為主。
 
 ## 歷史背景
 
