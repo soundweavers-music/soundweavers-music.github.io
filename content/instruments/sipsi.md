@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 希普西笛
 title_original: Sipsi
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.211.2
+sound_hs: 422.211.2
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 歐洲／中東｜地區／文化圈

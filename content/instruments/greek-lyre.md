@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 希臘里拉琴
 title_original: Greek Lyre
 family_std: 里拉
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥弦
 interface_tags: 
 region_culture: 歐洲（古希臘）

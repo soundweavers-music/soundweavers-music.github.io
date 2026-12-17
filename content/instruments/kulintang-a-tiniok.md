@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 庫林鐺排鑼
 title_original: Kulintang a tiniok
 family_std: 體鳴打擊樂器類
-sound_hs: 1 體鳴樂器
+sound_hs: 1
 playing_method: 敲擊／搖晃／撥彈
 interface_tags: 
 region_culture: 菲律賓｜單一地區／文化圈

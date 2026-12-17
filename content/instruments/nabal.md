@@ -5,7 +5,7 @@ subcategory: 號角與唇振
 title_zh: 拿八
 title_original: Nabal
 family_std: 韓國長號角
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 唇振吹奏
 interface_tags: 
 region_culture: 韓國｜單一地區／文化圈

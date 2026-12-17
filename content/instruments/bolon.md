@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 博隆豎琴
 title_original: Bolon
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜323.1
+sound_hs: 323.1
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 非洲／西非（馬利、甘比亞、幾內亞）

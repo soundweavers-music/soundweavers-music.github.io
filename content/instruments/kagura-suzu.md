@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 神樂鈴
 title_original: Kagura Suzu
 family_std: 鈴束
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 搖奏
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈

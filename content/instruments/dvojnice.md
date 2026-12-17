@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 雙管笛
 title_original: Dvojnice
 family_std: 雙管吹管
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 吹奏
 interface_tags: 
 region_culture: 巴爾幹地區｜區域／多國

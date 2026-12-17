@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 坦博拉鼓
 title_original: Tambora Dominicana
 family_std: 雙面鼓
-sound_hs: Membranophone／膜鳴樂器
+sound_hs: 2
 playing_method: 槌＋手
 interface_tags: 
 region_culture: 非洲／中東｜地區／文化圈

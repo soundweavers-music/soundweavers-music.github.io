@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 口琴
 title_original: Harmonica
 family_std: 口琴類
-sound_hs: 氣鳴｜412.132
+sound_hs: 412.132
 playing_method: 吹奏／口含
 interface_tags: 
 region_culture: 歐洲／德國｜單一地區／文化圈

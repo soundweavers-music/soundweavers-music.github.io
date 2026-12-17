@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 巴拉圭豎琴
 title_original: Paraguayan Harp
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322.211
+sound_hs: 322.211
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 非洲／歐洲｜地區／文化圈

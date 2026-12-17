@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 風鳴琴
 title_original: Aeolian Harp
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜314.122
+sound_hs: 314.122
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 歐洲／希臘

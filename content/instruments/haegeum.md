@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 奚琴／韓國奚琴
 title_original: Haegeum
 family_std: 韓國擦弦琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 拉奏
 interface_tags: 
 region_culture: 韓國｜單一地區／文化圈

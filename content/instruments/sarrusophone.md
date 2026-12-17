@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 薩魯管
 title_original: Sarrusophone
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.112
+sound_hs: 422.112
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 法國｜單一地區／文化圈

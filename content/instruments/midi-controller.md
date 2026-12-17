@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: MIDI控制器
 title_original: MIDI Controller
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜542
+sound_hs: 542
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱、電子控制
 region_culture: 歐洲／美國／全球現代錄音室

@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 佛朗明哥吉他
 title_original: Flamenco guitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321.322-5
+sound_hs: 321.322-5
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 歐洲／西班牙

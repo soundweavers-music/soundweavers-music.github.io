@@ -5,7 +5,7 @@ subcategory: 平放弦與擊弦
 title_zh: 地弦琴
 title_original: Ground zither
 family_std: 弦樂器類
-sound_hs: 3 弦鳴樂器
+sound_hs: 3
 playing_method: 撥弦／擦弦／擊弦
 interface_tags: 
 region_culture: 越南／非洲｜地區／文化圈

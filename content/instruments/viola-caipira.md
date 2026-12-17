@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 卡伊皮拉維奧拉
 title_original: Viola Caipira
 family_std: 十弦吉他族
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥奏
 interface_tags: 
 region_culture: 巴西｜單一地區／文化圈

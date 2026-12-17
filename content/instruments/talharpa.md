@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 塔爾哈帕弓琴
 title_original: Talharpa
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.22-71
+sound_hs: 321.22-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 歐洲

@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 塔格爾哈帕弓琴
 title_original: Tagelharpa
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜321.22-71
+sound_hs: 321.22-71
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 弓
 region_culture: 非洲／歐洲｜地區／文化圈

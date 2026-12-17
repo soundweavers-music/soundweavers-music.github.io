@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 能管
 title_original: Nōkan
 family_std: 日本橫笛／能樂吹管
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 吹奏
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈

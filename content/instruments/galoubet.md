@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 加羅笛
 title_original: Galoubet
 family_std: 端吹笛
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 端吹
 interface_tags: 
 region_culture: 歐洲／法國

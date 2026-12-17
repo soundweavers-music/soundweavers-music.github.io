@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 愛爾蘭風笛
 title_original: Uilleann pipes
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.122.2+422.221.1
+sound_hs: 422.122.2+422.221.1
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 愛爾蘭｜單一國家或文化源流

@@ -5,7 +5,7 @@ subcategory: 控制器與數位介面
 title_zh: 連續指板
 title_original: Continuum Fingerboard
 family_std: 表情控制器
-sound_hs: 複合／電鳴｜Electrophone／電鳴與複合鍵盤
+sound_hs: 5
 playing_method: 觸控滑動
 interface_tags: 電子控制、觸控
 region_culture: 歐洲｜現代／電子音樂

@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 胡弓
 title_original: Kokyu
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.312-7
+sound_hs: 321.312-7
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 亞洲／東亞（日本）

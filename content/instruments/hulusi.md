@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 葫蘆絲
 title_original: Hulusi
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜412.3
+sound_hs: 412.3
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 亞洲

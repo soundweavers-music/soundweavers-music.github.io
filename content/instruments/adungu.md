@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 阿杜古弓形豎琴
 title_original: Adungu
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322.11
+sound_hs: 322.11
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 弓
 region_culture: 烏干達／東非｜地區／文化圈

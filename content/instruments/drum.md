@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 鼓
 title_original: Drum
 family_std: 鼓類
-sound_hs: 膜鳴｜21
+sound_hs: 21
 playing_method: 敲擊鼓面
 interface_tags: 
 region_culture: 多地｜單一地區／文化圈

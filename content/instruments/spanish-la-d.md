@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 西班牙勞德琴
 title_original: Spanish Laúd
 family_std: 短頸魯特琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥弦
 interface_tags: 
 region_culture: 中東／歐洲｜地區／文化圈

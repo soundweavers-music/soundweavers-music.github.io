@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 坎布什琴
 title_original: Cümbüş
 family_std: 金屬共鳴魯特琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥奏
 interface_tags: 
 region_culture: 土耳其｜單一地區／文化圈

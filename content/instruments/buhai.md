@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 布海河
 title_original: Buhai
 family_std: 摩擦鼓
-sound_hs: Membranophone／膜鳴樂器
+sound_hs: 2
 playing_method: 摩擦發聲
 interface_tags: 
 region_culture: 羅馬尼亞｜單一地區／文化圈

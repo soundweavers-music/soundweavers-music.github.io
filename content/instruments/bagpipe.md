@@ -5,7 +5,7 @@ subcategory: 風袋樂器
 title_zh: 風笛
 title_original: Bagpipe
 family_std: 風笛類
-sound_hs: 氣鳴｜422.112+422.22-62
+sound_hs: 422.112+422.22-62
 playing_method: 吹奏／袋管
 interface_tags: 
 region_culture: 凱爾特地區／蘇格蘭／愛爾蘭

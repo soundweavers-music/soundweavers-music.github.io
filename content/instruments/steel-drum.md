@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 鋼鼓（Steel drum）
 title_original: Steel drum
 family_std: 鼓類
-sound_hs: 2 膜鳴樂器
+sound_hs: 2
 playing_method: 敲擊鼓面
 interface_tags: 
 region_culture: 美洲／加勒比｜單一地區／文化圈

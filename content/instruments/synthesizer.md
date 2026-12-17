@@ -5,7 +5,7 @@ subcategory: 合成器
 title_zh: 合成器
 title_original: Synthesizer
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜53
+sound_hs: 53
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 美洲／北美

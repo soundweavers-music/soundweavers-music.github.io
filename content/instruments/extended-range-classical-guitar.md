@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 擴充套件音域古典吉他
 title_original: Extended-range classical guitar
 family_std: 弦樂器類
-sound_hs: 3 弦鳴樂器
+sound_hs: 3
 playing_method: 撥弦／擦弦／擊弦
 interface_tags: 
 region_culture: 歐洲／西班牙

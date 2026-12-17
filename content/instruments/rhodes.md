@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 羅茲電鋼琴
 title_original: Rhodes
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜511
+sound_hs: 511
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 美洲／北美

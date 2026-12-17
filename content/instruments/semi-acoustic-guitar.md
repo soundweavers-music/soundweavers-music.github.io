@@ -5,7 +5,7 @@ subcategory: 平放弦與擊弦
 title_zh: 半空心吉他
 title_original: Semi-acoustic guitar
 family_std: 弦樂器類
-sound_hs: 3 弦鳴樂器
+sound_hs: 3
 playing_method: 撥弦／擦弦／擊弦
 interface_tags: 拾音／擴音
 region_culture: 美國｜單一地區／文化圈

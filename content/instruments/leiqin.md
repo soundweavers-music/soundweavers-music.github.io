@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 擂琴
 title_original: Leiqin
 family_std: 胡琴支系
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 弓擦
 interface_tags: 弓
 region_culture: 亞洲／歐洲｜地區／文化圈

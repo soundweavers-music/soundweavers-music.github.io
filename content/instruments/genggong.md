@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 根貢
 title_original: Genggong
 family_std: 口簧／體鳴近身聲
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 口腔共鳴
 interface_tags: 
 region_culture: 印尼巴厘島｜單一地區／文化圈

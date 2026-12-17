@@ -5,7 +5,7 @@ subcategory: 沙鈴、刮器與小打擊
 title_zh: 塔克西姆響板
 title_original: Taqsim Clappers
 family_std: 手持響板
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 敲擊
 interface_tags: 
 region_culture: 中東／北非｜區域／多國

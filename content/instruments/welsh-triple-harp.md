@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 威爾斯三排弦豎琴
 title_original: Welsh Triple Harp
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322.212.3
+sound_hs: 322.212.3
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 歐洲／英國（威爾斯）

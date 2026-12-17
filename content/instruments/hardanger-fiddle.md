@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 哈當厄小提琴
 title_original: Hardanger Fiddle
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.322-71
+sound_hs: 321.322-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 歐洲

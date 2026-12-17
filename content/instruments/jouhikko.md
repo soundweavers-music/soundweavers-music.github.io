@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 約伊希科弓琴
 title_original: Jouhikko
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜321.22
+sound_hs: 321.22
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 弓
 region_culture: 非洲／歐洲｜地區／文化圈

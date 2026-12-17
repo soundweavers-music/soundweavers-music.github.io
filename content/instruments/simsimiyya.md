@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 西姆西米亞琴
 title_original: Simsimiyya
 family_std: 里拉琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥奏
 interface_tags: 
 region_culture: 埃及／紅海沿岸｜區域／港口文化

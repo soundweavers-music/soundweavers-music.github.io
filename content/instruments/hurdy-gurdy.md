@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 手搖琴
 title_original: Hurdy-Gurdy
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.322
+sound_hs: 321.322
 playing_method: 弓擦／輪擦
 interface_tags: 鍵盤／按鍵、弓
 region_culture: 亞洲／歐洲

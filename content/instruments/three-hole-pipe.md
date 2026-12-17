@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 三孔笛
 title_original: Three-hole Pipe
 family_std: 端吹笛
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 端吹／單手吹奏
 interface_tags: 指孔
 region_culture: 歐洲

@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 克拉維奧林電子琴
 title_original: Clavioline
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜531.1
+sound_hs: 531.1
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／美國／全球現代錄音室

@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 低音單簧管
 title_original: Bass clarinet
 family_std: 低音單簧管類
-sound_hs: 氣鳴｜422.211.2-71
+sound_hs: 422.211.2-71
 playing_method: 吹奏／單簧片
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈

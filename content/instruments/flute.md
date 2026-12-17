@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 長笛
 title_original: Flute
 family_std: 邊稜音樂器、長笛類
-sound_hs: 氣鳴｜421
+sound_hs: 421
 playing_method: 吹奏／橫吹
 interface_tags: 
 region_culture: 多地

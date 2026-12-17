@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 克魯斯弓琴
 title_original: Crwth
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.22
+sound_hs: 321.22
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 歐洲／威爾斯

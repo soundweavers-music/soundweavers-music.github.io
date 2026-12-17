@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 義大利風笛
 title_original: Zampogna
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.122-7+422.122-62
+sound_hs: 422.122-7+422.122-62
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 義大利｜單一國家或文化源流

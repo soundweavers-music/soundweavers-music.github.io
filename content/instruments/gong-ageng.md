@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 鑼王
 title_original: Gong Ageng
 family_std: 大型懸鑼
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 敲擊
 interface_tags: 
 region_culture: 印尼爪哇與巴厘

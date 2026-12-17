@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 邦巴鼓
 title_original: Bomba Drum
 family_std: 桶形鼓
-sound_hs: Membranophone／膜鳴樂器
+sound_hs: 2
 playing_method: 手鼓與舞者互動
 interface_tags: 鼓槌
 region_culture: 波多黎各｜單一地區／文化圈

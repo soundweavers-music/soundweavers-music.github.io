@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 爵士鼓
 title_original: Drum Kit
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
-sound_hs: 21 膜鳴鼓類
+sound_hs: 21
 playing_method: 手拍／槌擊／皮膜振動
 interface_tags: 
 region_culture: 美洲／北美

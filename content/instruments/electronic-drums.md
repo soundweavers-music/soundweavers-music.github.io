@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 電子鼓
 title_original: Electronic Drums
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
-sound_hs: 21 膜鳴鼓類
+sound_hs: 21
 playing_method: 手拍／槌擊／皮膜振動
 interface_tags: 
 region_culture: 非洲／中東｜地區／文化圈

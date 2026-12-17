@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 音律管
 title_original: Boomwhacker
 family_std: 無簧吹管家族
-sound_hs: 413, 111.232
+sound_hs: 413,111.232
 playing_method: 吹奏
 interface_tags: 
 region_culture: 美國｜單一地區／文化圈

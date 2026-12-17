@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 板胡
 title_original: Banhu
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.321-71
+sound_hs: 321.321-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 亞洲／中國（北方）

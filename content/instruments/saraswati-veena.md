@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 薩拉斯瓦蒂維那琴
 title_original: Saraswati Veena
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321.321-5
+sound_hs: 321.321-5
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 中東／歐洲｜地區／文化圈

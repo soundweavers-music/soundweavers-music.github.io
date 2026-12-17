@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 哈拉納吉他
 title_original: Jarana Jarocha
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
-sound_hs: 弦鳴｜321.322-5
+sound_hs: 321.322-5
 playing_method: 撥弦／刷弦／撥片
 interface_tags: 撥片
 region_culture: 美洲／墨西哥

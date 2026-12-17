@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: Mvet（暫譯）
 title_original: Mvet
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜311
+sound_hs: 311
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 非洲中部｜單一地區／文化圈

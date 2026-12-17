@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 阿爾博卡雙管笛
 title_original: Alboka
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.22
+sound_hs: 422.22
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 歐洲／西班牙／巴斯克

@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 管風琴
 title_original: Pipe organ
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜421.222.11+421.222.3+412.1
+sound_hs: 421.222.11+421.222.3+412.1
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／希臘

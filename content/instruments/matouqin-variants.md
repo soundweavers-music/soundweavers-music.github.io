@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 馬頭琴
 title_original: Matouqin Variants
 family_std: 擦弦延伸與地方提琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 弓擦
 interface_tags: 弓
 region_culture: 亞洲／蒙古

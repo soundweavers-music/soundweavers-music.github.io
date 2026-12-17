@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 短提琴
 title_original: Violino Piccolo
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.322-71
+sound_hs: 321.322-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 亞洲／歐洲｜地區／文化圈

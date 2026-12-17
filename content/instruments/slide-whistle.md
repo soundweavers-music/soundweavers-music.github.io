@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 滑音哨笛
 title_original: Slide whistle
 family_std: 活塞笛類
-sound_hs: 氣鳴｜421.221.312
+sound_hs: 421.221.312
 playing_method: 吹奏／活塞
 interface_tags: 活塞
 region_culture: 美洲／北美

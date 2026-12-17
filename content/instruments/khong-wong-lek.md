@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 小鑼圈
 title_original: Khong Wong Lek
 family_std: 高音鑼圈
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 敲擊
 interface_tags: 
 region_culture: 泰國｜單一地區／文化圈

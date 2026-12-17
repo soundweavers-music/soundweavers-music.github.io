@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 非洲弓豎琴
 title_original: African Bow Harp
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜311.1
+sound_hs: 311.1
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 弓
 region_culture: 非洲／美洲

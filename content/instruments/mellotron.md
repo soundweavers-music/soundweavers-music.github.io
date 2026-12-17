@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 美樂特朗
 title_original: Mellotron
 family_std: 鍵盤介面、風箱、電子與取樣
-sound_hs: 鍵盤／電鳴／機械混合｜524
+sound_hs: 524
 playing_method: 按鍵／風箱／電控／取樣
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／英國

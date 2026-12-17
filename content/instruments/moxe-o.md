@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 莫克塞尼管
 title_original: Moxeño
 family_std: 安地斯長笛
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 端吹
 interface_tags: 
 region_culture: 南美洲／安地斯

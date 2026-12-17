@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 泰國塔蓬鼓
 title_original: Taphon
 family_std: 桶形雙面鼓
-sound_hs: Membranophone／膜鳴樂器
+sound_hs: 2
 playing_method: 手拍
 interface_tags: 
 region_culture: 泰國｜單一地區／文化圈

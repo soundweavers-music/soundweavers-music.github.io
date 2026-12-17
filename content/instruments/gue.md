@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 格弓琴
 title_original: Gue
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322 豎琴與里拉類
+sound_hs: 322
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 弓
 region_culture: 非洲／歐洲｜地區／文化圈

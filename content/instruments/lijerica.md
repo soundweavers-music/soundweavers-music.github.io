@@ -5,7 +5,7 @@ subcategory: 擦弦、鍵控與輪弦
 title_zh: 克羅埃西亞弓琴
 title_original: Lijerica
 family_std: 擦弦、輪弦與提琴家族
-sound_hs: 弦鳴｜321.321-71
+sound_hs: 321.321-71
 playing_method: 弓擦／輪擦
 interface_tags: 弓
 region_culture: 歐洲／克羅埃西亞

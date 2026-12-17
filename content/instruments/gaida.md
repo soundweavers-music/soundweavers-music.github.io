@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 蓋達風笛
 title_original: Gaida
 family_std: 口簧、自由簧、單簧雙簧與風袋
-sound_hs: 氣鳴｜422.112+422.22-62
+sound_hs: 422.112+422.22-62
 playing_method: 吹奏／簧片振動／風袋或風箱
 interface_tags: 風箱
 region_culture: 巴爾幹／保加利亞｜地區／文化圈

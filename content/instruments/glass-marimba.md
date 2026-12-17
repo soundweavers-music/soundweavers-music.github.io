@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃馬林巴琴
 title_original: Glass Marimba
 family_std: 體鳴打擊樂器類
-sound_hs: 1 體鳴樂器
+sound_hs: 1
 playing_method: 敲擊／搖晃／撥彈
 interface_tags: 
 region_culture: 非洲

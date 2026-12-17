@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 岡科圭雙鐘
 title_original: Gankogui
 family_std: 雙鐵鐘
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 敲擊
 interface_tags: 
 region_culture: 迦納／埃維文化圈｜單一地區／文化圈

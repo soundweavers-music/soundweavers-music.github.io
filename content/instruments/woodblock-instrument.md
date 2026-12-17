@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 響木
 title_original: Woodblock (instrument)
 family_std: 木魚／木塊
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 敲擊
 interface_tags: 
 region_culture: 西方／歐洲

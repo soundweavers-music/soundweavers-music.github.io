@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 納加拉鼓
 title_original: Nagara
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
-sound_hs: 21 膜鳴鼓類
+sound_hs: 21
 playing_method: 手拍／槌擊／皮膜振動
 interface_tags: 
 region_culture: 印度、中亞、中東

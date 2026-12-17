@@ -5,7 +5,7 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡爾卡巴鐵響板
 title_original: Qraqeb
 family_std: 大型金屬響板
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 手持敲擊
 interface_tags: 
 region_culture: 摩洛哥｜單一地區／文化圈

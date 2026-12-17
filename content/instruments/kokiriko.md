@@ -5,7 +5,7 @@ subcategory: 沙鈴、刮器與小打擊
 title_zh: 小切子
 title_original: Kokiriko
 family_std: 竹片體鳴
-sound_hs: Idiophone／體鳴樂器
+sound_hs: 1
 playing_method: 搖擊／拍擊
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈

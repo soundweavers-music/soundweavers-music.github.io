@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 阿夫洛斯管
 title_original: Aulos
 family_std: 古希臘雙管簧管
-sound_hs: Aerophone／氣鳴樂器
+sound_hs: 4
 playing_method: 吹奏
 interface_tags: 
 region_culture: 古希臘／地中海｜歷史文化圈

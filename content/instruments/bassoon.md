@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 低音管
 title_original: Bassoon
 family_std: 低音管類
-sound_hs: 氣鳴｜422.112-71
+sound_hs: 422.112-71
 playing_method: 吹奏／雙簧片
 interface_tags: 
 region_culture: 歐洲／法國｜單一地區／文化圈

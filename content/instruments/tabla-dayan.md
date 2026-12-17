@@ -5,7 +5,7 @@ subcategory: 鼓皮與鼓類
 title_zh: 塔布拉鼓(高音鼓)
 title_original: Tabla Dayan（高音鼓）
 family_std: 塔布拉鼓類
-sound_hs: 膜鳴｜211 筒形鼓
+sound_hs: 211
 playing_method: 敲擊鼓面／手指
 interface_tags: 
 region_culture: 亞洲／南亞（印度）｜地區／文化圈

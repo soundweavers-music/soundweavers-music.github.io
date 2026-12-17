@@ -5,7 +5,7 @@ subcategory: 平放弦與齊特琴
 title_zh: 箏
 title_original: Chang
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322.12
+sound_hs: 322.12
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 撥片
 region_culture: 歐洲／瑞士

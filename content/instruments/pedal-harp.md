@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 踏板豎琴
 title_original: Pedal harp
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜322.222
+sound_hs: 322.222
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 踏板
 region_culture: 非洲／歐洲｜地區／文化圈

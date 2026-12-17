@@ -5,7 +5,7 @@ subcategory: 無簧吹管
 title_zh: 瓦卡
 title_original: Huaca (instrument)
 family_std: 無簧吹管家族
-sound_hs: 氣鳴
+sound_hs: 4
 playing_method: 吹奏
 interface_tags: 指孔
 region_culture: 義大利｜單一地區／文化圈

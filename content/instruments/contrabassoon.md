@@ -5,7 +5,7 @@ subcategory: 簧片樂器
 title_zh: 低音巴松管
 title_original: Contrabassoon
 family_std: 倍低音管類
-sound_hs: 氣鳴｜422.112-71
+sound_hs: 422.112-71
 playing_method: 吹奏／雙簧片
 interface_tags: 
 region_culture: 歐洲（德國／奧地利）｜地區／文化圈

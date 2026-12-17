@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 昂迪歐琳琴
 title_original: Ondioline
 family_std: 早期電子鍵盤
-sound_hs: 複合／電鳴｜531.1
+sound_hs: 531.1
 playing_method: 鍵盤／膝控表情
 interface_tags: 鍵盤／按鍵
 region_culture: 法國｜歷史／電子音樂

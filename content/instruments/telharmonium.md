@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 泰爾哈莫尼琴
 title_original: Telharmonium
 family_std: 早期機電樂器
-sound_hs: 複合／電鳴｜52
+sound_hs: 52
 playing_method: 鍵盤／電機發聲
 interface_tags: 鍵盤／按鍵
 region_culture: 美國｜歷史／電子音樂

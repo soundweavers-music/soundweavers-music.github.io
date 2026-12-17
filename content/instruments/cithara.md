@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 奇薩拉琴
 title_original: Cithara
 family_std: 豎琴、里拉與開放弦樂器
-sound_hs: 弦鳴｜321.22
+sound_hs: 321.22
 playing_method: 撥弦／開放弦共鳴
 interface_tags: 
 region_culture: 古希臘／愛琴海／安納托利亞

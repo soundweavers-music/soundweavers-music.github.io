@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 羅利海岸鍵盤
 title_original: Seaboard
 family_std: MPE 表情鍵盤
-sound_hs: 複合／電鳴｜Electrophone／電鳴與複合鍵盤
+sound_hs: 5
 playing_method: 觸控滑動
 interface_tags: 鍵盤／按鍵、觸控
 region_culture: 英國｜現代／電子音樂

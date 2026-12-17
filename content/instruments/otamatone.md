@@ -5,7 +5,7 @@ subcategory: 電聲改造樂器
 title_zh: 電音蝌蚪
 title_original: Otamatone
 family_std: 小型電子玩具樂器
-sound_hs: 複合／電鳴｜Electrophone／電鳴與複合鍵盤
+sound_hs: 5
 playing_method: 觸控／擠壓
 interface_tags: 電子控制、觸控
 region_culture: 日本｜單一地區／文化圈

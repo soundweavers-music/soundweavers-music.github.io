@@ -5,7 +5,7 @@ subcategory: 平放弦與齊特琴
 title_zh: 齊特琴
 title_original: Zither
 family_std: 齊特琴
-sound_hs: Chordophone／弦鳴樂器
+sound_hs: 3
 playing_method: 撥奏
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈

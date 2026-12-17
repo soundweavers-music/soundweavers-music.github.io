@@ -5,7 +5,7 @@ subcategory: 控制器與數位介面
 title_zh: 雷射豎琴
 title_original: Laser Harp
 family_std: 光束控制器
-sound_hs: 複合／電鳴｜Electrophone／電鳴與複合鍵盤
+sound_hs: 5
 playing_method: 手勢觸發
 interface_tags: 電子控制
 region_culture: 法國
