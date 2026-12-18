@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 三線
 title_original: Sanshin
-family_std: 撥弦與抱持弦樂家族
+family_std: 三弦類
 sound_hs: 321.312-6
 playing_method: 懷抱琴身，以撥片或指甲勾撥三條弦，左手按頸
 interface_tags: 

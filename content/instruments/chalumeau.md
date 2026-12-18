@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 夏呂莫單簧管
 title_original: Chalumeau
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 單簧木管
 sound_hs: 422.211.2
 playing_method: 口含寬吹嘴吹氣，單簧片振動，手指按八音孔
 interface_tags: 風箱

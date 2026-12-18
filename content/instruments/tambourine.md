@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 鈴鼓
 title_original: Tambourine
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 鈴鼓
 sound_hs: 112.1 / 211.311
 playing_method: 手持搖晃或拍打鼓框，振動金屬片發聲
 interface_tags: 

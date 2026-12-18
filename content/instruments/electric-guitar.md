@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 電吉他
 title_original: Electric guitar
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 電吉他
 sound_hs: 513
 playing_method: 以撥片撥弦，按品取音，可推弦、點弦、滑音或回授
 interface_tags: 撥片、拾音／擴音

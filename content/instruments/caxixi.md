@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡西西搖響器
 title_original: Caxixi
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 搖動籃狀器身，使內部種子撞擊籃底發聲
 interface_tags: 

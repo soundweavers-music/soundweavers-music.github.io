@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 特雷斯吉他
 title_original: Tres Cubano
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322
 playing_method: 以撥片撥彈三組雙弦，奏固定音型
 interface_tags: 撥片

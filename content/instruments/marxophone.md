@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 馬克索風琴
 title_original: Marxophone
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦齊特琴
 sound_hs: 314.122
 playing_method: 左手撥奏和弦，右手按壓鋼條使鉛錘擊弦
 interface_tags: 鍵盤／按鍵

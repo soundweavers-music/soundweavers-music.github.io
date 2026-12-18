@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 西洋長笛
 title_original: Western Flute
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 長笛族
 sound_hs: 421.121.12
 playing_method: 側向吹孔送氣，手指按鍵改變音高
 interface_tags: 指孔

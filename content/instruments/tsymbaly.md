@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 奇姆巴利琴
 title_original: Tsymbaly
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4,5
 playing_method: 雙手持包皮短槌，交替敲擊琴弦
 interface_tags: 

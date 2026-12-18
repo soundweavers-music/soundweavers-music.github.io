@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鐵舌琴
 title_original: Ikembe
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 舌片琴
 sound_hs: 122.1
 playing_method: 以拇指撥動木箱上的鐵製舌片，使舌片振動
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 哈拉納琴
 title_original: Jarana
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 八弦分五組，以重音下撥與雙上撥掃弦伴奏舞步
 interface_tags: 撥片

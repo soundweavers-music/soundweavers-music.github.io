@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 樹鈴
 title_original: Bell tree
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 樹鈴
 sound_hs: 111.242.221
 playing_method: 以槌沿串掛的金屬碗滑下敲擊，發出滑音
 interface_tags: 

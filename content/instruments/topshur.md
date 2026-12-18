@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 托布秀爾
 title_original: Topshur
-family_std: 撥弦與抱持弦樂家族
+family_std: 魯特琴族
 sound_hs: 321.321
 playing_method: 手持琴頸，以手指撥動兩或三條弦，無品按弦
 interface_tags: 

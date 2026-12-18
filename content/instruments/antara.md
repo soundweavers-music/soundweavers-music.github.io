@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 安塔拉排笛
 title_original: Antara
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 排笛
 sound_hs: 421.112.11
 playing_method: 口對管口吹氣，傳統由兩人分持兩排管交替吹奏
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 郵號
 title_original: Post Horn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.1
 playing_method: 嘴唇振動吹嘴，無按鍵，以唇形與氣流奏泛音
 interface_tags: 活塞

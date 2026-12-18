@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 次中音薩魯梭風
 title_original: Tenor sarrusophone
-family_std: 無簧吹管家族
+family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 含雙簧片吹氣，手指按金屬鍵改變音高
 interface_tags: 

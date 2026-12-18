@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 直列半音豎琴
 title_original: Inline chromatic harp
-family_std: 弦樂器類
+family_std: 豎琴
 sound_hs: 322.212.1
 playing_method: 以手指撥動單列十二半音琴弦，滑音僅能半音進行
 interface_tags: 

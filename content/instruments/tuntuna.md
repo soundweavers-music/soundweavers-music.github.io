@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 土土那琴
 title_original: Tuntuna
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 待確認
 sound_hs: 待確認
 playing_method: 待查證：簡介誤植 Tarka，無法確認樂器與奏法
 interface_tags: 

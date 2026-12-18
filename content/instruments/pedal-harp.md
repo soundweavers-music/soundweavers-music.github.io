@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 踏板豎琴
 title_original: Pedal harp
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴
 sound_hs: 322.222
 playing_method: 四指指尖撥弦，腳踩七個踏板改變音高
 interface_tags: 踏板

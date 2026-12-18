@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃馬林巴琴
 title_original: Glass Marimba
-family_std: 體鳴打擊樂器類
+family_std: 玻璃音板琴
 sound_hs: 1
 playing_method: 以矽膠球槌敲擊玻璃琴鍵，經共鳴箱放大音響
 interface_tags: 

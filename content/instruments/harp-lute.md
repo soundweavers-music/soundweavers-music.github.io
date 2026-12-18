@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 魯特豎琴
 title_original: Harp lute
-family_std: 弦樂器類
+family_std: 豎琴魯特
 sound_hs: 323-5
 playing_method: 撥動十二條腸弦，按拇指鍵使弦壓向琴格升高半音
 interface_tags: 

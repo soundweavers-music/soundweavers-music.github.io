@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 俄羅斯吉他
 title_original: Russian guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 3
 playing_method: 手指撥弦或掃弦，拇指按弦，不用撥片
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 小鑼（農樂）
 title_original: Kkwaenggwari
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鑼類
 sound_hs: 111.241.1
 playing_method: 左手持繩並遮擋鑼面，右手以硬木槌敲擊
 interface_tags: 

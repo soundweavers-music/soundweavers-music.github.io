@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 號角
 title_original: Martinshorn
-family_std: 管樂器類
+family_std: 自由簧號角
 sound_hs: 412.132
 playing_method: 只吹氣不需口型，以三枚閥鍵將氣流導向不同號角發聲
 interface_tags: 

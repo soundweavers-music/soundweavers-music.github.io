@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 邦哥鼓
 title_original: Bongo drum
-family_std: 鼓類
+family_std: 錐形鼓
 sound_hs: 211.251.2
 playing_method: 夾於雙膝間，雙手手指拍擊大小兩鼓面
 interface_tags: 

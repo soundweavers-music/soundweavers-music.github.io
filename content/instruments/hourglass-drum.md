@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 沙漏鼓
 title_original: Hourglass drum
-family_std: 鼓類
+family_std: 沙漏鼓
 sound_hs: 211.24
 playing_method: 夾於腋下或手持，敲擊鼓面，同時擠壓繩索改變音高
 interface_tags: 

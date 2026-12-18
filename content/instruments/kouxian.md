@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 口弦
 title_original: Kouxian
-family_std: 撥弦與抱持弦樂家族
+family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 琴框置唇間，手指撥動或拉繩使簧片振動，口腔共鳴變音
 interface_tags: 

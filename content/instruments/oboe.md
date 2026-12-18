@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 雙簧管
 title_original: Oboe
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 嘴唇含住雙簧片吹氣，按鍵改變音高
 interface_tags: 風箱

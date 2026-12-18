@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 高棉笛
 title_original: Khloy
-family_std: 無簧吹管家族
+family_std: 無簧笛類
 sound_hs: 421.221.12
 playing_method: 豎持竹笛，氣流吹過哨口邊稜，手指按六指孔與拇指孔
 interface_tags: 

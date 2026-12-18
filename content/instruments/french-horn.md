@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 法國號
 title_original: French horn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 閥鍵銅管
 sound_hs: 423.232
 playing_method: 雙唇振動號嘴，左手按閥鍵，右手置入喇叭口調音
 interface_tags: 

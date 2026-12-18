@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 彈匏
 title_original: Đàn bầu
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 單弦齊特琴
 sound_hs: 314.122
 playing_method: 右手持撥片彈弦、小指觸泛音，左手推桿變音
 interface_tags: 琴槌

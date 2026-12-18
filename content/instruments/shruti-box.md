@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 施魯蒂箱
 title_original: Shruti Box
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 拉動或按壓風箱送氣，自由簧發出持續音
 interface_tags: 風箱

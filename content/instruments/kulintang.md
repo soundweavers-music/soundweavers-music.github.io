@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 排式座鑼
 title_original: Kulintang
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 排鑼
 sound_hs: 111.241.2
 playing_method: 以兩支木槌敲擊橫排小鑼的凸起鑼面
 interface_tags: 

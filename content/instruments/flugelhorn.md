@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 柔音號
 title_original: Flugelhorn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 閥鍵銅管
 sound_hs: 423.232
 playing_method: 嘴唇振動漏斗形吹嘴，手指按三枚活塞閥改變音高
 interface_tags: 

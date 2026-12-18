@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 蘇爾多低音鼓
 title_original: Surdo
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 211.212.11
 playing_method: 肩帶懸鼓，持軟硬鼓棒敲擊上鼓面
 interface_tags: 

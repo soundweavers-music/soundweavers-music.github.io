@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 羅馬尼亞笛
 title_original: Tilinca
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111-1
 playing_method: 手指遮住管端開口，配合吹氣強度變音
 interface_tags: 指孔

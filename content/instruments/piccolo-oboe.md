@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 高音雙簧管
 title_original: Piccolo oboe
-family_std: 管樂器類
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 吹氣振動雙簧片，手指按鍵改變音高
 interface_tags: 

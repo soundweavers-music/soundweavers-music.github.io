@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 吉賈克琴
 title_original: Ghijak
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.311-71
 playing_method: 琴置左腿，以弓擦弦，左手按弦取音
 interface_tags: 弓

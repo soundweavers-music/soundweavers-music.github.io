@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 夏威夷鼻笛
 title_original: Hawaiian Nose Flute
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 鼻笛
 sound_hs: 421.111.22
 playing_method: 以鼻孔吹氣入竹管，手指按放一至四個指孔
 interface_tags: 

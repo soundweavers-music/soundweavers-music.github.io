@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 小鍵琴
 title_original: Clavichord
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 鍵盤擊弦
 sound_hs: 314.122-4-8
 playing_method: 按下琴鍵，末端金屬切線擊弦並保持接觸
 interface_tags: 鍵盤／按鍵

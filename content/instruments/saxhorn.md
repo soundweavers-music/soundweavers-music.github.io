@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 薩克斯號
 title_original: Saxhorn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 薩克斯號
 sound_hs: 423.232
 playing_method: 嘴唇振動杯形吹嘴，手指按三活塞改變音高
 interface_tags: 活塞

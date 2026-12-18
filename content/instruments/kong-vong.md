@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鑼圈
 title_original: Kong Vong
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鑼圈
 sound_hs: 111.241.2
 playing_method: 手持包布鑼槌敲擊藤架上十六面凸心鑼
 interface_tags: 

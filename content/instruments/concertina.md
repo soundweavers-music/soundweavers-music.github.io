@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 六角手風琴
 title_original: Concertina
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 雙手握持兩端，推拉風箱送氣，手指按鈕發音
 interface_tags: 按鈕、風箱

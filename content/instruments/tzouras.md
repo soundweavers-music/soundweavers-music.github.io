@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 齊塔拉琴
 title_original: Tzouras
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.321
 playing_method: 持撥片撥動三對鋼弦，左手按品
 interface_tags: 撥片

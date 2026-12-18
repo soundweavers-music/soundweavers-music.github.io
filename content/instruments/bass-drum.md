@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 大鼓
 title_original: Bass drum
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 大鼓
 sound_hs: 211.212.1
 playing_method: 以鼓槌、踏板槌或手擊打鼓面，發出低沉聲
 interface_tags: 

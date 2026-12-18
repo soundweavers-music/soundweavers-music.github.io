@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 卡馬伊恰琴
 title_original: Kamaycha
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.3
 playing_method: 琴置身前，以弓拉奏弧形琴身的弦，左手按弦取音
 interface_tags: 弓

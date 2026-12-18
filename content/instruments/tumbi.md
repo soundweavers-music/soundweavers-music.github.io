@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 圖姆比琴
 title_original: Tumbi
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 單弦齊特琴
 sound_hs: 311.2
 playing_method: 食指連續挑撥單弦，回收擊弦發聲
 interface_tags: 

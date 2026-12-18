@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 梆子
 title_original: Wood Blocks
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 以圓木棒敲擊中空木塊，聲音清脆
 interface_tags: 

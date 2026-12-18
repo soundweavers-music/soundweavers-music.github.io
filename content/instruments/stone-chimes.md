@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 石磬
 title_original: Stone Chimes
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 石磬
 sound_hs: 111.222
 playing_method: 懸石磬於木架，持槌敲擊磬面發聲
 interface_tags: 

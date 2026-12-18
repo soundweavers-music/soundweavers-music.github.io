@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 三味線
 title_original: Shamisen
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 三弦類
 sound_hs: 321.312-6
 playing_method: 左手按無品琴杆，右手持銀杏形撥子撥弦
 interface_tags: 撥片

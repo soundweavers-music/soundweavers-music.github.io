@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 旋轉管
 title_original: Whirly tube
-family_std: 無簧吹管家族
+family_std: 旋轉氣鳴管
 sound_hs: 412.22
 playing_method: 手持軟管一端繞圈旋轉，轉速越快音高越高
 interface_tags: 

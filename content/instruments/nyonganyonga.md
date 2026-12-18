@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 尼揚加尼揚加
 title_original: Nyonganyonga
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 簧片琴
 sound_hs: 122.1
 playing_method: 雙手捧持木製琴板，拇指與食指撥動金屬彈片
 interface_tags: 撥片

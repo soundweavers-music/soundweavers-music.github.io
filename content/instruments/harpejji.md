@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 哈撥琴
 title_original: Harpejji
-family_std: 弦樂器類
+family_std: 電子弦鳴琴
 sound_hs: 3
 playing_method: 置於支架，雙手十指點弦按弦，指板橫全音縱半音
 interface_tags: 

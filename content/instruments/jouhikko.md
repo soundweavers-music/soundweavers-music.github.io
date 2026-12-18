@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 約伊希科弓琴
 title_original: Jouhikko
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 擦弦里拉族
 sound_hs: 321.22
 playing_method: 手穿過面板孔以指背觸按旋律弦，另弦作空弦持續音
 interface_tags: 弓

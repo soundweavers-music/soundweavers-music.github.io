@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 阿爾博卡雙管笛
 title_original: Alboka
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 單簧雙管笛
 sound_hs: 422.22
 playing_method: 口含角製簧帽吹氣，手指按雙管指孔，循環換氣
 interface_tags: 風箱

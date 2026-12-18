@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 電插原聲吉他
 title_original: Electric-acoustic guitar
-family_std: 弦樂器類
+family_std: 電吉他
 sound_hs: 3
 playing_method: 抱持琴身，以撥片撥弦，拾音器訊號經擴大機發聲
 interface_tags: 拾音／擴音

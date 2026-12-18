@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 石琴
 title_original: Lithophone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊石琴
 sound_hs: 111.222
 playing_method: 以槌敲擊懸掛或排列的石板發聲
 interface_tags: 

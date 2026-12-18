@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 杜德克低音管
 title_original: Duduk Bass
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 雙簧木管
 sound_hs: 422.111
 playing_method: 吹氣振動寬大雙簧片，手指按孔，循環換氣維持長音
 interface_tags: 風箱

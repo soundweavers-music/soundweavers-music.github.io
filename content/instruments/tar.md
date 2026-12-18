@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 塔爾琴
 title_original: Tar
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 魯特琴族
 sound_hs: 321.321-6
 playing_method: 胸前抱持，以黃銅撥片上下撥弦，左手按弦
 interface_tags: 

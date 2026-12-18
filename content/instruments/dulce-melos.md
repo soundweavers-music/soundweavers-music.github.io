@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 甜蜜琴
 title_original: Dulce melos
-family_std: 撥弦與抱持弦樂家族
+family_std: 鍵盤擊弦
 sound_hs: 待確認
 playing_method: 按鍵帶動小槌擊弦
 interface_tags: 鍵盤／按鍵、琴槌

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 行進圓號
 title_original: Mellophone
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 活塞銅管
 sound_hs: 423.232
 playing_method: 嘴唇振動吹嘴，右手按活塞鍵，號口朝前投射聲音
 interface_tags: 

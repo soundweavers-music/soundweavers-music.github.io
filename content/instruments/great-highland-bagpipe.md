@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 大高地風笛
 title_original: Great Highland Bagpipe
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛
 sound_hs: 422.112-7+422.22-62
 playing_method: 口吹氣入風袋，以手臂壓袋，雙手按旋律管指孔
 interface_tags: 風箱

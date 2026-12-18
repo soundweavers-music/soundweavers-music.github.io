@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 迪爾魯巴琴
 title_original: Dilruba
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-7
 playing_method: 琴身置膝，右手持弓拉最左主弦，左手沿弦滑動
 interface_tags: 弓

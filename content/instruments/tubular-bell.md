@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 管鐘
 title_original: Tubular bell
-family_std: 體鳴打擊樂器類
+family_std: 管鐘
 sound_hs: 111.232
 playing_method: 懸掛金屬長管，以琴槌敲擊管頂，踏板延音
 interface_tags: 

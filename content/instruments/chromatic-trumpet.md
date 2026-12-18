@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 半音小號
 title_original: Chromatic trumpet
-family_std: 管樂器類
+family_std: 小號族
 sound_hs: 4
 playing_method: 雙唇在號嘴振動，手指按三個活塞閥改變音高
 interface_tags: 

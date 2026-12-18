@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 響木（Claves）
 title_original: Claves
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 敲擊木棒
 sound_hs: 111.11
 playing_method: 一手輕托一支共鳴，另一手持一支敲擊中央
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 樂骨
 title_original: Bones
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 骨響板
 sound_hs: 111.11
 playing_method: 兩片夾於指間，凸面相對，以手腕動作互擊
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鐘琴
 title_original: Glockenspiel
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊金屬琴
 sound_hs: 111.222
 playing_method: 以金屬或塑膠硬槌，敲擊按鍵盤排列的金屬片
 interface_tags: 

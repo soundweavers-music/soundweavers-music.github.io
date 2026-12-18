@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 警報器
 title_original: Siren (noisemaker)
-family_std: 無簧吹管家族
+family_std: 警報器
 sound_hs: 412.21
 playing_method: 以手搖或氣流帶動穿孔轉盤，切斷氣流發出聲響
 interface_tags: 

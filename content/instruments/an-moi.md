@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 唇琴
 title_original: Đàn môi
-family_std: 撥弦與抱持弦樂家族
+family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 撥奏簧片，口腔共鳴
 interface_tags: 

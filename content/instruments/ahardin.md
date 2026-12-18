@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 阿哈迪恩琴
 title_original: Ahardin
-family_std: 撥弦與抱持弦樂家族
+family_std: 音樂弓
 sound_hs: 311.111
 playing_method: 弓身貼地，葫蘆作共鳴箱，左手按弦，右手拇指與食指撥弦
 interface_tags: 弓

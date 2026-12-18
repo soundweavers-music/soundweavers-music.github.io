@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 磁帶機
 title_original: Tape Machine
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 磁帶樂器
 sound_hs: 待確認
 playing_method: 掛上磁帶迴圈，變速播放與剪接取聲
 interface_tags: 鍵盤／按鍵、風箱

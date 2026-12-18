@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 搖鈴（打擊樂器）
 title_original: Rattle (percussion instrument)
-family_std: 體鳴打擊樂器類
+family_std: 搖鈴
 sound_hs: 112.1
 playing_method: 握持搖動，使內部顆粒或鈴片互撞出聲
 interface_tags: 

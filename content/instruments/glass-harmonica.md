@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃琴（Glass harmonica）
 title_original: Glass harmonica
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 摩擦玻璃琴
 sound_hs: 133.2
 playing_method: 腳踏踏板轉動玻璃碗，沾水手指觸碰碗緣發音
 interface_tags: 

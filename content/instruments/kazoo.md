@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 卡祖笛
 title_original: Kazoo
-family_std: 無簧吹管家族
+family_std: 膜鳴笛
 sound_hs: 242
 playing_method: 嘴含吹口哼唱，氣壓振動膜片改變人聲共鳴，不直接吹氣
 interface_tags: 

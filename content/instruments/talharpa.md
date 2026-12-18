@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 塔爾哈帕弓琴
 title_original: Talharpa
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦里拉族
 sound_hs: 321.22-71
 playing_method: 以弓拉奏二至四條弦，手指按弦
 interface_tags: 弓

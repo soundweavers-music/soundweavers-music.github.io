@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 柔音雙簧管
 title_original: Oboe d'amore
-family_std: 管樂器類
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 嘴唇含雙簧片，經吹管吹奏，手指按雙簧管式指法開合音孔
 interface_tags: 

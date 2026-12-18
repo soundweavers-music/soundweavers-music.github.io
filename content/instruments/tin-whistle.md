@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 高音哨笛
 title_original: Tin whistle
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.12
 playing_method: 口含哨口吹氣，六孔指法改變音高
 interface_tags: 

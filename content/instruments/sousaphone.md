@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 蘇沙號
 title_original: Sousaphone
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 低音號族
 sound_hs: 423.232
 playing_method: 樂器扛於肩上，嘴唇振動吹嘴，手指按閥鍵
 interface_tags: 

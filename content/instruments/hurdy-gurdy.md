@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 手搖琴
 title_original: Hurdy-Gurdy
-family_std: 擦弦、輪弦與提琴家族
+family_std: 輪弦琴
 sound_hs: 321.322
 playing_method: 轉動手柄使塗樹脂的輪子擦弦，以鍵盤切線改變音高
 interface_tags: 鍵盤／按鍵、弓

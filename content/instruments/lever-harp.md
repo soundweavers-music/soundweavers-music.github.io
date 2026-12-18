@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 拉桿豎琴
 title_original: Lever harp
-family_std: 弦樂器類
+family_std: 豎琴
 sound_hs: 322.221
 playing_method: 抱持三角琴身，以指甲撥動琴弦
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 布奇烏姆號
 title_original: Bucium
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.11
 playing_method: 雙手握長木管，唇振木製吹嘴，吹出泛音信號
 interface_tags: 

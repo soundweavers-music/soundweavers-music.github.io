@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 古斯里琴
 title_original: Gusli
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箱形齊特琴
 sound_hs: 314.122-5
 playing_method: 置於膝上，左手悶弦成和聲，右手掃弦發聲
 interface_tags: 

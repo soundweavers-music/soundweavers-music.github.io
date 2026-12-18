@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 十弦吉他
 title_original: Ten-string guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 手指撥奏或持撥片刷弦，左手按弦
 interface_tags: 

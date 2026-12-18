@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 編鐘
 title_original: Bianzhong
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 編鐘
 sound_hs: 111.242.221
 playing_method: 立於鐘架前，以槌或棒敲擊各鐘，敲點不同發兩音
 interface_tags: 

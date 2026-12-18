@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與齊特琴
 title_zh: 森林齊特琴
 title_original: Waldzither
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.322
 playing_method: 手指撥動五組鋼弦，左手按品
 interface_tags: 撥片

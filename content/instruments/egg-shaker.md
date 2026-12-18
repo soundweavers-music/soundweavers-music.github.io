@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 蛋形沙鈴
 title_original: Egg Shaker
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 上下或左右搖動，內裝種子撞擊外殼發聲
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 鼻笛 (口腔驅動型)
 title_original: Nose Whistle
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.41
 playing_method: 以鼻孔吹氣，改變口腔空間與舌位控制音高
 interface_tags: 

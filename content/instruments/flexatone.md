@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 彈音器
 title_original: Flexatone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 彈音器
 sound_hs: 112.12
 playing_method: 拇指按放金屬板改變音高，同時搖動手柄使音槌敲擊
 interface_tags: 

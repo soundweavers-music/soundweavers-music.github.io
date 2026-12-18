@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 夸特羅
 title_original: Cuatro
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 待確認
 playing_method: 抱持四弦琴身，以手指或撥片刷奏和弦
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 邦博鼓
 title_original: Bombo Legüero
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 211
 playing_method: 懸於身側，雙手分持軟頭槌與鼓棒，交替擊打鼓面與鼓邊
 interface_tags: 

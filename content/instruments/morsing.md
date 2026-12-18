@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 莫辛琴
 title_original: Morsing
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 置於前齒，一手固定，食指撥簧片，舌頭移音
 interface_tags: 風箱

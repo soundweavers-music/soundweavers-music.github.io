@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 迪凡薩茲琴
 title_original: Divan Saz
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.321-6
 playing_method: 左手按弦，右手以撥片撥動多組弦發聲
 interface_tags: 撥片

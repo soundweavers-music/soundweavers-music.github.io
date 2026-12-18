@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雨聲器
 title_original: Rainstick
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 雨聲筒
 sound_hs: 112.13+133.1
 playing_method: 旋轉後直立，顆粒沿內壁突起落下發聲
 interface_tags: 

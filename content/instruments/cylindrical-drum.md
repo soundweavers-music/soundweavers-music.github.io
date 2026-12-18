@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 圓柱鼓
 title_original: Cylindrical drum
-family_std: 鼓類
+family_std: 筒形鼓
 sound_hs: 211.21
 playing_method: 手持或架於身前，以鼓棒或手指敲擊兩面鼓皮
 interface_tags: 

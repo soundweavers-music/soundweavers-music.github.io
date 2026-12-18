@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 筏狀箏
 title_original: Raft zither
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 管狀齊特琴
 sound_hs: 313
 playing_method: 肩上掛管束，雙手以撥片同時彈奏
 interface_tags: 

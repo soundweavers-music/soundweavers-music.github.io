@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 噶噶笛
 title_original: Eunuch flute
-family_std: 弦樂器類
+family_std: 膜鳴笛
 sound_hs: 242
 playing_method: 橫持木管，對吹孔唱入，使末端薄膜振動發聲
 interface_tags: 

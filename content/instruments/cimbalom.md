@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 匈牙利揚琴
 title_original: Cimbalom
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 站於琴前，雙手各持棉頭琴槌敲擊琴弦，腳踏制音
 interface_tags: 

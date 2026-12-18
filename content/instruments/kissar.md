@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 基薩爾里拉琴
 title_original: Kissar
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 里拉琴
 sound_hs: 322
 playing_method: 右手持撥片彈奏旋律，左手偶爾撥弦
 interface_tags: 

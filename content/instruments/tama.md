@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 塔馬變音鼓
 title_original: Tama
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 雙面沙漏鼓
 sound_hs: 211.242.11
 playing_method: 夾於腋下，手臂擠壓皮繩改變音高
 interface_tags: 

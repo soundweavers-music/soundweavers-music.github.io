@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 口風琴
 title_original: Melodica
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧鍵盤
 sound_hs: 412.132
 playing_method: 按壓琴鍵，口含吹嘴吹氣使簧片發聲
 interface_tags: 鍵盤／按鍵、風箱

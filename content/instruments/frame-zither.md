@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 框式箏
 title_original: Frame zither
-family_std: 弦樂器類
+family_std: 框式箏
 sound_hs: 316
 playing_method: 框架張弦，以手指撥奏，共鳴器開口貼近胸腹
 interface_tags: 

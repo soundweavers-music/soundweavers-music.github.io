@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 篳篥
 title_original: Hichiriki
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 雙簧木管
 sound_hs: 422.111.2
 playing_method: 含蘆葦簧片豎吹，手指按孔，以口風與滑音控制音高
 interface_tags: 風箱

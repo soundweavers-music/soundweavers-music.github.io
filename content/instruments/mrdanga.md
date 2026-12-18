@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 姆爾丹加鼓
 title_original: Mrdanga
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 211.23
 playing_method: 雙手掌指拍擊左右兩面鼓皮
 interface_tags: 

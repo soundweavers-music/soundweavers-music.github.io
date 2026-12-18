@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: C調薩克斯風
 title_original: C melody saxophone
-family_std: 管樂器類
+family_std: 薩克斯風
 sound_hs: 422.212-71
 playing_method: 含單簧片吹嘴吹奏，雙手按鍵，彎頸管身掛於胸前
 interface_tags: 

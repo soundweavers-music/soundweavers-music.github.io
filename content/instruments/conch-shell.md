@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 螺貝號
 title_original: Conch shell
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.11
 playing_method: 唇振吹響螺殼，一手伸入開口調整音高，手越深音越低
 interface_tags: 

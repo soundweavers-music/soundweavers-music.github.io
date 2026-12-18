@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 梅洛迪恩風琴
 title_original: Melodeon
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 一手按鈕，一手推拉風箱，簧片振動發聲
 interface_tags: 鍵盤／按鍵、按鈕、風箱

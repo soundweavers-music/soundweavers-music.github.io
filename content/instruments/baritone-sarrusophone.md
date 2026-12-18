@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 中低音薩魯梭風
 title_original: Baritone sarrusophone
-family_std: 無簧吹管家族
+family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 雙唇含金屬雙簧片吹奏，雙手指按鍵，管身繞一圈
 interface_tags: 

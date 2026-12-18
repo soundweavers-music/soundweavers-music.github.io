@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 木林巴琴
 title_original: Xylorimba
-family_std: 撥弦與抱持弦樂家族
+family_std: 打擊木琴
 sound_hs: 111.21
 playing_method: 雙手各持琴槌，敲擊排列如鍵盤的木條發聲
 interface_tags: 

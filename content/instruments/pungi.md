@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 噴吉
 title_original: Pungi
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 單簧木管
 sound_hs: 422.22
 playing_method: 吹氣入葫蘆分入兩管，循環換氣奏旋律
 interface_tags: 風箱

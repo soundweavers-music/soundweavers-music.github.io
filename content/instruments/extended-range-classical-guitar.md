@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 擴充套件音域古典吉他
 title_original: Extended-range classical guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 3
 playing_method: 抱持琴身，雙手手指按弦與撥弦，弦數超過六條
 interface_tags: 

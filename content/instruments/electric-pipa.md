@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 電琵琶
 title_original: Electric pipa
-family_std: 弦樂器類
+family_std: 電琵琶
 sound_hs: 3
 playing_method: 梨形琴身，以輪指與推拉弦撥奏，經拾音器放大
 interface_tags: 拾音／擴音

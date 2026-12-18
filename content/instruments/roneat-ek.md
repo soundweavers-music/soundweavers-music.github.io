@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 柬埔寨木琴
 title_original: Roneat Ek
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手持木槌敲擊懸掛的竹木音條
 interface_tags: 

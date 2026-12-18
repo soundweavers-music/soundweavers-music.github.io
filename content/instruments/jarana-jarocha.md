@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 哈拉納吉他
 title_original: Jarana Jarocha
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 以重音下撥與雙上撥掃弦，形成近乎打擊的節奏
 interface_tags: 撥片

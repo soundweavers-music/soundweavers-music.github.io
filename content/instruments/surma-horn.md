@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 蘇爾瑪號
 title_original: Surma-horn
-family_std: 管樂器類
+family_std: 雙簧嗩吶
 sound_hs: 422.112
 playing_method: 含住雙簧片吹氣，手指按九至十個指孔演奏半音
 interface_tags: 

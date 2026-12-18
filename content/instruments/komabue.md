@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 高麗笛
 title_original: Komabue
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421
 playing_method: 橫持竹笛吹奏，手指開閉六個指孔
 interface_tags: 

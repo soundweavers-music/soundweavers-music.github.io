@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 阿爾丁豎琴
 title_original: Ardin
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴
 sound_hs: 322
 playing_method: 以手指撥動裝於木製共鳴箱上的多條弦
 interface_tags: 

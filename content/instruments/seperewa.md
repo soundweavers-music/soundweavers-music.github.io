@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 塞佩雷瓦琴
 title_original: Seperewa
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴魯特
 sound_hs: 323-5
 playing_method: 多以大拇指撥弦，偶以食指或中指掃弦
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 蒂姆巴爾鼓
 title_original: Timbal
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 錐形鼓
 sound_hs: 21
 playing_method: 以雙手交替拍擊鼓面與鼓邊
 interface_tags: 

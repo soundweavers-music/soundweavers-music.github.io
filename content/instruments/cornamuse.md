@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 直管
 title_original: Cornamuse
-family_std: 無簧吹管家族
+family_std: 風帽雙簧木管
 sound_hs: 422.111
 playing_method: 口含風帽吹口吹奏，簧片在帽內振動，手指按音孔
 interface_tags: 

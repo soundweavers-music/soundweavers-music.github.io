@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 多塔爾琴
 title_original: Dotar
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.322
 playing_method: 長頸二弦，以手指撥弦或掃弦，亦可快速手擊
 interface_tags: 撥片

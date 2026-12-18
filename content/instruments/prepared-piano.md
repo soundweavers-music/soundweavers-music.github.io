@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 準備鋼琴
 title_original: Prepared Piano
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 鍵盤擊弦
 sound_hs: 314.122-4
 playing_method: 按鍵彈奏，並在弦上放置或直接操作物件
 interface_tags: 鍵盤／按鍵

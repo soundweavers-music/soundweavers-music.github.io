@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 三弦擦弦琴
 title_original: Saw Sam Sai
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦椰殼琴
 sound_hs: 321.311
 playing_method: 椰殼琴身置膝上，以馬尾弓拉奏三弦
 interface_tags: 弓

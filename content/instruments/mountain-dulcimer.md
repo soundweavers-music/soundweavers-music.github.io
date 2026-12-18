@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 高山杜西摩琴
 title_original: Mountain Dulcimer
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 有品箱式齊特琴
 sound_hs: 314-122-5
 playing_method: 平放腿上，一手按品，另一手以撥片撥弦
 interface_tags: 

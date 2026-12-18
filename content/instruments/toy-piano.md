@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玩具鋼琴
 title_original: Toy piano
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 鍵盤打擊
 sound_hs: 111.222
 playing_method: 按壓琴鍵，連動小槌敲擊金屬棒
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 班卓琴
 title_original: Banjo
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 班卓琴
 sound_hs: 321.322
 playing_method: 抱持圓形琴身，右手撥弦或作琶音，左手按品
 interface_tags: 撥片

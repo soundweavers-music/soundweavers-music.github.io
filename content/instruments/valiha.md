@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 瓦麗哈琴
 title_original: Valiha
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 管狀齊特琴
 sound_hs: 312.11
 playing_method: 以指甲撥動竹筒上的二十餘條弦
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 馬特諾電子波琴
 title_original: Ondes Martenot
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 戴金屬環沿線滑動，或彈鍵盤並以抽屜控音色
 interface_tags: 鍵盤／按鍵、風箱

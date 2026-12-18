@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 圓珠鼓
 title_original: Pellet drum
-family_std: 鼓類
+family_std: 圓珠鼓
 sound_hs: 212
 playing_method: 握住鼓柄轉動搖晃，使繩上彈丸交替擊鼓
 interface_tags: 

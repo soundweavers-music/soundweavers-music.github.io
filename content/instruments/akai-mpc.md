@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: Akai MPC取樣機
 title_original: Akai MPC
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣器
 sound_hs: 544
 playing_method: 手指敲按橡膠墊觸發取樣，錄製並排序節奏
 interface_tags: 鍵盤／按鍵、風箱、電子控制

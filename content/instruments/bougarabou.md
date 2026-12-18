@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 布加拉布鼓
 title_original: Bougarabou
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 杯形鼓
 sound_hs: 21
 playing_method: 站立以手拍擊杯形鼓面，早期一手兼用鼓棒
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 搖鼓
 title_original: Rattle drum
-family_std: 鼓類
+family_std: 圓珠鼓
 sound_hs: 212
 playing_method: 握直柄左右轉動，讓繩上鼓錘輪流擊打兩面鼓皮
 interface_tags: 

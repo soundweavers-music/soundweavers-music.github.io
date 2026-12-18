@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 都塔爾
 title_original: Dutar
-family_std: 撥弦與抱持弦樂家族
+family_std: 魯特琴族
 sound_hs: 321.322
 playing_method: 抱長頸兩弦琴，左手按弦，右手手指撥弦或掃弦
 interface_tags: 

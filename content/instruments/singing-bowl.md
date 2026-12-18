@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 磬 (法器)
 title_original: Singing bowl
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 頌缽
 sound_hs: 133.2
 playing_method: 以包皮槌敲擊，或沿口緣旋轉摩擦發聲
 interface_tags: 撥片

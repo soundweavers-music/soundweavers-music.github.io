@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 墨西哥維瑞拉琴
 title_original: Vihuela Mexicana
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 以手指甲或指撥片刷奏五弦，奏和弦
 interface_tags: 撥片

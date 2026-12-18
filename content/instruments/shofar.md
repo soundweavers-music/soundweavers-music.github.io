@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 羊角號
 title_original: Shofar
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.2
 playing_method: 嘴唇振動號口吹氣，由唇形與氣流變化音高
 interface_tags: 

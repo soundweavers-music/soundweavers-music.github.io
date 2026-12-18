@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林巴
 title_original: Marimba
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手持槌敲擊排列成鍵盤狀的木音條
 interface_tags: 琴槌

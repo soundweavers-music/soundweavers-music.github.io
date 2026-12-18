@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雷鳴板
 title_original: Thunder sheet
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬片體鳴
 sound_hs: 152
 playing_method: 懸吊薄金屬片，以鑼棍敲打或前後翻動
 interface_tags: 

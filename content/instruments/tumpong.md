@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: Tumpong（暫譯）
 title_original: Tumpong
-family_std: 無簧吹管家族
+family_std: 無簧笛類
 sound_hs: 421.111.12
 playing_method: 下唇貼住頂端吹口，吹氣掠過吹緣，手指按孔
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 巴班迪爾鑼
 title_original: Babendil
-family_std: 撥弦與抱持弦樂家族
+family_std: 金屬鑼
 sound_hs: 111.241.1
 playing_method: 手持鑼邊，以竹棒或藤條敲擊邊框，敲出節奏
 interface_tags: 

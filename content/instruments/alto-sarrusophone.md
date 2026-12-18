@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 中音薩魯管
 title_original: Alto sarrusophone
-family_std: 無簧吹管家族
+family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 雙唇含雙簧片吹奏，雙手指按鍵改變音高，管身彎折
 interface_tags: 

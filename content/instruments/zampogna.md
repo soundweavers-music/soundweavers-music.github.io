@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 義大利風笛
 title_original: Zampogna
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛類
 sound_hs: 422.122-7+422.122-62
 playing_method: 鼓風袋供氣，手指按旋律管孔，持續音管共鳴
 interface_tags: 風箱

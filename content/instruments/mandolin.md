@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 曼陀林
 title_original: Mandolin
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 曼陀林族
 sound_hs: 321.321
 playing_method: 以彈片快速撥動四組雙弦，手指按弦
 interface_tags: 撥片

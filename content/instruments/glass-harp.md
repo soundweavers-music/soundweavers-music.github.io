@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃豎琴
 title_original: Glass harp
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 摩擦玻璃琴
 sound_hs: 133.2
 playing_method: 以濕潤手指摩擦杯緣發聲，亦可用弓拉奏杯緣
 interface_tags: 

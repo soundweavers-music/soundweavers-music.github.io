@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 釘子提琴
 title_original: Nail violin
-family_std: 擦弦、輪弦與提琴家族
+family_std: 摩擦體鳴
 sound_hs: 131.21
 playing_method: 以粗黑馬尾弓摩擦半圓板上長短不一的釘子
 interface_tags: 弓

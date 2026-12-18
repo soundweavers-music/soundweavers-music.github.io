@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 大鍵琴
 title_original: Harpsichord
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 鍵盤撥弦琴
 sound_hs: 314.122-6-8
 playing_method: 按下琴鍵抬起木製撥子，撥動音板上的弦發聲
 interface_tags: 鍵盤／按鍵

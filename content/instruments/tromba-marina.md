@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 海號琴
 title_original: Tromba marina
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 以弓拉單弦，拇指輕觸弦上節點奏泛音
 interface_tags: 弓

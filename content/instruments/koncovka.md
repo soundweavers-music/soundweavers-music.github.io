@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 斯洛伐克竹笛
 title_original: Koncovka
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.11
 playing_method: 含管端吹氣，開閉管尾孔並改變氣速奏泛音
 interface_tags: 指孔

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 查蘭戈琴
 title_original: Charango
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 抱持小型琴身，以手指或撥片撥動五組雙弦
 interface_tags: 撥片

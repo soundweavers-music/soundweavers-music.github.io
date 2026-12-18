@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 低音六弦琴
 title_original: Bajo sexto
-family_std: 撥弦與抱持弦樂家族
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 抱琴，左手按琴格，右手以手指或撥片撥刷六組雙弦
 interface_tags: 

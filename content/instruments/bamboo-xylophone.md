@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 竹木琴
 title_original: Bamboo Xylophone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 以木槌敲擊排列的竹片，下方共鳴體擴音
 interface_tags: 

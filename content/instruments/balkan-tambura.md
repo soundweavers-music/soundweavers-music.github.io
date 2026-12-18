@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 坦伯拉琴
 title_original: Balkan tambura
-family_std: 撥弦與抱持弦樂家族
+family_std: 魯特琴族
 sound_hs: 321.322
 playing_method: 長頸琴抱於身前，左手按品，右手以撥片撥動雙弦
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 美樂特朗
 title_original: Mellotron
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣鍵盤
 sound_hs: 524
 playing_method: 按下琴鍵，磁帶貼上轉軸播放預錄音色
 interface_tags: 鍵盤／按鍵、風箱

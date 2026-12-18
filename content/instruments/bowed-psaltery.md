@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 弓拉詩篇琴
 title_original: Bowed Psaltery
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擦弦齊特琴
 sound_hs: 314.122-71
 playing_method: 一手持琴或平放，一手拉弓摩擦不按的弦
 interface_tags: 弓

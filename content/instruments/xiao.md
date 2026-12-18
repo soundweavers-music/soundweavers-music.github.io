@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 簫
 title_original: Xiao
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.12
 playing_method: 約四十五度豎吹，手指按六或八孔取音
 interface_tags: 

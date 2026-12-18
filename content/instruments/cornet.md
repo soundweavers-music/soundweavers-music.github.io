@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 短號
 title_original: Cornet
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 閥鍵銅管
 sound_hs: 423.232
 playing_method: 唇振杯形吹嘴，手指按活塞閥改變音高，管身圓錐
 interface_tags: 

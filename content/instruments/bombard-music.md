@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 邦巴德管
 title_original: Bombard (music)
-family_std: 無簧吹管家族
+family_std: 雙簧嗩吶
 sound_hs: 422.112
 playing_method: 雙唇含雙簧片吹奏，手指按音孔，加大唇壓吹高音
 interface_tags: 

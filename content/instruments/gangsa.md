@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 甘薩琴
 title_original: Gangsa
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬音板
 sound_hs: 111.222
 playing_method: 以木槌敲擊金屬琴鍵，另一手按條止住餘音
 interface_tags: 

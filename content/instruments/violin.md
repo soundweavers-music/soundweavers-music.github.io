@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 小提琴
 title_original: Violin
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 夾於下顎，左手按弦，右手持弓拉奏
 interface_tags: 弓

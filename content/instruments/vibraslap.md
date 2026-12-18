@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 振音拍
 title_original: Vibraslap
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 顎骨振鳴器
 sound_hs: 112.1
 playing_method: 一手握線，另一手以木球敲擊掌心發聲
 interface_tags: 

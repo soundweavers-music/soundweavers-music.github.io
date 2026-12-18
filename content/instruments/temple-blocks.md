@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 寺廟木魚
 title_original: Temple Blocks
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 成套排列，持槌敲擊中空木塊取音
 interface_tags: 

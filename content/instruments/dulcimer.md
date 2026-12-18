@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 德西馬琴
 title_original: Dulcimer
-family_std: 弦樂器類
+family_std: 擊弦揚琴
 sound_hs: 3
 playing_method: 平放琴身，雙手各持小槌敲擊多條弦
 interface_tags: 

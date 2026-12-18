@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 武利澤公司
 title_original: Wurlitzer
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 樂器製造公司
 sound_hs: 待確認
 playing_method: 非單一樂器（樂器製造公司），無單一演奏方式
 interface_tags: 鍵盤／按鍵、風箱

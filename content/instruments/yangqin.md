@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 揚琴
 title_original: Yangqin
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 雙手持竹琴竹交替擊弦，可反竹或鉤奏
 interface_tags: 

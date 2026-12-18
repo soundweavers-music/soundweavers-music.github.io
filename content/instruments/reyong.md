@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雷翁鑼
 title_original: Reyong
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬鑼
 sound_hs: 111.241.2
 playing_method: 四位演奏者各持兩槌，敲擊懸掛的排鑼
 interface_tags: 鼓槌

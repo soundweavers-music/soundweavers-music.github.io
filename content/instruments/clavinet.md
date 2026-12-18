@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 電翼琴
 title_original: Clavinet
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電鳴鍵盤
 sound_hs: 513
 playing_method: 按壓琴鍵，橡膠墊擊弦，拾音器將振動轉成電流
 interface_tags: 鍵盤／按鍵、風箱

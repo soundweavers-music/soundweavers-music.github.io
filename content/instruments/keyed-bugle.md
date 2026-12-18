@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 鍵盤軍號
 title_original: Keyed Bugle
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 按鍵號角
 sound_hs: 423.21
 playing_method: 嘴唇振動吹嘴，手指按鍵開合音孔改變管長與音高
 interface_tags: 活塞

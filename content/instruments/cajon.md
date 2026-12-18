@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 箱鼓
 title_original: Cajón
-family_std: 鼓類
+family_std: 箱鼓
 sound_hs: 2
 playing_method: 坐於箱上，雙手手掌與手指拍擊前面板與鼓面
 interface_tags: 

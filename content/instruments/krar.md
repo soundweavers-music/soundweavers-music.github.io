@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 克拉爾里拉琴
 title_original: Krar
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 里拉琴
 sound_hs: 321.21
 playing_method: 抱持琴身，以手指撥弦或掃弦，亦可拉弓
 interface_tags: 

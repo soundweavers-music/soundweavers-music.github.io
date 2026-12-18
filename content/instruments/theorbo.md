@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 西奧爾博琴
 title_original: Theorbo
-family_std: 弦樂器類
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 右手撥弦或掃弦，左手按弦取音
 interface_tags: 

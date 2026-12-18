@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 木琴
 title_original: Xylophone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 以硬質琴槌敲擊調音木條
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 科克勒琴
 title_original: Kokle
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箱形齊特琴
 sound_hs: 314.122-5
 playing_method: 平放膝上，右手食指撥弦，左手止音或撥弦
 interface_tags: 

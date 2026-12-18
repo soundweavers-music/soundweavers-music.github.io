@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 吉爾木琴
 title_original: Gyil
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙人各持橡膠頭木槌，敲擊十七片琴鍵，並以葫蘆鼓伴奏
 interface_tags: 

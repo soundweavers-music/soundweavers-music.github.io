@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: Mvet（暫譯）
 title_original: Mvet
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 棒狀齊特琴
 sound_hs: 311
 playing_method: 橫放胸前，手指撥弦，手臂開閉葫蘆共鳴孔
 interface_tags: 

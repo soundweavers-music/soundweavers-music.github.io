@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 短提琴
 title_original: Violino Piccolo
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 按小提琴方式夾持，持弓拉弦取音
 interface_tags: 弓

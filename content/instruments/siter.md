@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 西特爾
 title_original: Siter
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 齊特琴
 sound_hs: 314.122
 playing_method: 以拇指甲撥弦，雙手手指制音修飾
 interface_tags: 

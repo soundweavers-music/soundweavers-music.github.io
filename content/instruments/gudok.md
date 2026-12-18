@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 古多克弓琴
 title_original: Gudok
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 琴置膝上，以弓同時拉三條弦，以指甲從側面按弦
 interface_tags: 弓

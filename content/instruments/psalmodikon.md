@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 薩爾莫迪康琴
 title_original: Psalmodikon
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 單弦齊特琴
 sound_hs: 314.122
 playing_method: 以弓拉奏或撥奏單弦，按指板取音
 interface_tags: 

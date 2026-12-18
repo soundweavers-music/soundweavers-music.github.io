@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 查查斯蹄鈴
 title_original: Chajchas
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 蹄鈴
 sound_hs: 112.1
 playing_method: 成對戴於手腕或腳踝，搖動使蹄殼互相撞擊
 interface_tags: 

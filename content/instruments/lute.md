@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 魯特琴
 title_original: Lute
-family_std: 弦樂器類
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 抱琴於身前，一手撥弦，另一手按弦取音
 interface_tags: 

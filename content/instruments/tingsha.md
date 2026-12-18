@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 丁夏
 title_original: Tingsha
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 鈸類
 sound_hs: 111.142
 playing_method: 雙手各持一片銅鈸，互相敲擊作長鳴
 interface_tags: 撥片

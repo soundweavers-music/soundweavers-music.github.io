@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 管風琴
 title_original: Pipe organ
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 管風琴
 sound_hs: 421.222.11+421.222.3+412.1
 playing_method: 按手鍵盤與腳鍵盤選音，以音栓控制管組
 interface_tags: 鍵盤／按鍵、風箱

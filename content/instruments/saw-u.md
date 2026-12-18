@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 泰式低音二弦琴
 title_original: Saw U
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦椰殼琴
 sound_hs: 321.311
 playing_method: 琴直立於腿上，弓置兩弦間傾弓拉奏
 interface_tags: 弓

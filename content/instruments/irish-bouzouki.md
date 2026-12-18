@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 愛爾蘭布祖基琴
 title_original: Irish bouzouki
-family_std: 弦樂器類
+family_std: 長頸魯特琴
 sound_hs: 321.321
 playing_method: 以撥片或手指撥奏四組弦，提供和弦與對位伴奏
 interface_tags: 

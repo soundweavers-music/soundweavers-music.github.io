@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 克姆普爾鑼
 title_original: Kempul
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鑼類
 sound_hs: 111.241.11
 playing_method: 以短柄軟頭木槌敲擊鑼面中央凸鈕
 interface_tags: 

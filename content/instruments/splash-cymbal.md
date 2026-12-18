@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 濺鈸
 title_original: Splash cymbal
-family_std: 體鳴打擊樂器類
+family_std: 鈸類
 sound_hs: 111.24
 playing_method: 以鼓棒重擊小鈸面，發出短促重音
 interface_tags: 

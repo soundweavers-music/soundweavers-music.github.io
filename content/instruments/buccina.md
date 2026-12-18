@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 布奇那號
 title_original: Buccina
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.1
 playing_method: 握橫桿持彎管，唇振杯形吹嘴，靠氣息吹泛音
 interface_tags: 

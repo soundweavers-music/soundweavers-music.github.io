@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 鼻笛
 title_original: Nose Flute
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111.22
 playing_method: 以鼻孔吹氣入管，手指開閉指孔
 interface_tags: 

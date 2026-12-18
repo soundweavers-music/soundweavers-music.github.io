@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 特倫比塔長號
 title_original: Trembita
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121-12
 playing_method: 嘴唇振動號口吹氣，無指孔，靠唇形與氣流奏泛音
 interface_tags: 

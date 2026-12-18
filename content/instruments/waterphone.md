@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 水琴
 title_original: Waterphone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 水鳴金屬器
 sound_hs: 13
 playing_method: 坐姿持繩，以弓拉或槌擊青銅桿並搖水
 interface_tags: 

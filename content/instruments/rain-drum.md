@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雨鼓
 title_original: Rain Drum
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 雨聲筒
 sound_hs: 112.13+133.1
 playing_method: 旋轉管身後直立，顆粒沿內刺落下發聲
 interface_tags: 撥片

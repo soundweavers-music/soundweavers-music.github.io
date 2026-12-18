@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: MIDI控制器
 title_original: MIDI Controller
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: MIDI控制器
 sound_hs: 542
 playing_method: 按壓琴鍵或觸控，動作轉成 MIDI 訊號
 interface_tags: 鍵盤／按鍵、風箱、電子控制

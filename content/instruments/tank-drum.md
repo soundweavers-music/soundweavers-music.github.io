@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 空靈鼓
 title_original: Tank drum
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 鋼舌鼓
 sound_hs: 111.241
 playing_method: 以手指或琴槌敲擊鋼製舌片
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 雅託格琴
 title_original: Yatga
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箏類齊特琴
 sound_hs: 312.22-5
 playing_method: 一端置膝，右手指甲撥弦，左手按弦變音
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 懸掛鼓
 title_original: Rav Vast
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 手奏鋼盤
 sound_hs: 111.2
 playing_method: 以手指或槌棒敲擊音盤不同位置
 interface_tags: 撥片

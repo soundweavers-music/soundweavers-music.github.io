@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 牙箏
 title_original: Ajaeng
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擦弦齊特琴
 sound_hs: 312.22
 playing_method: 席地而坐，以連翹木細棒如弓般摩擦琴弦／亦可撥弦
 interface_tags: 弓

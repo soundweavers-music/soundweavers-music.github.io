@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 甘丁甘鑼
 title_original: Gandingan
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬鑼
 sound_hs: 111.241.2
 playing_method: 站立持橡膠頭木槌，敲擊懸掛四片鑼的鑼鈕
 interface_tags: 

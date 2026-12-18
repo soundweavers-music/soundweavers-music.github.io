@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 迴圈站
 title_original: Loop Station
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣器
 sound_hs: 待確認
 playing_method: 按壓踏板或按鈕，即時錄音並疊放多層音軌
 interface_tags: 鍵盤／按鍵、風箱、踏板

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 克農鑼
 title_original: Kenong
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 排鑼
 sound_hs: 111.241.21
 playing_method: 以較高的木槌敲擊側放的鑼面凸鈕
 interface_tags: 

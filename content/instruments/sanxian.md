@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 三弦
 title_original: Sanxian
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 三弦類
 sound_hs: 321.322-5
 playing_method: 左手持無品琴頸，右手指甲或撥片撥弦
 interface_tags: 撥片

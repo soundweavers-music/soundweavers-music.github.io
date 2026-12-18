@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 二弦
 title_original: Erxian
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.313-71
 playing_method: 琴筒蒙蟒皮，以硬竹弓拉奏兩弦，左手按弦取音
 interface_tags: 弓

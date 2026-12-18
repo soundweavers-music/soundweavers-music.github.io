@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 伯林巴烏琴
 title_original: Berimbau
-family_std: 撥弦與抱持弦樂家族
+family_std: 音樂弓
 sound_hs: 311.121.221
 playing_method: 以棒擊弦，鐵片搖響
 interface_tags: 弓

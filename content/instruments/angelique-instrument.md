@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 天使琴
 title_original: Angélique (instrument)
-family_std: 撥弦與抱持弦樂家族
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 抱琴於懷，左手按弦，右手手指撥動雙琴頭的弦
 interface_tags: 

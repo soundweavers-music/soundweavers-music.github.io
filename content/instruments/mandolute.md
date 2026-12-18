@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 曼陀魯特琴
 title_original: Mandolute
-family_std: 弦樂器類
+family_std: 曼陀林族
 sound_hs: 32
 playing_method: 抱持八弦琴身，以撥片撥弦，左手按品取音
 interface_tags: 

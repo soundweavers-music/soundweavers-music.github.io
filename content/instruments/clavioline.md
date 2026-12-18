@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 克拉維奧林電子琴
 title_original: Clavioline
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子鍵盤
 sound_hs: 531.1
 playing_method: 按壓鍵盤，真空管振盪器產生電子波形，開關改音色
 interface_tags: 鍵盤／按鍵、風箱

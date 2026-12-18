@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 博佈雷弓樂器
 title_original: Bobre
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 音樂弓
 sound_hs: 311.121.222
 playing_method: 以棒敲擊弓上的植物纖維弦，葫蘆共鳴
 interface_tags: 弓

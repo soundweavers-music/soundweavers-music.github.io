@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 手碟
 title_original: Handpan / Hang / Hank Drum / Pantam
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 手碟
 sound_hs: 111.2
 playing_method: 以雙手手指拍擊中心與周圍音區，下方開口共鳴
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 顫音琴
 title_original: Vibraphone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬琴
 sound_hs: 111.222
 playing_method: 雙手持琴棒敲擊金屬琴鍵，踏板延音
 interface_tags: 

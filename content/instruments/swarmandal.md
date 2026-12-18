@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 斯瓦爾曼達爾
 title_original: Swarmandal
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 齊特琴
 sound_hs: 314.122-5,6
 playing_method: 手指撥動數十條開放弦，作持續和聲
 interface_tags: 

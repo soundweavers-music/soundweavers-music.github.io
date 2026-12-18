@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 庫林鐺排鑼
 title_original: Kulintang a tiniok
-family_std: 體鳴打擊樂器類
+family_std: 打擊金屬琴
 sound_hs: 1
 playing_method: 以細棒敲擊繩串成列的帶鈕金屬板
 interface_tags: 

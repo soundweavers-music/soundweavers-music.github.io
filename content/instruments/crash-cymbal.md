@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 碎音鈸
 title_original: Crash cymbal
-family_std: 體鳴打擊樂器類
+family_std: 鈸類
 sound_hs: 111.24
 playing_method: 懸於支架，以鼓棒敲擊或成對互撞，可滾奏
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 瓦卡
 title_original: Huaca (instrument)
-family_std: 無簧吹管家族
+family_std: 壺笛
 sound_hs: 4
 playing_method: 雙手捧持陶笛，氣流吹過哨口邊稜，手指開合指孔變音
 interface_tags: 指孔

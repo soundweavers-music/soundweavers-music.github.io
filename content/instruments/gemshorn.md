@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 寶石角笛
 title_original: Gemshorn
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.4
 playing_method: 吹氣經直笛式吹口，手指按放角體音孔發聲
 interface_tags: 

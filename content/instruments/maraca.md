@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 沙槌
 title_original: Maraca
-family_std: 體鳴打擊樂器類
+family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 以手腕搖動手柄，內部顆粒撞擊器壁
 interface_tags: 

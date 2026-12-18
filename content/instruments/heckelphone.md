@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 海克爾管
 title_original: Heckelphone
-family_std: 無簧吹管家族
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 嘴唇含住雙簧片吹奏，手指按鍵開合音孔
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 卡爾尼克斯號
 title_original: Carnyx
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.12
 playing_method: 垂直握S形銅管，右手吹嘴貼唇振動，吹出號聲
 interface_tags: 

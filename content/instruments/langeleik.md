@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 朗格萊克琴
 title_original: Langeleik
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 旋律齊特琴
 sound_hs: 314.122-6
 playing_method: 右手持長撥片擊弦，左手按弦或勾弦
 interface_tags: 

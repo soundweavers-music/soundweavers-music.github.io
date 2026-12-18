@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 威爾斯三排弦豎琴
 title_original: Welsh Triple Harp
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴
 sound_hs: 322.212.3
 playing_method: 左右手分彈外排弦，手指伸入取中排半音
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 馬辛可琴
 title_original: Masenqo
-family_std: 撥弦與抱持弦樂家族
+family_std: 擦弦魯特
 sound_hs: 321.311
 playing_method: 琴腳靠膝直立，一手輕觸弦上半部按音，另一手持弓拉奏
 interface_tags: 

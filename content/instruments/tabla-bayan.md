@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 塔布拉鼓(低音鼓)
 title_original: Tabla Bayan（低音鼓）
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 塔布拉鼓類
 sound_hs: 21
 playing_method: 手掌與手指擊打鼓面，掌根滑壓改變音高
 interface_tags: 

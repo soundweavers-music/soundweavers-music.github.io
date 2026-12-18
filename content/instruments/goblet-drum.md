@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 高腳鼓
 title_original: Goblet drum
-family_std: 鼓類
+family_std: 高腳鼓
 sound_hs: 211.26
 playing_method: 夾於腋下或置腿上，以指尖與手掌輕擊鼓面
 interface_tags: 

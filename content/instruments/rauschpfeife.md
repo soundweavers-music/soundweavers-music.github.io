@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 勞施普費夫管
 title_original: Rauschpfeife
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風帽雙簧木管
 sound_hs: 422.111
 playing_method: 由風帽頂端吹入，雙簧振動、指孔換音
 interface_tags: 風箱

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 墨西哥大吉他
 title_original: Guitarrón mexicano
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 無品粗弦，右手同時撥兩弦，按八度加倍低音
 interface_tags: 撥片

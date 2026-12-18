@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 定音鼓
 title_original: Timpani
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 定音鼓
 sound_hs: 211.11-922
 playing_method: 雙手持鼓槌敲擊鼓面，腳踏踏板快速變音
 interface_tags: 

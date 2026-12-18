@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 早期鋼琴
 title_original: Fortepiano
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 鍵盤擊弦
 sound_hs: 314.122-4-8
 playing_method: 按下琴鍵使皮革擊槌敲弦，觸鍵深淺決定音量
 interface_tags: 鍵盤／按鍵、風箱

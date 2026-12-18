@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 富亞拉大笛
 title_original: Fujara
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.211.12
 playing_method: 站立持笛靠右大腿，吹氣入哨口，以超吹泛音奏音階
 interface_tags: 

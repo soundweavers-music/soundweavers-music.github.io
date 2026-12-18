@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 巫毒鼓
 title_original: Udu
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 陶罐鼓
 sound_hs: 111.24+413.2
 playing_method: 手掌擊打大孔，另一手遮蓋頂部小孔變音
 interface_tags: 

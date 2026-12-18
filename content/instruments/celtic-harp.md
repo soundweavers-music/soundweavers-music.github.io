@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 凱爾特豎琴
 title_original: Celtic Harp
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴
 sound_hs: 322.221
 playing_method: 以長指甲撥動金屬或腸弦，指腹制音
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 管弦琴
 title_original: Tube zither
-family_std: 弦樂器類
+family_std: 管狀齊特琴
 sound_hs: 312
 playing_method: 竹管兼作共鳴箱，撥奏或敲擊琴弦
 interface_tags: 

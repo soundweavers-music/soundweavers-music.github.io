@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 奧菲克萊德號
 title_original: Ophicleide
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 按鍵銅管
 sound_hs: 423.21
 playing_method: 嘴唇振動杯形吹嘴，兩手按鍵開合音孔，左手主音、右手低音
 interface_tags: 

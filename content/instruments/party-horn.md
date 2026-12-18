@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 吹捲笛
 title_original: Party horn
-family_std: 管樂器類
+family_std: 吹捲笛
 sound_hs: 412.131
 playing_method: 嘴唇含住吹嘴直接吹氣，紙管展開發聲
 interface_tags: 

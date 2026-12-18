@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 節奏棒
 title_original: Rhythm Sticks
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 敲擊木棒
 sound_hs: 111.11
 playing_method: 一手輕托短棒，另一手握棒敲擊其中段
 interface_tags: 

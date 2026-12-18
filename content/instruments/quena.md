@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 克納笛
 title_original: Quena
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111.12
 playing_method: 下唇閉合管頂，沿管軸吹氣經缺口發聲
 interface_tags: 指孔

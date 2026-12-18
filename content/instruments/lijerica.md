@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 克羅埃西亞弓琴
 title_original: Lijerica
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 以弓拉奏梨形三弦琴，手指按弦
 interface_tags: 弓

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 土胡
 title_original: Tuhu
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.31
 playing_method: 豎持葫蘆共鳴箱，以弓拉奏兩條弦
 interface_tags: 弓

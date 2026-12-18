@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 口簧琴
 title_original: Jew's harp
-family_std: 弦樂器類
+family_std: 口簧琴
 sound_hs: 121.22
 playing_method: 以唇齒含住框架，撥動金屬簧片，口腔作共鳴
 interface_tags: 

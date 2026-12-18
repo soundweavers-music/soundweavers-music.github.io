@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 伊吉勒馬頭琴
 title_original: Igil
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.322-71
 playing_method: 琴身近直立置腿上，反手握弓拉奏，指甲觸弦不按琴頸
 interface_tags: 弓

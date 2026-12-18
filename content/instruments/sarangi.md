@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 薩朗吉琴
 title_original: Sarangi
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.322-71
 playing_method: 以馬尾弓拉奏，指甲與指緣按弦
 interface_tags: 弓

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 中提琴
 title_original: Viola
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 夾於左肩與下巴，左手按弦右手運弓
 interface_tags: 弓

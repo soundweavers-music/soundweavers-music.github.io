@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 班東尼琴
 title_original: Bandoneon
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 雙手夾持琴身，推拉風箱送氣，手指按兩端按鈕
 interface_tags: 風箱

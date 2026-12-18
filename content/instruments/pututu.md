@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 普圖圖海螺號
 title_original: Pututu
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.111.2
 playing_method: 嘴唇貼住螺尖吹孔振動吹氣，以唇形奏泛音
 interface_tags: 

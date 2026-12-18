@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 原聲吉他
 title_original: Acoustic guitar
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 左手按弦，右手以撥片或指尖單撥、刷弦
 interface_tags: 撥片

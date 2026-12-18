@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 京胡
 title_original: Jinghu
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.313
 playing_method: 竹製琴筒蒙蛇皮，弓毛穿弦間拉奏，多跟隨唱腔加裝飾
 interface_tags: 弓

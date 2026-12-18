@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 小號
 title_original: Trumpet
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 小號族
 sound_hs: 423.233
 playing_method: 雙唇在吹嘴內振動，手指按活塞改變管長音高
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 薩隆
 title_original: Saron
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊鐵琴
 sound_hs: 111.222
 playing_method: 坐於地面，以琴槌敲擊青銅音條
 interface_tags: 

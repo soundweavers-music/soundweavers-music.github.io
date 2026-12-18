@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 阿杜古弓形豎琴
 title_original: Adungu
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 弓形豎琴
 sound_hs: 322.11
 playing_method: 雙手撥動六至十弦，琴身貼近身體共鳴
 interface_tags: 弓

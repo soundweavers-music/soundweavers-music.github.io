@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 拱魯特琴
 title_original: Archlute
-family_std: 弦樂器類
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 抱持琴身，手指撥動十四組弦，另一手按品取音
 interface_tags: 

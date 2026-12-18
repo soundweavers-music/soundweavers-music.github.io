@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 佛朗明哥吉他
 title_original: Flamenco guitar
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 以快速撥弦、掃弦與敲擊面板，低弦距帶出雜音
 interface_tags: 撥片

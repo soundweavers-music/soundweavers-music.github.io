@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 尼亞蒂蒂琴
 title_original: Nyatiti
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 碗形里拉
 sound_hs: 322
 playing_method: 雙手拇指與中指交替撥弦，腳踝鈴環打拍
 interface_tags: 

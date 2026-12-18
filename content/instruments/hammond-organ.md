@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 哈蒙德電風琴
 title_original: Hammond Organ
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電風琴
 sound_hs: 521
 playing_method: 雙手彈兩層手鍵盤，腳踩腳鍵盤與音量踏板，拉音栓
 interface_tags: 鍵盤／按鍵、風箱

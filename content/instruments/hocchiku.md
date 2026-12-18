@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 法竹
 title_original: Hocchiku
-family_std: 無簧吹管家族
+family_std: 無簧笛類
 sound_hs: 421.111.12
 playing_method: 雙手豎持竹管，氣流吹過頂端吹口邊稜，手指按前四後一孔
 interface_tags: 

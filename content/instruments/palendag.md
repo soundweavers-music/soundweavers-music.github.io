@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 帕倫達格笛
 title_original: Palendag
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.141.12
 playing_method: 下唇抵斜切口，沿笛端吹口邊緣吹氣
 interface_tags: 

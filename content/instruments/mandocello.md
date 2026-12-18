@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 曼陀大提琴
 title_original: Mandocello
-family_std: 弦樂器類
+family_std: 曼陀林族
 sound_hs: 321.321-6
 playing_method: 以撥片撥動四組雙弦，手指按弦
 interface_tags: 

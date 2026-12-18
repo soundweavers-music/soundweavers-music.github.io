@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 越南箏
 title_original: Đàn tranh
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箏類齊特琴
 sound_hs: 312.22
 playing_method: 以指套撥弦，右手發音，左手按弦裝飾
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 葫蘆絲
 title_original: Hulusi
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧吹管
 sound_hs: 412.3
 playing_method: 垂直持握，吹氣入葫蘆氣箱，手指在中央主管按孔
 interface_tags: 風箱

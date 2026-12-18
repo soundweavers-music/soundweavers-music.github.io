@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 大鑼
 title_original: Tam-tam
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬鑼
 sound_hs: 111.241
 playing_method: 懸掛金屬圓盤，以槌敲擊盤面發聲
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 班蘇裡笛
 title_original: Bansuri
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.121.32
 playing_method: 橫持竹笛，手指開閉六至七個指孔，吹氣發聲
 interface_tags: 

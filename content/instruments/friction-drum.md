@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 摩擦鼓
 title_original: Friction drum
-family_std: 鼓類
+family_std: 摩擦鼓
 sound_hs: 23
 playing_method: 以濕手、布或繩摩擦鼓膜，拇指壓膜改變音高
 interface_tags: 

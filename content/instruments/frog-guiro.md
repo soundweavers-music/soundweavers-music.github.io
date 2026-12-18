@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 青蛙刮鼓
 title_original: Frog Guiro
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 刮器
 sound_hs: 112.23
 playing_method: 手持葫蘆，以短木棒沿坑紋來回刮擦發聲
 interface_tags: 

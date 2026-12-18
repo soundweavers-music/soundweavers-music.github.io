@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 保加利亞弓琴
 title_original: Gadulka
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 琴身直立，反手握弓垂直拉奏主弦，左手觸弦
 interface_tags: 弓

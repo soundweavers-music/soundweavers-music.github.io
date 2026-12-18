@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 指鈸
 title_original: Finger Cymbals
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鈸類
 sound_hs: 111.142
 playing_method: 每手兩片綁於拇指與中指，雙手互擊發聲
 interface_tags: 

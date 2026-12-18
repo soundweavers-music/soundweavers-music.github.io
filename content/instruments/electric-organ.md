@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 電子琴
 title_original: Electric Organ
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電風琴
 sound_hs: 52
 playing_method: 雙手彈奏手鍵盤，腳踩踏板，拉桿混合不同泛音
 interface_tags: 鍵盤／按鍵、風箱

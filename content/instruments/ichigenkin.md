@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 日本一弦琴
 title_original: Ichigenkin
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 單弦齊特琴
 sound_hs: 314.122
 playing_method: 右手食指套管狀撥子彈弦，左手中指滑管按弦變音
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 大號
 title_original: Tuba
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 大號族
 sound_hs: 423.232
 playing_method: 嘴唇在深杯吹嘴內振動，手指按三或四鍵改變管長
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 特波那茲特鼓
 title_original: Teponaztli
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 裂縫鼓
 sound_hs: 111.2
 playing_method: 以橡膠頭木槌或鹿角敲擊雙舌片
 interface_tags: 

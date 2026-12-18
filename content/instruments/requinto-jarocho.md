@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 哈羅基小吉他
 title_original: Requinto Jarocho
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 以特殊撥片撥奏四或五條尼龍弦
 interface_tags: 撥片

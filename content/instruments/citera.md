@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 奇特拉琴
 title_original: Citera
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 齊特琴
 sound_hs: 314.122
 playing_method: 平放琴身，以撥片或指尖撥動多條琴弦
 interface_tags: 撥片

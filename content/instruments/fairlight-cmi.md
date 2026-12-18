@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 費爾萊特CMI
 title_original: Fairlight CMI
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣器
 sound_hs: 544
 playing_method: 以鍵盤觸發取樣，用光筆在螢幕上調整起音、延音與衰減
 interface_tags: 鍵盤／按鍵、風箱

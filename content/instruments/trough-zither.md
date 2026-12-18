@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 槽形齊特琴
 title_original: Trough zither
-family_std: 弦樂器類
+family_std: 槽形齊特琴
 sound_hs: 315
 playing_method: 置於腿上，以手指或拇指撥弦伴唱
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 光學風琴
 title_original: Optigan
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣鍵盤
 sound_hs: 522
 playing_method: 右手彈鍵盤，左手按和弦鈕，光學盤發聲
 interface_tags: 鍵盤／按鍵、風箱

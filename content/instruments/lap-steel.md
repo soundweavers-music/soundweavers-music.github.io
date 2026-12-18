@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 夏威夷滑管吉他
 title_original: Lap Steel
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 吉他族
 sound_hs: 321.322
 playing_method: 琴橫放腿上，一手持鋼棒壓弦，另一手撥弦
 interface_tags: 踏板、撥片

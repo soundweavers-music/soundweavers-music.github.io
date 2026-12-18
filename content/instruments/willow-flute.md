@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 柳木長笛
 title_original: Willow flute
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.221.11
 playing_method: 吹哨口並開閉管端，配合吹氣力度取泛音
 interface_tags: 

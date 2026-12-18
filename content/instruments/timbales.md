@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 蒂姆巴雷斯鼓
 title_original: Timbales
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 21
 playing_method: 站於鼓架前，雙手持木棒敲擊鼓面與鼓殼
 interface_tags: 

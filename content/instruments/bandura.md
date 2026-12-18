@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 班杜拉琴
 title_original: Bandura
-family_std: 弦樂器類
+family_std: 齊特琴
 sound_hs: 3
 playing_method: 一手按指板弦，另一手撥面板高音弦伴奏歌唱
 interface_tags: 

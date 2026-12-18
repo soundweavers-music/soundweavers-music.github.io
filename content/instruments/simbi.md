@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 辛比（水靈）
 title_original: Simbi
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 非樂器
 sound_hs: 322
 playing_method: 非樂器；無演奏方式（中非巴剛果的水靈信仰）
 interface_tags: 

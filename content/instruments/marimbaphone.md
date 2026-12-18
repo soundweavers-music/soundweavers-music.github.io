@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林巴風琴
 title_original: Marimbaphone
-family_std: 體鳴打擊樂器類
+family_std: 打擊木琴
 sound_hs: 1
 playing_method: 以琴槌敲擊鋼片或木片，亦可持弓拉奏
 interface_tags: 

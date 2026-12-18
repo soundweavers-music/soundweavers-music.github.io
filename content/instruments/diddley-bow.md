@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 迪德里一弦
 title_original: Diddley bow
-family_std: 撥弦與抱持弦樂家族
+family_std: 音樂弓
 sound_hs: 311.121.21
 playing_method: 一手撥動單根鋼弦，另一手持金屬或玻璃滑棒滑動定音
 interface_tags: 

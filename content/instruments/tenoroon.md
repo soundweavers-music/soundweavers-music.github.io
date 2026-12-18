@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 次中音巴松
 title_original: Tenoroon
-family_std: 無簧吹管家族
+family_std: 低音管族
 sound_hs: 422.112
 playing_method: 含較輕窄的雙簧片吹氣，手指按鍵改變音高
 interface_tags: 

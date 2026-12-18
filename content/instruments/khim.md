@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 泰國揚琴
 title_original: Khim
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122
 playing_method: 以兩支軟皮頭竹槌敲擊橫置的黃銅弦
 interface_tags: 

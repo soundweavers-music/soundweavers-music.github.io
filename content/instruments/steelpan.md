@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鋼鐵鼓（Steelpan）
 title_original: Steelpan
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鋼鼓
 sound_hs: 111.241.2
 playing_method: 雙手持橡膠頭鼓棒，敲擊桶面各音區
 interface_tags: 

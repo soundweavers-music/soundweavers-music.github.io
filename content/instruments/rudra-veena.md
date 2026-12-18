@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 魯德拉維納琴
 title_original: Rudra Veena
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 棒狀齊特琴
 sound_hs: 311.222
 playing_method: 撥動琴弦，左手按可移動金屬琴格
 interface_tags: 撥片

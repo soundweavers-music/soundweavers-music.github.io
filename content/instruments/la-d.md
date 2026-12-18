@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 西班牙琉特琴
 title_original: Laúd
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 短頸魯特琴
 sound_hs: 321.322
 playing_method: 以撥片撥動六組雙弦，手指按弦
 interface_tags: 撥片

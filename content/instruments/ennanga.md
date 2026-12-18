@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 恩南加弓豎琴
 title_original: Ennanga
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 弓形豎琴
 sound_hs: 322.11
 playing_method: 以手指撥動七或八條弦，伴奏男聲歌唱
 interface_tags: 弓

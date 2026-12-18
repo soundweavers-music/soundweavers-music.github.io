@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 吉他
 title_original: Guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 321.322-5-6
 playing_method: 抱持琴身，慣用手撥弦或刷弦，另一手按品取音
 interface_tags: 

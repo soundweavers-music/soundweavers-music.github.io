@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 古琴
 title_original: Guqin
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箏類齊特琴
 sound_hs: 312.22
 playing_method: 右手於岳山與一徽間撥弦，左手按弦取音
 interface_tags: 

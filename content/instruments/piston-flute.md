@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 活塞長笛
 title_original: Piston flute
-family_std: 弦樂器類
+family_std: 無簧笛類
 sound_hs: 421.221.312
 playing_method: 吹哨嘴，推拉內部活塞滑桿改變音高
 interface_tags: 指孔、活塞

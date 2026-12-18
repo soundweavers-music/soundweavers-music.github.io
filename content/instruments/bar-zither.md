@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 板箏
 title_original: Bar zither
-family_std: 弦樂器類
+family_std: 棒狀齊特琴
 sound_hs: 311
 playing_method: 以手或木枝撥動單弦或多弦，藉口腔、葫蘆共鳴
 interface_tags: 弓

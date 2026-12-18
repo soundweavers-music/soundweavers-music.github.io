@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 京鑼
 title_original: Jing
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 鑼類
 sound_hs: 111.241.1
 playing_method: 以一端包布層的槌敲擊黃銅鑼面，主要負責節拍
 interface_tags: 

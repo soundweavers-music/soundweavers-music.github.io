@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 諾瓦科德電子琴
 title_original: Novachord
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 按壓琴鍵，並調整面板包絡、濾波與震音
 interface_tags: 鍵盤／按鍵、風箱

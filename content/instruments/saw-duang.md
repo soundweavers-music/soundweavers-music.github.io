@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 鋸雙弦琴
 title_original: Saw Duang
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦管琴
 sound_hs: 321.313
 playing_method: 琴立膝上，弓毛置兩弦間，傾弓換弦
 interface_tags: 弓

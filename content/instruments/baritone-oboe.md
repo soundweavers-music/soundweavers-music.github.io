@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 中低音雙簧管
 title_original: Baritone oboe
-family_std: 管樂器類
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 雙唇含雙簧片吹奏，雙手按音孔與鍵，以扣帶支撐樂器
 interface_tags: 

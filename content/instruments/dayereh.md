@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 達葉雷框鼓
 title_original: Dayereh
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 框鼓
 sound_hs: 211.311
 playing_method: 左手持鼓並擊邊緣，右手擊中央，手指彈出脆響
 interface_tags: 

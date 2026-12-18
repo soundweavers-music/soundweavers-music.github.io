@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 低音雙簧管
 title_original: Bass oboe
-family_std: 管樂器類
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 雙唇含較大雙簧片吹奏，雙手按鍵，指法同雙簧管
 interface_tags: 

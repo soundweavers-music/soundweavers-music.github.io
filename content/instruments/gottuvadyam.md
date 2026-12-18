@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 葛圖瓦賈姆琴
 title_original: Gottuvadyam
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 右手以撥片彈撥金屬旋律弦，左手持圓柱滑棒滑音
 interface_tags: 

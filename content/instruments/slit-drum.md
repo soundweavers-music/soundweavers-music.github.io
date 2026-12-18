@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 裂縫鼓
 title_original: Slit drum
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 以棒或槌敲擊裂縫邊緣或舌片發聲
 interface_tags: 

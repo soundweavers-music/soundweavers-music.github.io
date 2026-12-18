@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 雷鼓
 title_original: Powwow Drum
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 21
 playing_method: 多人圍鼓，以鼓槌敲擊皮革鼓面
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 阿帕拉契亞杜西莫琴
 title_original: Appalachian Dulcimer
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 齊特琴
 sound_hs: 314-122-5
 playing_method: 平放腿上，以撥片或手指撥三、四弦，按品取音
 interface_tags: 

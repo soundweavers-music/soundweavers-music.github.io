@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 艾克塔拉
 title_original: Ektara
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 單弦魯特
 sound_hs: 321.311
 playing_method: 直立持琴，食指撥動單弦，按壓琴頸兩側鬆弦降音
 interface_tags: 

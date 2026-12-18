@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 羅乃木琴
 title_original: Roneat
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 柬埔寨音條琴
 sound_hs: 111.2
 playing_method: 雙手持琴槌敲擊竹、木或金屬音條
 interface_tags: 

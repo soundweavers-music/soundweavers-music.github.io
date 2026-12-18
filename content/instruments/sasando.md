@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 薩桑多琴
 title_original: Sasando
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 管狀齊特琴
 sound_hs: 312.12
 playing_method: 雙手自竹管開口伸入，以手指撥弦
 interface_tags: 撥片

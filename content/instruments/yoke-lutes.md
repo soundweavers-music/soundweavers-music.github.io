@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 軛型魯特琴
 title_original: Yoke lutes
-family_std: 弦樂器類
+family_std: 里拉琴
 sound_hs: 321.2
 playing_method: 雙手撥弦或掃弦，少數以弓拉奏
 interface_tags: 

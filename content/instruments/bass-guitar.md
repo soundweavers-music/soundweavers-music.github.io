@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 貝斯吉他
 title_original: Bass Guitar
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 電貝斯
 sound_hs: 513
 playing_method: 背掛琴身，以手指、拇指或撥片撥奏四弦
 interface_tags: 撥片

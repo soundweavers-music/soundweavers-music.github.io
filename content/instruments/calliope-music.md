@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 汽笛琴
 title_original: Calliope (music)
-family_std: 管樂器類
+family_std: 汽笛琴
 sound_hs: 421.222.11
 playing_method: 以鍵盤或捲筒控制閥門，讓蒸汽吹動多支汽笛發聲
 interface_tags: 

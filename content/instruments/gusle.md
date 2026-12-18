@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 古斯拉琴
 title_original: Gusle
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 夾琴於雙膝間，以馬尾弓垂直拉奏，左手觸弦生泛音
 interface_tags: 弓

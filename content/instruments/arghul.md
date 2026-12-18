@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 阿爾胡爾雙管
 title_original: Arghul
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 單簧雙管笛
 sound_hs: 422.22
 playing_method: 口含單簧片吹奏，循環換氣，手指按旋律管指孔
 interface_tags: 風箱

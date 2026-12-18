@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 細管上低音號
 title_original: Baritone horn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 薩克斯號
 sound_hs: 423.232
 playing_method: 唇振杯形吹嘴，雙手指按活塞或轉閥改變音高
 interface_tags: 

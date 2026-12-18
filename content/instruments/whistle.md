@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 哨子（樂器）
 title_original: Whistle
-family_std: 管樂器類
+family_std: 無簧笛類
 sound_hs: 421.221.11
 playing_method: 以口對著吹口吹氣，氣流掠過哨口邊緣發聲
 interface_tags: 

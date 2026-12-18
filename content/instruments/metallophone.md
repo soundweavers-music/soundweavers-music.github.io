@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鐵琴
 title_original: Metallophone
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊鐵琴
 sound_hs: 111.222
 playing_method: 以琴槌敲擊金屬音條，共鳴箱放大聲音
 interface_tags: 

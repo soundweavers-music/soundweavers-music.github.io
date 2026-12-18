@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雷科雷科竹刮器
 title_original: Reco-reco
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 刮器
 sound_hs: 112.22
 playing_method: 以木棒刮擦筒身鋸齒凹槽發聲
 interface_tags: 

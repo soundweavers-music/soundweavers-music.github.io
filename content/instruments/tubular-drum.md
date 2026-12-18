@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 管狀鼓
 title_original: Tubular drum
-family_std: 鼓類
+family_std: 筒形鼓
 sound_hs: 2
 playing_method: 雙手持鼓棒敲擊管口鼓皮，可敲鼓邊改變音色
 interface_tags: 

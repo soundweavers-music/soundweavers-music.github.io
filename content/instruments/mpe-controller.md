@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 多維觸控鍵盤
 title_original: MPE Controller
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: MIDI控制器
 sound_hs: 542
 playing_method: 按壓觸控鍵面，動作轉成 MIDI 音符資料
 interface_tags: 鍵盤／按鍵、風箱、觸控

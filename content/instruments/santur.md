@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 桑圖爾
 title_original: Santur
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 以拇指與食指持木槌敲擊同度弦組
 interface_tags: 

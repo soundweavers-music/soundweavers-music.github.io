@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 爵士鼓
 title_original: Drum Kit
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 鼓組
 sound_hs: 21
 playing_method: 坐鼓凳，以鼓棒或刷棒敲擊，腳踏板操作大鼓與踩鈸
 interface_tags: 

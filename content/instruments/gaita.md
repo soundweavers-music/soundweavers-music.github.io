@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 蓋塔笛/風笛
 title_original: Gaita
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛類
 sound_hs: 待確認
 playing_method: 吹氣入風袋擠壓送氣，雙手按旋律管孔（笛類則口吹按孔）
 interface_tags: 風箱

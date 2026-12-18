@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 鐵口琴
 title_original: Temir komuz
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 口含鐵製琴框，手指撥彈簧片振動
 interface_tags: 風箱

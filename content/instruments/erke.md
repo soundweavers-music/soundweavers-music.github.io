@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 埃爾克角號
 title_original: Erke
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.11
 playing_method: 雙手托長竹管，嘴唇振動吹口，靠唇部鬆緊吹出泛音
 interface_tags: 

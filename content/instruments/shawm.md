@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 蕭姆管
 title_original: Shawm
-family_std: 管樂器類
+family_std: 雙簧嗩吶
 sound_hs: 422.112
 playing_method: 嘴唇含住頂端雙簧片吹氣，手指開合音孔
 interface_tags: 

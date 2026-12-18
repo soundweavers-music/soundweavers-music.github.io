@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 卡瓦爾笛
 title_original: Kaval
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111.12
 playing_method: 以唇抵管端銳邊斜吹，手指開閉八個按孔
 interface_tags: 

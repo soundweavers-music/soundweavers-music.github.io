@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 特雷門
 title_original: Theremin
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 雙手不觸天線，以距離控制音高與音量
 interface_tags: 鍵盤／按鍵、風箱

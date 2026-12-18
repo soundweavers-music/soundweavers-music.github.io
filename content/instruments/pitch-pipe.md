@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 音高笛
 title_original: Pitch pipe
-family_std: 管樂器類
+family_std: 定音笛
 sound_hs: 412.131
 playing_method: 吹氣入吹口，直笛式拉動滑桿定位，自由簧式對標記孔吹氣取音
 interface_tags: 

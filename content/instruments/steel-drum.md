@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 鋼鼓（Steel drum）
 title_original: Steel drum
-family_std: 鼓類
+family_std: 鋼鼓
 sound_hs: 2
 playing_method: 雙手持橡膠頭鼓棒，敲擊鼓面上各音區板面
 interface_tags: 

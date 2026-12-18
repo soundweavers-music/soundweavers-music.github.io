@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 鼓（日本）
 title_original: Tsuzumi
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 雙面沙漏鼓
 sound_hs: 211.24
 playing_method: 以手擊打沙漏形鼓面，並擠壓繩索變音
 interface_tags: 

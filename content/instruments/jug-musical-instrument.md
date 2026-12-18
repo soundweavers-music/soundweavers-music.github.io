@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 吹壺
 title_original: Jug (musical instrument)
-family_std: 無簧吹管家族
+family_std: 吹壺
 sound_hs: 421.13
 playing_method: 嘴唇振動吹氣對準壺口，壺身作共鳴腔，唇部鬆緊控音高
 interface_tags: 

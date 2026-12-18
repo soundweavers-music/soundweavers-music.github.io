@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 對鈸
 title_original: Clash cymbals
-family_std: 體鳴打擊樂器類
+family_std: 鈸類
 sound_hs: 111.142
 playing_method: 雙手各持一片，互相撞擊發聲
 interface_tags: 

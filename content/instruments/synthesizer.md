@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 合成器
 title_zh: 合成器
 title_original: Synthesizer
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 53
 playing_method: 按壓琴鍵彈奏，調節濾波與包絡塑造音色
 interface_tags: 鍵盤／按鍵、風箱

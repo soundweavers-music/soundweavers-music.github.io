@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 胡弓
 title_original: Kokyu
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.312-7
 playing_method: 直立琴身，以馬尾弓擦三弦，手指按弦
 interface_tags: 弓

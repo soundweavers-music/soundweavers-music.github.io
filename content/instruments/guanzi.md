@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 管子
 title_original: Guanzi
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 雙簧木管
 sound_hs: 422.111.2
 playing_method: 口含雙簧片吹氣，手指按放管身指孔奏旋律
 interface_tags: 風箱

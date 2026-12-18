@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 取樣器
 title_original: Sampler
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 取樣器
 sound_hs: 544
 playing_method: 按鍵或觸發裝置播放取樣，可移調
 interface_tags: 鍵盤／按鍵、風箱

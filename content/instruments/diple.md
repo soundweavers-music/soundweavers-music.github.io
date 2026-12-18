@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 狄普爾管
 title_original: Diple
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛類
 sound_hs: 422.12
 playing_method: 口含吹管，雙手分按左右管孔，風袋供氣
 interface_tags: 風箱

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 古典肯曼切琴
 title_original: Classical Kemençe
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 坐姿夾琴於膝間，左手以指甲側面觸弦，右手持弓
 interface_tags: 弓

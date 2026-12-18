@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 巴塞單簧管
 title_original: Basset clarinet
-family_std: 管樂器類
+family_std: 單簧木管
 sound_hs: 422.211.2
 playing_method: 含單簧片吹嘴吹奏，雙手按加長管身的貝姆指法鍵
 interface_tags: 

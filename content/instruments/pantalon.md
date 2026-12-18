@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 潘塔隆琴
 title_original: Pantalon
-family_std: 撥弦與抱持弦樂家族
+family_std: 擊弦揚琴
 sound_hs: 314.122
 playing_method: 平放琴身，雙手各持槌敲擊金屬弦與腸弦
 interface_tags: 

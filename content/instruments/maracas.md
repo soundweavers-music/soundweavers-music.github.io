@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 沙鈴
 title_original: Maracas
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 成對握持，雙手腕搖動使內部顆粒撞擊
 interface_tags: 

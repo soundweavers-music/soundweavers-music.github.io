@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 諾桑伯蘭小風笛
 title_original: Northumbrian smallpipes
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛
 sound_hs: 422.111.2+422.22-62
 playing_method: 手臂壓風箱送氣，手指按鍵開合旋律管
 interface_tags: 風箱

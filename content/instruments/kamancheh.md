@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 卡曼賈
 title_original: Kamancheh
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.311-7
 playing_method: 坐姿直持琴身，以弓拉奏四根金屬弦，指按弦
 interface_tags: 弓

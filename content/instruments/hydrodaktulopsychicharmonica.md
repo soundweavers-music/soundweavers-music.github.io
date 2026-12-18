@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 水鍵琴（玻璃琴別名）
 title_original: Hydrodaktulopsychicharmonica
-family_std: 管樂器類
+family_std: 玻璃琴
 sound_hs: 133.2
 playing_method: 濕潤手指摩擦大小不一的玻璃杯緣，以踏板轉動杯組
 interface_tags: 

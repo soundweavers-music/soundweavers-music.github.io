@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 原聲低音吉他
 title_original: Acoustic bass guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 321.322
 playing_method: 手指或撥片撥動四條粗弦，琴身共鳴低音
 interface_tags: 

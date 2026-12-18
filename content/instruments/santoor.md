@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 桑圖爾琴
 title_original: Santoor
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 坐姿置琴膝上，以輕木槌敲弦，可悶音
 interface_tags: 

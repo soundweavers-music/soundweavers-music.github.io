@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 電豎琴
 title_original: Electric Harp
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 電豎琴
 sound_hs: 322
 playing_method: 以手指撥動琴弦，弦底壓電拾音器經擴音系統發聲
 interface_tags: 拾音／擴音

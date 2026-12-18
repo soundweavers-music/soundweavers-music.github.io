@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 烏姆杜裡琴
 title_original: Umuduri
-family_std: 撥弦與抱持弦樂家族
+family_std: 樂弓
 sound_hs: 311.111
 playing_method: 左手持弓身將葫蘆貼身，右手以木棒敲弦取音
 interface_tags: 弓

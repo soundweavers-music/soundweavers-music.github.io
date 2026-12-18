@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 巴烏
 title_original: Bawu
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧吹管
 sound_hs: 412.131
 playing_method: 口含吹孔橫吹，簧片振動，手指按八個音孔
 interface_tags: 風箱

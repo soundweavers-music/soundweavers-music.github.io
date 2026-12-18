@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 二胡
 title_original: Erhu
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.313-71
 playing_method: 弓毛穿過內外兩弦之間拉奏，左手按弦而不觸琴桿
 interface_tags: 弓

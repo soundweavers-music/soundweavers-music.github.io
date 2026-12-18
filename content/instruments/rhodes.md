@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 羅茲電鋼琴
 title_original: Rhodes
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電鋼琴
 sound_hs: 511
 playing_method: 按壓琴鍵，琴槌敲音叉經拾音器發聲
 interface_tags: 鍵盤／按鍵、風箱

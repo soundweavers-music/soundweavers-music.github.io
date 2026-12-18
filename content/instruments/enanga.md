@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 恩南加槽形齊特琴
 title_original: Enanga
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 槽形齊特琴
 sound_hs: 322
 playing_method: 坐姿置琴腿上，雙手全長撥弦，以撥弦位置改變音色
 interface_tags: 

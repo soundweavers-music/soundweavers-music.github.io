@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 湯匙樂器
 title_original: Spoons
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 互擊體鳴
 sound_hs: 111.141
 playing_method: 手握成對湯匙互擊，也可拍打膝腿與手掌
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 克羅姆管
 title_original: Cromorne
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風帽雙簧木管
 sound_hs: 待確認
 playing_method: 口對風帽縫隙吹氣，雙簧振動，手指按孔取音
 interface_tags: 風箱

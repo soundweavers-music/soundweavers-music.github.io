@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 馬達加斯加管狀齊特琴
 title_original: Malagasy Tube Zither
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 管狀齊特琴
 sound_hs: 312.11
 playing_method: 抱持竹管，以長指甲撥動竹弦
 interface_tags: 

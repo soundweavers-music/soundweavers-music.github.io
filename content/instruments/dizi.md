@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 笛子
 title_original: Dizi
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.121.12
 playing_method: 橫持竹管，吹氣切過吹孔邊稜，手指按放指孔
 interface_tags: 

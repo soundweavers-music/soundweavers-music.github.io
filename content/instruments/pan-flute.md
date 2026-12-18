@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 排簫（Pan flute）
 title_original: Pan Flute
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 排簫
 sound_hs: 421.112
 playing_method: 橫向吹氣掠過管口內緣，逐管取音
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 古鈸
 title_original: Crotales
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 定音金屬盤
 sound_hs: 111.22
 playing_method: 以硬槌敲擊小金屬圓盤，亦可互擊或弓拉
 interface_tags: 

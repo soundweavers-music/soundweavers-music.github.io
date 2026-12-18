@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 樂希巴琴
 title_original: Lesiba
-family_std: 撥弦與抱持弦樂家族
+family_std: 口鳴樂弓
 sound_hs: 311.121.222
 playing_method: 雙手環握羽管置唇間，急促吸氣或呼氣使弦振動
 interface_tags: 弓

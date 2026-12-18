@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 風鳴琴
 title_original: Aeolian Harp
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 風鳴琴
 sound_hs: 314.122
 playing_method: 置於窗邊，由風吹動琴弦自行發聲，無須人奏
 interface_tags: 

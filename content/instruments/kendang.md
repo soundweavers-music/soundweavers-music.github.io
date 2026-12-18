@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 肯當鼓
 title_original: Kendang
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 211.252.12
 playing_method: 坐地橫置鼓身，雙手掌指拍擊兩面鼓皮
 interface_tags: 

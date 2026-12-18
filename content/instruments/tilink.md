@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 蒂林科
 title_original: Tilinkó
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111-1
 playing_method: 手指遮蓋管端，配合吹氣強度改變音高
 interface_tags: 

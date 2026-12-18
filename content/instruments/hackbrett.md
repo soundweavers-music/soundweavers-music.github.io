@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 哈克佈雷特敲擊琴
 title_original: Hackbrett
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 雙手各持小匙狀琴槌，敲擊梯形琴面上的成組琴弦
 interface_tags: 

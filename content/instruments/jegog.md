@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 傑歌克
 title_original: Jegog
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊竹琴
 sound_hs: 111.232
 playing_method: 以木或橡膠槌敲擊竹製琴鍵，巨型者由兩人交替演奏
 interface_tags: 

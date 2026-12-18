@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 特勞託尼琴
 title_original: Trautonium
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 手指按壓電阻線，滑動位置決定音高
 interface_tags: 鍵盤／按鍵、風箱

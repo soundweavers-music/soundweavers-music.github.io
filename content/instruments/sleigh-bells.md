@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 雪橇鈴
 title_original: Sleigh Bells
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 雪橇鈴
 sound_hs: 112.1
 playing_method: 繫於木棒或環上，持把搖動或輕敲手腕
 interface_tags: 

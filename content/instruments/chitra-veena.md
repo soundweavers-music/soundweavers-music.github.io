@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與齊特琴
 title_zh: 齊特拉維那琴
 title_original: Chitra Veena
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 維那琴
 sound_hs: 321.321-5
 playing_method: 右手持撥片撥金屬弦，左手持圓柱滑塊沿弦滑動
 interface_tags: 撥片

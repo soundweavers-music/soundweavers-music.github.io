@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 雷皮尼克鼓
 title_original: Repinique
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 筒形鼓
 sound_hs: 211.212.11
 playing_method: 肩帶懸鼓，以一根或兩根木棒敲擊
 interface_tags: 

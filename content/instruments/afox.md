@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 阿福謝
 title_original: Afoxé
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 沙鈴
 sound_hs: 112.122
 playing_method: 搖動外覆珠網的容器，使珠子撞擊器身發聲
 interface_tags: 

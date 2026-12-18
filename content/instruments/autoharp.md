@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 自動豎琴
 title_original: Autoharp
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 齊特琴
 sound_hs: 314.122-5
 playing_method: 一手按下和弦桿使他弦靜音，另一手撥弦發聲
 interface_tags: 按鍵

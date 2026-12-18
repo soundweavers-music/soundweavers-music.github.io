@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 象牙號
 title_original: Olifant
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.2
 playing_method: 嘴唇振動吹嘴，雙手托持象牙管身，無指孔靠唇部控音
 interface_tags: 

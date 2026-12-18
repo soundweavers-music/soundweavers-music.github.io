@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 地弦琴
 title_original: Ground zither
-family_std: 弦樂器類
+family_std: 地弦琴
 sound_hs: 3
 playing_method: 以棍敲擊繃緊的水平繩兩段，長段低音短段高音
 interface_tags: 

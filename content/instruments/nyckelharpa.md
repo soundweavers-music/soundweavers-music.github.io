@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 鍵鈕弓琴
 title_original: Nyckelharpa
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.322-71
 playing_method: 夾琴於腋下，一手按鍵鈕壓弦，一手持弓拉奏
 interface_tags: 弓

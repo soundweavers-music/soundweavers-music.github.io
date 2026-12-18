@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林布拉
 title_original: Marímbula
-family_std: 近身體鳴、舌片琴與手奏金屬共鳴
+family_std: 簧片琴
 sound_hs: 122.12
 playing_method: 坐於木箱上，手指撥動金屬簧片，拍箱側
 interface_tags: 撥片

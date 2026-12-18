@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 取樣與磁帶
 title_zh: 電子筆琴
 title_original: Stylophone
-family_std: 鍵盤介面、風箱、電子與取樣
+family_std: 電子合成器
 sound_hs: 531.2
 playing_method: 以筆尖觸碰電路板琴鍵，閉合電路發聲
 interface_tags: 鍵盤／按鍵、風箱、觸控

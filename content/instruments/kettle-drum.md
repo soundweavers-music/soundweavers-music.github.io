@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 鍋鼓
 title_original: Kettle drum
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 鍋鼓
 sound_hs: 211.1
 playing_method: 以鼓棒敲擊半球碗上的鼓皮，可調音
 interface_tags: 

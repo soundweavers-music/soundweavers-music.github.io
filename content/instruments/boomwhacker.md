@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 音律管
 title_original: Boomwhacker
-family_std: 無簧吹管家族
+family_std: 敲擊音管
 sound_hs: 413,111.232
 playing_method: 手持塑膠管，以手掌或槌敲擊管端，音高由管長決定
 interface_tags: 

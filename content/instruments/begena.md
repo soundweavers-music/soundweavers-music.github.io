@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 貝格納琴
 title_original: Begena
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 里拉琴
 sound_hs: 321.22
 playing_method: 左手撥弦或以撥片掃弦，手指悶音，琴橋共鳴
 interface_tags: 

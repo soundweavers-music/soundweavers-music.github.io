@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 奈伊笛
 title_original: Ney / Nai
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.111.1
 playing_method: 以唇抵管端斜吹，手指開閉指孔，氣息控音色
 interface_tags: 

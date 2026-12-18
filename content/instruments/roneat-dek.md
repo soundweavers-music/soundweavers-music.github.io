@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 柬埔寨鐵琴
 title_original: Roneat Dek
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊鐵琴
 sound_hs: 111.222
 playing_method: 以一對硬質琴槌敲擊鐵製音條
 interface_tags: 

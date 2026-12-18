@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 踩鈸
 title_original: Hi-hat cymbal
-family_std: 體鳴打擊樂器類
+family_std: 銅鈸
 sound_hs: 111.24
 playing_method: 腳踏踏板控制上下鈸開合，並以鼓棍敲擊發聲
 interface_tags: 踏板

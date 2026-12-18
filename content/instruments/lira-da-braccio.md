@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 臂琴
 title_original: Lira da Braccio
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 置於肩上，以長彎弓拉奏七弦，可奏雙音和音
 interface_tags: 弓

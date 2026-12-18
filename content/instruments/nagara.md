@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 納加拉鼓
 title_original: Nagara
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 壺鼓
 sound_hs: 21
 playing_method: 成對架設，以彎頭鼓棒敲擊高音與低音鼓
 interface_tags: 

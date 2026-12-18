@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 袋形小提琴
 title_original: Pochette
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 琴壓胸前或上臂，以短弓拉奏
 interface_tags: 弓

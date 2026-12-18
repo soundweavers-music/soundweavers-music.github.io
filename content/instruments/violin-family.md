@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 提琴族
 title_original: Violin family
-family_std: 弦樂器類
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 以弓拉奏四弦，也可用手指撥弦
 interface_tags: 

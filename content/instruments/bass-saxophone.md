@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 低音薩克斯風
 title_original: Bass saxophone
-family_std: 管樂器類
+family_std: 薩克斯風
 sound_hs: 422.212-71
 playing_method: 含大型單簧片吹嘴吹奏，雙手按鍵，S形管身垂於身前
 interface_tags: 

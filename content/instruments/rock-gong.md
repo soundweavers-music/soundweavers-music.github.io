@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 石鑼
 title_original: Rock gong
-family_std: 體鳴打擊樂器類
+family_std: 石鑼
 sound_hs: 111.25
 playing_method: 手持石槌敲擊岩板表面發聲
 interface_tags: 

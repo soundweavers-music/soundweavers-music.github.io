@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 豎琴
 title_original: Harp
-family_std: 弦樂器類
+family_std: 豎琴
 sound_hs: 322-5
 playing_method: 以手指撥動琴弦，可坐或站立演奏，踏板改變音高
 interface_tags: 

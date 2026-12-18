@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 裂縫鑼
 title_original: Slit gong
-family_std: 體鳴打擊樂器類
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 以鼓棒敲擊裂縫邊緣或舌片，板體振動
 interface_tags: 

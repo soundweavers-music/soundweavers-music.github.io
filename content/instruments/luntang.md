@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: Luntang（暫譯）
 title_original: Luntang
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 敲擊水平懸掛的木條邊緣，可兩人分坐兩側
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 諧振吉他
 title_original: Resonator guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 321.322
 playing_method: 方頸橫放膝上以鋼棒按弦；圓頸抱持以滑棒按弦
 interface_tags: 

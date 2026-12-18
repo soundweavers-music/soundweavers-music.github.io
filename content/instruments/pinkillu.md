@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 平基優笛
 title_original: Pinkillu
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.211.12
 playing_method: 單手持笛按六孔吹奏，另一手敲鼓
 interface_tags: 

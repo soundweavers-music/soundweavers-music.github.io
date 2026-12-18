@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 克和木斯口弦琴
 title_original: Khomus
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 口簧琴
 sound_hs: 121.221
 playing_method: 含於唇齒間，手指撥動簧片，舌與口腔改音色
 interface_tags: 風箱

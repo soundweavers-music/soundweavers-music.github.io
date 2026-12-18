@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 潘杜拉琴
 title_original: Pandura
-family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
+family_std: 魯特琴族
 sound_hs: 321.3
 playing_method: 一手持頸按弦，另一手撥彈三弦
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 阿吉迪格博
 title_original: Agidigbo
-family_std: 撥弦與抱持弦樂家族
+family_std: 舌簧琴
 sound_hs: 122.1
 playing_method: 琴置膝上，雙手拇指撥動金屬簧舌，分奏節奏與旋律
 interface_tags: 

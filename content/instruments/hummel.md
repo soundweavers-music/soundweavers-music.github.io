@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 胡梅爾琴
 title_original: Hummel
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 旋律齊特琴
 sound_hs: 314.122
 playing_method: 平放桌上，以手指或撥片向下撥弦，伴奏弦開放
 interface_tags: 撥片

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 維埃爾弓琴
 title_original: Vielle
-family_std: 擦弦、輪弦與提琴家族
+family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 以弓拉奏三至五條弦，左手按弦
 interface_tags: 弓

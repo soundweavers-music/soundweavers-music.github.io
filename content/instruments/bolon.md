@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 博隆豎琴
 title_original: Bolon
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 豎琴魯特
 sound_hs: 323.1
 playing_method: 夾於兩腿間，手指撥三弦，或拍擊葫蘆鼓面
 interface_tags: 

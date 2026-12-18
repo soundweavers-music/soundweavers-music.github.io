@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 伊南加筒琴
 title_original: Inanga
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 槽形齊特琴
 sound_hs: 315
 playing_method: 坐姿置琴腿上，雙手沿全長撥弦，以撥弦位置變音色
 interface_tags: 

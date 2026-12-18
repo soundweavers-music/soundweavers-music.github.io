@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 巴洛克吉他
 title_original: Baroque guitar
-family_std: 弦樂器類
+family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 懷抱五組腸弦，右手撥弦或刷奏和弦，左手按品
 interface_tags: 

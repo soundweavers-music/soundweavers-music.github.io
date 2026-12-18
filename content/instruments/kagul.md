@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡古爾鼓
 title_original: Kagul
-family_std: 撥弦與抱持弦樂家族
+family_std: 刮器
 sound_hs: 112.2
 playing_method: 一手持棒刮擦竹管鋸齒邊，另一手持棒敲擊節奏
 interface_tags: 鼓槌

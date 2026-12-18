@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 蓋達風笛
 title_original: Gaida
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛類
 sound_hs: 422.112+422.22-62
 playing_method: 口吹吹管將氣送入風袋，手臂壓袋，雙手按旋律管孔
 interface_tags: 風箱

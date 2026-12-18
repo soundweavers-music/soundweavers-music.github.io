@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 響板
 title_original: Castanets
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 響板
 sound_hs: 111.141
 playing_method: 每手各持一對，置於掌心或虎口，以手指夾動互擊
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 維納琴
 title_original: Veena
-family_std: 弦樂器類
+family_std: 維那琴
 sound_hs: 312.322
 playing_method: 平放腿上，右手以指或撥子撥弦，左手按弦
 interface_tags: 

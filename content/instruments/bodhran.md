@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 愛爾蘭手鼓
 title_original: Bodhrán
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 框鼓
 sound_hs: 21
 playing_method: 鼓立於腿上，一手在皮內控音，另一手以手或木槌敲擊
 interface_tags: 

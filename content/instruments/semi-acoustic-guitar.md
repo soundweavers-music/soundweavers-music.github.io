@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 半空心吉他
 title_original: Semi-acoustic guitar
-family_std: 弦樂器類
+family_std: 電吉他
 sound_hs: 3
 playing_method: 以撥片或手指撥弦，經拾音器接音箱
 interface_tags: 拾音／擴音

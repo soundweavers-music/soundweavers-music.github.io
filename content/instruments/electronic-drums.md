@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 電子鼓
 title_original: Electronic Drums
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 電子鼓
 sound_hs: 21
 playing_method: 以鼓棒敲擊感應鼓墊，訊號經纜線傳回模組發聲
 interface_tags: 

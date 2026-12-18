@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 伽倻琴
 title_original: Gayageum
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 箏類齊特琴
 sound_hs: 312.22-5
 playing_method: 右手在琴柱近側撥弦，左手按弦升音並加顫音
 interface_tags: 

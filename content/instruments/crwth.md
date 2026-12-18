@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 克魯斯弓琴
 title_original: Crwth
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦里拉
 sound_hs: 321.22
 playing_method: 琴抵胸口，右手持弓拉四弦，左拇指撥兩條持續弦
 interface_tags: 弓

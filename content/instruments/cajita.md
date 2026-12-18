@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡吉塔
 title_original: Cajita
-family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
+family_std: 開合響盒
 sound_hs: 111.2
 playing_method: 一手持盒，以開合盒蓋的方式敲擊發聲
 interface_tags: 

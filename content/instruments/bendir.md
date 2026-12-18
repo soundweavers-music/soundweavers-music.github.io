@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 本迪爾框鼓
 title_original: Bendir
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 框鼓
 sound_hs: 211.3
 playing_method: 鼓身直立，一手握框，以手指或手掌敲擊鼓面
 interface_tags: 

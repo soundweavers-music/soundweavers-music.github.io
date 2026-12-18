@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 薩克布特長號
 title_original: Sackbut
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 長號族
 sound_hs: 423.22
 playing_method: 嘴唇振動吹嘴，手握U形滑管前後推拉改變管長
 interface_tags: 

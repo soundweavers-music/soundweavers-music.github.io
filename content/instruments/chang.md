@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與齊特琴
 title_zh: 箏
 title_original: Chang
-family_std: 豎琴、里拉與開放弦樂器
+family_std: 角形豎琴
 sound_hs: 322.12
 playing_method: 以右手指甲或撥片撥弦，左手按弦作滑音裝飾
 interface_tags: 撥片

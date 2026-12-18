@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 西班牙摩擦鼓
 title_original: Zambomba
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 摩擦鼓
 sound_hs: 23
 playing_method: 以手指或濕布摩擦鼓膜與中央木棒發聲
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 阿爾卑斯長號
 title_original: Alphorn
-family_std: 唇振氣鳴、天然號角與銅管
+family_std: 唇振號角
 sound_hs: 423.121.12
 playing_method: 唇貼杯形吹嘴振動，雙手握長木管，靠氣流吹自然泛音
 interface_tags: 

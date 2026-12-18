@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 薩魯管
 title_original: Sarrusophone
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 含雙簧吹口，按薩克斯風式指法吹奏
 interface_tags: 風箱

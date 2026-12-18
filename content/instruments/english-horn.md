@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 英國管
 title_original: English horn
-family_std: 管樂器類
+family_std: 雙簧木管
 sound_hs: 422.112-71
 playing_method: 雙唇含雙簧片吹奏，雙手按鍵，微彎金屬管連接梨形喇叭口
 interface_tags: 

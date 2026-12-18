@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 銅管樂器
 title_original: Brass instrument
-family_std: 無簧吹管家族
+family_std: 銅管樂器
 sound_hs: 423
 playing_method: 嘴唇振動吹嘴，雙手指按閥或拉滑管改變管長與音高
 interface_tags: 

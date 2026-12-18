@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 昂格隆
 title_original: Angklung
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 搖奏竹琴
 sound_hs: 112.122
 playing_method: 一手握竹框，另一手搖動使竹管互相撞擊發聲
 interface_tags: 

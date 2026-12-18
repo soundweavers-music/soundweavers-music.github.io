@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 平放弦與擊弦
 title_zh: 皮恩琵亞
 title_original: Phin Pia
-family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
+family_std: 棒狀齊特琴
 sound_hs: 311.221
 playing_method: 平放梯形琴身，撥動或敲擊金屬弦
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 板胡
 title_original: Banhu
-family_std: 擦弦、輪弦與提琴家族
+family_std: 胡琴族
 sound_hs: 321.321-71
 playing_method: 豎持琴身，弓毛穿於兩弦間拉奏，左手按弦
 interface_tags: 弓

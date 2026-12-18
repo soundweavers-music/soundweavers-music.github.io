@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 阿哥哥鈴
 title_original: Agogo
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 金屬鈴
 sound_hs: 111.242
 playing_method: 敲擊成對的金屬鈴，大小兩鈴音高不同
 interface_tags: 

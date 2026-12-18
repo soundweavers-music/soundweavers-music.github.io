@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 手風琴
 title_original: Accordion
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 拉壓風箱送氣，右手按鍵奏旋律／左手按鈕伴奏
 interface_tags: 鍵盤／按鍵、風箱

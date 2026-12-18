@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 克里特琴
 title_original: Cretan Lyra
-family_std: 擦弦、輪弦與提琴家族
+family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 置於膝上，右手持弓拉奏三弦，左手指甲側壓弦
 interface_tags: 弓

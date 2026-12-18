@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 短笛
 title_original: Piccolo
-family_std: 無簧吹管、長音與氣息樂器
+family_std: 無簧笛類
 sound_hs: 421.121.12-71
 playing_method: 橫持笛身吹奏，運唇發聲，指法同長笛
 interface_tags: 

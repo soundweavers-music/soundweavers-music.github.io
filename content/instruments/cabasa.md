@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 卡巴薩搖響器
 title_original: Cabasa
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 一手持柄，另一手掌貼珠鏈，轉動摩擦金屬珠
 interface_tags: 

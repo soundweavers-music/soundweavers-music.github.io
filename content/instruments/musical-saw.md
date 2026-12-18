@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鋸琴
 title_original: Musical saw
-family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
+family_std: 摩擦體鳴
 sound_hs: 132.1
 playing_method: 坐姿夾鋸把，彎曲鋸片，以弓擦鋸背發聲
 interface_tags: 

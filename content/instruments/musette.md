@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風箱與自由簧
 title_zh: 穆塞特小風笛
 title_original: Musette
-family_std: 口簧、自由簧、單簧雙簧與風袋
+family_std: 風笛
 sound_hs: 422.12-62
 playing_method: 以風箱送氣，手指按旋律管鍵，雙簧振動
 interface_tags: 風箱

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 坎吉拉鼓
 title_original: Kanjira
-family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
+family_std: 框鼓
 sound_hs: 211.311
 playing_method: 右手掌指擊鼓面，左手扶框並按壓外緣改變音高
 interface_tags: 
