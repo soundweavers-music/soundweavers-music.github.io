@@ -6,7 +6,7 @@ title_zh: 口簧琴
 title_original: Jew's harp
 family_std: 弦樂器類
 sound_hs: 121.22
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以唇齒含住框架，撥動金屬簧片，口腔作共鳴
 interface_tags: 
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

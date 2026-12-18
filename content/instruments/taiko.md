@@ -6,7 +6,7 @@ title_zh: 和太鼓
 title_original: Taiko
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 21
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 雙手持鼓棒敲擊鼓面，常以多鼓合奏
 interface_tags: 
 region_culture: 亞洲／東亞（日本）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

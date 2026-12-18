@@ -6,7 +6,7 @@ title_zh: 奚琴
 title_original: Haegum
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.31
-playing_method: 弓擦／輪擦
+playing_method: 琴垂直置於膝上，以木弓在兩條絲弦之間拉奏
 interface_tags: 弓
 region_culture: 亞洲／韓國
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

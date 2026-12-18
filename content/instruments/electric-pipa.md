@@ -6,7 +6,7 @@ title_zh: 電琵琶
 title_original: Electric pipa
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 梨形琴身，以輪指與推拉弦撥奏，經拾音器放大
 interface_tags: 拾音／擴音
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

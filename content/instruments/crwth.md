@@ -6,7 +6,7 @@ title_zh: 克魯斯弓琴
 title_original: Crwth
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.22
-playing_method: 弓擦／輪擦
+playing_method: 琴抵胸口，右手持弓拉四弦，左拇指撥兩條持續弦
 interface_tags: 弓
 region_culture: 歐洲／威爾斯
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

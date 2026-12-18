@@ -6,7 +6,7 @@ title_zh: 八音盒
 title_original: Music box
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 112.1
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 轉動上鍊圓筒，凸點撥動鋼製音梳齒發聲
 interface_tags: 撥片
 region_culture: 歐洲／瑞士
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

@@ -6,7 +6,7 @@ title_zh: 艾根電子控制器
 title_original: Eigenharp
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 542
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 手指按力度感應鍵陣，吹氣與滑帶控制音高
 interface_tags: 鍵盤／按鍵、風箱、電子控制
 region_culture: 英國｜現代／電子音樂
 listening_sound_tags: 多維控制、現場電子表情｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）

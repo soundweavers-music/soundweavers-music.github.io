@@ -6,7 +6,7 @@ title_zh: 美樂特朗
 title_original: Mellotron
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 524
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 按下琴鍵，磁帶貼上轉軸播放預錄音色
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／英國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

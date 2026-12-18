@@ -6,7 +6,7 @@ title_zh: 斯瓦爾曼達爾
 title_original: Swarmandal
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122-5,6
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 手指撥動數十條開放弦，作持續和聲
 interface_tags: 
 region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

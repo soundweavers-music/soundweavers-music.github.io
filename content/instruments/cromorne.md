@@ -6,7 +6,7 @@ title_zh: 克羅姆管
 title_original: Cromorne
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 待確認
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口對風帽縫隙吹氣，雙簧振動，手指按孔取音
 interface_tags: 風箱
 region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

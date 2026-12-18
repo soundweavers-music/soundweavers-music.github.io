@@ -6,7 +6,7 @@ title_zh: 古典吉他
 title_original: Classical guitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 坐姿琴置左腿，左手指尖按弦，右手以指甲撥弦
 interface_tags: 撥片
 region_culture: 歐洲／西班牙
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

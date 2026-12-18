@@ -6,7 +6,7 @@ title_zh: 三弦
 title_original: Sanxian
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 左手持無品琴頸，右手指甲或撥片撥弦
 interface_tags: 撥片
 region_culture: 中國／東亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

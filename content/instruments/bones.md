@@ -6,7 +6,7 @@ title_zh: 樂骨
 title_original: Bones
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 111.11
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 兩片夾於指間，凸面相對，以手腕動作互擊
 interface_tags: 
 region_culture: 歐洲／北美
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

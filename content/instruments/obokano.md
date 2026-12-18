@@ -6,7 +6,7 @@ title_zh: 奧博卡諾琴
 title_original: Obokano
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 322
-playing_method: 撥弦／開放弦共鳴
+playing_method: 抱持碗形琴身，手指撥動八弦
 interface_tags: 
 region_culture: 肯亞｜單一地區／文化圈
 listening_sound_tags: 低音支撐、歌唱伴奏、柔軟循環｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）

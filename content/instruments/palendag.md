@@ -6,7 +6,7 @@ title_zh: 帕倫達格笛
 title_original: Palendag
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.141.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 下唇抵斜切口，沿笛端吹口邊緣吹氣
 interface_tags: 
 region_culture: 亞洲／歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

@@ -6,7 +6,7 @@ title_zh: 噴吉
 title_original: Pungi
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.22
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 吹氣入葫蘆分入兩管，循環換氣奏旋律
 interface_tags: 風箱
 region_culture: 南亞／印度次大陸（印度、巴基斯坦、尼泊爾）
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

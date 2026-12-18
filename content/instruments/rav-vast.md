@@ -6,7 +6,7 @@ title_zh: 懸掛鼓
 title_original: Rav Vast
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 111.2
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 以手指或槌棒敲擊音盤不同位置
 interface_tags: 撥片
 region_culture: 歐洲／美國／全球現代
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

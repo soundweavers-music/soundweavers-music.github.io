@@ -6,7 +6,7 @@ title_zh: 寺廟木魚
 title_original: Temple Blocks
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.243
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 成套排列，持槌敲擊中空木塊取音
 interface_tags: 
 region_culture: 亞洲／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 電翼琴
 title_original: Clavinet
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 513
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 按壓琴鍵，橡膠墊擊弦，拾音器將振動轉成電流
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／西德
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

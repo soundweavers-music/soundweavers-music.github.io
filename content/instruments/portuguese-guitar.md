@@ -6,7 +6,7 @@ title_zh: 葡萄牙吉他
 title_original: Portuguese guitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以指甲角撥六組雙弦，拇指與食指交替
 interface_tags: 撥片
 region_culture: 歐洲／葡萄牙
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 電小提琴
 title_original: Electric Violin
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 513
-playing_method: 弓擦／輪擦
+playing_method: 以琴弓擦弦發聲，亦可撥弦，訊號經擴大機與效果器
 interface_tags: 弓、拾音／擴音
 region_culture: 美洲／北美
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

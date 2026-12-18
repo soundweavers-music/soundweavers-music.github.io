@@ -6,7 +6,7 @@ title_zh: 甘丁甘鑼
 title_original: Gandingan
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241.2
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 站立持橡膠頭木槌，敲擊懸掛四片鑼的鑼鈕
 interface_tags: 
 region_culture: 菲律賓／馬京達瑙
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

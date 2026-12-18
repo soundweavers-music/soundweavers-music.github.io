@@ -6,7 +6,7 @@ title_zh: 雷翁鑼
 title_original: Reyong
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241.2
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 四位演奏者各持兩槌，敲擊懸掛的排鑼
 interface_tags: 鼓槌
 region_culture: 印尼巴厘島｜單一地區／文化圈
 listening_sound_tags: 交錯節奏、金屬閃光、群體分工｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

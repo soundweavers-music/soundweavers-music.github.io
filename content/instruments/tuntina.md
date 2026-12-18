@@ -6,7 +6,7 @@ title_zh: 印度單弦樂器
 title_original: Tuntina
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 311.2
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 食指彈撥單弦，握頸按壓兩側改變張力
 interface_tags: 
 region_culture: 亞洲／南亞（孟加拉、印度東部、尼泊爾）
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

@@ -6,7 +6,7 @@ title_zh: 馬林巴風琴
 title_original: Marimbaphone
 family_std: 體鳴打擊樂器類
 sound_hs: 1
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 以琴槌敲擊鋼片或木片，亦可持弓拉奏
 interface_tags: 
 region_culture: 美洲／北美｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

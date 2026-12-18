@@ -6,7 +6,7 @@ title_zh: 班杜拉琴
 title_original: Bandura
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 一手按指板弦，另一手撥面板高音弦伴奏歌唱
 interface_tags: 
 region_culture: 烏克蘭｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 魯特琴
 title_original: Lute
 family_std: 弦樂器類
 sound_hs: 321.321-5
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 抱琴於身前，一手撥弦，另一手按弦取音
 interface_tags: 
 region_culture: 中東／歐洲｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

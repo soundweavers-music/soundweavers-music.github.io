@@ -6,7 +6,7 @@ title_zh: 陣列姆比拉琴
 title_original: Array mbira
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 122.1
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 握拳下壓並釋放簧片，拇指指腹向上彈低音
 interface_tags: 撥片
 region_culture: 美國／現代
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

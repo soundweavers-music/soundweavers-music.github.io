@@ -6,7 +6,7 @@ title_zh: 取樣器
 title_original: Sampler
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 544
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 按鍵或觸發裝置播放取樣，可移調
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 美洲／北美
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

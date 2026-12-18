@@ -6,7 +6,7 @@ title_zh: 石鑼
 title_original: Rock gong
 family_std: 體鳴打擊樂器類
 sound_hs: 111.25
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 手持石槌敲擊岩板表面發聲
 interface_tags: 
 region_culture: 非洲、亞洲、歐洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

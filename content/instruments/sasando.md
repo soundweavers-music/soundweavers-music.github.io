@@ -6,7 +6,7 @@ title_zh: 薩桑多琴
 title_original: Sasando
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 312.12
-playing_method: 撥弦／刷弦／撥片
+playing_method: 雙手自竹管開口伸入，以手指撥弦
 interface_tags: 撥片
 region_culture: 印尼羅地島｜單一地區／文化圈
 listening_sound_tags: 扇形共鳴、島嶼歌唱、明亮開放弦｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

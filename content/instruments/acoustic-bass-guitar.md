@@ -6,7 +6,7 @@ title_zh: 原聲低音吉他
 title_original: Acoustic bass guitar
 family_std: 弦樂器類
 sound_hs: 321.322
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 手指或撥片撥動四條粗弦，琴身共鳴低音
 interface_tags: 
 region_culture: 美洲／北美
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

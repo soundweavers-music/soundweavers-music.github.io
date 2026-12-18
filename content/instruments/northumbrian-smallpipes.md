@@ -6,7 +6,7 @@ title_zh: 諾桑伯蘭小風笛
 title_original: Northumbrian smallpipes
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.111.2+422.22-62
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 手臂壓風箱送氣，手指按鍵開合旋律管
 interface_tags: 風箱
 region_culture: 亞洲／中東
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

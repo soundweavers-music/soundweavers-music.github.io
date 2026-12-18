@@ -6,7 +6,7 @@ title_zh: 特雷斯吉他
 title_original: Tres Cubano
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以撥片撥彈三組雙弦，奏固定音型
 interface_tags: 撥片
 region_culture: 美洲／古巴
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 半空心吉他
 title_original: Semi-acoustic guitar
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以撥片或手指撥弦，經拾音器接音箱
 interface_tags: 拾音／擴音
 region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

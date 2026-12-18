@@ -6,7 +6,7 @@ title_zh: 笙簧
 title_original: Saenghwang
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 412.132
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 吹吸笙斗，按指孔使金屬自由簧振動
 interface_tags: 風箱
 region_culture: 亞洲／歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

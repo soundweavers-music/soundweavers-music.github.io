@@ -6,7 +6,7 @@ title_zh: 庫林鐺排鑼
 title_original: Kulintang a tiniok
 family_std: 體鳴打擊樂器類
 sound_hs: 1
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 以細棒敲擊繩串成列的帶鈕金屬板
 interface_tags: 
 region_culture: 菲律賓｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

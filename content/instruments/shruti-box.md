@@ -6,7 +6,7 @@ title_zh: 施魯蒂箱
 title_original: Shruti Box
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 412.132
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 拉動或按壓風箱送氣，自由簧發出持續音
 interface_tags: 風箱
 region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

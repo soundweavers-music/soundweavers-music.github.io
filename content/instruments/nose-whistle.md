@@ -6,7 +6,7 @@ title_zh: 鼻笛 (口腔驅動型)
 title_original: Nose Whistle
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.41
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 以鼻孔吹氣，改變口腔空間與舌位控制音高
 interface_tags: 
 region_culture: 亞洲／歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

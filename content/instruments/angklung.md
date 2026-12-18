@@ -6,7 +6,7 @@ title_zh: 昂格隆
 title_original: Angklung
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 112.122
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 一手握竹框，另一手搖動使竹管互相撞擊發聲
 interface_tags: 
 region_culture: 亞洲／東南亞（印尼）
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

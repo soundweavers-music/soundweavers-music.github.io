@@ -6,7 +6,7 @@ title_zh: 京鑼
 title_original: Jing
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241.1
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以一端包布層的槌敲擊黃銅鑼面，主要負責節拍
 interface_tags: 
 region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 阮
 title_original: Ruan
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322
-playing_method: 撥弦／刷弦／撥片
+playing_method: 坐姿置琴於腿上，左按弦，右以撥片彈奏
 interface_tags: 撥片
 region_culture: 中國／東亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

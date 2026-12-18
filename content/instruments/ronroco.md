@@ -6,7 +6,7 @@ title_zh: 朗羅科琴
 title_original: Ronroco
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 手指撥動五組複弦，按弦改變音高
 interface_tags: 撥片
 region_culture: 南美洲安地斯（阿根廷、玻利維亞）
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

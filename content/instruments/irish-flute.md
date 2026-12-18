@@ -6,7 +6,7 @@ title_zh: 愛爾蘭長笛
 title_original: Irish Flute
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.121.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 橫吹吹口，以六個主指孔開閉奏大音階
 interface_tags: 
 region_culture: 愛爾蘭｜單一國家或文化源流
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

@@ -6,7 +6,7 @@ title_zh: 梆子
 title_original: Wood Blocks
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.243
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以圓木棒敲擊中空木塊，聲音清脆
 interface_tags: 
 region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 本迪爾框鼓
 title_original: Bendir
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.3
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 鼓身直立，一手握框，以手指或手掌敲擊鼓面
 interface_tags: 
 region_culture: 非洲／北非／中東
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

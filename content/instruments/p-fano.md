@@ -6,7 +6,7 @@ title_zh: 巴西橫笛
 title_original: Pífano
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.121.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 橫持短竹笛吹奏，以指孔控制音高
 interface_tags: 
 region_culture: 亞洲／歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

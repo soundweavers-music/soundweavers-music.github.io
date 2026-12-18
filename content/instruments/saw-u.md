@@ -6,7 +6,7 @@ title_zh: 泰式低音二弦琴
 title_original: Saw U
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.311
-playing_method: 弓擦／輪擦
+playing_method: 琴直立於腿上，弓置兩弦間傾弓拉奏
 interface_tags: 弓
 region_culture: 亞洲／東南亞（泰國）
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

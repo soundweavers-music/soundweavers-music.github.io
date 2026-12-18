@@ -6,7 +6,7 @@ title_zh: 阿哥哥鈴
 title_original: Agogo
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.242
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 敲擊成對的金屬鈴，大小兩鈴音高不同
 interface_tags: 
 region_culture: 非洲／西非（奈及利亞）／巴西
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

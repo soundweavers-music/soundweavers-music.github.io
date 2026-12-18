@@ -6,7 +6,7 @@ title_zh: 雷鳴板
 title_original: Thunder sheet
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 152
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 懸吊薄金屬片，以鑼棍敲打或前後翻動
 interface_tags: 
 region_culture: 全球
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

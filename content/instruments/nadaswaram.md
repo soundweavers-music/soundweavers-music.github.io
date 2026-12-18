@@ -6,7 +6,7 @@ title_zh: 印度納達斯瓦拉姆管
 title_original: Nadaswaram
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.112.2
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 唇含雙簧片吹氣，手指開閉七個指孔
 interface_tags: 風箱
 region_culture: 印度南部｜單一地區／文化圈
 listening_sound_tags: 寺廟婚禮、強烈喜慶、長線條｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋）

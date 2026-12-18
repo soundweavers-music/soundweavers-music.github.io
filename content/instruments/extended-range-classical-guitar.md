@@ -6,7 +6,7 @@ title_zh: 擴充套件音域古典吉他
 title_original: Extended-range classical guitar
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 抱持琴身，雙手手指按弦與撥弦，弦數超過六條
 interface_tags: 
 region_culture: 歐洲／西班牙
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

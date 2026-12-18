@@ -6,7 +6,7 @@ title_zh: 莫辛琴
 title_original: Morsing
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 121.2
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 置於前齒，一手固定，食指撥簧片，舌頭移音
 interface_tags: 風箱
 region_culture: 亞洲／歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

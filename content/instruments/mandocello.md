@@ -6,7 +6,7 @@ title_zh: 曼陀大提琴
 title_original: Mandocello
 family_std: 弦樂器類
 sound_hs: 321.321-6
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以撥片撥動四組雙弦，手指按弦
 interface_tags: 
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

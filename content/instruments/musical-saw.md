@@ -6,7 +6,7 @@ title_zh: 鋸琴
 title_original: Musical saw
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 132.1
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 坐姿夾鋸把，彎曲鋸片，以弓擦鋸背發聲
 interface_tags: 
 region_culture: 美洲／北美
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 博佈雷弓樂器
 title_original: Bobre
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 311.121.222
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 以棒敲擊弓上的植物纖維弦，葫蘆共鳴
 interface_tags: 弓
 region_culture: 亞洲／歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

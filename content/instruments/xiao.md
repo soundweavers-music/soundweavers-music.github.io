@@ -6,7 +6,7 @@ title_zh: 簫
 title_original: Xiao
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 約四十五度豎吹，手指按六或八孔取音
 interface_tags: 
 region_culture: 亞洲／東亞（中國）
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

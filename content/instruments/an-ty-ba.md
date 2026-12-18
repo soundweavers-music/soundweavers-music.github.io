@@ -6,7 +6,7 @@ title_zh: 越南琵琶
 title_original: Đàn tỳ bà
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321-6
-playing_method: 撥弦／刷弦／撥片
+playing_method: 近垂直持琴，以撥片彈撥四弦，左手按弦彎音
 interface_tags: 撥片
 region_culture: 越南
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 伊南加筒琴
 title_original: Inanga
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 315
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 坐姿置琴腿上，雙手沿全長撥弦，以撥弦位置變音色
 interface_tags: 
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

@@ -6,7 +6,7 @@ title_zh: 拉桿豎琴
 title_original: Lever harp
 family_std: 弦樂器類
 sound_hs: 322.221
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 抱持三角琴身，以指甲撥動琴弦
 interface_tags: 
 region_culture: 歐洲西北部（凱爾特地區）／愛爾蘭、蘇格蘭、威爾士、布列塔尼
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

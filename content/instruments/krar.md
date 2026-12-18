@@ -6,7 +6,7 @@ title_zh: 克拉爾里拉琴
 title_original: Krar
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 321.21
-playing_method: 撥弦／開放弦共鳴
+playing_method: 抱持琴身，以手指撥弦或掃弦，亦可拉弓
 interface_tags: 
 region_culture: 非洲（衣索比亞、厄利垂亞）
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

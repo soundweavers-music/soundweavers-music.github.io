@@ -6,7 +6,7 @@ title_zh: 巴坦特吉他
 title_original: Guitar battente
 family_std: 弦樂器類
 sound_hs: 321.322
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 不用撥片，以手指彈撥刷弦，亦可敲擊弦或面板
 interface_tags: 
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 斯洛伐克竹笛
 title_original: Koncovka
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.11
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 含管端吹氣，開閉管尾孔並改變氣速奏泛音
 interface_tags: 指孔
 region_culture: 歐洲／斯洛伐克
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

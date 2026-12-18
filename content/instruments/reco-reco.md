@@ -6,7 +6,7 @@ title_zh: 雷科雷科竹刮器
 title_original: Reco-reco
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 112.22
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 以木棒刮擦筒身鋸齒凹槽發聲
 interface_tags: 
 region_culture: 美洲／巴西
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

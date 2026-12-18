@@ -6,7 +6,7 @@ title_zh: 簧風琴
 title_original: Harmonium
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 412.132
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 腳踩風板驅動風箱，鍵盤控制音高，音栓改變音色
 interface_tags: 風箱
 region_culture: 歐洲／法國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

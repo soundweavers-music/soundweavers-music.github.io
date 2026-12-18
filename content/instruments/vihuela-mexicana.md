@@ -6,7 +6,7 @@ title_zh: 墨西哥維瑞拉琴
 title_original: Vihuela Mexicana
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以手指甲或指撥片刷奏五弦，奏和弦
 interface_tags: 撥片
 region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

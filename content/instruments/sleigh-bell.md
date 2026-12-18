@@ -6,7 +6,7 @@ title_zh: 雪鈴
 title_original: Sleigh bell
 family_std: 體鳴打擊樂器類
 sound_hs: 112.1
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 持柄搖動，或輕敲持鈴手腕使小球撞擊
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

@@ -6,7 +6,7 @@ title_zh: 青蛙刮鼓
 title_original: Frog Guiro
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 112.23
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 手持葫蘆，以短木棒沿坑紋來回刮擦發聲
 interface_tags: 
 region_culture: 加勒比／拉丁美洲｜地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

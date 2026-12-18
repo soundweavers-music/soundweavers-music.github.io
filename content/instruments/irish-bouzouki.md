@@ -6,7 +6,7 @@ title_zh: 愛爾蘭布祖基琴
 title_original: Irish bouzouki
 family_std: 弦樂器類
 sound_hs: 321.321
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以撥片或手指撥奏四組弦，提供和弦與對位伴奏
 interface_tags: 
 region_culture: 愛爾蘭｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 低音維奧爾琴
 title_original: Viola da Gamba
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.322-71
-playing_method: 弓擦／輪擦
+playing_method: 夾於兩膝間，反手握弓拉奏六弦
 interface_tags: 弓
 region_culture: 歐洲／西班牙
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

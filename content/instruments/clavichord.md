@@ -6,7 +6,7 @@ title_zh: 小鍵琴
 title_original: Clavichord
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122-4-8
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 按下琴鍵，末端金屬切線擊弦並保持接觸
 interface_tags: 鍵盤／按鍵
 region_culture: 歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

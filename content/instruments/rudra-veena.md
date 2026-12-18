@@ -6,7 +6,7 @@ title_zh: 魯德拉維納琴
 title_original: Rudra Veena
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 311.222
-playing_method: 撥弦／刷弦／撥片
+playing_method: 撥動琴弦，左手按可移動金屬琴格
 interface_tags: 撥片
 region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 大鑼
 title_original: Tam-tam
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 懸掛金屬圓盤，以槌敲擊盤面發聲
 interface_tags: 
 region_culture: 亞洲／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

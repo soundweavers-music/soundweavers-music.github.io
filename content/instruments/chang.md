@@ -6,7 +6,7 @@ title_zh: 箏
 title_original: Chang
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 322.12
-playing_method: 撥弦／開放弦共鳴
+playing_method: 以右手指甲或撥片撥弦，左手按弦作滑音裝飾
 interface_tags: 撥片
 region_culture: 歐洲／瑞士
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

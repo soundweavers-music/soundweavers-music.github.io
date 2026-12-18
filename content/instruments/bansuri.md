@@ -6,7 +6,7 @@ title_zh: 班蘇裡笛
 title_original: Bansuri
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.121.32
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 橫持竹笛，手指開閉六至七個指孔，吹氣發聲
 interface_tags: 
 region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

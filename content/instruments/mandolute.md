@@ -6,7 +6,7 @@ title_zh: 曼陀魯特琴
 title_original: Mandolute
 family_std: 弦樂器類
 sound_hs: 32
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 抱持八弦琴身，以撥片撥弦，左手按品取音
 interface_tags: 
 region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

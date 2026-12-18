@@ -6,7 +6,7 @@ title_zh: 鐵口琴
 title_original: Temir komuz
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 121.2
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口含鐵製琴框，手指撥彈簧片振動
 interface_tags: 風箱
 region_culture: 非洲／亞洲／現代療癒與街頭音樂
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

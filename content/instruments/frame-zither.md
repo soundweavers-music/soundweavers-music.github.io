@@ -6,7 +6,7 @@ title_zh: 框式箏
 title_original: Frame zither
 family_std: 弦樂器類
 sound_hs: 316
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 框架張弦，以手指撥奏，共鳴器開口貼近胸腹
 interface_tags: 
 region_culture: 非洲
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

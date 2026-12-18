@@ -6,7 +6,7 @@ title_zh: 大鍵琴
 title_original: Harpsichord
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122-6-8
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 按下琴鍵抬起木製撥子，撥動音板上的弦發聲
 interface_tags: 鍵盤／按鍵
 region_culture: 歐洲／義大利
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

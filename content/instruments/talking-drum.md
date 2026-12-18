@@ -6,7 +6,7 @@ title_zh: 會說話的鼓
 title_original: Talking Drum
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.242.11
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 夾於腋下，以手臂擠壓皮繩改變音高
 interface_tags: 
 region_culture: 非洲／西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

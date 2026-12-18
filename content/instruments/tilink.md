@@ -6,7 +6,7 @@ title_zh: 蒂林科
 title_original: Tilinkó
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.111-1
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 手指遮蓋管端，配合吹氣強度改變音高
 interface_tags: 
 region_culture: 亞洲／歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

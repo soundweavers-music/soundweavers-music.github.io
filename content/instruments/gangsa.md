@@ -6,7 +6,7 @@ title_zh: 甘薩琴
 title_original: Gangsa
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.222
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以木槌敲擊金屬琴鍵，另一手按條止住餘音
 interface_tags: 
 region_culture: 印尼／菲律賓｜區域／多國
 listening_sound_tags: 金屬鍵音列、地方合奏分工｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

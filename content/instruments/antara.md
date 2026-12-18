@@ -6,7 +6,7 @@ title_zh: 安塔拉排笛
 title_original: Antara
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.112.11
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 口對管口吹氣，傳統由兩人分持兩排管交替吹奏
 interface_tags: 
 region_culture: 安第斯／秘魯／玻利維亞
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

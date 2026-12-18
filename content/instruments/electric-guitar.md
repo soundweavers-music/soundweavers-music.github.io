@@ -6,7 +6,7 @@ title_zh: 電吉他
 title_original: Electric guitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 513
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以撥片撥弦，按品取音，可推弦、點弦、滑音或回授
 interface_tags: 撥片、拾音／擴音
 region_culture: 美洲／北美
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

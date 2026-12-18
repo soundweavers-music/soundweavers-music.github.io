@@ -6,7 +6,7 @@ title_zh: 冬不拉
 title_original: Dombra
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321-6
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以右手掃弦或撥弦，左手按弦，可敲擊音板
 interface_tags: 撥片
 region_culture: 中東／歐亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 塔布拉鼓(低音鼓)
 title_original: Tabla Bayan（低音鼓）
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 21
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 手掌與手指擊打鼓面，掌根滑壓改變音高
 interface_tags: 
 region_culture: 印度／南亞｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

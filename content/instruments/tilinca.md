@@ -6,7 +6,7 @@ title_zh: 羅馬尼亞笛
 title_original: Tilinca
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.111-1
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 手指遮住管端開口，配合吹氣強度變音
 interface_tags: 指孔
 region_culture: 羅馬尼亞｜單一國家或文化源流
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

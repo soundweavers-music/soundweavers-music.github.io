@@ -6,7 +6,7 @@ title_zh: 卓爾鼓
 title_original: Dhol
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 21
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 鼓掛肩頸，兩手分持粗彎棒與細棒敲擊兩面鼓皮
 interface_tags: 
 region_culture: 亞洲／南亞（印度）｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

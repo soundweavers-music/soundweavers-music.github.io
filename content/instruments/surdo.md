@@ -6,7 +6,7 @@ title_zh: 蘇爾多低音鼓
 title_original: Surdo
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.212.11
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 肩帶懸鼓，持軟硬鼓棒敲擊上鼓面
 interface_tags: 
 region_culture: 美洲／巴西
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

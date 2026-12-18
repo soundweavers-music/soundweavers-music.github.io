@@ -6,7 +6,7 @@ title_zh: 雙簧管
 title_original: Oboe
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.112-71
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 嘴唇含住雙簧片吹氣，按鍵改變音高
 interface_tags: 風箱
 region_culture: 歐洲／法國｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

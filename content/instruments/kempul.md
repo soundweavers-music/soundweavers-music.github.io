@@ -6,7 +6,7 @@ title_zh: 克姆普爾鑼
 title_original: Kempul
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241.11
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以短柄軟頭木槌敲擊鑼面中央凸鈕
 interface_tags: 
 region_culture: 印尼爪哇島｜單一地區／文化圈
 listening_sound_tags: 段落支撐、低音回聲、空間感｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

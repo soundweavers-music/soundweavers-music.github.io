@@ -6,7 +6,7 @@ title_zh: 丁夏
 title_original: Tingsha
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 111.142
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 雙手各持一片銅鈸，互相敲擊作長鳴
 interface_tags: 撥片
 region_culture: 亞洲／西藏
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

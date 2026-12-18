@@ -6,7 +6,7 @@ title_zh: 排簫（Pan flute）
 title_original: Pan Flute
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.112
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 橫向吹氣掠過管口內緣，逐管取音
 interface_tags: 
 region_culture: 美洲／南美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

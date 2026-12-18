@@ -6,7 +6,7 @@ title_zh: 土耳其嗩吶
 title_original: Zurna
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.112
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 含簧片高壓吹奏，循環換氣，手指按孔
 interface_tags: 風箱
 region_culture: 亞洲／歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

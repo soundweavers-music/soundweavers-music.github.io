@@ -6,7 +6,7 @@ title_zh: 拱魯特琴
 title_original: Archlute
 family_std: 弦樂器類
 sound_hs: 321.321-5
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 抱持琴身，手指撥動十四組弦，另一手按品取音
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

@@ -6,7 +6,7 @@ title_zh: 辛比（水靈）
 title_original: Simbi
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 322
-playing_method: 撥弦／開放弦共鳴
+playing_method: 非樂器；無演奏方式（中非巴剛果的水靈信仰）
 interface_tags: 
 region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

@@ -6,7 +6,7 @@ title_zh: 高音哨笛
 title_original: Tin whistle
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 口含哨口吹氣，六孔指法改變音高
 interface_tags: 
 region_culture: 歐洲／愛爾蘭
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

@@ -6,7 +6,7 @@ title_zh: 烏格
 title_original: Ugal
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.222
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 單手持小木槌，敲擊懸掛青銅琴鍵
 interface_tags: 
 region_culture: 印度尼西亞｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

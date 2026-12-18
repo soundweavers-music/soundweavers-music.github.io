@@ -6,7 +6,7 @@ title_zh: 哈當厄小提琴
 title_original: Hardanger Fiddle
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.322-71
-playing_method: 弓擦／輪擦
+playing_method: 以輕而彈跳的弓法拉四主弦，常同時拉兩上弦成雙音
 interface_tags: 弓
 region_culture: 歐洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

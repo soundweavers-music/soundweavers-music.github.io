@@ -6,7 +6,7 @@ title_zh: 富亞拉大笛
 title_original: Fujara
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.211.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 站立持笛靠右大腿，吹氣入哨口，以超吹泛音奏音階
 interface_tags: 
 region_culture: 歐洲／斯洛伐克
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

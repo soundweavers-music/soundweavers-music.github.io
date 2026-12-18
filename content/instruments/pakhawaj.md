@@ -6,7 +6,7 @@ title_zh: 帕卡瓦吉鼓
 title_original: Pakhawaj
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 21
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 盤腿坐地，雙手分擊鼓身兩面鼓皮
 interface_tags: 
 region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

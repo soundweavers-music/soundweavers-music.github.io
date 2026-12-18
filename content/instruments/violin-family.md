@@ -6,7 +6,7 @@ title_zh: 提琴族
 title_original: Violin family
 family_std: 弦樂器類
 sound_hs: 321.322-71
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以弓拉奏四弦，也可用手指撥弦
 interface_tags: 
 region_culture: 歐洲／義大利｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

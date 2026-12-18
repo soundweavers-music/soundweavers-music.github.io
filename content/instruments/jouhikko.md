@@ -6,7 +6,7 @@ title_zh: 約伊希科弓琴
 title_original: Jouhikko
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 321.22
-playing_method: 撥弦／開放弦共鳴
+playing_method: 手穿過面板孔以指背觸按旋律弦，另弦作空弦持續音
 interface_tags: 弓
 region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

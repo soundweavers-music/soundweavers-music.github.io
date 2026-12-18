@@ -6,7 +6,7 @@ title_zh: 科布扎魯特琴
 title_original: Cobza
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321-6
-playing_method: 撥弦／刷弦／撥片
+playing_method: 以折鵝毛或撥片撥奏雙弦，左手按琴頸取音
 interface_tags: 撥片
 region_culture: 歐洲／羅馬尼亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

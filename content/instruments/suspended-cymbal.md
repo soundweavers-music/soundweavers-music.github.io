@@ -6,7 +6,7 @@ title_zh: 懸吊鈸
 title_original: Suspended Cymbal
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 11
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 懸掛單片鈸，以鼓槌敲擊或滾奏
 interface_tags: 
 region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

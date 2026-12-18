@@ -6,7 +6,7 @@ title_zh: 夸特羅
 title_original: Cuatro
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 待確認
-playing_method: 撥弦／刷弦／撥片
+playing_method: 抱持四弦琴身，以手指或撥片刷奏和弦
 interface_tags: 撥片
 region_culture: 美洲
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

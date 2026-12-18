@@ -6,7 +6,7 @@ title_zh: 阿爾胡爾雙管
 title_original: Arghul
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.22
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口含單簧片吹奏，循環換氣，手指按旋律管指孔
 interface_tags: 風箱
 region_culture: 中東／北非
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

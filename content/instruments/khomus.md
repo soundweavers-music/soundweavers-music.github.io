@@ -6,7 +6,7 @@ title_zh: 克和木斯口弦琴
 title_original: Khomus
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 121.221
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 含於唇齒間，手指撥動簧片，舌與口腔改音色
 interface_tags: 風箱
 region_culture: 亞洲／歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

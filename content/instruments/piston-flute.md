@@ -6,7 +6,7 @@ title_zh: 活塞長笛
 title_original: Piston flute
 family_std: 弦樂器類
 sound_hs: 421.221.312
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 吹哨嘴，推拉內部活塞滑桿改變音高
 interface_tags: 指孔、活塞
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

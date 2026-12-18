@@ -6,7 +6,7 @@ title_zh: 哈克佈雷特敲擊琴
 title_original: Hackbrett
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122-4
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 雙手各持小匙狀琴槌，敲擊梯形琴面上的成組琴弦
 interface_tags: 
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

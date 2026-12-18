@@ -6,7 +6,7 @@ title_zh: 雷貝克弓琴
 title_original: Rebec
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.321-71
-playing_method: 弓擦／輪擦
+playing_method: 持於肩部或膝上，以弓拉奏琴弦
 interface_tags: 弓
 region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

@@ -6,7 +6,7 @@ title_zh: 布祖基琴
 title_original: Bouzouki
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321
-playing_method: 撥弦／刷弦／撥片
+playing_method: 抱住長頸琴身，以撥子撥動鋼弦，左手按品
 interface_tags: 撥片
 region_culture: 中東／歐亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

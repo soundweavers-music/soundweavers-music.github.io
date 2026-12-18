@@ -6,7 +6,7 @@ title_zh: 秦琴
 title_original: Qin Qin
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322
-playing_method: 撥弦／刷弦／撥片
+playing_method: 手指撥三弦，琴品較高，指尖不觸琴板
 interface_tags: 撥片
 region_culture: 亞洲／東亞｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

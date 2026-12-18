@@ -6,7 +6,7 @@ title_zh: 烏克麗麗
 title_original: Ukulele
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.322-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 手指撥奏四條尼龍弦，左手按弦
 interface_tags: 撥片
 region_culture: 大洋洲／夏威夷
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

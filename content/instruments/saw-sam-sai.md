@@ -6,7 +6,7 @@ title_zh: 三弦擦弦琴
 title_original: Saw Sam Sai
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.311
-playing_method: 弓擦／輪擦
+playing_method: 椰殼琴身置膝上，以馬尾弓拉奏三弦
 interface_tags: 弓
 region_culture: 亞洲／歐洲｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

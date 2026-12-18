@@ -6,7 +6,7 @@ title_zh: 迪爾魯巴琴
 title_original: Dilruba
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.321-7
-playing_method: 弓擦／輪擦
+playing_method: 琴身置膝，右手持弓拉最左主弦，左手沿弦滑動
 interface_tags: 弓
 region_culture: 亞洲／歐洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

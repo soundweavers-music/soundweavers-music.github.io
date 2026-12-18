@@ -6,7 +6,7 @@ title_zh: 風鳴琴
 title_original: Aeolian Harp
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 314.122
-playing_method: 撥弦／開放弦共鳴
+playing_method: 置於窗邊，由風吹動琴弦自行發聲，無須人奏
 interface_tags: 
 region_culture: 歐洲／希臘
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

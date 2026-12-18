@@ -6,7 +6,7 @@ title_zh: 管風琴
 title_original: Pipe organ
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 421.222.11+421.222.3+412.1
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 按手鍵盤與腳鍵盤選音，以音栓控制管組
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／希臘
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

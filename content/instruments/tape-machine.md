@@ -6,7 +6,7 @@ title_zh: 磁帶機
 title_original: Tape Machine
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 待確認
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 掛上磁帶迴圈，變速播放與剪接取聲
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

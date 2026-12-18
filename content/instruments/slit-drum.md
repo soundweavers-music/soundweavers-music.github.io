@@ -6,7 +6,7 @@ title_zh: 裂縫鼓
 title_original: Slit drum
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.243
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以棒或槌敲擊裂縫邊緣或舌片發聲
 interface_tags: 
 region_culture: 非洲／大洋洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

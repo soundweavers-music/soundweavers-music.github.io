@@ -6,7 +6,7 @@ title_zh: 哈撥琴
 title_original: Harpejji
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 置於支架，雙手十指點弦按弦，指板橫全音縱半音
 interface_tags: 
 region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

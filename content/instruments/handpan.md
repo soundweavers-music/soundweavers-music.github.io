@@ -6,7 +6,7 @@ title_zh: 手碟
 title_original: Handpan / Hang / Hank Drum / Pantam
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 111.2
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 以雙手手指拍擊中心與周圍音區，下方開口共鳴
 interface_tags: 撥片
 region_culture: 歐洲／瑞士／全球現代
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）

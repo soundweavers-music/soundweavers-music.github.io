@@ -6,7 +6,7 @@ title_zh: 板箏
 title_original: Bar zither
 family_std: 弦樂器類
 sound_hs: 311
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 以手或木枝撥動單弦或多弦，藉口腔、葫蘆共鳴
 interface_tags: 弓
 region_culture: 非洲｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

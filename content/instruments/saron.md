@@ -6,7 +6,7 @@ title_zh: 薩隆
 title_original: Saron
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.222
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 坐於地面，以琴槌敲擊青銅音條
 interface_tags: 
 region_culture: 亞洲／東南亞（印尼）
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

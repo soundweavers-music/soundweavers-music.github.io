@@ -6,7 +6,7 @@ title_zh: 口風琴
 title_original: Melodica
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 412.132
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 按壓琴鍵，口含吹嘴吹氣使簧片發聲
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

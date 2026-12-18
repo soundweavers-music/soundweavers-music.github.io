@@ -6,7 +6,7 @@ title_zh: 諧振吉他
 title_original: Resonator guitar
 family_std: 弦樂器類
 sound_hs: 321.322
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 方頸橫放膝上以鋼棒按弦；圓頸抱持以滑棒按弦
 interface_tags: 
 region_culture: 美洲／北美｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

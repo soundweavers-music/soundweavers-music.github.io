@@ -6,7 +6,7 @@ title_zh: 短笛
 title_original: Piccolo
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.121.12-71
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 橫持笛身吹奏，運唇發聲，指法同長笛
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

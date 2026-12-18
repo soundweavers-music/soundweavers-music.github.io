@@ -6,7 +6,7 @@ title_zh: 古箏
 title_original: Guzheng
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 312.22-5
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 以手指或戴指甲撥弦，左手按弦作滑音與顫音
 interface_tags: 
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

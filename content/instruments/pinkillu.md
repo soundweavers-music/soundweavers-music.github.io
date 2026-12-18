@@ -6,7 +6,7 @@ title_zh: 平基優笛
 title_original: Pinkillu
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.211.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 單手持笛按六孔吹奏，另一手敲鼓
 interface_tags: 
 region_culture: 南美洲安地斯（阿根廷西北部、玻利維亞、智利、厄瓜多、秘魯）
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

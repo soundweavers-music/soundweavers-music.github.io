@@ -6,7 +6,7 @@ title_zh: 彈音器
 title_original: Flexatone
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 112.12
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 拇指按放金屬板改變音高，同時搖動手柄使音槌敲擊
 interface_tags: 
 region_culture: 英國／美國
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

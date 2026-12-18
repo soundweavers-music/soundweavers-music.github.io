@@ -6,7 +6,7 @@ title_zh: 馬達爾鼓
 title_original: Madal
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.232
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 坐姿橫置鼓身，雙手掌指同時拍擊兩面
 interface_tags: 
 region_culture: 南亞／尼泊爾
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

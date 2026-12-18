@@ -6,7 +6,7 @@ title_zh: 柳木長笛
 title_original: Willow flute
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.11
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 吹哨口並開閉管端，配合吹氣力度取泛音
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

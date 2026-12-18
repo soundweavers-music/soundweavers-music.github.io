@@ -6,7 +6,7 @@ title_zh: 短簫
 title_original: Danso
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.141.12
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 垂直持笛，口對管端缺口吹氣，手指按孔
 interface_tags: 
 region_culture: 韓國｜單一國家或文化源流
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

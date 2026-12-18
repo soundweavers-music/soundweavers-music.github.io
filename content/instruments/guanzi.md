@@ -6,7 +6,7 @@ title_zh: 管子
 title_original: Guanzi
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.111.2
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口含雙簧片吹氣，手指按放管身指孔奏旋律
 interface_tags: 風箱
 region_culture: 亞洲／中國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

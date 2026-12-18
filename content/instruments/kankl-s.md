@@ -6,7 +6,7 @@ title_zh: 坎克萊琴
 title_original: Kanklės
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122-5
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 置於膝上，以手指或骨、羽管撥片撥弦
 interface_tags: 
 region_culture: 歐洲／立陶宛
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

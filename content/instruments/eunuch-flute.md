@@ -6,7 +6,7 @@ title_zh: 噶噶笛
 title_original: Eunuch flute
 family_std: 弦樂器類
 sound_hs: 242
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 橫持木管，對吹孔唱入，使末端薄膜振動發聲
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

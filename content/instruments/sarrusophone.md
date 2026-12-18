@@ -6,7 +6,7 @@ title_zh: 薩魯管
 title_original: Sarrusophone
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.112
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 含雙簧吹口，按薩克斯風式指法吹奏
 interface_tags: 風箱
 region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

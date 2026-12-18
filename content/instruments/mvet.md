@@ -6,7 +6,7 @@ title_zh: Mvet（暫譯）
 title_original: Mvet
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 311
-playing_method: 撥弦／開放弦共鳴
+playing_method: 橫放胸前，手指撥弦，手臂開閉葫蘆共鳴孔
 interface_tags: 
 region_culture: 非洲中部｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

@@ -6,7 +6,7 @@ title_zh: 魯特豎琴
 title_original: Harp lute
 family_std: 弦樂器類
 sound_hs: 323-5
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 撥動十二條腸弦，按拇指鍵使弦壓向琴格升高半音
 interface_tags: 
 region_culture: 歐洲（英國）｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

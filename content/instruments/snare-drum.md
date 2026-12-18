@@ -6,7 +6,7 @@ title_zh: 小鼓
 title_original: Snare drum
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.212.11
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 以鼓棒或刷棒敲擊上鼓面，響弦發聲
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

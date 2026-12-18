@@ -6,7 +6,7 @@ title_zh: 費爾萊特CMI
 title_original: Fairlight CMI
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 544
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 以鍵盤觸發取樣，用光筆在螢幕上調整起音、延音與衰減
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 澳洲／全球取樣器文化
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

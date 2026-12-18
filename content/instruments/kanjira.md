@@ -6,7 +6,7 @@ title_zh: 坎吉拉鼓
 title_original: Kanjira
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.311
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 右手掌指擊鼓面，左手扶框並按壓外緣改變音高
 interface_tags: 
 region_culture: 南印度／印度
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

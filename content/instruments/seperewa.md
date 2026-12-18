@@ -6,7 +6,7 @@ title_zh: 塞佩雷瓦琴
 title_original: Seperewa
 family_std: 豎琴、里拉與開放弦樂器
 sound_hs: 323-5
-playing_method: 撥弦／開放弦共鳴
+playing_method: 多以大拇指撥弦，偶以食指或中指掃弦
 interface_tags: 
 region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

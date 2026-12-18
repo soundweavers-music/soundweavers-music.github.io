@@ -6,7 +6,7 @@ title_zh: 奎卡鼓
 title_original: Cuíca
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 231.11
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 鼓夾於腋下，一手摩擦鼓內木棒，一手按壓鼓皮變音
 interface_tags: 
 region_culture: 美洲／巴西
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

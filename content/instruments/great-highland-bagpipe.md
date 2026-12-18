@@ -6,7 +6,7 @@ title_zh: 大高地風笛
 title_original: Great Highland Bagpipe
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.112-7+422.22-62
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口吹氣入風袋，以手臂壓袋，雙手按旋律管指孔
 interface_tags: 風箱
 region_culture: 歐洲／英國（蘇格蘭）｜單一國家或文化源流
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

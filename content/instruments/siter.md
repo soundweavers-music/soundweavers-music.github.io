@@ -6,7 +6,7 @@ title_zh: 西特爾
 title_original: Siter
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 314.122
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 以拇指甲撥弦，雙手手指制音修飾
 interface_tags: 
 region_culture: 亞洲／印尼
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

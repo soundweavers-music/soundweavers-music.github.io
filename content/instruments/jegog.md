@@ -6,7 +6,7 @@ title_zh: 傑歌克
 title_original: Jegog
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.232
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以木或橡膠槌敲擊竹製琴鍵，巨型者由兩人交替演奏
 interface_tags: 
 region_culture: 印尼巴厘島｜單一地區／文化圈
 listening_sound_tags: 低頻竹聲、集體律動、巨大共鳴｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

@@ -6,7 +6,7 @@ title_zh: Luntang（暫譯）
 title_original: Luntang
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.212
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 敲擊水平懸掛的木條邊緣，可兩人分坐兩側
 interface_tags: 
 region_culture: 菲律賓／東南亞｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

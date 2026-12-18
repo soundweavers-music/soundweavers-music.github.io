@@ -6,7 +6,7 @@ title_zh: 錫塔琴
 title_original: Sitar
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321
-playing_method: 撥弦／刷弦／撥片
+playing_method: 右手撥彈主弦，左手按可移動弧形高品
 interface_tags: 撥片
 region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

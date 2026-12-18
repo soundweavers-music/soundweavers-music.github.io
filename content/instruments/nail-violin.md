@@ -6,7 +6,7 @@ title_zh: 釘子提琴
 title_original: Nail violin
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 131.21
-playing_method: 弓擦／輪擦
+playing_method: 以粗黑馬尾弓摩擦半圓板上長短不一的釘子
 interface_tags: 弓
 region_culture: 德國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

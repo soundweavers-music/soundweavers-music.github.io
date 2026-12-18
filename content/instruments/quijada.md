@@ -6,7 +6,7 @@ title_zh: 顎骨刮
 title_original: Quijada
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 112.211
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 一手握頜骨，以手或木棒敲擊、刮奏另一端
 interface_tags: 
 region_culture: 美洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

@@ -6,7 +6,7 @@ title_zh: 德西馬琴
 title_original: Dulcimer
 family_std: 弦樂器類
 sound_hs: 3
-playing_method: 撥弦／擦弦／擊弦
+playing_method: 平放琴身，雙手各持小槌敲擊多條弦
 interface_tags: 
 region_culture: 中東｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

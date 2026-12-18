@@ -6,7 +6,7 @@ title_zh: 鼓（日本）
 title_original: Tsuzumi
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.24
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 以手擊打沙漏形鼓面，並擠壓繩索變音
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 能樂節奏、乾亮高音、身體張力｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）

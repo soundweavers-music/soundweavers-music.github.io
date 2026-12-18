@@ -6,7 +6,7 @@ title_zh: 古鈸
 title_original: Crotales
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 111.22
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 以硬槌敲擊小金屬圓盤，亦可互擊或弓拉
 interface_tags: 
 region_culture: 歐洲｜跨文化／古典與現代
 listening_sound_tags: 高亮泛音、星點音色、樂團空間｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

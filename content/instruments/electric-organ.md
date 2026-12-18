@@ -6,7 +6,7 @@ title_zh: 電子琴
 title_original: Electric Organ
 family_std: 鍵盤介面、風箱、電子與取樣
 sound_hs: 52
-playing_method: 按鍵／風箱／電控／取樣
+playing_method: 雙手彈奏手鍵盤，腳踩踏板，拉桿混合不同泛音
 interface_tags: 鍵盤／按鍵、風箱
 region_culture: 日本／美國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

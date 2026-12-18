@@ -6,7 +6,7 @@ title_zh: 科爾鼓
 title_original: Khol
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 211.23
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 雙手掌指拍擊一大一小兩面鼓皮
 interface_tags: 
 region_culture: 南亞／印度（奧里薩、西孟加拉、阿薩姆、曼尼普爾）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

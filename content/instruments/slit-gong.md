@@ -6,7 +6,7 @@ title_zh: 裂縫鑼
 title_original: Slit gong
 family_std: 體鳴打擊樂器類
 sound_hs: 111.243
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 以鼓棒敲擊裂縫邊緣或舌片，板體振動
 interface_tags: 
 region_culture: 非洲／大洋洲｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

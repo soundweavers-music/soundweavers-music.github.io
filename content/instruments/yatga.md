@@ -6,7 +6,7 @@ title_zh: 雅託格琴
 title_original: Yatga
 family_std: 齊特琴、箏類、擊弦與鍵盤化弦鳴
 sound_hs: 312.22-5
-playing_method: 撥弦／擊弦／按鍵擊弦
+playing_method: 一端置膝，右手指甲撥弦，左手按弦變音
 interface_tags: 
 region_culture: 蒙古
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

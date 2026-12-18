@@ -6,7 +6,7 @@ title_zh: 巴拉班管
 title_original: Balaban
 family_std: 口簧、自由簧、單簧雙簧與風袋
 sound_hs: 422.121-62
-playing_method: 吹奏／簧片振動／風袋或風箱
+playing_method: 口含雙簧吹奏，臉頰儲氣循環換氣，手指按孔
 interface_tags: 風箱
 region_culture: 阿塞拜疆／伊朗／土耳其
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

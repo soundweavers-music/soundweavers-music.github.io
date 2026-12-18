@@ -6,7 +6,7 @@ title_zh: 鐵舌琴
 title_original: Ikembe
 family_std: 近身體鳴、舌片琴與手奏金屬共鳴
 sound_hs: 122.1
-playing_method: 手敲／拇指撥片／近身共鳴
+playing_method: 以拇指撥動木箱上的鐵製舌片，使舌片振動
 interface_tags: 撥片
 region_culture: 東非／中非｜區域／多國
 listening_sound_tags: 小型金屬舌片、循環節奏、掌心聲音｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

@@ -6,7 +6,7 @@ title_zh: 特波那茲特鼓
 title_original: Teponaztli
 family_std: 小型節奏體鳴、沙鈴、刮器與身體打擊
 sound_hs: 111.2
-playing_method: 搖奏／刮奏／敲擊／身體打擊
+playing_method: 以橡膠頭木槌或鹿角敲擊雙舌片
 interface_tags: 
 region_culture: 拉丁美洲／非洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

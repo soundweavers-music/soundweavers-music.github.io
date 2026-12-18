@@ -6,7 +6,7 @@ title_zh: 古斯拉琴
 title_original: Gusle
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.321-71
-playing_method: 弓擦／輪擦
+playing_method: 夾琴於雙膝間，以馬尾弓垂直拉奏，左手觸弦生泛音
 interface_tags: 弓
 region_culture: 巴爾幹地區｜區域／多國
 listening_sound_tags: 史詩吟唱、低沉獨奏、人聲敘事｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）

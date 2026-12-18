@@ -6,7 +6,7 @@ title_zh: 潘杜裡琴
 title_original: Panduri
 family_std: 魯特琴、短頸長頸撥弦與民謠弦聲
 sound_hs: 321.321-5
-playing_method: 撥弦／刷弦／撥片
+playing_method: 一手按品，另一手撥動三條弦
 interface_tags: 撥片
 region_culture: 喬治亞（高加索）
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

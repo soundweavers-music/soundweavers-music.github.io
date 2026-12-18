@@ -6,7 +6,7 @@ title_zh: 對鈸
 title_original: Clash cymbals
 family_std: 體鳴打擊樂器類
 sound_hs: 111.142
-playing_method: 敲擊／搖晃／撥彈
+playing_method: 雙手各持一片，互相撞擊發聲
 interface_tags: 
 region_culture: 中東／地中海地區｜地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

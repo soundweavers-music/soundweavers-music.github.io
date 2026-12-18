@@ -6,7 +6,7 @@ title_zh: 布加拉布鼓
 title_original: Bougarabou
 family_std: 膜鳴鼓類、框鼓、杯鼓與鼓組
 sound_hs: 21
-playing_method: 手拍／槌擊／皮膜振動
+playing_method: 站立以手拍擊杯形鼓面，早期一手兼用鼓棒
 interface_tags: 
 region_culture: 非洲／西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

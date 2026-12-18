@@ -6,7 +6,7 @@ title_zh: 小提琴
 title_original: Violin
 family_std: 擦弦、輪弦與提琴家族
 sound_hs: 321.322-71
-playing_method: 弓擦／輪擦
+playing_method: 夾於下顎，左手按弦，右手持弓拉奏
 interface_tags: 弓
 region_culture: 歐洲／義大利
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

@@ -6,7 +6,7 @@ title_zh: 寶石角笛
 title_original: Gemshorn
 family_std: 無簧吹管、長音與氣息樂器
 sound_hs: 421.221.4
-playing_method: 吹奏／端吹／橫吹／容器共鳴
+playing_method: 吹氣經直笛式吹口，手指按放角體音孔發聲
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

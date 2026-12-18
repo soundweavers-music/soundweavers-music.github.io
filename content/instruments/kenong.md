@@ -6,7 +6,7 @@ title_zh: 克農鑼
 title_original: Kenong
 family_std: 定音體鳴、材料敲擊與鑼鐘木琴系統
 sound_hs: 111.241.21
-playing_method: 敲擊／搖奏／材料共鳴
+playing_method: 以較高的木槌敲擊側放的鑼面凸鈕
 interface_tags: 
 region_culture: 印尼爪哇島｜單一地區／文化圈
 listening_sound_tags: 句點、段落標記、金屬尾音｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
