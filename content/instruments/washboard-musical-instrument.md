@@ -6,7 +6,7 @@ title_zh: 洗衣板樂器
 title_original: Washboard (musical instrument)
 family_std: 刮器與摩擦體鳴
 sound_hs: 112.25
-playing_method: 刮奏
+playing_method: 以頂針或湯匙柄刮奏金屬波紋面，並可敲擊
 interface_tags: 
 region_culture: 美洲／北美
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

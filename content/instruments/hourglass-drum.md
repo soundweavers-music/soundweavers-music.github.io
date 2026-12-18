@@ -6,7 +6,7 @@ title_zh: 沙漏鼓
 title_original: Hourglass drum
 family_std: 鼓類
 sound_hs: 211.24
-playing_method: 敲擊鼓面
+playing_method: 夾於腋下或手持，敲擊鼓面，同時擠壓繩索改變音高
 interface_tags: 
 region_culture: 多地區
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

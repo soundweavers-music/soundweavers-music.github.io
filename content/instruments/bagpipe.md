@@ -6,7 +6,7 @@ title_zh: 風笛
 title_original: Bagpipe
 family_std: 風笛類
 sound_hs: 422.112+422.22-62
-playing_method: 吹奏／袋管
+playing_method: 口吹吹管或風箱充氣，手臂壓風袋，指按旋律管音孔
 interface_tags: 
 region_culture: 凱爾特地區／蘇格蘭／愛爾蘭
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

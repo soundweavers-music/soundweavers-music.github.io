@@ -6,7 +6,7 @@ title_zh: 牛鈴
 title_original: Cowbell (instrument)
 family_std: 材料敲擊延伸
 sound_hs: 111.242.11
-playing_method: 敲擊
+playing_method: 以鼓棒敲擊鈴身不同部位，持鈴手按壓制音改變音色
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 銅鈸
 title_original: Cymbal
 family_std: 鈸類
 sound_hs: 111.142
-playing_method: 敲擊／對擊
+playing_method: 雙手各持一片銅鈸對擊，或以鼓棒敲擊懸掛鈸面
 interface_tags: 
 region_culture: 亞洲／中東｜地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

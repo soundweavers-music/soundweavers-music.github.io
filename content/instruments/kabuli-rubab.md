@@ -6,7 +6,7 @@ title_zh: 卡布裡魯巴卜琴
 title_original: Kabuli Rubab
 family_std: 短頸魯特琴
 sound_hs: 321.321
-playing_method: 撥弦
+playing_method: 懷抱琴身，左手按弦，右手以撥片或手指撥動旋律弦，其餘持續音弦與共鳴弦共振
 interface_tags: 
 region_culture: 中亞／南亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

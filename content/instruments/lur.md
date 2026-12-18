@@ -6,7 +6,7 @@ title_zh: 盧爾號
 title_original: Lur
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.22
-playing_method: 唇振吹奏
+playing_method: 雙手托持長管，嘴唇振動吹嘴發聲，無指孔靠唇與氣流控音
 interface_tags: 
 region_culture: 歐洲／斯堪地那維亞
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

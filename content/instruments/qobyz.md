@@ -6,7 +6,7 @@ title_zh: 海琴／庫布茲
 title_original: Qobyz
 family_std: 中亞擦弦琴
 sound_hs: 321.321-7
-playing_method: 拉奏
+playing_method: 直持琴身，手指輕觸馬尾弦取音，以弓擦奏
 interface_tags: 弓
 region_culture: 哈薩克｜單一地區／文化圈
 listening_sound_tags: 薩滿傳統、低啞共鳴、身體儀式感｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）

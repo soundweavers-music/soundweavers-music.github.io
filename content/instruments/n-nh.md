@@ -6,7 +6,7 @@ title_zh: 越南二胡
 title_original: Đàn Nhị
 family_std: 越南擦弦琴
 sound_hs: 321.322-71
-playing_method: 拉奏
+playing_method: 琴置腿上直立，一手按弦，另一手持弓在兩弦間拉奏
 interface_tags: 弓
 region_culture: 越南｜單一地區／文化圈
 listening_sound_tags: 細長旋律、民歌語氣、柔性滑音｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）

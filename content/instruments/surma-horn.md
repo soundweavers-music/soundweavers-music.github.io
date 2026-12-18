@@ -6,7 +6,7 @@ title_zh: 蘇爾瑪號
 title_original: Surma-horn
 family_std: 管樂器類
 sound_hs: 422.112
-playing_method: 吹奏
+playing_method: 含住雙簧片吹氣，手指按九至十個指孔演奏半音
 interface_tags: 
 region_culture: 烏克蘭/高加索地區/土耳其
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

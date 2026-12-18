@@ -6,7 +6,7 @@ title_zh: 棒鐘
 title_original: Handchime / Hand Chimes
 family_std: 棒鐘／棒鈴
 sound_hs: 111.231
-playing_method: 搖奏／敲擊
+playing_method: 一手握手柄，搖動或敲擊使外置敲槌撞擊方形管壁
 interface_tags: 
 region_culture: 全球
 listening_sound_tags: 手腕、手掌、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

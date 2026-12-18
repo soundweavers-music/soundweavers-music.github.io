@@ -6,7 +6,7 @@ title_zh: 號角
 title_original: Martinshorn
 family_std: 管樂器類
 sound_hs: 412.132
-playing_method: 吹奏
+playing_method: 只吹氣不需口型，以三枚閥鍵將氣流導向不同號角發聲
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

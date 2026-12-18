@@ -6,7 +6,7 @@ title_zh: 次中音薩魯梭風
 title_original: Tenor sarrusophone
 family_std: 無簧吹管家族
 sound_hs: 422.112
-playing_method: 吹奏
+playing_method: 含雙簧片吹氣，手指按金屬鍵改變音高
 interface_tags: 
 region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

@@ -6,7 +6,7 @@ title_zh: 交叉弦豎琴
 title_original: Cross-strung harp
 family_std: 框架式半音豎琴、交叉弦豎琴
 sound_hs: 322.212.2-5
-playing_method: 雙手手指撥弦
+playing_method: 雙手手指撥動交叉的兩排琴弦，奏出半音
 interface_tags: 無踏板、無調音機械
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

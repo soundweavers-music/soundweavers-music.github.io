@@ -6,7 +6,7 @@ title_zh: 高音雙簧管
 title_original: Piccolo oboe
 family_std: 管樂器類
 sound_hs: 422.112-71
-playing_method: 吹奏
+playing_method: 吹氣振動雙簧片，手指按鍵改變音高
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

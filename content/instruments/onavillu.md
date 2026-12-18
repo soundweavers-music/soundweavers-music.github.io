@@ -6,7 +6,7 @@ title_zh: Onavillu（暫譯）
 title_original: Onavillu
 family_std: 樂弓／棒齊特琴
 sound_hs: 311.1
-playing_method: 以細竹棒擊弦
+playing_method: 一手持弓形琴，以細竹棒敲擊竹弦，另一手按弦改變音高
 interface_tags: 擊弦小棒（移除弓介面）
 region_culture: 印度／南亞｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

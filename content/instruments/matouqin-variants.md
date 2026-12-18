@@ -6,7 +6,7 @@ title_zh: 馬頭琴
 title_original: Matouqin Variants
 family_std: 擦弦延伸與地方提琴
 sound_hs: 3
-playing_method: 弓擦
+playing_method: 琴箱置兩腿間，一手按弦，另一手自下方握馬尾弓拉奏兩弦
 interface_tags: 弓
 region_culture: 亞洲／蒙古
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

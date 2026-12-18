@@ -6,7 +6,7 @@ title_zh: 小西奧爾博琴
 title_original: Tiorbino
 family_std: 小型西奧爾博琴、長頸碗背魯特琴
 sound_hs: 321.321-5
-playing_method: 手指撥弦
+playing_method: 懷抱琴身，以手指撥動長頸上的弦組，另手按弦
 interface_tags: 指板、雙琴頭
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

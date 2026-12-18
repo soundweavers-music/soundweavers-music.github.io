@@ -6,7 +6,7 @@ title_zh: 能管
 title_original: Nōkan
 family_std: 日本橫笛／能樂吹管
 sound_hs: 4
-playing_method: 吹奏
+playing_method: 橫持竹笛，氣流吹過橢圓吹口邊稜，手指按七指孔奏音
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 細窄高音、戲劇張力、幽微間隔｜一口氣走過山谷（無簧吹管、長音與氣息樂器）

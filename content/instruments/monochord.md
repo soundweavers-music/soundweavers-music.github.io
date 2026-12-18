@@ -6,7 +6,7 @@ title_zh: 單弦樂器
 title_original: Monochord
 family_std: 單弦實驗／古樂器
 sound_hs: 314.122
-playing_method: 撥奏／測音
+playing_method: 撥動單弦，移動可移琴橋改變弦長，測量音程與比例
 interface_tags: 
 region_culture: 歐洲／希臘｜歷史文化圈
 listening_sound_tags: 比例、泛音、聲學實驗｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

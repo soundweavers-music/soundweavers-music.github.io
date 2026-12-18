@@ -6,7 +6,7 @@ title_zh: 阿哈迪恩琴
 title_original: Ahardin
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 311.111
-playing_method: 撥弦
+playing_method: 弓身貼地，葫蘆作共鳴箱，左手按弦，右手拇指與食指撥弦
 interface_tags: 弓
 region_culture: 非洲西部｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

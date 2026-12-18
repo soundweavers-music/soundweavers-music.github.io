@@ -6,7 +6,7 @@ title_zh: 警報器
 title_original: Siren (noisemaker)
 family_std: 無簧吹管家族
 sound_hs: 412.21
-playing_method: 吹奏
+playing_method: 以手搖或氣流帶動穿孔轉盤，切斷氣流發出聲響
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

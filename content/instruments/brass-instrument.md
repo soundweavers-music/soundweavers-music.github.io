@@ -6,7 +6,7 @@ title_zh: 銅管樂器
 title_original: Brass instrument
 family_std: 無簧吹管家族
 sound_hs: 423
-playing_method: 吹奏
+playing_method: 嘴唇振動吹嘴，雙手指按閥或拉滑管改變管長與音高
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

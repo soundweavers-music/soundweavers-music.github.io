@@ -6,7 +6,7 @@ title_zh: 坦博拉鼓
 title_original: Tambora Dominicana
 family_std: 雙面鼓
 sound_hs: 2
-playing_method: 槌＋手
+playing_method: 以手掌與手指拍擊鼓面，並敲擊鼓框作節奏
 interface_tags: 
 region_culture: 非洲／中東｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

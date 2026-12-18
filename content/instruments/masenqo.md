@@ -6,7 +6,7 @@ title_zh: 馬辛可琴
 title_original: Masenqo
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 321.311
-playing_method: 撥弦
+playing_method: 琴腳靠膝直立，一手輕觸弦上半部按音，另一手持弓拉奏
 interface_tags: 
 region_culture: 非洲之角（厄立特里亞、衣索比亞）｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

@@ -6,7 +6,7 @@ title_zh: 羊角號
 title_original: Shofar
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.2
-playing_method: 唇振吹奏
+playing_method: 嘴唇振動號口吹氣，由唇形與氣流變化音高
 interface_tags: 
 region_culture: 中東
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

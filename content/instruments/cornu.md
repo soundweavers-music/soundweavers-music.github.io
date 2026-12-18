@@ -6,7 +6,7 @@ title_zh: 科爾奴號
 title_original: Cornu
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.22
-playing_method: 唇振吹奏
+playing_method: 肩承彎管，左手扶持，右手將吹嘴貼唇振動吹奏
 interface_tags: 
 region_culture: 歐洲／古羅馬
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

@@ -6,7 +6,7 @@ title_zh: 鋼鼓（Steel drum）
 title_original: Steel drum
 family_std: 鼓類
 sound_hs: 2
-playing_method: 敲擊鼓面
+playing_method: 雙手持橡膠頭鼓棒，敲擊鼓面上各音區板面
 interface_tags: 
 region_culture: 美洲／加勒比｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

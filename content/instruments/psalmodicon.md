@@ -6,7 +6,7 @@ title_zh: 詩篇琴
 title_original: Psalmodicon
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 314.122
-playing_method: 撥弦
+playing_method: 左手沿半音指板按弦，右手以弓或手指撥拉琴弦
 interface_tags: 
 region_culture: 斯堪地那維亞｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

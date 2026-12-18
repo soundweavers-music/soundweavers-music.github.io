@@ -6,7 +6,7 @@ title_zh: 牛吼器
 title_original: Bullroarer (music)
 family_std: 旋轉自由氣鳴
 sound_hs: 412.22
-playing_method: 繫繩甩動旋轉
+playing_method: 手握長繩甩動木片，讓木片繞繩旋轉發出低鳴
 interface_tags: 繩索、手持
 region_culture: 多地
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

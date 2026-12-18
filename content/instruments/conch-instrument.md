@@ -6,7 +6,7 @@ title_zh: 海螺號
 title_original: Conch (instrument)
 family_std: 號角與唇振家族
 sound_hs: 423.11
-playing_method: 吹奏
+playing_method: 以唇振動吹響海螺殼，靠氣流與唇張力吹泛音
 interface_tags: 
 region_culture: 太平洋島嶼國家／南美洲／南亞地區
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

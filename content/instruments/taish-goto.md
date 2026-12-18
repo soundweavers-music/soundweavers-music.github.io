@@ -6,7 +6,7 @@ title_zh: 大正琴
 title_original: Taishōgoto
 family_std: 鍵盤化齊特琴
 sound_hs: 314.122-8
-playing_method: 按鍵＋撥奏
+playing_method: 左手按鍵改變音高，右手以撥片撥動金屬弦
 interface_tags: 鍵盤／按鍵
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 簡易按鍵、民間合奏、懷舊旋律｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

@@ -6,7 +6,7 @@ title_zh: 阿夫洛斯管
 title_original: Aulos
 family_std: 古希臘雙管簧管
 sound_hs: 4
-playing_method: 吹奏
+playing_method: 口含簧片吹奏雙管，手指按音孔，皮帶撐頰助穩定
 interface_tags: 
 region_culture: 古希臘／地中海｜歷史文化圈
 listening_sound_tags: 雙管交錯、古代劇場與儀式感｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋）

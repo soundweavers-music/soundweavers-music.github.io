@@ -6,7 +6,7 @@ title_zh: 汽笛琴
 title_original: Calliope (music)
 family_std: 管樂器類
 sound_hs: 421.222.11
-playing_method: 吹奏
+playing_method: 以鍵盤或捲筒控制閥門，讓蒸汽吹動多支汽笛發聲
 interface_tags: 
 region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

@@ -6,7 +6,7 @@ title_zh: 短號
 title_original: Cornet
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.232
-playing_method: 唇振吹奏
+playing_method: 唇振杯形吹嘴，手指按活塞閥改變音高，管身圓錐
 interface_tags: 
 region_culture: 歐洲／法國
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

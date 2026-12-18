@@ -6,7 +6,7 @@ title_zh: 蕭姆管
 title_original: Shawm
 family_std: 管樂器類
 sound_hs: 422.112
-playing_method: 吹奏
+playing_method: 嘴唇含住頂端雙簧片吹氣，手指開合音孔
 interface_tags: 
 region_culture: 東地中海地區／西歐｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

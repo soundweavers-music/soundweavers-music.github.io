@@ -6,7 +6,7 @@ title_zh: 狩獵雙簧管
 title_original: Oboe da caccia
 family_std: 管樂器類
 sound_hs: 422.112-71
-playing_method: 吹奏
+playing_method: 嘴唇含雙簧片吹奏，手指按指孔開合改變音高
 interface_tags: 
 region_culture: 歐洲／巴洛克時期歐洲｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

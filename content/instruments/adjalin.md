@@ -6,7 +6,7 @@ title_zh: 阿賈林琴
 title_original: Adjalin
 family_std: 筏形齊特琴
 sound_hs: 313.1-5
-playing_method: 手指撥弦
+playing_method: 琴置腿上，雙手指尖撥彈架在竹枝上的琴弦發聲
 interface_tags: 手指
 region_culture: 非洲西部｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

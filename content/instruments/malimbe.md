@@ -6,7 +6,7 @@ title_zh: 馬林貝琴
 title_original: Malimbe
 family_std: 木琴／xylophone（剛果）
 sound_hs: 111.212
-playing_method: 雙槌敲擊木條
+playing_method: 雙手各持木槌，敲擊成對排列的木條，以兩手分工奏音
 interface_tags: 木槌
 region_culture: 非洲／剛果｜單一地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

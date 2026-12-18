@@ -6,7 +6,7 @@ title_zh: 箱鼓
 title_original: Cajón
 family_std: 鼓類
 sound_hs: 2
-playing_method: 敲擊鼓面
+playing_method: 坐於箱上，雙手手掌與手指拍擊前面板與鼓面
 interface_tags: 
 region_culture: 秘魯｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

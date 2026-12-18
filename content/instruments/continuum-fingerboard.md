@@ -6,7 +6,7 @@ title_zh: 連續指板
 title_original: Continuum Fingerboard
 family_std: 表情控制器
 sound_hs: 5
-playing_method: 觸控滑動
+playing_method: 手指在觸控板滑動按壓，連續改變音高、音色與音量
 interface_tags: 電子控制、觸控
 region_culture: 歐洲｜現代／電子音樂
 listening_sound_tags: 連續音高、壓力表情、身體化電子聲｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）

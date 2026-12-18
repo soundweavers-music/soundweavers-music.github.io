@@ -6,7 +6,7 @@ title_zh: 塔誇普
 title_original: Takuapu
 family_std: 鼓皮與鼓類家族
 sound_hs: 1.11.231
-playing_method: 敲擊鼓面
+playing_method: 雙手握住竹管中段，垂直落地撞擊地面發聲
 interface_tags: 
 region_culture: 南美洲（瓜拉尼人地區）｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

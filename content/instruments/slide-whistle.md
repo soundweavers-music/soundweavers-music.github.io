@@ -6,7 +6,7 @@ title_zh: 滑音哨笛
 title_original: Slide whistle
 family_std: 活塞笛類
 sound_hs: 421.221.312
-playing_method: 吹奏／活塞
+playing_method: 含哨嘴吹氣，同時推拉管內活塞使音高連續滑動
 interface_tags: 活塞
 region_culture: 美洲／北美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

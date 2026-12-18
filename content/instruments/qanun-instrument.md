@@ -6,7 +6,7 @@ title_zh: 卡龍琴
 title_original: Qanun (instrument)
 family_std: 中東與歐亞箱式齊特
 sound_hs: 314.122-6
-playing_method: 撥弦
+playing_method: 平置膝上，雙手各持撥片或指甲撥動多組弦
 interface_tags: 
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

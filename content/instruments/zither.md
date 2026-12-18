@@ -6,7 +6,7 @@ title_zh: 齊特琴
 title_original: Zither
 family_std: 齊特琴
 sound_hs: 3
-playing_method: 撥奏
+playing_method: 平放琴身，以手指或撥子撥動旋律弦與伴奏弦
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 室內沙龍、分列弦群、細緻和聲｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）

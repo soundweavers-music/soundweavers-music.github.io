@@ -6,7 +6,7 @@ title_zh: 加羅笛
 title_original: Galoubet
 family_std: 端吹笛
 sound_hs: 4
-playing_method: 端吹
+playing_method: 單手按三孔吹奏，另一手同時敲擊塔博鼓等打擊樂器
 interface_tags: 
 region_culture: 歐洲／法國
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

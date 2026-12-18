@@ -6,7 +6,7 @@ title_zh: 刮瓜
 title_original: Güiro
 family_std: 刮器與摩擦體鳴
 sound_hs: 112.23
-playing_method: 刮奏
+playing_method: 手持刮瓜，以短棒或帶齒刮棒來回刮擦表面坑紋
 interface_tags: 
 region_culture: 拉丁美洲／加勒比海
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

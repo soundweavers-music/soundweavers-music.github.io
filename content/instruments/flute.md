@@ -6,7 +6,7 @@ title_zh: 長笛
 title_original: Flute
 family_std: 邊稜音樂器、長笛類
 sound_hs: 421
-playing_method: 吹奏／橫吹
+playing_method: 橫持笛身，氣流吹過側面吹口邊稜，手指按鍵開合音孔
 interface_tags: 
 region_culture: 多地
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

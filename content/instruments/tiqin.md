@@ -6,7 +6,7 @@ title_zh: 提琴
 title_original: Tiqin
 family_std: 胡琴、尖杆擦弦樂器
 sound_hs: 321.31-71
-playing_method: 弓擦雙弦
+playing_method: 琴筒置於腿上，弓毛穿於兩弦間擦奏，左手按弦
 interface_tags: 弓
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

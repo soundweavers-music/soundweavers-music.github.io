@@ -6,7 +6,7 @@ title_zh: 擂琴
 title_original: Leiqin
 family_std: 胡琴支系
 sound_hs: 3
-playing_method: 弓擦
+playing_method: 坐姿置琴於腿，琴身垂直，一手按弦，另一手持弓拉奏兩弦
 interface_tags: 弓
 region_culture: 亞洲／歐洲｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

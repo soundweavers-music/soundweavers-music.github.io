@@ -6,7 +6,7 @@ title_zh: 脛骨號
 title_original: Kangling
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.11
-playing_method: 唇振吹奏
+playing_method: 手持骨管，嘴唇抵吹口振動發聲，無指孔靠唇與氣流控音
 interface_tags: 
 region_culture: 亞洲／西藏／藏傳佛教
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

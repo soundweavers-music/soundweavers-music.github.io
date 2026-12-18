@@ -6,7 +6,7 @@ title_zh: 牛鈴組
 title_original: Almglocken
 family_std: 定音牛鈴
 sound_hs: 111.242.11
-playing_method: 敲擊
+playing_method: 手持牛鈴或以槌敲擊鈴身，持鈴手可按壓制音改變音色
 interface_tags: 
 region_culture: 阿爾卑斯地區｜單一地區／文化圈
 listening_sound_tags: 山地鈴聲、定音打擊、明亮群聲｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

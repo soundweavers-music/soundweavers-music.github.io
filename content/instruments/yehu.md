@@ -6,7 +6,7 @@ title_zh: 椰胡
 title_original: Yehu
 family_std: 胡琴支系
 sound_hs: 3
-playing_method: 弓擦
+playing_method: 琴筒置腿上，弓毛穿於兩弦間擦奏，左手按弦
 interface_tags: 弓
 region_culture: 亞洲／歐洲｜地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

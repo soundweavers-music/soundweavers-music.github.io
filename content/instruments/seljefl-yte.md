@@ -6,7 +6,7 @@ title_zh: 柳笛
 title_original: Seljefløyte
 family_std: 柳木泛音笛
 sound_hs: 421.221.11
-playing_method: 吹奏
+playing_method: 對吹口吹氣，以氣流強弱與手指開合管端奏泛音
 interface_tags: 
 region_culture: 挪威｜單一地區／文化圈
 listening_sound_tags: 自然材料、泛音列、北方牧歌感｜一口氣走過山谷（無簧吹管、長音與氣息樂器）

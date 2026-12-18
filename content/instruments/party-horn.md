@@ -6,7 +6,7 @@ title_zh: 吹捲笛
 title_original: Party horn
 family_std: 管樂器類
 sound_hs: 412.131
-playing_method: 吹奏
+playing_method: 嘴唇含住吹嘴直接吹氣，紙管展開發聲
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

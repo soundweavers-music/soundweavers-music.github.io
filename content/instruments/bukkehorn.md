@@ -6,7 +6,7 @@ title_zh: 挪威羊角號
 title_original: Bukkehorn
 family_std: 山羊角號
 sound_hs: 423.1
-playing_method: 唇振吹奏
+playing_method: 唇振吹嘴吹山羊角，部分形制以手指按音孔奏旋律
 interface_tags: 
 region_culture: 挪威｜單一地區／文化圈
 listening_sound_tags: 牧羊、山地訊號、粗樸氣息｜吹向遠方的號角（唇振氣鳴、天然號角與銅管）

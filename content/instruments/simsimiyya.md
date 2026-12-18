@@ -6,7 +6,7 @@ title_zh: 西姆西米亞琴
 title_original: Simsimiyya
 family_std: 里拉琴
 sound_hs: 3
-playing_method: 撥奏
+playing_method: 雙手托持琴身，以手指或撥片撥動張於琴箱的弦
 interface_tags: 
 region_culture: 埃及／紅海沿岸｜區域／港口文化
 listening_sound_tags: 港口歌唱、開放弦、群體合唱｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）

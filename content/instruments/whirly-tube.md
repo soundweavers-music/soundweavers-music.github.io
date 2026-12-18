@@ -6,7 +6,7 @@ title_zh: 旋轉管
 title_original: Whirly tube
 family_std: 無簧吹管家族
 sound_hs: 412.22
-playing_method: 吹奏
+playing_method: 手持軟管一端繞圈旋轉，轉速越快音高越高
 interface_tags: 
 region_culture: 美洲／北美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

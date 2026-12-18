@@ -6,7 +6,7 @@ title_zh: 法竹
 title_original: Hocchiku
 family_std: 無簧吹管家族
 sound_hs: 421.111.12
-playing_method: 吹奏
+playing_method: 雙手豎持竹管，氣流吹過頂端吹口邊稜，手指按前四後一孔
 interface_tags: 
 region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

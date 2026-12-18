@@ -6,7 +6,7 @@ title_zh: 動物號角
 title_original: Animal Horn
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.2
-playing_method: 唇振吹奏
+playing_method: 以唇振動吹入角尖開孔，靠氣流與唇張力奏泛音
 interface_tags: 
 region_culture: 中東／歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

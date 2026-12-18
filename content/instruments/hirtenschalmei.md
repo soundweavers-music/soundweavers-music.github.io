@@ -6,7 +6,7 @@ title_zh: 牧羊人雙簧管
 title_original: Hirtenschalmei
 family_std: 簧片樂器家族
 sound_hs: 422.111
-playing_method: 吹奏
+playing_method: 含住帶帽雙簧片吹氣，手指按指孔開合改變音高
 interface_tags: 
 region_culture: 中世紀法國／西歐｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

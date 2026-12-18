@@ -6,7 +6,7 @@ title_zh: 低音單簧管
 title_original: Bass clarinet
 family_std: 低音單簧管類
 sound_hs: 422.211.2-71
-playing_method: 吹奏／單簧片
+playing_method: 含單簧片吹嘴吹奏，雙手按貝姆指法鍵，肩帶支撐直管
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

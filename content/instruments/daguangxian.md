@@ -6,7 +6,7 @@ title_zh: 大廣弦
 title_original: Daguangxian
 family_std: 胡琴家族、尖柱魯特琴
 sound_hs: 321.31
-playing_method: 弓擦
+playing_method: 琴筒置左大腿，左手按弦，右手持弓擦奏兩弦
 interface_tags: 弓
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

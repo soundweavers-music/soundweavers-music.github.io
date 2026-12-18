@@ -6,7 +6,7 @@ title_zh: 三角鐵
 title_original: Triangle (musical instrument)
 family_std: 鈴、響片與小金屬
 sound_hs: 111.211
-playing_method: 搖／擊／碰撞
+playing_method: 以金屬棒敲擊懸掛的三角鐵，並以手指遮音控制餘響
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

@@ -6,7 +6,7 @@ title_zh: 拜占庭里拉琴
 title_original: Byzantine Lyra
 family_std: 擦弦里拉族
 sound_hs: 321.321-71
-playing_method: 拉奏
+playing_method: 直立抱琴，以弓拉三至五弦，指尖從側面觸弦
 interface_tags: 弓
 region_culture: 拜占庭／東地中海｜歷史文化圈
 listening_sound_tags: 古典與宗教音樂脈絡、細長歌唱性｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）

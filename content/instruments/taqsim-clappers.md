@@ -6,7 +6,7 @@ title_zh: 塔克西姆響板
 title_original: Taqsim Clappers
 family_std: 手持響板
 sound_hs: 1
-playing_method: 敲擊
+playing_method: 一手持一副鐵鈸，手腕開合相擊（內文實為 qraqeb，待釐清）
 interface_tags: 
 region_culture: 中東／北非｜區域／多國
 listening_sound_tags: 短促節奏、舞蹈提示、手勢聲音｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）

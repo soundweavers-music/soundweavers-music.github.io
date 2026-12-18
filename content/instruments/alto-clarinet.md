@@ -6,7 +6,7 @@ title_zh: 中音單簧管
 title_original: Alto clarinet
 family_std: 管樂器類
 sound_hs: 422.211.2
-playing_method: 吹奏
+playing_method: 以單簧片吹嘴吹奏，雙手按鍵孔，掛肩帶支撐彎頸管身
 interface_tags: 
 region_culture: 歐洲／德國｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

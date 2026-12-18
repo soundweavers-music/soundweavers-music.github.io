@@ -6,7 +6,7 @@ title_zh: 利通古里拉琴
 title_original: Litungu
 family_std: 東非里拉琴
 sound_hs: 3
-playing_method: 撥奏
+playing_method: 雙手持琴，以手指撥動七條琴弦，木製共鳴箱放大聲音
 interface_tags: 
 region_culture: 肯亞｜單一地區／文化圈
 listening_sound_tags: 民歌敘事、開放弦、手邊循環｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）

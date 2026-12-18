@@ -6,7 +6,7 @@ title_zh: 共鳴吉他
 title_original: Resonator
 family_std: 電聲改造樂器家族
 sound_hs: 321.322
-playing_method: 撥弦
+playing_method: 一手按弦或壓滑棒，另一手以手指撥動琴弦
 interface_tags: 
 region_culture: 多地｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

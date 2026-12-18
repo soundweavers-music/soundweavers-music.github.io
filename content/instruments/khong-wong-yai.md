@@ -6,7 +6,7 @@ title_zh: 大鑼圈
 title_original: Khong Wong Yai
 family_std: 鑼圈旋律樂器
 sound_hs: 1
-playing_method: 敲擊
+playing_method: 坐於鑼圈中央，雙手持槌敲擊十六面凸心鑼，奏骨架旋律
 interface_tags: 
 region_culture: 泰國｜單一地區／文化圈
 listening_sound_tags: 環形音列、宮廷合奏、旋律骨架｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

@@ -6,7 +6,7 @@ title_zh: 手持響鈸
 title_original: Bock-a-da-bock
 family_std: 鑼鐘與金屬敲擊家族
 sound_hs: 111.142
-playing_method: 雙手持鈸合擊
+playing_method: 一手各持一組小鈸，雙手像響板般對擊發聲
 interface_tags: 
 region_culture: 南美洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

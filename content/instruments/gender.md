@@ -6,7 +6,7 @@ title_zh: 甘美蘭鐵琴
 title_original: Gendér
 family_std: 金屬片與鍵板
 sound_hs: 111.222
-playing_method: 槌擊
+playing_method: 雙手各持木製琴槌，敲擊懸於共鳴管上的金屬條
 interface_tags: 
 region_culture: 亞洲／東南亞（印尼）
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

@@ -6,7 +6,7 @@ title_zh: 半音小號
 title_original: Chromatic trumpet
 family_std: 管樂器類
 sound_hs: 4
-playing_method: 吹奏
+playing_method: 雙唇在號嘴振動，手指按三個活塞閥改變音高
 interface_tags: 
 region_culture: 中東／地中海地區｜地區／文化圈
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

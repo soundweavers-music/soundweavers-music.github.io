@@ -6,7 +6,7 @@ title_zh: 水鍵琴（玻璃琴別名）
 title_original: Hydrodaktulopsychicharmonica
 family_std: 管樂器類
 sound_hs: 133.2
-playing_method: 吹奏
+playing_method: 濕潤手指摩擦大小不一的玻璃杯緣，以踏板轉動杯組
 interface_tags: 
 region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

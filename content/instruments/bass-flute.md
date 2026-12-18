@@ -6,7 +6,7 @@ title_zh: 低音長笛
 title_original: Bass Flute
 family_std: 管弦木管親族
 sound_hs: 421.121.12
-playing_method: 橫吹
+playing_method: 橫持管身，嘴對J形吹口送氣，雙手按鍵改變音高
 interface_tags: 
 region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

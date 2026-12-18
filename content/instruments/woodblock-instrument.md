@@ -6,7 +6,7 @@ title_zh: 響木
 title_original: Woodblock (instrument)
 family_std: 木魚／木塊
 sound_hs: 1
-playing_method: 敲擊
+playing_method: 以鼓棒敲擊木塊表面，也可換軟槌或硬槌改變音色
 interface_tags: 
 region_culture: 西方／歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

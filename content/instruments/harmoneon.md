@@ -6,7 +6,7 @@ title_zh: 和聲手風琴
 title_original: Harmoneon
 family_std: 風箱與自由簧家族
 sound_hs: 412.132
-playing_method: 吹奏
+playing_method: 雙手按鈕鍵盤，開合風箱送氣振動自由簧片發聲
 interface_tags: 
 region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）

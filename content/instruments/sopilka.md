@@ -6,7 +6,7 @@ title_zh: 索皮爾卡笛
 title_original: Sopilka
 family_std: 縱笛／民俗吹管
 sound_hs: 421.111-12
-playing_method: 吹奏
+playing_method: 笛端抵唇吹氣，手指開合六至十個指孔改變音高
 interface_tags: 
 region_culture: 烏克蘭｜單一地區／文化圈
 listening_sound_tags: 手指孔位、清亮旋律、牧歌感｜一口氣走過山谷（無簧吹管、長音與氣息樂器）

@@ -6,7 +6,7 @@ title_zh: 四胡
 title_original: Sihu
 family_std: 胡琴支系
 sound_hs: 321.313-71
-playing_method: 弓擦
+playing_method: 琴筒置膝上，右手持馬尾弓同時擦奏兩對弦
 interface_tags: 弓
 region_culture: 亞洲／中國／蒙古
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）

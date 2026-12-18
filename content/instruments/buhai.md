@@ -6,7 +6,7 @@ title_zh: 布海河
 title_original: Buhai
 family_std: 摩擦鼓
 sound_hs: 2
-playing_method: 摩擦發聲
+playing_method: 一手固定木筒，另一手以濕手摩擦穿過鼓膜的馬毛束發聲，可敲鼓身打節奏
 interface_tags: 
 region_culture: 羅馬尼亞｜單一地區／文化圈
 listening_sound_tags: 低鳴、冬季儀式、動物般的吼聲｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）

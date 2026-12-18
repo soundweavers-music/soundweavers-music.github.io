@@ -6,7 +6,7 @@ title_zh: 荷索沙鈴
 title_original: Hosho (instrument)
 family_std: 種子與葫蘆沙鈴
 sound_hs: 112.13
-playing_method: 搖奏
+playing_method: 雙手各握一只種子葫蘆，搖動使種子撞擊葫蘆內壁
 interface_tags: 
 region_culture: 非洲／南非
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

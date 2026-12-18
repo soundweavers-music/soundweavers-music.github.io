@@ -6,7 +6,7 @@ title_zh: 豎琴吉他
 title_original: Harp guitar
 family_std: 混合開放弦樂器
 sound_hs: 321.322
-playing_method: 撥奏
+playing_method: 一手按指板琴弦，另一手撥奏琴弦與未按壓的開放低音弦
 interface_tags: 
 region_culture: 歐洲／美國｜跨文化／現代
 listening_sound_tags: 吉他和低音開放弦的交錯空間｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）

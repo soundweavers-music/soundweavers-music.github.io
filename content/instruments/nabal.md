@@ -6,7 +6,7 @@ title_zh: 拿八
 title_original: Nabal
 family_std: 韓國長號角
 sound_hs: 4
-playing_method: 唇振吹奏
+playing_method: 待查證：條目內容為聖經人物，樂器資料待確認
 interface_tags: 
 region_culture: 韓國｜單一地區／文化圈
 listening_sound_tags: 宮廷／軍樂、遠距信號、儀式感｜吹向遠方的號角（唇振氣鳴、天然號角與銅管）

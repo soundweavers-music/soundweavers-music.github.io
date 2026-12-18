@@ -6,7 +6,7 @@ title_zh: 軍號
 title_original: Bugle
 family_std: 唇振氣鳴、天然號角與銅管
 sound_hs: 423.121.22
-playing_method: 唇振吹奏
+playing_method: 唇振吹嘴，靠唇張力與氣流在無閥管上吹出泛音
 interface_tags: 活塞
 region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

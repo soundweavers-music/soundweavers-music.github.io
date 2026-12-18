@@ -6,7 +6,7 @@ title_zh: 木管號
 title_original: Cornett / Zink
 family_std: 木製號角／銅管交界
 sound_hs: 423.212
-playing_method: 唇振＋指孔
+playing_method: 唇振杯形吹嘴，手指按六個指孔與拇指孔改變音高
 interface_tags: 指孔
 region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）

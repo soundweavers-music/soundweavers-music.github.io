@@ -6,7 +6,7 @@ title_zh: 熱瓦甫
 title_original: Rubab (instrument)
 family_std: 撥弦地域分支
 sound_hs: 321.321-6
-playing_method: 撥弦
+playing_method: 多以手指或撥片撥弦，左手按頸；喀布爾型同為撥奏
 interface_tags: 
 region_culture: 中亞／南亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

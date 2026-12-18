@@ -6,7 +6,7 @@ title_zh: 鑼王
 title_original: Gong Ageng
 family_std: 大型懸鑼
 sound_hs: 1
-playing_method: 敲擊
+playing_method: 以軟槌敲擊懸於架上的大青銅鑼中央鑼心
 interface_tags: 
 region_culture: 印尼爪哇與巴厘
 listening_sound_tags: 段落終點、低頻回聲、儀式重量｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）

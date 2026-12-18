@@ -6,7 +6,7 @@ title_zh: 瓦卡
 title_original: Huaca (instrument)
 family_std: 無簧吹管家族
 sound_hs: 4
-playing_method: 吹奏
+playing_method: 雙手捧持陶笛，氣流吹過哨口邊稜，手指開合指孔變音
 interface_tags: 指孔
 region_culture: 義大利｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

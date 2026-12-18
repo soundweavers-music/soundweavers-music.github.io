@@ -6,7 +6,7 @@ title_zh: 坎布什琴
 title_original: Cümbüş
 family_std: 金屬共鳴魯特琴
 sound_hs: 3
-playing_method: 撥奏
+playing_method: 抱金屬碗琴身，左手按弦，右手以撥片彈撥無品琴頸
 interface_tags: 
 region_culture: 土耳其｜單一地區／文化圈
 listening_sound_tags: 金屬亮聲、民間歌唱與街頭能量｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）

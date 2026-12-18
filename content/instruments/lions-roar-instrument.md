@@ -6,7 +6,7 @@ title_zh: 獅子吼
 title_original: Lion's roar (instrument)
 family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 待確認
-playing_method: 搖奏／敲擊
+playing_method: 一手拉緊塗松香的繩線，另一手以粗布摩擦使鼓膜振動
 interface_tags: 
 region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

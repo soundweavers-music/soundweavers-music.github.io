@@ -6,7 +6,7 @@ title_zh: 樂鞭
 title_original: Slapstick (musical instrument)
 family_std: 木板體鳴
 sound_hs: 111.12
-playing_method: 拍擊
+playing_method: 雙手各握把手將兩塊木板快速合擊，或單手甩動
 interface_tags: 
 region_culture: 歐洲／劇場｜跨文化／劇場
 listening_sound_tags: 舞台音效、短促強拍、幽默感｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）

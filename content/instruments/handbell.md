@@ -6,7 +6,7 @@ title_zh: 手鐘
 title_original: Handbell
 family_std: 手鐘／手鈴
 sound_hs: 111.242.222
-playing_method: 敲擊／搖奏
+playing_method: 手握彈性手柄，擺動手臂讓內部舌片撞擊鐘壁
 interface_tags: 
 region_culture: 全球
 listening_sound_tags: 手腕、手掌、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

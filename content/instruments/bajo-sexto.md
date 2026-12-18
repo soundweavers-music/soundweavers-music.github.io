@@ -6,7 +6,7 @@ title_zh: 低音六弦琴
 title_original: Bajo sexto
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 321.322-5
-playing_method: 撥弦
+playing_method: 抱琴，左手按琴格，右手以手指或撥片撥刷六組雙弦
 interface_tags: 
 region_culture: 墨西哥｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

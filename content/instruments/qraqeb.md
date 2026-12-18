@@ -6,7 +6,7 @@ title_zh: 卡爾卡巴鐵響板
 title_original: Qraqeb
 family_std: 大型金屬響板
 sound_hs: 1
-playing_method: 手持敲擊
+playing_method: 一手持一副鐵鈸，以手腕開合使鈸片相擊
 interface_tags: 
 region_culture: 摩洛哥｜單一地區／文化圈
 listening_sound_tags: 格納瓦節奏、鐵聲脈動、群體 trance｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）

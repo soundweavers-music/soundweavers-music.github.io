@@ -6,7 +6,7 @@ title_zh: 低音巴松管
 title_original: Contrabassoon
 family_std: 倍低音管類
 sound_hs: 422.112-71
-playing_method: 吹奏／雙簧片
+playing_method: 雙唇包覆大簧片吹奏，雙手按鍵，管身折兩次以腳棒支撐
 interface_tags: 
 region_culture: 歐洲（德國／奧地利）｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）

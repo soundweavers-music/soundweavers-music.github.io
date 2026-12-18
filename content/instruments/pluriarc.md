@@ -6,7 +6,7 @@ title_zh: 多利亞克琴
 title_original: Pluriarc
 family_std: 電聲改造樂器家族
 sound_hs: 321.1
-playing_method: 撥弦
+playing_method: 懷抱琴身，手指撥動多根彎曲琴頸上的各條弦
 interface_tags: 弓
 region_culture: 非洲｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）

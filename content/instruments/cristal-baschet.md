@@ -6,7 +6,7 @@ title_zh: 水晶琴
 title_original: Cristal Baschet
 family_std: 現代玻璃／金屬體鳴
 sound_hs: 131.2
-playing_method: 摩擦／觸奏
+playing_method: 以濕潤手指摩擦玻璃桿，振動經金屬桿與錐體放大
 interface_tags: 
 region_culture: 法國／現代｜單一地區／文化圈
 listening_sound_tags: 透明音場、現代聲音雕塑、長尾音｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）

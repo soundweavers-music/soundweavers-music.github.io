@@ -6,7 +6,7 @@ title_zh: 日本箏
 title_original: Koto (instrument)
 family_std: 箏類／板面齊特
 sound_hs: 312.22-6
-playing_method: 撥弦
+playing_method: 平置琴身，右手前三指戴撥子撥弦，左手按弦與移柱調音
 interface_tags: 
 region_culture: 東亞／日本
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）

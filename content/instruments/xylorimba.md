@@ -6,7 +6,7 @@ title_zh: 木林巴琴
 title_original: Xylorimba
 family_std: 撥弦與抱持弦樂家族
 sound_hs: 111.21
-playing_method: 雙槌敲擊
+playing_method: 雙手各持琴槌，敲擊排列如鍵盤的木條發聲
 interface_tags: 
 region_culture: 非洲｜地區／文化圈
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）

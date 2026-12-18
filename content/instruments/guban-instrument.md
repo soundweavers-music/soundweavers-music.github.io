@@ -6,7 +6,7 @@ title_zh: 鼓板
 title_original: Guban (instrument)
 family_std: 鼓皮與鼓類家族
 sound_hs: 待確認
-playing_method: 敲擊鼓面
+playing_method: 一手持鼓棒敲小鼓，另一手拍合兩片拍板
 interface_tags: 
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）

@@ -6,7 +6,7 @@ title_zh: 莫克塞尼管
 title_original: Moxeño
 family_std: 安地斯長笛
 sound_hs: 4
-playing_method: 端吹
+playing_method: 豎持竹管，嘴唇抵頂端吹口送氣，手指按音孔改變音高
 interface_tags: 
 region_culture: 南美洲／安地斯
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）

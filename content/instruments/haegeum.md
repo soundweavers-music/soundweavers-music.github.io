@@ -6,7 +6,7 @@ title_zh: 奚琴／韓國奚琴
 title_original: Haegeum
 family_std: 韓國擦弦琴
 sound_hs: 3
-playing_method: 拉奏
+playing_method: 琴置膝上垂直持握，以木弓在兩弦間拉奏，手指按弦
 interface_tags: 
 region_culture: 韓國｜單一地區／文化圈
 listening_sound_tags: 細長鼻音、宮廷與民俗情緒｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）

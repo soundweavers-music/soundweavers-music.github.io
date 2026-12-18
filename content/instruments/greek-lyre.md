@@ -6,7 +6,7 @@ title_zh: 希臘里拉琴
 title_original: Greek Lyre
 family_std: 里拉
 sound_hs: 3
-playing_method: 撥弦
+playing_method: 一手持琴，另一手以手指或撥片撥動琴弦
 interface_tags: 
 region_culture: 歐洲（古希臘）
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）

@@ -6,7 +6,7 @@ title_zh: 辛克號／木號
 title_original: Cornett
 family_std: 文藝復興唇振木管
 sound_hs: 423.212
-playing_method: 唇振吹奏
+playing_method: 以杯形吹嘴唇振發聲，雙手按指孔與交叉指法控制音高
 interface_tags: 
 region_culture: 歐洲｜歷史文化圈
 listening_sound_tags: 介於人聲與銅管之間的亮線條｜吹向遠方的號角（唇振氣鳴、天然號角與銅管）

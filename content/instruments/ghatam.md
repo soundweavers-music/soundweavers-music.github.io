@@ -6,7 +6,7 @@ title_zh: 陶罐鼓
 title_original: Ghatam
 family_std: 鼓皮與鼓類家族
 sound_hs: 111.24
-playing_method: 敲擊鼓面
+playing_method: 置於腿上，罐口朝腹，以掌根、手指與拇指敲擊陶罐外壁
 interface_tags: 
 region_culture: 印度／南亞｜地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）

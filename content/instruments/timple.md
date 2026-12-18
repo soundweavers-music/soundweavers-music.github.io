@@ -6,7 +6,7 @@ title_zh: 加那利小吉他
 title_original: Timple
 family_std: 小型吉他族
 sound_hs: 321.321-5
-playing_method: 撥奏／刷奏
+playing_method: 以手指或撥片撥動五條弦，左手按弦頸取音
 interface_tags: 
 region_culture: 西班牙加那利群島｜單一地區／文化圈
 listening_sound_tags: 明亮和弦、島嶼舞曲、輕快節奏｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）

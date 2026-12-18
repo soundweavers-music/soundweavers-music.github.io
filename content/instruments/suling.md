@@ -6,7 +6,7 @@ title_zh: 蘇林笛
 title_original: Suling
 family_std: 竹笛／東南亞吹管
 sound_hs: 421.211.12
-playing_method: 吹奏
+playing_method: 向藤圈與竹管間隙吹氣，手指按孔並以氣速調音
 interface_tags: 
 region_culture: 亞洲／東南亞｜區域／多國
 listening_sound_tags: 柔軟長音、甘美朗與地方歌唱線條｜一口氣走過山谷（無簧吹管、長音與氣息樂器）

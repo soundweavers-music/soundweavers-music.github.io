@@ -6,7 +6,7 @@ title_zh: 帕倫達格竹笛
 title_original: Pulalu
 family_std: 無簧吹管家族
 sound_hs: 421.141.12
-playing_method: 吹奏
+playing_method: 下唇貼住斜切吹口，吹氣掠過吹緣，手指按孔
 interface_tags: 
 region_culture: 菲律賓／東南亞｜地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
