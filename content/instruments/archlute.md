@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 撥弦與抱持弦樂
 title_zh: 拱魯特琴
 title_original: Archlute
 family_std: 魯特琴族

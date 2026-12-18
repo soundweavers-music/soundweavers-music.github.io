@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 電子樂器
 title_original: Electrophone
-family_std: 電聲改造樂器家族
+family_std: 電子合成器
 sound_hs: 53
 playing_method: 電子拾音／擴音
 interface_tags: 

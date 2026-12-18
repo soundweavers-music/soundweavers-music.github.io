@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 風琴鋼琴
 title_original: Aeolsklavier
-family_std: 自由簧鍵盤樂器、簧風琴前身
+family_std: 早期自由簧風琴
 sound_hs: 412.132-8
 playing_method: 鍵盤選音，風箱供氣
 interface_tags: 鍵盤、風箱

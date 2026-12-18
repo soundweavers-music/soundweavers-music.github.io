@@ -1,10 +1,10 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 塔誇普
 title_original: Takuapu
-family_std: 鼓皮與鼓類家族
+family_std: 敲擊音管
 sound_hs: 1.11.231
 playing_method: 雙手握住竹管中段，垂直落地撞擊地面發聲
 interface_tags: 

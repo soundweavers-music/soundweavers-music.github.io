@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 平放弦與擊弦
 title_zh: 早期鋼琴
 title_original: Fortepiano
 family_std: 鍵盤擊弦

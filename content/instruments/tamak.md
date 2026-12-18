@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 塔馬克鼓
 title_original: Tamak'
-family_std: 單面碗形／鍋形鼓、膜鳴
+family_std: 壺鼓
 sound_hs: 211.11
 playing_method: 雙鼓棒敲擊單面鼓皮
 interface_tags: 一對鼓棒

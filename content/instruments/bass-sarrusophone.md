@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 低音薩魯梭風
 title_original: Bass sarrusophone
-family_std: 電聲改造樂器家族
+family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 雙唇含金屬雙簧片吹奏，雙手按鍵，圓錐形金屬管身
 interface_tags: 

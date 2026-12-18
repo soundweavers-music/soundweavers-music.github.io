@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 長弦聲音裝置（Long String Instrument）
 title_original: Long String Instrument
-family_std: Ellen Fullman 長弦裝置、實驗弦鳴
+family_std: 長弦琴
 sound_hs: 31
 playing_method: 松香手指縱向摩擦長弦，演奏者沿弦行走
 interface_tags: 手指、空間裝置、共鳴器

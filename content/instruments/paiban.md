@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 拍板
 title_original: Paiban
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 拍板
 sound_hs: 111.11
 playing_method: 單手握持板束，使下端數片木板相拍出聲
 interface_tags: 

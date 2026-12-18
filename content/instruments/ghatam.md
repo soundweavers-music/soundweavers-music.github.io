@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 陶罐鼓
 title_original: Ghatam
-family_std: 鼓皮與鼓類家族
+family_std: 陶罐鼓
 sound_hs: 111.24
 playing_method: 置於腿上，罐口朝腹，以掌根、手指與拇指敲擊陶罐外壁
 interface_tags: 

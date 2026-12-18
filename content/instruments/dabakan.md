@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 達巴幹鼓
 title_original: Dabakan
-family_std: 鼓皮與鼓類家族
+family_std: 杯形鼓
 sound_hs: 211.261.2
 playing_method: 站立持藤或竹雙槌，以手腕敲擊鼓面，可止音與滾奏
 interface_tags: 

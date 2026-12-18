@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 撥弦與抱持弦樂
 title_zh: 西奧爾博琴
 title_original: Theorbo
 family_std: 魯特琴族

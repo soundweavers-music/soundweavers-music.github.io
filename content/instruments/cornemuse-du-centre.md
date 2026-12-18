@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 風袋樂器
 title_zh: 中部法國風笛
 title_original: Cornemuse du Centre
-family_std: 法國中部風笛、雙簧旋律管加單簧持續音管
+family_std: 風笛類
 sound_hs: 422.112
 playing_method: 口吹充氣、擠壓風袋，指孔演奏旋律
 interface_tags: 風袋、吹管、指孔

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃音管琴
 title_original: Verrophone
-family_std: 玻璃管摩擦體鳴、crystallophone 類
+family_std: 摩擦玻璃琴
 sound_hs: 133.2
 playing_method: 濕手摩擦玻璃管口，也可用特殊槌摩擦或敲擊
 interface_tags: 手指、特殊槌

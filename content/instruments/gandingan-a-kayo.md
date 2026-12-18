@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 木製甘汀安木琴
 title_original: Gandingan a kayo
-family_std: 菲律賓木琴、木製 gandingan
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手各持木槌，交替敲擊排列的木條發聲
 interface_tags: 木槌

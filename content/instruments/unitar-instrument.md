@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 單弦吉他
 title_original: Unitar (instrument)
-family_std: 單弦電吉他、diddley bow 衍生
+family_std: 電吉他
 sound_hs: 321.322
 playing_method: 撥弦，常用滑音
 interface_tags: 拾音器、滑管／瓶身滑音

@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 風箱與自由簧
+subcategory: 簧片樂器
 title_zh: 印度嗩吶
 title_original: Shehnai
 family_std: 雙簧嗩吶

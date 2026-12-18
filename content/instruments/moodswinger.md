@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 十二弦電齊特琴
 title_original: Moodswinger
-family_std: 電齊特琴、第三琴橋泛音琴
+family_std: 電齊特琴
 sound_hs: 31
 playing_method: 撥弦／刷弦，移動第三琴橋改變泛音
 interface_tags: 拾音器、可移第三琴橋

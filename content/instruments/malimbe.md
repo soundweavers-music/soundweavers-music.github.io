@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 馬林貝琴
 title_original: Malimbe
-family_std: 木琴／xylophone（剛果）
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手各持木槌，敲擊成對排列的木條，以兩手分工奏音
 interface_tags: 木槌

@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 風箱與自由簧
+subcategory: 風袋樂器
 title_zh: 大高地風笛
 title_original: Great Highland Bagpipe
 family_std: 風笛

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 獅子吼
 title_original: Lion's roar (instrument)
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 摩擦鼓
 sound_hs: 待確認
 playing_method: 一手拉緊塗松香的繩線，另一手以粗布摩擦使鼓膜振動
 interface_tags: 

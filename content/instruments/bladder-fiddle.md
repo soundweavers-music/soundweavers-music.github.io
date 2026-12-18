@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 豬膀胱提琴
 title_original: Bladder fiddle
-family_std: 擦弦、鍵控與輪弦家族
+family_std: 擦弦魯特
 sound_hs: 321.321-7
 playing_method: 以缺口木棍或馬尾弓拉腸弦，或以棍敲擊發聲
 interface_tags: 弓

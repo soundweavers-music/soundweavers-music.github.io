@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 平放弦與擊弦
 title_zh: 潘塔隆琴
 title_original: Pantalon
 family_std: 擊弦揚琴

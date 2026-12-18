@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 豎琴、里拉與開放弦
 title_zh: 地球豎琴
 title_original: Earth Harp
-family_std: 巨型實驗弦鳴樂器、建築共鳴
+family_std: 長弦琴
 sound_hs: 31
 playing_method: 戴松香手套摩擦長弦，也可撥弦
 interface_tags: 松香手套、建築共鳴、共鳴箱

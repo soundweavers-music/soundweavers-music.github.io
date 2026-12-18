@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 坦姆達克鼓
 title_original: Tumdak'
-family_std: 雙面手擊鼓、膜鳴
+family_std: 筒形鼓
 sound_hs: 211.2
 playing_method: 雙手與手指直接敲擊雙面鼓皮
 interface_tags: 手

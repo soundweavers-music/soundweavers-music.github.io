@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 牧羊人雙簧管
 title_original: Hirtenschalmei
-family_std: 簧片樂器家族
+family_std: 風帽雙簧木管
 sound_hs: 422.111
 playing_method: 含住帶帽雙簧片吹氣，手指按指孔開合改變音高
 interface_tags: 

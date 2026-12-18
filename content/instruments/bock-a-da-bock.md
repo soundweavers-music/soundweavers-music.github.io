@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 手持響鈸
 title_original: Bock-a-da-bock
-family_std: 鑼鐘與金屬敲擊家族
+family_std: 鈸類
 sound_hs: 111.142
 playing_method: 一手各持一組小鈸，雙手像響板般對擊發聲
 interface_tags: 

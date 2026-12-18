@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 克塞迪耶夫
 title_original: Kse diev
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 棒狀齊特琴
 sound_hs: 311.211
 playing_method: 一手持琴貼胸，第四指戴撥片撥弦，另一手按弦並開合葫蘆
 interface_tags: 

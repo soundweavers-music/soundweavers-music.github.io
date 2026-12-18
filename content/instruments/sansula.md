@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 桑蘇拉
 title_original: Sansula
-family_std: 撥奏體鳴／梳狀舌片琴，卡林巴改良型
+family_std: 舌片琴
 sound_hs: 122.1
 playing_method: 拇指撥金屬舌片，可用手掌改變共鳴
 interface_tags: 金屬舌片

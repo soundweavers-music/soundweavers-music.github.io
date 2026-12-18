@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 橫衝直闖
 title_original: Pong lang
-family_std: 懸掛式木條琴、定音體鳴
+family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙硬木槌敲擊木條
 interface_tags: 一對硬木槌

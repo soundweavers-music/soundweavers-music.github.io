@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 豎琴、里拉與開放弦
 title_zh: 魯特豎琴
 title_original: Harp lute
 family_std: 豎琴魯特

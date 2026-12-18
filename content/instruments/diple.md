@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 風箱與自由簧
+subcategory: 風袋樂器
 title_zh: 狄普爾管
 title_original: Diple
 family_std: 風笛類

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 紙梳
 title_original: Comb and paper
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 膜鳴笛
 sound_hs: 241
 playing_method: 哼唱使紙膜振動
 interface_tags: 

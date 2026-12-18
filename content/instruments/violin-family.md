@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 擦弦、鍵控與輪弦
 title_zh: 提琴族
 title_original: Violin family
 family_std: 提琴族

@@ -1,10 +1,10 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 豎琴、里拉與開放弦
 title_zh: 交叉弦豎琴
 title_original: Cross-strung harp
-family_std: 框架式半音豎琴、交叉弦豎琴
+family_std: 豎琴
 sound_hs: 322.212.2-5
 playing_method: 雙手手指撥動交叉的兩排琴弦，奏出半音
 interface_tags: 無踏板、無調音機械

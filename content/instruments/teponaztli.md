@@ -1,7 +1,7 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 特波那茲特鼓
 title_original: Teponaztli
 family_std: 裂縫鼓

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 果果納
 title_original: Gogona
-family_std: 竹製口簧、撥奏體鳴
+family_std: 口簧琴
 sound_hs: 121.21
 playing_method: 手指撥／擊竹舌，口腔共鳴
 interface_tags: 牙齒咬持、手指

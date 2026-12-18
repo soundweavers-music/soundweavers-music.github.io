@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 拍子木
 title_original: Hyoshigi
-family_std: 木拍板／concussion idiophone
+family_std: 拍板
 sound_hs: 111.1
 playing_method: 雙木互擊，間或擊地
 interface_tags: 雙手持木塊

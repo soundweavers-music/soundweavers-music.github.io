@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 一弦日本式琴（Japanese fiddle）
 title_original: Japanese fiddle
-family_std: 英美音樂廳單弦弓擦樂器、phonofiddle 前身
+family_std: 擦弦魯特
 sound_hs: 321.3-71
 playing_method: 一手持琴頸按弦，另一手以弓拉奏單弦發聲
 interface_tags: 

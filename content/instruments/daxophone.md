@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 達克索風琴
 title_original: Daxophone
-family_std: 電聲改造樂器家族
+family_std: 摩擦體鳴
 sound_hs: 132.1
 playing_method: 以低音提琴弓拉木舌自由端，另手以弧形木片按壓調音
 interface_tags: 

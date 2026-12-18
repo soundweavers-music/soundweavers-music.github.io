@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 玻璃弦琴
 title_original: Glasschord
-family_std: Crystallophone／玻璃條琴
+family_std: 玻璃音板琴
 sound_hs: 111.212
 playing_method: 鍵盤帶動布包木槌敲擊玻璃條
 interface_tags: 鍵盤、內置小槌

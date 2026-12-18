@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 號角與唇振
+subcategory: 風箱與自由簧
 title_zh: 吹捲笛
 title_original: Party horn
 family_std: 吹捲笛

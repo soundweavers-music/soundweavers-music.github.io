@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 號角與唇振
+subcategory: 簧片樂器
 title_zh: 蘇爾瑪號
 title_original: Surma-horn
 family_std: 雙簧嗩吶

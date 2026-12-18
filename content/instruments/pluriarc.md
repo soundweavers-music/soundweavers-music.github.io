@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 多利亞克琴
 title_original: Pluriarc
-family_std: 電聲改造樂器家族
+family_std: 豎琴魯特
 sound_hs: 321.1
 playing_method: 懷抱琴身，手指撥動多根彎曲琴頸上的各條弦
 interface_tags: 弓

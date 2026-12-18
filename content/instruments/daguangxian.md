@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 大廣弦
 title_original: Daguangxian
-family_std: 胡琴家族、尖柱魯特琴
+family_std: 胡琴族
 sound_hs: 321.31
 playing_method: 琴筒置左大腿，左手按弦，右手持弓擦奏兩弦
 interface_tags: 弓

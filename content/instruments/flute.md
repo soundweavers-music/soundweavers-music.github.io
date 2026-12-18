@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 無簧吹管
 title_zh: 長笛
 title_original: Flute
-family_std: 邊稜音樂器、長笛類
+family_std: 無簧笛類
 sound_hs: 421
 playing_method: 橫持笛身，氣流吹過側面吹口邊稜，手指按鍵開合音孔
 interface_tags: 

@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 豎琴、里拉與開放弦
 title_zh: 直列半音豎琴
 title_original: Inline chromatic harp
 family_std: 豎琴

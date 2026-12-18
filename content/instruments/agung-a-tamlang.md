@@ -1,10 +1,10 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 鑼鐘與金屬敲擊
 title_zh: 竹製裂鼓
 title_original: Agung a tamlang
-family_std: 鼓皮與鼓類家族
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 一手持竹筒，另手持槌敲擊裂縫發聲，音高依裂縫而定
 interface_tags: 

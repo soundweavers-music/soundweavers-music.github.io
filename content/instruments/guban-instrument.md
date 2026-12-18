@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 鼓板
 title_original: Guban (instrument)
-family_std: 鼓皮與鼓類家族
+family_std: 鼓板
 sound_hs: 待確認
 playing_method: 一手持鼓棒敲小鼓，另一手拍合兩片拍板
 interface_tags: 

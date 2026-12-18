@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 豎琴、里拉與開放弦
 title_zh: 迪德里一弦
 title_original: Diddley bow
 family_std: 音樂弓

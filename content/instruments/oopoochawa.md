@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: Oopoochawa（暫譯）
 title_original: Oopoochawa
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 簧片琴
 sound_hs: 待確認
 playing_method: 以手指或指甲撥動簧片自由端，以共鳴箱放大（樂器類型待確認）
 interface_tags: 

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 獨弦琴
 title_original: Duxianqin
-family_std: 獨弦齊特琴／đàn bầu 系
+family_std: 單弦齊特琴
 sound_hs: 31
 playing_method: 右手撥弦取泛音，左手搖杆改變弦張力
 interface_tags: 撥片或小棒、張力搖杆

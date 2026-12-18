@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 丹塔爾
 title_original: Dhantal
-family_std: 敲擊體鳴、三角鐵類
+family_std: 敲擊金屬棒
 sound_hs: 111.211
 playing_method: 馬蹄形金屬敲棒敲擊長鋼棒
 interface_tags: 金屬敲棒

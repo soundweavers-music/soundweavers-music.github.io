@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 豎琴、里拉與開放弦
+subcategory: 撥弦與抱持弦樂
 title_zh: 里拉吉他
 title_original: Lyre Guitar
 family_std: 吉他族

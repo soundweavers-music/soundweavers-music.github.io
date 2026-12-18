@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 沙希巴傑琴
 title_original: Shahi baaja
-family_std: Bulbul tarang／鍵盤齊特琴、電聲弦鳴
+family_std: 按鍵齊特琴
 sound_hs: 314.1-8
 playing_method: 撥片撥弦或刷弦，打字機式按鍵按弦
 interface_tags: 鍵盤按鍵、撥片、拾音器

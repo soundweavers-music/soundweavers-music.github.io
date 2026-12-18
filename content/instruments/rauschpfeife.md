@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 風箱與自由簧
+subcategory: 簧片樂器
 title_zh: 勞施普費夫管
 title_original: Rauschpfeife
 family_std: 風帽雙簧木管

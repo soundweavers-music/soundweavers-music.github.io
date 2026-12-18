@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 豎琴、里拉與開放弦
+subcategory: 擦弦、鍵控與輪弦
 title_zh: 拜占庭里拉琴
 title_original: Byzantine Lyra
 family_std: 擦弦里拉族

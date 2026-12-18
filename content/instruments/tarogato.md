@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 風箱與自由簧
+subcategory: 簧片樂器
 title_zh: 塔羅嘉特
 title_original: Tarogato
 family_std: 單簧木管

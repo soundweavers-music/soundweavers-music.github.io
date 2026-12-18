@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鼓皮與鼓類
 title_zh: 烏克蘭摩擦鼓
 title_original: Buhay
-family_std: 鼓皮與鼓類家族
+family_std: 摩擦鼓
 sound_hs: 232.11-92
 playing_method: 兩人操作，一人持鼓，另一人以濕手指拉動馬毛束發聲
 interface_tags: 

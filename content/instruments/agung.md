@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 阿貢鑼（Agung）
 title_original: Agung
-family_std: 鑼鐘與金屬敲擊家族
+family_std: 金屬鑼
 sound_hs: 111.241.2
 playing_method: 垂直懸掛鍋形鑼，手持短槌敲擊中央凸起發聲
 interface_tags: 

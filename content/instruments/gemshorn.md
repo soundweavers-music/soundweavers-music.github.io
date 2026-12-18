@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 號角與唇振
+subcategory: 無簧吹管
 title_zh: 寶石角笛
 title_original: Gemshorn
 family_std: 無簧笛類

@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 簧片樂器
 title_zh: 簧振氣鳴樂器
 title_original: Reed aerophone
-family_std: 簧片樂器家族
+family_std: 簧片木管
 sound_hs: 422
 playing_method: 吹氣使單片或雙片簧振動，手指按音孔調音高
 interface_tags: 

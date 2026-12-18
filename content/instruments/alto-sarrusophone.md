@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+subcategory: 簧片樂器
 title_zh: 中音薩魯管
 title_original: Alto sarrusophone
 family_std: 薩魯管族

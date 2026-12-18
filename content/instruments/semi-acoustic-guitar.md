@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 撥弦與抱持弦樂
 title_zh: 半空心吉他
 title_original: Semi-acoustic guitar
 family_std: 電吉他

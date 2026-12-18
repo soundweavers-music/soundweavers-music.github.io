@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 平放弦與齊特琴
 title_zh: 單弦樂器
 title_original: Monochord
 family_std: 單弦實驗／古樂器

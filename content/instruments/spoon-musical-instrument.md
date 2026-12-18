@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 勺子
 title_original: Spoon (musical instrument)
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 互擊體鳴
 sound_hs: 111.141
 playing_method: 手指夾持勺柄，使兩把勺面相互敲擊出節奏
 interface_tags: 

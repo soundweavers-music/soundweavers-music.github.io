@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 刮葫
 title_original: Huiringua
-family_std: 沙鈴、刮器與小打擊家族
+family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 手持或置地，以成對木槌敲擊原木上的裂縫發聲
 interface_tags: 

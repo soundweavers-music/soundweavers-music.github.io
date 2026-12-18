@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 共鳴吉他
 title_original: Resonator
-family_std: 電聲改造樂器家族
+family_std: 吉他族
 sound_hs: 321.322
 playing_method: 一手按弦或壓滑棒，另一手以手指撥動琴弦
 interface_tags: 

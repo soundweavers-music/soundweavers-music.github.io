@@ -4,7 +4,7 @@ frontend_class: 吹奏與氣息樂器
 subcategory: 號角與唇振
 title_zh: 海螺號
 title_original: Conch (instrument)
-family_std: 號角與唇振家族
+family_std: 唇振號角
 sound_hs: 423.11
 playing_method: 以唇振動吹響海螺殼，靠氣流與唇張力吹泛音
 interface_tags: 

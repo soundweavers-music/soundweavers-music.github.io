@@ -1,7 +1,7 @@
 ---
 class_code: A1
 frontend_class: 吹奏與氣息樂器
-subcategory: 無簧吹管
+subcategory: 簧片樂器
 title_zh: 上低音薩克斯
 title_original: Baritone saxophone
 family_std: 薩克斯風

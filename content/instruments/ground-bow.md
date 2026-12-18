@@ -1,10 +1,10 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 擦弦、鍵控與輪弦
+subcategory: 豎琴、里拉與開放弦
 title_zh: 地弓琴
 title_original: Ground bow
-family_std: 擦弦、鍵控與輪弦家族
+family_std: 音樂弓
 sound_hs: 311
 playing_method: 敲擊或撥動單弦，彎曲弓桿改變張力與音高
 interface_tags: 弓

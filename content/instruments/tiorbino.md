@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 小西奧爾博琴
 title_original: Tiorbino
-family_std: 小型西奧爾博琴、長頸碗背魯特琴
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 懷抱琴身，以手指撥動長頸上的弦組，另手按弦
 interface_tags: 指板、雙琴頭

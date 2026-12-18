@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: Mukkuri（暫譯）
 title_original: Mukkuri
-family_std: 口簧琴／lamellophone
+family_std: 口簧琴
 sound_hs: 121.21
 playing_method: 拉繩振動竹簧，口腔作共鳴腔
 interface_tags: 拉繩、口腔

@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 沙鈴、刮器與小打擊
 title_zh: 搖晃板
 title_original: Wobble board
-family_std: 搖晃板、雷聲板類
+family_std: 彈性板體鳴
 sound_hs: 153
 playing_method: 雙手彎折並搖晃彈性板
 interface_tags: 雙手掌

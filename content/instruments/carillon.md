@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 鐘琴 (銅鐘)
 title_original: Carillon
-family_std: 懸掛鐘組、鍵盤體鳴
+family_std: 編鐘
 sound_hs: 111.242.222
 playing_method: 雙手握木製琴鍵敲擊，腳踩踏板，經鋼線槌子敲鐘
 interface_tags: 槓桿式鍵盤、踏板

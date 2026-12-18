@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 義大利吉他
 title_original: Chitarra Italiana
-family_std: 文藝復興頸魯特／早期吉他系
+family_std: 吉他族
 sound_hs: 321.32
 playing_method: 抱琴於懷，左手按弦，右手以手指或撥片撥動四至五條弦
 interface_tags: 手指或羽管撥片

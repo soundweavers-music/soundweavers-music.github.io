@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 擦弦、鍵控與輪弦
 title_zh: 提琴
 title_original: Tiqin
-family_std: 胡琴、尖杆擦弦樂器
+family_std: 胡琴族
 sound_hs: 321.31-71
 playing_method: 琴筒置於腿上，弓毛穿於兩弦間擦奏，左手按弦
 interface_tags: 弓

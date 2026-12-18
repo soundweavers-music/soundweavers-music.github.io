@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 三角鐵
 title_original: Triangle (musical instrument)
-family_std: 鈴、響片與小金屬
+family_std: 三角鐵類
 sound_hs: 111.211
 playing_method: 以金屬棒敲擊懸掛的三角鐵，並以手指遮音控制餘響
 interface_tags: 

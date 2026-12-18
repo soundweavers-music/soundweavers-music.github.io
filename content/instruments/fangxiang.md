@@ -4,7 +4,7 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 方響
 title_original: Fangxiang
-family_std: 電聲改造樂器家族
+family_std: 打擊金屬琴
 sound_hs: 111.222
 playing_method: 雙手持槌敲擊架上十六片金屬音板中央，可奏旋律
 interface_tags: 

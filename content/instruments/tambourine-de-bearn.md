@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 平放弦與擊弦
 title_zh: 貝亞恩手鼓
 title_original: Tambourine de Bearn
 family_std: 弦鼓／長箱齊特琴

@@ -4,7 +4,7 @@ frontend_class: 弦樂器
 subcategory: 撥弦與抱持弦樂
 title_zh: 庫爾德坦布林琴
 title_original: Tembûr
-family_std: 長頸碗形魯特琴、tanbur 家族
+family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 手指撥弦／刷弦
 interface_tags: 手指

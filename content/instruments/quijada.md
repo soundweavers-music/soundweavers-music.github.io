@@ -1,7 +1,7 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鼓皮與鼓類
+subcategory: 沙鈴、刮器與小打擊
 title_zh: 顎骨刮
 title_original: Quijada
 family_std: 刮器
