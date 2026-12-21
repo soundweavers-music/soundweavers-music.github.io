@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.222）；依據：Wikidata P1762 給出 Hornbostel–Sachs 111.222；英文維基分類標籤含 Percuss
 source_url: https://soundweavers-music.github.io/instruments/saron/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Traditional_indonesian_instruments.jpg/500px-Traditional_indonesian_instruments.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Gamelan_Jawa_Saron_Demung_Anyar.jpg/500px-Gamelan_Jawa_Saron_Demung_Anyar.jpg
 youtube_ids: 3bsr07qSi-4
 ---
 

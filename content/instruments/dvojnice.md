@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：氣鳴；依據：來源一「Woodwind musical instrument」、來源三 H-S 422.12、來源五「reedpipe
 source_url: https://soundweavers-music.github.io/instruments/dvojnice/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sviranje_dipli.JPG/500px-Sviranje_dipli.JPG
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dvojnice.jpg/500px-Dvojnice.jpg
 youtube_ids: OXD5qwtv53k tq3hxODHZn0
 ---
 

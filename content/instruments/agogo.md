@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242）；依據：來源一/五：idiophone bell；來源二/三：H-S 111.242 Bells
 source_url: https://soundweavers-music.github.io/instruments/agogo/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Modern-Agogo.jpg/500px-Modern-Agogo.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Agogo-4tons2.JPG/500px-Agogo-4tons2.JPG
 youtube_ids: H-_e1n5YLlw Ed2ch7lw1IY
 ---
 

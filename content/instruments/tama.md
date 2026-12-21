@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三：H-S 211.242.11；來源一：hourglass-shaped drum with two drum｜2026-12-21 別名複核：Tama 是塞內加爾／甘比亞塞雷爾人的說話鼓（翁／夏特傳統），Talking drum 是泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/tama/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/TalkingDrum.jpg/500px-TalkingDrum.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Talking_drum_%28tama%29player.jpg/500px-Talking_drum_%28tama%29player.jpg
 youtube_ids: hebEY3LGR_s RiU_Toi8PeE
 ---
 

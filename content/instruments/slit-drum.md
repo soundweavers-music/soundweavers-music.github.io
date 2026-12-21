@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.243）；依據：來源一：Hollow percussion idiophone instrument；來源五：classed as id｜2026-12-21 別名複核：slit-gong（裂縫鑼／Slit gong）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/slit-drum/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TamTam.jpg/500px-TamTam.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Slit_Drum%2C_Cameroon%2C_Br%C3%BCcke-Museum_Berlin%2C_65053%2C_view_a.jpg/500px-Slit_Drum%2C_Cameroon%2C_Br%C3%BCcke-Museum_Berlin%2C_65053%2C_view_a.jpg
 youtube_ids: e7zCUoTUHYQ AVZtyXJB-rI
 ---
 

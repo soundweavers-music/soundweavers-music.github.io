@@ -14,6 +14,14 @@
             "《冥想時刻》三部曲後台改名，移除 I／II／III 編號；後台 5 張作品轉為「已完成」",
             "新作還沒有平台連結與封面，卡片先標「封面待補」「平台連結上架後補上」"
           ]
+        },
+        {
+          "kind": "樂器圖片",
+          "points": [
+            "套用 Muse.ai 補圖回覆（2026-12-21）：44 筆候選（43 件樂器、erke 兩個候選）經 Sonnet 與 Opus 兩個模型逐張看圖、核對 Commons 授權與樂器形制，採用 38 張、退回 5 張（clavioline、celempung、tuntina、kalangu、bell-tree）；缺圖由 27 件降至 22 件，共用圖片由 39 組降至 17 組",
+            "採用的 38 張寫入各樂器頁 image 欄位與 content/image_credits.json（含作者、授權、Commons 檔案頁）；siter 改用 Tropenmuseum 26 弦齊特琴，celempung 原本與 siter 共用的 kacapi 照片（授權含 CC BY-NC）已移除",
+            "順手修正：didgeridoo 補上作者 Steve Evans／CC BY 2.0（沿用原 aboriginal-trumpet 的授權資料）、erhu 作者欄不再重複「Unknown author」；首頁樂器件數由 793 改為 783（build_vocal_extra 原本把 10 個參考頁算進首頁卡片與計數），與關於頁、樂器列表一致"
+          ]
         }
       ]
     },

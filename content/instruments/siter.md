@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：來源一分類標籤含 Box zithers、Zither instrument stubs；來源三 P31 為 strin
 source_url: https://soundweavers-music.github.io/instruments/siter/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Traditional_indonesian_stringed_instrument.jpg/500px-Traditional_indonesian_stringed_instrument.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/COLLECTIE_TROPENMUSEUM_Citer_met_26_snaren_onderdeel_van_gamelan_Slendro_TMnr_500-10.jpg/500px-COLLECTIE_TROPENMUSEUM_Citer_met_26_snaren_onderdeel_van_gamelan_Slendro_TMnr_500-10.jpg
 youtube_ids: CY47coVwhek
 ---
 

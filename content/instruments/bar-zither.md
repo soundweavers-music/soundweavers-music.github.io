@@ -15,6 +15,7 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴（311）；依據：來源五：Bar zither is class of musical instruments ... for a typ；內文段落來源不足未改寫：聆聽示範、歷史背景
 source_url: https://soundweavers-music.github.io/instruments/bar-zither/
 youtube_ids: 8BJHsgyNeEQ
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Zeze_from_Mombasa%2C_Metropolitan_Museum_of_Art.jpg/500px-Zeze_from_Mombasa%2C_Metropolitan_Museum_of_Art.jpg
 ---
 
 ## 介紹

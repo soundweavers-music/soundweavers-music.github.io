@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/khomus/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Kyrgyz_7_tuned_temir_komuz.jpg/500px-Kyrgyz_7_tuned_temir_komuz.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Playing_the_Khomus_%288560225859%29.jpg/500px-Playing_the_Khomus_%288560225859%29.jpg
 youtube_ids: 3cAZg_zjH4s sCbpuEola04
 ---
 

@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴；依據：Wikidata P31 plucked string instrument；英文維基分類標籤 Guitars, Str｜2026-12-21 別名複核：Semi-acoustic guitar 是 hollow-body electric guitar 的一種（帶實心中心木塊的半空心體）；站內僅此一頁，保留並說明。
 source_url: https://soundweavers-music.github.io/instruments/semi-acoustic-guitar/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Gibson_ES-150.png/500px-Gibson_ES-150.png
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Left_handed_epiphone_dot.jpg/500px-Left_handed_epiphone_dot.jpg
 youtube_ids: NyuRqKgP2T4
 ---
 

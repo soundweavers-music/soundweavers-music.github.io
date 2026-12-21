@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.21）；依據：Wikidata P1762=211.21；英文維基分類含 Membranophone instrument stubs
 source_url: https://soundweavers-music.github.io/instruments/cylindrical-drum/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Mounted_concert_bass_drum.jpg/500px-Mounted_concert_bass_drum.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/COLLECTIE_TROPENMUSEUM_Dubbelvellige_cilindrische_trom_TMnr_4261-110.jpg/500px-COLLECTIE_TROPENMUSEUM_Dubbelvellige_cilindrische_trom_TMnr_4261-110.jpg
 youtube_ids: K6Xse2bOL5Q
 ---
 

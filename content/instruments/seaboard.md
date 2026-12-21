@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：電鳴；依據：來源一簡述與全文稱其為 Electronic musical keyboard / MIDI controller，分類
 source_url: https://soundweavers-music.github.io/instruments/seaboard/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/20131205_Istanbul_321_cropped.jpg/500px-20131205_Istanbul_321_cropped.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/ROLI_Seabord_%282016-08_by_Klaus_P._Rausch_%40pixabay_1515570%29.jpg/500px-ROLI_Seabord_%282016-08_by_Klaus_P._Rausch_%40pixabay_1515570%29.jpg
 youtube_ids: Www8qRiXDr0 P2syqXx97LE
 ---
 

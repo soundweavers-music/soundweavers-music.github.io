@@ -74,6 +74,10 @@ def read_instruments():
                     if ":" in line:
                         k, v = line.split(":", 1)
                         meta[k.strip()] = v.strip().strip('"')
+        # 分類／零件／裝置頁（entry_type: reference）不計入樂器數，也不進首頁卡片；
+        # 主建置程式已經排除，這裡先前漏掉，首頁因此把 10 個參考頁算進來（793 vs 783）。
+        if meta.get("entry_type") == "reference":
+            continue
         # v1.2 frontmatter renamed these fields (title→title_zh,
         # original_name→title_original, category→frontend_class,
         # country→region_culture). Reading only the old names left every

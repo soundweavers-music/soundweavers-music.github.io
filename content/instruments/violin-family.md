@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基簡述為 wooden bowed stringed instruments；Wikidata P1762 為 3
 source_url: https://soundweavers-music.github.io/instruments/violin-family/
-image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Cello_front_side.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Instrumentos_de_la_familia_del_viol%C3%ADn_-_viola%2C_violonchelo_y_contrabajo_%281882%29.jpg/500px-Instrumentos_de_la_familia_del_viol%C3%ADn_-_viola%2C_violonchelo_y_contrabajo_%281882%29.jpg
 youtube_ids: -UnCKUE3I-U s6E5f_KnlS0
 ---
 

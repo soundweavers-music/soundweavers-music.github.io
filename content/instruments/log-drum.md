@@ -14,7 +14,7 @@ ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.243）；依據：來源一與來源五均指出 slit drum 為 hollow percussion idiophone，整體樂器振動發聲
 source_url: https://soundweavers-music.github.io/instruments/log-drum/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TamTam.jpg/500px-TamTam.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kundu%2C_a_Papua_crocodile_log_drum.jpg/500px-Kundu%2C_a_Papua_crocodile_log_drum.jpg
 youtube_ids: H6inv-gN2yQ sxTvzoKDgI4
 ---
 

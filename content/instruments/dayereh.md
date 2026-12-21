@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二/三：H-S 211.311 handle-less frame drum with one usable mem｜2026-12-21 別名複核：Dayereh（伊朗小型框鼓）與 Daf（蘇菲大型框鼓，內有金屬環）是相近但不同的框鼓，非同一件；兩頁分立，日後需改寫 dayereh 介紹（目前內容抄自 daf）。
 source_url: https://soundweavers-music.github.io/instruments/dayereh/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pair_of_dafs.jpg/500px-Pair_of_dafs.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/DairaShahidi1.jpg/500px-DairaShahidi1.jpg
 youtube_ids: sG-2EIGEexw d2fuA5q3S1A
 ---
 

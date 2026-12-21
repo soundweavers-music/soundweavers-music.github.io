@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：膜鳴（211.311）；依據：來源二/三：H-S 211.311 handle-less frame drum with one usable mem｜2026-12-21 別名複核：Riq 是埃及／黎凡特附金屬小鈸的框鼓，Daf 是波斯／庫德無鈸（有環）框鼓，兩者不同；兩頁分立並修正 riq 頁目前抄自 daf 的內容。
 source_url: https://soundweavers-music.github.io/instruments/riq/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pair_of_dafs.jpg/500px-Pair_of_dafs.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Req.JPG/500px-Req.JPG
 youtube_ids: xbXMcemeuOE 7BqZoCzyZ6I
 ---
 

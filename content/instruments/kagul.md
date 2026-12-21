@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴（112.2）；依據：來源一分類標籤含 Scraped idiophones、Slit drums；來源三 Wikidata P1762 為 
 source_url: https://soundweavers-music.github.io/instruments/kagul/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagul.jpg/500px-Kagul.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bantula_Kagul_Bukidnon_ManoboG.jpg/500px-Bantula_Kagul_Bukidnon_ManoboG.jpg
 ---
 
 ## 介紹

@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 
 source_url: https://soundweavers-music.github.io/instruments/gankogui/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Modern-Agogo.jpg/500px-Modern-Agogo.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iron_bells.JPG/500px-Iron_bells.JPG
 youtube_ids: h-a-QiAoQ1c
 ---
 

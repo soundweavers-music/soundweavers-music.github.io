@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242.11）；依據：來源二：Externally struck percussive idiophone；來源三：P1762 111.242
 source_url: https://soundweavers-music.github.io/instruments/almglocken/
-image: https://upload.wikimedia.org/wikipedia/commons/4/46/Koebel.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tuned_Chromatic_Cowbells_%28from_Emil_Richards_Collection%29.jpg/500px-Tuned_Chromatic_Cowbells_%28from_Emil_Richards_Collection%29.jpg
 youtube_ids: XQWtcbFRbdI
 ---
 

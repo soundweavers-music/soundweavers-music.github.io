@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322）；依據：Wikidata P1762 Hornbostel–Sachs 為 321.322；英文維基簡述為 long-necke
 source_url: https://soundweavers-music.github.io/instruments/dutar/
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Joueur_de_dutar_ouzbek.jpg/500px-Joueur_de_dutar_ouzbek.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dut%C4%81r_MET_DP703859.jpg/500px-Dut%C4%81r_MET_DP703859.jpg
 youtube_ids: RxhocZurU5Y 9RDvafNkJAs
 ---
 

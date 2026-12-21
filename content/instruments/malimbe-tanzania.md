@@ -14,6 +14,7 @@ ensemble_links:
 verification_status: 待考（來源不足）
 issue_note: 與剛果木琴「malimbe」同名但不同樂器；本頁依英文維基的 Nyamwezi（尼亞姆韋茲）條目建立，僅單一來源，待補查證。
 source_url: https://soundweavers-music.github.io/instruments/malimbe-tanzania/
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Little_world%2C_Aichi_prefecture_-_African_plaza_-_Kalimba_%28Ilimba%29_-_Dar_es_Salaam_in_Tanzania_-_Collected_in_1984.jpg/500px-Little_world%2C_Aichi_prefecture_-_African_plaza_-_Kalimba_%28Ilimba%29_-_Dar_es_Salaam_in_Tanzania_-_Collected_in_1984.jpg
 ---
 
 ## 介紹
