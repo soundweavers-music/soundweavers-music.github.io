@@ -112,6 +112,10 @@ def markdown_to_html(md_text, strip_first_h1=True):
     # ![alt](你的圖片連結_例如：https://example.com/x.jpg) — they render as
     # broken images pointing at example.com, so drop them until real art lands.
     md_text = re.sub(r"!\[[^\]]*\]\((?:你的圖片連結[^)]*|https?://(?:www\.)?example\.com/[^)]*)\)\s*\n?", "", md_text)
+    # 課程的自我檢核表常寫成「- [ ] …」；Python-Markdown 不認得任務清單語法，
+    # 會把 [ ] 原樣印在頁面上，這裡換成看得懂的核取方塊（中英文課程都走這支）。
+    md_text = re.sub(r"(?m)^([ \t]*[-*+][ \t]+)(?:\\\[ \\\]|\[ \])(?=\s)", r"\1☐", md_text)
+    md_text = re.sub(r"(?m)^([ \t]*[-*+][ \t]+)(?:\\\[[xX]\\\]|\[[xX]\])(?=\s)", r"\1☑", md_text)
     raw = markdown.markdown(md_text, extensions=["extra", "toc", "tables", "fenced_code", "nl2br"], output_format="html5")
     # 以前會把維基百科連結拆成純文字；現在課程的「延伸查證」要能點，保留連結。
     raw = autolink(raw)
@@ -806,7 +810,7 @@ def build_portal_homepage(instruments):
   </section>
 </main>"""
     write(index_path, page("世界聲音｜世界樂器、音樂教學、線上編曲軟體｜隔壁織音人", body, index_path,
-                           meta_description="世界聲音 by 隔壁織音人：829 件世界樂器的分類百科、人聲與歌唱教學、錄音後製與樂理課程，以及指版和弦圖、織音AI自動轉譜、線上編曲軟體等可直接在瀏覽器使用的工具。循著聲音，走進不同文化的現場。"))
+                           meta_description=f"世界聲音 by 隔壁織音人：{len(instruments)} 件世界樂器的分類百科、人聲與歌唱教學、錄音後製與樂理課程，以及指版和弦圖、織音AI自動轉譜、線上編曲軟體等可直接在瀏覽器使用的工具。循著聲音，走進不同文化的現場。"))
     print("  Portal homepage written.")
 
 
@@ -1063,6 +1067,12 @@ def build_digitalmusic_pages():
     lessons.sort(key=lambda c: c["num"])
     pub_count = sum(1 for c in lessons if c["published"])
     total = len(lessons)
+    beginner_lessons = [c for c in lessons if c["num"] <= 15]
+    advanced_lessons = [c for c in lessons if c["num"] > 15]
+    b_pub = sum(1 for c in beginner_lessons if c["published"])
+    b_total = len(beginner_lessons)
+    a_pub = sum(1 for c in advanced_lessons if c["published"])
+    a_total = len(advanced_lessons)
     lookup = {c["num"]: c for c in lessons}
 
     def lesson_range_html(start, end):
@@ -1105,14 +1115,14 @@ def build_digitalmusic_pages():
   <div class="vocal-page">
     <div class="vocal-tabs">
       <div class="vocal-tab-bar">
-        <button class="vocal-tab-btn is-active" data-tab="beginner">基礎篇：宅錄建置與錄音混音基礎 ({pub_count}/{total})</button>
-        <button class="vocal-tab-btn" data-tab="advanced">進階篇：音色雕塑、曲風實戰與母帶後期 ({pub_count}/{total})</button>
+        <button class="vocal-tab-btn is-active" data-tab="beginner">基礎篇：宅錄建置與錄音混音基礎 ({b_pub}/{b_total})</button>
+        <button class="vocal-tab-btn" data-tab="advanced">進階篇：音色雕塑、曲風實戰與母帶後期 ({a_pub}/{a_total})</button>
       </div>
       <div id="tab-beginner" class="vocal-tab-pane is-active">
         <section class="vocal-level">
           <div class="vocal-level-header"><h2>基礎篇：宅錄建置與錄音混音基礎</h2></div>
           <p class="vocal-level-desc">適合剛踏入錄音世界的新手，從設備選擇、聲學處理、DAW 設定到基礎混音概念，一步步建構你的宅錄工作室。</p>
-          <div class="vocal-progress"><span>{pub_count}/{total} 堂已上線</span></div>
+          <div class="vocal-progress"><span>{b_pub}/{b_total} 堂已上線</span></div>
           <ol class="chapter-list">{bh}</ol>
         </section>
       </div>
@@ -1120,7 +1130,7 @@ def build_digitalmusic_pages():
         <section class="vocal-level">
           <div class="vocal-level-header"><h2>進階篇：音色雕塑、曲風實戰與母帶後期</h2></div>
           <p class="vocal-level-desc">已具備基礎概念，想進一步掌握 EQ 雕塑、壓縮技巧、空間效果、曲風混音實戰與母帶後製的進階學習者。</p>
-          <div class="vocal-progress"><span>{pub_count}/{total} 堂已上線</span></div>
+          <div class="vocal-progress"><span>{a_pub}/{a_total} 堂已上線</span></div>
           <ol class="chapter-list" start="16">{ah}</ol>
         </section>
       </div>

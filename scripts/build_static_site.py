@@ -747,6 +747,7 @@ MUSIC_PLAYER_JS = """/* Floating player: one of 隔壁織音人's songs at rando
 
   function embed(autoplay) {
     frame.hidden = false;
+    document.body.classList.add('music-frame-open');
     frame.innerHTML = '';
     var iframe = document.createElement('iframe');
     iframe.className = 'mini-player-iframe';
@@ -774,6 +775,7 @@ MUSIC_PLAYER_JS = """/* Floating player: one of 隔壁織音人's songs at rando
     bar.hidden = true;
     frame.hidden = true;
     frame.innerHTML = '';
+    document.body.classList.remove('music-frame-open');
     started = false;
     root.hidden = false;
     openBtn.hidden = false;
@@ -1054,7 +1056,7 @@ def build_instruments_list_page(instruments):
       </div>
     </main>
     """
-    write(page_path, page("全部樂器", body, page_path, meta_description="世界樂器百科 — 收錄世界各國 897 件傳統與現代樂器，可按分類、國家、年代、發聲方式篩選。提供樂器介紹、音色描述、歷史背景、演奏教學與 YouTube 聆賞示範。由隔壁織音人整理。"))
+    write(page_path, page("全部樂器", body, page_path, meta_description=f"世界樂器百科 — 收錄世界各國 {len(instruments)} 件傳統與現代樂器，可按分類、國家、年代、發聲方式篩選。提供樂器介紹、音色描述、歷史背景、演奏教學與 YouTube 聆賞示範。由隔壁織音人整理。"))
 
 
 def build_index(instruments):
@@ -1927,6 +1929,9 @@ h2 { margin:0; font-weight:700; }
   max-width:min(320px, calc(100vw - 32px));
 }
 .mini-player[hidden] { display:none; }
+/* display:flex 會蓋掉 HTML hidden 屬性的預設隱藏，收起後 bar 不會消失；
+ * 這裡把播放器內所有 [hidden] 子元素強制藏起來。 */
+.mini-player [hidden] { display:none !important; }
 .mini-player-frame iframe, .mini-player-iframe {
   display:block; width:min(320px, calc(100vw - 32px)); height:180px;
   border:0; border-radius:10px; background:#000; box-shadow:0 10px 28px rgba(0,0,0,.22);
@@ -2070,10 +2075,13 @@ h2 { margin:0; font-weight:700; }
   background:var(--accent); color:#fff; border:none;
   display:flex; align-items:center; justify-content:center;
   font-size:18px; cursor:pointer; opacity:0;
-  transform:translateY(8px); transition:opacity .2s, transform .2s;
+  transform:translateY(8px); transition:opacity .2s, transform .2s, bottom .2s;
   z-index:50; box-shadow:0 2px 8px rgba(0,0,0,.2);
 }
 .back-top.visible { opacity:1; transform:none; }
+/* 右下角有常駐播放器時，把回頂部按鈕往上讓開；播放器展開 iframe 時再往上 */
+.mini-player:not([hidden]) ~ .back-top { bottom:76px; }
+body.music-frame-open .back-top { bottom:264px; }
 
 /* ── Responsive ──────────────────────────────────────────────── */
 @media (max-width:960px) {

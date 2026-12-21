@@ -118,7 +118,7 @@ def build_index(chapters: list[dict]) -> None:
     <p class="lead">從八根弦、五度調弦到顫音與跨弦，再到選琴、製琴與專輯導聆——45 章完整的中文曼陀林知識庫，全書內容均經多來源查證並改寫為易讀版本。</p>
     <p class="hero-stats" style="text-align:left;margin-top:20px">
       <span><strong>{len(chapters)}</strong> 章</span>
-      <span><strong>5</strong> 大部分</span>
+      <span><strong>{len(sections)}</strong> 大部分</span>
       <span>建議學習 <strong>{total_hours:g}</strong> 小時</span>
     </p>
     <p class="mandolin-note">學習建議時數＝細讀內文，加上該章需要的練習或聆聽時間（技法章節以練琴為主，曲風與專輯章節含聆聽）。可依自己的節奏調整。</p>
