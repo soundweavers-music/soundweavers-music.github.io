@@ -3008,6 +3008,8 @@ def build_about_page():
     n_mandolin = course_chapters("mandolin")
     n_guitar = course_chapters("guitar")
     n_ukulele = course_chapters("ukulele")
+    n_songwriting = content_count("songwriting")
+    n_dawcourse = content_count("dawcourse")
 
     def link(href, label):
         return f'<a href="{resolve_url(about_path, href)}">{label}</a>'
@@ -3040,6 +3042,8 @@ def build_about_page():
           <li><strong>{link('/theory/', '音樂理論')}</strong>　前言＋{n_theory} 個階段，從聲音物理、五線譜、節奏，到音程、音階、和弦與和聲、旋律曲式與樂器合奏。</li>
           <li><strong>{link('/mandolin/', '曼陀林專區')}</strong>　{n_mandolin} 章知識庫，附各章建議學習時數。</li>
           <li><strong>{link('/guitar/', '流行吉他彈唱指南')}</strong>　{n_guitar} 章，{link('/ukulele/', '烏克麗麗')}　{n_ukulele} 章，都從挑琴調音寫到能自彈自唱。</li>
+          <li><strong>{link('/songwriting/', '流行歌曲詞曲創作')}</strong>　{n_songwriting} 堂。拆結構、寫詞、寫旋律、配和弦、詞曲合一到寫完拿出去。</li>
+          <li><strong>{link('/tools/daw/learn/', '線上編曲課程')}</strong>　{n_dawcourse} 堂，從介面操作、MIDI、錄音到混音母帶，搭配{link('/tools/daw/', '織音AI線上編曲製作')}。</li>
         </ul>
 
         <h3 style="font-size:18px;margin:1.5em 0 .5em;color:var(--ink);">可以動手的工具</h3>
@@ -3049,6 +3053,8 @@ def build_about_page():
           <li><strong>{link('/tools/tuner/', '線上調音器與節拍器')}</strong>　用麥克風測音高與音分偏差，內建 15 種樂器調弦與節拍器。</li>
           <li><strong>{link('/tools/lrc/', '織音AI歌詞自動辨識')}</strong>　沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調，輸出 .lrc 或 .srt。</li>
           <li><strong>{link('/tools/daw/', '織音AI線上編曲製作')}</strong>　免安裝的瀏覽器編曲軟體：多軌錄音、MIDI 編曲、效果器、混音、母帶與輸出。（{link('/tools/daw/guide/', '使用說明')}）</li>
+          <li><strong>{link('/tools/create/', '織音AI線上音樂創作')}</strong>　一句話描述風格、寫好歌詞，AI 在瀏覽器裡做出整首歌，可試聽、下載 WAV／MP3 或送進編曲工具。</li>
+          <li><strong>{link('/tools/dubbing/', '織音AI配音剪輯')}</strong>　把字幕變成配音，或在瀏覽器裡分段錄口白、AI 判斷還缺哪一句再補錄；自動對齊、調速、降噪與呼吸處理。</li>
         </ul>
       </div>
     </section>
@@ -3327,7 +3333,7 @@ def build_learn_page():
       </a>""" for href, icon, name, desc, meta in courses)
     total_ch, total_h = course_hours.totals()
     body = f"""<main>
-  {banner_hero("Learn", "學習", "人聲、錄音、樂理、曼陀林、吉他、烏克麗麗與線上編曲——挑一條路開始，按自己的節奏前進。")}
+  {banner_hero("Learn", "學習", "人聲、錄音、樂理、詞曲創作、曼陀林、吉他、烏克麗麗與線上編曲——挑一條路開始，按自己的節奏前進。")}
   <div class="hub-page">
     <p class="hero-stats" style="justify-content:flex-start;margin:2px 0 18px">
       <span><strong>{len(courses)}</strong> 套課程</span>
@@ -4135,7 +4141,7 @@ TOOL_GUIDES = [
     ("chord-detection", "/chord-detection/", "織音AI自動轉譜", "AI Score Transcription",
      "上傳音檔，自動分析節拍與和弦，整理成可移調的簡譜小節表。"),
     ("lrc", "/tools/lrc/", "織音AI歌詞自動辨識", "AI Lyric Recognition",
-     "No lyrics file? AI listens to the vocal and lines up the words, then you nudge them."),
+     "沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調，輸出 .lrc 或 .srt。"),
     ("tuner", "/tools/tuner/", "線上調音器與節拍器", "Tuner & Metronome",
      "麥克風即時測音高與音分偏差，15 種樂器調弦、參考音與節拍器。"),
     ("dubbing", "/tools/dubbing/", "織音AI配音剪輯", "AI Dubbing & Narration Editing",

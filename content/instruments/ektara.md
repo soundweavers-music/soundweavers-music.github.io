@@ -12,7 +12,7 @@ region_culture: 伊朗／亞塞拜然／高加索｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：one-stringed musical instrument, plucked, drone lute；來源一
+issue_note: 分類查證：弦鳴；依據：來源五：one-stringed musical instrument, plucked, drone lute；來源一｜2026-12-21 複核：tuntina 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/ektara/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ektara_2.jpg/500px-Ektara_2.jpg
 youtube_ids: 1_AR7525lx8
@@ -22,6 +22,8 @@ youtube_ids: 1_AR7525lx8
 
 艾克塔拉是單弦撥弦樂器，見於孟加拉傳統音樂與現代孟加拉、東印度音樂，也見於尼泊爾。構造為葫蘆共鳴箱覆皮，插入竹頸，以單指撥弦；演奏者直立持琴，握頸於共鳴箱上方，以食指撥弦，按壓頸部兩側可鬆弦降音，依耳調音。用於巴烏爾音樂、瑜伽士與雲遊聖者歌唱祈禱，尼泊爾亦伴奏《羅摩衍那》《摩訶婆羅多》。屬齊特琴／擊弦／鍵盤化弦鳴，H-S 314/315/316。
 
+
+Tuntina（印度單弦樂器）是 Ektara 在孟加拉與印度東部的稱呼，與本頁是同一件單弦撥弦樂器。
 ## 聆聽示範
 
 艾克塔拉主要出現在孟加拉傳統音樂與現代孟加拉、東印度音樂中，也是包爾（Baul）音樂常見樂器。它用於瑜伽士與雲遊聖人伴奏歌唱、祈禱，亦見於基爾坦（kirtan）唱誦與蘇菲唱誦。在尼泊爾，它可伴奏《羅摩衍那》與《摩訶婆羅多》吟唱。演奏時多為單人持琴，以琴聲支撐人聲，形成持續低音。

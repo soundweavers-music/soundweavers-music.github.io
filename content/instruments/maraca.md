@@ -12,7 +12,7 @@ region_culture: 非洲／美洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（112.13）；依據：英文維基 infobox 標為 112.1 Shaken idiophones or rattles；Wikidata 
+issue_note: 分類查證：體鳴（112.13）；依據：英文維基 infobox 標為 112.1 Shaken idiophones or rattles；Wikidata｜2026-12-21 複核：maracas 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/maraca/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Colorful_Maracas.JPG/500px-Colorful_Maracas.JPG
 youtube_ids: Hrhkn4QqhXs lF4pfhxlTr0
@@ -22,6 +22,8 @@ youtube_ids: Hrhkn4QqhXs lF4pfhxlTr0
 
 沙槌（Maraca）是一種體鳴敲擊樂器，Hornbostel–Sachs 編號112.13，常見於加勒比海、拉丁美洲音樂，偶見於搖滾。其構造為內含種子、膠粒、金屬砂或豆類等發聲體的容器，接上手柄後以手腕搖動，使內部物體撞擊器壁發聲；通常成對演奏，也可單用。古代多用葫蘆或瓢瓜等果實製成，現代亦有塑膠、金屬或皮革等材質。除節奏伴奏外，亦見於原住民與非洲裔巴西儀式、治療與舞蹈場合。
 
+
+Maracas 是 maraca 的複數形，兩者指同一件沙槌，通常成對使用。
 ## 聆聽示範
 
 沙槌常見於加勒比海與拉丁音樂，亦偶見於搖滾音樂。在拉丁美洲流行音樂中，它與古巴頌樂、瓜拉查、丹戎、騷沙、邦巴、曼波、森巴、昆比亞、卡里普索等類型相關。演奏編制上通常成對使用，某些風格如邦巴可用單隻。可聆聽的例子包括謝德林／比才《卡門組曲》第2段、普羅哥菲夫《亞歷山大·涅夫斯基》第7樂章，以及阿圖羅·馬奎茲多首《丹戎舞曲》。

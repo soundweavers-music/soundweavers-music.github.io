@@ -1,14 +1,18 @@
 {
  "20 章・建議約 10 小時 →": "20 chapters · about 10 hours →",
- "45 章・建議約 24.5 小時 →": "45 chapters · about 24.5 hours →",
- "45 章中文曼陀林知識庫：琴型歷史、構造製琴、演奏技法、曲風合奏與專輯導聆，附學習建議時數。": "A 45-chapter mandolin reference in English: the history of body shapes, construction and building, playing technique, styles and ensemble work, and album listening, with suggested study hours for each chapter.",
  "24 堂・建議約 12 小時 →": "24 lessons · about 12 hours →",
  "25 章・建議約 12.5 小時 →": "25 chapters · about 12.5 hours →",
  "30 章・建議約 17.5 小時 →": "30 chapters · about 17.5 hours →",
+ "30 章・建議約 19.5 小時 →": "30 chapters · about 19.5 hours →",
+ "35 堂・建議約 17.5 小時 →": "35 lessons · about 17.5 hours →",
+ "40 章・建議約 20 小時 →": "40 chapters · about 20 hours →",
+ "45 章・建議約 24.5 小時 →": "45 chapters · about 24.5 hours →",
+ "45 章中文曼陀林知識庫：琴型歷史、構造製琴、演奏技法、曲風合奏與專輯導聆，附學習建議時數。": "A 45-chapter mandolin reference in English: the history of body shapes, construction and building, playing technique, styles and ensemble work, and album listening, with suggested study hours for each chapter.",
  "50 章・建議約 25 小時 →": "50 chapters · about 25 hours →",
  "6 堂・建議約 4.5 小時 →": "6 lessons · about 4.5 hours →",
+ "6 堂・建議約 6 小時 →": "6 lessons · about 6 hours →",
  "世界聲音學習專區：人聲與歌唱、錄音後製、音樂理論、曼陀林專區、流行吉他彈唱指南、烏克麗麗教學、線上編曲製作（DAW）課程。": "The World Sound learning hub: Voice and Singing, Recording and Mixing, Music Theory, Mandolin, Pop Guitar for Singers, ukulele and Producing in a DAW.",
- "人聲、錄音、樂理、曼陀林、吉他、烏克麗麗與線上編曲——挑一條路開始，按自己的節奏前進。": "Voice, recording, theory, mandolin, guitar, ukulele and online arranging — pick a path and move at your own pace.",
+ "人聲、錄音、樂理、詞曲創作、曼陀林、吉他、烏克麗麗與線上編曲——挑一條路開始，按自己的節奏前進。": "Voice, recording, theory, songwriting, mandolin, guitar, ukulele and online arranging — pick a path and move at your own pace.",
  "人聲與歌唱": "Voice and Singing",
  "六堂課走完一首歌：拆結構、寫詞、寫旋律、配和弦、詞曲合一、寫完拿出去。每堂都有一個可以帶走的產出。": "Six lessons that carry a song from start to finish: taking the structure apart, writing words, writing a melody, setting chords, fitting words and melody together, and finishing it to share. Every lesson ends with something you can take away.",
  "共": "Total",
@@ -25,7 +29,6 @@
  "搜尋學習內容：課程與章節標題、各級小標": "Search lessons: course and chapter titles, subheadings",
  "搭配本站的瀏覽器編曲軟體，從錄音、MIDI、混音、修音與和聲到母帶輸出，每一堂都有實際軟體截圖與原理說明。": "Built around this site's browser DAW: recording, MIDI, mixing, pitch correction and harmony, through to mastering and export. Every lesson has real screenshots of the software and explains the principles.",
  "曼陀林專區": "Mandolin",
- "音樂理論": "Music Theory",
  "每個課程都可以單獨閱讀；第一次來的話，建議從「音樂理論」的前言開始，再依興趣進入人聲或錄音課程。": "Every course can be read on its own. If this is your first visit, start with the preface to Music Theory, then go on to voice or recording as your interest takes you.",
  "流行吉他彈唱指南": "Pop Guitar for Singers",
  "流行歌曲詞曲創作": "Songwriting for Pop Songs",
@@ -33,5 +36,6 @@
  "章": "chapters",
  "線上編曲製作（DAW）課程": "Producing in a DAW",
  "聲音物理、五線譜、節奏、音程、音階、和弦與和聲、旋律曲式到樂器合奏，八個階段四十章，把樂理從聽覺一路教到能自己寫和弦進行。": "Sound, the staff, rhythm, intervals, scales, chords and harmony, melody, form and the orchestra — eight stages, forty chapters, from hearing to writing your own chord progressions.",
- "錄音後製": "Recording and Mixing"
+ "錄音後製": "Recording and Mixing",
+ "音樂理論": "Music Theory"
 }

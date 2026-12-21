@@ -1,7 +1,7 @@
 ---
 class_code: A3
 frontend_class: 鼓與打擊樂器
-subcategory: 鑼鐘與金屬敲擊
+subcategory: 舌片手碟與手邊共鳴
 title_zh: 達克索風琴
 title_original: Daxophone
 family_std: 摩擦體鳴

@@ -12,7 +12,7 @@ region_culture: 中東
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源一：「It is thus a membranophone of the kettle drum variety」｜2026-12-21 別名複核：naker（納克爾鼓／Naker）已併入本頁。
+issue_note: 分類查證：膜鳴；依據：來源一：「It is thus a membranophone of the kettle drum variety」｜2026-12-21 別名複核：naker（納克爾鼓／Naker）已併入本頁。｜2026-12-21 複核：naqara 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/naqareh/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1f/Iraqi_Naqqarat.jpg
 youtube_ids: YwsTwU-2QJM
@@ -25,6 +25,8 @@ youtube_ids: YwsTwU-2QJM
 
 歐洲中世紀文獻稱它為 naker（複數 nakers）；13 世紀十字軍與貿易將它帶入歐洲，法語 naccaire、義大利語 nacchera、英語 naker 的名稱都由此而來。
 
+
+納卡拉鼓（Naqara）是納卡雷鼓（Naqareh）的拼法變體，與本頁是同一件中東壺鼓。
 ## 聆聽示範
 
 納卡雷鼓屬膜鳴樂器，圓背蒙皮，多成對演奏。它可見於伊拉克馬卡姆查爾吉合奏、伊朗北部節慶與婚禮、納巴特九件樂器合奏、北印度婚禮伴奏、奧斯曼梅赫特軍樂，以及喬治亞民間合奏中的歌唱與舞蹈節奏；小型者亦用於現代管弦樂合奏。

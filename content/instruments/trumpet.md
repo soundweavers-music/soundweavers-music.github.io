@@ -12,7 +12,7 @@ region_culture: 多地
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 爵士編制
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（423.233）；依據：英文維基 infobox 與 Wikidata 均標記 Hornbostel–Sachs 423.233（valved 
+issue_note: 分類查證：氣鳴（423.233）；依據：英文維基 infobox 與 Wikidata 均標記 Hornbostel–Sachs 423.233（valved｜2026-12-21 複核：chromatic-trumpet 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/trumpet/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Yamaha_Trumpet_YTR-8335LA_crop.jpg/500px-Yamaha_Trumpet_YTR-8335LA_crop.jpg
 youtube_ids: 2nPwkb9ZyPQ As7hSqKSmDg
@@ -22,6 +22,8 @@ youtube_ids: 2nPwkb9ZyPQ As7hSqKSmDg
 
 小號（Trumpet）是銅管氣鳴樂器，H-S 分類為423.233。常見為降B調移調樂器，實際音高較譜面低一個全音；家族含高音小號與低音小號。現代小號多以黃銅管彎成圓角長方形，配三個或四個活塞或轉閥，按下可加長管身降低音高。演奏者以雙唇在號嘴振動，帶動管內空氣形成駐波發聲。小號手用於管弦樂團、管樂團、室內樂、爵士合奏、流行音樂與學校樂團，亦曾作戰爭或狩獵信號。
 
+
+半音小號（Chromatic trumpet）指的是能演奏完整半音音階的小號，即現代活塞小號，與本頁是同一件樂器。
 ## 聆聽示範
 
 小號的聆聽示範可從古典、爵士與流行等場合入手。它出現在管弦樂團、管樂團、室內樂與爵士合奏，也常見於流行音樂與學校樂團。古典曲目方面，巴赫《布蘭登堡協奏曲第二號》、《D大調第三號管弦樂組曲》、《D大調第四號管弦樂組曲》，以及馬爾切洛《C小調小號協奏曲》、海頓《降E大調小號協奏曲》、胡梅爾《小號協奏曲》、埃內斯庫《Légende》。這些作品可聽出小號在銅管聲部中的明亮音色與突出作用。

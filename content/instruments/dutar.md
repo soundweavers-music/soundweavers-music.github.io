@@ -12,7 +12,7 @@ region_culture: 伊朗／中亞｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.322）；依據：Wikidata P1762 Hornbostel–Sachs 為 321.322；英文維基簡述為 long-necke
+issue_note: 分類查證：弦鳴（321.322）；依據：Wikidata P1762 Hornbostel–Sachs 為 321.322；英文維基簡述為 long-necke｜2026-12-21 複核：dotar 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/dutar/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dut%C4%81r_MET_DP703859.jpg/500px-Dut%C4%81r_MET_DP703859.jpg
 youtube_ids: RxhocZurU5Y 9RDvafNkJAs
@@ -22,6 +22,8 @@ youtube_ids: RxhocZurU5Y 9RDvafNkJAs
 
 都塔爾是傳統伊朗與中亞的長頸兩弦魯特琴族彈撥樂器，霍恩博斯特爾—薩克斯編號 321.322。琴身梨形，全長約一至二米，常見定音為拉、雷，土庫曼多按四度調音。演奏時，中國西部維吾爾族多撥弦，塔吉克、土庫曼、烏茲別克等兼用掃弦與撥弦；土庫曼以快速手擊發聲，音樂多為二聲部。它在塔吉克斯坦與伊朗呼羅珊省等地常見，用于獨奏、歌唱伴奏，也用于合奏與純器樂。
 
+
+多塔爾（Dotar）與都塔爾（Dutar）是同一個波斯語名稱的不同轉寫，兩者指同一件長頸二弦魯特琴。
 ## 聆聽示範
 
 都塔爾主要出現在伊朗與中亞的傳統音樂場合，尤其塔吉克與伊朗霍拉桑省。在霍拉桑地區，演奏者稱巴克希，其音樂被列入人類非物質文化遺產代表作名錄；哈吉·戈爾班·蘇萊馬尼是知名演奏家。演奏方式因族群而異：中國西部維吾爾族多撥弦，塔吉克、土庫曼、烏茲別克則掃弦與撥弦並用。土庫曼都塔爾從單純伴奏歌者，發展為合奏與純器樂演出。南亞西孟加拉與孟加拉稱多塔拉，常由包爾人演奏。

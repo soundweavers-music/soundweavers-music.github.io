@@ -1,7 +1,7 @@
 ---
 class_code: A4
 frontend_class: 電子與電聲樂器
-subcategory: 取樣與磁帶
+subcategory: 合成器
 title_zh: 克拉維奧林電子琴
 title_original: Clavioline
 family_std: 電子鍵盤

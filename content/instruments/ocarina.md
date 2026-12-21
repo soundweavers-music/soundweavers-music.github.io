@@ -12,7 +12,7 @@ region_culture: 多地
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴；依據：英文維基簡述 Wind instrument；全文 vessel flute；infobox H-S 421.221.4
+issue_note: 分類查證：氣鳴；依據：英文維基簡述 Wind instrument；全文 vessel flute；infobox H-S 421.221.4｜2026-12-21 複核：huaca-instrument 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/ocarina/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2016-01_Ocarina_front.jpg/500px-2016-01_Ocarina_front.jpg
 youtube_ids: jNUwYjYVgro W4v6FMUbu3A
@@ -22,6 +22,8 @@ youtube_ids: jNUwYjYVgro W4v6FMUbu3A
 
 陶笛（Ocarina）是氣鳴樂器，屬壺笛類，H-S編號421.221.422。典型構造為封閉腔體，帶四至十二個指孔與突出吹嘴；傳統以黏土或陶瓷製成，亦見塑膠、木、玻璃、金屬或骨。演奏者經吹嘴送氣，氣流撞擊發音口，腔體共振成音；按孔改變音高，吹氣強弱亦影響音準。類似樂器見於中國歌舞與中美洲祭祀場合，後傳入歐洲宮廷與民間，現代亦用於管弦、合唱與遊戲等場合。
 
+
+Huaca（瓦卡）是中美洲前哥倫布時期壺笛的稱呼；本站原 huaca 頁面的內容即為陶笛，已併入本頁。
 ## 聆聽示範
 
 陶笛可見於兒童節目配樂、現代管弦樂編制與遊戲音樂。有圖書館音樂作品用於英國廣播公司兒童節目；也有現代管弦樂作品要求四位木管演奏者吹奏陶笛，另有作品使用十二把與五十把陶笛，後者由合唱團員演奏。任天堂《時光之笛》等遊戲亦使用陶笛，專輯《陶笛之歌》則以陶笛與大提琴合作。

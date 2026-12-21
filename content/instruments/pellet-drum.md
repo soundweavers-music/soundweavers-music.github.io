@@ -12,7 +12,7 @@ region_culture: 亞洲／東亞
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（212）；依據：來源五：Pellet drums are a class of membranophone, or drum；來源三：W
+issue_note: 分類查證：膜鳴（212）；依據：來源五：Pellet drums are a class of membranophone, or drum；來源三：W｜2026-12-21 複核：rattle-drum 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/pellet-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Damaru.jpg/500px-Damaru.jpg
 youtube_ids: 4U3TVEkZEsE
@@ -22,6 +22,8 @@ youtube_ids: 4U3TVEkZEsE
 
 圓珠鼓（Pellet drum）屬膜鳴樂器，Hornbostel–Sachs 編號 212。其構造為一面雙面鼓，或兩個半球形單面鼓以鼓面朝外相連，並以繩各連一顆彈丸。演奏時搖動或轉動鼓柄，使彈丸左右擊打鼓面發聲。此類樂器見於西藏、蒙古、印度、中國、韓國、日本、泰國與台灣等地，常用於宗教儀式；小型者亦作兒童玩具或街頭小販響器。
 
+
+搖鼓（Rattle drum）是圓珠鼓（Pellet drum）的另一個名稱；兩者都是靠彈丸敲擊鼓面的膜鳴樂器。
 ## 歷史背景
 
 圓珠鼓屬膜鳴樂器，以繩連珠擊打鼓面發聲；中文文獻稱鞀、鼗，歷史可追溯至戰國時期，見於東亞、南亞與南美洲等地區。其發展呈現雙軌：在西藏、蒙古、印度、泰國與中國禮樂中用於宗教或儀式，在東亞則有小型版本作兒童玩具或攤販響器，並出現單鼓、雙鼓及多鼓組合。

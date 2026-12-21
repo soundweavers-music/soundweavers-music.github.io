@@ -1210,7 +1210,7 @@ def build_contact_page():
   <section class="contact-hero">
     <p class="eyebrow">Contact Us</p>
     <h1>聯絡我們</h1>
-    <p class="lead">如果您對本站有任何建議、發現資料錯誤、或想推薦更多內容，歡迎通過以下方式與我們聯繫。您的回饋是我們持續改善的重要動力。</p>
+    <p class="lead">如果你對本站有任何建議、發現資料錯誤、或想推薦更多內容，歡迎透過以下方式與我們聯繫。你的回饋是我們持續改善的重要動力。</p>
   </section>
   <div class="contact-card">
     <h2>💬 回饋建議</h2>

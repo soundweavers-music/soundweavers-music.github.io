@@ -767,12 +767,6 @@
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Veena.png"
  },
- "chromatic-trumpet": {
-  "author": "Yamaha Corporation",
-  "file": "Yamaha_Trumpet_YTR-8335LA_crop.jpg",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg"
- },
  "cimbalom": {
   "author": "Xylosmygame",
   "file": "Cimbalom_(from_Emil_Richards_Collection).jpg",
@@ -1157,12 +1151,6 @@
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Ngoni_2011.JPG"
  },
- "dotar": {
-  "author": "Hossein Ghalami",
-  "file": "Dotar.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dotar.jpg"
- },
  "double-bass": {
   "author": "AndrewKepert",
   "file": "AGK_bass1_full.jpg",
@@ -1240,13 +1228,6 @@
   "file": "Dvojnice.jpg",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Dvojnice.jpg"
- },
- "earth-harp": {
-  "author": "simsenghuat",
-  "file": "earth-harp.webp",
-  "license": "CC BY-NC-SA",
-  "page": "https://www.flickr.com/photos/63077571@N00/14868227680",
-  "source": "Openverse / Flickr"
  },
  "egg-shaker": {
   "author": "Alno",
@@ -1878,12 +1859,6 @@
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Janggu.jpg"
  },
- "huaca-instrument": {
-  "author": "0x010C",
-  "file": "2016-01_Ocarina_front.jpg",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2016-01_Ocarina_front.jpg"
- },
  "hulusi": {
   "author": "F.Schmidtke",
   "file": "Hu_Lu_Si.jpg",
@@ -2196,12 +2171,6 @@
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Mridanga_1.jpg"
  },
- "khomus": {
-  "author": "Michael Coghlan from Adelaide, Australia",
-  "file": "Playing the Khomus (8560225859).jpg",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Playing_the_Khomus_(8560225859).jpg"
- },
  "khong-wong-lek": {
   "author": "Paul_012",
   "file": "Khong_wong_lek.jpg",
@@ -2406,12 +2375,6 @@
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Lesiba_quill.JPG"
  },
- "lever-harp": {
-  "author": "JackGavin",
-  "file": "Trinity_College_harp,_Dublin,_Ireland,_2017_(cropped2).jpg",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg"
- },
  "lijerica": {
   "author": "Roberta.",
   "file": "Lirica_Dalmacija_EMZ_300109.jpg",
@@ -2552,12 +2515,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Weymann_mandolute.jpg"
  },
  "maraca": {
-  "author": "Taman Renyah",
-  "file": "Colorful_Maracas.JPG",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Colorful_Maracas.JPG"
- },
- "maracas": {
   "author": "Taman Renyah",
   "file": "Colorful_Maracas.JPG",
   "license": "CC BY-SA 3.0",
@@ -2820,12 +2777,6 @@
   "file": "نقاره_سیرجان.jpg",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:%D9%86%D9%82%D8%A7%D8%B1%D9%87_%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86.jpg"
- },
- "naqara": {
-  "author": "Iraqisantur",
-  "file": "Iraqi_Naqqarat.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Iraqi_Naqqarat.jpg"
  },
  "naqareh": {
   "author": "Iraqisantur",
@@ -3205,12 +3156,6 @@
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Salmodikon_og_boge.JPG"
  },
- "psalmodikon": {
-  "author": "nn:Brukar Knut",
-  "file": "Salmodikon_og_boge.JPG",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Salmodikon_og_boge.JPG"
- },
  "psaltery": {
   "author": "Unknown author Unknown author",
   "file": "AlaBohemicaPsaltery.jpg",
@@ -3330,12 +3275,6 @@
   "file": "Ratchet_from_Bolivvia.jpg",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Ratchet_from_Bolivvia.jpg"
- },
- "rattle-drum": {
-  "author": "BambooBeast",
-  "file": "Damaru.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Damaru.jpg"
  },
  "rattle-percussion-instrument": {
   "author": "Queensland Museum",
@@ -3895,23 +3834,11 @@
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Sousaphone_YSH-411.jpg"
  },
- "spanish-la-d": {
-  "author": "Medievalista",
-  "file": "Laúd_español.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:La%C3%BAd_espa%C3%B1ol.jpg"
- },
  "splash-cymbal": {
   "author": "Geheimnisträgerin",
   "file": "Sabian_AA_10_Splash.jpg",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Sabian_AA_10_Splash.jpg"
- },
- "spoon-musical-instrument": {
-  "author": "Joe Mabel",
-  "file": "Moore_Theatre_100_Years_-_Artis_05B.jpg",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Moore_Theatre_100_Years_-_Artis_05B.jpg"
  },
  "spoons": {
   "author": "Joe Mabel",
@@ -4026,18 +3953,6 @@
   "file": "Pipeandbelldavid.png",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Pipeandbelldavid.png"
- },
- "tagelharpa": {
-  "author": "Charliebynum",
-  "file": "Talharpa,_by_Charlie_Bynum,_Silver_Spoon_Music,_NL_2014.jpg",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Talharpa%2C_by_Charlie_Bynum%2C_Silver_Spoon_Music%2C_NL_2014.jpg"
- },
- "tagutok": {
-  "author": "Philip Dominguez Mercurio PhilipDM",
-  "file": "Kagul.jpg",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kagul.jpg"
  },
  "taiko": {
   "author": "Elijah van der Giessen from Edmonton, Canada",
@@ -4267,13 +4182,6 @@
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Macchina_del_tuono.jpg"
  },
- "thunder-tube": {
-  "author": "Villainette",
-  "file": "thunder-tube.webp",
-  "license": "CC BY-NC-SA",
-  "page": "https://www.flickr.com/photos/28515246@N02/4524683321",
-  "source": "Openverse / Flickr"
- },
  "tilinca": {
   "author": "Lăcătuș Mihail - ASTRA National Museum Complex, Romania - CC BY-SA.",
   "file": "Europeana.eu-951-Culturalia_d4efc901_e453_455f_b888_0b43a9b6db66-d1d1ccb6482347c33272399aa7986af9.jpg",
@@ -4303,12 +4211,6 @@
   "file": "Timple.jpg",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Timple.jpg"
- },
- "timple-canario": {
-  "author": "Villanueva",
-  "file": "Timple-002.jpg",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Timple-002.jpg"
  },
  "tin-whistle": {
   "author": "Daniel Fernandez",
@@ -4489,12 +4391,6 @@
   "file": "TumpongPhilippines.jpg",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:TumpongPhilippines.jpg"
- },
- "tuntina": {
-  "author": "Salim_Khandoker",
-  "file": "Ektara_2.jpg",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ektara_2.jpg"
  },
  "tuntuna": {
   "author": "Kannanshanmugam,shanmugamstudio,Kollam",

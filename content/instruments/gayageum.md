@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 平放弦與擊弦
+subcategory: 平放弦與齊特琴
 title_zh: 伽倻琴
 title_original: Gayageum
 family_std: 箏類齊特琴

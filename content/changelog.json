@@ -32,6 +32,15 @@
             "常駐播放器收起失效修好：CSS 補上 .mini-player [hidden]，收起後只留 ♪ 按鈕；回頂部按鈕依播放器位置往上讓開，不再被遮住",
             "曼陀林目錄「5 大部分」改由資料計算（實際 6 大部分）；錄音後製基礎／進階分頁各自改回 15/15 堂；首頁與樂器列表的 meta 描述件數改為建置時計算"
           ]
+        },
+        {
+          "kind": "重複條目與分類",
+          "points": [
+            "重複條目第二輪：22 組複核後合併 15 件（lever-harp→celtic-harp、chromatic-trumpet→trumpet、tuntina→ektara、huaca-instrument→ocarina、spanish-la-d→la-d、maracas→maraca、naqara→naqareh、rattle-drum→pellet-drum、psalmodikon→psalmodicon、spoon-musical-instrument→spoons、tagelharpa→talharpa、timple-canario→timple、khomus→temir-komuz、dotar→dutar、tagutok→kagul），另 thunder-tube 內容實為 whirly tube 併入 whirly-tube；全部保留舊網址轉址；其餘 7 組確認為泛稱／具體或不同樂器而分立",
+            "子分類修正 5 件：大廣弦改擦弦、伽倻琴改平放弦與齊特琴、克拉維奧林改合成器、邦巴鼓由 A2 弦樂器改回 A3 鼓與打擊樂器（鼓皮與鼓類、H-S 211.221.1）、達克索風琴改舌片手碟與手邊共鳴",
+            "移除兩張授權含 CC BY-NC-SA 的本地圖片（earth-harp、thunder-tube）；樂器條目 783→767（710 已查證／50 部分欄位待補／7 待考），README、關於頁與英文翻譯同步",
+            "首頁與關於頁補上缺少的課程與工具：關於頁加入詞曲創作與線上編曲課程、織音AI線上音樂創作與配音剪輯；學習頁副標補「詞曲創作」；Muse 健檢指出的指版說明簡體字、聯絡頁用語、歌詞辨識說明副標與 midi-controller 用語一併修正"
+          ]
         }
       ]
     },

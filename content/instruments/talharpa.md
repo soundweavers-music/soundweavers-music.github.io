@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.22-71）；依據：來源五：two- to four-stringed bowed lyre；來源三：Wikidata P1762 321.
+issue_note: 分類查證：弦鳴（321.22-71）；依據：來源五：two- to four-stringed bowed lyre；來源三：Wikidata P1762 321.｜2026-12-21 複核：tagelharpa 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/talharpa/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Talharpa%2C_by_Charlie_Bynum%2C_Silver_Spoon_Music%2C_NL_2014.jpg/500px-Talharpa%2C_by_Charlie_Bynum%2C_Silver_Spoon_Music%2C_NL_2014.jpg
 youtube_ids: muRr8WqrU48 BR18eEPT_Nk
@@ -22,6 +22,8 @@ youtube_ids: muRr8WqrU48 BR18eEPT_Nk
 
 塔爾哈帕弓琴是來自北歐的兩至四弦弓拉里拉琴，屬弦鳴樂器，Hornbostel–Sachs 編號 321.22-71。傳統上由單一木塊挖空後黏上音板製成，現代亦有以實木或古典制琴方式製作。演奏時以弓拉奏，歷史上見於愛沙尼亞瑞典人與西愛沙尼亞地區，現代則用於民間音樂。
 
+
+塔格爾哈帕（Tagelharpa）與塔爾哈帕（Talharpa）是同一件北歐弓奏里拉琴的不同拼寫。
 ## 聆聽示範
 
 塔爾哈帕弓琴在現代主要出現於民間音樂與新民間音樂（nu-folk）場合，例如愛沙尼亞二人組 Puuluup 以塔爾哈帕搭配即時迴圈錄音進行現場演奏。使用弓弦里拉家族樂器的音樂人與樂團包括 Sofia Joons、Strand...Rand、Pekko Käppi、Styrbjörn Bergelt、Krista Sildoja、Metsatöll、Wardruna、Per Runberg、Janne Mängli 與 A Tergo Lupi，顯示其可作為獨奏、二人組合或樂團編制中的弓弦樂器。

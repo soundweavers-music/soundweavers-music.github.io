@@ -1,7 +1,7 @@
 ---
 class_code: A2
 frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+subcategory: 擦弦、鍵控與輪弦
 title_zh: 大廣弦
 title_original: Daguangxian
 family_std: 胡琴族

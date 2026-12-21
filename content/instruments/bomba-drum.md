@@ -1,13 +1,13 @@
 ---
-class_code: A2
-frontend_class: 弦樂器
-subcategory: 撥弦與抱持弦樂
+class_code: A3
+frontend_class: 鼓與打擊樂器
+subcategory: 鼓皮與鼓類
 title_zh: 邦巴鼓
 title_original: Bomba Drum
 family_std: 桶形鼓
-sound_hs: 2
+sound_hs: 211.221.1
 playing_method: 手鼓與舞者互動
-interface_tags: 鼓槌
+interface_tags: 手
 region_culture: 波多黎各｜單一地區／文化圈
 listening_sound_tags: 舞者與鼓手即時對話、身體挑戰｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）
 ensemble_links: 

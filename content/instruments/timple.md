@@ -12,7 +12,7 @@ region_culture: 西班牙加那利群島｜單一地區／文化圈
 listening_sound_tags: 明亮和弦、島嶼舞曲、輕快節奏｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321-5）；依據：英文維基全文：traditional five-string plucked string instrument；Wik
+issue_note: 分類查證：弦鳴（321.321-5）；依據：英文維基全文：traditional five-string plucked string instrument；Wik｜2026-12-21 複核：timple-canario 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/timple/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Timple.jpg/500px-Timple.jpg
 youtube_ids: HlnM5beJ94A
@@ -22,6 +22,8 @@ youtube_ids: HlnM5beJ94A
 
 加那利小吉他（Timple）是西班牙加那利群島的傳統五弦撥弦樂器，屬弦鳴樂器，Hornbostel–Sachs編號321.321-5，自十九世紀開始製造。常見調音為G、C、E、A、D。拉帕爾馬島與特內里費島北部部分演奏者省略第一弦D，以四弦烏克麗麗方式演奏；五弦版本支持者認為此較不傳統，四弦演奏者則稱其為十九世紀末或二十世紀初加入第五弦前的舊式奏法。由當地演奏者使用。
 
+
+Timple Canario（坦普雷小吉他）就是加那利群島的 timple 全名，與本頁是同一件五弦撥弦樂器。
 ## 歷史背景
 
 加那利小吉他是加那利群島的傳統五弦撥弦樂器，起源於西班牙領土的島嶼地區。這種樂器從19世紀開始被製造和演奏，逐漸成為當地民俗文化的重要組成部分。在樂器的發展過程中，不同島嶼地區形成了各自的演奏傳統。特別是在拉帕爾馬島和特內里費島北部，許多演奏者開始省略第一根D弦，以便將其作為四弦烏克麗麗來演奏。然而，這一做法引發了傳統性的爭議——堅持五弦版本的演奏者和樂器倡導者認為，四弦改良版本偏離了加那利小吉他的原始傳統，傳統性較低。這反映出民族樂器在現代傳播中，傳統保留與創新改良之間的持續對話。

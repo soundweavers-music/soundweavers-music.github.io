@@ -12,7 +12,7 @@ region_culture: 非洲／亞洲／現代療癒與街頭音樂
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 
+issue_note: 2026-12-21 複核：khomus 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/temir-komuz/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_004.jpg/500px-%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_004.jpg
 youtube_ids: SboFSqsFhYQ
@@ -22,6 +22,8 @@ youtube_ids: SboFSqsFhYQ
 
 鐵口琴（Temir komuz）是柯爾克孜族（吉爾吉斯）的口簧琴，與三弦無品琉特琴「庫姆孜」在形制與結構上無關，僅借用其名。樂器以鐵製成，常見全長約100至200毫米、寬約2至7毫米，音域多接近一個八度。它見於柯爾克孜兒童與部分成人的演奏，也曾由吉爾吉斯共和國國家藝術家演奏，或在莫斯科大劇院以合奏形式演出；在突厥傳統音樂中，薩哈／雅庫特與圖瓦音樂也以相近名稱使用，並由庫曼人傳入匈牙利。柯爾克孜木偶戲「塔克鐵克」以它伴奏，演奏者邊彈奏邊以右手繩索牽動山羊木偶。
 
+
+Khomus 一詞在部分資料中也指吉爾吉斯的口簧琴；本站原 khomus 頁面的內容即為 temir komuz，已併入本頁。
 ## 聆聽示範
 
 鐵口琴用於柯爾克孜族傳統音樂與木偶戲「塔克鐵克」的伴奏場合，演奏者邊彈邊操偶。另有二十名柯爾克孜女孩在莫斯科大劇院舞台組成合奏團演出，以及吉爾吉斯共和國國民藝人演奏的記載。亞歷山大·扎塔耶維奇曾將其樂曲記為兩或三聲部。該樂器亦見於薩哈／雅庫特人與圖瓦音樂，圖瓦稱 xomus，並由庫曼人傳入匈牙利。

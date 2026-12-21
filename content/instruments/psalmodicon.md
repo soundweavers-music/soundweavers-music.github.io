@@ -12,7 +12,7 @@ region_culture: 斯堪地那維亞｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122）；依據：來源一：stringed musical instrument a type of Monochord；來源三：Wiki
+issue_note: 分類查證：弦鳴（314.122）；依據：來源一：stringed musical instrument a type of Monochord；來源三：Wiki｜2026-12-21 複核：psalmodikon 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/psalmodicon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Salmodikon_og_boge.JPG/500px-Salmodikon_og_boge.JPG
 youtube_ids: gy6rou03lGY
@@ -22,6 +22,8 @@ youtube_ids: gy6rou03lGY
 
 詩篇琴（Psalmodicon）是斯堪地那維亞的弦鳴樂器，Hornbostel–Sachs 編號314.122，屬單弦琴類，常見為一條弦。構造為長箱體，上設半音指板，約有25個半音位置，弦材為金屬、腸或尼龍，早期另有共鳴弦。演奏可撥弦或拉弦。19世紀初起用於農村教會與學校，因造價低、佔地小、易學，可替代小提琴演奏聖樂，並以數字譜輔助唱詩。
 
+
+Psalmodikon 是 Psalmodicon 的拼法變體，與本頁是同一件斯堪地那維亞單弦齊特琴。
 ## 歷史背景
 
 詩篇琴約1820年在丹麥發展，19世紀初傳入斯堪地那維亞鄉村教堂，作為簡化聖樂與學校音樂的工具，也被視為小提琴在聖樂場合的替代。1830年，瑞典牧師約翰·迪爾納出版數字譜讚美詩集；1830至1840年代，挪威音樂教育家拉爾斯·羅韋魯德在挪威各地推廣。移民將樂器帶到美國，後由北歐裔美國詩篇琴協會保存。因教堂改購風琴，20世紀末多見於博物館，後來由多樂器民間音樂家重新引入；在芬蘭、愛沙尼亞、拉脫維亞與立陶宛也有不同名稱與變體。

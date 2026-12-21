@@ -12,7 +12,7 @@ region_culture: 美洲／北美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（412.22）；依據：來源二與來源三均給出 Hornbostel–Sachs 412.22，來源二標示為 Whirling non-idiop
+issue_note: 分類查證：氣鳴（412.22）；依據：來源二與來源三均給出 Hornbostel–Sachs 412.22，來源二標示為 Whirling non-idiop｜2026-12-21 複核：thunder-tube 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/whirly-tube/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Whirlytube.png/500px-Whirlytube.png
 youtube_ids: hN3iEzpNrWA 9CYA21bxPvQ
@@ -22,6 +22,8 @@ youtube_ids: hN3iEzpNrWA 9CYA21bxPvQ
 
 旋轉管是氣鳴樂器，霍恩博斯特爾–薩克斯分類編號 412.22，構造為兩端開口、一端可能較寬的波紋塑膠軟管。演奏者手持一端，將較細端繞圈旋轉，靠氣流通過波紋產生離散音；轉速越快音高越高，音高大致屬於泛音列，類似無閥銅管樂器。音樂會使用時需修剪管長調音。它雖屬氣鳴，常被歸入鏈條、響板、雷聲板等音效打擊樂組。1960年代末紐約街頭攤販販售，後見於劇場製作、流行與實驗音樂及鼓號樂隊。
 
+
+本站舊有的 thunder-tube 頁面內容實為本樂器（whirly tube／corrugaphone），已併入本頁；Thunder Tube 是其常見商品名之一。
 ## 聆聽示範
 
 旋轉管曾作為街頭玩具販售，並進入劇場製作、流行音樂與當代古典編制。它在彼得·布魯克斯執導的《仲夏夜之夢》中使用；多位創作者如彼得·席克勒、法蘭克·提切利、保羅·西蒙、梅西·葛蕾等亦用之。唐納·索辛的《137道稜》以長笛、鐵琴與十五支調音旋轉管演出；布瑞特·狄恩的《極樂時刻》與卡德茲鼓號樂隊亦有使用。

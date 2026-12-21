@@ -12,7 +12,7 @@ region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.221）；依據：英文維基開頭稱 triangular frame harp，infobox 與 Wikidata 均列 Hornbost
+issue_note: 分類查證：弦鳴（322.221）；依據：英文維基開頭稱 triangular frame harp，infobox 與 Wikidata 均列 Hornbost｜2026-12-21 複核：lever-harp 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/celtic-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg/500px-Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg
 youtube_ids: 9Xd8xq06FCw qvyijUMqp_U
@@ -22,6 +22,8 @@ youtube_ids: 9Xd8xq06FCw qvyijUMqp_U
 
 凱爾特豎琴又稱愛爾蘭豎琴，是三角框架弦鳴樂器，Hornbostel–Sachs 編號 322.221，傳統於西北歐洲凱爾特地區，愛爾蘭、蘇格蘭、威爾斯與布列塔尼各有本地名稱。其共鳴箱多由單根木料雕刻，常用柳木，亦見榿木、楊木；弦有黃銅或鐵，現代實驗亦試銀、金等。演奏者以長指甲撥弦，需長期練習。愛爾蘭與蘇格蘭的金屬弦豎琴傳統上與蓋爾貴族相關，早期愛爾蘭法律規定吟遊詩人與 cruit 演奏者在宴會上與貴族同坐，威爾斯則由專業音樂家演奏。
 
+
+拉桿豎琴（Lever harp）是凱爾特豎琴的另一個名稱；兩者都是無踏板的三角框豎琴，與有踏板的音樂廳豎琴不同。
 ## 聆聽示範
 
 凱爾特豎琴主要出現在愛爾蘭、蘇格蘭與威爾士的蓋爾音樂傳統中，曾與貴族宴會及威爾士專業音樂家的演奏場合相關，也用於愛爾蘭與蘇格蘭的三角框豎琴傳統。聆聽上可注意其以指甲撥弦、不同琴弦產生不同音符並帶有持續延長音的弦鳴發聲，以及不同地區對弦材與形制的差異。Turlough O'Carolan 留有大量 17 至 18 世紀愛爾蘭豎琴音樂作品，可作為此類場合的聆聽線索。

@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.141）；依據：來源一開頭稱其為 idiophone；來源三 Wikidata P1762 為 111.141
+issue_note: 分類查證：體鳴（111.141）；依據：來源一開頭稱其為 idiophone；來源三 Wikidata P1762 為 111.141｜2026-12-21 複核：spoon-musical-instrument 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/spoons/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Moore_Theatre_100_Years_-_Artis_05B.jpg/500px-Moore_Theatre_100_Years_-_Artis_05B.jpg
 youtube_ids: _nLmM9kcBKs OOXB7348RPk
@@ -22,6 +22,8 @@ youtube_ids: _nLmM9kcBKs OOXB7348RPk
 
 湯匙樂器（Spoons）為體鳴樂器，Hornbostel–Sachs編號111.141，與響板（castanets）同屬互敲發聲的家族。演奏者以兩把或多把湯匙的凹面或凸面相擊，亦可利用膝蓋、手掌、手指等身體部位產生節奏。其使用見於歐洲及北美民間音樂：在英國、加拿大魁北克與大西洋省份伴奏小提琴，在美國用於民間音樂、吟遊表演、水罐樂團與痙攣樂團，在希臘、俄羅斯與土耳其則作為舞蹈或民俗合奏的打擊樂器。
 
+
+勺子（Spoon (musical instrument)）與湯匙樂器（Spoons）是同一件互擊體鳴樂器；本頁介紹兩把湯匙相擊的各種持法。
 ## 聆聽示範
 
 湯匙樂器屬體鳴，以兩匙互擊發聲，可在美國民間音樂、吟遊歌舞、酒壺樂團與痙攣樂團中聽見。它也用於英國與加拿大魁北克、阿卡迪亞的小提琴伴奏，以及紐芬蘭家庭聚會和西加拿大梅蒂文化。希臘庫塔拉基亞舞蹈節奏、俄羅斯洛日基民族音樂與管弦樂、土耳其與烏茲別克卡什克勒打擊樂亦使用；另有合唱團以湯匙和巴拉萊卡伴奏俄國民謠，歌曲〈Spoonman〉中有街演者Artis。

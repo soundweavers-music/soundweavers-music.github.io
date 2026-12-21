@@ -12,7 +12,7 @@ region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：弦鳴；依據：來源一「Plucked string instrument from Spain」與來源五「plectrum-pluck；內文段落來源不足未改寫：樂器材質
+issue_note: 分類查證：弦鳴；依據：來源一「Plucked string instrument from Spain」與來源五「plectrum-pluck；內文段落來源不足未改寫：樂器材質｜2026-12-21 複核：spanish-la-d 已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/la-d/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b4/La%C3%BAd_espa%C3%B1ol.jpg
 youtube_ids: fUuDFZKmUrM hvWdn7eQZBk
@@ -22,6 +22,8 @@ youtube_ids: fUuDFZKmUrM hvWdn7eQZBk
 
 西班牙琉特琴（Laúd）是源自西班牙的撥片彈撥弦鳴樂器，H-S編號321.322，屬西特恩琴家族。西班牙與古巴版本有六組同度雙弦，共十二弦；菲律賓版本十四弦，部分為單弦或三弦。傳統上用於民間弦樂合奏，如西班牙或菲律賓的龍達亞弦樂合奏，常與吉他、班杜里亞琴同奏。
 
+
+西班牙勞德琴（Spanish Laúd）與本頁的西班牙琉特琴（Laúd）是同一件樂器，只是中文譯名不同。
 ## 聆聽示範
 
 西班牙琉特琴主要出現在西班牙、古巴與菲律賓的民間弦樂合奏中，常與吉他、班杜里亞琴同組，亦見於龍達亞弦樂合奏。古巴版本可從布埃納維斯塔社會俱樂部成員 Barbarito Torres的演奏聽見，顯示其用於撥弦合奏與民間音樂場合。

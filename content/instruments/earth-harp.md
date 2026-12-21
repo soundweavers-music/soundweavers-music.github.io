@@ -12,9 +12,9 @@ region_culture: 美洲／美國｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：弦鳴；依據：來源一：classified as a chordophone｜2026-12-15 複核：本頁原混入非洲地弓琴（ground-bow）的介紹、聆聽、材質、教學四段，已移出；本頁只保留 William Close 的 Earth Harp。
+issue_note: 分類查證：弦鳴；依據：來源一：classified as a chordophone｜2026-12-15 複核：本頁原混入非洲地弓琴（ground-bow）的介紹、聆聽、材質、教學四段，已移出；本頁只保留 William Close 的 Earth Harp。｜2026-12-21 複核：圖片移除：原圖授權含 CC BY-NC-SA 不符站規，待有自由授權照再補。
 source_url: https://soundweavers-music.github.io/instruments/earth-harp/
-image: /assets/instruments/earth-harp.webp
+image:
 youtube_ids: qrjcOpq_Nw0 MDPpUiXhYyc
 ---
 
