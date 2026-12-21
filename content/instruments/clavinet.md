@@ -7,7 +7,7 @@ title_original: Clavinet
 family_std: 電鳴鍵盤
 sound_hs: 513
 playing_method: 按壓琴鍵，橡膠墊擊弦，拾音器將振動轉成電流
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵、拾音／擴音
 region_culture: 歐洲／西德
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

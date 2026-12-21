@@ -7,7 +7,7 @@ title_original: Hammond Organ
 family_std: 電風琴
 sound_hs: 521
 playing_method: 雙手彈兩層手鍵盤，腳踩腳鍵盤與音量踏板，拉音栓
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵、腳鍵盤、踏板、拉桿
 region_culture: 美國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

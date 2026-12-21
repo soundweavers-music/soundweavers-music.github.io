@@ -7,7 +7,7 @@ title_original: Ondes Martenot
 family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 戴金屬環沿線滑動，或彈鍵盤並以抽屜控音色
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵、滑線、開關
 region_culture: 歐洲／法國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

@@ -7,7 +7,7 @@ title_original: Melodeon
 family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 一手按鈕，一手推拉風箱，簧片振動發聲
-interface_tags: 鍵盤／按鍵、按鈕、風箱
+interface_tags: 按鈕、風箱
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

@@ -7,7 +7,7 @@ title_original: Mellotron
 family_std: 取樣鍵盤
 sound_hs: 524
 playing_method: 按下琴鍵，磁帶貼上轉軸播放預錄音色
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵
 region_culture: 歐洲／英國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

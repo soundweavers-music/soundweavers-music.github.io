@@ -7,7 +7,7 @@ title_original: Electric Organ
 family_std: 電風琴
 sound_hs: 52
 playing_method: 雙手彈奏手鍵盤，腳踩踏板，拉桿混合不同泛音
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵、腳鍵盤、踏板、拉桿
 region_culture: 日本／美國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

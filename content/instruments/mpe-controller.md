@@ -7,7 +7,7 @@ title_original: MPE Controller
 family_std: MIDI控制器
 sound_hs: 542
 playing_method: 按壓觸控鍵面，動作轉成 MIDI 音符資料
-interface_tags: 鍵盤／按鍵、風箱、觸控
+interface_tags: 鍵盤／按鍵、觸控、電子控制
 region_culture: 美洲／北美
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

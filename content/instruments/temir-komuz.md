@@ -7,7 +7,7 @@ title_original: Temir komuz
 family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 口含鐵製琴框，手指撥彈簧片振動
-interface_tags: 風箱
+interface_tags: 牙齒咬持、手指
 region_culture: 非洲／亞洲／現代療癒與街頭音樂
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 

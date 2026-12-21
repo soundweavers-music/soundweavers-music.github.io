@@ -7,7 +7,7 @@ title_original: Omnichord
 family_std: 電子和弦琴
 sound_hs: 531.2
 playing_method: 按壓和弦鈕，撥弦板產生電子琶音
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 按鈕、撥弦板
 region_culture: 日本
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

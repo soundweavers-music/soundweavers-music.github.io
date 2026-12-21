@@ -7,7 +7,7 @@ title_original: Sho
 family_std: 自由簧笙
 sound_hs: 412.13
 playing_method: 含吹口呼氣或吸氣，按指孔吹奏合竹音簇
-interface_tags: 風箱
+interface_tags: 吹口、指孔
 region_culture: 日本｜單一國家或文化源流
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 

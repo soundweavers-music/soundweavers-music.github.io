@@ -7,7 +7,7 @@ title_original: Đàn bầu
 family_std: 單弦齊特琴
 sound_hs: 314.122
 playing_method: 右手持撥片彈弦、小指觸泛音，左手推桿變音
-interface_tags: 琴槌
+interface_tags: 撥片、推桿
 region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 

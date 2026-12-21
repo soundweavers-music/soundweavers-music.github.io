@@ -7,7 +7,7 @@ title_original: Novachord
 family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 按壓琴鍵，並調整面板包絡、濾波與震音
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 鍵盤／按鍵、旋鈕
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

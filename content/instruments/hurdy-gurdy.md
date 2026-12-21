@@ -7,7 +7,7 @@ title_original: Hurdy-Gurdy
 family_std: 輪弦琴
 sound_hs: 321.322
 playing_method: 轉動手柄使塗樹脂的輪子擦弦，以鍵盤切線改變音高
-interface_tags: 鍵盤／按鍵、弓
+interface_tags: 鍵盤／按鍵、搖柄
 region_culture: 亞洲／歐洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 

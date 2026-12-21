@@ -7,7 +7,7 @@ title_original: Salterio Mexicano
 family_std: 齊特琴
 sound_hs: 314.122-5
 playing_method: 雙手持金屬撥片，以食指撥弦
-interface_tags: 琴槌
+interface_tags: 撥片
 region_culture: 美洲／墨西哥
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 

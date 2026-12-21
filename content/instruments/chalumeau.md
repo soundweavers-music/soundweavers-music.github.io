@@ -7,7 +7,7 @@ title_original: Chalumeau
 family_std: 單簧木管
 sound_hs: 422.211.2
 playing_method: 口含寬吹嘴吹氣，單簧片振動，手指按八音孔
-interface_tags: 風箱
+interface_tags: 吹口、指孔
 region_culture: 歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 

@@ -7,7 +7,7 @@ title_original: Morsing
 family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 置於前齒，一手固定，食指撥簧片，舌頭移音
-interface_tags: 風箱
+interface_tags: 牙齒咬持、手指
 region_culture: 亞洲／歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 

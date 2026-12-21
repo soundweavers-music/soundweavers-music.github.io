@@ -7,7 +7,7 @@ title_original: Duduk
 family_std: 雙簧木管
 sound_hs: 422.111
 playing_method: 口含雙簧片吹氣，以指按孔，循環換氣拉長音
-interface_tags: 風箱
+interface_tags: 吹口、指孔
 region_culture: 亞洲／歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 

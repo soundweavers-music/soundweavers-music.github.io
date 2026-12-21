@@ -7,7 +7,7 @@ title_original: Zampogna
 family_std: 風笛類
 sound_hs: 422.122-7+422.122-62
 playing_method: 鼓風袋供氣，手指按旋律管孔，持續音管共鳴
-interface_tags: 風箱
+interface_tags: 指孔、風袋
 region_culture: 義大利｜單一國家或文化源流
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 

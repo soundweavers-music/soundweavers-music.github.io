@@ -7,7 +7,7 @@ title_original: Tape Machine
 family_std: 磁帶樂器
 sound_hs: 待確認
 playing_method: 掛上磁帶迴圈，變速播放與剪接取聲
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 磁帶盤、按鍵、旋鈕
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

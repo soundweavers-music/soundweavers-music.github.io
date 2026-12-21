@@ -7,7 +7,7 @@ title_original: Mijwiz
 family_std: 單簧木管
 sound_hs: 422.22
 playing_method: 口含兩管簧片循環換氣，手指開閉指孔
-interface_tags: 風箱
+interface_tags: 吹口、指孔
 region_culture: 中東／阿拉伯
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 

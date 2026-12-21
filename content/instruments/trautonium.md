@@ -7,7 +7,7 @@ title_original: Trautonium
 family_std: 電子合成器
 sound_hs: 531.1
 playing_method: 手指按壓電阻線，滑動位置決定音高
-interface_tags: 鍵盤／按鍵、風箱
+interface_tags: 電阻線指板、踏板
 region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 

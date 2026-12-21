@@ -7,7 +7,7 @@ title_original: Loop Station
 family_std: 取樣器
 sound_hs: 待確認
 playing_method: 按壓踏板或按鈕，即時錄音並疊放多層音軌
-interface_tags: 鍵盤／按鍵、風箱、踏板
+interface_tags: 踏板、按鍵
 region_culture: 美洲／北美
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
