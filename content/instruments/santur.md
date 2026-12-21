@@ -12,7 +12,7 @@ region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122-4）；依據：Wikidata P1762 為 314.122-4，且英文維基分類為 Hammered box zithers
+issue_note: 分類查證：弦鳴（314.122-4）；依據：Wikidata P1762 為 314.122-4，且英文維基分類為 Hammered box zithers｜2026-12-21 別名複核：Santoor 是印度查謨喀什米爾的梯形擊弦揚琴（伊朗 santur 的變體），與波斯／伊拉克 santur 形制不同；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/santur/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Iraqi_Santur_Player.jpg/500px-Iraqi_Santur_Player.jpg
 youtube_ids: reohb3CiSAM uhyJrNxTxQ4

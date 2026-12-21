@@ -8,11 +8,11 @@ family_std: 吉他族
 sound_hs: 321.322
 playing_method: 以撥片撥彈三組雙弦，奏固定音型
 interface_tags: 撥片
-region_culture: 中東／歐洲｜地區／文化圈
+region_culture: 古巴｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.322）；依據：英文維基開頭：three-course chordophone of Cuban origin；infobox Horn
+issue_note: 分類查證：弦鳴（321.322）；依據：英文維基開頭：three-course chordophone of Cuban origin；infobox Horn｜2026-12-21 別名複核：tres-cubano（特雷斯吉他／Tres Cubano）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/tres/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tres_cubano.jpg/500px-Tres_cubano.jpg
 youtube_ids: rZRrkAWJuTQ
@@ -21,6 +21,9 @@ youtube_ids: rZRrkAWJuTQ
 ## 介紹
 
 Tres 是源自古巴的弦鳴樂器，Hornbostel–Sachs 編號 321.322-5。最常見的古巴 Tres 有六根弦，分成三組，每組兩弦，體型小於西班牙吉他。演奏核心是 guajeo（固定音型），常見於非洲裔古巴音樂，尤其是古巴頌樂與昌吉（changüí）。波多黎各版本為九弦，琴身近似波多黎各四弦琴（cuatro）。
+
+
+特雷斯吉他（Tres cubano）即古巴三弦吉他（Tres），與本頁是同一件樂器。
 
 ## 聆聽示範
 

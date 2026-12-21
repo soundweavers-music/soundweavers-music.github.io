@@ -12,7 +12,7 @@ region_culture: 亞洲／東南亞與東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.241）；依據：來源三 Wikidata P1762=111.241；來源一分類含 Idiophones；來源五描述為金屬敲擊樂器
+issue_note: 分類查證：體鳴（111.241）；依據：來源三 Wikidata P1762=111.241；來源一分類含 Idiophones；來源五描述為金屬敲擊樂器｜2026-12-21 別名複核：Tam-tam 是西方管絃樂用大型平鑼（無隆起鑼心、不定音），Gong 是鑼類泛稱；兩頁分立並修正 tam-tam 頁目前抄自 gong 的內容。
 source_url: https://soundweavers-music.github.io/instruments/gong/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%E6%A1%83%E5%9C%92%E6%85%88%E8%AD%B7%E5%AE%AE%E5%A4%A7%E9%91%BC.jpg/500px-%E6%A1%83%E5%9C%92%E6%85%88%E8%AD%B7%E5%AE%AE%E5%A4%A7%E9%91%BC.jpg
 youtube_ids: Vakil-3EqQY UQu5pvZU9Ek

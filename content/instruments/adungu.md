@@ -12,7 +12,7 @@ region_culture: 烏干達／東非｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.11）；依據：來源一簡述為 stringed musical instrument；來源五稱 open harp chordophon
+issue_note: 分類查證：弦鳴（322.11）；依據：來源一簡述為 stringed musical instrument；來源五稱 open harp chordophon｜2026-12-21 別名複核：Bow harp（弓形豎琴／arched harp）是 H-S 322.11 拱形豎琴的泛稱，涵蓋烏干達 adungu、緬甸 saung-gauk 等多種樂器，不是 adungu 的別名；bow-harp 頁改寫為拱形豎琴總論，與 adungu 分立。
 source_url: https://soundweavers-music.github.io/instruments/adungu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Three_Adungu_Harps.jpg/500px-Three_Adungu_Harps.jpg
 youtube_ids: ZvxiJZcml6g 4vdxnqMAeqI

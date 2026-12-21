@@ -12,7 +12,7 @@ region_culture: 歐洲／英國（威爾斯）
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.212.3）；依據：來源二 infobox：Hornbostel–Sachs 3.2.2 / harps；來源三 Wikidata P176；與「Triple harp」互為別名／變體
+issue_note: 分類查證：弦鳴（322.212.3）；依據：來源二 infobox：Hornbostel–Sachs 3.2.2 / harps；來源三 Wikidata P176｜2026-12-21 別名複核：Welsh triple harp 即 Triple harp（三排弦豎琴），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/welsh-triple-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Welsh_triple_harp.jpg/500px-Welsh_triple_harp.jpg
 youtube_ids: L-boPkQJKDA lQH9WF1W1Ko

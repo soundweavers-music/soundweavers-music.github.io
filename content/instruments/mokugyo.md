@@ -12,7 +12,7 @@ region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一：Idiophones；來源五：type of woodblock / percussion instrument；與「Wooden fish」互為別名／變體
+issue_note: 分類查證：體鳴；依據：來源一：Idiophones；來源五：type of woodblock / percussion instrument｜2026-12-21 別名複核：Mokugyo 即 Wooden fish（木魚），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/mokugyo/
 image: https://upload.wikimedia.org/wikipedia/commons/1/11/Mokugyo.jpg
 youtube_ids: uDJSxzygPE8

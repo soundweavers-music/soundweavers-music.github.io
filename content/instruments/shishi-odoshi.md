@@ -12,7 +12,7 @@ region_culture: 日本｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：非樂器／非單一樂器；依據：來源五：sōzu 為日本庭園水泉裝置，以水積累使竹管旋轉撞石發聲；來源一：Japanese devices made t；與「sōzu」互為別名／變體
+issue_note: 分類查證：非樂器／非單一樂器；依據：來源五：sōzu 為日本庭園水泉裝置，以水積累使竹管旋轉撞石發聲；來源一：Japanese devices made t｜2026-12-21 別名複核：Shishi-odoshi 與 sōzu 同義（庭園鹿威裝置，非樂器），站內僅此一頁；保留並註明別名。
 source_url: https://soundweavers-music.github.io/instruments/shishi-odoshi/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Higashiyama_Botanical_Garden_Shishiodoshi_20170617.gif/500px-Higashiyama_Botanical_Garden_Shishiodoshi_20170617.gif
 entry_type: reference

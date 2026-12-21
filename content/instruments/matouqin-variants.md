@@ -12,7 +12,7 @@ region_culture: 亞洲／蒙古
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一：Traditional Mongolian bowed string instrument；來源五：two st；與「Morin khuur」互為別名／變體
+issue_note: 分類查證：弦鳴；依據：來源一：Traditional Mongolian bowed string instrument；來源五：two st｜2026-12-21 別名複核：Matouqin 即 Morin khuur（馬頭琴）的漢語拼音名，站內僅此一頁；保留並建議 title_original 改為 Morin khuur。
 source_url: https://soundweavers-music.github.io/instruments/matouqin-variants/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Mongolian_Musician.jpg/500px-Mongolian_Musician.jpg
 youtube_ids: T1rcP2_HCIU

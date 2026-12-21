@@ -12,7 +12,7 @@ region_culture: 歐洲（英國）｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：弦鳴（323-5）；依據：Wikidata P1762 Hornbostel–Sachs 323-5；全文描述十二 catgut strings ；與「dital harp」互為別名／變體；內文段落來源不足未改寫：聆聽示範
+issue_note: 分類查證：弦鳴（323-5）；依據：Wikidata P1762 Hornbostel–Sachs 323-5；全文描述十二 catgut strings ；內文段落來源不足未改寫：聆聽示範｜2026-12-21 別名複核：Harp lute 的英國型即 dital harp（Edward Light, 1795），站內僅此一頁；保留並註明別名。
 source_url: https://soundweavers-music.github.io/instruments/harp-lute/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Harp_Lute_MET_DP109502.jpg/500px-Harp_Lute_MET_DP109502.jpg
 youtube_ids: WjdWVNRVO1I IHPq-WB37DA

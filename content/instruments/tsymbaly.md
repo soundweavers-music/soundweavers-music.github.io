@@ -12,7 +12,7 @@ region_culture: 歐洲／烏克蘭
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122-4,5）；依據：英文全文摘錄：chordophone；來源一分類標籤：Hammered box zithers；來源二/三：H-S 31；與「hammer dulcimer」互為別名／變體
+issue_note: 分類查證：弦鳴（314.122-4,5）；依據：英文全文摘錄：chordophone；來源一分類標籤：Hammered box zithers；來源二/三：H-S 31｜2026-12-21 別名複核：Tsymbaly 是烏克蘭的擊弦揚琴（hammer dulcimer 的烏克蘭版本），站內僅此一頁；保留並註明。
 source_url: https://soundweavers-music.github.io/instruments/tsymbaly/
 image: https://upload.wikimedia.org/wikipedia/commons/8/86/BuikCymbaal.jpg
 youtube_ids: 0hQ4taBuTG8 yVCJdaWEjIs

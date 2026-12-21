@@ -12,7 +12,7 @@ region_culture: 非洲／辛巴威、剛果｜地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（122.1）；依據：來源二與來源三均列 Hornbostel–Sachs 122.1 / Plucked idiophone；來源五亦稱其為
+issue_note: 分類查證：體鳴（122.1）；依據：來源二與來源三均列 Hornbostel–Sachs 122.1 / Plucked idiophone；來源五亦稱其為｜2026-12-21 別名複核：Kalimba 是姆比拉衍生出的現代拇指琴，與津巴布韋紹納 mbira 不同傳統；兩頁分立並修正 A 頁「又稱姆比拉」的說法。
 source_url: https://soundweavers-music.github.io/instruments/mbira/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mbira_dzavadzimu_1.jpg/500px-Mbira_dzavadzimu_1.jpg
 youtube_ids: ADD7hqnmO4E buVBRF5IZDM
@@ -20,7 +20,10 @@ youtube_ids: ADD7hqnmO4E buVBRF5IZDM
 
 ## 介紹
 
-姆比拉又稱卡林巴琴，是源自辛巴威紹納人的撥奏體鳴樂器，屬簧片琴家族，Hornbostel–Sachs 編號 122.1。其構造為木製琴板，常配有共鳴器，板上裝有錯落排列的金屬彈片；演奏者雙手持琴，以拇指與食指撥動彈片發聲。東部與南部非洲有多種姆比拉，常以霍紹打擊樂器伴奏，並用於宗教儀式、婚禮與其他社交聚會。
+姆比拉（Mbira）是源自辛巴威紹納人的撥奏體鳴樂器，屬簧片琴家族，Hornbostel–Sachs 編號 122.1；常被泛稱為卡林巴琴，但與二十世紀中葉改良的現代卡林巴（kalimba）不同。其構造為木製琴板，常配有共鳴器，板上裝有錯落排列的金屬彈片；演奏者雙手持琴，以拇指與食指撥動彈片發聲。東部與南部非洲有多種姆比拉，常以霍紹打擊樂器伴奏，並用於宗教儀式、婚禮與其他社交聚會。
+
+
+桑西琴（Sansi）是馬拉威對姆比拉的稱呼；2020 年聯合國教科文組織登錄的「姆比拉／桑西琴製作與演奏技藝」即包含兩地傳統。
 
 ## 聆聽示範
 

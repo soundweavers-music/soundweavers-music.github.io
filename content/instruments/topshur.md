@@ -12,7 +12,7 @@ region_culture: 蒙古（西蒙古／衛拉特地區）｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321）；依據：來源一稱 Western Mongolian traditional string instrument；來源二與來源三；與「Tovshuur」互為別名／變體
+issue_note: 分類查證：弦鳴（321.321）；依據：來源一稱 Western Mongolian traditional string instrument；來源二與來源三｜2026-12-21 別名複核：Topshur 即 Tovshuur（蒙古托布秀爾），拼法變體，站內僅此一頁；保留並註明別名。
 source_url: https://soundweavers-music.github.io/instruments/topshur/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Topshuur.jpg/500px-Topshuur.jpg
 youtube_ids: 9GaN76mQmrI jUZOjNqAY-A

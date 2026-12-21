@@ -12,7 +12,7 @@ region_culture: 非洲／大洋洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.243）；依據：來源一：Hollow percussion idiophone instrument；來源五：classed as id
+issue_note: 分類查證：體鳴（111.243）；依據：來源一：Hollow percussion idiophone instrument；來源五：classed as id｜2026-12-21 別名複核：slit-gong（裂縫鑼／Slit gong）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/slit-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TamTam.jpg/500px-TamTam.jpg
 youtube_ids: e7zCUoTUHYQ AVZtyXJB-rI
@@ -21,6 +21,9 @@ youtube_ids: e7zCUoTUHYQ AVZtyXJB-rI
 ## 介紹
 
 裂縫鼓（Slit drum）是一種中空的打擊體鳴樂器，Hornbostel–Sachs 編號 111.243。它多以竹或木製成，主體為大致封閉的共鳴腔，腔面開有一條或多條裂縫；演奏時以棒或槌敲擊裂縫邊緣。部分設計以三邊切口、保留一側形成舌片，舌片面積或厚度不同可產生不同音高。此類樂器見於非洲、東南亞與大洋洲；在非洲常置於河谷等位置作長距離通訊，萬那杜則以大型原木製成，中央島嶼的鼓豎立並飾有代表靈體的雕刻。
+
+
+裂縫鑼（Slit gong）是裂縫鼓的另一個名稱，兩者都指無鼓皮、以敲擊裂縫邊緣發聲的體鳴樂器。
 
 ## 聆聽示範
 

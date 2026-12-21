@@ -12,7 +12,7 @@ region_culture: 歐洲｜地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 422.112-71，並描述為 double reed aero；與「Cor anglais」互為別名／變體
+issue_note: 分類查證：氣鳴（422.112-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 422.112-71，並描述為 double reed aero｜2026-12-21 別名複核：English horn 即 Cor anglais（英國管），站內僅此一頁；保留並註明法文別名。
 source_url: https://soundweavers-music.github.io/instruments/english-horn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Cor_anglais_%28AM_1998.60.224-5%29.jpg/500px-Cor_anglais_%28AM_1998.60.224-5%29.jpg
 youtube_ids: 3PKrFkGiGoU fjoPMmQ-1Fo

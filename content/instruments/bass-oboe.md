@@ -12,7 +12,7 @@ region_culture: 法國｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（422.112-71）；依據：英文維基 infobox 與 Wikidata 均列 Hornbostel–Sachs 422.112-71（雙簧氣鳴）
+issue_note: 分類查證：氣鳴（422.112-71）；依據：英文維基 infobox 與 Wikidata 均列 Hornbostel–Sachs 422.112-71（雙簧氣鳴）｜2026-12-21 別名複核：baritone-oboe（中低音雙簧管／Baritone oboe）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/bass-oboe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bass_oboe_-_St_Cecilia%27s_Hall.webm/500px--Bass_oboe_-_St_Cecilia%27s_Hall.webm.jpg
 youtube_ids: 2Eaf0Bv2VMg D09HnL7UYxc
@@ -21,6 +21,9 @@ youtube_ids: 2Eaf0Bv2VMg D09HnL7UYxc
 ## 介紹
 
 低音雙簧管（Bass oboe）是木管家族中的雙簧樂器，Hornbostel–Sachs 編號 422.112-71。其管身約為雙簧管兩倍，使用較大的雙簧片與問號形吹管，以高音譜號記譜但實際音低一個八度，最低音為 B2，可加駁管至 B♭2。演奏時以雙簧片振動發聲，指法與雙簧管相同。它主要用於管弦樂、室內樂與獨奏場合，亦見於協奏曲。
+
+
+中低音雙簧管（Baritone oboe）是低音雙簧管的另一個名稱，兩者指同一件樂器。
 
 ## 聆聽示範
 

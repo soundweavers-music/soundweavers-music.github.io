@@ -12,7 +12,7 @@ region_culture: 歐洲／愛爾蘭
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.221.12）；依據：來源二與來源三 H-S 421.221.12；來源一分類 Internal fipple flutes
+issue_note: 分類查證：氣鳴（421.221.12）；依據：來源二與來源三 H-S 421.221.12；來源一分類 Internal fipple flutes｜2026-12-21 別名複核：Low whistle 是錫哨笛家族的低音大管徑變體（低 D 等），與高音 tin whistle 不同尺寸；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/tin-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Tin_Whistles.jpg/500px-Tin_Whistles.jpg
 youtube_ids: JO1F6eMTDS4 8ACtll_t6go

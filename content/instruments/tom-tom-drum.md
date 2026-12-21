@@ -12,7 +12,7 @@ region_culture: 美洲／北美｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五描述為 cylindrical dr；與「Tom drum」互為別名／變體
+issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五描述為 cylindrical dr｜2026-12-21 別名複核：Tom-tom drum 即 Tom drum（通通鼓），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/tom-tom-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TomTom.JPG/500px-TomTom.JPG
 youtube_ids: 6Kqin_fuBrc dy6B4lNixi4

@@ -12,7 +12,7 @@ region_culture: 美洲／北美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 爵士編制
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.221.312）；依據：來源一：Wind instrument with piston；來源三：Wikidata P1762 Hornboste
+issue_note: 分類查證：氣鳴（421.221.312）；依據：來源一：Wind instrument with piston；來源三：Wikidata P1762 Hornboste｜2026-12-21 別名複核：piston-flute（活塞長笛／Piston flute）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/slide-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Fl%C3%BBte_%C3%A0_coulisse.PNG/500px-Fl%C3%BBte_%C3%A0_coulisse.PNG
 youtube_ids: UyiDr8SrsMQ WgGTdZT1dgA
@@ -21,6 +21,9 @@ youtube_ids: UyiDr8SrsMQ WgGTdZT1dgA
 ## 介紹
 
 滑音哨笛是一種氣鳴樂器，Hornbostel–Sachs 編號 421.221.312。其構造為一端有類似直笛的哨口吹嘴、管內裝有活塞的圓柱管；吹奏者邊吹邊推拉活塞，使音高連續上升或下降，產生滑音。因氣柱一端開口、一端閉合，超吹時會進入第三泛音。現代版本常見於塑膠或金屬製品，十九世紀英格蘭出現；民間類似樂器則見於非洲、亞洲、太平洋與歐洲。它可用於動畫音效、電視節目、爵士與流行音樂特效，也出現在歌劇、芭蕾與現代古典作品，以及水罐樂團演奏中。
+
+
+活塞長笛（Piston flute）是滑音哨笛的另一個名稱，兩者都以推拉管內活塞改變音高。
 
 ## 聆聽示範
 

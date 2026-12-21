@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.221.11）；依據：Wikidata P1762 為 421.221.11，且英文維基簡述為 Overtone flute
+issue_note: 分類查證：氣鳴（421.221.11）；依據：Wikidata P1762 為 421.221.11，且英文維基簡述為 Overtone flute｜2026-12-21 別名複核：seljefl-yte（柳笛／Seljefløyte）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/willow-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Willow_whistle.jpg/500px-Willow_whistle.jpg
 youtube_ids: ezureVn-cJQ PTMr5gfKlPs
@@ -21,6 +21,9 @@ youtube_ids: ezureVn-cJQ PTMr5gfKlPs
 ## 介紹
 
 柳木長笛是歐洲北歐民俗氣鳴長笛，霍恩博斯特爾–薩克斯分類編號421.221.11，屬泛音長笛。構造為簡單管身，無指孔，一端插入有溝槽塞子，近旁切出橫吹哨口。演奏者改變吹氣力度，並以手指蓋住或開放管端，取得不同基音與泛音列，不能演奏平均律。原始以春季綠柳樹皮製成，現代多用塑膠管。北歐團體在傳統編制中使用；卡累利阿民間音樂團亦用樺樹皮變體。相近的卡柳卡為俄羅斯與烏克蘭無孔泛音長笛，夏季傍晚乾草收割後配合打擊樂吹奏。
+
+
+柳笛（Seljefløyte）是柳木長笛在挪威的名稱，與本頁是同一件無指孔的泛音笛。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴；依據：來源一：wind instrument；分類標籤 Internal fipple flutes
+issue_note: 分類查證：氣鳴；依據：來源一：wind instrument；分類標籤 Internal fipple flutes｜2026-12-21 別名複核：galoubet（加羅笛／Galoubet）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/three-hole-pipe/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Pipe_%28AM_1998.60.34-1%29.jpg/500px-Pipe_%28AM_1998.60.34-1%29.jpg
 youtube_ids: IC5uQufh3n0 KeegxK1o5v0
@@ -21,6 +21,11 @@ youtube_ids: IC5uQufh3n0 KeegxK1o5v0
 ## 介紹
 
 三孔笛（tabor pipe、galoubet）是氣鳴樂器，以三孔構成，設計為單手吹奏，另一手可同時演奏塔博爾鼓、鈴、psalterium、tambourin à cordes、骨板、三角鐵或其他打擊樂器。起源不詳，至少可追溯至十二世紀，長期流行於法國、伊比利半島與英國，今日仍在使用。在巴斯克地區，它於近一世紀尤其佛朗哥政權末年後成為身份與民俗標誌，新式笛鼓學校與塔博爾鼓一起為傳統舞蹈合奏伴奏。安達盧西亞則用於慶祝、五月十字節、劍舞與朝聖節；埃爾羅西奧朝聖節中亦稱 flauta rociera等。
+
+
+加羅笛（galoubet）是三孔笛在法國普羅旺斯與巴斯克地區的稱呼，與本頁是同一件單手吹奏的三孔笛。
+
+塔波管笛（Tabor pipe）是三孔笛在英國與法國的另一個名稱；單手吹奏、另一手擊塔波鼓的用法見本頁。
 
 ## 聆聽示範
 

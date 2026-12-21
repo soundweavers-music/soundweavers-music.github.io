@@ -12,7 +12,7 @@ region_culture: 中亞／南亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321-6）；依據：英文維基 infobox 列 Hornbostel–Sachs 321.321（Necked bowl lutes），W
+issue_note: 分類查證：弦鳴（321.321-6）；依據：英文維基 infobox 列 Hornbostel–Sachs 321.321（Necked bowl lutes），W｜2026-12-21 別名複核：kabuli-rubab（卡布裡魯巴卜琴／Kabuli Rubab）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/rubab-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/f/f7/Rubab.jpg
 youtube_ids: HxHQJhflapM BT2fx-sSVzM
@@ -20,11 +20,14 @@ youtube_ids: HxHQJhflapM BT2fx-sSVzM
 
 ## 介紹
 
-熱瓦甫（Rubab，亦作 robab）是中亞起源的弦鳴樂器，H-S 編號 321.321-6，似魯特琴的彈撥樂器。琴身由整木鑿成，半球形共鳴箱蒙以羊皮等獸皮，琴頸細長，指板纏弦為品；設旋律弦、持續音弦與共鳴弦。中亞與南亞多彈撥，阿富汗喀布爾型則用弓拉奏。它為阿富汗國家樂器，流行於巴基斯坦、塔吉克、烏茲別克、伊朗、土耳其、伊拉克、亞塞拜然、中國新疆及查謨與克什米爾、旁遮普等地，用於古典音樂、麥西熱甫等場合，清代曾入宮廷回部樂。
+熱瓦甫（Rubab，亦作 robab）是中亞起源的弦鳴樂器，H-S 編號 321.321-6，似魯特琴的彈撥樂器。琴身由整木鑿成，半球形共鳴箱蒙以羊皮等獸皮，琴頸細長，指板纏弦為品；設旋律弦、持續音弦與共鳴弦。中亞與南亞的魯巴卜與阿富汗喀布爾型（kabuli rebab）都是撥弦樂器；以弓拉奏的是名稱相近的阿拉伯 rebab 與土耳其 rübab，構造不同。它為阿富汗國家樂器，流行於巴基斯坦、塔吉克、烏茲別克、伊朗、土耳其、伊拉克、亞塞拜然、中國新疆及查謨與克什米爾、旁遮普等地，用於古典音樂、麥西熱甫等場合，清代曾入宮廷回部樂。
+
+
+卡布裡魯巴卜琴（Kabuli rubab／Kabuli rebab）是魯巴卜在阿富汗的稱呼，與本頁是同一件撥弦樂器；以弓拉奏的是另一件同名的阿拉伯 rebab。
 
 ## 聆聽示範
 
-熱瓦甫可從阿富汗古典音樂與麥西熱甫等民間場合聆聽；在印度、巴基斯坦多見於俾路支、喀什米爾、旁遮普社群，也流行於維吾爾、烏茲別克、柯爾克孜、塔吉克民間。北印度塞尼熱瓦甫可肩背而行演奏，喀布爾熱瓦甫以弓拉奏，中亞與南亞版本則彈撥。錫克教傳統中，它曾伴隨古魯那納克吟唱讚歌。
+熱瓦甫可從阿富汗古典音樂與麥西熱甫等民間場合聆聽；在印度、巴基斯坦多見於俾路支、喀什米爾、旁遮普社群，也流行於維吾爾、烏茲別克、柯爾克孜、塔吉克民間。北印度塞尼熱瓦甫可肩背而行演奏，喀布爾型（kabuli rebab）與中亞、南亞版本皆為撥奏；名稱相近的阿拉伯 rebab 才是以弓拉奏。錫克教傳統中，它曾伴隨古魯那納克吟唱讚歌。
 
 ## 歷史背景
 

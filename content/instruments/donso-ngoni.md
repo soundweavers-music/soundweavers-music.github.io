@@ -12,7 +12,7 @@ region_culture: 西非／馬利｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（323.1）；依據：英文維基：ngoni 為 West African string instrument，分類 Drumhead lute；與「Ngoni」互為別名／變體
+issue_note: 分類查證：弦鳴（323.1）；依據：英文維基：ngoni 為 West African string instrument，分類 Drumhead lute｜2026-12-21 別名複核：Donso Ngoni 是馬利獵人階級的六弦恩貢尼（ngoni 的一種），與泛稱 ngoni 不同層級；保留兩頁並說明。
 source_url: https://soundweavers-music.github.io/instruments/donso-ngoni/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ngoni_2011.JPG/500px-Ngoni_2011.JPG
 youtube_ids: W0O_6kmUMws N8mgjtrp1gg

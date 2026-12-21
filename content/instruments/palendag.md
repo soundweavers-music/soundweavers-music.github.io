@@ -12,7 +12,7 @@ region_culture: 亞洲／歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.141.12）；依據：英文維基：Philippine bamboo flute；Wikidata P1762：421.141.12；全文：li
+issue_note: 分類查證：氣鳴（421.141.12）；依據：英文維基：Philippine bamboo flute；Wikidata P1762：421.141.12；全文：li｜2026-12-21 別名複核：pulalu（帕倫達格竹笛／Pulalu）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/palendag/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Palendag.jpg/500px-Palendag.jpg
 youtube_ids: poo0LuJeYUI
@@ -21,6 +21,9 @@ youtube_ids: poo0LuJeYUI
 ## 介紹
 
 帕倫達格笛是菲律賓竹製氣鳴笛，H-S編號421.141.12。它是馬京達瑙人使用的大型竹笛，布基農人另有約四分之三長度的hulakteb。吹口下端斜切以容下唇，再作第二道斜切形成吹緣，屬唇谷式笛；因需以唇形貼近笛端發聲，被視為與tumpong、suling三種竹笛中最難演奏者。馬京達瑙人用於傍晚家庭聚會。
+
+
+帕倫達格竹笛（Pulalu）是帕倫達格笛（Palendag）的另一個名稱，馬京達瑙人等使用的同一件菲律賓竹笛。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 西非／馬利｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（323.1）；依據：Wikidata P1762=323.1；英文維基分類標籤 Drumhead lutes，且全文稱 ngoni 為弦樂器；與「Ngoni」互為別名／變體
+issue_note: 分類查證：弦鳴（323.1）；依據：Wikidata P1762=323.1；英文維基分類標籤 Drumhead lutes，且全文稱 ngoni 為弦樂器｜2026-12-21 別名複核：Kamale Ngoni 是馬利瓦蘇魯地區的小型十弦恩貢尼變體，與泛稱 ngoni 不同；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/kamale-ngoni/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kamele_ngoni.jpg/500px-Kamele_ngoni.jpg
 youtube_ids: W0O_6kmUMws jWPYut-4t14

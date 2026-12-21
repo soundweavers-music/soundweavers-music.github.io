@@ -12,7 +12,7 @@ region_culture: 美洲／北美｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 爵士編制
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.24）；依據：來源二英文維基 infobox 標注 Hornbostel–Sachs 111.24 / Percussion vess；與「Hi-hat」互為別名／變體
+issue_note: 分類查證：體鳴（111.24）；依據：來源二英文維基 infobox 標注 Hornbostel–Sachs 111.24 / Percussion vess｜2026-12-21 別名複核：Hi-hat cymbal 即 Hi-hat（踩鈸），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/hi-hat-cymbal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Zildjian_Quick_Beat_Hi_Hat_15.jpg/500px-Zildjian_Quick_Beat_Hi_Hat_15.jpg
 youtube_ids: MsrwwmJ6Mts

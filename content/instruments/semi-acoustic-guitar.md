@@ -12,7 +12,7 @@ region_culture: 美國｜單一地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：Wikidata P31 plucked string instrument；英文維基分類標籤 Guitars, Str；與「hollow-body electric guitar」互為別名／變體
+issue_note: 分類查證：弦鳴；依據：Wikidata P31 plucked string instrument；英文維基分類標籤 Guitars, Str｜2026-12-21 別名複核：Semi-acoustic guitar 是 hollow-body electric guitar 的一種（帶實心中心木塊的半空心體）；站內僅此一頁，保留並說明。
 source_url: https://soundweavers-music.github.io/instruments/semi-acoustic-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Gibson_ES-150.png/500px-Gibson_ES-150.png
 youtube_ids: NyuRqKgP2T4

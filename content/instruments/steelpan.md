@@ -12,7 +12,7 @@ region_culture: 美洲／加勒比（千里達）
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤 Idiophones struck directly；來源五：falls into the idioph；與 Steel drum 指同一樂器；兩列並存，此列保留千里達原名。
+issue_note: 分類查證：體鳴；依據：來源一分類標籤 Idiophones struck directly；來源五：falls into the idioph；與 Steel drum 指同一樂器；兩列並存，此列保留千里達原名。｜2026-12-21 別名複核：steel-drum（鋼鼓（Steel drum）／Steel drum）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/steelpan/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg/500px-Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg
 youtube_ids: TWko0__qPpc
@@ -21,6 +21,9 @@ youtube_ids: TWko0__qPpc
 ## 介紹
 
 鋼鐵鼓（Steelpan）源自千里達與托巴哥，是具半音音高的打擊樂器，由200公升工業桶製成。它屬體鳴樂器，Hornbostel–Sachs編號111.241.2，不是膜鳴鼓。演奏者以一對或四支包橡膠直式鼓棒敲擊，棒端大小依樂器等級而異。此樂器由早期嘉年華竹敲打擊團體發展而來，現為千里達與托巴哥的國家樂器，常用於嘉年華。
+
+
+鋼鼓（Steel drum）是鋼鐵鼓（Steelpan）的英文俗稱，與本頁是同一件千里達與托巴哥的油桶打擊樂器。
 
 ## 聆聽示範
 

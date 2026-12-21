@@ -12,7 +12,7 @@ region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（323.1）；依據：來源一開頭「traditional West African string instrument」；來源三 Wikida
+issue_note: 分類查證：弦鳴（323.1）；依據：來源一開頭「traditional West African string instrument」；來源三 Wikida｜2026-12-21 別名複核：Donso Ngoni 是馬利獵人階級的六弦恩貢尼（ngoni 的一種），與泛稱 ngoni 不同層級；保留兩頁並說明。
 source_url: https://soundweavers-music.github.io/instruments/ngoni/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Bassekou_Kouyate_photo.jpg/500px-Bassekou_Kouyate_photo.jpg
 youtube_ids: ZSPmh-6-bpg jWPYut-4t14

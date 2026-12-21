@@ -12,7 +12,7 @@ region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（422.112）；依據：來源二、來源三、來源五均標示 Hornbostel–Sachs 422.112 且為 double reed woodw；與「tenor bassoon」互為別名／變體
+issue_note: 分類查證：氣鳴（422.112）；依據：來源二、來源三、來源五均標示 Hornbostel–Sachs 422.112 且為 double reed woodw｜2026-12-21 別名複核：Tenoroon 即 tenor bassoon（次中音巴松），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/tenoroon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tenoroon_%28Tenor_Bassoon%29_in_F_MET_DP221405.jpg/500px-Tenoroon_%28Tenor_Bassoon%29_in_F_MET_DP221405.jpg
 youtube_ids: HLt3ybtOW1A XkCS2vo28qU

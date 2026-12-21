@@ -8,11 +8,11 @@ family_std: 槽形齊特琴
 sound_hs: 315
 playing_method: 坐姿置琴腿上，雙手沿全長撥弦，以撥弦位置變音色
 interface_tags: 
-region_culture: 東亞／中亞｜地區／文化圈
+region_culture: 東非（布隆迪／盧旺達）｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一：String instruments, Trough zithers；來源二：Trough zithers
+issue_note: 分類查證：弦鳴；依據：來源一：String instruments, Trough zithers；來源二：Trough zithers｜2026-12-21 別名複核：enanga（恩南加槽形齊特琴／Enanga）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/inanga/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Inanga_Torobeka.jpg/500px-Inanga_Torobeka.jpg
 youtube_ids: JXuDGNCpUJ0 idyyg0THLVc
@@ -20,7 +20,10 @@ youtube_ids: JXuDGNCpUJ0 idyyg0THLVc
 
 ## 介紹
 
-伊南加筒琴是東非傳統弦鳴樂器，Hornbostel–Sachs編號322.11，見於布隆迪、盧安達、烏干達與剛果民主共和國部分地區。琴長約75公分至1公尺，寬25至30公分，以略凹共鳴板與厚鋸齒邊框固定六至八條弦；弦多為天然纖維，今亦用尼龍或金屬，實際常由一條長弦穿過鋸齒並繫於木栓。演奏者坐姿將琴置於腿上，全長撥弦，依撥弦位置改變音色，幾乎總以低語般嗓音伴唱重複旋律。過去多由專業樂人為酋長演奏史詩與歷史歌曲，布隆迪亦用於夜間為姆瓦米休息時演奏，也為牛演奏。
+伊南加筒琴是東非傳統弦鳴樂器，Hornbostel–Sachs編號315.1／315.2（槽形齊特琴），見於布隆迪、盧安達、烏干達與剛果民主共和國部分地區。琴長約75公分至1公尺，寬25至30公分，以略凹共鳴板與厚鋸齒邊框固定六至八條弦；弦多為天然纖維，今亦用尼龍或金屬，實際常由一條長弦穿過鋸齒並繫於木栓。演奏者坐姿將琴置於腿上，全長撥弦，依撥弦位置改變音色，幾乎總以低語般嗓音伴唱重複旋律。過去多由專業樂人為酋長演奏史詩與歷史歌曲，布隆迪亦用於夜間為姆瓦米休息時演奏，也為牛演奏。
+
+
+恩南加（Enanga）是伊南加（Inanga）的拼法之一，與本頁是同一件東非槽形齊特琴。
 
 ## 聆聽示範
 

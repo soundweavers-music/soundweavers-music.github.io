@@ -12,7 +12,7 @@ region_culture: 非洲／中東｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三：H-S 211.242.11；來源一：hourglass-shaped drum with two drum；與「Talking drum」互為別名／變體
+issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三：H-S 211.242.11；來源一：hourglass-shaped drum with two drum｜2026-12-21 別名複核：Tama 是塞內加爾／甘比亞塞雷爾人的說話鼓（翁／夏特傳統），Talking drum 是泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/tama/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/TalkingDrum.jpg/500px-TalkingDrum.jpg
 youtube_ids: hebEY3LGR_s RiU_Toi8PeE

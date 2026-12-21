@@ -12,7 +12,7 @@ region_culture: 古希臘／愛琴海／安納托利亞
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.22）；依據：來源五：cithara 為 ancient Greek musical instrument in the yoke l；與「Kithara」互為別名／變體
+issue_note: 分類查證：弦鳴（321.22）；依據：來源五：cithara 為 ancient Greek musical instrument in the yoke l｜2026-12-21 別名複核：Cithara 即希臘 Kithara 的拉丁拼法，站內僅此一頁；保留並註明 Kithara 別名。
 source_url: https://soundweavers-music.github.io/instruments/cithara/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg/500px-Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg
 youtube_ids: TjX2REPthNA 8t1itGJ8Zpc

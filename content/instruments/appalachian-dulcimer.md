@@ -12,7 +12,7 @@ region_culture: 美國阿帕拉契亞
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314-122-5）；依據：來源五：Appalachian dulcimer is a fretted string instrument of t
+issue_note: 分類查證：弦鳴（314-122-5）；依據：來源五：Appalachian dulcimer is a fretted string instrument of t｜2026-12-21 別名複核：mountain-dulcimer（高山杜西摩琴／Mountain Dulcimer）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/appalachian-dulcimer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dulcimer_%28UP%29.jpg/500px-Dulcimer_%28UP%29.jpg
 youtube_ids: Fovk6uPt-JM
@@ -21,6 +21,9 @@ youtube_ids: Fovk6uPt-JM
 ## 介紹
 
 阿帕拉契亞揚琴是美國阿帕拉契亞地區傳統撥弦齊特琴，屬箱式齊特琴，霍恩博斯特爾—薩克斯編號314-122-5。琴身沿琴板延伸，通常三或四弦，指板多為自然音階品位。演奏者以撥片、手指或敲棒在琴身凹槽處撥弦發聲，早期多用於小型家庭聚會與民謠場合。
+
+
+高山杜西摩琴（Mountain dulcimer）是阿帕拉契亞杜西莫琴的另一個名稱，與本頁是同一件三或四弦的有品齊特琴。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 歐洲／法國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（412.132）；依據：來源二與來源三均列 Hornbostel–Sachs 412.132 Free reed aerophone；來源五稱其；與「Pump organ」互為別名／變體
+issue_note: 分類查證：氣鳴（412.132）；依據：來源二與來源三均列 Hornbostel–Sachs 412.132 Free reed aerophone；來源五稱其｜2026-12-21 別名複核：Harmonium 又稱 Pump organ（簧風琴／泵風琴），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/harmonium/
 image: https://upload.wikimedia.org/wikipedia/commons/e/e8/John_Church_and_Co._reed_organ.jpg
 youtube_ids: OLvhW9M1QS8 SFIrNjovkow

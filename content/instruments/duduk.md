@@ -12,7 +12,7 @@ region_culture: 亞洲／歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（422.111）；依據：英文維基：Armenian double reed woodwind instrument；Wikidata P1762
+issue_note: 分類查證：氣鳴（422.111）；依據：英文維基：Armenian double reed woodwind instrument；Wikidata P1762｜2026-12-21 別名複核：duduk-bass（杜德克低音管／Duduk Bass）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/duduk/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kids_Playing_duduk.jpg/500px-Kids_Playing_duduk.jpg
 youtube_ids: Nm_Y9agkPlU 7H5xc8H6dNM
@@ -21,6 +21,9 @@ youtube_ids: Nm_Y9agkPlU 7H5xc8H6dNM
 ## 介紹
 
 都杜克管（Duduk，H-S 422.111）是源自亞美尼亞的雙簧氣鳴木管樂器，亞美尼亞語亦稱杏管。它以杏木製管身，配寬大雙簧片；演奏者吹氣振動簧片與管內空氣發音，常用循環換氣維持長音。通常兩人成對，一人奏旋律，一人奏持續低音。它流行於高加索、巴爾幹與中東，也見於電影配樂與國際音樂場合。
+
+
+低音杜讀管（Duduk bass）是杜讀管家族中管身較大、音域較低的變體，演奏方式與 duduk 相同。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.322-71）；依據：來源一簡述「Bowed string instrument」、來源二 H-S 321.322-71、全文「A fiddl；與「Violin」互為別名／變體
+issue_note: 分類查證：弦鳴（321.322-71）；依據：來源一簡述「Bowed string instrument」、來源二 H-S 321.322-71、全文「A fiddl｜2026-12-21 別名複核：Fiddle 是民俗音樂脈絡下的小提琴（琴橋較平、鋼弦、口傳舞蹈伴奏），不是另一件樂器；兩頁分立並說明差別。
 source_url: https://soundweavers-music.github.io/instruments/fiddle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Morris_fiddler_-_Festivals_of_Winds%2C_2012.jpg/500px-Morris_fiddler_-_Festivals_of_Winds%2C_2012.jpg
 youtube_ids: BeofLh3dtPg cNukkrzJS9o

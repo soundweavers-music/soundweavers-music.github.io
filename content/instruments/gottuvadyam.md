@@ -12,7 +12,7 @@ region_culture: 中東／歐洲｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源一：簡述 String instrument；分類標籤 String instruments with sympat
+issue_note: 分類查證：弦鳴；依據：來源一：簡述 String instrument；分類標籤 String instruments with sympat｜2026-12-21 別名複核：chitra-veena（齊特拉維那琴／Chitra Veena）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/gottuvadyam/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Ch2.JPG/500px-Ch2.JPG
 youtube_ids: L45XwfOEbus 3Sy9omOERyA
@@ -21,6 +21,9 @@ youtube_ids: L45XwfOEbus 3Sy9omOERyA
 ## 介紹
 
 葛圖瓦賈姆琴又稱齊特拉維納，是南印度卡納提克音樂中的無品魯特式維納，屬弦鳴樂器。現代形制如南印度維納，有六條主旋律弦、三條持續音弦與十一或十二條共鳴弦。演奏時右手以撥片彈撥金屬旋律弦，左手持硬木、水牛角、玻璃、鋼或鐵氟龍製圓柱滑棒沿弦滑動改變音高。主要用於獨奏，也見於世界音樂合作與南北印度朱格班迪。
+
+
+齊特拉維那琴（Chitra veena）是葛圖瓦賈姆琴的別名，同為南印度卡納提克音樂的無品維那。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 美洲／南美（安地斯）
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 安地斯合奏
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.112.11）；依據：英文維基：traditional Andean panpipe；Wikidata P1762：421.112.11
+issue_note: 分類查證：氣鳴（421.112.11）；依據：英文維基：traditional Andean panpipe；Wikidata P1762：421.112.11｜2026-12-21 別名複核：antara（安塔拉排笛／Antara）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/siku/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Siku_%2810%29.jpg/500px-Siku_%2810%29.jpg
 youtube_ids: FcF2HPZzMEA LIbWIWOoPso
@@ -21,6 +21,9 @@ youtube_ids: FcF2HPZzMEA LIbWIWOoPso
 ## 介紹
 
 西庫排笛是安地斯傳統排笛，氣鳴樂器，Hornbostel–Sachs編號421.112.11。它由兩排管組成，需交替吹奏才能完成音階；傳統由兩名演奏者各持一排，現代常見一人同時吹兩排。主要用於西庫里（sikuri）音樂，傳統上見於安地斯，尤其艾馬拉語區與的的喀喀湖周邊。女性曾從山上吹奏，結伴合奏，也用於吸引野山羊。
+
+
+安塔拉排笛（Antara）是西庫排笛在秘魯一帶的稱呼，與本頁是同一件安地斯排笛。
 
 ## 聆聽示範
 

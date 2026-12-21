@@ -12,7 +12,7 @@ region_culture: 歐洲／義大利
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321）；依據：來源二：Hornbostel–Sachs 321.321 / Chordophone with permanently 
+issue_note: 分類查證：弦鳴（321.321）；依據：來源二：Hornbostel–Sachs 321.321 / Chordophone with permanently｜2026-12-21 別名複核：Mandolute 是美國 Weymann 公司二十世紀初的曼陀林變體（八弦、調音同曼陀林），與標準曼陀林不同型式；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/mandolin/
 image: https://upload.wikimedia.org/wikipedia/commons/1/1b/Gibson-mandolin-orchestra.jpg
 youtube_ids: zBFvHDdh7oo rQifBFeAFEc

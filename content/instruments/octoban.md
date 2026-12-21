@@ -12,7 +12,7 @@ region_culture: 亞洲／東亞（日本）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五 single-head tom-t；與「tube toms」互為別名／變體
+issue_note: 分類查證：膜鳴；依據：來源一分類標籤 Directly struck membranophones；來源五 single-head tom-t｜2026-12-21 別名複核：Octoban 與 tube toms 是同義名稱（維基：Octobans, also known as tube toms），站內僅此一頁；保留並列 tube toms 為別名。
 source_url: https://soundweavers-music.github.io/instruments/octoban/
 image: https://upload.wikimedia.org/wikipedia/commons/a/aa/Octobans.jpg
 youtube_ids: iN3jyXHJmTs ik-wNOM58aQ
@@ -20,7 +20,7 @@ youtube_ids: iN3jyXHJmTs ik-wNOM58aQ
 
 ## 介紹
 
-八音桶鼓（Octoban，又稱管狀桶鼓）是深筒、小口徑、單面鼓皮的膜鳴桶鼓，以鼓棒敲擊，原以八件旋律調音成組，名稱取自「八」與八度。它常以單件、兩件或四件加入鼓組，並以四件方形簇列或直線架裝。1978 年由日本廠商推出，Billy Cobham 曾代言；Stewart Copeland 曾使用低音組。
+八音桶鼓（Octoban，又稱 tube toms、管狀桶鼓）是深筒、小口徑、單面鼓皮的膜鳴桶鼓，以鼓棒敲擊，原以八件旋律調音成組，名稱取自「八」與八度。它常以單件、兩件或四件加入鼓組，並以四件方形簇列或直線架裝。1978 年由日本廠商推出，Billy Cobham 曾代言；Stewart Copeland 曾使用低音組。
 
 ## 歷史背景
 

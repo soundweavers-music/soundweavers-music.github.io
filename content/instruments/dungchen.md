@@ -12,7 +12,7 @@ region_culture: 亞洲／西藏
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴；依據：來源一分類 Aerophone instrument stubs；來源五描述為 long trumpet or horn；與「Tibetan horn」互為別名／變體
+issue_note: 分類查證：氣鳴；依據：來源一分類 Aerophone instrument stubs；來源五描述為 long trumpet or horn｜2026-12-21 別名複核：Dungchen 即 Tibetan horn（藏傳長號／筒欽），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/dungchen/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Horn_%28dungchen%29%2C_Tamang_people%2C_Nepal%2C_mid-20th_century.jpg/500px-Horn_%28dungchen%29%2C_Tamang_people%2C_Nepal%2C_mid-20th_century.jpg
 youtube_ids: Z1_C3TLXRlI nsZfZPWUlDI

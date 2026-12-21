@@ -12,7 +12,7 @@ region_culture: 非洲／亞洲
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（23）；依據：Wikidata P1762=23；英文維基全文：friction drum 為單膜張於音箱、以摩擦發聲；與「Friction drum」互為別名／變體
+issue_note: 分類查證：膜鳴（23）；依據：Wikidata P1762=23；英文維基全文：friction drum 為單膜張於音箱、以摩擦發聲｜2026-12-21 別名複核：Zambomba 是西班牙的摩擦鼓（特別與聖誕頌歌相關），Friction drum 是摩擦鼓泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/zambomba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Zambomba-Pe%C3%B1aAmigosCa%C3%B1izo-Jerez-P1010344.JPG/500px-Zambomba-Pe%C3%B1aAmigosCa%C3%B1izo-Jerez-P1010344.JPG
 youtube_ids: 3QRJjvOgSPo ipzbWBDVWc4

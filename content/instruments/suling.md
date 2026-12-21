@@ -12,7 +12,7 @@ region_culture: 亞洲／東南亞｜區域／多國
 listening_sound_tags: 柔軟長音、甘美朗與地方歌唱線條｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.211.12）；依據：來源一簡述為 Southeast Asian bamboo ring flute，且 Wikidata P1762 為 
+issue_note: 分類查證：氣鳴（421.211.12）；依據：來源一簡述為 Southeast Asian bamboo ring flute，且 Wikidata P1762 為｜2026-12-21 別名複核：suling-sunda（巽他蘇林笛／Suling Sunda）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/suling/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kacapi-suling.JPG/500px-Kacapi-suling.JPG
 youtube_ids: 9FIrlpQaA2E
@@ -21,6 +21,9 @@ youtube_ids: 9FIrlpQaA2E
 ## 介紹
 
 蘇林笛（Suling）是東南亞竹製環笛，H-S編號421.211.12，屬氣鳴樂器。常見於印尼、汶萊、馬來西亞、菲律賓與新加坡；印尼巽他人用於德貢合奏、卡查皮蘇林與巽他歌謠伴奏。多以塔米昂竹製成，管壁細薄，吹口以藤圈環繞小孔，演奏者向藤圈與竹管間隙吹氣，以指孔改變共鳴波長，並用氣速調整音高。
+
+
+巽他蘇林笛（Suling Sunda）是蘇林笛在印尼巽他族的形制，也是本頁主要介紹的竹製環笛。
 
 ## 聆聽示範
 

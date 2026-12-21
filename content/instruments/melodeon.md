@@ -12,7 +12,7 @@ region_culture: 歐洲／美國／全球現代錄音室
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（412.132）；依據：來源一與來源二/三：melodeon 為 free-reed aerophone，H-S 412.132 sets of；與「Diatonic button accordion」互為別名／變體
+issue_note: 分類查證：氣鳴（412.132）；依據：來源一與來源二/三：melodeon 為 free-reed aerophone，H-S 412.132 sets of｜2026-12-21 別名複核：Melodeon 與 Diatonic button accordion 是同義名稱（英國／國際叫法不同），站內僅此一頁；保留並列 diatonic button accordion 為別名（19 世紀該詞亦曾指簧風琴）。
 source_url: https://soundweavers-music.github.io/instruments/melodeon/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Diatonic_Button_Accordion_-_Rudolf_Bukovec.jpg/500px-Diatonic_Button_Accordion_-_Rudolf_Bukovec.jpg
 youtube_ids: REyB0l9n5Jw h9UwHtj0nSk
@@ -36,4 +36,4 @@ youtube_ids: REyB0l9n5Jw h9UwHtj0nSk
 
 ## 教學
 
-連接電源和音響設備。
+肩背琴帶，一手按旋律側按鈕，一手推拉風箱。同一按鈕在推、拉風箱時發出不同音，初學先分別練習推與拉的音階，再練低音側的和弦按鈕與節奏搭配。

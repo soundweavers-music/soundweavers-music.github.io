@@ -12,7 +12,7 @@ region_culture: 大洋洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.111.22）；依據：來源一：鼻笛為 flute，以鼻吹氣；來源二：Hornbostel–Sachs 421
+issue_note: 分類查證：氣鳴（421.111.22）；依據：來源一：鼻笛為 flute，以鼻吹氣；來源二：Hornbostel–Sachs 421｜2026-12-21 別名複核：Hawaiian nose flute（ʻohe hano ihu）是夏威夷竹製鼻笛，鼻笛是泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/nose-flute/
 image: https://upload.wikimedia.org/wikipedia/commons/b/b3/NoseFlute.jpg
 youtube_ids: 8FV6sFnsITc ro7xlF57cc4

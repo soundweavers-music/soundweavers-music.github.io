@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三：Hornbostel–Sachs 423.22，sliding aerophone sounded by；與「trombone」互為別名／變體
+issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三：Hornbostel–Sachs 423.22，sliding aerophone sounded by｜2026-12-21 別名複核：Sackbut 是文藝復興／巴洛克時期的早期長號，與現代長號同族但形制與音色有別；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/sackbut/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Sacabutxs%2C_conjunt_al_Museu_de_la_M%C3%BAsica.jpg/500px-Sacabutxs%2C_conjunt_al_Museu_de_la_M%C3%BAsica.jpg
 youtube_ids: RPw_4I6ayc4 XO4ciBWblx0

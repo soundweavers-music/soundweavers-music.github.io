@@ -12,7 +12,7 @@ region_culture: 非洲／西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三 H-S 211.242.11；來源一簡述 West African drum
+issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二/三 H-S 211.242.11；來源一簡述 West African drum｜2026-12-21 別名複核：Dundun 是約魯巴人的說話鼓（dùndún），Talking drum 是西非沙漏鼓泛稱；同一家族但非所有說話鼓都稱 dundun，兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/talking-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/TalkingDrum.jpg/500px-TalkingDrum.jpg
 youtube_ids: B4oQJZ2TEVI sDSPPHGht5s

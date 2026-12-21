@@ -12,7 +12,7 @@ region_culture: 非洲／歐洲｜地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.222）；依據：來源一：String instrument with pedals；來源二：322.222 Frame harp wit；與「Concert harp」互為別名／變體
+issue_note: 分類查證：弦鳴（322.222）；依據：來源一：String instrument with pedals；來源二：322.222 Frame harp wit｜2026-12-21 別名複核：concert-harp（音樂廳豎琴／Concert Harp）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/pedal-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/ErardHarp2.jpg/500px-ErardHarp2.jpg
 youtube_ids: JNPQ6FPfMhQ
@@ -21,6 +21,9 @@ youtube_ids: JNPQ6FPfMhQ
 ## 介紹
 
 踏板豎琴（Pedal harp，別名 Concert harp）為大型、技術現代的弦鳴樂器，Hornbostel–Sachs 編號 322.222，主要為藝術音樂設計。其構造包括直立柱、共鳴板、內含機械裝置的彎頸，以及底部七個踏板；通常有47條弦，每八度七條，音域約六個半八度。演奏者以拇指、食指、中指與無名指指尖撥弦，小指一般不用。踏板可改變音高，使樂器能在任何調性演奏。它可獨奏，也可用於室內樂合奏或管弦樂團。
+
+
+音樂廳豎琴（Concert harp）是踏板豎琴的別名，兩者指同一件 47 弦、七踏板的大型豎琴。
 
 ## 聆聽示範
 

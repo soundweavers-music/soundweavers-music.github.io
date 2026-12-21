@@ -12,7 +12,7 @@ region_culture: 中東／歐洲／巴爾幹
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.212.12）；依據：來源五：large double-headed drum；來源三：H-S 211.212.12
+issue_note: 分類查證：膜鳴（211.212.12）；依據：來源五：large double-headed drum；來源三：H-S 211.212.12｜2026-12-21 別名複核：tapan（塔潘鼓／Tapan）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/davul/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Mehter_davul.jpg/500px-Mehter_davul.jpg
 youtube_ids: UvFFwSiq5Ic d5gnosqR_ao
@@ -21,6 +21,9 @@ youtube_ids: UvFFwSiq5Ic d5gnosqR_ao
 ## 介紹
 
 達烏爾鼓是大型雙面膜鳴鼓，Hornbostel–Sachs編號211.212.12，流行於西亞、巴爾幹與中東。鼓身多以硬木製成，鼓面常用山羊皮，亦可搭配其他獸皮，以繩張緊調音。演奏者以繩帶將鼓橫掛，左右手各擊一面：粗槌敲厚皮面產生低音重拍，細棒敲薄皮面產生高音。它常用於婚禮、節慶、民間舞蹈與合奏，也見於土耳其軍樂及黎凡特達布凱舞等場合。
+
+
+塔潘鼓（Tapan）是達烏爾鼓在巴爾幹半島的稱呼，與本頁是同一件大型雙面鼓。
 
 ## 聆聽示範
 

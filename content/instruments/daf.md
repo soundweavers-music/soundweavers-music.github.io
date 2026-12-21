@@ -12,7 +12,7 @@ region_culture: 中東
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.311）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.311，描述為 handle-less frame dr
+issue_note: 分類查證：膜鳴（211.311）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.311，描述為 handle-less frame dr｜2026-12-21 別名複核：Dayereh（伊朗小型框鼓）與 Daf（蘇菲大型框鼓，內有金屬環）是相近但不同的框鼓，非同一件；兩頁分立，日後需改寫 dayereh 介紹（目前內容抄自 daf）。
 source_url: https://soundweavers-music.github.io/instruments/daf/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pair_of_dafs.jpg/500px-Pair_of_dafs.jpg
 youtube_ids: aoh3Q-HrlUw cWy0PeosPEg

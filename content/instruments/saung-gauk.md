@@ -8,11 +8,11 @@ family_std: 弓形豎琴
 sound_hs: 322.11
 playing_method: 琴置膝上，右手撥弦，左手按弦制音
 interface_tags: 
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 緬甸｜單一地區／文化圈
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（322.11）；依據：英文維基 infobox 標為 Hornbostel–Sachs Harps (322)，Wikidata P1762 ；與「Saung」互為別名／變體
+issue_note: 分類查證：弦鳴（322.11）；依據：英文維基 infobox 標為 Hornbostel–Sachs Harps (322)，Wikidata P1762｜2026-12-21 別名複核：Saung Gauk 即 Saung（緬甸豎琴），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/saung-gauk/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Burmese_Harp_in_Manihoto.jpg/500px-Burmese_Harp_in_Manihoto.jpg
 youtube_ids: 6bgmCdigVNU SyPBc4Sk9Xk

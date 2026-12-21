@@ -12,7 +12,7 @@ region_culture: 非洲／中東｜地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：來源一將 Timbau 標為 Type of drum，且分類含 Membranophones；與「Timbau」互為別名／變體
+issue_note: 分類查證：膜鳴；依據：來源一將 Timbau 標為 Type of drum，且分類含 Membranophones｜2026-12-21 別名複核：Timbal 是巴西巴伊亞的錐形手鼓，別名 Timbau；與古巴 timbales（另有 timbales 頁）不同，站內僅此一頁，保留並註明。
 source_url: https://soundweavers-music.github.io/instruments/timbal/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Timbal.JPG/500px-Timbal.JPG
 youtube_ids: yvdzZJESEzg 3QtHorU1RuA

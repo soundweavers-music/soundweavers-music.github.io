@@ -12,7 +12,7 @@ region_culture: 大洋洲／澳洲｜單一地區／文化圈
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（423.121.11）；依據：英文維基 infobox 與 Wikidata 均標為 Hornbostel–Sachs 423.121.11 end-；與「Didgeridoo」互為別名／變體
+issue_note: 分類查證：氣鳴（423.121.11）；依據：英文維基 infobox 與 Wikidata 均標為 Hornbostel–Sachs 423.121.11 end-｜2026-12-21 別名複核：原頁 Aboriginal Trumpet 已於 2026-12-15 改名為 Didgeridoo，Aboriginal Trumpet 列為舊名；站內僅此一頁。
 source_url: https://soundweavers-music.github.io/instruments/didgeridoo/
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Australia_Aboriginal_Culture_009.jpg/500px-Australia_Aboriginal_Culture_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 youtube_ids: cLu9GmV2vF0 yG9ZX1FS20A

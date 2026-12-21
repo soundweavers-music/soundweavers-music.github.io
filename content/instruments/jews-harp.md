@@ -12,7 +12,7 @@ region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（121.22）；依據：來源二：Hornbostel–Sachs 121.22 / Heteroglot guimbarde；來源一：lamel
+issue_note: 分類查證：體鳴（121.22）；依據：來源二：Hornbostel–Sachs 121.22 / Heteroglot guimbarde；來源一：lamel｜2026-12-21 別名複核：Morsing 是印度（南北印度）的口簧琴類型，jew's harp 為泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/jews-harp/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Jew%27s_harp.jpg/500px-Jew%27s_harp.jpg
 youtube_ids: 1myuIH9eAOc 3cAZg_zjH4s

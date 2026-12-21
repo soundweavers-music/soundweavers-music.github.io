@@ -12,7 +12,7 @@ region_culture: 愛爾蘭／英國｜區域／多國
 listening_sound_tags: 柔暗長音、民謠敘事、近身呼吸｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（421.221.1）；依據：英文維基全文稱其為 end-blown fipple flutes；Wikidata P1762 為 421.221.1；與「Tin whistle」互為別名／變體
+issue_note: 分類查證：氣鳴（421.221.1）；依據：英文維基全文稱其為 end-blown fipple flutes；Wikidata P1762 為 421.221.1｜2026-12-21 別名複核：Low whistle 是錫哨笛家族的低音大管徑變體（低 D 等），與高音 tin whistle 不同尺寸；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/low-whistle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Low_whistle.jpg/500px-Low_whistle.jpg
 youtube_ids: 2H1P_Lam76E nZ702j0tfyg

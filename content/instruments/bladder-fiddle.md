@@ -12,7 +12,7 @@ region_culture: 歐洲和美洲｜單一地區／文化圈
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321-7）；依據：Wikidata P1762 Hornbostel–Sachs 321.321-7；英文維基分類含 Bass monoc
+issue_note: 分類查證：弦鳴（321.321-7）；依據：Wikidata P1762 Hornbostel–Sachs 321.321-7；英文維基分類含 Bass monoc｜2026-12-21 別名複核：boom-ba（膀胱提琴／Boom-ba）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/bladder-fiddle/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Bumbass_or_bladder_fiddle.jpg/500px-Bumbass_or_bladder_fiddle.jpg
 youtube_ids: hMrumB7xMWE je7CcoAkk74
@@ -21,6 +21,9 @@ youtube_ids: hMrumB7xMWE je7CcoAkk74
 ## 介紹
 
 豬膀胱提琴（Bladder fiddle）是流行於歐洲與美洲的民間弦鳴樂器，H-S分類321.321-7。基本構造為長棍、一或多條粗腸弦，以及豬膀胱共鳴器，可用有缺口木棍或馬尾弓拉奏；早期多由流浪樂手與乞丐演奏，至十九世紀初仍見於民間音樂，既可嚴肅也可幽默。現代分為拉奏與打擊兩類：立陶宛等地保留拉奏，另在歐洲、北美與澳洲民間音樂中發展成敲擊、頓地並搖動附掛鈴鈸的打擊樂器。
+
+
+Boom-ba 是膀胱提琴在部分歐洲與北美民俗傳統中的名稱；本頁涵蓋弓拉與打擊兩種形制。
 
 ## 聆聽示範
 

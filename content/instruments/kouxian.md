@@ -12,7 +12,7 @@ region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（121.2）；依據：來源二：plucked idiophone；來源三：H-S 121.2；與「jaw harp」互為別名／變體
+issue_note: 分類查證：體鳴（121.2）；依據：來源二：plucked idiophone；來源三：H-S 121.2｜2026-12-21 別名複核：Kouxian（口弦）是中文對 jaw harp 的口簧琴泛稱，站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/kouxian/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/5_Leaf_Kouxian.jpg/500px-5_Leaf_Kouxian.jpg
 youtube_ids: M9PltC5awOM yBtDT6Cvwts

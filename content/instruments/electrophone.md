@@ -12,7 +12,7 @@ region_culture: 歐洲／美洲
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：電鳴（53）；依據：來源三 Wikidata P1762 Hornbostel–Sachs 為 53；來源五稱 electrophones ；與「Electronic musical instrument」互為別名／變體
+issue_note: 分類查證：電鳴（53）；依據：來源三 Wikidata P1762 Hornbostel–Sachs 為 53；來源五稱 electrophones｜2026-12-21 別名複核：Electrophone 是電子樂器的 H-S 第五類泛稱（Electronic musical instrument），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/electrophone/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bob_Moog3.jpg/500px-Bob_Moog3.jpg
 youtube_ids: iMl21NSXCZs Rdcj48NSjQw

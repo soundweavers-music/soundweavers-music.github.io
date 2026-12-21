@@ -12,7 +12,7 @@ region_culture: 中東／歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（423.121.2）；依據：Wikidata P1762 Hornbostel–Sachs 423.121.2；英文維基 Blowing horn ；與「Blowing horn」互為別名／變體
+issue_note: 分類查證：氣鳴（423.121.2）；依據：Wikidata P1762 Hornbostel–Sachs 423.121.2；英文維基 Blowing horn｜2026-12-21 別名複核：Animal Horn 與 Blowing horn 為同一樂器之英文別名，站內僅此一頁；保留並在別名欄註明 Blowing horn。
 source_url: https://soundweavers-music.github.io/instruments/animal-horn/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shofar-16-Zachi-Evenor.jpg/500px-Shofar-16-Zachi-Evenor.jpg
 ---

@@ -12,7 +12,7 @@ region_culture: 德國｜單一地區／文化圈
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：氣鳴；依據：來源五：aeolsklavier 為 aeolodion 的 modification，具鍵盤與風箱，且 aeolodi；與「aeolodion」互為別名／變體｜P0 複核（22）：Aeolodion 木簧改型，鍵盤自由簧氣鳴，不是無簧吹管。｜來源：https://en.Wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/%C3%86olodion
+issue_note: 分類查證：氣鳴；依據：來源五：aeolsklavier 為 aeolodion 的 modification，具鍵盤與風箱，且 aeolodi｜P0 複核（22）：Aeolodion 木簧改型，鍵盤自由簧氣鳴，不是無簧吹管。｜來源：https://en.Wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/%C3%86olodion｜2026-12-21 別名複核：Aeolsklavier 是 Aeolodion 的改良型（1825 年 Schortmann 改薄木簧片加鍵盤踏板），非同一樂器；兩頁分立並互相說明。
 source_url: https://soundweavers-music.github.io/instruments/aeolsklavier/
 image: 
 ---

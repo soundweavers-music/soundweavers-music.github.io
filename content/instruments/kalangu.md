@@ -12,7 +12,7 @@ region_culture: 西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.242.11，為膜鳴沙漏鼓；來源一稱其為西非鼓；與「Talking drum」互為別名／變體
+issue_note: 分類查證：膜鳴（211.242.11）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.242.11，為膜鳴沙漏鼓；來源一稱其為西非鼓｜2026-12-21 別名複核：Kalangu 是豪薩等族的特定說話鼓，Talking drum 是泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/kalangu/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/TalkingDrum.jpg/500px-TalkingDrum.jpg
 youtube_ids: J7GlZ6TmMXE jOrEU_xDDz4

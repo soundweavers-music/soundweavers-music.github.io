@@ -12,7 +12,7 @@ region_culture: 歐洲／西班牙
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴；依據：來源五：A classical guitar with additional strings is a nylon-st；與「Classical guitar with additional strings」互為別名／變體
+issue_note: 分類查證：弦鳴；依據：來源五：A classical guitar with additional strings is a nylon-st｜2026-12-21 別名複核：Extended-range classical guitar 即 Classical guitar with additional strings，站內僅此一頁；保留並註明英文描述性別名。
 source_url: https://soundweavers-music.github.io/instruments/extended-range-classical-guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/0/0b/JME_ten_string_guitar.jpg
 youtube_ids: skDetvnSPG4

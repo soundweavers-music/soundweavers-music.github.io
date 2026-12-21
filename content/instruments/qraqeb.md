@@ -12,7 +12,7 @@ region_culture: 摩洛哥｜單一地區／文化圈
 listening_sound_tags: 格納瓦節奏、鐵聲脈動、群體 trance｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Concussion idiophones；與「Krakeb」互為別名／變體
+issue_note: 分類查證：體鳴；依據：來源一分類標籤含 Concussion idiophones｜2026-12-21 別名複核：Qraqeb 即 Krakeb（英譯），同一件北非鐵響板，站內僅此一頁；保留並註明英文拼法。
 source_url: https://soundweavers-music.github.io/instruments/qraqeb/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Qaraqib.jpg/500px-Qaraqib.jpg
 youtube_ids: f9tT_lgoMwE

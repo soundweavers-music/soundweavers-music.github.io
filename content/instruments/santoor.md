@@ -12,7 +12,7 @@ region_culture: 東亞／中亞｜地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（314.122-4）；依據：來源二標注 Hornbostel–Sachs 314.122-4 Simple chordophone sounded ；與「santur」互為別名／變體
+issue_note: 分類查證：弦鳴（314.122-4）；依據：來源二標注 Hornbostel–Sachs 314.122-4 Simple chordophone sounded｜2026-12-21 別名複核：Santoor 是印度查謨喀什米爾的梯形擊弦揚琴（伊朗 santur 的變體），與波斯／伊拉克 santur 形制不同；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/santoor/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Greek_Santur.jpg/500px-Greek_Santur.jpg
 youtube_ids: 0-19bzs5NoM IAU69jFtJtU

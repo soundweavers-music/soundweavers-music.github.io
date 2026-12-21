@@ -12,7 +12,7 @@ region_culture: 南亞／印度（奧里薩、西孟加拉、阿薩姆、曼尼�
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.23）；依據：英文維基全文：terracotta two-sided drum, drumheads at both ends；Wik
+issue_note: 分類查證：膜鳴（211.23）；依據：英文維基全文：terracotta two-sided drum, drumheads at both ends；Wik｜2026-12-21 別名複核：mrdanga（姆爾丹加鼓／Mrdanga）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/khol/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mridanga_1.jpg/500px-Mridanga_1.jpg
 youtube_ids: n6u_t26CDAo 390pEjq4OQw
@@ -21,6 +21,9 @@ youtube_ids: n6u_t26CDAo 390pEjq4OQw
 ## 介紹
 
 科爾鼓是南亞印度奧里薩、西孟加拉、阿薩姆與曼尼普爾的雙面陶土膜鳴鼓，霍恩博斯特爾–薩克斯編號211.23。鼓身中空，兩端蒙牛皮或山羊皮，一大一小，以雙手掌指擊奏；右面音高帶金屬感，左面低音較厚。它用於虔誠音樂伴奏，在阿薩姆的巴豪納戲、蓋安-巴延、普拉桑加-基爾坦與博爾吉特中出現，也伴薩特里亞表演；奧里薩毗濕奴寺廟阿拉提儀式、基爾坦與巴贊亦常用。
+
+
+科爾鼓在印度東部也稱 mridanga（姆爾丹加鼓）；南印度的木製雙面鼓 mridangam（姆裡丹加鼓）另有專頁，兩者不同。舊有的 mrdanga 頁面內容即為本樂器，已併入本頁。
 
 ## 聆聽示範
 

@@ -12,7 +12,7 @@ region_culture: 歐洲／西班牙
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基簡述：Bowed, fretted and stringed instrument；infobox：Hornbo；與「Viol」互為別名／變體
+issue_note: 分類查證：弦鳴（321.322-71）；依據：英文維基簡述：Bowed, fretted and stringed instrument；infobox：Hornbo｜2026-12-21 別名複核：Viola da gamba 是 viol（維奧爾琴族）的低音成員，頁面已涵蓋整個家族；站內僅此一頁，保留並註明。
 source_url: https://soundweavers-music.github.io/instruments/viola-da-gamba/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Viola_Da_Gamba_Front_and_Side.png/500px-Viola_Da_Gamba_Front_and_Side.png
 youtube_ids: C4m1KHjp03M 4pvTITTLNgQ

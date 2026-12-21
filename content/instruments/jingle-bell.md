@@ -12,7 +12,7 @@ region_culture: 歐洲｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（112.1）；依據：Wikidata P1762=112.1；英文維基全文稱 jingle bell 為 bell/percussion i
+issue_note: 分類查證：體鳴（112.1）；依據：Wikidata P1762=112.1；英文維基全文稱 jingle bell 為 bell/percussion i｜2026-12-21 別名複核：sleigh-bell（雪鈴／Sleigh bell）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/jingle-bell/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sleigh_Bells.jpg/500px-Sleigh_Bells.jpg
 youtube_ids: R1gskElaLNo
@@ -21,6 +21,11 @@ youtube_ids: R1gskElaLNo
 ## 介紹
 
 馬鈴（Jingle bell／Sleigh bell）為體鳴敲擊樂器，Hornbostel–Sachs編號112.1。構造多為近球狀金屬殼，內置小滾珠或短金屬桿，表面開孔使聲音傳出；專業形式常將小鈴環繞木棒手柄，演奏時鈴身下垂，以拳輕敲持器手腕，或搖動取得持續聲。它源自歐洲馬具鈴，用於雪橇、馬車與民間舞蹈，也見於聖誕裝飾、宮廷弄臣服飾及管弦樂作品。
+
+
+雪鈴（Sleigh bell）是馬鈴（Jingle bell）的另一個名稱，與本頁是同一件內含小金屬球的球形鈴。
+
+雪橇鈴（Sleigh bells）與雪鈴、馬鈴指同一件樂器；本頁涵蓋成串使用的雪橇鈴。
 
 ## 聆聽示範
 

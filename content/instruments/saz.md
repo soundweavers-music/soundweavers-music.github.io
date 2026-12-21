@@ -12,7 +12,7 @@ region_culture: 土耳其／安納托利亞｜地區／文化圈
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.321-6）；依據：來源一：long-necked fretted lute；來源二：H-S 321.321-6 necked bowl l；與「Bağlama」互為別名／變體
+issue_note: 分類查證：弦鳴（321.321-6）；依據：來源一：long-necked fretted lute；來源二：H-S 321.321-6 necked bowl l｜2026-12-21 別名複核：Saz 是土耳其長頸魯特琴泛稱，bağlama 是其中主要型制；站內僅此一頁，保留並註明 bağlama 別名。
 source_url: https://soundweavers-music.github.io/instruments/saz/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Tamburasaz-Baglamasaz.jpg/500px-Tamburasaz-Baglamasaz.jpg
 youtube_ids: JLpb_9vWfXY

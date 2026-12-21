@@ -12,7 +12,7 @@ region_culture: 歐洲／法國
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 與「geophone」互為別名／變體
+issue_note: 2026-12-21 別名複核：Ocean drum 原名 geophone（Messiaen 1972 年為管絃樂創製），站內僅此一頁；保留並註明原名。
 source_url: https://soundweavers-music.github.io/instruments/ocean-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Geophonephoto.jpg/500px-Geophonephoto.jpg
 youtube_ids: cmTUmz0uHnA TVj888Yge7c

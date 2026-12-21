@@ -12,7 +12,7 @@ region_culture: 馬達加斯加
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（312.11）；依據：英文維基簡述 Stringed musical instrument；Wikidata P1762 Hornbostel
+issue_note: 分類查證：弦鳴（312.11）；依據：英文維基簡述 Stringed musical instrument；Wikidata P1762 Hornbostel｜2026-12-21 別名複核：malagasy-tube-zither（馬達加斯加管狀齊特琴／Malagasy Tube Zither）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/valiha/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Valiha_player_in_Ambohimahasoa.jpg/500px-Valiha_player_in_Ambohimahasoa.jpg
 youtube_ids: OT9KNRDVXY4 rHTBbjjB5uA
@@ -21,6 +21,9 @@ youtube_ids: OT9KNRDVXY4 rHTBbjjB5uA
 ## 介紹
 
 瓦麗哈琴是馬達加斯加的筒形齊特琴，屬弦鳴樂器，Hornbostel–Sachs編號312.11。它以竹管製成，通常有21至24條弦，以指甲撥奏；舊時弦由竹身剝起，以葫蘆或木橋支撐調音，現代也用自行車煞車線、吉他或鋼琴弦。馬達加斯加人視其為國家樂器，在梅里納統治時期，長指甲撥弦被視為貴族標誌，並用於休閒音樂與召喚靈魂的儀式音樂。
+
+
+馬達加斯加管狀齊特琴（Malagasy tube zither）是瓦麗哈琴的英文描述名，與本頁是同一件樂器。
 
 ## 聆聽示範
 

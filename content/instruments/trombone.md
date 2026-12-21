@@ -12,7 +12,7 @@ region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三均列 Hornbostel–Sachs 423.22，為滑管氣鳴、唇振；來源一稱 Brass instru
+issue_note: 分類查證：氣鳴（423.22）；依據：來源二與來源三均列 Hornbostel–Sachs 423.22，為滑管氣鳴、唇振；來源一稱 Brass instru｜2026-12-21 別名複核：Sackbut 是文藝復興／巴洛克時期的早期長號，與現代長號同族但形制與音色有別；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/trombone/
 image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Posaune.jpg
 youtube_ids: z9WAH0ZaKTw MPMDfHla00I

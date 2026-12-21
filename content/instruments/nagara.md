@@ -12,7 +12,7 @@ region_culture: 印度、中亞、中東
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴；依據：英文維基稱 nagara 為 drum，並描述 skin-covered hand drum、goatskin memb
+issue_note: 分類查證：膜鳴；依據：英文維基稱 nagara 為 drum，並描述 skin-covered hand drum、goatskin memb｜2026-12-21 別名複核：nagada（納加達鼓／Nagada）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/nagara/
 image: https://upload.wikimedia.org/wikipedia/commons/8/8e/%D0%97%D1%83%D1%80%D0%BD%D0%B0_%D0%B3%D0%BE%D1%88%D0%B0_%D0%BD%D0%B0%D0%B3%D0%B0%D1%80%D0%B0_%D0%BD%D0%B0%D0%B3%D0%B0%D1%80%D0%B0.jpg
 youtube_ids: r7Uy4UdNcOg AbGrCbdibC4
@@ -21,6 +21,9 @@ youtube_ids: r7Uy4UdNcOg AbGrCbdibC4
 ## 介紹
 
 Nagara（納加拉鼓）為膜鳴樂器，分布於印度、中亞與中東。印度常見成對使用，一高一低，以鼓棒擊奏，用於寺廟儀式與婚禮；南印度寺廟亦以成對皮鼓作為節慶樂器，鼓身下為半球形金屬容器，皮膜以繩或金屬條固定，以特製鼓槌或彎棒敲擊。中亞與中東多視為單鼓，尺寸與名稱各異。錫克傳統中則作大型單鼓，用於加特卡表演，歷史上亦用於戰場。
+
+
+納加達鼓（Nagada）是納加拉鼓（Nagara）的拼法變體，與本頁指同一種壺形定音鼓。
 
 ## 聆聽示範
 

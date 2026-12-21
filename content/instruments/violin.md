@@ -12,7 +12,7 @@ region_culture: 歐洲／義大利
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 管弦樂團
 verification_status: 已查證
-issue_note: 分類查證：弦鳴（321.322-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 321.322-71，且來源一、來源五描述為 bowed str
+issue_note: 分類查證：弦鳴（321.322-71）；依據：來源二與來源三均給出 Hornbostel–Sachs 321.322-71，且來源一、來源五描述為 bowed str｜2026-12-21 別名複核：Fiddle 是民俗音樂脈絡下的小提琴（琴橋較平、鋼弦、口傳舞蹈伴奏），不是另一件樂器；兩頁分立並說明差別。
 source_url: https://soundweavers-music.github.io/instruments/violin/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Violin_VL100.png/500px-Violin_VL100.png
 youtube_ids: EKkzbbLYPuI WSSIIC58Fsc

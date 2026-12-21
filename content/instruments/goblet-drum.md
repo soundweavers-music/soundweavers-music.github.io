@@ -12,7 +12,7 @@ region_culture: 中東／非洲／北非｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（211.26）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.26；來源一分類含 Drums
+issue_note: 分類查證：膜鳴（211.26）；依據：來源二與來源三均給出 Hornbostel–Sachs 211.26；來源一分類含 Drums｜2026-12-21 別名複核：darbuka（達布卡鼓／Darbuka）已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/goblet-drum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Goblet_drum_01.jpg/500px-Goblet_drum_01.jpg
 youtube_ids: FYlWrI9C-pI
@@ -21,6 +21,11 @@ youtube_ids: FYlWrI9C-pI
 ## 介紹
 
 高腳鼓（Goblet drum）是單面膜鳴樂器，鼓身高腳杯形，霍恩博斯特爾–薩克斯編號211.26。演奏者多夾在腋下或置於腿上，以指尖與手掌輕擊，可產生低延音的共鳴聲；也可移動拳頭改變音色。它常見於北非、中東、巴爾幹、南亞與東歐傳統音樂，蘇拉威西大型高腳鼓則作寺廟樂器。
+
+
+達布卡鼓（Darbuka）是高腳鼓在中東與北非最常見的名稱。
+
+多姆貝克鼓（Doumbek）是高腳鼓的阿拉伯語名稱之一，與本頁的 darbuka 指同一件樂器。
 
 ## 聆聽示範
 

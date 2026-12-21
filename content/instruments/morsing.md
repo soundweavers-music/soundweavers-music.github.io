@@ -12,7 +12,7 @@ region_culture: 亞洲／歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（121.2）；依據：來源一與來源五：morsing 被歸類為 lamellophones，屬 plucked idiophones；來源二 ；與「Jew's harp」互為別名／變體
+issue_note: 分類查證：體鳴（121.2）；依據：來源一與來源五：morsing 被歸類為 lamellophones，屬 plucked idiophones；來源二｜2026-12-21 別名複核：Morsing 是印度（南北印度）的口簧琴類型，jew's harp 為泛稱；兩頁分立。
 source_url: https://soundweavers-music.github.io/instruments/morsing/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Morsing2.jpg/500px-Morsing2.jpg
 youtube_ids: VE1GIINVvqg lmC4P287pp8

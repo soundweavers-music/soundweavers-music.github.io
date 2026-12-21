@@ -12,7 +12,7 @@ region_culture: 非洲／亞洲／現代療癒與街頭音樂
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（133.2）；依據：來源三 Wikidata P1762=133.2；來源五描述為 bowl-shaped bell，以敲擊或摩擦外緣發聲；與「Standing bell」互為別名／變體
+issue_note: 分類查證：體鳴（133.2）；依據：來源三 Wikidata P1762=133.2；來源五描述為 bowl-shaped bell，以敲擊或摩擦外緣發聲｜2026-12-21 別名複核：Singing bowl（頌缽／磬）是 Standing bell 的一類；站內僅此一頁，保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/singing-bowl/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Rin_gong_at_Kiyomizu-dera%2C_Kyoto.JPG/500px-Rin_gong_at_Kiyomizu-dera%2C_Kyoto.JPG
 youtube_ids: VATSDzMxB4U vEqvOCTdT5A
