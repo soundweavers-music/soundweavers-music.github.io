@@ -8,7 +8,7 @@ family_std: 打擊鐵琴
 sound_hs: 111.222
 playing_method: 以兩支竹製軟頭琴槌敲擊金屬音條
 interface_tags: 
-region_culture: 東南亞／泰國
+region_culture: 亞洲／泰國
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

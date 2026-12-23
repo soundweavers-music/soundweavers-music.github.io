@@ -8,7 +8,7 @@ family_std: 雙簧木管
 sound_hs: 422.112
 playing_method: 口含雙簧吹口吹氣，手指按音孔取音
 interface_tags: 吹口、指孔
-region_culture: 法國
+region_culture: 歐洲／法國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

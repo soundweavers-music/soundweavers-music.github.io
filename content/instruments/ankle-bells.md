@@ -8,7 +8,7 @@ family_std: 串鈴
 sound_hs: 112.111
 playing_method: 綁於腳踝，隨腳步踏動使成串小鈴互擊發聲
 interface_tags: 
-region_culture: 亞洲／南亞（印度、尼泊爾）
+region_culture: 亞洲／南亞
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

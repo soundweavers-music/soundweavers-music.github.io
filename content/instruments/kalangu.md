@@ -8,7 +8,7 @@ family_std: 沙漏鼓
 sound_hs: 211.242.11
 playing_method: 夾於腋下，手臂擠壓張力繩改變音高，模仿語調
 interface_tags: 
-region_culture: 西非
+region_culture: 非洲／西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

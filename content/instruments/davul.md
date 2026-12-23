@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 211.212.12
 playing_method: 鼓橫掛身前，左手粗槌敲厚皮面，右手細棒敲薄面
 interface_tags: 鼓槌
-region_culture: 中東／歐洲／巴爾幹
+region_culture: 歐洲／巴爾幹
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

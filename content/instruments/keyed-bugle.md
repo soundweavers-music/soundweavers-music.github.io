@@ -8,7 +8,7 @@ family_std: 按鍵號角
 sound_hs: 423.21
 playing_method: 嘴唇振動吹嘴，手指按鍵開合音孔改變管長與音高
 interface_tags: 活塞
-region_culture: 歐洲／英國（後傳美國）
+region_culture: 歐洲／英國
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

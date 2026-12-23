@@ -8,7 +8,7 @@ family_std: 單簧木管
 sound_hs: 422.211.2
 playing_method: 循環呼吸持續吹奏，以指孔奏主旋律
 interface_tags: 吹口、指孔
-region_culture: 中東／土耳其（愛琴海）
+region_culture: 中東／土耳其
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

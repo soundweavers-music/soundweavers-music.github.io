@@ -8,7 +8,7 @@ family_std: 取樣器
 sound_hs: 544
 playing_method: 以鍵盤觸發取樣，用光筆在螢幕上調整起音、延音與衰減
 interface_tags: 鍵盤／按鍵、光筆、電子控制
-region_culture: 澳洲／全球取樣器文化
+region_culture: 大洋洲／澳洲
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 棒狀齊特琴
 sound_hs: 311.222
 playing_method: 撥動琴弦，左手按可移動金屬琴格
 interface_tags: 撥片
-region_culture: 亞洲／南亞（印度）
+region_culture: 亞洲／南亞
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

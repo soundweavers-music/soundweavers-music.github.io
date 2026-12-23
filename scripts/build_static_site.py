@@ -955,7 +955,7 @@ def image_src(value, page_path=None):
 
 
 def card(instrument, page_path=None):
-    code_tag = f'<span class="card-code">{escape(instrument["class_code"])}</span>' if instrument.get("class_code") else ""
+    code_tag = ""
     img = image_src(instrument.get("image", ""), page_path)
     img_html = f'<img class="card-thumb" src="{img}" alt="" loading="lazy" onerror="this.style.display=\'none\'">' if img else '<div class="card-thumb card-thumb--empty" aria-hidden="true">♩</div>'
     return f"""<a class="instrument-card" href="{resolve_url(page_path, '/instruments/' + instrument['slug'] + '/')}">
@@ -1131,7 +1131,7 @@ def build_index(instruments):
           </a>
           <a class="featured-card" href="{resolve_url(index_path, '/tools/daw/')}" style="background:linear-gradient(135deg,#1f2937,#111827);border:1px solid #374151;color:#e5e7eb;">
             <strong>🎚️ 織音AI線上編曲製作</strong>
-            <span>瀏覽器裡的多軌錄音與混音，16 軌起跳、可存專案與輸出 WAV；音檔不會上傳雲端</span>
+            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、可存專案與輸出 WAV／AIFF／FLAC／MP3；音檔不會上傳雲端</span>
           </a>
         </div>
       </section>
@@ -1270,15 +1270,14 @@ def build_detail_pages(instruments):
             ("主分類", item["category"]),
             ("子分類", item.get("subcategory", "")),
             ("地域／文化", item["country"]),
-            ("發聲原理", item["sound_class"]),
             ("樂器家族", item["family"]),
             ("演奏方式", item["playing_method"]),
             ("操作介面", item.get("interface_tags", "")),
             ("聆聽標籤", item.get("listening_sound_tags", "")),
-            ("查證狀態", item.get("verification_status", "")),
         ]
         meta_grid = "".join(meta_row(label, val) for label, val in meta_fields if val)
-        code_badge = f'<span class="badge badge-code">{escape(item["class_code"])}</span>' if item.get("class_code") else ""
+        # 內部分類代碼（A1–A4）與查證狀態只留在資料管理頁，讀者頁不顯示裸代碼。
+        code_badge = ""
         orig = f'<p class="original-name">{escape(item["original_name"])}</p>' if item["original_name"] and item["original_name"] != item["title"] else ""
         soundscape_val = item.get("soundscape", "")
         soundscape_html = f'<p class="soundscape-tag">{escape(soundscape_val)}</p>' if soundscape_val else ""
@@ -2168,7 +2167,20 @@ body.music-frame-open .back-top { bottom:264px; }
         for item in instruments
     ]
     js = f"""
+function bootSearchUI() {{
 const SEARCH_INDEX = {json.dumps(search_index, ensure_ascii=False)};
+const IS_EN = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+function trUI(s) {{
+  if (!IS_EN || !s) return s;
+  const T = window.__PAGE_I18N || {{}};
+  if (Object.prototype.hasOwnProperty.call(T, s)) return T[s];
+  // 複合字串（例如「分類 · 地區」）逐段替換認得的詞
+  let out = s;
+  for (const k of Object.keys(T).sort((a, b) => b.length - a.length)) {{
+    if (k.length >= 2 && out.indexOf(k) !== -1) out = out.split(k).join(T[k]);
+  }}
+  return out;
+}}
 const input = document.getElementById('site-search');
 const results = document.getElementById('search-results');
 const dropdownResults = document.getElementById('dropdown-results');
@@ -2199,9 +2211,11 @@ function appendResult(container, item) {{
   }}
   const info = document.createElement('div');
   const title = document.createElement('strong');
-  title.textContent = item.title;
+  title.textContent = IS_EN ? trUI(item.original_name || item.title) : item.title;
   const meta = document.createElement('span');
-  const parts = [item.category, item.country, item.era].filter(Boolean);
+  const parts = (IS_EN
+    ? [trUI(item.category), trUI(item.country), trUI(item.era)]
+    : [item.category, item.country, item.era]).filter(Boolean);
   meta.textContent = parts.join(' · ');
   info.append(title, meta);
   link.append(info);
@@ -2274,7 +2288,7 @@ function fillSelect(select, field) {{
   for (const [value, count] of countValues(field)) {{
     const option = document.createElement('option');
     option.value = value;
-    option.textContent = `${{value}}（${{count}}）`;
+    option.textContent = IS_EN ? `${{trUI(value)}} (${{count}})` : `${{value}}（${{count}}）`;
     select.append(option);
   }}
 }}
@@ -2299,7 +2313,9 @@ function renderNextPage() {{
     const btn = document.createElement('button');
     btn.id = 'load-more-btn';
     btn.className = 'load-more-btn';
-    btn.textContent = `顯示更多（還有 ${{currentHits.length - shownCount}} 筆）`;
+    btn.textContent = IS_EN
+      ? `Show more (${{currentHits.length - shownCount}} left)`
+      : `顯示更多（還有 ${{currentHits.length - shownCount}} 筆）`;
     btn.addEventListener('click', renderNextPage);
     dropdownResults.after(btn);
   }}
@@ -2320,7 +2336,7 @@ function renderDropdownResults() {{
           .join(' ').toLowerCase().includes(kw))
   );
   shownCount = 0;
-  if (dropdownCount) dropdownCount.textContent = `${{currentHits.length}} 筆`;
+  if (dropdownCount) dropdownCount.textContent = IS_EN ? `${{currentHits.length}} instruments` : `${{currentHits.length}} 筆`;
   renderNextPage();
   // Save filter state
   try {{ localStorage.setItem('wmi_filters', JSON.stringify(filters)); }} catch(e) {{}}
@@ -2374,6 +2390,8 @@ document.querySelectorAll('.tab-btn').forEach(btn => {{
     if (pane) pane.classList.add('is-active');
   }});
 }});
+}}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootSearchUI); else bootSearchUI();
 """
     write(OUTPUT_DIR / "assets" / "site.css", css.strip() + "\n")
     # Visual refresh layer (Swiss/editorial). Kept as a separate hand-maintained
@@ -3056,16 +3074,17 @@ def build_about_page():
       <h2>現在這裡有什麼</h2>
       <div class="about-text">
         <ul class="about-index">
-          <li><strong>{link('/instruments/', '世界樂器')}</strong>　{n_inst} 件。每頁包含介紹、歷史背景、音色描述、材質構造、教學建議與聆聽示範，並標註 Hornbostel–Sachs 編號。</li>
+          <li><strong>{link('/instruments/', '世界樂器')}</strong>　{n_inst} 件。每頁包含介紹、歷史背景、音色描述、材質構造、教學建議與聆聽示範，並依 Hornbostel–Sachs 系統分類。</li>
           <li><strong>{link('/ensembles/', '合奏與編制百科')}</strong>　{n_ens} 篇，分七大類編制，談的是樂器怎麼湊在一起、以及那樣的組合出現在什麼場合。</li>
           <li><strong>{link('/sound-journey/', '聲音旅圖')}</strong>　以 Word 原稿轉成 PDF 呈現，版面與圖片位置原樣保留，可在站內以書本式翻頁閱讀。</li>
           <li><strong>{link('/vocal/', '人聲與歌唱')}</strong>　{n_vocal} 章。從發聲啟蒙、身體覺察到混聲技術與聲學研究。</li>
           <li><strong>{link('/digitalmusic/', '錄音後製')}</strong>　{n_digital} 堂。宅錄建置、麥克風、EQ 與壓縮、曲風實戰到母帶。</li>
           <li><strong>{link('/theory/', '音樂理論')}</strong>　前言＋{n_theory} 個階段，從聲音物理、五線譜、節奏，到音程、音階、和弦與和聲、旋律曲式與樂器合奏。</li>
           <li><strong>{link('/mandolin/', '曼陀林專區')}</strong>　{n_mandolin} 章知識庫，附各章建議學習時數。</li>
-          <li><strong>{link('/guitar/', '流行吉他彈唱指南')}</strong>　{n_guitar} 章，{link('/ukulele/', '烏克麗麗')}　{n_ukulele} 章，都從挑琴調音寫到能自彈自唱。</li>
+          <li><strong>{link('/guitar/', '流行吉他彈唱指南')}</strong>　{n_guitar} 章，從挑琴調音寫到能自彈自唱。</li>
+          <li><strong>{link('/ukulele/', '烏克麗麗流行彈唱與演奏指南')}</strong>　{n_ukulele} 章，從四條弦的調音、刷奏到指彈與打板。</li>
           <li><strong>{link('/songwriting/', '流行歌曲詞曲創作')}</strong>　{n_songwriting} 堂。拆結構、寫詞、寫旋律、配和弦、詞曲合一到寫完拿出去。</li>
-          <li><strong>{link('/tools/daw/learn/', '線上編曲課程')}</strong>　{n_dawcourse} 堂，從介面操作、MIDI、錄音到混音母帶，搭配{link('/tools/daw/', '織音AI線上編曲製作')}。</li>
+          <li><strong>{link('/tools/daw/learn/', '線上編曲課程')}</strong>　{n_dawcourse} 堂，從介面操作、MIDI、錄音到混音母帶，搭配 {link('/tools/daw/', '織音AI線上編曲製作')}。</li>
         </ul>
 
         <h3 style="font-size:18px;margin:1.5em 0 .5em;color:var(--ink);">可以動手的工具</h3>
@@ -3087,12 +3106,12 @@ def build_about_page():
         <p>這是一套直接在瀏覽器裡執行的數位音訊工作站（DAW），介面參考專業編曲軟體的工作流程：上方是播放控制與小節時間顯示，中間是多軌時間軸，下方可以切換混音台、鋼琴捲簾與母帶面板。不需要安裝、不需要註冊。</p>
         <p><strong>檔案不會上傳。</strong>這個頁面的安全政策（Content-Security-Policy 的 <code>connect-src</code>）只允許連到本站自己，以及 Hugging Face——後者<strong>只用來下載 AI 模型</strong>（例如 AI 作曲，第一次使用時才下載），其他伺服器一律擋下。本站是沒有後端的靜態網站，頁面裡也沒有任何上傳檔案的程式，所以你的錄音、匯入的音檔與專案，在技術上就不可能離開你的電腦。專案存成 <code>.zyproj</code> 檔放在你自己的硬碟，瀏覽器另外會自動暫存一份，避免關掉分頁時遺失。</p>
         <ul class="about-index">
-          <li><strong>多軌錄音與編輯</strong>　預設 16 軌，最多 32 軌；可錄麥克風、拖入本機音檔，切割、修剪、淡入淡出。</li>
-          <li><strong>MIDI 編曲</strong>　鋼琴捲簾、12 種內建合成音色與鼓組；可接 MIDI 鍵盤，也能載入你自己下載的 SoundFont（.sf2）音色庫。</li>
-          <li><strong>效果器</strong>　多段 EQ、壓縮、殘響、延遲、合唱、飽和度、去齒音、噪音閘，附常用預設值。</li>
-          <li><strong>混音與母帶</strong>　混音台、Send 匯流排、自動化曲線；母帶處理鏈附 LUFS 響度表與一鍵最佳化。</li>
+          <li><strong>多軌錄音與編輯</strong>　最多 64 軌；可錄麥克風、拖入本機音檔，切割、修剪、淡入淡出、鎖定／群組、等功率交叉淡變與 Ripple 刪除。</li>
+          <li><strong>MIDI 編曲</strong>　鋼琴捲簾、232 種織音合成音色與鼓組；可接 MIDI 鍵盤，也能載入你自己下載的 SoundFont（.sf2）音色庫。</li>
+          <li><strong>效果器與自動化</strong>　多段 EQ、壓縮、殘響、延遲、合唱、飽和度、去齒音、噪音閘與 8 套效果鏈預設；自動化支援曲線形狀與 Read／Touch／Latch／Write 寫入，以及 Sidechain Ducking、軌道凍結與 Bounce。</li>
+          <li><strong>混音與母帶</strong>　混音台、Send 匯流排、Mix Snapshots、A／B 全域比對；母帶處理鏈附 LUFS 響度表、參考曲比對與一鍵最佳化。</li>
           <li><strong>人聲／伴奏分離</strong>　簡易版：利用人聲通常在正中央的特性分出人聲與伴奏，適合練唱或做卡拉 OK 伴奏。</li>
-          <li><strong>輸出</strong>　WAV、FLAC、MP3、分軌 zip 與 MIDI 檔。</li>
+          <li><strong>輸出與離線安裝</strong>　WAV、AIFF、FLAC、MP3、影片 MP4、MIDI、分軌與乾聲分軌；支援 PWA 安裝與 Service Worker 離線快取。</li>
         </ul>
         <p>建議使用桌機版 Chrome 或 Edge。瀏覽器的錄音延遲比原生軟體高，錄音時請使用有線耳機。詳細操作請看{link('/tools/daw/guide/', '使用說明')}。</p>
       </div>
@@ -3104,8 +3123,8 @@ def build_about_page():
         <p>百科的價值在於能不能被信任，所以每一件樂器都帶著它的「履歷」：</p>
         <ul>
           <li><strong>聲學分類</strong>：以 Hornbostel–Sachs 編號標示發聲方式，不憑印象歸類。</li>
-          <li><strong>查證狀態</strong>：{n_inst} 件樂器中，{v['已查證']} 件已完成查證，{v['partial']} 件部分欄位待補，{v['pending']} 件仍標為待考。標記就寫在頁面上，不把不確定的東西講得像確定的。</li>
-          <li><strong>圖片授權</strong>：照片取自 Wikimedia Commons，每張圖下方標示作者與授權（CC0、CC BY、CC BY-SA 或公有領域），可點回原始檔案頁；找不到合適照片的條目寧可留白，也不放示意圖。</li>
+          <li><strong>查證狀態</strong>：{n_inst} 件樂器中，{v['已查證']} 件已完成查證，{v['partial']} 件部分欄位待補，{v['pending']} 件仍待考；查證狀態保留在資料管理頁供編輯複核，不把不確定的內容講得像確定的。</li>
+          <li><strong>圖片授權</strong>：照片取自 Wikimedia Commons，每張圖下方標示作者與授權（CC0、CC BY、CC BY-SA 或公有領域），可點回原始檔案頁；找不到合適照片時，會改用標明來源的專利圖或線圖，或在沒有可用圖時留白，不放示意圖。</li>
           <li><strong>聲音示範</strong>：以真正在演奏該樂器的影片為主，教學影片與器材測試會排除。</li>
         </ul>
 
@@ -3433,7 +3452,7 @@ def build_llms_txt():
 
 ## 線上工具（免費、免登入、免安裝）
 
-- [織音AI線上編曲製作（DAW）]({site}/tools/daw/)：瀏覽器裡的編曲軟體。多軌錄音、MIDI 編曲、232 種音色、效果器、混音與母帶，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／MP3／MP4。
+- [織音AI線上編曲製作（DAW）]({site}/tools/daw/)：瀏覽器裡的編曲軟體。最多 64 軌多軌錄音、MIDI 編曲、232 種音色、效果器、混音與母帶、參考曲比對，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／AIFF／FLAC／MP3／MP4 與分軌，並支援 PWA 離線安裝。
 - [織音AI自動轉譜]({site}/chord-detection/)：自動抓和弦、旋律與歌詞，可移調、算出 Capo 位置，匯出簡譜或五線譜。
 - [織音AI歌詞]({site}/tools/lrc/)：直接聽歌辨識歌詞。
 - [織音AI配音剪輯]({site}/tools/dubbing/)：貼上文字產生人聲，可逐句調整。
@@ -4013,15 +4032,18 @@ def daw_seo_block(canonical: str) -> str:
                         "混音與母帶輸出，不需下載安裝，音檔不會上傳。內建 232 種音色、"
                         "智慧編曲、智慧混音、自動伴奏、人聲分離與修音。"),
         "featureList": [
-            "多軌錄音與剪輯（預設 16 軌，最多 32 軌）",
+            "多軌錄音與剪輯（最多 64 軌，含鎖定、群組、交叉淡變與 Ripple 刪除）",
             "MIDI 捲簾編輯與 232 種內建音色",
-            "EQ、壓縮、殘響、延遲、飽和、去齒音等效果器",
-            "混音台、Send 與自動化曲線",
-            "母帶處理與 LUFS 響度表",
+            "EQ、壓縮、殘響、延遲、飽和、去齒音等效果器與 8 套效果鏈預設",
+            "混音台、Send、Mix Snapshots、A/B 比對與自動化曲線（含 Read／Touch／Latch／Write）",
+            "Sidechain Ducking、軌道凍結與 Bounce in Place",
+            "母帶處理、LUFS 響度表與參考曲比對",
             "智慧編曲、智慧混音、專輯母帶",
             "自動伴奏電子琴（15 種曲風）",
             "人聲修音、和聲、人聲分離",
             "影片字幕軌與 MP4 輸出",
+            "輸出 WAV／AIFF／FLAC／MP3、分軌與乾聲分軌",
+            "PWA 安裝與 Service Worker 離線快取",
             "專案存成 .zyproj 檔，存在自己的電腦上",
         ],
         "publisher": {"@type": "Organization", "name": "隔壁織音人",
@@ -4146,7 +4168,7 @@ def build_daw_tool():
 
 # 全站工具清單：/tools/ 總覽頁與各工具頁的「相關工具」都用這一份，新增工具只要改這裡
 TOOLS = [
-    ("/tools/daw/", "🎚️", "織音AI線上編曲製作", "", "免安裝的瀏覽器編曲軟體：16 軌起跳的多軌錄音、MIDI 編曲與音色庫、效果器、混音、母帶與輸出 WAV／FLAC／MP3。檔案不會上傳。", "/tools/daw/guide/"),
+    ("/tools/daw/", "🎚️", "織音AI線上編曲製作", "", "免安裝的瀏覽器編曲軟體：最多 64 軌的多軌錄音、MIDI 編曲與音色庫、效果器、混音、母帶與輸出 WAV／AIFF／FLAC／MP3、分軌。檔案不會上傳，可安裝成 PWA 離線使用。", "/tools/daw/guide/"),
     ("/tools/create/", "🎵", "織音AI線上音樂創作", "New", "一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。可試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。", "/tools/create/guide/"),
     ("/chord-detection/", "🎼", "織音AI自動轉譜", "", "上傳歌曲，AI 自動轉成簡譜：旋律、和弦、歌詞一次排好，可即時編輯、播放、移調、列印成出版譜。", "/chord-detection/guide/"),
     ("/tools/tuner/", "🎯", "線上調音器與節拍器", "", "麥克風即時測音高與音分偏差，內建 15 種樂器調弦與參考音，右欄還有節拍器。", "/tools/tuner/guide/"),
@@ -4332,6 +4354,11 @@ def build_daw_course(daw_dir: Path) -> None:
             src_img = resolve_url(d / "index.html", l["image"])
             img = ('<figure class="dawc-shot"><img src="' + src_img + '" alt="' + l["title"] + '" loading="lazy">'
                    '<figcaption>' + l["summary"] + '</figcaption></figure>')
+        try:
+            import course_hero
+            hero_img = course_hero.hero_html("daw", int(l["no"]), l["title"], d / "index.html", "zh")
+        except Exception:
+            hero_img = ""
         prev_l = lessons[i - 1] if i else None
         next_l = lessons[i + 1] if i + 1 < len(lessons) else None
         nav = '<nav class="dawc-nav">'
@@ -4354,7 +4381,7 @@ def build_daw_course(daw_dir: Path) -> None:
             f'<p class="lead">{l["summary"]}</p>'
             f'<p><a class="btn btn-primary" href="{go_url}">邊看邊做 →</a></p>'
             '</section>'
-            + img +
+            + hero_img + img +
             f'<article class="dawc-body">{html_md}</article>'
             + nav +
             '</div></main>')

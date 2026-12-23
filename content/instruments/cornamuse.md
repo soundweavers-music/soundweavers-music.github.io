@@ -8,7 +8,7 @@ family_std: 風帽雙簧木管
 sound_hs: 422.111
 playing_method: 口含風帽吹口吹奏，簧片在帽內振動，手指按音孔
 interface_tags: 
-region_culture: 歐洲／文藝復興時期
+region_culture: 歐洲
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

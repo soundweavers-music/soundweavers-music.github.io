@@ -8,7 +8,7 @@ family_std: 高音鑼圈
 sound_hs: 1
 playing_method: 坐於鑼圈中央，雙手持槌敲擊十八面凸心小鑼
 interface_tags: 
-region_culture: 泰國
+region_culture: 亞洲／泰國
 listening_sound_tags: 明亮旋律、快速裝飾、回聲城市高處｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 
 verification_status: 已查證

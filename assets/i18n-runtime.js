@@ -67,14 +67,16 @@
 
   function start() {
     walk(document.body);
-    // 動態內容：只處理新長出來的節點，避免每次變動都重掃整頁
+    // 動態內容：新節點，以及既有節點被改文字（例如計數、篩選結果）
     var mo = new MutationObserver(function (records) {
       for (var i = 0; i < records.length; i++) {
-        var added = records[i].addedNodes;
+        var rec = records[i];
+        if (rec.type === 'characterData') { swapText(rec.target); continue; }
+        var added = rec.addedNodes;
         for (var j = 0; j < added.length; j++) walk(added[j]);
       }
     });
-    mo.observe(document.body, { childList: true, subtree: true });
+    mo.observe(document.body, { childList: true, subtree: true, characterData: true });
   }
 
   if (document.readyState === 'loading') {

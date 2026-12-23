@@ -8,7 +8,7 @@ family_std: 魯特琴族
 sound_hs: 321.321-5
 playing_method: 手指撥動五組複弦，按弦改變音高
 interface_tags: 撥片
-region_culture: 南美洲安地斯（阿根廷、玻利維亞）
+region_culture: 美洲／安地斯
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

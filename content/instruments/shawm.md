@@ -8,7 +8,7 @@ family_std: 雙簧嗩吶
 sound_hs: 422.112
 playing_method: 嘴唇含住頂端雙簧片吹氣，手指開合音孔
 interface_tags: 
-region_culture: 東地中海地區／西歐
+region_culture: 美洲／加勒比
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

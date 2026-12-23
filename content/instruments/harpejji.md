@@ -8,7 +8,7 @@ family_std: 電子弦鳴琴
 sound_hs: 3
 playing_method: 置於支架，雙手十指點弦按弦，指板橫全音縱半音
 interface_tags: 
-region_culture: 美國
+region_culture: 美洲／美國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

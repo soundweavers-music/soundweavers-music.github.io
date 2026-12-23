@@ -8,7 +8,7 @@ family_std: 鑼類
 sound_hs: 111.241.11
 playing_method: 以短柄軟頭木槌敲擊鑼面中央凸鈕
 interface_tags: 
-region_culture: 印尼爪哇島
+region_culture: 亞洲／印尼
 listening_sound_tags: 段落支撐、低音回聲、空間感｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

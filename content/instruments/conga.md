@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 211.221.1
 playing_method: 雙腿夾鼓，以手指與手掌拍擊鼓面
 interface_tags: 
-region_culture: 非洲／美洲／古巴
+region_culture: 美洲／古巴
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 音樂弓
 sound_hs: 311.111
 playing_method: 弓身貼地，葫蘆作共鳴箱，左手按弦，右手拇指與食指撥弦
 interface_tags: 弓
-region_culture: 非洲西部
+region_culture: 非洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

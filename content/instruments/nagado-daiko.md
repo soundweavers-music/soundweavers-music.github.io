@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 21
 playing_method: 雙手持粗鼓棒擊打桶形太鼓的鼓面
 interface_tags: 鼓槌
-region_culture: 日本
+region_culture: 亞洲／日本
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 太鼓團
 verification_status: 已查證

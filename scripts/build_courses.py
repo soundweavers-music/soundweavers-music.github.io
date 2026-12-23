@@ -24,6 +24,7 @@ sys.path.insert(0, str(BASE_DIR / "scripts"))
 
 import build_vocal_extra as bve  # noqa: E402
 import course_widgets as cw  # noqa: E402
+import course_hero  # noqa: E402
 
 COURSES = {
     "guitar": {
@@ -195,6 +196,7 @@ def build_chapters(slug: str, conf: dict, chapters: list[dict]) -> None:
     <h1>{bve.escape(ch["title"])}</h1>
     <p class="level-name">{("Lesson %d" % ch["num"]) if LANG == "en" else ("第 %d %s" % (ch["num"], conf.get("unit", "章")))}・{"about %g h" % ch["hours"] if LANG == "en" else "建議約 %g 小時" % ch["hours"]}</p>
   </div>
+  {course_hero.hero_html(slug, ch["num"], ch["title"], ch_dir / "index.html", LANG)}
   <div class="vocal-content markdown-body">{html_body}</div>
   <div class="vocal-nav-links">{prev_link}{next_link}</div>
   <a class="back-link" href="{bve.resolve_url(ch_dir / "index.html", ("/en/" if LANG == "en" else "/") + slug + "/")}">← {"Back to the course" if LANG == "en" else "返回章節列表"}</a>

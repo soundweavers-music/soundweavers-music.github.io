@@ -8,7 +8,7 @@ family_std: 鍵盤擊弦
 sound_hs: 314.122-4-8
 playing_method: 按鍵帶動小槌擊弦
 interface_tags: 鍵盤／按鍵、琴槌
-region_culture: 歐洲（中世紀歐洲）
+region_culture: 歐洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

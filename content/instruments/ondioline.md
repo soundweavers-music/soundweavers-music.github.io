@@ -8,7 +8,7 @@ family_std: 早期電子鍵盤
 sound_hs: 531.1
 playing_method: 鍵盤／膝控表情
 interface_tags: 鍵盤／按鍵
-region_culture: 法國
+region_culture: 歐洲／法國
 listening_sound_tags: 顫音、滑音、復古電聲歌唱性｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

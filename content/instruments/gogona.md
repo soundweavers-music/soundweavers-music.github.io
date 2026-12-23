@@ -8,7 +8,7 @@ family_std: 口簧琴
 sound_hs: 121.21
 playing_method: 手指撥／擊竹舌，口腔共鳴
 interface_tags: 牙齒咬持、手指
-region_culture: 印度
+region_culture: 亞洲／印度
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

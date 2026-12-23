@@ -8,7 +8,7 @@ family_std: 鼻笛
 sound_hs: 421.111.22
 playing_method: 以鼻孔吹氣入竹管，手指按放一至四個指孔
 interface_tags: 
-region_culture: 夏威夷／波利尼西亞／大洋洲
+region_culture: 大洋洲／夏威夷
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

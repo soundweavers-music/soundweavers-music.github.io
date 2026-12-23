@@ -10,7 +10,9 @@
  "法國": "France",
  "舞台視覺、空氣中的弦、電子聲觸發｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）": "performance visuals, strings in the air, electronic sound triggering | A mechanical room opened by keys (keyboard interfaces, bellows, electronics and sampling)",
  "複合／電鳴｜Electrophone／電鳴與複合鍵盤": "Composite / electrophone | Electrophone / electrophones and hybrid keyboards",
+ "雙手在空中遮斷雷射光束，觸發感應器奏出對應音高": "Use your hands in the air to block the laser beam and trigger the sensor to play the corresponding pitch.",
  "雷射豎琴": "Laser Harp",
+ "雷射豎琴,Laser Harp,電子與電聲樂器,歐洲／法國,樂器教學,世界樂器,樂器介紹": "Laser Harp,Laser Harp,Electrophones,Europe / France,instrument teaching,world instruments,instrument introduction",
  "雷射豎琴,Laser Harp,電子與電聲樂器,法國,樂器教學,世界樂器,樂器介紹": "Laser Harp,Laser Harp,Electrophones,France,instrument teaching,world instruments,instrument introduction",
  "雷射豎琴主要出現在電子音樂現場演出與公共藝術裝置中。自1981年起，Jean-Michel Jarre 幾乎在所有音樂會使用它，曲目包括 Second Rendez-Vous 第三段、Third Rendez-Vous、Chronologie 3、Calypso 2、Oxygene 7 與 Time Machine；其聲音來自合成器的原廠預設。Little Boots 與日本電子音樂作曲家平澤進也曾在演奏會使用。": "The laser harp appears mainly in live electronic music performance and public art installations. Since 1981 Jean-Michel Jarre has used it in almost all his concerts, including the third part of Second Rendez-Vous, Third Rendez-Vous, Chronologie 3, Calypso 2, Oxygene 7 and Time Machine; its sound comes from the synthesiser's factory presets. Little Boots and the Japanese electronic music composer Hirasawa Susumu have also used it in concert.",
  "雷射豎琴是電鳴類電子樂器，同時也是雷射燈光顯示。它以數道雷射光束取代傳統豎琴的弦，演奏者以手阻斷光束傳輸來產生聲音，外觀視覺上類似豎琴。其流行歸功於法國電子音樂藝術家 Jean-Michel Jarre；自1981年起，他幾乎在所有音樂會中使用此樂器。英國創作歌手 Little Boots的演奏會也使用過類似版本，日本": "The laser harp is an electrophonic electronic instrument and also a laser light display. It replaces the strings of a traditional harp with several laser beams, and the player produces sound by interrupting the beams with the hands, so visually it resembles a harp. Its popularity is owed to the French electronic music artist Jean-Michel Jarre, who has used it in almost all his concerts since 1981. Concerts by the British singer-songwriter Little Boots have used a similar version, and the Japanese",
@@ -20,6 +22,5 @@
  "雷射豎琴的音色明亮、清晰而富有現代感，帶有電子合成音的典型特徵。其音質具有冷冽的金屬感，卻又不失優雅的琴音韻味。樂器音域寬廣，可跨越多個八度音，低音渾厚有力，高音清脆刺激。聲音不透過傳統的共鳴箱產生，而是由電子電路直接放大輸出，因此不具有木質樂器的溫潤感。相較於傳統豎琴的柔和溫暖，雷射豎琴的音色更具穿透力；與電子合成器相比，則保留了豎琴撥奏的音色層次感。其獨特的音響特徵融合了古典樂器與現代電子音樂的審美，營造出充滿科技感又不失音樂性的聽覺體驗。": "The laser harp's timbre is bright, clear and modern, with the typical character of electronic synthesis. Its quality has a cold metallic ring yet does not lose the elegance of a harp's tone. Its range is wide, spanning several octaves; the bass is deep and powerful, the treble crisp and exciting. The sound is not made through a traditional soundbox but amplified and output directly by electronic circuitry, so it lacks the warmth of a wooden instrument. Against the soft warmth of the traditional harp the laser harp is more penetrating; against an electronic synthesiser it keeps the layered timbre of plucked harp. Its distinctive sound combines the aesthetics of the classical instrument and modern electronic music, creating a listening experience full of technology that does not lose its musicality.",
  "雷射豎琴｜世界聲音": "Laser Harp | World Sound",
  "電子控制": "Electronic control",
- "音序器": "Sequencer",
- "雙手在空中遮斷雷射光束，觸發感應器奏出對應音高": "Use your hands in the air to block the laser beam and trigger the sensor to play the corresponding pitch."
+ "音序器": "Sequencer"
 }

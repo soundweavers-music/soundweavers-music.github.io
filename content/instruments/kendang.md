@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 211.252.12
 playing_method: 坐地橫置鼓身，雙手掌指拍擊兩面鼓皮
 interface_tags: 
-region_culture: 亞洲／東南亞（印尼）
+region_culture: 亞洲／東南亞
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

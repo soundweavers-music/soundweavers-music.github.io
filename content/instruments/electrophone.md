@@ -8,7 +8,7 @@ family_std: 電子合成器
 sound_hs: 不適用
 playing_method: 電子拾音／擴音
 interface_tags: 
-region_culture: 歐洲／美洲
+region_culture: 美洲
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

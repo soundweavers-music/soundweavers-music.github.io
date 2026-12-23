@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322
 playing_method: 不用撥片，以手指彈撥刷弦，亦可敲擊弦或面板
 interface_tags: 
-region_culture: 義大利
+region_culture: 歐洲／義大利
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

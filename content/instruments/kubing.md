@@ -8,7 +8,7 @@ family_std: 口簧琴
 sound_hs: 121.21
 playing_method: 撥奏簧片，口腔共鳴
 interface_tags: 
-region_culture: 菲律賓及東南亞
+region_culture: 亞洲／菲律賓
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

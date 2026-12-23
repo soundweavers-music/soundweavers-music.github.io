@@ -8,7 +8,7 @@ family_std: 大型金屬響板
 sound_hs: 1
 playing_method: 一手持一副鐵鈸，以手腕開合使鈸片相擊
 interface_tags: 
-region_culture: 摩洛哥
+region_culture: 非洲／摩洛哥
 listening_sound_tags: 格納瓦節奏、鐵聲脈動、群體 trance｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）
 ensemble_links: 
 verification_status: 已查證

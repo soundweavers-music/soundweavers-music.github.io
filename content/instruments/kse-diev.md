@@ -8,7 +8,7 @@ family_std: 棒狀齊特琴
 sound_hs: 311.211
 playing_method: 一手持琴貼胸，第四指戴撥片撥弦，另一手按弦並開合葫蘆
 interface_tags: 
-region_culture: 柬埔寨／東南亞
+region_culture: 亞洲／柬埔寨
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 單弦齊特琴
 sound_hs: 311.2
 playing_method: 食指連續挑撥單弦，回收擊弦發聲
 interface_tags: 
-region_culture: 南亞／印度、巴基斯坦、旁遮普
+region_culture: 亞洲／印度
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

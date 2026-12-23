@@ -8,7 +8,7 @@ family_std: 擦弦魯特
 sound_hs: 321.311-71
 playing_method: 琴置左腿，以弓擦弦，左手按弦取音
 interface_tags: 弓
-region_culture: 中亞／烏茲別克、新疆
+region_culture: 亞洲／中國
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

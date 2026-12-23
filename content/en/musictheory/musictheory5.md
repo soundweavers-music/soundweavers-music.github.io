@@ -56,6 +56,8 @@ What really decides the emotion is how the melody moves, how the chords are arra
 
 You already know the major scale starting on C. Now try starting on G and work out the eight notes of G major yourself (hint: you'll need one sharp). Once you've done that, start on F and work it out again (this time you'll need one flat).
 
+![Key signature examples on the staff: G major with one sharp and D major with two sharps](/assets/theory/en/key-signature-example.svg)
+
 If you can work out these two, you're already inventing key signatures.
 
 

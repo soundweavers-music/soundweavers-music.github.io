@@ -8,7 +8,7 @@ family_std: 風笛類
 sound_hs: 422.112+422.22-62
 playing_method: 口吹吹管將氣送入風袋，手臂壓袋，雙手按旋律管孔
 interface_tags: 指孔、風袋
-region_culture: 巴爾幹／保加利亞
+region_culture: 歐洲／保加利亞
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

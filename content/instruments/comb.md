@@ -8,7 +8,7 @@ family_std: 撥弦與抱持弦樂家族
 sound_hs: 不適用
 playing_method: 撥奏／擦奏／擊弦（待細分）
 interface_tags: 
-region_culture: 中東／地中海地區｜地區／文化圈
+region_culture: 美洲／加勒比
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 待考（來源不足）

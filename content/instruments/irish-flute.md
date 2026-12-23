@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.121.12
 playing_method: 橫吹吹口，以六個主指孔開閉奏大音階
 interface_tags: 
-region_culture: 愛爾蘭
+region_culture: 歐洲／愛爾蘭
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

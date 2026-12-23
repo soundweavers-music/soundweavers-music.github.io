@@ -8,7 +8,7 @@ family_std: 自由簧風箱琴
 sound_hs: 412.132
 playing_method: 雙手夾持琴身，推拉風箱送氣，手指按兩端按鈕
 interface_tags: 風箱
-region_culture: 歐洲／德國、美洲／阿根廷
+region_culture: 歐洲／德國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

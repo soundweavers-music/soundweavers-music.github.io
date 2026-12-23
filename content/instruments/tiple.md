@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322
 playing_method: 手指撥彈十或十二弦，左手按弦
 interface_tags: 撥片
-region_culture: 美洲／歐洲
+region_culture: 美洲
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

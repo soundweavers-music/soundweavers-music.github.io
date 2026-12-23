@@ -8,7 +8,7 @@ family_std: 管狀齊特琴
 sound_hs: 312.12
 playing_method: 雙手自竹管開口伸入，以手指撥弦
 interface_tags: 撥片
-region_culture: 印尼羅地島
+region_culture: 亞洲／印尼
 listening_sound_tags: 扇形共鳴、島嶼歌唱、明亮開放弦｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證

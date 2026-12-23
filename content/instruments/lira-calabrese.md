@@ -8,7 +8,7 @@ family_std: 地中海擦弦
 sound_hs: 321.321-71
 playing_method: 琴身直立以膝支撐，左手以指甲側觸弦，右手持弓拉奏
 interface_tags: 弓
-region_culture: 歐洲／義大利／卡拉布里亞
+region_culture: 歐洲／義大利
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

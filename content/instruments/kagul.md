@@ -8,7 +8,7 @@ family_std: 刮器
 sound_hs: 112.2
 playing_method: 一手持棒刮擦竹管鋸齒邊，另一手持棒敲擊節奏
 interface_tags: 鼓槌
-region_culture: 菲律賓
+region_culture: 亞洲／菲律賓
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 單弦齊特琴
 sound_hs: 31
 playing_method: 右手撥弦取泛音，左手搖杆改變弦張力
 interface_tags: 撥片或小棒、張力搖杆
-region_culture: 中國
+region_culture: 亞洲／中國
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

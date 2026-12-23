@@ -22,6 +22,7 @@ OUTPUT_DIR = BASE_DIR / "outputs" / "world-instruments-static"
 sys.path.insert(0, str(BASE_DIR / "scripts"))
 import course_hours  # noqa: E402
 import course_widgets as cw  # noqa: E402
+import course_hero  # noqa: E402
 
 SITE_BASE_PATH = os.environ.get("SITE_BASE_PATH", "").strip()
 
@@ -717,15 +718,19 @@ def build_portal_homepage(instruments):
     guitar_ch = course_hours.course_stats("guitar")[0]
     ukulele_ch = course_hours.course_stats("ukulele")[0]
     songwriting_ch = course_hours.course_stats("songwriting")[0]
+    digitalmusic_ch = course_hours.course_stats("digitalmusic")[0]
+    vocal_ch = course_hours.course_stats("vocal")[0]
+    theory_ch = course_hours.course_stats("theory")[0]
+    mandolin_ch = course_hours.course_stats("mandolin")[0]
     dawcourse_ch = len(list((BASE_DIR / "content" / "dawcourse").glob("*.md")))
 
     body = f"""<main>
   <section class="portal-hero hero-banner">
     <div class="hero-scene" role="img" aria-label="木質房間裡，一把吉他、一把曼陀林、一台鋼琴與麥克風"></div>
     <div class="hero-inner">
-    <p class="hero-eyebrow">世界樂器・人聲・樂理・錄音</p>
+    <p class="hero-eyebrow">世界樂器・人聲・樂理・錄音・詞曲・吉他・烏克麗麗・曼陀林・線上編曲</p>
     <h1>世界聲音</h1>
-    <p class="hero-sub">循著聲音，走進不同文化的現場</p>
+    <p class="hero-sub">循著聲音，走進不同文化的現場——從世界樂器到人聲、詞曲、彈唱與線上編曲。</p>
     <form class="hero-search" action="{resolve_url(index_path, '/instruments/')}" method="get" role="search">
       <input type="search" name="q" placeholder="搜尋樂器、國家、分類…　例：尺八、甘美朗、非洲" aria-label="搜尋樂器">
       <button type="submit" aria-label="搜尋">搜尋</button>
@@ -734,7 +739,7 @@ def build_portal_homepage(instruments):
     </div>
   </section>
 
-  <p class="portal-intro">從數千年的古老樂器到當代的人聲技法，從基礎樂理到錄音後製——這是一幅連結聲音、文化與創作靈感的知識地圖。</p>
+  <p class="portal-intro">從數千年的古老樂器到當代的人聲、詞曲、吉他、烏克麗麗、曼陀林與線上編曲——這是一幅連結聲音、文化與創作靈感的知識地圖。</p>
 
   <div class="portal-grid">
     <a class="portal-card card-instruments" href="{resolve_url(index_path, '/instruments/')}">
@@ -747,26 +752,26 @@ def build_portal_homepage(instruments):
 	      <div class="card-icon">🎛</div>
 	      <div class="card-label">錄音後製</div>
 	      <div class="card-desc">從宅錄建置到專業混音母帶的系統化課程</div>
-	      <span class="card-badge badge-ready">已上線 30 堂</span>
+	      <span class="card-badge badge-ready">已上線 {digitalmusic_ch} 堂</span>
 	    </a>
 
 	    <a class="portal-card card-vocal" href="{resolve_url(index_path, '/vocal/')}">
       <div class="card-icon">🎤</div>
       <div class="card-label">人聲與歌唱</div>
       <div class="card-desc">從初階發聲啟蒙到進階混聲技術，系統化的流行歌唱教學，搭配研究專欄深入探討聲學與製作觀點。</div>
-      <span class="card-badge badge-new">新登場</span>
+      <span class="card-badge badge-ready">已上線 {vocal_ch} 章</span>
     </a>
     <a class="portal-card card-theory" href="{resolve_url(index_path, '/theory/')}">
       <div class="card-icon">🎼</div>
       <div class="card-label">音樂理論</div>
       <div class="card-desc">聲音物理、五線譜、節奏、音程、音階、和弦與和聲、旋律曲式到樂器合奏，八個階段四十章，把樂理從聽覺一路教到能自己寫和弦進行。</div>
-      <span class="card-badge badge-ready">已上線</span>
+      <span class="card-badge badge-ready">已上線 {theory_ch} 章</span>
     </a>
     <a class="portal-card card-mandolin" href="{resolve_url(index_path, '/mandolin/')}">
       <div class="card-icon">🪕</div>
       <div class="card-label">曼陀林專區</div>
-      <div class="card-desc">45 章完整知識庫：從八根弦與五度調弦，到製琴、顫音技法、各地琴型與專輯導聆。全書經多來源查證並改寫為易讀版本。</div>
-      <span class="card-badge badge-new">新登場</span>
+      <div class="card-desc">{mandolin_ch} 章完整知識庫：從八根弦與五度調弦，到製琴、顫音技法、各地琴型與專輯導聆。全書經多來源查證並改寫為易讀版本。</div>
+      <span class="card-badge badge-ready">已上線 {mandolin_ch} 章</span>
     </a>
     <a class="portal-card card-guitar" href="{resolve_url(index_path, '/guitar/')}">
       <div class="card-icon">🎸</div>
@@ -814,43 +819,43 @@ def build_portal_homepage(instruments):
       <div class="card-icon">🎸</div>
       <div class="card-label">指版與和弦圖工具</div>
       <div class="card-desc">瀏覽常見彈撥樂器的調弦法、常用和弦圖表與指法建議、各調性順階和弦與指版音位圖。支援吉他、烏克麗麗、班卓琴、琵琶、中阮等 19 種樂器。</div>
-      <span class="card-badge badge-info">新工具</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/lrc/')}" style="border-color:var(--accent);">
       <div class="card-icon">📝</div>
       <div class="card-label">織音AI歌詞自動辨識</div>
       <div class="card-desc">沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調；也能貼上歌詞自動對齊，輸出 .lrc 或 .srt。</div>
-      <span class="card-badge badge-new">新工具</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/tuner/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎯</div>
       <div class="card-label">線上調音器與節拍器</div>
       <div class="card-desc">對著麥克風彈一個音，即時顯示音準差了幾個音分。內建吉他、烏克麗麗、貝斯、小提琴、二胡、琵琶等 15 種調弦與參考音，旁邊還有節拍器。聲音只在你的瀏覽器裡分析。</div>
-      <span class="card-badge badge-new">新工具</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/daw/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎚️</div>
       <div class="card-label">織音AI線上編曲製作</div>
-      <div class="card-desc">免安裝的瀏覽器編曲軟體：16 軌多軌錄音、讀取本機音檔、混音台、存專案、輸出 WAV／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
-      <span class="card-badge badge-new">新工具 beta</span>
+      <div class="card-desc">免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、MIDI 編曲、效果器、混音與母帶、PWA 離線安裝；輸出 WAV／AIFF／FLAC／MP3／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/chord-detection/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎼</div>
       <div class="card-label">織音AI自動轉譜</div>
       <div class="card-desc">上傳音檔或錄音，AI 自動轉成樂譜與 MIDI，協助抓出旋律與和弦；全部在瀏覽器裡處理，不上傳。</div>
-      <span class="card-badge badge-new">新工具</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/create/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎵</div>
       <div class="card-label">織音AI線上音樂創作</div>
       <div class="card-desc">一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。可試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。</div>
-      <span class="card-badge badge-new">新工具 beta</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/dubbing/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎙️</div>
       <div class="card-label">織音AI配音剪輯</div>
       <div class="card-desc">把字幕變成配音，或在瀏覽器裡分段錄口白、AI 判斷還缺哪一句再補錄；自動對齊、調速、降噪與呼吸處理。</div>
-      <span class="card-badge badge-new">新工具</span>
+      <span class="card-badge badge-info">免費使用</span>
     </a>
   </div>
 
@@ -1042,6 +1047,7 @@ document.addEventListener('DOMContentLoaded', function() {{
     <h1>{escape(c["title"])}</h1>
     <p class="level-name">{level_group}</p>
   </div>
+  {course_hero.hero_html("vocal", c["num"], c["title"], ch_dir / "index.html", "zh")}
   <div class="vocal-content markdown-body">{html_body}</div>
   <div class="vocal-nav-links">{prev_link}{next_link}</div>
   <a class="back-link" href="{resolve_url(ch_dir / "index.html", "/vocal/")}">← 返回課程總覽</a>
@@ -1241,6 +1247,7 @@ document.addEventListener('DOMContentLoaded', function() {{
     <h1>{escape(c["title"])}</h1>
     <p class="level-name">{level_group}</p>
   </div>
+  {course_hero.hero_html("digitalmusic", c["num"], c["title"], ch_dir / "index.html", "zh")}
   <div class="vocal-content markdown-body">{html_body}</div>
   <div class="vocal-nav-links">{prev_link}{next_link}</div>
   <a class="back-link" href="{resolve_url(ch_dir / "index.html", "/digitalmusic/")}">← 返回課程總覽</a>
@@ -1460,6 +1467,7 @@ def build_theory_pages(lang="zh"):
     <div class="stage">%s</div>
     <h1>%s</h1>
   </header>
+  %s
   <article class="markdown-body">%s</article>
   <div class="vocal-nav-links">%s%s</div>
   <a class="back-link" href="%s">← %s</a>
@@ -1470,6 +1478,7 @@ def build_theory_pages(lang="zh"):
             escape(stage["title"]),
             stage_label,
             escape(title_only),
+            course_hero.hero_html("theory", ch["num"], title_only, cdir / "index.html", lang),
             relativize(inline_figures(cw.inject(md(ch["body"]), "theory", ch["num"], ch["title"], lang),
                                       cdir / "index.html"), cdir / "index.html"), prev_l, next_l,
             resolve_url(cdir / "index.html", root + "/"), back_label)
@@ -1742,6 +1751,12 @@ def append_css():
 .vocal-content p { margin:0 0 1.2em; }
 .vocal-content blockquote { margin:1em 0; padding:.5em 1em; border-left:3px solid var(--accent); color:var(--muted); background:var(--soft); border-radius:0 6px 6px 0; }
 .vocal-content img { max-width:100%; border-radius:8px; margin:1.2em 0; }
+/* Chapter hero watercolor illustrations (Muse.ai set) */
+.chapter-hero { margin: 22px 0 30px; }
+.chapter-hero img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain;
+  border-radius:14px; border:1px solid var(--line); background:var(--soft);
+  box-shadow:0 10px 28px rgba(15,23,42,.10); }
+@media (max-width:640px) { .chapter-hero { margin:16px 0 22px; } .chapter-hero img { border-radius:10px; } }
 .vocal-nav-links { display:flex; justify-content:space-between; margin-top:48px; padding-top:24px; border-top:1px solid var(--line); }
 .vocal-nav-link { display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border:1px solid var(--line); border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; color:var(--muted); transition:all .15s; }
 .vocal-nav-link:hover { border-color:var(--accent); color:var(--accent); }

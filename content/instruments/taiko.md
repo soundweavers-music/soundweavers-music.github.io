@@ -8,7 +8,7 @@ family_std: 和太鼓
 sound_hs: 21
 playing_method: 雙手持鼓棒敲擊鼓面，常以多鼓合奏
 interface_tags: 
-region_culture: 亞洲／東亞（日本）
+region_culture: 亞洲／東亞
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 太鼓團
 verification_status: 已查證

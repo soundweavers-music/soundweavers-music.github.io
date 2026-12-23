@@ -8,7 +8,7 @@ family_std: 韓國號角
 sound_hs: 423.121.11
 playing_method: 嘴唇振動吹奏直銅管，無指孔與活塞
 interface_tags: 吹口
-region_culture: 東亞／韓國
+region_culture: 亞洲／韓國
 listening_sound_tags: 宮廷／軍樂、遠距信號、儀式感｜吹向遠方的號角（唇振氣鳴、天然號角與銅管）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 壺鼓
 sound_hs: 21
 playing_method: 成對架設，以彎頭鼓棒敲擊高音與低音鼓
 interface_tags: 
-region_culture: 印度、中亞、中東
+region_culture: 亞洲／印度
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

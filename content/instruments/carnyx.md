@@ -8,7 +8,7 @@ family_std: 唇振號角
 sound_hs: 423.121.12
 playing_method: 垂直握S形銅管，右手吹嘴貼唇振動，吹出號聲
 interface_tags: 
-region_culture: 歐洲（凱爾特）
+region_culture: 歐洲
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

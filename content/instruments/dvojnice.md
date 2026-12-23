@@ -8,7 +8,7 @@ family_std: 雙管吹管
 sound_hs: 4
 playing_method: 口吹雙管，左右手各按一管孔群，兩片單簧各自振動發聲
 interface_tags: 
-region_culture: 巴爾幹地區
+region_culture: 歐洲／巴爾幹
 listening_sound_tags: 一口氣分成兩條旋律或持續音｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

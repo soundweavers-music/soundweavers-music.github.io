@@ -8,7 +8,7 @@ family_std: 電聲改造樂器家族
 sound_hs: 不適用
 playing_method: 按鍵／控制器／電子控制（待細分）
 interface_tags: 
-region_culture: 歐洲｜地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

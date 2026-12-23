@@ -8,7 +8,7 @@ family_std: 長笛族
 sound_hs: 421.121.12
 playing_method: 側向吹孔送氣，手指按鍵改變音高
 interface_tags: 吹口、按鍵
-region_culture: 歐洲／西方古典與民俗
+region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.221.12
 playing_method: 含吹口送氣，手指開閉管面七孔與拇指孔
 interface_tags: 
-region_culture: 泰國
+region_culture: 亞洲／泰國
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

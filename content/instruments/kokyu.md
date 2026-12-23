@@ -8,7 +8,7 @@ family_std: 胡琴族
 sound_hs: 321.312-7
 playing_method: 直立琴身，以馬尾弓擦三弦，手指按弦
 interface_tags: 弓
-region_culture: 亞洲／東亞（日本）
+region_culture: 亞洲／東亞
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

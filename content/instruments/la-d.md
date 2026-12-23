@@ -8,7 +8,7 @@ family_std: 短頸魯特琴
 sound_hs: 321.322
 playing_method: 以撥片撥動六組雙弦，手指按弦
 interface_tags: 撥片
-region_culture: 歐洲／西班牙（後傳古巴、菲律賓）
+region_culture: 歐洲／西班牙
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

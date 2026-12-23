@@ -8,7 +8,7 @@ family_std: 唇振號角
 sound_hs: 423.111.2
 playing_method: 嘴唇貼住螺尖鑽孔吹氣，以唇形控制音高
 interface_tags: 
-region_culture: 南亞／印度
+region_culture: 亞洲／印度
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

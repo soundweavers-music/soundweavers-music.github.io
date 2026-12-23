@@ -8,7 +8,7 @@ family_std: 汽笛琴
 sound_hs: 421.222.11
 playing_method: 以鍵盤或捲筒控制閥門，讓蒸汽吹動多支汽笛發聲
 interface_tags: 
-region_culture: 美國
+region_culture: 美洲／美國
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

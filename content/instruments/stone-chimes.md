@@ -8,7 +8,7 @@ family_std: 石磬
 sound_hs: 111.222
 playing_method: 懸石磬於木架，持槌敲擊磬面發聲
 interface_tags: 
-region_culture: 東南亞／東亞
+region_culture: 亞洲／中國
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

@@ -8,12 +8,13 @@ family_std: 懸掛金屬碗鈴
 sound_hs: 111.242.221
 playing_method: 以槌沿串掛的金屬碗滑下敲擊，發出滑音
 interface_tags: 琴槌
-region_culture: 東南亞／東亞
+region_culture: 全球
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
 issue_note: 分類查證：體鳴（111.242.221）；依據：來源二/三 H-S 111.242.221（sets of hanging bells without internal
 source_url: https://soundweavers-music.github.io/instruments/bell-tree/
+image: /assets/instruments/bell-tree.svg
 youtube_ids: tdLtlwUsjHA F4aAfHWjc7Q
 ---
 

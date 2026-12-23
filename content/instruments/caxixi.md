@@ -8,7 +8,7 @@ family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 搖動籃狀器身，使內部種子撞擊籃底發聲
 interface_tags: 
-region_culture: 非洲／美洲／巴西
+region_culture: 美洲／巴西
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

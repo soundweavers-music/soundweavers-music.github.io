@@ -8,7 +8,7 @@ family_std: 曲頸豎琴
 sound_hs: 322.11
 playing_method: 手指撥動彎曲琴頸上的腸弦
 interface_tags: 
-region_culture: 亞洲／南亞（印度）
+region_culture: 亞洲／南亞
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 沙鈴
 sound_hs: 112.13
 playing_method: 一手持柄，另一手掌貼珠鏈，轉動摩擦金屬珠
 interface_tags: 
-region_culture: 非洲／美洲
+region_culture: 美洲
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

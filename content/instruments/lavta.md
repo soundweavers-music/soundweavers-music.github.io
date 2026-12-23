@@ -8,7 +8,7 @@ family_std: 短頸魯特琴
 sound_hs: 321.321-5
 playing_method: 一手按可移尼龍品柱，另一手持細長撥片撥奏七弦
 interface_tags: 
-region_culture: 土耳其／希臘
+region_culture: 中東／土耳其
 listening_sound_tags: 鄂圖曼城市音樂、柔和撥弦｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

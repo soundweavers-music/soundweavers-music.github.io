@@ -8,7 +8,7 @@ family_std: 排鑼
 sound_hs: 111.241.2
 playing_method: 以兩支木槌敲擊橫排小鑼的凸起鑼面
 interface_tags: 
-region_culture: 東南亞
+region_culture: 亞洲／東南亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

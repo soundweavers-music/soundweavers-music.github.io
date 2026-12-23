@@ -8,7 +8,7 @@ family_std: 敲擊木棒
 sound_hs: 111.11
 playing_method: 一手輕托短棒，另一手握棒敲擊其中段
 interface_tags: 
-region_culture: 拉丁美洲／非洲
+region_culture: 美洲／拉丁美洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 管狀齊特琴
 sound_hs: 312
 playing_method: 竹管兼作共鳴箱，撥奏或敲擊琴弦
 interface_tags: 
-region_culture: 非洲／馬達加斯加、亞洲／印度與東南亞、台灣
+region_culture: 亞洲／台灣
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

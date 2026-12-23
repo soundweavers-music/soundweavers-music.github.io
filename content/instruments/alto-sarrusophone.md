@@ -8,7 +8,7 @@ family_std: 薩魯管族
 sound_hs: 422.112
 playing_method: 雙唇含雙簧片吹奏，雙手指按鍵改變音高，管身彎折
 interface_tags: 
-region_culture: 法國
+region_culture: 歐洲／法國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

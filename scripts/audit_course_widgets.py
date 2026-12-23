@@ -56,6 +56,7 @@ def main() -> int:
         print("找不到建置輸出：%s（先跑 build_static_site.py）" % BASE)
         return 2
     bad: list[tuple[str, Path, int]] = []
+    empty = 0
     kinds: dict[str, Counter] = defaultdict(Counter)
     total = 0
     for course, pattern in {**ZH, **EN}.items():
@@ -66,8 +67,10 @@ def main() -> int:
             html = idx.read_text(encoding="utf-8")
             kinds_found = CW_RE.findall(html)
             total += 1
-            if not 1 <= len(kinds_found) <= 2:   # 少數章節刻意放兩個
+            if len(kinds_found) > 2:   # 0 = 這一章刻意不掛不相關的工具；1-2 才正常
                 bad.append((course, idx, len(kinds_found)))
+            if not kinds_found:
+                empty += 1
             for k in kinds_found:
                 kinds[course][k] += 1
     print()
@@ -79,7 +82,7 @@ def main() -> int:
         for course, idx, n in bad:
             print("  %-16s %s（%d 個）" % (course, idx.relative_to(BASE), n))
         return 1
-    print("%d 個章節頁，每個剛好一個互動小工具。" % total)
+    print("%d 個章節頁；%d 章刻意不掛小工具，其餘每章 1–2 個。" % (total, empty))
     return 0
 
 

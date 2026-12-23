@@ -8,7 +8,7 @@ family_std: 雙簧民俗管
 sound_hs: 422.112
 playing_method: 嘴唇含住雙簧片吹氣，手指按音孔改變音高
 interface_tags: 
-region_culture: 北非／馬格里布（摩洛哥、阿爾及利亞、利比亞、茅利塔尼亞，偶見突尼西亞）
+region_culture: 非洲／北非
 listening_sound_tags: 粗獷鼻音、婚禮與儀式行進｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋）
 ensemble_links: 
 verification_status: 已查證

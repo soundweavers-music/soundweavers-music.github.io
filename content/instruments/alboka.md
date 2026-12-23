@@ -8,7 +8,7 @@ family_std: 單簧雙管笛
 sound_hs: 422.22
 playing_method: 口含角製簧帽吹氣，手指按雙管指孔，循環換氣
 interface_tags: 吹口、指孔
-region_culture: 歐洲／西班牙／巴斯克
+region_culture: 歐洲／西班牙
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

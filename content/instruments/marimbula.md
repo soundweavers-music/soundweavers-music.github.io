@@ -8,7 +8,7 @@ family_std: 簧片琴
 sound_hs: 122.12
 playing_method: 坐於木箱上，手指撥動金屬簧片，拍箱側
 interface_tags: 撥片
-region_culture: 美洲／加勒比（源自非洲）
+region_culture: 美洲／加勒比
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證

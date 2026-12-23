@@ -8,7 +8,7 @@ family_std: 光束控制器
 sound_hs: 5
 playing_method: 雙手在空中遮斷雷射光束，觸發感應器奏出對應音高
 interface_tags: 電子控制
-region_culture: 法國
+region_culture: 歐洲／法國
 listening_sound_tags: 舞台視覺、空氣中的弦、電子聲觸發｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

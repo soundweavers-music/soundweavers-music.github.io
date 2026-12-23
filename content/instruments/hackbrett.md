@@ -8,7 +8,7 @@ family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 雙手各持小匙狀琴槌，敲擊梯形琴面上的成組琴弦
 interface_tags: 
-region_culture: 歐洲／德國、奧地利
+region_culture: 歐洲／德國
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

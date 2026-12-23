@@ -8,7 +8,7 @@ family_std: 短頸魯特琴
 sound_hs: 321.322
 playing_method: 斜持琴於胸前，以撥片撥弦，常用震音
 interface_tags: 撥片
-region_culture: 東亞／中國
+region_culture: 亞洲／中國
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 抱琴，左手按琴格，右手以手指或撥片撥刷六組雙弦
 interface_tags: 
-region_culture: 墨西哥
+region_culture: 美洲／墨西哥
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 旋律齊特琴
 sound_hs: 314.122
 playing_method: 平放桌上，以手指或撥片向下撥弦，伴奏弦開放
 interface_tags: 撥片
-region_culture: 瑞典／北歐
+region_culture: 歐洲／瑞典
 listening_sound_tags: 持續音、鄉村舞曲、木質簡樸感｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證

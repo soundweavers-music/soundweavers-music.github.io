@@ -31,6 +31,7 @@ sys.path.insert(0, str(BASE_DIR / "scripts"))
 
 import build_vocal_extra as bve  # noqa: E402
 import course_widgets as cw  # noqa: E402
+import course_hero  # noqa: E402
 
 CONTENT = BASE_DIR / "content" / "en"
 
@@ -333,6 +334,7 @@ def build_chapter_pages(conf: dict, chapters: list[dict]) -> None:
     <h1>{bve.escape(c["title"])}</h1>
     <p class="level-name">{unit} {c["num"]}・about {c["hours"]:g} h</p>
   </div>
+  {course_hero.hero_html("daw" if slug == "dawcourse" else slug, c["num"], c["title"], page_path, "en")}
   <div class="vocal-content markdown-body">{html_body}</div>
   <div class="vocal-nav-links">{prev_link}{next_link}</div>
   <a class="back-link" href="{bve.resolve_url(page_path, index_url)}">← Back to the course</a>
@@ -356,7 +358,7 @@ def build_landing(built: list[tuple[dict, list[dict]]]) -> None:
   <section class="portal-hero hero-banner">
     <div class="hero-scene" role="img" aria-label="A wooden room with instruments and a microphone"></div>
     <div class="hero-inner">
-      <p class="hero-eyebrow">Voice · Recording · Theory · Songwriting · Guitar · Ukulele · Mandolin</p>
+      <p class="hero-eyebrow">Voice · Recording · Theory · Songwriting · Guitar · Ukulele · Mandolin · Producing in a DAW</p>
       <h1>World Sound</h1>
       <p class="hero-sub">Follow the sound into the room it came from</p>
       <p class="hero-stats"><span>Courses in English: <strong>{len(built)}</strong></span></p>

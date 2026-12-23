@@ -8,7 +8,7 @@ family_std: 框鼓
 sound_hs: 211.311
 playing_method: 右手掌指擊鼓面，左手扶框並按壓外緣改變音高
 interface_tags: 
-region_culture: 南印度／印度
+region_culture: 亞洲／印度
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

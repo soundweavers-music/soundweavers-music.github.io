@@ -8,7 +8,7 @@ family_std: 箱形齊特琴
 sound_hs: 314.122-5
 playing_method: 置於膝上，左手悶弦成和聲，右手掃弦發聲
 interface_tags: 
-region_culture: 歐洲／東斯拉夫（俄羅斯、烏克蘭）
+region_culture: 歐洲／俄羅斯
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

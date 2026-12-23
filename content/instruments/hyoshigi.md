@@ -8,7 +8,7 @@ family_std: 拍板
 sound_hs: 111.1
 playing_method: 雙木互擊，間或擊地
 interface_tags: 雙手持木塊
-region_culture: 日本
+region_culture: 亞洲／日本
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

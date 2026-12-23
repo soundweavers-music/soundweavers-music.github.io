@@ -8,7 +8,7 @@ family_std: 魯特琴族
 sound_hs: 321.321-6
 playing_method: 胸前抱持，以黃銅撥片上下撥弦，左手按弦
 interface_tags: 
-region_culture: 西亞／中亞／高加索
+region_culture: 歐亞／高加索
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

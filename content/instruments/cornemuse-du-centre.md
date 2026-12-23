@@ -8,7 +8,7 @@ family_std: 風笛類
 sound_hs: 422.112
 playing_method: 口吹充氣、擠壓風袋，指孔演奏旋律
 interface_tags: 風袋、吹管、指孔
-region_culture: 法國中部（波旁地區、貝里地區、涅韋爾內地區、莫凡地區）
+region_culture: 歐洲／法國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

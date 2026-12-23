@@ -8,7 +8,7 @@ family_std: 弦鼓／長箱齊特琴
 sound_hs: 314.122
 playing_method: 單槌擊弦奏持續音，常與三孔笛同奏
 interface_tags: 包布小槌
-region_culture: 法國／比利牛斯地區
+region_culture: 歐洲／法國
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

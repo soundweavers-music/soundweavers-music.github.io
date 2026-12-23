@@ -8,7 +8,7 @@ family_std: 桶形雙面鼓
 sound_hs: 2
 playing_method: 雙手以手掌與手指拍擊兩端鼓皮，奏出不同音色
 interface_tags: 
-region_culture: 泰國
+region_culture: 亞洲／泰國
 listening_sound_tags: 泰國古典合奏、段落推動、柔韌節奏｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

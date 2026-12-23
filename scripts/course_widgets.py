@@ -87,10 +87,53 @@ CHAPTER_OVERRIDE = {
     ("mandolin", 1): "circle",      # 五度調弦：用五度圈看調弦關係
     ("mandolin", 6): "rhythm",      # 顫音與樂句：用節奏器練穩定重複
     ("songwriting", 3): "scale",    # 旋律與四個音：音階工具取代誤配的五度圈
+    # 依章節主題重新對齊；None = 這一章沒有真正相關的互動工具，就不硬塞。
+    ("vocal", 14): "breath", ("vocal", 22): "breath", ("vocal", 24): "pitch",
+    ("vocal", 25): None, ("vocal", 31): "formant", ("vocal", 33): "formant",
+    ("vocal", 38): "breath", ("vocal", 41): None, ("vocal", 42): None,
+    ("vocal", 43): None, ("vocal", 44): None, ("vocal", 45): None,
+    ("vocal", 46): None, ("vocal", 49): None,
+    ("digitalmusic", 1): None, ("digitalmusic", 2): "eq", ("digitalmusic", 4): "eq",
+    ("digitalmusic", 5): "pan", ("digitalmusic", 6): "comp", ("digitalmusic", 8): "pan",
+    ("digitalmusic", 9): None, ("digitalmusic", 11): None, ("digitalmusic", 13): "pan",
+    ("digitalmusic", 23): "eq", ("digitalmusic", 24): "comp", ("digitalmusic", 26): "pan",
+    ("digitalmusic", 29): "eq",
+    ("theory", 6): "keys", ("theory", 8): "keys", ("theory", 9): "keys",
+    ("theory", 11): "rhythm", ("theory", 21): "scale", ("theory", 30): None,
+    ("theory", 31): None, ("theory", 32): None, ("theory", 33): None,
+    ("theory", 34): None, ("theory", 35): None, ("theory", 36): None,
+    ("theory", 37): "keys", ("theory", 38): None,
+    ("songwriting", 1): None, ("songwriting", 2): None, ("songwriting", 6): None,
+    ("mandolin", 3): None, ("mandolin", 4): None, ("mandolin", 5): None,
+    ("mandolin", 7): None, ("mandolin", 8): None, ("mandolin", 9): None,
+    ("mandolin", 10): None, ("mandolin", 11): None, ("mandolin", 12): None,
+    ("mandolin", 13): None, ("mandolin", 14): None, ("mandolin", 15): None,
+    ("mandolin", 16): None, ("mandolin", 17): None, ("mandolin", 18): None,
+    ("mandolin", 19): None, ("mandolin", 20): None, ("mandolin", 21): None,
+    ("mandolin", 22): "fretboard", ("mandolin", 23): "fretboard", ("mandolin", 24): "circle",
+    ("mandolin", 25): "fretboard", ("mandolin", 26): "fretboard", ("mandolin", 27): "rhythm",
+    ("mandolin", 28): "rhythm", ("mandolin", 29): "fretboard", ("mandolin", 30): "fretboard",
+    ("mandolin", 31): "fretboard", ("mandolin", 32): "fretboard", ("mandolin", 33): "fretboard",
+    ("mandolin", 34): "fretboard", ("mandolin", 35): "fretboard", ("mandolin", 36): "rhythm",
+    ("mandolin", 37): None, ("mandolin", 38): None, ("mandolin", 39): None,
+    ("mandolin", 40): None, ("mandolin", 41): None, ("mandolin", 42): None,
+    ("mandolin", 43): None, ("mandolin", 44): None, ("mandolin", 45): None,
+    ("dawcourse", 1): None, ("dawcourse", 2): None, ("dawcourse", 3): None,
+    ("dawcourse", 4): None, ("dawcourse", 5): "alias", ("dawcourse", 6): "rhythm",
+    ("dawcourse", 7): "latency", ("dawcourse", 8): "latency", ("dawcourse", 9): "rhythm",
+    ("dawcourse", 10): "keys", ("dawcourse", 11): "rhythm", ("dawcourse", 12): "timbre",
+    ("dawcourse", 13): "harmonics", ("dawcourse", 14): "keys", ("dawcourse", 15): "chord",
+    ("dawcourse", 16): "rhythm", ("dawcourse", 17): "chord", ("dawcourse", 18): "chord",
+    ("dawcourse", 19): "timbre", ("dawcourse", 20): "chord", ("dawcourse", 21): "chord",
+    ("dawcourse", 22): "eq", ("dawcourse", 23): "eq", ("dawcourse", 24): "comp",
+    ("dawcourse", 25): "reverb", ("dawcourse", 26): "pan", ("dawcourse", 27): "pan",
+    ("dawcourse", 28): "interval", ("dawcourse", 29): "keys", ("dawcourse", 30): "chord",
+    ("dawcourse", 31): "pan", ("dawcourse", 32): None, ("dawcourse", 33): "comp",
+    ("dawcourse", 34): None, ("dawcourse", 35): None,
 }
 
 
-def pick(course: str, num: int, title: str) -> str:
+def pick(course: str, num: int, title: str):
     if (course, num) in CHAPTER_OVERRIDE:
         return CHAPTER_OVERRIDE[(course, num)]
     low = (title or "").lower()
@@ -110,6 +153,8 @@ def pick(course: str, num: int, title: str) -> str:
 
 def html(course: str, num: int, title: str, lang: str = "zh") -> str:
     kind = pick(course, num, title)
+    if not kind:
+        return ""
     params = dict(PARAMS.get(kind, {}))
     if kind == "fretboard":
         params = {"tuning": TUNING.get(course, TUNING["guitar"]), "frets": 12}
@@ -123,11 +168,13 @@ def inject(body: str, course: str, num: int, title: str, lang: str = "zh") -> st
     """章節 HTML 沒已經有小工具就補一個；有就尊重原本的。
 
     放在第一個圖之後：小工具是拿來操作前面那張示意圖的，貼在章節最尾巴
-    會離圖太遠；整章沒有圖時才接在最後。
+    會離圖太遠；整章沒有圖時才接在最後。沒有相關工具（None）時不硬塞。
     """
     if 'class="cw"' in body or "data-cw=" in body:
         return body
     widget = html(course, num, title, lang)
+    if not widget:
+        return body
     at = body.find("</figure>")
     if at != -1:
         return body[:at + len("</figure>")] + widget + body[at + len("</figure>"):]

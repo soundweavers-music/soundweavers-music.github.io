@@ -8,7 +8,7 @@ family_std: 擦弦齊特琴
 sound_hs: 314.122-71
 playing_method: 一手持琴或平放，一手拉弓摩擦不按的弦
 interface_tags: 弓
-region_culture: 歐洲／北美
+region_culture: 美洲／北美
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

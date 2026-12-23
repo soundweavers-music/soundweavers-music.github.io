@@ -8,7 +8,7 @@ family_std: 定音體鳴／木琴
 sound_hs: 111.212
 playing_method: 多人以槌敲擊木鍵、交錯節奏
 interface_tags: 雙槌
-region_culture: 烏干達／東非
+region_culture: 非洲／烏干達
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

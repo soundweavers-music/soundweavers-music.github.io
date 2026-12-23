@@ -8,7 +8,7 @@ family_std: 舌簧琴
 sound_hs: 122.1
 playing_method: 握拳下壓並釋放簧片，拇指指腹向上彈低音
 interface_tags: 撥片
-region_culture: 美國／現代
+region_culture: 美洲／美國
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證

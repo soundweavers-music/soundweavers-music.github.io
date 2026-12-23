@@ -8,7 +8,7 @@ family_std: 擦弦里拉族
 sound_hs: 322
 playing_method: 置於身前，以弓拉奏兩條馬尾弦，左手按弦取音
 interface_tags: 弓
-region_culture: 歐洲／蘇格蘭（設得蘭群島）
+region_culture: 歐洲／英國
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

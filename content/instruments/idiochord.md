@@ -8,7 +8,7 @@ family_std: 無簧吹管家族
 sound_hs: 不適用
 playing_method: 吹奏
 interface_tags: 
-region_culture: 印度洋地區／非洲／歐洲和北美
+region_culture: 亞洲／印度
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證

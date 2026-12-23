@@ -8,7 +8,7 @@ family_std: 陶罐鼓
 sound_hs: 111.24
 playing_method: 置於腿上，罐口朝腹，以掌根、手指與拇指敲擊陶罐外壁
 interface_tags: 
-region_culture: 印度／南亞
+region_culture: 亞洲／印度
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

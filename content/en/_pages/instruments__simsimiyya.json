@@ -11,7 +11,9 @@
  "艾克塔拉": "Ektara",
  "蒙古": "Mongolia",
  "西姆西米亞琴": "Simsimiyya",
+ "西姆西米亞琴,Simsimiyya,弦樂器,埃及／紅海沿岸,樂器教學,世界樂器,樂器介紹": "Simsimiyya,Simsimiyya,Chordophones,Egypt / the Red Sea coast | regional / port culture,instrument teaching,world instruments,instrument introduction",
  "西姆西米亞琴,Simsimiyya,弦樂器,埃及／紅海沿岸｜區域／港口文化,樂器教學,世界樂器,樂器介紹": "Simsimiyya,Simsimiyya,Chordophones,Egypt / the Red Sea coast | regional / port culture,instrument teaching,world instruments,instrument introduction",
+ "西姆西米亞琴,Simsimiyya,弦樂器,非洲／埃及,樂器教學,世界樂器,樂器介紹": "Simsimiyya,Simsimiyya,Chordophones,Africa / Egypt,instrument teaching,world instruments,instrument introduction",
  "西姆西米亞琴是埃及使用的箱式或碗式里拉琴，共鳴箱有圓形與長方形，過去埃及型多為五弦，今日可見十二弦，弦以弦軸固定而非調音環，屬弦鳴樂器。它自古演奏，用於埃及沿海（Sawahli）音樂及其他埃及音樂類型，也常在塞得港、伊斯梅利亞、蘇伊士伴奏蘇巴吉亞樂人；在沙特阿拉伯與葉門則支持傳統歌曲與貝都因敘事，見於節慶與沉思場合。": "The simsimiyya is a box- or bowl-shaped lyre used in Egypt, its resonator round or rectangular, once mostly five-stringed in the Egyptian type and today seen with twelve strings, the strings fixed with pegs rather than tuning rings; it is a chordophone. It has been played since ancient times, in the music of the Egyptian coast (Sawahli) and in other Egyptian genres, and it often accompanies the subagiyya musicians of Port Said, Ismailia and Suez; in Saudi Arabia and Yemen it supports traditional songs and Bedouin narrative, and it appears at festivities and on reflective occasions.",
  "西姆西米亞琴自古即有演奏，埃及舊式琴為五弦，以弦軸固定琴弦，現代影像則可見十二弦。19世紀，它可能由蘇伊士運河工人從尼羅河谷帶入埃及北部海岸，成為薩瓦希里（沿海）音樂等埃及音樂類型的樂器，也見於其他埃及音樂。其使用擴及利比亞、約旦、沙烏地阿拉伯等鄰國；在沙烏地阿拉伯與葉門，它伴奏傳統歌曲與貝都因敘事。1980年代，樂團 El Tanbura 參與復興，2024年獲聯合國教科文組織認可其非物質文化遺產角色。": "The simsimiyya has been played since ancient times; the old Egyptian instrument had five strings fixed with pegs, and modern images show twelve. In the nineteenth century Suez Canal workers may have brought it from the Nile valley to Egypt's northern coast, where it became an instrument of Egyptian genres such as Sawahli (coastal) music, and it appears in other Egyptian music as well. Its use spread to neighbouring countries such as Libya, Jordan and Saudi Arabia; in Saudi Arabia and Yemen it accompanies traditional songs and Bedouin narrative. In the 1980s the band El Tanbura took part in its revival, and in 2024 it was recognised by UNESCO for its role in intangible cultural heritage.",
  "西姆西米亞琴音箱採用木質材料製作，可為圓形或矩形設計。傳統樂器的琴弦由動物腸弦或早期合成材料製成，琴弦數量從傳統的五根發展至現代的十二根。琴弦固定裝置採用琴栓設計，用於調音。樂器框架與支撐結構主要由硬木製成，確保結構穩定性與音響品質，整體工藝反映了埃及傳統樂器製造技術。": "The simsimiyya's soundbox is of wood, round or rectangular in design. On traditional instruments the strings are of animal gut or of early synthetic material, and the number of strings has grown from the traditional five to the modern twelve. The strings are fixed with tuning pegs. The frame and the supporting structure are mainly of hardwood, which keeps the instrument stable and its sound good; the whole craft reflects traditional Egyptian instrument making.",
@@ -20,7 +22,6 @@
  "里拉琴": "Lyre",
  "開放弦的天空與河流（豎琴、里拉與開放弦樂器）": "Open strings, sky and river (harps, lyres and open-string instruments)",
  "雅託格琴": "Yatga",
- "非洲（安哥拉）／巴西｜地區／文化圈": "Africa (Angola) / Brazil | regional / culture area",
- "西姆西米亞琴,Simsimiyya,弦樂器,埃及／紅海沿岸,樂器教學,世界樂器,樂器介紹": "Simsimiyya,Simsimiyya,Chordophones,Egypt / the Red Sea coast | regional / port culture,instrument teaching,world instruments,instrument introduction",
- "雙手托持琴身，以手指或撥片撥動張於琴箱的弦": "Hold the piano body with both hands, and use your fingers or picks to pluck the strings stretched out on the piano case."
+ "雙手托持琴身，以手指或撥片撥動張於琴箱的弦": "Hold the piano body with both hands, and use your fingers or picks to pluck the strings stretched out on the piano case.",
+ "非洲（安哥拉）／巴西｜地區／文化圈": "Africa (Angola) / Brazil | regional / culture area"
 }

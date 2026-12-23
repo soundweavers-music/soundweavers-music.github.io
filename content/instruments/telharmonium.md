@@ -8,7 +8,7 @@ family_std: 早期機電樂器
 sound_hs: 52
 playing_method: 鍵盤／電機發聲
 interface_tags: 鍵盤／按鍵
-region_culture: 美國
+region_culture: 美洲／美國
 listening_sound_tags: 龐大機械、電聲史、遠距傳輸想像｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

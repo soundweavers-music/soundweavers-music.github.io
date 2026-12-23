@@ -1,4 +1,5 @@
 {
+ "以風箱送氣，手指按旋律管鍵，雙簧振動": "Use the bellows to supply air, press the melody pipe keys with your fingers, and the double reed will vibrate.",
  "口琴": "Harmonica",
  "圖片：Museumsinsulaner／CC0": "Image: Museumsinsulaner / CC0",
  "歐洲／德國｜單一地區／文化圈": "Europe / Germany | single region / culture area",
@@ -8,6 +9,8 @@
  "盧爾號": "Lur",
  "相比蘇格蘭風笛的渾厚蒼涼，穆塞特小風笛更顯精巧靈動；相較豎笛的深沉溫暖，其音色更為高亢明亮。樂器具有獨特的民族色彩，音響帶有歷史悠久的古樸韻味，兼具溫和親切與清新活力。在室內環境中能有效傳播，常用於民族音樂與傳統舞蹈伴奏中。": "Compared with the deep, bleak Great Highland bagpipe the musette is more delicate and nimble; compared with the deep, warm clarinet its timbre is higher and brighter. The instrument has a distinctive national colour, its sound carrying an old-fashioned plainness, and it is at once gentle and genial and fresh and lively. It carries well indoors and is often used to accompany folk music and traditional dance.",
  "穆塞特小風笛": "Musette",
+ "穆塞特小風笛,Musette,吹奏與氣息樂器,歐洲／法國,樂器教學,世界樂器,樂器介紹": "Musette,Musette,Aerophones,Europe / France,instrument teaching,world instruments,instrument introduction",
+ "穆塞特小風笛,Musette,吹奏與氣息樂器,法國,樂器教學,世界樂器,樂器介紹": "Musette,Musette,Aerophones,France,instrument teaching,world instruments,instrument introduction",
  "穆塞特小風笛,Musette,吹奏與氣息樂器,法國｜單一國家或文化源流,樂器教學,世界樂器,樂器介紹": "Musette,Musette,Aerophones,France | single country or cultural source,instrument teaching,world instruments,instrument introduction",
  "穆塞特小風笛主要由木材製成，管體通常採用楓木、梨木等優質硬木雕刻而成。樂器採用雙簧設計，簧片由蘆葦製造。風箱系統由皮革（通常為羊皮或牛皮）製成，用於供氣。內部導管與音孔周圍採用金屬（如銅或鋅合金）加固，確保密封性與耐久性。整體結構精巧，體現了十八世紀宮廷樂器的工藝水準。": "The musette is mainly of wood, the pipes usually carved from good hardwoods such as maple and pear. The instrument is double-reed throughout, with reeds made of cane. The bellows system, which supplies the air, is of leather, usually sheepskin or cowhide. The internal channel and the area round the tone holes are reinforced with metal, such as copper or a zinc alloy, for airtightness and durability. The construction is delicate throughout, reflecting the craftsmanship of eighteenth-century court instruments.",
  "穆塞特小風笛以風箱送氣，吹管與低音管皆用雙簧發聲。初學先掌握閉指式按孔：一次只開一孔，大吹管常響，小吹管需開孔或按鍵才響。演奏時要同時調整兩支吹管的音準與平衡，並移動滑鍵控制低音管；低音管有多片簧需持續校調。早期教材也教讀譜、指法譜與基本保養，初學者宜從簡單舞曲與歌曲入手。": "The musette is fed by bellows, and both the chanter and the drone sound with double reeds. A beginner first masters closed fingering: only one hole is open at a time, the great chanter usually sounds, and the small chanter sounds only when a hole or key is opened. Playing means balancing the tuning and volume of the two chanters at once and moving the slide key to control the drone; the drone has several reeds that need constant adjustment. Early tutors also taught notation, tablature and basic maintenance, and a beginner should start with simple dances and songs.",
@@ -17,7 +20,5 @@
  "穆塞特小風笛音色清亮明快，具有穿透力強的特徵，帶有溫潤的鼻音質感。其音域偏高，主要活躍於中高音區，能發出靈動輕盈的聲響。樂器通過簧片振動與管體共鳴產生聲音，具有自然的泛音豐富度。": "The musette's timbre is clear and bright, with strong carrying power and a warm nasal quality. Its range is high, working mainly in the upper middle register, and it can produce a nimble, light sound. The instrument makes sound through vibrating reeds and the resonance of the pipe, with a natural richness of overtones.",
  "穆塞特小風笛｜世界聲音": "Musette | World Sound",
  "英國管": "English horn",
- "音高笛": "Pitch pipe",
- "穆塞特小風笛,Musette,吹奏與氣息樂器,法國,樂器教學,世界樂器,樂器介紹": "Musette,Musette,Aerophones,France,instrument teaching,world instruments,instrument introduction",
- "以風箱送氣，手指按旋律管鍵，雙簧振動": "Use the bellows to supply air, press the melody pipe keys with your fingers, and the double reed will vibrate."
+ "音高笛": "Pitch pipe"
 }

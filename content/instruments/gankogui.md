@@ -8,7 +8,7 @@ family_std: 雙鐵鐘
 sound_hs: 1
 playing_method: 一手握柄，另一手持木或金屬棒敲擊一大一小雙鐘
 interface_tags: 
-region_culture: 迦納／埃維文化圈
+region_culture: 非洲／迦納
 listening_sound_tags: 節奏骨架、清楚時間感、群體對齊｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

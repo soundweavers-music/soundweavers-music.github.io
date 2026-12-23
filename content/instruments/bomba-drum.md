@@ -8,7 +8,7 @@ family_std: 桶形鼓
 sound_hs: 211.221.1
 playing_method: 手鼓與舞者互動
 interface_tags: 手
-region_culture: 波多黎各
+region_culture: 美洲／加勒比
 listening_sound_tags: 舞者與鼓手即時對話、身體挑戰｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

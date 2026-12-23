@@ -8,7 +8,7 @@ family_std: 無品板形／箱形齊特琴
 sound_hs: 314.122-6
 playing_method: 撥片撥弦，滾輪沿旋律弦滑動
 interface_tags: 撥片、滾輪搖臂
-region_culture: 美國
+region_culture: 美洲／美國
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

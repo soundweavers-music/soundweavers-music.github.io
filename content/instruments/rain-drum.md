@@ -8,7 +8,7 @@ family_std: 雨聲筒
 sound_hs: 112.13+133.1
 playing_method: 旋轉管身後直立，顆粒沿內刺落下發聲
 interface_tags: 撥片
-region_culture: 美洲／南美（安地斯）
+region_culture: 美洲／南美
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證

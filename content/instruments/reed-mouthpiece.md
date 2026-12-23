@@ -8,7 +8,7 @@ family_std: 簧片樂器家族
 sound_hs: 不適用
 playing_method: 吹奏
 interface_tags: 
-region_culture: 多地｜地區／文化圈
+region_culture: 多地
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

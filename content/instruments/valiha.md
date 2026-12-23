@@ -8,7 +8,7 @@ family_std: 管狀齊特琴
 sound_hs: 312.11
 playing_method: 以指甲撥動竹筒上的二十餘條弦
 interface_tags: 
-region_culture: 馬達加斯加
+region_culture: 非洲／馬達加斯加
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

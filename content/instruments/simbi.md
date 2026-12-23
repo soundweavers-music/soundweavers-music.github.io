@@ -8,7 +8,7 @@ family_std: 非樂器
 sound_hs: 不適用
 playing_method: 非樂器；無演奏方式（中非巴剛果的水靈信仰）
 interface_tags: 
-region_culture: 非洲／中非（剛果）
+region_culture: 非洲／中非
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

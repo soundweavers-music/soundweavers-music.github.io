@@ -8,7 +8,7 @@ family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手持木槌敲擊懸掛的竹木音條
 interface_tags: 
-region_culture: 東南亞／柬埔寨
+region_culture: 亞洲／柬埔寨
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

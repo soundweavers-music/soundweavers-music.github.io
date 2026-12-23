@@ -8,7 +8,7 @@ family_std: 金屬鑼
 sound_hs: 111.241.2
 playing_method: 站立持橡膠頭木槌，敲擊懸掛四片鑼的鑼鈕
 interface_tags: 
-region_culture: 菲律賓／馬京達瑙
+region_culture: 亞洲／菲律賓
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏、安地斯合奏
 verification_status: 已查證

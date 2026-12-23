@@ -1,0 +1,1298 @@
+{
+ "daw": {
+  "1": {
+   "alt_zh": "先看懂這個軟體——五個區塊與聲音的路徑（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/01/",
+   "file": "assets/daw-course/daw-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "MIDI 與鋼琴捲簾——用「指令」寫音樂（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/10/",
+   "file": "assets/daw-course/daw-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "鋼琴捲簾的編輯工具——七個工具、量化與人性化（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/11/",
+   "file": "assets/daw-course/daw-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "音色——三種來源與怎麼挑（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/12/",
+   "file": "assets/daw-course/daw-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "織音合成器——232 種音色的發聲原理（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/13/",
+   "file": "assets/daw-course/daw-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "音色庫——內建鋼琴、SoundFont 與載入進度（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/14/",
+   "file": "assets/daw-course/daw-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "和弦軌——讓整首歌的和聲一眼看懂（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/15/",
+   "file": "assets/daw-course/daw-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "段落軌——把曲式畫在時間軸上（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/16/",
+   "file": "assets/daw-course/daw-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "自動伴奏電子琴 I——一個人也能有整組樂團（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/17/",
+   "file": "assets/daw-course/daw-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "自動伴奏電子琴 II——曲風、段落與過門（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/18/",
+   "file": "assets/daw-course/daw-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "自動伴奏電子琴 III——六個聲部、音色與錄成 MIDI（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/19/",
+   "file": "assets/daw-course/daw-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "介面邏輯與快捷鍵——為什麼按鈕這樣分組（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/02/",
+   "file": "assets/daw-course/daw-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "智慧編曲——旋律配和弦與一鍵編成整首（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/20/",
+   "file": "assets/daw-course/daw-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "智慧創作——從零生出和弦與旋律（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/21/",
+   "file": "assets/daw-course/daw-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "效果器全覽——十類二十五顆怎麼挑（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/22/",
+   "file": "assets/daw-course/daw-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "EQ 等化器——頻率、Q 值與相位（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/23/",
+   "file": "assets/daw-course/daw-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "壓縮器與多頻段壓縮——門檻、比例與分頻（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/24/",
+   "file": "assets/daw-course/daw-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "空間感——殘響、延遲與立體聲寬度（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/25/",
+   "file": "assets/daw-course/daw-ch25.webp"
+  },
+  "26": {
+   "alt_zh": "混音台與 Send——推桿、匯流排與平行處理（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/26/",
+   "file": "assets/daw-course/daw-ch26.webp"
+  },
+  "27": {
+   "alt_zh": "自動化——讓音量與聲像會呼吸（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/27/",
+   "file": "assets/daw-course/daw-ch27.webp"
+  },
+  "28": {
+   "alt_zh": "人聲修音 I——音分、修正速度與現場模式（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/28/",
+   "file": "assets/daw-course/daw-ch28.webp"
+  },
+  "29": {
+   "alt_zh": "人聲修音 II——音符編輯器與逐音修正（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/29/",
+   "file": "assets/daw-course/daw-ch29.webp"
+  },
+  "3": {
+   "alt_zh": "軌道——音訊軌、MIDI 軌與那排按鈕（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/03/",
+   "file": "assets/daw-course/daw-ch03.webp"
+  },
+  "30": {
+   "alt_zh": "人聲和聲——從一條主唱生出三、四部（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/30/",
+   "file": "assets/daw-course/daw-ch30.webp"
+  },
+  "31": {
+   "alt_zh": "去除呼吸聲——自動找換氣並寫成音量自動化（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/31/",
+   "file": "assets/daw-course/daw-ch31.webp"
+  },
+  "32": {
+   "alt_zh": "人聲與伴奏分離——從簡易版到 AI（Demucs）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/32/",
+   "file": "assets/daw-course/daw-ch32.webp"
+  },
+  "33": {
+   "alt_zh": "母帶、專輯批次與輸出（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/33/",
+   "file": "assets/daw-course/daw-ch33.webp"
+  },
+  "34": {
+   "alt_zh": "影片、文字與字幕軌——把畫面放進時間軸（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/34/",
+   "file": "assets/daw-course/daw-ch34.webp"
+  },
+  "35": {
+   "alt_zh": "影像編輯與 MP4 輸出——濾鏡、調色、轉場（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/35/",
+   "file": "assets/daw-course/daw-ch35.webp"
+  },
+  "4": {
+   "alt_zh": "專案、存檔與自動暫存（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/04/",
+   "file": "assets/daw-course/daw-ch04.webp"
+  },
+  "5": {
+   "alt_zh": "匯入音檔——取樣率、位元深度與片段的三個時間（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/05/",
+   "file": "assets/daw-course/daw-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "編輯片段——切、拖、淡入淡出與對齊（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/06/",
+   "file": "assets/daw-course/daw-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "第一次錄音——輸入、監聽與緩衝區（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/07/",
+   "file": "assets/daw-course/daw-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "錄音（二）——延遲補償、重錄與麥克風位置（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/08/",
+   "file": "assets/daw-course/daw-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "錄音（三）——時間伸縮與人聲對齊（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/tools/daw/learn/09/",
+   "file": "assets/daw-course/daw-ch09.webp"
+  }
+ },
+ "digitalmusic": {
+  "1": {
+   "alt_zh": "打造個人錄音室：硬體與環境配置指南（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/1/",
+   "file": "assets/digitalmusic/digitalmusic-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "節奏校正：時間彈性變形運用（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/10/",
+   "file": "assets/digitalmusic/digitalmusic-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "人聲修正：音高偵測與修正技巧（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/11/",
+   "file": "assets/digitalmusic/digitalmusic-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "混音空間：音量、聲像與頻率的三維架構（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/12/",
+   "file": "assets/digitalmusic/digitalmusic-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "靜態混音：平衡與主從關係建立（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/13/",
+   "file": "assets/digitalmusic/digitalmusic-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "均衡器 EQ：濾波器應用與掃除干擾頻率（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/14/",
+   "file": "assets/digitalmusic/digitalmusic-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "壓縮器：動態控制原理與聽覺訓練（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/15/",
+   "file": "assets/digitalmusic/digitalmusic-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "進階 EQ：頻率遮蔽解決與 Tone Shaping（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/16/",
+   "file": "assets/digitalmusic/digitalmusic-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "進階壓縮：平行壓縮與串聯壓縮（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/17/",
+   "file": "assets/digitalmusic/digitalmusic-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "多頻段壓縮：動態細部修飾（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/18/",
+   "file": "assets/digitalmusic/digitalmusic-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "飽和度與失真：類比諧波注入（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/19/",
+   "file": "assets/digitalmusic/digitalmusic-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "聲學基礎：駐波、梳狀濾波與空間處理（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/2/",
+   "file": "assets/digitalmusic/digitalmusic-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "Reverb 空間營造：Send/Return 與層次感（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/20/",
+   "file": "assets/digitalmusic/digitalmusic-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "Delay 延遲應用：立體聲寬度與音牆堆疊（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/21/",
+   "file": "assets/digitalmusic/digitalmusic-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "調變效果：Chorus、Flanger、Phaser（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/22/",
+   "file": "assets/digitalmusic/digitalmusic-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "華語流行實戰：人聲處理與去齒音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/23/",
+   "file": "assets/digitalmusic/digitalmusic-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "後搖滾實戰：大動態處理與音牆堆疊（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/24/",
+   "file": "assets/digitalmusic/digitalmusic-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "環境音樂實戰：深度空間與低頻控制（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/25/",
+   "file": "assets/digitalmusic/digitalmusic-ch25.webp"
+  },
+  "26": {
+   "alt_zh": "Automation 自動化：描繪歌曲動態（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/26/",
+   "file": "assets/digitalmusic/digitalmusic-ch26.webp"
+  },
+  "27": {
+   "alt_zh": "母帶後期觀念：Master Bus 處理邏輯（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/27/",
+   "file": "assets/digitalmusic/digitalmusic-ch27.webp"
+  },
+  "28": {
+   "alt_zh": "響度標準：LUFS 觀念與 Limiter（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/28/",
+   "file": "assets/digitalmusic/digitalmusic-ch28.webp"
+  },
+  "29": {
+   "alt_zh": "專業分析：頻譜儀、相位檢視與 A/B 測試（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/29/",
+   "file": "assets/digitalmusic/digitalmusic-ch29.webp"
+  },
+  "3": {
+   "alt_zh": "通用 DAW 架構：取樣率、位元深度與 Buffer（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/3/",
+   "file": "assets/digitalmusic/digitalmusic-ch03.webp"
+  },
+  "30": {
+   "alt_zh": "最終成品：Dither 觀念與檔案輸出歸檔（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/30/",
+   "file": "assets/digitalmusic/digitalmusic-ch30.webp"
+  },
+  "4": {
+   "alt_zh": "麥克風擺位：人聲錄製與噴麥、近接效應（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/4/",
+   "file": "assets/digitalmusic/digitalmusic-ch04.webp"
+  },
+  "5": {
+   "alt_zh": "麥克風擺位：原聲樂器收音技術（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/5/",
+   "file": "assets/digitalmusic/digitalmusic-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "Gain Staging：訊號增益與 Headroom（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/6/",
+   "file": "assets/digitalmusic/digitalmusic-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "多軌錄音：監聽設定與延遲消除（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/7/",
+   "file": "assets/digitalmusic/digitalmusic-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "錄音實戰：底噪排查與相位檢查（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/8/",
+   "file": "assets/digitalmusic/digitalmusic-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "音軌編輯：Comping 選取與交叉淡入淡出（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/digitalmusic/9/",
+   "file": "assets/digitalmusic/digitalmusic-ch09.webp"
+  }
+ },
+ "guitar": {
+  "1": {
+   "alt_zh": "挑一把好彈的吉他與必備小物（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch01/",
+   "file": "assets/guitar/guitar-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "唱不上去怎麼辦？移調夾（Capo）與 G 調家族（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch10/",
+   "file": "assets/guitar/guitar-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "【階段實戰 1】經典民謠與抒情歌完整彈唱（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch11/",
+   "file": "assets/guitar/guitar-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "告別替代和弦：大橫按 F 與 Bm 的無痛突破法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch12/",
+   "file": "assets/guitar/guitar-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "輕快歌曲的秘密：16 Beat 刷法與民謠搖滾（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch13/",
+   "file": "assets/guitar/guitar-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "搖擺與三連音：6/8 拍與 Shuffle 律動（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch14/",
+   "file": "assets/guitar/guitar-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "幫和弦加點調味料：Sus 掛留和弦與七和弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch15/",
+   "file": "assets/guitar/guitar-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "左手的小表情：錘音、勾音與滑音基礎（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch16/",
+   "file": "assets/guitar/guitar-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "【階段實戰 2】華語流行金曲挑戰（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch17/",
+   "file": "assets/guitar/guitar-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "設計一首歌的起伏：主歌與副歌的動態切換（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch18/",
+   "file": "assets/guitar/guitar-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "聽懂流行歌的密碼：認識基礎數字級數（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch19/",
+   "file": "assets/guitar/guitar-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "零壓力持琴與精準調音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch02/",
+   "file": "assets/guitar/guitar-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "沒有前奏怎麼辦？新手萬用的開場與結尾公式（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch20/",
+   "file": "assets/guitar/guitar-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "讓歌聲更好聽：彈唱時的呼吸、姿勢與換氣點（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch21/",
+   "file": "assets/guitar/guitar-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "換弦與日常保養全圖解（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch22/",
+   "file": "assets/guitar/guitar-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "讀懂網路吉他譜：面對複雜和弦的「簡化生存術」（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch23/",
+   "file": "assets/guitar/guitar-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "用手機就能錄出好聲音：居家彈唱錄音與拍片技巧（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch24/",
+   "file": "assets/guitar/guitar-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "【畢業總驗收】三首不同曲風的完整彈唱公演（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch25/",
+   "file": "assets/guitar/guitar-ch25.webp"
+  },
+  "3": {
+   "alt_zh": "看懂吉他的專屬語言（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch03/",
+   "file": "assets/guitar/guitar-ch03.webp"
+  },
+  "4": {
+   "alt_zh": "手指暖身操與單音旋律（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch04/",
+   "file": "assets/guitar/guitar-ch04.webp"
+  },
+  "5": {
+   "alt_zh": "你的第一組和弦：避開魔王的省力按法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch05/",
+   "file": "assets/guitar/guitar-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "右手撥弦入門：溫柔的分散和弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch06/",
+   "file": "assets/guitar/guitar-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "右手刷奏入門：拿穩 Pick 與基礎節奏（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch07/",
+   "file": "assets/guitar/guitar-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "破解「手口不協調」：一開口就手忙腳亂的救星（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch08/",
+   "file": "assets/guitar/guitar-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "讓刷弦更有律動感：靈魂刷法（Soul）與切音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/guitar/ch09/",
+   "file": "assets/guitar/guitar-ch09.webp"
+  }
+ },
+ "mandolin": {
+  "1": {
+   "alt_zh": "認識曼陀林：四組複弦與五度調弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch01/",
+   "file": "assets/mandolin/img/mandolin-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "曼陀林家族：低音成員、弦長與記譜（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch10/",
+   "file": "assets/mandolin/img/mandolin-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "各地琴型 I：歐洲傳統琴型（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch11/",
+   "file": "assets/mandolin/img/mandolin-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "各地琴型 II：日本、美式與電曼陀林（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch12/",
+   "file": "assets/mandolin/img/mandolin-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "樂器構造 I：零件、受力與指板（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch13/",
+   "file": "assets/mandolin/img/mandolin-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "樂器構造 II：面板、共鳴與琴橋（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch14/",
+   "file": "assets/mandolin/img/mandolin-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "發聲原理 I：弦振動與複弦拍頻（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch15/",
+   "file": "assets/mandolin/img/mandolin-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "發聲原理 II：琴體模態、頻譜與輻射（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch16/",
+   "file": "assets/mandolin/img/mandolin-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "製琴木材 I：木材性質與面板材料（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch17/",
+   "file": "assets/mandolin/img/mandolin-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "製琴木材 II：琴體材料、乾燥與判讀（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch18/",
+   "file": "assets/mandolin/img/mandolin-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "製作工藝 I：設計、選材與三種琴體工法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch19/",
+   "file": "assets/mandolin/img/mandolin-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "聲音傳遞路徑與手感設定（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch02/",
+   "file": "assets/mandolin/img/mandolin-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "製作工藝 II：力木、琴頸、塗裝與完工設定（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch20/",
+   "file": "assets/mandolin/img/mandolin-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "琴弦、張力與換弦檢查（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch21/",
+   "file": "assets/mandolin/img/mandolin-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "弦高、琴橋定位與音準診斷（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch22/",
+   "file": "assets/mandolin/img/mandolin-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "讀譜與指板：五線譜、TAB 與音名（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch23/",
+   "file": "assets/mandolin/img/mandolin-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "把位、調號與樂譜移植（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch24/",
+   "file": "assets/mandolin/img/mandolin-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "持琴、左手支撐與撥片（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch25/",
+   "file": "assets/mandolin/img/mandolin-ch25.webp"
+  },
+  "26": {
+   "alt_zh": "下撥上撥、跨弦與撥奏位置（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch26/",
+   "file": "assets/mandolin/img/mandolin-ch26.webp"
+  },
+  "27": {
+   "alt_zh": "顫音：單弦組、跨弦與和弦顫音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch27/",
+   "file": "assets/mandolin/img/mandolin-ch27.webp"
+  },
+  "28": {
+   "alt_zh": "交叉撥弦與節奏技法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch28/",
+   "file": "assets/mandolin/img/mandolin-ch28.webp"
+  },
+  "29": {
+   "alt_zh": "左手基礎：按弦、手指分配與換把（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch29/",
+   "file": "assets/mandolin/img/mandolin-ch29.webp"
+  },
+  "3": {
+   "alt_zh": "早期曼陀林的起源與歷史規格（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch03/",
+   "file": "assets/mandolin/img/mandolin-ch03.webp"
+  },
+  "30": {
+   "alt_zh": "左手進階：裝飾、雙音、泛音與同步（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch30/",
+   "file": "assets/mandolin/img/mandolin-ch30.webp"
+  },
+  "31": {
+   "alt_zh": "和弦構造：三和弦、轉位與七和弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch31/",
+   "file": "assets/mandolin/img/mandolin-ch31.webp"
+  },
+  "32": {
+   "alt_zh": "和弦指型、伴奏與和聲應用（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch32/",
+   "file": "assets/mandolin/img/mandolin-ch32.webp"
+  },
+  "33": {
+   "alt_zh": "音樂表現：音色、強弱與樂句（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch33/",
+   "file": "assets/mandolin/img/mandolin-ch33.webp"
+  },
+  "34": {
+   "alt_zh": "練習方法、聽覺訓練與舞台準備（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch34/",
+   "file": "assets/mandolin/img/mandolin-ch34.webp"
+  },
+  "35": {
+   "alt_zh": "曲風 I：古典、那不勒斯與藍草（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch35/",
+   "file": "assets/mandolin/img/mandolin-ch35.webp"
+  },
+  "36": {
+   "alt_zh": "曲風 II：世界曲風與曼陀林樂團（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch36/",
+   "file": "assets/mandolin/img/mandolin-ch36.webp"
+  },
+  "37": {
+   "alt_zh": "製琴師與品牌 I：義大利工坊與 Calace（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch37/",
+   "file": "assets/mandolin/img/mandolin-ch37.webp"
+  },
+  "38": {
+   "alt_zh": "製琴師與品牌 II：Gibson、Loar 與現代琴（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch38/",
+   "file": "assets/mandolin/img/mandolin-ch38.webp"
+  },
+  "39": {
+   "alt_zh": "型號查證方法：規格、木材、尺寸與價格（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch39/",
+   "file": "assets/mandolin/img/mandolin-ch39.webp"
+  },
+  "4": {
+   "alt_zh": "弦材、地域傳統與現代曼陀林的形成（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch04/",
+   "file": "assets/mandolin/img/mandolin-ch04.webp"
+  },
+  "40": {
+   "alt_zh": "官方規格覆核案例與資料庫閱讀（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch40/",
+   "file": "assets/mandolin/img/mandolin-ch40.webp"
+  },
+  "41": {
+   "alt_zh": "世界型號主資料表與待確認型號（查閱頁）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch41/",
+   "file": "assets/mandolin/img/mandolin-ch41.webp"
+  },
+  "42": {
+   "alt_zh": "選琴與檢查：新琴、中古琴與真偽（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch42/",
+   "file": "assets/mandolin/img/mandolin-ch42.webp"
+  },
+  "43": {
+   "alt_zh": "保養、維修、濕度與運輸（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch43/",
+   "file": "assets/mandolin/img/mandolin-ch43.webp"
+  },
+  "44": {
+   "alt_zh": "拾音、舞台音控與錄音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch44/",
+   "file": "assets/mandolin/img/mandolin-ch44.webp"
+  },
+  "45": {
+   "alt_zh": "曼陀林音樂專輯導聆（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch45/",
+   "file": "assets/mandolin/img/mandolin-ch45.webp"
+  },
+  "5": {
+   "alt_zh": "那不勒斯曼陀林與 Vinaccia 家族（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch05/",
+   "file": "assets/mandolin/img/mandolin-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "顫音、擴散與國際曼陀林熱潮（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch06/",
+   "file": "assets/mandolin/img/mandolin-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "曼陀林傳播：歐洲與美國熱潮（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch07/",
+   "file": "assets/mandolin/img/mandolin-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "曼陀林傳播：日本、戰間與戰後（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch08/",
+   "file": "assets/mandolin/img/mandolin-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "曼陀林家族：Mandola 與 Octave Mandolin（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/mandolin/ch09/",
+   "file": "assets/mandolin/img/mandolin-ch09.webp"
+  }
+ },
+ "songwriting": {
+  "1": {
+   "alt_zh": "拆歌——一首歌是怎麼蓋起來的（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch01/",
+   "file": "assets/songwriting/songwriting-ch01.webp"
+  },
+  "2": {
+   "alt_zh": "歌詞——從一句話長出整首（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch02/",
+   "file": "assets/songwriting/songwriting-ch02.webp"
+  },
+  "3": {
+   "alt_zh": "旋律——四個音就能長出一首歌（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch03/",
+   "file": "assets/songwriting/songwriting-ch03.webp"
+  },
+  "4": {
+   "alt_zh": "和弦——四顆和弦打天下（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch04/",
+   "file": "assets/songwriting/songwriting-ch04.webp"
+  },
+  "5": {
+   "alt_zh": "詞曲合一——對拍、修字、接起來（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch05/",
+   "file": "assets/songwriting/songwriting-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "寫完與拿出去（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/songwriting/ch06/",
+   "file": "assets/songwriting/songwriting-ch06.webp"
+  }
+ },
+ "theory": {
+  "1": {
+   "alt_zh": "聲音的誕生——頻率與音調的物理基礎（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch1/",
+   "file": "assets/theory/theory-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "精準定位每一個音——變化音、科學音高與標準音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch10/",
+   "file": "assets/theory/theory-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "音符要唱多長——時值、附點、連音與休止符（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch11/",
+   "file": "assets/theory/theory-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "節奏的視覺骨架——拍號的結構與意義（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch12/",
+   "file": "assets/theory/theory-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "規律與整齊的步伐——單拍子與常見應用（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch13/",
+   "file": "assets/theory/theory-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "搖曳與流動的律動——複拍子解析（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch14/",
+   "file": "assets/theory/theory-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "特殊的時間魔法——二二拍與不對稱拍號（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch15/",
+   "file": "assets/theory/theory-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "音與音的距離——度數與半音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch16/",
+   "file": "assets/theory/theory-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "音程的品質——大、小、純、增、減（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch17/",
+   "file": "assets/theory/theory-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "音程的轉位、協和度與聽辨（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch18/",
+   "file": "assets/theory/theory-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "大調音階的配方——全全半全全全半（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch19/",
+   "file": "assets/theory/theory-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "同一顆音，為什麼聽得出是小提琴還是長笛——音色與泛音列（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch2/",
+   "file": "assets/theory/theory-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "調號與五度圈——不用臨時記號也能換調（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch20/",
+   "file": "assets/theory/theory-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "小調的三種面貌——自然、和聲、旋律（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch21/",
+   "file": "assets/theory/theory-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "關係調、平行調與移調——同一個家，不同的門牌（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch22/",
+   "file": "assets/theory/theory-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "調式、五聲音階與藍調——走出大小調的兩條路（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch23/",
+   "file": "assets/theory/theory-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "三和弦的構造——大三、小三、增、減（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch24/",
+   "file": "assets/theory/theory-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "七和弦與延伸和弦——從三個音到四個音，再到更多（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch25/",
+   "file": "assets/theory/theory-ch25.webp"
+  },
+  "26": {
+   "alt_zh": "轉位、斜線和弦與數字低音——誰在最低音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch26/",
+   "file": "assets/theory/theory-ch26.webp"
+  },
+  "27": {
+   "alt_zh": "順階和弦——一個調裡的七個和弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch27/",
+   "file": "assets/theory/theory-ch27.webp"
+  },
+  "28": {
+   "alt_zh": "功能和聲與終止式——和弦在做什麼事（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch28/",
+   "file": "assets/theory/theory-ch28.webp"
+  },
+  "29": {
+   "alt_zh": "副屬和弦、借用和弦與轉調——把別的調借來用（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch29/",
+   "file": "assets/theory/theory-ch29.webp"
+  },
+  "3": {
+   "alt_zh": "命名聲音的階梯——基本音級與音高系統（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch3/",
+   "file": "assets/theory/theory-ch03.webp"
+  },
+  "30": {
+   "alt_zh": "動機與樂句——音樂的最小單位（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch30/",
+   "file": "assets/theory/theory-ch30.webp"
+  },
+  "31": {
+   "alt_zh": "旋律的形狀——輪廓、級進與跳進（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch31/",
+   "file": "assets/theory/theory-ch31.webp"
+  },
+  "32": {
+   "alt_zh": "曲式——一段旋律如何長成一首歌（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch32/",
+   "file": "assets/theory/theory-ch32.webp"
+  },
+  "33": {
+   "alt_zh": "對位與織體——兩條旋律怎麼一起走（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch33/",
+   "file": "assets/theory/theory-ch33.webp"
+  },
+  "34": {
+   "alt_zh": "樂器的科學分類——薩克斯—霍恩博斯特爾系統（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch34/",
+   "file": "assets/theory/theory-ch34.webp"
+  },
+  "35": {
+   "alt_zh": "弦與管的對話——弦鳴與氣鳴樂器（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch35/",
+   "file": "assets/theory/theory-ch35.webp"
+  },
+  "36": {
+   "alt_zh": "敲擊與電聲——膜鳴、體鳴與電鳴樂器（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch36/",
+   "file": "assets/theory/theory-ch36.webp"
+  },
+  "37": {
+   "alt_zh": "探索聲音的邊界——音域的定義與分類（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch37/",
+   "file": "assets/theory/theory-ch37.webp"
+  },
+  "38": {
+   "alt_zh": "人聲的奧秘——六大聲部與自然音域（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch38/",
+   "file": "assets/theory/theory-ch38.webp"
+  },
+  "39": {
+   "alt_zh": "管弦樂團的音色光譜——樂器音域的實務配置（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch39/",
+   "file": "assets/theory/theory-ch39.webp"
+  },
+  "4": {
+   "alt_zh": "音樂的心跳——節拍的定義與本質（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch4/",
+   "file": "assets/theory/theory-ch04.webp"
+  },
+  "40": {
+   "alt_zh": "世界的音調——同一個八度，不同的切法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch40/",
+   "file": "assets/theory/theory-ch40.webp"
+  },
+  "5": {
+   "alt_zh": "感受時間的流動——節拍速度（Tempo）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch5/",
+   "file": "assets/theory/theory-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "音樂的視覺密碼——譜號的起源與歷史演變（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch6/",
+   "file": "assets/theory/theory-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "現代音樂的最常見視角——高音譜號（G譜號）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch7/",
+   "file": "assets/theory/theory-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "低音的基石——低音譜號（F譜號）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch8/",
+   "file": "assets/theory/theory-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "靈活的中繼站——中音譜號（C譜號）與大譜表（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/theory/ch9/",
+   "file": "assets/theory/theory-ch09.webp"
+  }
+ },
+ "ukulele": {
+  "1": {
+   "alt_zh": "挑一把適合流行彈唱的烏克麗麗（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch01/",
+   "file": "assets/ukulele/ukulele-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "慢靈魂節奏（Slow Soul）與情緒推疊（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch10/",
+   "file": "assets/ukulele/ukulele-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "左手裝飾音：錘音、勾音與滑音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch11/",
+   "file": "assets/ukulele/ukulele-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "攻克新手大魔王：封閉和弦（Barre Chords）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch12/",
+   "file": "assets/ukulele/ukulele-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "海島雷鬼（Reggae）與倫巴（Rumba）律動（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch13/",
+   "file": "assets/ukulele/ukulele-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "放克（Funk）十六分音符刷弦與左手悶音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch14/",
+   "file": "assets/ukulele/ukulele-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "G 大調家族和弦與流行經典進行（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch15/",
+   "file": "assets/ukulele/ukulele-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "F 大調家族和弦與「3 分鐘推算順階和弦」（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch16/",
+   "file": "assets/ukulele/ukulele-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "移調夾（Capo）轉調實戰：唱不上去／太低怎麼辦？（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch17/",
+   "file": "assets/ukulele/ukulele-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "City Pop 與文青感秘訣：七和弦與延伸和弦（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch18/",
+   "file": "assets/ukulele/ukulele-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "指板音階全解析與簡易間奏 Solo 設計（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch19/",
+   "file": "assets/ukulele/ukulele-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "4 條弦的秘密與 30 秒精準調音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch02/",
+   "file": "assets/ukulele/ukulele-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "雙音和聲與旋律美化（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch20/",
+   "file": "assets/ukulele/ukulele-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "指彈演奏（Fingerstyle）入門：一邊彈旋律、一邊伴奏（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch21/",
+   "file": "assets/ukulele/ukulele-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "進階華麗技巧：輪指（Tremolo）與自然泛音（Harmonics）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch22/",
+   "file": "assets/ukulele/ukulele-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "現代打板指彈（Percussive Fingerstyle）入門（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch23/",
+   "file": "assets/ukulele/ukulele-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "Low G 弦改裝與雙人合奏（重奏）玩法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch24/",
+   "file": "assets/ukulele/ukulele-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "換弦保養實戰與手機錄音／自媒體分享指南（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch25/",
+   "file": "assets/ukulele/ukulele-ch25.webp"
+  },
+  "3": {
+   "alt_zh": "不酸痛的持琴姿勢與左右手發力（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch03/",
+   "file": "assets/ukulele/ukulele-ch03.webp"
+  },
+  "4": {
+   "alt_zh": "看懂流行吉他／烏克麗麗和弦譜與拍子（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch04/",
+   "file": "assets/ukulele/ukulele-ch04.webp"
+  },
+  "5": {
+   "alt_zh": "華語流行萬能四和弦（C - Am - F - G7）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch05/",
+   "file": "assets/ukulele/ukulele-ch05.webp"
+  },
+  "6": {
+   "alt_zh": "流行歌的招牌節奏：民謠搖滾（Folk Rock）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch06/",
+   "file": "assets/ukulele/ukulele-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "加入小和弦與抒情指法分解（T1213121）（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch07/",
+   "file": "assets/ukulele/ukulele-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "三拍感抒情搖滾：3/4 拍與 6/8 拍（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch08/",
+   "file": "assets/ukulele/ukulele-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "切音技巧（Chunk）——讓你的彈唱有鼓聲律動（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/ukulele/ch09/",
+   "file": "assets/ukulele/ukulele-ch09.webp"
+  }
+ },
+ "vocal": {
+  "1": {
+   "alt_zh": "唱歌的本質：讓音樂成為日常的呼吸（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/1/",
+   "file": "assets/vocal/vocal-ch01.webp"
+  },
+  "10": {
+   "alt_zh": "點亮聲音：鼻腔與頭腔共鳴的初步感受（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/10/",
+   "file": "assets/vocal/vocal-ch10.webp"
+  },
+  "11": {
+   "alt_zh": "跨越音域的橋樑：認識真音與假音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/11/",
+   "file": "assets/vocal/vocal-ch11.webp"
+  },
+  "12": {
+   "alt_zh": "流行歌曲的標準結構：主歌與副歌的層次差異（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/12/",
+   "file": "assets/vocal/vocal-ch12.webp"
+  },
+  "13": {
+   "alt_zh": "定 KEY 的藝術：找到最舒適的表達音區（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/13/",
+   "file": "assets/vocal/vocal-ch13.webp"
+  },
+  "14": {
+   "alt_zh": "畫出情緒線：讓唱歌像說故事一樣自然（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/14/",
+   "file": "assets/vocal/vocal-ch14.webp"
+  },
+  "15": {
+   "alt_zh": "護嗓指南：日常保養與維持治癒好聲音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/15/",
+   "file": "assets/vocal/vocal-ch15.webp"
+  },
+  "16": {
+   "alt_zh": "橫膈膜的深度重訓：建立強大的氣息動態範圍（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/16/",
+   "file": "assets/vocal/vocal-ch16.webp"
+  },
+  "17": {
+   "alt_zh": "氣息的微操技術：起音與收尾的精準控制（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/17/",
+   "file": "assets/vocal/vocal-ch17.webp"
+  },
+  "18": {
+   "alt_zh": "進階丹田支撐：強弱對比下的核心抗力訓練（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/18/",
+   "file": "assets/vocal/vocal-ch18.webp"
+  },
+  "19": {
+   "alt_zh": "聲帶解剖學：甲杓肌與環甲肌的連動機制（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/19/",
+   "file": "assets/vocal/vocal-ch19.webp"
+  },
+  "2": {
+   "alt_zh": "身體的覺察：解開肩頸與下巴的緊繃鎖鏈（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/2/",
+   "file": "assets/vocal/vocal-ch02.webp"
+  },
+  "20": {
+   "alt_zh": "聲帶閉合的黃金比例：解決漏氣與破音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/20/",
+   "file": "assets/vocal/vocal-ch20.webp"
+  },
+  "21": {
+   "alt_zh": "聲帶厚薄調節：從低音的寬廣到高音的銳利邊緣（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/21/",
+   "file": "assets/vocal/vocal-ch21.webp"
+  },
+  "22": {
+   "alt_zh": "假聲帶的運作：保護真聲帶與創造特殊音色（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/22/",
+   "file": "assets/vocal/vocal-ch22.webp"
+  },
+  "23": {
+   "alt_zh": "邊緣化發聲：低音量的高階肌肉控制與氣泡音應用（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/23/",
+   "file": "assets/vocal/vocal-ch23.webp"
+  },
+  "24": {
+   "alt_zh": "聲區過渡深度解析：破解換聲區的斷層（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/24/",
+   "file": "assets/vocal/vocal-ch24.webp"
+  },
+  "25": {
+   "alt_zh": "混聲技術核心：打造無縫接軌的全音域（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/25/",
+   "file": "assets/vocal/vocal-ch25.webp"
+  },
+  "26": {
+   "alt_zh": "弱混聲實戰：輕柔高音的處理與色彩編織（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/26/",
+   "file": "assets/vocal/vocal-ch26.webp"
+  },
+  "27": {
+   "alt_zh": "強混聲實戰：具備爆發力與厚度的高音技巧（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/27/",
+   "file": "assets/vocal/vocal-ch27.webp"
+  },
+  "28": {
+   "alt_zh": "咽喉腔共鳴的秘密：創造聲音的穿透力（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/28/",
+   "file": "assets/vocal/vocal-ch28.webp"
+  },
+  "29": {
+   "alt_zh": "軟顎的升降控制：調配鼻腔與口腔共鳴比例（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/29/",
+   "file": "assets/vocal/vocal-ch29.webp"
+  },
+  "3": {
+   "alt_zh": "核心支撐：找尋你的丹田（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/3/",
+   "file": "assets/vocal/vocal-ch03.webp"
+  },
+  "30": {
+   "alt_zh": "頭腔共鳴的高頻區：空靈明亮的泛音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/30/",
+   "file": "assets/vocal/vocal-ch30.webp"
+  },
+  "31": {
+   "alt_zh": "音色調配器：不同曲風轉換共鳴比例（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/31/",
+   "file": "assets/vocal/vocal-ch31.webp"
+  },
+  "32": {
+   "alt_zh": "咽音技術初探：強化聲帶發聲能力（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/32/",
+   "file": "assets/vocal/vocal-ch32.webp"
+  },
+  "33": {
+   "alt_zh": "母音與子音的聲學策略：讓咬字成為律動（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/33/",
+   "file": "assets/vocal/vocal-ch33.webp"
+  },
+  "34": {
+   "alt_zh": "唇齒舌的精細協調：高速樂句與複雜咬字（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/34/",
+   "file": "assets/vocal/vocal-ch34.webp"
+  },
+  "35": {
+   "alt_zh": "流行音樂的律動：感受微小的時間差（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/35/",
+   "file": "assets/vocal/vocal-ch35.webp"
+  },
+  "36": {
+   "alt_zh": "節奏的微操：搶拍、拖拍與彈性速度（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/36/",
+   "file": "assets/vocal/vocal-ch36.webp"
+  },
+  "37": {
+   "alt_zh": "裝飾音的藝術：轉音、滑音與顫音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/37/",
+   "file": "assets/vocal/vocal-ch37.webp"
+  },
+  "38": {
+   "alt_zh": "深度情緒線規劃：主歌與副歌的情感張力（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/38/",
+   "file": "assets/vocal/vocal-ch38.webp"
+  },
+  "39": {
+   "alt_zh": "語氣的微觀世界：哭腔、嘆氣與邊緣摩擦音（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/39/",
+   "file": "assets/vocal/vocal-ch39.webp"
+  },
+  "4": {
+   "alt_zh": "氣息的穩定控制（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/4/",
+   "file": "assets/vocal/vocal-ch04.webp"
+  },
+  "40": {
+   "alt_zh": "樂句的呼吸點設計：換氣化為情感張力（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/40/",
+   "file": "assets/vocal/vocal-ch40.webp"
+  },
+  "41": {
+   "alt_zh": "沉浸式演繹：畫面感與自我投射（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/41/",
+   "file": "assets/vocal/vocal-ch41.webp"
+  },
+  "42": {
+   "alt_zh": "麥克風聲學美學：距離與角度的掌控（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/42/",
+   "file": "assets/vocal/vocal-ch42.webp"
+  },
+  "43": {
+   "alt_zh": "錄音室實戰一：耳機監聽的適應（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/43/",
+   "file": "assets/vocal/vocal-ch43.webp"
+  },
+  "44": {
+   "alt_zh": "錄音室實戰二：拆解錄音分軌（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/44/",
+   "file": "assets/vocal/vocal-ch44.webp"
+  },
+  "45": {
+   "alt_zh": "錄音室實戰三：和聲編排與錄製基礎（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/45/",
+   "file": "assets/vocal/vocal-ch45.webp"
+  },
+  "46": {
+   "alt_zh": "應對人聲混音的演唱法（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/46/",
+   "file": "assets/vocal/vocal-ch46.webp"
+  },
+  "47": {
+   "alt_zh": "現場演出攻略：克服肌肉僵硬與舞台空間（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/47/",
+   "file": "assets/vocal/vocal-ch47.webp"
+  },
+  "48": {
+   "alt_zh": "不同曲風的發聲微調：抒情、民謠到輕搖滾（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/48/",
+   "file": "assets/vocal/vocal-ch48.webp"
+  },
+  "49": {
+   "alt_zh": "突破瓶頸期：自我檢視與重置清單（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/49/",
+   "file": "assets/vocal/vocal-ch49.webp"
+  },
+  "5": {
+   "alt_zh": "身體的共振地圖：唱歌時的正確姿勢與放鬆技巧（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/5/",
+   "file": "assets/vocal/vocal-ch05.webp"
+  },
+  "50": {
+   "alt_zh": "建立個人聲音品牌：獨特的聲音指紋（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/50/",
+   "file": "assets/vocal/vocal-ch50.webp"
+  },
+  "6": {
+   "alt_zh": "聲音的源頭：簡單認識聲帶閉合（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/6/",
+   "file": "assets/vocal/vocal-ch06.webp"
+  },
+  "7": {
+   "alt_zh": "咬字與發音：清晰傳達歌詞的第一步（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/7/",
+   "file": "assets/vocal/vocal-ch07.webp"
+  },
+  "8": {
+   "alt_zh": "尋找身體的天然音箱：什麼是共鳴？（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/8/",
+   "file": "assets/vocal/vocal-ch08.webp"
+  },
+  "9": {
+   "alt_zh": "流行歌的基底：溫暖的胸腔共鳴初探（手繪水彩插圖）",
+   "chapter_url": "https://soundweavers-music.github.io/vocal/9/",
+   "file": "assets/vocal/vocal-ch09.webp"
+  }
+ }
+}

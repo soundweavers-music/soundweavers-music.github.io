@@ -8,7 +8,7 @@ family_std: 曼陀林族
 sound_hs: 32
 playing_method: 抱持八弦琴身，以撥片撥弦，左手按品取音
 interface_tags: 
-region_culture: 美國
+region_culture: 美洲／美國
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

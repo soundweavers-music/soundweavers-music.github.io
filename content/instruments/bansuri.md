@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.121.32
 playing_method: 橫持竹笛，手指開閉六至七個指孔，吹氣發聲
 interface_tags: 
-region_culture: 亞洲／南亞（印度）
+region_culture: 亞洲／南亞
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

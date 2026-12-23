@@ -8,7 +8,7 @@ family_std: 裂縫鼓
 sound_hs: 111.243
 playing_method: 一手持竹筒，另手持槌敲擊裂縫發聲，音高依裂縫而定
 interface_tags: 
-region_culture: 菲律賓
+region_culture: 亞洲／菲律賓
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

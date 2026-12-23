@@ -8,7 +8,7 @@ family_std: 豎琴
 sound_hs: 322
 playing_method: 以手指撥動裝於木製共鳴箱上的多條弦
 interface_tags: 
-region_culture: 非洲／茅利塔尼亞（西非）
+region_culture: 非洲／茅利塔尼亞
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

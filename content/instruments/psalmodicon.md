@@ -8,7 +8,7 @@ family_std: 單弦齊特琴
 sound_hs: 314.122
 playing_method: 左手沿半音指板按弦，右手以弓或手指撥拉琴弦
 interface_tags: 
-region_culture: 斯堪地那維亞
+region_culture: 歐洲／北歐
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

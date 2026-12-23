@@ -8,7 +8,7 @@ family_std: 縱笛／民俗吹管
 sound_hs: 421.111-12
 playing_method: 笛端抵唇吹氣，手指開合六至十個指孔改變音高
 interface_tags: 
-region_culture: 烏克蘭
+region_culture: 歐洲／烏克蘭
 listening_sound_tags: 手指孔位、清亮旋律、牧歌感｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

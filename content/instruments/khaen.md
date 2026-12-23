@@ -8,7 +8,7 @@ family_std: 自由簧吹管
 sound_hs: 412.132
 playing_method: 手持笙斗，吹氣使竹管內自由簧振動發聲
 interface_tags: 吹口、指孔
-region_culture: 亞洲／東南亞（寮國、泰國、越南、柬埔寨）
+region_culture: 亞洲／東南亞
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

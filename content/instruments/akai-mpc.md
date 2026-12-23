@@ -8,7 +8,7 @@ family_std: 取樣器
 sound_hs: 544
 playing_method: 手指敲按橡膠墊觸發取樣，錄製並排序節奏
 interface_tags: 取樣墊、按鍵、旋鈕
-region_culture: 歐洲／美國／全球現代錄音室
+region_culture: 亞洲／日本
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

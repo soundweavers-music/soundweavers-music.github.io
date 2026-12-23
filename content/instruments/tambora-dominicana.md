@@ -8,7 +8,7 @@ family_std: 雙面鼓
 sound_hs: 2
 playing_method: 以手掌與手指拍擊鼓面，並敲擊鼓框作節奏
 interface_tags: 
-region_culture: 美洲／多明尼加
+region_culture: 美洲／加勒比
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

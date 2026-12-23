@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.211.12
 playing_method: 單手持笛按六孔吹奏，另一手敲鼓
 interface_tags: 
-region_culture: 南美洲安地斯（阿根廷西北部、玻利維亞、智利、厄瓜多、秘魯）
+region_culture: 美洲／安地斯
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 安地斯合奏
 verification_status: 已查證

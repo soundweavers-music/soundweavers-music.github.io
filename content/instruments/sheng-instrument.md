@@ -8,7 +8,7 @@ family_std: 自由簧吹奏
 sound_hs: 412.132
 playing_method: 口含吹嘴吹氣與吸氣，手指按住簧管音孔取音
 interface_tags: 
-region_culture: 亞洲／東亞（中國）
+region_culture: 亞洲／東亞
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

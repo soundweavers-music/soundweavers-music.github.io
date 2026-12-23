@@ -8,7 +8,7 @@ family_std: 電子合成器
 sound_hs: 531.2
 playing_method: 以筆尖觸碰電路板琴鍵，閉合電路發聲
 interface_tags: 鍵盤／按鍵、觸控筆
-region_culture: 歐洲／美國／全球現代錄音室
+region_culture: 歐洲／英國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

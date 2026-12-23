@@ -8,7 +8,7 @@ family_std: 箏類齊特琴
 sound_hs: 312.22
 playing_method: 以指套撥弦，右手發音，左手按弦裝飾
 interface_tags: 
-region_culture: 東南亞／越南
+region_culture: 亞洲／越南
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

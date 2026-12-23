@@ -8,7 +8,7 @@ family_std: 摩擦鼓
 sound_hs: 232.11-92
 playing_method: 兩人操作，一人持鼓，另一人以濕手指拉動馬毛束發聲
 interface_tags: 
-region_culture: 烏克蘭、羅馬尼亞、摩爾多瓦、匈牙利、立陶宛、波蘭
+region_culture: 歐洲／羅馬尼亞
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 211.212.1
 playing_method: 橫置架上，右手持鼓棒敲擊鼓面，左手同時敲鈴
 interface_tags: 
-region_culture: 非洲／西非（馬利、幾內亞）
+region_culture: 非洲／西非
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

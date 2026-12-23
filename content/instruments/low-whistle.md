@@ -8,7 +8,7 @@ family_std: 低音哨笛
 sound_hs: 421.221.1
 playing_method: 豎持哨笛，氣流吹過哨口邊稜，以風笛式握法按指孔
 interface_tags: 
-region_culture: 愛爾蘭／英國
+region_culture: 歐洲／英國
 listening_sound_tags: 柔暗長音、民謠敘事、近身呼吸｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

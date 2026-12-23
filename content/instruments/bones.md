@@ -8,7 +8,7 @@ family_std: 骨響板
 sound_hs: 111.11
 playing_method: 兩片夾於指間，凸面相對，以手腕動作互擊
 interface_tags: 
-region_culture: 歐洲／北美
+region_culture: 美洲／北美
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

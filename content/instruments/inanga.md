@@ -8,7 +8,7 @@ family_std: 槽形齊特琴
 sound_hs: 315
 playing_method: 坐姿置琴腿上，雙手沿全長撥弦，以撥弦位置變音色
 interface_tags: 
-region_culture: 東非（蒲隆地／盧安達）
+region_culture: 非洲／東非
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 擦弦椰殼琴
 sound_hs: 321.311
 playing_method: 琴直立於腿上，弓置兩弦間傾弓拉奏
 interface_tags: 弓
-region_culture: 亞洲／東南亞（泰國）
+region_culture: 亞洲／東南亞
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

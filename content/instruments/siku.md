@@ -8,7 +8,7 @@ family_std: 排簫
 sound_hs: 421.112.11
 playing_method: 交替吹奏兩排竹管，以氣息與指法成音階
 interface_tags: 
-region_culture: 美洲／南美（安地斯）
+region_culture: 美洲／南美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 安地斯合奏
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 齊特琴
 sound_hs: 3
 playing_method: 一手按指板弦，另一手撥面板高音弦伴奏歌唱
 interface_tags: 
-region_culture: 烏克蘭
+region_culture: 歐洲／烏克蘭
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

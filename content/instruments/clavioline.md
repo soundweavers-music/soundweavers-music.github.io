@@ -8,12 +8,13 @@ family_std: 電子鍵盤
 sound_hs: 531.1
 playing_method: 按壓鍵盤，真空管振盪器產生電子波形，開關改音色
 interface_tags: 鍵盤／按鍵、開關
-region_culture: 歐洲／美國／全球現代錄音室
+region_culture: 歐洲／法國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證
 issue_note: 分類查證：電鳴（531.1）；依據：來源一簡述「Electronic musical keyboard instrument」；來源三 Wikidata P
 source_url: https://soundweavers-music.github.io/instruments/clavioline/
+image: /assets/instruments/clavioline.jpg
 youtube_ids: 3EWs6WluQxs vEBv-CTDxV4
 ---
 

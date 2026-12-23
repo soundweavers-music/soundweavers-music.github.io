@@ -8,7 +8,7 @@ family_std: 單弦魯特
 sound_hs: 321.311
 playing_method: 直立持琴，食指撥動單弦，按壓琴頸兩側鬆弦降音
 interface_tags: 
-region_culture: 伊朗／亞塞拜然／高加索
+region_culture: 中東／伊朗
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

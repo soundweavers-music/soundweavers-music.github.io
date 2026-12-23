@@ -8,7 +8,7 @@ family_std: 定音鼓
 sound_hs: 211.11-922
 playing_method: 雙手持鼓槌敲擊鼓面，腳踏踏板快速變音
 interface_tags: 
-region_culture: 中東／歐洲
+region_culture: 歐洲
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

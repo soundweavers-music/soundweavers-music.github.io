@@ -8,7 +8,7 @@ family_std: 沙鈴、刮器與小打擊家族
 sound_hs: 不適用
 playing_method: 敲奏／拍奏／搖奏／刮奏（待細分）
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 亞洲／日本
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

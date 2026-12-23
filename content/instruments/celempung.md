@@ -8,7 +8,7 @@ family_std: 齊特琴
 sound_hs: 314.122-5
 playing_method: 雙手置於弦上，以拇指指甲撥弦，手指制音
 interface_tags: 
-region_culture: 亞洲／印尼／爪哇
+region_culture: 亞洲／印尼
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.111-1
 playing_method: 手指遮住管端開口，配合吹氣強度變音
 interface_tags: 指孔
-region_culture: 羅馬尼亞
+region_culture: 歐洲／羅馬尼亞
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

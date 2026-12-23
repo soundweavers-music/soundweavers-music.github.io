@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421.221.41
 playing_method: 以鼻孔吹氣，改變口腔空間與舌位控制音高
 interface_tags: 
-region_culture: 美洲／南美（亞馬遜）
+region_culture: 美洲／南美
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

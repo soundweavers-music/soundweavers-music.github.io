@@ -4,7 +4,10 @@
  "坎克萊琴": "Kanklės",
  "坐姿將琴靠於肩上或置於身前。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。": "Sit with the instrument against your shoulder or set in front of you, held steady in front of the body. The left hand stops the strings or changes their sounding length to set the pitch; the right hand sets them vibrating. A chordophone works by passing the string's vibration into a soundbox that amplifies it. Pluck with a fingertip or a pick, and watch the angle and force of the attack.",
  "弦鳴｜322 豎琴與里拉類": "Chordophone | 322 harps and lyres",
+ "擦弦里拉族": "The Lila Tribe",
  "格弓琴": "Gue",
+ "格弓琴,Gue,弦樂器,歐洲／英國,樂器教學,世界樂器,樂器介紹": "Gue,Gue,Chordophones,Europe / the United Kingdom,instrument teaching,world instruments,instrument introduction",
+ "格弓琴,Gue,弦樂器,歐洲／蘇格蘭（設得蘭群島）,樂器教學,世界樂器,樂器介紹": "Gue,Gue,Chordophones,Europe / Scotland (Shetland Islands),instrument teaching,world instruments,instrument introduction",
  "格弓琴,Gue,弦樂器,非洲／歐洲／亞洲／美洲｜地區／文化圈,樂器教學,世界樂器,樂器介紹": "Gue,Gue,Chordophones,Africa / Europe / Asia / Americas | regional / culture area,instrument teaching,world instruments,instrument introduction",
  "格弓琴作為雙弦弓弦樂器，音色具有獨特的暗沉與質樸特質。其僅有的兩根馬尾弦限制了音域範圍，主要集中在中低音域，音色溫潤而帶有粗獷感。演奏方式與大提琴相同，但由於弦數稀少，共鳴方式相對簡單直接，音色缺乏小提琴的明亮穿透力，卻具有更深沉的共鳴特徵。相比同時期的弓弦樂器，格弦琴音色更為內斂沉靜，介於大提琴的厚重與民族弦樂的樸實之間。其音響特徵帶有濃郁的北歐民間音樂風格，音質粗獷而富有表現力，反映了設得蘭群島古老的音樂文化底蘊。": "As a two-string bowed instrument, the gue has a distinctly dark, plain timbre. Its mere two horsehair strings limit the range, which lies mostly in the low middle register, warm in quality and a little coarse. It is played like a cello, but with so few strings the resonance is simple and direct: it lacks the bright penetration of the violin, yet it resonates more deeply. Compared with bowed instruments of its own time the gue is more inward and quiet, sitting between the heaviness of the cello and the plainness of a folk string instrument. Its sound has a strong flavour of Nordic folk music, coarse in quality and expressive, and it reflects the old musical culture of the Shetland Islands.",
  "格弓琴是設得蘭群島已消失的弓奏弦鳴樂器，屬兩弦弓奏里拉琴或齊特琴類型。一八〇九年記述稱，在提琴引入前，音樂家曾以它演奏；其形似提琴，僅有兩條馬毛弦，並以大提琴方式拉奏。確切構造不明，可能接近挪威 giga、瑞典與愛沙尼亞 talharpa、芬蘭 jouhikko等弓奏里拉琴，也可能接近冰島 fiðla 這類兩弦弓奏齊特": "The gue is an extinct bowed chordophone of the Shetland Islands, of the two-string bowed lyre or zither type. An account of 1809 says that musicians played it before the fiddle arrived; it looked like a fiddle, had only two horsehair strings, and was bowed like a cello. Its exact construction is unknown; it may have been close to bowed lyres such as the Norwegian giga, the Swedish and Estonian talharpa and the Finnish jouhikko, or to two-string bowed zithers such as the Icelandic fiðla",
@@ -15,8 +18,6 @@
  "歐洲／立陶宛": "Europe / Lithuania",
  "歐洲／荷蘭｜單一地區／文化圈": "Europe / Netherlands | single region / culture area",
  "民俗小提琴": "Fiddle",
- "辛比（水靈）": "Simbi",
- "格弓琴,Gue,弦樂器,歐洲／蘇格蘭（設得蘭群島）,樂器教學,世界樂器,樂器介紹": "Gue,Gue,Chordophones,Europe / Scotland (Shetland Islands),instrument teaching,world instruments,instrument introduction",
- "擦弦里拉族": "The Lila Tribe",
- "置於身前，以弓拉奏兩條馬尾弦，左手按弦取音": "Place it in front of you, use the bow to play two horsetail strings, and press the strings with your left hand to pick up the notes."
+ "置於身前，以弓拉奏兩條馬尾弦，左手按弦取音": "Place it in front of you, use the bow to play two horsetail strings, and press the strings with your left hand to pick up the notes.",
+ "辛比（水靈）": "Simbi"
 }

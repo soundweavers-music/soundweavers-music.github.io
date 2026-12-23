@@ -8,7 +8,7 @@ family_std: 口簧琴
 sound_hs: 121.21
 playing_method: 拉繩振動竹簧，口腔作共鳴腔
 interface_tags: 拉繩、口腔
-region_culture: 日本（阿伊努民族）
+region_culture: 亞洲／日本
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

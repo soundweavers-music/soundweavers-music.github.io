@@ -8,7 +8,7 @@ family_std: 搖奏竹琴
 sound_hs: 112.122
 playing_method: 一手握竹框，另一手搖動使竹管互相撞擊發聲
 interface_tags: 
-region_culture: 亞洲／東南亞（印尼）
+region_culture: 亞洲／東南亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
