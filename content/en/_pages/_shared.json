@@ -700,5 +700,20 @@
  "課程": "Courses",
  "工具": "Tools",
  "關於": "About",
- "聯絡": "Contact"
+ "聯絡": "Contact",
+ "流行吉他彈唱指南": "Pop Guitar for Singers",
+ "25 章：從挑琴、調音、基礎和弦到自彈自唱，逐步建立流行吉他伴奏與彈唱能力。": "25 chapters: from choosing and tuning a guitar and basic chords to singing while playing, building pop guitar accompaniment and singing skills step by step.",
+ "已上線 25 章": "25 chapters live",
+ "烏克麗麗流行彈唱與演奏": "Ukulele: Strumming and Fingerstyle",
+ "25 章：從基礎和弦、節奏刷奏到指法演奏，適合入門與進階練習。": "25 chapters: from basic chords and rhythm strumming to fingerstyle playing, suitable for beginners and advanced practice.",
+ "流行歌曲詞曲創作": "Songwriting for Pop Songs",
+ "6 堂課：從旋律、歌詞、和弦進行到 Demo 製作，帶你完成一首自己的歌。": "6 lessons: from melody, lyrics and chord progressions to making a demo, guiding you to finish a song of your own.",
+ "已上線 6 堂": "6 lessons live",
+ "線上編曲製作（DAW）": "Producing in a DAW",
+ "35 堂操作課：從介面、MIDI、音色到混音與輸出，邊做邊學完成作品。": "35 hands-on lessons: from the interface, MIDI and sounds to mixing and export, learning by doing to finish a project.",
+ "已上線 35 堂": "35 lessons live",
+ "沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調；也能貼上歌詞自動對齊，輸出 .lrc 或 .srt.": "Works even without lyrics: AI listens out the lyrics and timing, then you refine while listening; you can also paste lyrics to align automatically and export .lrc or .srt.",
+ "沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調；也能貼上歌詞自動對齊，輸出 .lrc 或 .srt。": "Works even without lyrics: AI listens out the lyrics and timing, then you refine while listening; you can also paste lyrics to align automatically and export .lrc or .srt.",
+ "織音AI自動轉譜": "Zhiyin AI Auto-Transcription",
+ "上傳音檔或錄音，AI 自動轉成樂譜與 MIDI，協助抓出旋律與和弦；全部在瀏覽器裡處理，不上傳。": "Upload an audio file or record, and AI turns it into sheet music and MIDI, helping detect melody and chords; all processed in the browser with nothing uploaded."
 }

@@ -714,6 +714,10 @@ def build_portal_homepage(instruments):
     sample_cards = "\n".join(card(item, index_path) for item in featured[:8])
     course_total = course_hours.totals()
     course_count = len(course_hours.all_courses())
+    guitar_ch = course_hours.course_stats("guitar")[0]
+    ukulele_ch = course_hours.course_stats("ukulele")[0]
+    songwriting_ch = course_hours.course_stats("songwriting")[0]
+    dawcourse_ch = len(list((BASE_DIR / "content" / "dawcourse").glob("*.md")))
 
     body = f"""<main>
   <section class="portal-hero hero-banner">
@@ -764,6 +768,30 @@ def build_portal_homepage(instruments):
       <div class="card-desc">45 章完整知識庫：從八根弦與五度調弦，到製琴、顫音技法、各地琴型與專輯導聆。全書經多來源查證並改寫為易讀版本。</div>
       <span class="card-badge badge-new">新登場</span>
     </a>
+    <a class="portal-card card-guitar" href="{resolve_url(index_path, '/guitar/')}">
+      <div class="card-icon">🎸</div>
+      <div class="card-label">流行吉他彈唱指南</div>
+      <div class="card-desc">{guitar_ch} 章：從挑琴、調音、基礎和弦到自彈自唱，逐步建立流行吉他伴奏與彈唱能力。</div>
+      <span class="card-badge badge-ready">已上線 {guitar_ch} 章</span>
+    </a>
+    <a class="portal-card card-ukulele" href="{resolve_url(index_path, '/ukulele/')}">
+      <div class="card-icon">🎶</div>
+      <div class="card-label">烏克麗麗流行彈唱與演奏</div>
+      <div class="card-desc">{ukulele_ch} 章：從基礎和弦、節奏刷奏到指法演奏，適合入門與進階練習。</div>
+      <span class="card-badge badge-ready">已上線 {ukulele_ch} 章</span>
+    </a>
+    <a class="portal-card card-songwriting" href="{resolve_url(index_path, '/songwriting/')}">
+      <div class="card-icon">✍️</div>
+      <div class="card-label">流行歌曲詞曲創作</div>
+      <div class="card-desc">{songwriting_ch} 堂課：從旋律、歌詞、和弦進行到 Demo 製作，帶你完成一首自己的歌。</div>
+      <span class="card-badge badge-ready">已上線 {songwriting_ch} 堂</span>
+    </a>
+    <a class="portal-card card-dawcourse" href="{resolve_url(index_path, '/tools/daw/learn/')}">
+      <div class="card-icon">🎛️</div>
+      <div class="card-label">線上編曲製作（DAW）</div>
+      <div class="card-desc">{dawcourse_ch} 堂操作課：從介面、MIDI、音色到混音與輸出，邊做邊學完成作品。</div>
+      <span class="card-badge badge-ready">已上線 {dawcourse_ch} 堂</span>
+    </a>
     <a class="portal-card card-about" href="{resolve_url(index_path, '/about/')}">
       <div class="card-icon">ℹ️</div>
       <div class="card-label">關於</div>
@@ -791,7 +819,7 @@ def build_portal_homepage(instruments):
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/lrc/')}" style="border-color:var(--accent);">
       <div class="card-icon">📝</div>
       <div class="card-label">織音AI歌詞自動辨識</div>
-      <div class="card-desc">貼上歌詞、載入音檔，邊聽邊按時間碼；自動偵測句與句之間的停頓，先排好一版初稿，再微調輸出 .lrc 或 .srt。</div>
+      <div class="card-desc">沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調；也能貼上歌詞自動對齊，輸出 .lrc 或 .srt。</div>
       <span class="card-badge badge-new">新工具</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/tuner/')}" style="border-color:var(--accent);">
@@ -805,6 +833,24 @@ def build_portal_homepage(instruments):
       <div class="card-label">織音AI線上編曲製作</div>
       <div class="card-desc">免安裝的瀏覽器編曲軟體：16 軌多軌錄音、讀取本機音檔、混音台、存專案、輸出 WAV／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
       <span class="card-badge badge-new">新工具 beta</span>
+    </a>
+    <a class="portal-card card-tools" href="{resolve_url(index_path, '/chord-detection/')}" style="border-color:var(--accent);">
+      <div class="card-icon">🎼</div>
+      <div class="card-label">織音AI自動轉譜</div>
+      <div class="card-desc">上傳音檔或錄音，AI 自動轉成樂譜與 MIDI，協助抓出旋律與和弦；全部在瀏覽器裡處理，不上傳。</div>
+      <span class="card-badge badge-new">新工具</span>
+    </a>
+    <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/create/')}" style="border-color:var(--accent);">
+      <div class="card-icon">🎵</div>
+      <div class="card-label">織音AI線上音樂創作</div>
+      <div class="card-desc">一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。可試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。</div>
+      <span class="card-badge badge-new">新工具 beta</span>
+    </a>
+    <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/dubbing/')}" style="border-color:var(--accent);">
+      <div class="card-icon">🎙️</div>
+      <div class="card-label">織音AI配音剪輯</div>
+      <div class="card-desc">把字幕變成配音，或在瀏覽器裡分段錄口白、AI 判斷還缺哪一句再補錄；自動對齊、調速、降噪與呼吸處理。</div>
+      <span class="card-badge badge-new">新工具</span>
     </a>
   </div>
 
