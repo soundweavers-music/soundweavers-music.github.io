@@ -1,9 +1,12 @@
 // 進入點：控制列、快捷鍵、檢閱器、對話框、自動暫存、每幀更新
-import { store, newProject } from './state.js';
+import { store, newProject, migrateProject } from './state.js';
 import { engine, curveVel } from './engine.js';
 import { recorder } from './recorder.js';
 import { initArrange, render as renderArrange, updatePlayhead, followPlayhead, deleteSelected, splitSelected,
-  duplicateSelected, selectAll, nudgeSelected, consumeImportAt, toggleTrackFlag } from './arrange.js';
+  duplicateSelected, selectAll, nudgeSelected, consumeImportAt, toggleTrackFlag,
+  rippleDeleteSelected, toggleLockSelected, toggleGroupSelected } from './arrange.js';
+import { captureAB, toggleAB, abStatus } from './mix-snapshots.js';
+import { loadVersionSnapshots, saveVersionSnapshot, deleteVersionSnapshot, missingBufferIds } from './version-snapshots.js';
 import { initMixer, showMixer, tickMeters, stripFor, relayoutFaders } from './mixer.js';
 import { saveProject, pickAndOpenProject, openProjectFile, autosave, readAutosave, restoreAutosave,
   clearAutosave, importAudioFiles, resetHandle, canSaveInPlace, autoSave } from './project-io.js';
@@ -380,7 +383,7 @@ function openExport() {
   const end = store.projectEnd();
   const L = store.project.loop;
   $('exportNote').innerHTML = end > 0
-    ? `專案長度 <b>${fmtTime(end)}</b>${L.end > L.start ? `，循環區間 ${fmtTime(L.start)}–${fmtTime(L.end)}` : ''}。輸出會依目前的靜音／獨奏狀態混音；分軌輸出則每一軌各自一個檔案，不受獨奏影響。<br>節拍器聲音不會被輸出。`
+    ? `專案長度 <b>${fmtTime(end)}</b>${L.end > L.start ? `，循環區間 ${fmtTime(L.start)}–${fmtTime(L.end)}` : ''}${store.selection.clipIds.size ? `，已選取 ${store.selection.clipIds.size} 個片段（範圍可選「選取片段範圍」）` : ''}。輸出會依目前的靜音／獨奏狀態混音；分軌輸出則每一軌各自一個檔案，不受獨奏影響。<br>節拍器聲音不會被輸出。`
     : '專案裡還沒有任何片段。';
   d.querySelector('[name=sampleRate]').value = String(engine.ctx ? engine.sampleRate : 48000);
   if (!d.querySelector(`[name=sampleRate] option[value="${engine.sampleRate}"]`)) d.querySelector('[name=sampleRate]').value = '48000';
@@ -399,8 +402,8 @@ function openExport() {
     $('fSampleRate').hidden = f === 'mp4';
     $('exportNote').innerHTML = baseNote + (f === 'mp4' ? videoNote : '');
     const bd = d.querySelector('[name=bitDepth]');
-    bd.querySelector('option[value="32"]').disabled = f === 'flac';
-    if (f === 'flac' && bd.value === '32') bd.value = '24';
+    bd.querySelector('option[value="32"]').disabled = f === 'flac' || f === 'aiff';
+    if ((f === 'flac' || f === 'aiff') && bd.value === '32') bd.value = '24';
     d.querySelector('[name=sampleRate] option[value="96000"]').disabled = f === 'mp3';
     if (f === 'mp3' && d.querySelector('[name=sampleRate]').value === '96000') d.querySelector('[name=sampleRate]').value = '48000';
   };
@@ -423,7 +426,7 @@ function openExport() {
       await exportAudio({
         mode: fd.get('mode'), range: fd.get('range'), format: fd.get('format'),
         bitDepth: Number(fd.get('bitDepth')), kbps: Number(fd.get('kbps')), sampleRate: Number(fd.get('sampleRate')),
-        normalize: fd.get('normalize') === 'on', stemMaster: fd.get('stemMaster') === 'on',
+        normalize: fd.get('normalize') === 'on', stemMaster: fd.get('stemMaster') === 'on', stemDry: fd.get('stemDry') === 'on',
       });
     } catch (e) { toast('輸出失敗：' + e.message, 'error'); console.error(e); }
     finally { busy(null); }
@@ -556,20 +559,84 @@ export function showShortcuts(x, y) {
   showMenuCols(x, y, cols);
 }
 
+function saveCurrentVersionSnapshot() {
+  const def = `${store.project.name || '專案'} ${new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' })}`;
+  const name = window.prompt('版本快照名稱（存在這個瀏覽器，可用來還原）', def);
+  if (name === null) return;
+  try {
+    const snap = saveVersionSnapshot(store.project, name.trim());
+    toast(`已儲存版本快照：${snap.name}`);
+  } catch (e) {
+    toast('版本快照儲存失敗：' + e.message, 'error');
+  }
+}
+
+function restoreVersionSnapshot(snap) {
+  if (!snap) return;
+  const missing = missingBufferIds(snap.project, store.buffers);
+  if (missing.length && !confirm(`這個快照有 ${missing.length} 個音訊緩衝目前不在記憶體中，還原後對應片段會無聲。仍要還原嗎？`)) return;
+  store.checkpoint('還原版本快照');
+  store.project = migrateProject(JSON.parse(JSON.stringify(snap.project)));
+  store.pruneSelection();
+  engine.stop(); engine.seek(0);
+  store.changed('structure');
+  toast(`已還原版本快照：${snap.name}${missing.length ? `（${missing.length} 個音訊缺少）` : ''}`);
+}
+
+function abSave(slot) {
+  store.checkpoint(`存 A/B 比對 ${slot}`);
+  captureAB(store.project, slot);
+  store.changed('transport');
+  toast(`目前混音已存到 ${slot}（可再存另一個槽後按 A/B 切換）`);
+}
+
+function abSwap() {
+  const st = abStatus(store.project);
+  if (!st.hasA || !st.hasB) { toast('先分別把混音存到 A 與 B，才能切換比對', 'warn'); return; }
+  store.checkpoint('A/B 全域比對切換');
+  const next = toggleAB(store.project);
+  if (!next) { store.dropUndo(); toast('無法切換 A/B', 'warn'); return; }
+  store.changed('structure');
+  toast(`已切換到 ${next}（Ctrl+Z 可復原）`);
+}
+
 function bindEditMenu() {
   $('btnEdit').onclick = e => {
   const r = e.currentTarget.getBoundingClientRect();
   const n = store.selection.clipIds.size;
+  const hi = store.historyInfo();
+  const ab = abStatus(store.project);
+  const snaps = loadVersionSnapshots();
   showMenu(r.left, r.bottom + 2, [
-    { label: '復原', key: 'Ctrl+Z', action: () => store.undo() },
-    { label: '重複', key: 'Ctrl+Shift+Z', action: () => store.redo() },
+    { label: `復原${hi.undoLabel ? '：' + hi.undoLabel : ''}`, key: 'Ctrl+Z', disabled: !hi.undoCount, action: () => store.undo() },
+    { label: `重複${hi.redoLabel ? '：' + hi.redoLabel : ''}`, key: 'Ctrl+Shift+Z', disabled: !hi.redoCount, action: () => store.redo() },
     '-',
     { label: '剪下', key: 'Ctrl+X', disabled: !n, action: cutSelected },
     { label: '複製', key: 'Ctrl+C', disabled: !n, action: copySelected },
     { label: '貼上', key: 'Ctrl+V', disabled: !clipClipboard.length, action: pasteClips },
     '-',
     { label: '刪除', key: 'Del', disabled: !n, action: () => deleteSelected() },
+    { label: 'Ripple 刪除（後方片段前移）', key: 'Shift+Del', disabled: !n, action: rippleDeleteSelected },
+    { label: '鎖定／解除鎖定選取片段', disabled: !n, action: toggleLockSelected },
+    { label: '群組／解除群組選取片段', disabled: !n, action: toggleGroupSelected },
     { label: '選擇全部', key: 'Ctrl+A', action: selectAllClips },
+    '-',
+    { header: `A/B 全域比對（A ${ab.hasA ? '✓' : '—'}／B ${ab.hasB ? '✓' : '—'}${ab.active ? `，目前 ${ab.active}` : ''}）` },
+    { label: '把目前混音存到 A', action: () => abSave('A') },
+    { label: '把目前混音存到 B', action: () => abSave('B') },
+    { label: `切換到 ${ab.active === 'A' ? 'B' : 'A'}`, disabled: !(ab.active === 'A' ? ab.hasB : ab.active === 'B' ? ab.hasA : ab.hasA && ab.hasB), action: abSwap },
+    '-',
+    { header: `版本快照（${snaps.length} 個，存在瀏覽器）` },
+    { label: '儲存目前版本…', action: saveCurrentVersionSnapshot },
+    ...snaps.slice(0, 5).map(s => ({
+      label: `還原：${s.name}（${new Date(s.at).toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })}）`,
+      action: () => restoreVersionSnapshot(s),
+    })),
+    ...(snaps[0] ? [{ label: `刪除最新快照：${snaps[0].name}`, danger: true, action: () => {
+      if (!confirm(`刪除版本快照「${snaps[0].name}」？`)) return;
+      deleteVersionSnapshot(snaps[0].id);
+      toast('已刪除版本快照');
+    } }] : []),
   ]);
 };
 }
@@ -615,13 +682,13 @@ function bindKeys() {
     switch (e.key) {
       case ' ': return run(togglePlay);
       case 'Enter': return run(() => engine.seek(0));
-      case 'Delete': case 'Backspace': return run(deleteSelected);
+      case 'Delete': case 'Backspace': return run(() => (e.shiftKey ? rippleDeleteSelected() : deleteSelected()));
       case ',': return run(() => moveBars(-1));
       case '.': return run(() => moveBars(1));
       case '=': case '+': return run(() => setZoom(view.pxPerBeat * 1.4));
       case '-': return run(() => setZoom(view.pxPerBeat / 1.4));
-      case 'ArrowLeft': if (nudgeSelected(-1)) e.preventDefault(); return;
-      case 'ArrowRight': if (nudgeSelected(1)) e.preventDefault(); return;
+      case 'ArrowLeft': if (nudgeSelected(-1, e.altKey)) e.preventDefault(); return;
+      case 'ArrowRight': if (nudgeSelected(1, e.altKey)) e.preventDefault(); return;
       case 'ArrowUp': case 'ArrowDown': {
         const ts = store.project.tracks;
         const i = ts.findIndex(t => t.id === store.selection.trackId);
@@ -1096,6 +1163,13 @@ $('btnArranger').onclick = () => toggleArranger();
 
   requestAnimationFrame(frame);
   translateDom();          // 非中文語系：整個介面換成英文
+
+  // PWA：線上時註冊 Service Worker，離線也能開啟已快取的編曲介面（只在 http/https）
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    navigator.serviceWorker.register(new URL('../sw.js', import.meta.url), {
+      scope: new URL('../', import.meta.url).pathname,
+    }).catch(err => console.warn('Service Worker 註冊失敗', err));
+  }
 
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig };

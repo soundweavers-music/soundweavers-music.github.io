@@ -1,7 +1,7 @@
 // 輸出：整首混音或分軌（stems）；WAV / FLAC / MP3。全部在瀏覽器裡算圖與編碼。
-import { store } from './state.js';
+import { store, clipStart, clipDur } from './state.js';
 import { engine } from './engine.js';
-import { encodeWav, downloadBlob, toast } from './util.js';
+import { encodeWav, encodeAiff, downloadBlob, toast } from './util.js';
 import { encodeFlac, encodeMp3 } from './encoders.js';
 import { analyze } from './loudness.js';
 
@@ -36,11 +36,16 @@ function dither(buf, bits) {
   }
 }
 
-const EXT = { wav: 'wav', flac: 'flac', mp3: 'mp3' };
+const EXT = { wav: 'wav', aiff: 'aiff', flac: 'flac', mp3: 'mp3' };
 
 async function encode(buf, opts, label) {
   const progress = p => store.emit('export-progress', { text: `${label}編碼中…`, frac: 0.8 + p * 0.2 });
   if (opts.format === 'mp3') return encodeMp3(buf, opts.kbps, progress);
+  if (opts.format === 'aiff') {
+    const bits = opts.bitDepth >= 24 ? 24 : 16;
+    dither(buf, bits);
+    return encodeAiff(buf, bits);
+  }
   const bits = opts.format === 'flac' ? Math.min(24, opts.bitDepth) : opts.bitDepth;
   if (opts.format === 'flac' || bits < 32) dither(buf, bits);
   if (opts.format === 'flac') return encodeFlac(buf, bits, progress);
@@ -57,26 +62,39 @@ export async function exportAudio(opts) {
     toast('MP3 只支援 44.1 / 48 kHz，已改用 48 kHz', 'warn');
     opts.sampleRate = 48000;
   }
-  const range = opts.range === 'loop' && p.loop.end > p.loop.start
-    ? { start: p.loop.start, end: p.loop.end, tail: 0 }
-    : { start: 0, end };
+  let range;
+  if (opts.range === 'loop' && p.loop.end > p.loop.start) {
+    range = { start: p.loop.start, end: p.loop.end, tail: 0 };
+  } else if (opts.range === 'selection') {
+    const items = [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean);
+    if (items.length) {
+      const start = Math.min(...items.map(x => clipStart(x.clip)));
+      const end = Math.max(...items.map(x => clipStart(x.clip) + clipDur(x.clip)));
+      range = { start, end: Math.max(start + 0.01, end) };
+    }
+  }
+  if (!range) range = { start: 0, end };
   const common = { ...range, sampleRate: opts.sampleRate };
   const base = safe(p.name), ext = EXT[opts.format] || 'wav';
 
   if (opts.mode === 'stems') {
-    // 文字／字幕軌沒有聲音，不列入分軌（影片軌如果有解出音軌就算一份）
+    // 文字／字幕軌沒有聲音，不列入分軌；音訊、MIDI、影片的聲音都各出一份
     const tracks = p.tracks.filter(t => t.clips.length && !t.mute && t.kind !== 'text' && t.kind !== 'sub'
-      && t.clips.some(c => c.bufferId));
+      && t.clips.some(c => c.bufferId || (Array.isArray(c.notes) && c.notes.length)));
     if (!tracks.length) { toast('沒有可輸出的軌道', 'warn'); return; }
     const zip = new window.JSZip();
+    const dry = !!opts.stemDry;
     for (const [i, t] of tracks.entries()) {
-      store.emit('export-progress', { text: `分軌 ${i + 1}/${tracks.length}：${t.name}` });
-      const buf = await engine.render({ ...common, trackIds: [t.id], masterFx: !!opts.stemMaster });
+      store.emit('export-progress', { text: `分軌 ${i + 1}/${tracks.length}：${t.name}${dry ? '（乾聲）' : ''}` });
+      const buf = await engine.render({
+        ...common, trackIds: [t.id], dry,
+        masterFx: !dry && !!opts.stemMaster,
+      });
       zip.file(`${String(i + 1).padStart(2, '0')}_${safe(t.name)}.${ext}`, await encode(buf, opts, `分軌 ${i + 1}：`));
     }
     store.emit('export-progress', { text: '壓縮中…' });
-    downloadBlob(await zip.generateAsync({ type: 'blob', compression: 'STORE' }), `${base}_stems.zip`);
-    toast(`已輸出 ${tracks.length} 個分軌`);
+    downloadBlob(await zip.generateAsync({ type: 'blob', compression: 'STORE' }), `${base}_${dry ? 'dry_' : ''}stems.zip`);
+    toast(`已輸出 ${tracks.length} 個分軌${dry ? '（乾聲：不含插入效果器與 Send）' : ''}`);
   } else {
     store.emit('export-progress', { text: '混音算圖中…', frac: 0 });
     const buf = await engine.render({ ...common,

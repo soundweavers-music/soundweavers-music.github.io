@@ -16,6 +16,13 @@ import { chordLaneHeight, drawChordLane, openChordMenu } from './chord-ui.js';
 import { sectionLaneHeight, drawSectionLane, openSectionMenu } from './section-ui.js';
 import { showMenu } from './menu.js';
 import { cssVar } from './theme.js';
+import {
+  FADE_CURVES, fadeCurveLabel, fadeCurveDesc, fadeGain, isLocked, clipGroup,
+  clipIdsInGroup, findOverlapNeighbor, crossfadePair, crossfadeSelectedWithNeighbor,
+  rippleDelete, nudgeClips, setFadeCurve, cycleFadeCurve,
+} from './clip-ops.js';
+import { freezeTrack, unfreezeTrack, bounceTrackInPlace } from './track-render.js';
+import { applyDuckingToTrack } from './sidechain.js';
 import { isVideoClip, isTextClip, ensureMedia, mediaDuration, firstFrameCanvas, addTextClip, editTextClip, toggleVideoPreview, TRANSITIONS } from './video.js';
 
 const $ = id => document.getElementById(id);
@@ -319,6 +326,7 @@ export function renderHeaders() {
       vol.addEventListener('input', () => {
         t.volumeDb = Number(vol.value); vol.title = `音量 ${t.volumeDb.toFixed(1)} dB`;
         store.dirty = true; engine.applyMix(); store.emit('mixlive', { from: 'header' });
+        store.emit('control-write', { trackId: t.id, param: 'volume', value: t.volumeDb });
       });
       vol.addEventListener('dblclick', () => { store.checkpoint(); t.volumeDb = 0; store.changed('mix'); });
     }
@@ -396,8 +404,8 @@ function onHeaderContext(e) {
     // 最後一軌下面的空白：跟軌道區空白處一樣，給新增軌道的選單
     e.preventDefault();
     showMenu(e.clientX, e.clientY, [
-      { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
-      { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+      { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
+      { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
       '-',
       { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
     ]);
@@ -406,23 +414,60 @@ function onHeaderContext(e) {
   e.preventDefault();
   const t = store.track(el.dataset.id);
   selectTrack(t.id);
+  const sideSources = store.project.tracks.filter(x => x.id !== t.id && x.kind !== 'text' && x.kind !== 'sub' && x.clips.length);
   showMenu(e.clientX, e.clientY, [
-    { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
-    { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+    { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
+    { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
     ...(t.kind === 'midi' ? [{ label: '在播放頭新增 4 小節 MIDI 片段', action: () => addMidiClipAt(t, engine.currentTime()) }] : []),
     ...(t.clips && t.clips.some(c => c.bufferId)
       ? [{ label: '去除呼吸聲（整軌）…', action: () => openBreathPanel(t.id) }]
       : []),
+    '-',
+    ...(t.frozen
+      ? [{ label: '解凍軌道（還原原本的片段與效果器）', action: () => unfreezeTrack(t.id) }]
+      : [
+        { label: '凍結軌道（算圖成音訊，省 CPU）', disabled: !t.clips.length, action: () => freezeTrack(t.id) },
+        { label: 'Bounce in Place（另開一軌算圖）', disabled: !t.clips.length, action: () => bounceTrackInPlace(t.id) },
+      ]),
+    { label: 'Sidechain Ducking（用其他軌觸發音量自動化）…', disabled: !t.clips.length || !sideSources.length,
+      action: () => showMenu(e.clientX, e.clientY, [
+        { header: '選擇觸發軌：分析它的音量，把這條軌的音量自動化壓下去（6 dB）' },
+        ...sideSources.map(src => ({ label: src.name, action: () => duckTrackFrom(t, src) })),
+      ]) },
     { label: '換一個顏色', action: () => {
-      store.checkpoint();
+      store.checkpoint('換軌道顏色');
       const i = TRACK_COLORS.indexOf(t.color);
       t.color = TRACK_COLORS[(i + 1) % TRACK_COLORS.length];
       store.changed('structure');
     } },
-    { label: '清空這一軌的片段', disabled: !t.clips.length, action: () => { store.checkpoint(); t.clips = []; store.changed('structure'); } },
+    { label: '清空這一軌的片段', disabled: !t.clips.length, action: () => { store.checkpoint('清空軌道'); t.clips = []; store.changed('structure'); } },
     '-',
     { label: '刪除軌道', danger: true, disabled: store.project.tracks.length <= 1, action: () => store.removeTrack(t.id) },
   ]);
+}
+
+async function duckTrackFrom(target, source) {
+  if (!target || !source) return;
+  const end = source.clips.reduce((m, c) => Math.max(m, clipStart(c) + clipDur(c)), 0);
+  if (!(end > 0)) { toast('觸發軌沒有可分析的片段', 'warn'); return; }
+  store.emit('busy', { text: `Sidechain 分析：${source.name}` });
+  try {
+    await engine.ensure();
+    const buf = await engine.render({ start: 0, end, trackIds: [source.id], dry: true, masterFx: false });
+    store.checkpoint('Sidechain Ducking');
+    const res = applyDuckingToTrack(store.project, target, buf, {
+      bpm: store.project.bpm, depthDb: 6, thresholdDb: -35, baselineDb: target.volumeDb || 0,
+    });
+    if (!res.ok) { store.dropUndo(); toast('無法產生 Sidechain 自動化', 'warn'); return; }
+    store.changed('structure');
+    if (engine.playing) engine.restartAt(engine.currentTime());
+    toast(`Sidechain：${source.name} → ${target.name}（最多壓 ${res.maxDuckDb} dB，已寫入音量自動化）`);
+  } catch (e) {
+    toast('Sidechain 失敗：' + e.message, 'error');
+    console.error(e);
+  } finally {
+    store.emit('busy', { text: '' });
+  }
 }
 
 // ---------------- 軌道圖示 ----------------
@@ -489,9 +534,31 @@ function renderLanes() {
   lanesInner.insertBefore(frag, playhead);
 }
 
+function fadeSvgPath(w, h, fi, fo, curve) {
+  let d = '';
+  if (fi > 1) {
+    d += `M0 ${h} `;
+    for (let i = 1; i <= 8; i++) {
+      const x = fi * i / 8, g = fadeGain(curve, i / 8);
+      d += `L${x.toFixed(1)} ${(h * (1 - g)).toFixed(1)} `;
+    }
+    d += `L${fi.toFixed(1)} 0 L0 0 Z `;
+  }
+  if (fo > 1) {
+    d += `M${w} ${h} `;
+    for (let i = 1; i <= 8; i++) {
+      const x = w - fo * i / 8, g = fadeGain(curve, i / 8);
+      d += `L${x.toFixed(1)} ${(h * (1 - g)).toFixed(1)} `;
+    }
+    d += `L${w - fo} 0 L${w} 0 Z`;
+  }
+  return d;
+}
+
 function clipEl(t, c) {
   const el = document.createElement('div');
-  el.className = 'clip' + (store.selection.clipIds.has(c.id) ? ' sel' : '');
+  el.className = 'clip' + (store.selection.clipIds.has(c.id) ? ' sel' : '')
+    + (isLocked(c) ? ' locked' : '') + (clipGroup(c) ? ' grouped' : '') + (c.frozen ? ' frozen' : '');
   el.dataset.id = c.id;
   const left = secToPx(clipStart(c)), w = Math.max(3, secToPx(clipDur(c)));
   el.style.left = left + 'px'; el.style.width = w + 'px';
@@ -500,7 +567,13 @@ function clipEl(t, c) {
   const name = document.createElement('div');
   name.className = 'cname';
   name.textContent = c.name + ((c.gainDb || 0) !== 0 ? `  ${c.gainDb > 0 ? '+' : ''}${c.gainDb.toFixed(1)} dB` : '');
+  if (isLocked(c)) name.title = '已鎖定：不能移動、修剪、切開或刪除';
   el.appendChild(name);
+  if (isLocked(c) || clipGroup(c)) {
+    el.insertAdjacentHTML('beforeend',
+      `${isLocked(c) ? '<span class="clip-badge lock" title="已鎖定">鎖</span>' : ''}
+       ${clipGroup(c) ? '<span class="clip-badge grp" title="群組：一起選取與移動">組</span>' : ''}`);
+  }
   const cv = document.createElement('canvas');
   el.appendChild(cv);
   if (isMidiClip(c)) {
@@ -520,9 +593,7 @@ function clipEl(t, c) {
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       svg.setAttribute('class', 'fades');
       svg.setAttribute('width', w); svg.setAttribute('height', hv);
-      let d = '';
-      if (fi > 1) d += `M0 ${hv} L${fi} 0 L0 0 Z `;
-      if (fo > 1) d += `M${w} ${hv} L${w - fo} 0 L${w} 0 Z`;
+      const d = fadeSvgPath(w, hv, fi, fo, c.fadeCurve || 'linear');
       svg.innerHTML = `<path d="${d}" style="fill:var(--clip-fade-bg);stroke:var(--clip-fade)" stroke-width="1"/>`;
       el.appendChild(svg);
     }
@@ -546,16 +617,14 @@ function clipEl(t, c) {
     el.insertAdjacentHTML('beforeend', `<div class="edge l" data-h="trimL"></div><div class="edge r" data-h="trimR"></div>`);
     return el;
   }
-  // 淡入淡出曲線
+  // 淡入淡出曲線（依曲線類型畫形狀）
   const h = trackH(t) - 4;
   const fi = secToPx(c.fadeIn || 0), fo = secToPx(c.fadeOut || 0);
   if (fi > 1 || fo > 1) {
     const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     svg.setAttribute('class', 'fades');
     svg.setAttribute('width', w); svg.setAttribute('height', h);
-    let d = '';
-    if (fi > 1) d += `M0 ${h} L${fi} 0 L0 0 Z `;
-    if (fo > 1) d += `M${w} ${h} L${w - fo} 0 L${w} 0 Z`;
+    const d = fadeSvgPath(w, h, fi, fo, c.fadeCurve || 'linear');
     svg.innerHTML = `<path d="${d}" style="fill:var(--clip-fade-bg);stroke:var(--clip-fade)" stroke-width="1"/>`;
     el.appendChild(svg);
   }
@@ -808,8 +877,14 @@ function onLanesDown(e) {
   const found = store.findClip(id);
   if (!found) return;
   const sel = store.selection.clipIds;
-  if (e.shiftKey || e.metaKey || e.ctrlKey) { sel.has(id) ? sel.delete(id) : sel.add(id); }
-  else if (!sel.has(id)) { sel.clear(); sel.add(id); }
+  const grp = clipGroup(found.clip);
+  if (e.shiftKey || e.metaKey || e.ctrlKey) {
+    if (sel.has(id)) sel.delete(id); else sel.add(id);
+  } else if (!sel.has(id)) {
+    sel.clear();
+    if (grp) clipIdsInGroup(store.project, grp).forEach(x => sel.add(x));
+    sel.add(id);
+  }
   store.selection.trackId = found.track.id;
   store.emit('select', {});
   const handle = e.target.dataset.h;
@@ -830,7 +905,9 @@ function startMove(e) {
   const x0 = e.clientX, y0 = e.clientY;
   const tracks = store.project.tracks;
   const items = [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean)
+    .filter(({ clip }) => !isLocked(clip))
     .map(({ track, clip }) => ({ clip, ti: tracks.indexOf(track), start: clipStart(clip) }));
+  if (!items.length) { toast('選取的片段已鎖定，先解除鎖定才能移動', 'warn'); return; }
   const earliest = Math.min(...items.map(i => i.start));
   const copy = e.altKey;
   const lanesTop = lanesInner.getBoundingClientRect().top;
@@ -854,7 +931,7 @@ function startMove(e) {
     items.d = d; items.dt = dt;
   }, () => {
     if (!moved) return;
-    store.undoStack.push(snapshot); store.redoStack.length = 0;
+    store.pushUndo(snapshot, '移動片段');
     const d = items.d || 0;
     const minTi = Math.min(...items.map(i => i.ti)), maxTi = Math.max(...items.map(i => i.ti));
     let dt = Math.max(-minTi, Math.min(tracks.length - 1 - maxTi, items.dt || 0));
@@ -880,11 +957,12 @@ function startMove(e) {
 
 // MIDI 片段修剪：只改片段範圍（拍數），音符本身不動；左邊修剪時音符相對位置要跟著位移
 function startMidiTrim(e, clip, handle) {
+  if (isLocked(clip)) { toast('片段已鎖定，先解除鎖定才能修剪', 'warn'); return; }
   const x0 = e.clientX;
   const o = structuredClone(clip);
   const b = spb();
   const minBeats = 0.25;
-  store.checkpoint();
+  store.checkpoint('修剪 MIDI 片段');
   drag(e, ev => {
     const dBeats = pxToSec(ev.clientX - x0) / b;
     if (handle === 'trimR') {
@@ -906,6 +984,7 @@ function startMidiTrim(e, clip, handle) {
 }
 
 function startEdit(e, { clip }, handle) {
+  if (isLocked(clip)) { toast('片段已鎖定，先解除鎖定才能編輯', 'warn'); return; }
   if (isMidiClip(clip)) return startMidiTrim(e, clip, handle);
   const x0 = e.clientX;
   const o = { ...clip };
@@ -913,7 +992,7 @@ function startEdit(e, { clip }, handle) {
   // 影片片段可以往兩邊拉回原始長度，其他（找不到音訊的）只能縮短
   const srcLen = buf ? buf.duration : (isVideoClip(clip) ? (mediaDuration(clip.mediaId) ?? clip.offset + clip.duration) : clip.offset + clip.duration);
   const min = 0.01;
-  store.checkpoint();
+  store.checkpoint('調整片段');
   drag(e, ev => {
     const d = pxToSec(ev.clientX - x0);
     if (handle === 'trimL') {
@@ -1012,11 +1091,19 @@ function onLanesContext(e) {
   const at = Math.max(0, xToSec(e.clientX));
   if (clipNode) {
     const id = clipNode.dataset.id;
-    if (!store.selection.clipIds.has(id)) { store.selection.clipIds = new Set([id]); store.emit('select', {}); }
+    if (!store.selection.clipIds.has(id)) {
+      const f = store.findClip(id);
+      const grp = f && clipGroup(f.clip);
+      store.selection.clipIds = new Set(grp ? clipIdsInGroup(store.project, grp) : [id]);
+      store.selection.clipIds.add(id);
+      store.selection.trackId = f ? f.track.id : store.selection.trackId;
+      store.emit('select', {});
+    }
     const n = store.selection.clipIds.size;
     const found = store.findClip(id).clip;
     const midi = isMidiClip(found);
     const visual = isVideoClip(found) || isTextClip(found);
+    const curCurve = found.fadeCurve || 'linear';
     showMenu(e.clientX, e.clientY, [
       ...(visual ? [
         { label: '影像編輯…（濾鏡／調色／轉場／淡入淡出）', action: () => store.emit('open-video-panel', {}) },
@@ -1024,6 +1111,10 @@ function onLanesContext(e) {
         '-'] : []),
       ...(midi ? [{ label: '打開鋼琴捲簾', action: () => store.emit('open-piano-roll', { clipId: id }) },
         { label: '匯出成 .mid', action: () => store.emit('export-midi', { clipIds: [...store.selection.clipIds] }) }, '-'] : []),
+      { label: isLocked(found) ? '解除鎖定' : '鎖定片段（不能移動／修剪／刪除）', action: toggleLockSelected },
+      { label: clipGroup(found) ? '解除群組' : '把選取片段組成群組', disabled: !clipGroup(found) && n < 2, action: toggleGroupSelected },
+      { label: 'Ripple 刪除（後方片段前移）', key: 'Shift+Del', danger: true, action: rippleDeleteSelected },
+      '-',
       { label: '在播放頭切開', key: 'Ctrl+T', action: () => splitSelected(engine.currentTime()) },
       { label: '在這裡切開', action: () => splitSelected(snap(at)) },
       { label: '複製一份接在後面', key: 'Ctrl+D', action: duplicateSelected },
@@ -1037,7 +1128,15 @@ function onLanesContext(e) {
         '-',
         { label: '片段音量 +1 dB', action: () => nudgeGain(1) },
         { label: '片段音量 −1 dB', action: () => nudgeGain(-1) },
-        { label: '移除淡入淡出', action: () => { store.checkpoint(); eachSel(c => { c.fadeIn = 0; c.fadeOut = 0; }); store.changed('structure'); } },
+        { label: '移除淡入淡出', action: () => { store.checkpoint('移除淡入淡出'); eachSel(c => { if (!isLocked(c)) { c.fadeIn = 0; c.fadeOut = 0; } }); store.changed('structure'); } },
+        '-',
+        { header: '淡入淡出曲線（選取片段）' },
+        ...FADE_CURVES.map(curve => ({
+          label: `${curve === curCurve ? '✓ ' : '　 '}${fadeCurveLabel(curve)} — ${fadeCurveDesc(curve)}`,
+          action: () => setFadeCurveSelected(curve),
+        })),
+        { label: '與後方片段交叉淡變（等功率，需重疊）', action: () => finishCrossfade(1) },
+        { label: '與前方片段交叉淡變（等功率，需重疊）', action: () => finishCrossfade(-1) },
       ]),
       '-',
       { label: n > 1 ? `刪除 ${n} 個片段` : '刪除片段', key: 'Del', danger: true, action: deleteSelected },
@@ -1047,8 +1146,8 @@ function onLanesContext(e) {
     const below = e.clientY - r0.top > store.project.tracks.reduce((a, x) => a + trackH(x), 0) + 6;
     if (below) {
       showMenu(e.clientX, e.clientY, [
-        { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
-        { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+        { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
+        { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
         '-',
         { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
       ]);
@@ -1063,8 +1162,8 @@ function onLanesContext(e) {
       { label: '把播放頭移到這裡', action: () => engine.seek(snap(at)) },
       { label: '全選片段', key: 'Ctrl+A', action: selectAll },
       '-',
-      { label: '在下面新增音訊軌', action: () => store.addTrack('audio') || toast('最多 32 軌', 'warn') },
-      { label: '在下面新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 32 軌', 'warn') },
+      { label: '在下面新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
+      { label: '在下面新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
     ]);
   }
 }
@@ -1074,12 +1173,84 @@ function eachSel(fn) {
   for (const id of store.selection.clipIds) { const f = store.findClip(id); if (f) fn(f.clip, f.track); }
 }
 
-export function deleteSelected() {
-  if (!store.selection.clipIds.size) return;
-  store.checkpoint();
-  for (const t of store.project.tracks) t.clips = t.clips.filter(c => !store.selection.clipIds.has(c.id));
+function selectedClips() {
+  return [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean);
+}
+
+export function toggleLockSelected() {
+  const items = selectedClips();
+  if (!items.length) { toast('先選取片段', 'warn'); return; }
+  const lock = items.some(({ clip }) => !isLocked(clip));
+  store.checkpoint(lock ? '鎖定片段' : '解除鎖定');
+  for (const { clip } of items) { if (lock) clip.locked = true; else delete clip.locked; }
+  store.changed('structure');
+  toast(lock ? `已鎖定 ${items.length} 個片段` : `已解除鎖定 ${items.length} 個片段`);
+}
+
+export function toggleGroupSelected() {
+  const items = selectedClips();
+  if (!items.length) { toast('先選取片段', 'warn'); return; }
+  const groups = new Set(items.map(({ clip }) => clipGroup(clip)).filter(Boolean));
+  const ungroup = groups.size === 1 && items.every(({ clip }) => clipGroup(clip) === [...groups][0]);
+  if (!ungroup && items.length < 2) { toast('選取 2 個以上片段才能組成群組', 'warn'); return; }
+  store.checkpoint(ungroup ? '解除群組' : '建立群組');
+  if (ungroup) {
+    for (const { clip } of items) delete clip.group;
+    toast('已解除群組');
+  } else {
+    const gid = uid('grp');
+    for (const { clip } of items) clip.group = gid;
+    toast(`已把 ${items.length} 個片段組成群組`);
+  }
+  store.changed('structure');
+}
+
+export function rippleDeleteSelected() {
+  const ids = store.selection.clipIds;
+  if (!ids.size) { toast('先選取要 Ripple 刪除的片段', 'warn'); return; }
+  const hasUnlocked = selectedClips().some(({ clip }) => !isLocked(clip));
+  if (!hasUnlocked) { toast('選取的片段都已鎖定，先解除鎖定', 'warn'); return; }
+  store.checkpoint('Ripple 刪除');
+  const res = rippleDelete(store.project, ids);
+  if (!res.removed) { store.dropUndo(); toast('沒有可刪除的片段', 'warn'); return; }
   store.selection.clipIds.clear();
   store.changed('structure');
+  toast(`Ripple 刪除：移除 ${res.removed} 個片段，${res.shifted} 個片段往前補齊${res.locked ? `（${res.locked} 個鎖定保留）` : ''}`);
+}
+
+function finishCrossfade(dir) {
+  const ids = store.selection.clipIds;
+  if (!ids.size) { toast('先選取重疊的音訊片段', 'warn'); return; }
+  store.checkpoint('交叉淡變');
+  const n = crossfadeSelectedWithNeighbor(store.project, ids, dir);
+  if (!n) {
+    store.dropUndo();
+    toast('與相鄰片段沒有重疊：先把兩個音訊片段重疊，再套用交叉淡變', 'warn');
+    return;
+  }
+  store.changed('structure');
+  toast(`已設定 ${n} 個等功率交叉淡變`);
+}
+
+function setFadeCurveSelected(curve) {
+  store.checkpoint('淡入淡出曲線');
+  const n = setFadeCurve(selectedClips().map(x => x.clip), curve);
+  if (!n) { store.dropUndo(); toast('選取片段沒有可調整淡入淡出的音訊片段', 'warn'); return; }
+  store.changed('structure');
+  toast(`淡入淡出曲線改為：${fadeCurveLabel(curve)}`);
+}
+
+export function deleteSelected() {
+  if (!store.selection.clipIds.size) return;
+  const unlocked = selectedClips().filter(({ clip }) => !isLocked(clip));
+  if (!unlocked.length) { toast('選取的片段都已鎖定，先解除鎖定才能刪除', 'warn'); return; }
+  const locked = selectedClips().length - unlocked.length;
+  const del = new Set(unlocked.map(({ clip }) => clip.id));
+  store.checkpoint('刪除片段');
+  for (const t of store.project.tracks) t.clips = t.clips.filter(c => !del.has(c.id));
+  for (const id of del) store.selection.clipIds.delete(id);
+  store.changed('structure');
+  if (locked) toast(`已刪除 ${del.size} 個片段；${locked} 個鎖定片段保留`, 'warn');
 }
 
 export function splitSelected(at) {
@@ -1089,9 +1260,9 @@ export function splitSelected(at) {
     const t = store.track(store.selection.trackId);
     if (t) targets = t.clips.filter(c => at > clipStart(c) && at < clipStart(c) + clipDur(c)).map(clip => ({ track: t, clip }));
   }
-  targets = targets.filter(({ clip }) => at > clipStart(clip) + 0.001 && at < clipStart(clip) + clipDur(clip) - 0.001);
-  if (!targets.length) { toast('播放頭沒有落在片段上', 'warn'); return; }
-  store.checkpoint();
+  targets = targets.filter(({ clip }) => !isLocked(clip) && at > clipStart(clip) + 0.001 && at < clipStart(clip) + clipDur(clip) - 0.001);
+  if (!targets.length) { toast('播放頭沒有落在可切開的片段上（鎖定片段不會被切開）', 'warn'); return; }
+  store.checkpoint('切開片段');
   const newSel = new Set();
   for (const { track, clip } of targets) {
     if (isMidiClip(clip)) {
@@ -1124,7 +1295,7 @@ export function splitSelected(at) {
 export function duplicateSelected() {
   const items = [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean);
   if (!items.length) return;
-  store.checkpoint();
+  store.checkpoint('複製片段');
   const s = Math.min(...items.map(i => clipStart(i.clip)));
   const e = Math.max(...items.map(i => clipStart(i.clip) + clipDur(i.clip)));
   // 複製後對齊到下一個小節線
@@ -1147,16 +1318,21 @@ export function selectAll() {
 }
 
 function nudgeGain(d) {
-  store.checkpoint();
-  eachSel(c => { c.gainDb = Math.max(-30, Math.min(24, (c.gainDb || 0) + d)); });
+  const items = selectedClips().filter(({ clip }) => !isLocked(clip));
+  if (!items.length) return;
+  store.checkpoint('調整片段音量');
+  for (const { clip } of items) clip.gainDb = Math.max(-30, Math.min(24, (clip.gainDb || 0) + d));
   store.changed('structure');
 }
 
-export function nudgeSelected(dir) {
+export function nudgeSelected(dir, fine = false) {
   if (!store.selection.clipIds.size) return false;
-  store.checkpoint();
-  const g = gridStep();
-  eachSel(c => setClipStart(c, clipStart(c) + dir * g));
+  const clips = selectedClips().map(x => x.clip).filter(c => !isLocked(c));
+  if (!clips.length) { toast('選取的片段已鎖定，不能微調', 'warn'); return false; }
+  store.checkpoint(fine ? '微調片段（10 ms）' : '微調片段');
+  const g = fine ? 0.01 : gridStep();
+  const n = nudgeClips(clips, dir * g);
+  if (!n) { store.dropUndo(); return false; }
   store.changed('structure');
   return true;
 }

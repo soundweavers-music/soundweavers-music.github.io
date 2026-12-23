@@ -20,7 +20,17 @@ export function lane(track, param) {
 
 export const isActive = (track, param) => !!(track.auto?.[param]?.on && track.auto[param].points.length);
 
-// 某個時間點（拍）的值：線性內插；第一點之前 / 最後一點之後維持端點值
+// 兩點之間的曲線比例：c=0 線性；c>0 快起（對數感）；c<0 慢起（指數感）；c=2 S 曲線。
+export function curveRatio(t, c = 0) {
+  const x = Math.max(0, Math.min(1, Number(t) || 0));
+  const raw = Number(c) || 0;
+  if (Math.abs(raw - 2) < 0.01) return x * x * (3 - 2 * x);
+  const cc = Math.max(-1, Math.min(1, raw));
+  if (!cc) return x;
+  return Math.pow(x, Math.pow(2, -cc));
+}
+
+// 某個時間點（拍）的值：依前一點的曲線內插；第一點之前 / 最後一點之後維持端點值
 export function valueAt(points, beat) {
   if (!points.length) return null;
   if (beat <= points[0].t) return points[0].v;
@@ -29,7 +39,8 @@ export function valueAt(points, beat) {
   let lo = 0, hi = points.length - 1;
   while (hi - lo > 1) { const m = (lo + hi) >> 1; if (points[m].t <= beat) lo = m; else hi = m; }
   const a = points[lo], b = points[hi];
-  return a.v + (b.v - a.v) * (beat - a.t) / (b.t - a.t || 1);
+  const ratio = curveRatio((beat - a.t) / (b.t - a.t || 1), a.c || 0);
+  return a.v + (b.v - a.v) * ratio;
 }
 
 // 把自動化排進 AudioParam。when = ctx 上「專案 fromSec 秒」對應的時刻；
@@ -53,11 +64,12 @@ export function schedule(param, points, def, when, fromSec, untilSec = Infinity)
     }
     const prevT = Math.max(fromBeat, i ? points[i - 1].t : fromBeat);
     const prevV = valueAt(points, prevT);
-    if (isDb && Math.abs(p.v - prevV) > 3) {
-      const steps = Math.min(64, Math.ceil((p.t - prevT) * b / 0.05));
+    const curved = typeof p.c === 'number' && Math.abs(p.c) > 0.001;
+    if ((isDb && Math.abs(p.v - prevV) > 3) || curved) {
+      const steps = Math.min(64, Math.max(8, Math.ceil((p.t - prevT) * b / 0.05)));
       for (let k = 1; k <= steps; k++) {
         const t = prevT + (p.t - prevT) * k / steps;
-        param.linearRampToValueAtTime(def.toParam(prevV + (p.v - prevV) * k / steps), when + (t * b - fromSec));
+        param.linearRampToValueAtTime(def.toParam(valueAt(points, t)), when + (t * b - fromSec));
       }
     } else param.linearRampToValueAtTime(def.toParam(p.v), when + (p.t * b - fromSec));
   }

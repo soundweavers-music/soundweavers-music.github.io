@@ -15,6 +15,7 @@ import { showMenu, showMenuCols } from './menu.js';
 import { fxIcon } from './fx-icons.js';
 import { fxVisual } from './fx-visual.js';
 import { toast, fmtDb } from './util.js';
+import { CHAIN_PRESETS, applyChainPreset } from './fx-chain-presets.js';
 
 const $ = id => document.getElementById(id);
 
@@ -63,6 +64,28 @@ export function insertSlots(owner, compact = false) {
     });
     box.appendChild(s);
   });
+  const chainBtn = document.createElement('button');
+  chainBtn.className = 'fx-slot chain';
+  chainBtn.textContent = compact ? '鏈' : '＋ 效果鏈';
+  chainBtn.title = '套用整條效果鏈預設（人聲、鼓組、吉他、母帶、Lo-fi、Podcast…）';
+  chainBtn.addEventListener('click', e => {
+    const r = chainBtn.getBoundingClientRect();
+    showMenu(r.left, r.bottom + 2, [
+      { header: '效果鏈預設（會取代目前插入效果器，可用 Ctrl+Z 復原）' },
+      ...CHAIN_PRESETS.map(p => ({
+        label: p.name,
+        action: () => {
+          store.checkpoint('套用效果鏈預設');
+          const res = applyChainPreset(list, p.id, { mode: 'replace', max: MAX_INSERTS });
+          if (!res.ok) { store.dropUndo(); toast('無法套用效果鏈預設', 'error'); return; }
+          store.changed('fx');
+          toast(`已套用「${p.name}」：${res.count} 個效果器（${p.desc}）`);
+        },
+      })),
+    ]);
+    e.stopPropagation();
+  });
+  box.appendChild(chainBtn);
   if (list.length < MAX_INSERTS) {
     const add = document.createElement('button');
     add.className = 'fx-slot add';
@@ -131,7 +154,7 @@ function bindSlotDrag(owner, box, el, d) {
       const order = [...box.querySelectorAll('.fx-slot:not(.add)')].map(x => x.dataset.fxid);
       const list = ownerList(owner) || [];
       if (order.length !== list.length || order.every((id, i) => list[i]?.id === id)) return;
-      store.undoStack.push(snapshot); store.redoStack.length = 0; store.dirty = true;
+      store.pushUndo(snapshot, '調整效果器順序');
       const byId = new Map(list.map(x => [x.id, x]));
       list.length = 0;
       for (const id of order) { const x = byId.get(id); if (x) list.push(x); }

@@ -580,7 +580,7 @@ function build(owner, desc, onChange) {
     };
     const up = () => {
       cv.removeEventListener('pointermove', mv); cv.removeEventListener('pointerup', up);
-      if (moved) { resort(); changed(); } else store.undoStack.pop();   // 沒有真的動到：取消剛剛的還原點
+      if (moved) { resort(); changed(); } else store.dropUndo();   // 沒有真的動到：取消剛剛的還原點
     };
     cv.addEventListener('pointermove', mv); cv.addEventListener('pointerup', up);
   });

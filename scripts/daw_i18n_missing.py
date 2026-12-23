@@ -15,7 +15,13 @@ DICT = BASE / "daw-studio" / "js" / "i18n-dict.js"
 def main():
     strings = json.loads(SRC.read_text(encoding="utf-8"))
     text = DICT.read_text(encoding="utf-8")
-    keys = set(m.group(1) for m in re.finditer(r'^\s*"((?:[^"\\]|\\.)*)":', text, re.M))
+    keys = set()
+    for m in re.finditer(r'^\s*"((?:[^"\\]|\\.)*)":', text, re.M):
+        raw = m.group(1)
+        try:
+            keys.add(json.loads('"' + raw + '"'))
+        except Exception:
+            keys.add(raw)
     missing = [s for s in strings if s not in keys]
     if "--write" in sys.argv:
         out = BASE / "work" / "i18n-missing.json"

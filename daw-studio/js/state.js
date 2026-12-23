@@ -3,7 +3,7 @@
 import { uid, TRACK_COLORS } from './util.js';
 import { defaultMastering } from './mastering.js';
 
-export const MAX_TRACKS = 32;
+export const MAX_TRACKS = 64;
 export const DEFAULT_TRACKS = 3;   // 新專案：2 條音訊 + 1 條 MIDI，其他用「＋」再加
 
 // 片段時間單位：
@@ -26,7 +26,8 @@ export function newTrack(index, kind = 'audio') {
     monitor: false,
     inserts: [],             // 插入效果器 [{ id, type, on, params }]
     sends: [-60, -60],       // 送到 Bus A / Bus B 的量（dB，-60 = 關），post-fader
-    auto: {},                // 自動化：{ volume: { on, points:[{t:拍, v}] }, pan: …, send0: …, send1: … }
+    auto: {},                // 自動化：{ volume: { on, points:[{t:拍, v, c?}] }, pan: …, send0: …, send1: … }
+    autoMode: 'read',        // 自動化模式：read / touch / latch / write
     clips: [],
     transpose: 0,            // MIDI 軌專用：這一軌整體升降幾個半音
   };
@@ -55,11 +56,13 @@ export function newProject() {
     tracks.push(t);
   });
   return {
-    version: 5,
+    version: 6,
     video: { w: 1280, h: 720, fps: 30, bg: '#000000' },
     buses: defaultBuses(),
     masterInserts: [],
     mastering: defaultMastering(),
+    mixSnapshots: [],        // 混音快照（只存混音設定）[{ id, name, at, tracks, buses, … }]
+    abCompare: null,         // 全域 A/B 比對：{ active: 'A'|'B', A, B }
     name: '未命名專案',
     bpm: 120,
     sigNum: 4,
@@ -88,23 +91,53 @@ class Store extends EventTarget {
     this.selection = { trackId: null, clipIds: new Set() };
     this.undoStack = [];
     this.redoStack = [];
+    this.undoLabels = [];
+    this.redoLabels = [];
+    this.lastUndoLabel = '';
+    this.lastRedoLabel = '';
     this.dirty = false;
   }
 
   emit(type, detail) { this.dispatchEvent(new CustomEvent(type, { detail })); }
   on(type, fn) { this.addEventListener(type, e => fn(e.detail)); }
 
-  // 修改前呼叫：把目前狀態推進復原堆疊
-  checkpoint() {
-    this.undoStack.push(JSON.stringify(this.project));
-    if (this.undoStack.length > 100) this.undoStack.shift();
+  // 修改前呼叫：把目前狀態推進復原堆疊（最多 200 步，記住動作名稱）
+  checkpoint(label = '') {
+    this.pushUndo(JSON.stringify(this.project), label || '編輯');
+  }
+
+  pushUndo(snapshot, label = '編輯') {
+    this.undoStack.push(snapshot);
+    this.undoLabels.push(label || '編輯');
+    if (this.undoStack.length > 200) { this.undoStack.shift(); this.undoLabels.shift(); }
     this.redoStack.length = 0;
+    this.redoLabels.length = 0;
     this.dirty = true;
+  }
+
+  dropUndo() {
+    this.undoStack.pop();
+    this.undoLabels.pop();
+  }
+
+  historyInfo() {
+    return {
+      undoCount: this.undoStack.length,
+      redoCount: this.redoStack.length,
+      undoLabel: this.undoLabels[this.undoLabels.length - 1] || '',
+      redoLabel: this.redoLabels[this.redoLabels.length - 1] || '',
+      lastUndoLabel: this.lastUndoLabel,
+      lastRedoLabel: this.lastRedoLabel,
+    };
   }
 
   undo() {
     if (!this.undoStack.length) return false;
+    const label = this.undoLabels.pop() || '';
+    this.lastUndoLabel = label;
     this.redoStack.push(JSON.stringify(this.project));
+    this.redoLabels.push(label);
+    if (this.redoStack.length > 200) { this.redoStack.shift(); this.redoLabels.shift(); }
     this.project = JSON.parse(this.undoStack.pop());
     this.pruneSelection();
     this.changed('structure');
@@ -113,7 +146,11 @@ class Store extends EventTarget {
 
   redo() {
     if (!this.redoStack.length) return false;
+    const label = this.redoLabels.pop() || '';
+    this.lastRedoLabel = label;
     this.undoStack.push(JSON.stringify(this.project));
+    this.undoLabels.push(label);
+    if (this.undoStack.length > 200) { this.undoStack.shift(); this.undoLabels.shift(); }
     this.project = JSON.parse(this.redoStack.pop());
     this.pruneSelection();
     this.changed('structure');
@@ -144,6 +181,10 @@ class Store extends EventTarget {
     this.bufferMeta = meta;
     this.undoStack.length = 0;
     this.redoStack.length = 0;
+    this.undoLabels.length = 0;
+    this.redoLabels.length = 0;
+    this.lastUndoLabel = '';
+    this.lastRedoLabel = '';
     this.selection = { trackId: project.tracks[0]?.id ?? null, clipIds: new Set() };
     this.dirty = false;
     this.changed('structure');
@@ -226,6 +267,7 @@ export function migrateProject(p) {
     if (typeof t.transpose !== 'number') t.transpose = 0;
     if (!Array.isArray(t.inserts)) t.inserts = [];
     if (!Array.isArray(t.sends)) t.sends = [-60, -60];
+    if (!t.autoMode) t.autoMode = 'read';
   }
   if (!Array.isArray(p.buses)) p.buses = defaultBuses();
   if (!Array.isArray(p.masterInserts)) p.masterInserts = [];
@@ -237,6 +279,8 @@ export function migrateProject(p) {
   if (!Array.isArray(p.sections)) p.sections = [];
   if (typeof p.showSections !== 'boolean') p.showSections = false;
   if (!p.video) p.video = { w: 1280, h: 720, fps: 30, bg: '#000000' };
-  p.version = 5;
+  if (!Array.isArray(p.mixSnapshots)) p.mixSnapshots = [];
+  if (!p.abCompare) p.abCompare = null;
+  p.version = 6;
   return p;
 }

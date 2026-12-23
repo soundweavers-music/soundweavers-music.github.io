@@ -207,5 +207,22 @@
  "搜尋：鋼琴、弦樂、808、箏…": "Search: piano, strings, 808, guzheng…",
  "搜尋音色": "Search voices",
  "低八度（Z）": "Octave down (Z)",
- "高八度（X）": "Octave up (X)"
+ "高八度（X）": "Octave up (X)",
+ "混音快照": "Mix snapshot",
+ "— 選擇快照 —": "— Choose snapshot —",
+ "＋ 存快照": "＋ Snapshot",
+ "A/B 全域比對": "Global A/B comparison",
+ "存到 A": "Save to A",
+ "存到 B": "Save to B",
+ "A/B 切換": "Switch A/B",
+ "尚未存 A/B": "No A/B saved yet",
+ "AIFF（無損 PCM，Mac／專業交換）": "AIFF (lossless PCM, Mac / professional exchange)",
+ "選取片段範圍": "Selected clips range",
+ "分軌輸出乾聲（不套用插入效果器與 Send，保留音量與聲像，可另輸出濕聲做乾／濕分離）": "Export dry stems (no insert effects or sends, keeping volume and pan; export wet stems separately for dry/wet separation)",
+ "把目前所有軌道的混音設定存成快照（可用 Ctrl+Z 復原）": "Save the current mix settings of all tracks as a snapshot (undo with Ctrl+Z)",
+ "套用選取的混音快照": "Apply selected mix snapshot",
+ "刪除選取的混音快照": "Delete selected mix snapshot",
+ "把目前混音存到 A": "Save current mix to A",
+ "把目前混音存到 B": "Save current mix to B",
+ "切換 A/B 並套用另一個混音": "Switch A/B and apply the other mix"
 }

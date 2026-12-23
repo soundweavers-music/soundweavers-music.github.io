@@ -18,6 +18,8 @@
 <!--CANONICAL-->
 <!--DAW_SEO-->
 <link rel="icon" href="../assets/brand/favicon.png" type="image/png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171a21">
 <link rel="stylesheet" href="daw.css">
 <script src="js/theme-boot.js"></script>
 <script src="../assets/vendor/jszip.min.js" defer></script>
@@ -126,6 +128,19 @@
     </section>
   </div>
 
+  <div class="mixer-bar hidden" id="mixerBar">
+    <span class="mb-title">混音快照</span>
+    <select id="mixSnapSel" class="tbtn ghost" aria-label="混音快照"><option value="">— 選擇快照 —</option></select>
+    <button class="tbtn ghost" id="mixSnapSave" title="把目前所有軌道的混音設定存成快照（可用 Ctrl+Z 復原）">＋ 存快照</button>
+    <button class="tbtn ghost" id="mixSnapApply" title="套用選取的混音快照">套用</button>
+    <button class="tbtn ghost" id="mixSnapDel" title="刪除選取的混音快照">刪除</button>
+    <span class="mb-sep"></span>
+    <span class="mb-title">A/B 全域比對</span>
+    <button class="tbtn ghost" id="abSaveA" title="把目前混音存到 A">存到 A</button>
+    <button class="tbtn ghost" id="abSaveB" title="把目前混音存到 B">存到 B</button>
+    <button class="tbtn ghost" id="abSwap" title="切換 A/B 並套用另一個混音">A/B 切換</button>
+    <span id="abState" class="mb-state">尚未存 A/B</span>
+  </div>
   <section class="mixer hidden" id="mixer"></section>
   <section class="pianoroll hidden" id="pianoroll"></section>
   <section class="master-panel hidden" id="masterPanel"></section>
@@ -150,6 +165,7 @@
       <label class="f">格式
         <select name="format">
           <option value="wav">WAV（無損，最通用）</option>
+          <option value="aiff">AIFF（無損 PCM，Mac／專業交換）</option>
           <option value="flac">FLAC（無損，約小 30–50%）</option>
           <option value="mp3">MP3（有損，檔案最小）</option>
           <option value="mp4">影片 MP4（H.264 + AAC，含時間軸上的影片、文字與字幕）</option>
@@ -168,10 +184,11 @@
         </label>
       </div>
       <label class="f">範圍
-        <select name="range"><option value="all">整個專案（到最後一個片段）</option><option value="loop">循環區間</option></select>
+        <select name="range"><option value="all">整個專案（到最後一個片段）</option><option value="loop">循環區間</option><option value="selection">選取片段範圍</option></select>
       </label>
       <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="normalize"> 峰值正規化到 −1 dBFS（只用於整首混音；母帶開啟時不需要）</label>
       <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="stemMaster"> 分軌也套用母帶處理（一般不建議：分軌要交給別人混音時應該保持原樣）</label>
+      <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="stemDry"> 分軌輸出乾聲（不套用插入效果器與 Send，保留音量與聲像，可另輸出濕聲做乾／濕分離）</label>
       <p class="note" id="exportNote"></p>
     </div>
     <footer><button class="tbtn ghost" value="cancel">取消</button><button class="tbtn primary" value="ok" id="exportGo">開始輸出</button></footer>

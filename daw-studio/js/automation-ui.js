@@ -5,10 +5,19 @@ import { store, spb } from './state.js';
 import { engine } from './engine.js';
 import { view, secToPx, pxToSec, snap } from './view.js';
 import { AUTO_PARAMS, lane, addPoint, removePoint, valueAt } from './automation.js';
+import { showMenu } from './menu.js';
 import { toast } from './util.js';
 
 const $ = id => document.getElementById(id);
 let on = false;
+let writeRaf = 0;
+const AUTO_CURVES = [
+  { c: 0, label: '線性' },
+  { c: 0.5, label: '快起（對數感）' },
+  { c: -0.5, label: '慢起（指數感）' },
+  { c: 2, label: 'S 曲線' },
+];
+const AUTO_MODES = [['read', '讀取 Read'], ['touch', '觸碰 Touch'], ['latch', '閂鎖 Latch'], ['write', '寫入 Write']];
 
 export const autoViewOn = () => on;
 
@@ -21,6 +30,23 @@ export function initAutomationUi() {
   store.on('change', later);
   store.on('zoom', later);
   store.on('select', later);
+  // 自動化寫入模式：播放中拖動混音台／軌道音量、聲像、Send 時，把點寫進目前時間
+  store.on('control-write', ({ trackId, param, value }) => {
+    const t = store.track(trackId);
+    if (!t || !engine.playing) return;
+    const mode = t.autoMode || 'read';
+    if (mode === 'read' || !AUTO_PARAMS[param]) return;
+    const def = AUTO_PARAMS[param];
+    const L = lane(t, param);
+    if (!L.on) L.on = true;
+    const beat = Math.max(0, engine.currentTime() / spb());
+    const v = Math.max(def.min, Math.min(def.max, Number(value) || 0));
+    const near = L.points.find(p => Math.abs(p.t - beat) < 0.04);
+    if (near) near.v = v; else addPoint(L, beat, v);
+    t.autoParam = param;
+    store.dirty = true;
+    if (on && !writeRaf) writeRaf = requestAnimationFrame(() => { writeRaf = 0; decorate(); });
+  });
 }
 
 // 給其他功能用（例如「去除呼吸聲」寫完自動化後直接把檢視打開）
@@ -72,13 +98,18 @@ function decorate() {
     if (head) {
       const row = document.createElement('div');
       row.className = 'auto-hrow';
-      row.innerHTML = `<select title="要自動化的參數">${Object.entries(AUTO_PARAMS).map(([k, d]) => `<option value="${k}"${k === param ? ' selected' : ''}>${d.label}${t.auto?.[k]?.points?.length ? ' •' : ''}</option>`).join('')}</select>
-        <button class="mini auto-r ${L.on ? 'on' : ''}" title="讀取自動化（關閉時用推桿的固定值）">R</button>`;
-      const sel = row.querySelector('select');
+      row.innerHTML = `<select class="auto-param" title="要自動化的參數">${Object.entries(AUTO_PARAMS).map(([k, d]) => `<option value="${k}"${k === param ? ' selected' : ''}>${d.label}${t.auto?.[k]?.points?.length ? ' •' : ''}</option>`).join('')}</select>
+        <button class="mini auto-r ${L.on ? 'on' : ''}" title="讀取自動化（關閉時用推桿的固定值）">R</button>
+        <select class="auto-mode" title="自動化模式：讀取／觸碰／閂鎖／寫入（播放中拖動音量、聲像、Send 會寫入控制點）">${AUTO_MODES.map(([v, l]) => `<option value="${v}"${(t.autoMode || 'read') === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`;
+      const sel = row.querySelector('.auto-param');
       sel.addEventListener('keydown', e => e.stopPropagation());
       sel.addEventListener('pointerdown', e => e.stopPropagation());
       sel.onchange = () => { t.autoParam = sel.value; decorate(); };
-      row.querySelector('button').onclick = e => { e.stopPropagation(); store.checkpoint(); L.on = !L.on; store.changed('mix'); engine.playing && engine.restartAt(engine.currentTime()); decorate(); };
+      row.querySelector('button').onclick = e => { e.stopPropagation(); store.checkpoint('切換自動化讀取'); L.on = !L.on; store.changed('mix'); engine.playing && engine.restartAt(engine.currentTime()); decorate(); };
+      const msel = row.querySelector('.auto-mode');
+      msel.addEventListener('keydown', e => e.stopPropagation());
+      msel.addEventListener('pointerdown', e => e.stopPropagation());
+      msel.onchange = () => { store.checkpoint('自動化模式'); t.autoMode = msel.value; store.changed('mix'); toast(`自動化模式：${AUTO_MODES.find(x => x[0] === t.autoMode)?.[1] || t.autoMode}`); decorate(); };
       head.querySelector('.body').appendChild(row);
     }
     // ---- 曲線 ----
@@ -96,7 +127,19 @@ function decorate() {
     if (pts.length) {
       const [x0, y0] = xy(pts[0]);
       d = `M0 ${y0} L${x0} ${y0}`;
-      for (const q of pts) { const [x, y] = xy(q); d += ` L${x} ${y}`; }
+      for (let i = 1; i < pts.length; i++) {
+        const a = pts[i - 1], z = pts[i];
+        if (typeof a.c === 'number' && Math.abs(a.c) > 0.001) {
+          const steps = 12;
+          for (let k = 1; k <= steps; k++) {
+            const tt = a.t + (z.t - a.t) * k / steps;
+            d += ` L${secToPx(tt * b)} ${toY(def, valueAt(pts, tt), h)}`;
+          }
+        } else {
+          const [x, y] = xy(z);
+          d += ` L${x} ${y}`;
+        }
+      }
       d += ` L${w} ${xy(pts[pts.length - 1])[1]}`;
     } else {
       const y = toY(def, staticV, h);
@@ -219,7 +262,31 @@ function bind(svg, t, param, def, L, h) {
     decorate();
   };
   svg.addEventListener('dblclick', del);
-  svg.addEventListener('contextmenu', e => { if (e.target._pt) del(e); else e.stopPropagation(); });
+  svg.addEventListener('contextmenu', e => {
+    e.preventDefault(); e.stopPropagation();
+    const pt = e.target._pt;
+    if (!pt) return;
+    showMenu(e.clientX, e.clientY, [
+      { header: '這個點到下一點的曲線' },
+      ...AUTO_CURVES.map(cv => ({
+        label: `${Math.abs((pt.c || 0) - cv.c) < 0.001 ? '✓ ' : '　 '}${cv.label}`,
+        action: () => {
+          store.checkpoint('自動化曲線形狀');
+          pt.c = cv.c;
+          store.changed('mix');
+          if (engine.playing) engine.restartAt(engine.currentTime());
+          decorate();
+        },
+      })),
+      '-',
+      { label: '刪除控制點', danger: true, action: () => {
+        store.checkpoint('刪除自動化控制點');
+        removePoint(L, pt); store.changed('mix');
+        if (engine.playing) engine.restartAt(engine.currentTime());
+        decorate();
+      } },
+    ]);
+  });
 }
 
 // 拖曳時只更新這一條的線與點（不整個重建）
@@ -230,7 +297,19 @@ function redrawOne(svg, t, def, L, h) {
   let d = '';
   const [x0, y0] = xy(pts[0]);
   d = `M0 ${y0} L${x0} ${y0}`;
-  for (const q of pts) { const [x, y] = xy(q); d += ` L${x} ${y}`; }
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], z = pts[i];
+    if (typeof a.c === 'number' && Math.abs(a.c) > 0.001) {
+      const steps = 12;
+      for (let k = 1; k <= steps; k++) {
+        const tt = a.t + (z.t - a.t) * k / steps;
+        d += ` L${secToPx(tt * b)} ${toY(def, valueAt(pts, tt), h)}`;
+      }
+    } else {
+      const [x, y] = xy(z);
+      d += ` L${x} ${y}`;
+    }
+  }
   d += ` L${w} ${xy(pts[pts.length - 1])[1]}`;
   svg.querySelector('path').setAttribute('d', d);
   svg.querySelector('path').classList.remove('flat');

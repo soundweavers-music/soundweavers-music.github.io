@@ -71,6 +71,54 @@ export function encodeWav(buffer, bitDepth = 24) {
   return new Blob([ab], { type: 'audio/wav' });
 }
 
+// AudioBuffer → AIFF（PCM 16/24-bit，big-endian；專業交換與 macOS 常用）
+export function encodeAiff(buffer, bitDepth = 24) {
+  const bits = bitDepth === 16 ? 16 : 24;
+  const nCh = buffer.numberOfChannels;
+  const sr = buffer.sampleRate;
+  const len = buffer.length;
+  const bps = bits / 8;
+  const dataSize = len * nCh * bps;
+  const commSize = 18;
+  const ssndSize = 8 + dataSize;
+  const formSize = 4 + (8 + commSize) + (8 + ssndSize);
+  const ab = new ArrayBuffer(8 + formSize);
+  const v = new DataView(ab);
+  const str = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  let o = 0;
+  str(o, 'FORM'); o += 4; v.setUint32(o, formSize, false); o += 4; str(o, 'AIFF'); o += 4;
+  str(o, 'COMM'); o += 4; v.setUint32(o, commSize, false); o += 4;
+  v.setInt16(o, nCh, false); o += 2;
+  v.setUint32(o, len, false); o += 4;
+  v.setInt16(o, bits, false); o += 2;
+  // 80-bit IEEE extended sample rate
+  const exp = Math.floor(Math.log2(sr));
+  const norm = sr / Math.pow(2, exp);
+  const hi = Math.floor(norm * 0x80000000);
+  const lo = Math.round((norm * 0x80000000 - hi) * 0x100000000) >>> 0;
+  v.setUint16(o, exp + 16383, false); o += 2;
+  v.setUint32(o, hi >>> 0, false); o += 4;
+  v.setUint32(o, lo >>> 0, false); o += 4;
+  str(o, 'SSND'); o += 4; v.setUint32(o, ssndSize, false); o += 4;
+  v.setUint32(o, 0, false); o += 4;       // offset
+  v.setUint32(o, 0, false); o += 4;       // blockSize
+  const chans = [];
+  for (let c = 0; c < nCh; c++) chans.push(buffer.getChannelData(c));
+  for (let i = 0; i < len; i++) {
+    for (let c = 0; c < nCh; c++) {
+      const s = clamp(chans[c][i], -1, 1);
+      if (bits === 16) {
+        const x = s < 0 ? s * 0x8000 : s * 0x7fff;
+        v.setInt16(o, Math.round(x), false); o += 2;
+      } else {
+        const x = Math.round(s < 0 ? s * 0x800000 : s * 0x7fffff);
+        v.setUint8(o, (x >> 16) & 0xff); v.setUint8(o + 1, (x >> 8) & 0xff); v.setUint8(o + 2, x & 0xff); o += 3;
+      }
+    }
+  }
+  return new Blob([ab], { type: 'audio/aiff' });
+}
+
 // 每 256 個 sample 取一組 min/max，畫波形用
 export function computePeaks(buffer, block = 256) {
   const n = Math.ceil(buffer.length / block);

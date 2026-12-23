@@ -7,6 +7,7 @@ import { ensureZYWorklet } from './zy-synth.js';
 import { buildChain, chainShape, ensureFxWorklets, fxLatency, WORKLET_FX } from './effects.js';
 import { ensureWorklet, buildMastering, defaultMastering } from './mastering.js';
 import { isActive, schedule as autoSchedule, AUTO_PARAMS, valueAt as valueAtBeat } from './automation.js';
+import { fadeEnv } from './clip-ops.js';
 
 const LOOKAHEAD = 0.12;   // 節拍器排程預看秒數
 const MIDI_AHEAD = 0.25;  // MIDI 音符排程預看秒數（不一次排完，長曲子也不會建出上萬個節點）
@@ -169,21 +170,33 @@ function scheduleClip(ctx, clip, buffer, dest, when, from, until = Infinity) {
   const base = dbToGain(clip.gainDb || 0);
   const t0 = when + (startAt - from);
   const p = env.gain;
-  const fi = clip.fadeIn || 0, fo = clip.fadeOut || 0;
-  // 淡入淡出：以片段內相對時間計算
+  const fi = Math.max(0, clip.fadeIn || 0), fo = Math.max(0, clip.fadeOut || 0);
   const rel0 = startAt - clip.start;
-  const lvl = r => {
-    let k = 1;
-    if (fi > 0 && r < fi) k = Math.min(k, r / fi);
-    if (fo > 0 && r > clip.duration - fo) k = Math.min(k, (clip.duration - r) / fo);
-    return base * Math.max(0, k);
+  const curve = clip.fadeCurve || 'linear';
+  const scheduleFade = (fromRel, toRel, startTime, rising) => {
+    const segDur = toRel - fromRel;
+    if (!(segDur > 0)) return;
+    if (curve === 'linear') {
+      p.setValueAtTime(base * fadeEnv(clip, fromRel), startTime);
+      if (rising) p.linearRampToValueAtTime(base, startTime + segDur);
+      else p.linearRampToValueAtTime(0, startTime + segDur);
+    } else {
+      const n = Math.max(2, Math.min(96, Math.ceil(segDur * 120)));
+      const arr = new Float32Array(n);
+      for (let i = 0; i < n; i++) arr[i] = base * fadeEnv(clip, fromRel + segDur * i / (n - 1));
+      p.setValueCurveAtTime(arr, startTime, segDur);
+    }
   };
-  p.setValueAtTime(lvl(rel0), t0);
-  if (fi > 0 && rel0 < fi) p.linearRampToValueAtTime(base, t0 + (fi - rel0));
-  if (fo > 0) {
-    const foStart = clip.duration - fo;
-    if (rel0 < foStart) p.setValueAtTime(base, t0 + (foStart - rel0));
-    p.linearRampToValueAtTime(0, t0 + (clip.duration - rel0));
+  const foStart = clip.duration - fo;
+  const fadingIn = fi > 0 && rel0 < fi;
+  const fadingOut = fo > 0 && rel0 >= foStart;
+  if (fadingIn) scheduleFade(rel0, fi, t0, true);
+  else if (fadingOut) scheduleFade(rel0, clip.duration, t0, false);
+  else p.setValueAtTime(base, t0);
+  if (fo > 0 && rel0 < foStart) {
+    const startRel = Math.max(rel0, foStart);
+    const startT = t0 + (startRel - rel0);
+    scheduleFade(startRel, clip.duration, startT, false);
   }
   src.start(t0, offset, dur);
   src._endCtx = t0 + dur;
@@ -652,8 +665,9 @@ class Engine {
     // 有 MIDI 軌時，尾巴要留到最長的釋音結束
     let tail = opts.tail ?? 0.5;
     const only = opts.trackIds ? new Set(opts.trackIds) : null;
-    const useMasterFx = opts.masterFx !== false;
-    const useBuses = opts.buses !== false;
+    const dry = !!opts.dry;
+    const useMasterFx = !dry && opts.masterFx !== false;
+    const useBuses = !dry && opts.buses !== false;
     // 尾巴長度：MIDI 釋音、殘響、延遲回授（tail 明確給 0 就不加，例如輸出循環區間）
     if (opts.tail === undefined || opts.tail > 0) {
       for (const t of p.tracks) if (t.kind === 'midi' && t.clips.length) tail = Math.max(tail, releaseTail(t.instrument, { synth: t.synth }));
@@ -708,12 +722,13 @@ class Engine {
     }) : [];
     for (const t of p.tracks) {
       if (only ? !only.has(t.id) : !audible(t, p)) continue;
-      const strip = buildStrip(oc, sum, false, t, busIn, p.bpm);
+      const stripTrack = dry ? { ...t, inserts: [], sends: [] } : t;
+      const strip = buildStrip(oc, sum, false, stripTrack, busIn, p.bpm);
       // 分軌輸出時不受 solo/mute 影響
       strip.fader.gain.value = dbToGain(t.volumeDb);
       strip.pan.pan.value = t.pan;
-      scheduleAutomation(strip, t, 0, start, end);
-      const lat = trackLatency(t);
+      if (!dry) scheduleAutomation(strip, t, 0, start, end);
+      const lat = dry ? 0 : trackLatency(t);
       for (const clip of t.clips) {
         if (isMidiClip(clip)) {
           for (const e of midiEvents(clip, t.transpose || 0)) {

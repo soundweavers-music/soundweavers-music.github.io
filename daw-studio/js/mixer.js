@@ -2,9 +2,13 @@
 // 也提供 stripFor() 給檢閱器重複使用。
 import { store } from './state.js';
 import { engine } from './engine.js';
-import { fmtDb, clamp } from './util.js';
+import { fmtDb, clamp, toast } from './util.js';
 import { toggleTrackFlag, selectTrack } from './arrange.js';
 import { insertSlots } from './fx-ui.js';
+import {
+  saveNamedMixSnapshot, deleteNamedMixSnapshot, applyMixSnapshot,
+  captureAB, recallAB, toggleAB, abStatus, summarizeMixSnapshot,
+} from './mix-snapshots.js';
 
 const FADER_MAX = 6, FADER_MIN = -60;
 // 推桿位置 0..1 ↔ dB：分段線性查表，0 dB 附近刻度較細，接近實體混音台
@@ -23,16 +27,88 @@ const meterPos = lin => {
   return clamp((db + 60) / 66, 0, 1);    // -60..+6 dB
 };
 
-let root;
+let root, bar;
 const meters = [];   // { id, els:[iL,iR], peakEl, kind:'track'|'master' }
 
 export function initMixer() {
   root = document.getElementById('mixer');
-  store.on('change', ({ kind }) => { if (kind === 'structure' || kind === 'mix' || kind === 'fx') render(); });
+  bar = document.getElementById('mixerBar');
+  store.on('change', ({ kind }) => {
+    if (kind === 'structure' || kind === 'mix' || kind === 'fx' || kind === 'transport') render();
+    renderMixBar();
+  });
   // 軌道標頭的音量滑桿在動：重建混音台（混音台本身沒有在拖曳時才做）
   store.on('mixlive', ({ from }) => { if (from !== 'mixer' && !dragging) render(); });
   store.on('select', () => root.querySelectorAll('.strip[data-id]').forEach(s => s.classList.toggle('sel', s.dataset.id === store.selection.trackId)));
+  bindMixBar();
   render();
+  renderMixBar();
+}
+
+function bindMixBar() {
+  if (!bar) return;
+  const sel = bar.querySelector('#mixSnapSel');
+  const currentSnap = () => (store.project.mixSnapshots || []).find(s => s.id === sel.value);
+  bar.querySelector('#mixSnapSave').onclick = () => {
+    const name = window.prompt('混音快照名稱', `混音 ${ (store.project.mixSnapshots || []).length + 1 }`);
+    if (name === null) return;
+    store.checkpoint('儲存混音快照');
+    const snap = saveNamedMixSnapshot(store.project, name.trim());
+    store.changed('mark');
+    if (sel) sel.value = snap.id;
+    toast(`已儲存混音快照：${snap.name}`);
+  };
+  bar.querySelector('#mixSnapApply').onclick = () => {
+    const snap = currentSnap();
+    if (!snap) { toast('先選一個混音快照', 'warn'); return; }
+    store.checkpoint('套用混音快照');
+    const res = applyMixSnapshot(store.project, snap);
+    if (!res.ok) { store.dropUndo(); toast('快照格式無效', 'error'); return; }
+    store.changed('structure');
+    toast(`已套用混音快照「${snap.name}」${res.missing ? `（${res.missing} 軌已不存在）` : ''}`);
+  };
+  bar.querySelector('#mixSnapDel').onclick = () => {
+    const snap = currentSnap();
+    if (!snap) { toast('先選一個混音快照', 'warn'); return; }
+    store.checkpoint('刪除混音快照');
+    deleteNamedMixSnapshot(store.project, snap.id);
+    store.changed('mark');
+    toast(`已刪除混音快照「${snap.name}」`);
+  };
+  const abSave = slot => () => {
+    store.checkpoint(`儲存 A/B 比對 ${slot}`);
+    captureAB(store.project, slot);
+    store.changed('mark');
+    toast(`目前混音已存到 ${slot}${slot === 'A' ? '，可以繼續調整或存到 B' : ''}`);
+  };
+  bar.querySelector('#abSaveA').onclick = abSave('A');
+  bar.querySelector('#abSaveB').onclick = abSave('B');
+  bar.querySelector('#abSwap').onclick = () => {
+    const st = abStatus(store.project);
+    if (!st.hasA || !st.hasB) { toast('先分別把混音存到 A 與 B，才能切換比對', 'warn'); return; }
+    store.checkpoint('A/B 全域比對切換');
+    const next = toggleAB(store.project);
+    if (!next) { store.dropUndo(); toast('無法切換 A/B', 'warn'); return; }
+    store.changed('structure');
+    toast(`已切換到 ${next}（Ctrl+Z 可復原）`);
+  };
+}
+
+function renderMixBar() {
+  if (!bar) return;
+  const sel = bar.querySelector('#mixSnapSel');
+  if (sel) {
+    const list = store.project.mixSnapshots || [];
+    const keep = sel.value;
+    sel.innerHTML = '<option value="">— 選擇快照 —</option>' + list.map(s =>
+      `<option value="${s.id}">${String(s.name || '快照').replace(/[<>&"]/g, '')}（${summarizeMixSnapshot(s)}）</option>`).join('');
+    if (list.some(s => s.id === keep)) sel.value = keep;
+  }
+  const st = abStatus(store.project);
+  const el = bar.querySelector('#abState');
+  if (el) el.textContent = st.hasA || st.hasB
+    ? `A ${st.hasA ? '✓' : '—'}　B ${st.hasB ? '✓' : '—'}${st.active ? `　目前：${st.active}` : ''}`
+    : '尚未存 A/B';
 }
 
 function knob(value, min, max, onChange, onReset, fmt) {
@@ -139,7 +215,12 @@ export function stripFor(track) {
     sends.className = 'sends';
     (p.buses || []).forEach((b, i) => {
       const fmt = v => `${b.name.replace(/^Bus /, '')}：${v <= -60 ? '關' : fmtDb(v) + ' dB'}`;
-      const k = knob(track.sends[i], -60, 6, v => { track.sends[i] = Math.round(v * 2) / 2; k.classList.toggle('active', track.sends[i] > -60); store.dirty = true; engine.applyMix(); },
+      const k = knob(track.sends[i], -60, 6, v => {
+        track.sends[i] = Math.round(v * 2) / 2;
+        k.classList.toggle('active', track.sends[i] > -60);
+        store.dirty = true; engine.applyMix();
+        store.emit('control-write', { trackId: track.id, param: 'send' + i, value: track.sends[i] });
+      },
         () => { track.sends[i] = track.sends[i] > -60 ? -60 : -12; engine.applyMix(); return track.sends[i]; }, fmt);
       k.classList.add('mini-knob');
       k.classList.toggle('active', track.sends[i] > -60);
@@ -155,7 +236,10 @@ export function stripFor(track) {
     const panFmt = v => (Math.abs(v) < 0.01 ? '置中' : v < 0 ? `左 ${Math.round(-v * 64)}` : `右 ${Math.round(v * 64)}`);
     const pv = document.createElement('div'); pv.className = 'val'; pv.textContent = panFmt(track.pan);
     s.appendChild(knob(track.pan, -1, 1,
-      v => { track.pan = Math.round(v * 64) / 64; pv.textContent = panFmt(track.pan); store.dirty = true; engine.applyMix(); },
+      v => {
+        track.pan = Math.round(v * 64) / 64; pv.textContent = panFmt(track.pan); store.dirty = true; engine.applyMix();
+        store.emit('control-write', { trackId: track.id, param: 'pan', value: track.pan });
+      },
       () => { track.pan = 0; pv.textContent = panFmt(0); engine.applyMix(); return 0; }, panFmt));
     s.appendChild(pv);
   } else {
@@ -172,6 +256,7 @@ export function stripFor(track) {
     store.dirty = true;
     engine.applyMix();
     store.emit('mixlive', { from: 'mixer' });
+    if (!isMaster) store.emit('control-write', { trackId: track.id, param: 'volume', value: db });
   });
   const vm = vmeter();
   box.appendChild(fd); box.appendChild(vm);
@@ -234,7 +319,8 @@ function pruneMeters() {
 
 export function showMixer(on) {
   root.classList.toggle('hidden', !on);
-  if (on) render();
+  if (bar) bar.classList.toggle('hidden', !on);
+  if (on) { render(); renderMixBar(); }
 }
 
 export function relayoutFaders() {
