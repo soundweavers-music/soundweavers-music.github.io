@@ -122,6 +122,6 @@
 
 ## 延伸查證
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。PMID 32513553。
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 會厭腔那一段的形狀會影響高頻能量是否集中；「亮」是形狀問題。PMID 39218756。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的；亮度與音量是兩件事。PMID 32624371。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 會厭腔那一段的形狀會影響高頻能量是否集中；「亮」是形狀問題。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的；亮度與音量是兩件事。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。

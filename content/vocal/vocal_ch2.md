@@ -111,6 +111,6 @@
 
 ## 延伸查證
 
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易跟著上來；這是「聳肩代償」最直接的量測證據。PMID 16301107。
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略，說明站得穩不是靠單一標準體態，而是各自找到平衡的方式。PMID 32456837。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 不同歌手用不同的軀幹策略達到同樣的支撐效果，所以不必把自己鎖在一種姿勢裡。PMID 12269638。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易跟著上來；這是「聳肩代償」最直接的量測證據。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略，說明站得穩不是靠單一標準體態，而是各自找到平衡的方式。[PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 不同歌手用不同的軀幹策略達到同樣的支撐效果，所以不必把自己鎖在一種姿勢裡。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。

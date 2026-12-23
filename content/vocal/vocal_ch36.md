@@ -104,6 +104,6 @@
 
 ## 延伸查證
 
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* PMID: 12269638。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一個結果；「借還」時間時，支撐也要跟著分配。
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* PMID: 30447797。下腹與骨盆底在呼吸時的角色，常被誤解成「繃緊」；實際上穩定比用力重要。
-- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* PMID: 39219861。心裡先聽見，唱出來才穩；偏離拍點之前，內在的拍子要先存在。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一個結果；「借還」時間時，支撐也要跟著分配。
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。下腹與骨盆底在呼吸時的角色，常被誤解成「繃緊」；實際上穩定比用力重要。
+- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。心裡先聽見，唱出來才穩；偏離拍點之前，內在的拍子要先存在。

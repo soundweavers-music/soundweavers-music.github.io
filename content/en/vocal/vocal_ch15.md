@@ -114,6 +114,6 @@ That is the end of the beginner stage. Next comes finer breath control: how to t
 
 ## Further reading
 
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing, and voice rest. PMID 19342952.
-- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* Steam and semi-occluded exercises both work as a morning warm-up; steam soothes rather than treats. PMID 32988703.
-- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* What warm-up and cool-down do for people who use their voice for long stretches. PMID 31531555.
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing, and voice rest. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
+- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* Steam and semi-occluded exercises both work as a morning warm-up; steam soothes rather than treats. [PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/).
+- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* What warm-up and cool-down do for people who use their voice for long stretches. [PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/).

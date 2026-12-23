@@ -106,6 +106,6 @@
 
 ## 延伸查證
 
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* PMID: 20236798。belt 不是單一參數，是多項特徵的組合；「唱大」不等於把音量轉大。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* PMID: 32624371。音量增加時，聲道共鳴的調整是可量測的動作，不只是主觀感覺。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* PMID: 12269638。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一結果；這也是為什麼「推副歌」可以有好幾種做法。
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/)。belt 不是單一參數，是多項特徵的組合；「唱大」不等於把音量轉大。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。音量增加時，聲道共鳴的調整是可量測的動作，不只是主觀感覺。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一結果；這也是為什麼「推副歌」可以有好幾種做法。

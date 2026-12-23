@@ -114,10 +114,10 @@
 
 ## 延伸查證
 
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* PMID: 12269638。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一結果；換氣方式也一樣，不必全盤照抄。
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* PMID: 30447797。下腹與骨盆底在呼吸中的角色；小口吸氣能讓氣掉到這裡，而不是停在胸口。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* PMID: 19342952。補水、避免清喉嚨、安排聲音休息的實證建議。
-- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* PMID: 32988703。蒸氣與半閉口練習可以當早晨暖嗓；蒸氣是舒緩，不是治療。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一結果；換氣方式也一樣，不必全盤照抄。
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。下腹與骨盆底在呼吸中的角色；小口吸氣能讓氣掉到這裡，而不是停在胸口。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、安排聲音休息的實證建議。
+- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* [PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/)。蒸氣與半閉口練習可以當早晨暖嗓；蒸氣是舒緩，不是治療。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-40-7.svg)
 

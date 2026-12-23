@@ -107,9 +107,9 @@ The next step is the passaggio in chapter 24. Vocal fry trains loose; the passag
 
 ## Further reading
 
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* A measurement of vocal fry's effect on the voice and on velopharyngeal closure. PMID 27096021.
-- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* Vocal fry runs in two directions, expiratory and inspiratory, and both are used in therapy and in singing teaching. PMID 31708370.
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing, and voice rest. PMID 19342952.
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. How airflow and resistance in the mouth change the conditions the vocal folds work under. PMID 16671856.
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* A measurement of vocal fry's effect on the voice and on velopharyngeal closure. [PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/).
+- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* Vocal fry runs in two directions, expiratory and inspiratory, and both are used in therapy and in singing teaching. [PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/).
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing, and voice rest. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. How airflow and resistance in the mouth change the conditions the vocal folds work under. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-23-7.svg)

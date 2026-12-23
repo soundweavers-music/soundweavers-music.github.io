@@ -102,6 +102,6 @@ Next chapter is about distributing emotion: in the same song, where to hold back
 
 ## Further reading
 
-- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* The voice range profile is a standardised objective measurement, not a feeling that "I can sing that". PMID 32402662.
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing in tune depends on hearing and body sensation at once; headphones or a change in the monitoring balance set the two against each other. PMID 12002886.
-- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* Too much external feedback, and intonation actually gets worse. PMID 26948385.
+- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* The voice range profile is a standardised objective measurement, not a feeling that "I can sing that". [PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/).
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing in tune depends on hearing and body sensation at once; headphones or a change in the monitoring balance set the two against each other. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
+- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* Too much external feedback, and intonation actually gets worse. [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/).

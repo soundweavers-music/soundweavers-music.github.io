@@ -98,9 +98,9 @@ Next is Chapter 32: twang. It is exactly the knob behind this chapter's "cutting
 
 ## Further reading
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* The endoscope shows that "head resonance" and imposto in classical singing are changes of vocal tract shape, not sound running into the skull. PMID 32513553.
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant, a cluster of energy around 2.8–3.2 kHz, can be measured with a long-term average spectrum. PMID 19434279.
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, adjusting vocal tract resonance is a measurable action, not just a feeling of brightness. PMID 32624371.
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* On the same phrase, belt and neutral singing differ in air pressure, sound pressure and formant strategy; timbre is a whole set of parameters, not one switch. PMID 25819162.
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* The endoscope shows that "head resonance" and imposto in classical singing are changes of vocal tract shape, not sound running into the skull. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant, a cluster of energy around 2.8–3.2 kHz, can be measured with a long-term average spectrum. [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, adjusting vocal tract resonance is a measurable action, not just a feeling of brightness. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* On the same phrase, belt and neutral singing differ in air pressure, sound pressure and formant strategy; timbre is a whole set of parameters, not one switch. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-31-7.svg)

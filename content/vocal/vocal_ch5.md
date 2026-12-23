@@ -113,6 +113,6 @@
 
 ## 延伸查證
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」對應的是聲道形狀改變，不是聲音在頭骨裡放大。PMID 32513553。
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測，是「亮」的來源之一。PMID 19434279。
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略不同，重點是找到自己站得穩又能呼吸的版本。PMID 32456837。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」對應的是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測，是「亮」的來源之一。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略不同，重點是找到自己站得穩又能呼吸的版本。[PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。

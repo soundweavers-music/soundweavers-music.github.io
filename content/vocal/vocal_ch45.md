@@ -77,6 +77,6 @@
 
 ## 延伸查證
 
-- **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* PMID: 26564579。一般歌唱者的顫音速率大約落在每秒五到七次；這是人聲疊起來容易融合的生理背景。
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* PMID: 25819162。belt 與中性唱法在聲壓、氣壓和共振峰策略上不同；和聲要的是後者那一側的參數。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* PMID: 33518476。胸聲、混聲、假聲在聲學參數上可區分，但界線是連續的——和聲常常落在中間那一段。
+- **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/)。一般歌唱者的顫音速率大約落在每秒五到七次；這是人聲疊起來容易融合的生理背景。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。belt 與中性唱法在聲壓、氣壓和共振峰策略上不同；和聲要的是後者那一側的參數。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。胸聲、混聲、假聲在聲學參數上可區分，但界線是連續的——和聲常常落在中間那一段。

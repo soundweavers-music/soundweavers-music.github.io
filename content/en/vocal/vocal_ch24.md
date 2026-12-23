@@ -109,9 +109,9 @@ The next step is chapter 25: mixed voice. The passaggio is the boundary; mixed v
 
 ## Further reading
 
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* The passaggio is where two closure states hand over, not one vocal fold turning into another. PMID 25235006.
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Chest, mixed and falsetto can be told apart by their parameters, but the boundaries are continuous. PMID 33518476.
-- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* The range profile is an objective measurement, not something you claim by feel. PMID 32402662.
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing in tune depends on hearing and on the feeling in the body; use the two together. PMID 12002886.
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* The passaggio is where two closure states hand over, not one vocal fold turning into another. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Chest, mixed and falsetto can be told apart by their parameters, but the boundaries are continuous. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
+- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* The range profile is an objective measurement, not something you claim by feel. [PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/).
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing in tune depends on hearing and on the feeling in the body; use the two together. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-24-7.svg)

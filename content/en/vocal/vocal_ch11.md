@@ -113,9 +113,9 @@ Next we take on the sections of a song: when to hold back and when to let go.
 
 ## Further reading
 
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. This is the theoretical basis for semi-occluded exercises such as lip trills, humming and straw phonation: add resistance behind the mouth and the vocal folds can vibrate at lower pressure. PMID 16671856.
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Modal voice and falsetto are two closure states of the same vocal folds, not two different pairs. PMID 25235006.
-- **Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study (2023).** *Journal of Voice.* Chest voice, mixed voice and falsetto compared on acoustic and aerodynamic measures: they can be told apart in measurement, but the boundaries are continuous. PMID 33518476.
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. This is the theoretical basis for semi-occluded exercises such as lip trills, humming and straw phonation: add resistance behind the mouth and the vocal folds can vibrate at lower pressure. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Modal voice and falsetto are two closure states of the same vocal folds, not two different pairs. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
+- **Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study (2023).** *Journal of Voice.* Chest voice, mixed voice and falsetto compared on acoustic and aerodynamic measures: they can be told apart in measurement, but the boundaries are continuous. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
 - **Titze, I. R. (1994).** *Principles of Voice Production.* Prentice Hall. The mechanics of vocal fold vibration and pitch (a textbook, no PMID).
 
 ![Key points from the further reading](/assets/vocal/en/kp-11-7.svg)

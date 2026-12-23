@@ -79,6 +79,6 @@
 
 ## 延伸查證
 
-- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* PMID: 39219861。心裡先聽見、先想像的能力，會實際影響唱出來的準確度——「先在腦中發生」不是玄學，是可以被測量的技能。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* PMID: 12002886。音準同時靠耳朵和身體感覺；這也解釋為什麼只想「感覺」而不給具體畫面時，控制會變粗。
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* PMID: 32456837。歌唱時的姿勢控制與平衡策略：身體狀態會直接影響發聲，不只是「心情」在影響聲音。
+- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。心裡先聽見、先想像的能力，會實際影響唱出來的準確度——「先在腦中發生」不是玄學，是可以被測量的技能。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時靠耳朵和身體感覺；這也解釋為什麼只想「感覺」而不給具體畫面時，控制會變粗。
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略：身體狀態會直接影響發聲，不只是「心情」在影響聲音。

@@ -112,6 +112,6 @@
 
 ## 延伸查證
 
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以用長期平均頻譜量測出來。PMID 19434279。
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 用電腦模型證明：會厭腔那一段的形狀，會影響高頻能量群集中與否。PMID 39218756。
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。PMID 32513553。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以用長期平均頻譜量測出來。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 用電腦模型證明：會厭腔那一段的形狀，會影響高頻能量群集中與否。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。

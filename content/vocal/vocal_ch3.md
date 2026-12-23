@@ -118,6 +118,6 @@
 
 ## 延伸查證
 
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹部肌肉在呼吸中的角色，也是「丹田」在解剖上大致對應的位置。PMID 30447797。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作；不同歌手用不同的軀幹策略達到同一結果，所以不必死背某種肚子用法。PMID 12269638。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、安排聲音休息的實證建議，練支撐之外的日常保養。PMID 19342952。
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹部肌肉在呼吸中的角色，也是「丹田」在解剖上大致對應的位置。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作；不同歌手用不同的軀幹策略達到同一結果，所以不必死背某種肚子用法。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、安排聲音休息的實證建議，練支撐之外的日常保養。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。

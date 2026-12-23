@@ -122,9 +122,9 @@
 
 ## 延伸查證
 
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 這篇是「彈唇、哼鳴、吸管發聲」這類半閉口練習的理論基礎：口腔後方增加阻力，聲帶可以用較低的壓力振動。PMID 16671856。
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 說明真音與假音是同一條聲帶的兩種閉合狀態，不是兩條不同的聲帶。PMID 25235006。
-- **Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study (2023).** *Journal of Voice.* 以聲學與氣動參數比較胸聲、混聲、假聲三種登記，量測上確實可以區分，但界線是連續的。PMID 33518476。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 這篇是「彈唇、哼鳴、吸管發聲」這類半閉口練習的理論基礎：口腔後方增加阻力，聲帶可以用較低的壓力振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 說明真音與假音是同一條聲帶的兩種閉合狀態，不是兩條不同的聲帶。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study (2023).** *Journal of Voice.* 以聲學與氣動參數比較胸聲、混聲、假聲三種登記，量測上確實可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
 - **Titze, I. R. (1994).** *Principles of Voice Production.* Prentice Hall. 聲帶振動與音高的力學基礎（教科書，沒有 PMID）。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-11-7.svg)

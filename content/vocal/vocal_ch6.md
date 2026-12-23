@@ -109,6 +109,6 @@
 
 ## 延伸查證
 
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 彈唇、哼鳴、吸管為什麼有效：口腔後方增加阻力，聲帶可用較低的壓力振動。PMID 16671856。
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 換音高時的「翻掉」是閉合方式的切換，不是換一條聲帶。PMID 25235006。
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管與共鳴管發聲對聲道與聲門功能的影響，和彈唇是同一類練習。PMID 23683806。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 彈唇、哼鳴、吸管為什麼有效：口腔後方增加阻力，聲帶可用較低的壓力振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 換音高時的「翻掉」是閉合方式的切換，不是換一條聲帶。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管與共鳴管發聲對聲道與聲門功能的影響，和彈唇是同一類練習。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。

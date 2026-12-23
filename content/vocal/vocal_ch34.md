@@ -104,6 +104,6 @@
 
 ## 延伸查證
 
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* PMID: 16301107。音量和音高增加時，頸肩與軀幹的動作會跟著改變；用力咬字時，代償會從脖子先出現。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* PMID: 12002886。歌唱控制同時依賴聽覺與身體感覺；咬字的位置感也是同一種動覺記憶。
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* PMID: 32456837。歌唱時的姿勢控制與平衡策略會影響上半身的穩定度；下巴與頸部的穩定不是獨立於全身的。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。音量和音高增加時，頸肩與軀幹的動作會跟著改變；用力咬字時，代償會從脖子先出現。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。歌唱控制同時依賴聽覺與身體感覺；咬字的位置感也是同一種動覺記憶。
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略會影響上半身的穩定度；下巴與頸部的穩定不是獨立於全身的。

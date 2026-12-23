@@ -121,6 +121,6 @@
 
 ## 延伸查證
 
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* belt 與中性唱法在呼吸、聲壓與共振峰策略上不同，不是同一個設定轉音量。PMID 25819162。
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 的四大模式（neutral／curbing／overdrive／belting）與教學可行性。PMID 37226281。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐沒有單一正確姿勢，不同歌手用不同軀幹策略達到投射。PMID 12269638。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* belt 與中性唱法在呼吸、聲壓與共振峰策略上不同，不是同一個設定轉音量。[PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 的四大模式（neutral／curbing／overdrive／belting）與教學可行性。[PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐沒有單一正確姿勢，不同歌手用不同軀幹策略達到投射。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。

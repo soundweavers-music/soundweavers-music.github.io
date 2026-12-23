@@ -81,6 +81,6 @@
 
 ## 延伸查證
 
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* PMID: 19342952。補水、避免清喉嚨、聲音休息的實證建議；休息不是感覺，是有具體做法的。
-- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* PMID: 19850446。訓練會改變顫音的速率與幅度，而且兩者是獨立參數——進步常常發生在你沒盯著看的地方。
-- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* PMID: 31531555。暖嗓與收操對長時間用聲者的效果；唱完之後的收操和唱之前的暖嗓一樣重要。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、聲音休息的實證建議；休息不是感覺，是有具體做法的。
+- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。訓練會改變顫音的速率與幅度，而且兩者是獨立參數——進步常常發生在你沒盯著看的地方。
+- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* [PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/)。暖嗓與收操對長時間用聲者的效果；唱完之後的收操和唱之前的暖嗓一樣重要。

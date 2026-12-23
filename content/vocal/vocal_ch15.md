@@ -123,6 +123,6 @@
 
 ## 延伸查證
 
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、聲音休息的實證建議。PMID 19342952。
-- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* 蒸氣與半閉口練習都能當早晨暖嗓，蒸氣是舒緩，不是治療。PMID 32988703。
-- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* 暖嗓與收操對長時間用聲者的效果。PMID 31531555。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、聲音休息的實證建議。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。
+- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* 蒸氣與半閉口練習都能當早晨暖嗓，蒸氣是舒緩，不是治療。[PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/)。
+- **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* 暖嗓與收操對長時間用聲者的效果。[PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/)。

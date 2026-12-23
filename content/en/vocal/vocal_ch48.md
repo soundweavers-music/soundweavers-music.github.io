@@ -67,9 +67,9 @@ Next chapter deals with something everyone meets: you practise to a certain poin
 
 ## Further reading
 
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Belt and neutral styles differ in sound pressure, air pressure and formant strategy: the difference between styles has a physical basis, not just a feel. PMID 25819162.
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not a single parameter but a combination of features; grabbing one of them and forcing it tends to cause injury. PMID 20236798.
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT's four modes and its teaching outcomes: a useful classification, not the only correct answer. PMID 37226281.
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* The three registers can be told apart acoustically, but the boundaries are continuous — so what you practise is sliding, not three switches. PMID 33518476.
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Belt and neutral styles differ in sound pressure, air pressure and formant strategy: the difference between styles has a physical basis, not just a feel. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not a single parameter but a combination of features; grabbing one of them and forcing it tends to cause injury. [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/).
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT's four modes and its teaching outcomes: a useful classification, not the only correct answer. [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/).
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* The three registers can be told apart acoustically, but the boundaries are continuous — so what you practise is sliding, not three switches. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-48-7.svg)

@@ -111,6 +111,6 @@
 
 ## 延伸查證
 
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 為什麼把長音做在吸管或半閉口狀態上會比較省力：口腔後方增加阻力，聲帶可用較低的壓力振動。PMID 16671856。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略；重點在氣流送得穩，不在姿勢像不像誰。PMID 12269638。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 長時間用聲時的補水與休息建議；氣流練習做多了，保養比硬撐重要。PMID 19342952。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 為什麼把長音做在吸管或半閉口狀態上會比較省力：口腔後方增加阻力，聲帶可用較低的壓力振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略；重點在氣流送得穩，不在姿勢像不像誰。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 長時間用聲時的補水與休息建議；氣流練習做多了，保養比硬撐重要。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。

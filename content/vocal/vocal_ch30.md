@@ -118,10 +118,10 @@
 
 ## 延伸查證
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 「頭腔共鳴」實際上是聲道形狀改變，不是聲音真的跑到頭骨裡。PMID 32513553。
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測。PMID 19434279。
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 咽部與會厭腔的形狀，會改變高頻能量集中的程度。PMID 39218756。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 哼鳴與吸管發聲為什麼能讓振動感更容易被感覺到。PMID 16671856。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 「頭腔共鳴」實際上是聲道形狀改變，不是聲音真的跑到頭骨裡。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 咽部與會厭腔的形狀，會改變高頻能量集中的程度。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 哼鳴與吸管發聲為什麼能讓振動感更容易被感覺到。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-30-7.svg)
 

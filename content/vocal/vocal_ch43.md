@@ -77,6 +77,6 @@
 
 ## 延伸查證
 
-- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* PMID: 26948385。外部回饋音量過大時，音準反而變差——監聽開太大不是聽得更準，是更不準。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* PMID: 12002886。音準同時依賴聽覺與身體感覺；戴耳機時這兩條路會衝突，所以會出現「聽得到卻唱不準」。
-- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* PMID: 39219861。回饋被改變時，能在心裡先「聽見」目標音的人表現較好——這就是錄音室最需要的預先想像。
+- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量過大時，音準反而變差——監聽開太大不是聽得更準，是更不準。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時依賴聽覺與身體感覺；戴耳機時這兩條路會衝突，所以會出現「聽得到卻唱不準」。
+- **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。回饋被改變時，能在心裡先「聽見」目標音的人表現較好——這就是錄音室最需要的預先想像。

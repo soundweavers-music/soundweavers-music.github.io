@@ -118,10 +118,10 @@
 
 ## 延伸查證
 
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 混聲與假聲在參數上可區分，關鍵之一在閉合與氣流的比例。PMID 33518476。
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 輕與重是兩套不同的氣壓與共振峰策略，不只是音量大小。PMID 25819162。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量改變時，聲道的共振調整是可量測的動作。PMID 32624371。
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 的 neutral 模式就是輕量、閉合仍清楚的類型。PMID 37226281。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 混聲與假聲在參數上可區分，關鍵之一在閉合與氣流的比例。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 輕與重是兩套不同的氣壓與共振峰策略，不只是音量大小。[PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量改變時，聲道的共振調整是可量測的動作。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 的 neutral 模式就是輕量、閉合仍清楚的類型。[PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-26-7.svg)
 

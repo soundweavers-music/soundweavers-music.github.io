@@ -109,11 +109,11 @@
 
 ## 延伸查證
 
-- **Han, J., & Morrison, R. (2023).** Quantification of False Vocal Fold Hyperfunction During Quiet Breathing in Muscle Tension Dysphonia. *The Laryngoscope.* 假聲帶在緊張、用力時向中線靠攏，是可觀察、可量測的現象，也與肌肉緊張性嗓音障礙相關。PMID 37314219。
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 真聲帶上方那一小段會厭腔的形狀，會改變高頻能量能不能被集中。PMID 39218756。
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音越高、越大聲，頸肩的代償活動越明顯。PMID 16301107。
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 聲帶閉合可以停在不同的穩定狀態，換聲區就是兩種狀態的交接。PMID 25235006。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 半閉口練習讓聲帶在較低的壓力下振動，喉部不必防禦性收縮。PMID 16671856。
+- **Han, J., & Morrison, R. (2023).** Quantification of False Vocal Fold Hyperfunction During Quiet Breathing in Muscle Tension Dysphonia. *The Laryngoscope.* 假聲帶在緊張、用力時向中線靠攏，是可觀察、可量測的現象，也與肌肉緊張性嗓音障礙相關。[PMID 37314219](https://pubmed.ncbi.nlm.nih.gov/37314219/)。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 真聲帶上方那一小段會厭腔的形狀，會改變高頻能量能不能被集中。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音越高、越大聲，頸肩的代償活動越明顯。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 聲帶閉合可以停在不同的穩定狀態，換聲區就是兩種狀態的交接。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 半閉口練習讓聲帶在較低的壓力下振動，喉部不必防禦性收縮。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-22-7.svg)
 

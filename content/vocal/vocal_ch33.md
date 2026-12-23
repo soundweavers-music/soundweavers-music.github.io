@@ -107,6 +107,6 @@
 
 ## 延伸查證
 
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* PMID: 32624371。聲道共鳴的調整是真實的動作，會反映在頻譜與音量上；換母音就是換這一組調整。
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* PMID: 32513553。內視鏡看到的「共鳴位置」其實是聲道形狀的變化，不是聲音跑到某個空腔裡。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. PMID: 16671856。半閉口（哼鳴、彈唇）為什麼能幫你維持連續氣流：口腔後方的阻力讓聲帶用較低的壓力工作。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。聲道共鳴的調整是真實的動作，會反映在頻譜與音量上；換母音就是換這一組調整。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。內視鏡看到的「共鳴位置」其實是聲道形狀的變化，不是聲音跑到某個空腔裡。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。半閉口（哼鳴、彈唇）為什麼能幫你維持連續氣流：口腔後方的阻力讓聲帶用較低的壓力工作。

@@ -109,9 +109,9 @@ Next is Chapter 31, which puts the four proportions — chest, pharynx, nasal ca
 
 ## Further reading
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* What is called head resonance is in fact a change in vocal tract shape, not sound reaching the skull. PMID 32513553.
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured. PMID 19434279.
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* The shape of the pharynx and the epilaryngeal cavity changes how tightly high-frequency energy gathers. PMID 39218756.
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why humming and straw phonation make the vibration easier to feel. PMID 16671856.
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* What is called head resonance is in fact a change in vocal tract shape, not sound reaching the skull. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured. [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* The shape of the pharynx and the epilaryngeal cavity changes how tightly high-frequency energy gathers. [PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/).
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why humming and straw phonation make the vibration easier to feel. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-30-7.svg)

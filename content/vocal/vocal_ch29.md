@@ -118,11 +118,11 @@
 
 ## 延伸查證
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 「頭腔共鳴」實際上是聲道形狀改變，不是聲音真的跑到頭骨裡。PMID 32513553。
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 量測氣泡音對軟顎—咽部關閉的影響。PMID 27096021。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 哼鳴這類半閉口練習為什麼能讓你更容易感覺到臉上的振動。PMID 16671856。
-- **Austin, S. F. (1997).** Movement of the velum during speech and singing in classically trained singers. *Journal of Voice.* 受訓歌手在說話與歌唱時，軟顎動作的模式不同；「把它變成可控制」有觀察依據。PMID 9181545。
-- **Birch, P., & Gümoes, B. (2002).** Velum behavior in professional classic operatic singing. *Journal of Voice.* 專業歌劇歌手的軟顎位置與鼻音比例，會隨音高與母音調整。PMID 12002888。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 「頭腔共鳴」實際上是聲道形狀改變，不是聲音真的跑到頭骨裡。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 量測氣泡音對軟顎—咽部關閉的影響。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 哼鳴這類半閉口練習為什麼能讓你更容易感覺到臉上的振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+- **Austin, S. F. (1997).** Movement of the velum during speech and singing in classically trained singers. *Journal of Voice.* 受訓歌手在說話與歌唱時，軟顎動作的模式不同；「把它變成可控制」有觀察依據。[PMID 9181545](https://pubmed.ncbi.nlm.nih.gov/9181545/)。
+- **Birch, P., & Gümoes, B. (2002).** Velum behavior in professional classic operatic singing. *Journal of Voice.* 專業歌劇歌手的軟顎位置與鼻音比例，會隨音高與母音調整。[PMID 12002888](https://pubmed.ncbi.nlm.nih.gov/12002888/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-29-7.svg)
 

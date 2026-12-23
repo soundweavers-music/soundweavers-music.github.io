@@ -97,9 +97,9 @@ The next step is chapters 26 and 27, which refine the head-leaning end and the c
 
 ## Further reading
 
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* The three registers can be told apart by acoustic and aerodynamic parameters, but the boundaries are continuous. PMID 33518476.
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Mixed voice is not a third vocal organ; it is a ratio between two closure states. PMID 25235006.
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT divides singing timbre into four modes, and the difference between them is the ratio of metal to weight. PMID 37226281.
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Sing the same line in different styles and the air pressure and formant strategy change with them. PMID 25819162.
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* The three registers can be told apart by acoustic and aerodynamic parameters, but the boundaries are continuous. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Mixed voice is not a third vocal organ; it is a ratio between two closure states. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT divides singing timbre into four modes, and the difference between them is the ratio of metal to weight. [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/).
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Sing the same line in different styles and the air pressure and formant strategy change with them. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-25-7.svg)

@@ -108,6 +108,6 @@
 
 ## 延伸查證
 
-- **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* PMID: 26564579。一般歌唱者的顫音速率大約落在每秒 5–7 次；速率與幅度是兩個獨立的參數。
-- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* PMID: 19850446。經過訓練，顫音的速率與幅度都會改變——它不是固定的天賦。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. PMID: 16671856。彈唇、哼鳴、吸管發聲為什麼能讓聲帶在較低壓力下工作；這是練直音與穩定氣流的基礎。
+- **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/)。一般歌唱者的顫音速率大約落在每秒 5–7 次；速率與幅度是兩個獨立的參數。
+- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。經過訓練，顫音的速率與幅度都會改變——它不是固定的天賦。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。彈唇、哼鳴、吸管發聲為什麼能讓聲帶在較低壓力下工作；這是練直音與穩定氣流的基礎。

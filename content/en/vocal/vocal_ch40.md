@@ -105,9 +105,9 @@ Next chapter is about something more abstract: how to actually get into the pict
 
 ## Further reading
 
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action, and different singers reach the same result with different trunk strategies; the way you breathe can be the same, you don't have to copy anyone wholesale. PMID 12269638.
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the lower abdomen and the pelvic floor in breathing; a small inhale lets the air drop here instead of stopping in the chest. PMID 30447797.
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing and scheduling voice rest. PMID 19342952.
-- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* Steam and semi-occluded exercises work as a morning warm-up; steam is soothing, not a treatment. PMID 32988703.
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action, and different singers reach the same result with different trunk strategies; the way you breathe can be the same, you don't have to copy anyone wholesale. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the lower abdomen and the pelvic floor in breathing; a small inhale lets the air drop here instead of stopping in the chest. [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing and scheduling voice rest. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
+- **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* Steam and semi-occluded exercises work as a morning warm-up; steam is soothing, not a treatment. [PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-40-7.svg)

@@ -77,6 +77,6 @@
 
 ## 延伸查證
 
-- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* PMID: 26948385。外部回饋音量太大時，音準反而變差——台上把監聽或耳機開得太大，是走音常見的原因。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* PMID: 12002886。音準同時靠聽覺與身體感覺；麥克風改變了你聽到的比例，所以你必須重新校準。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* PMID: 32624371。唱得更大聲時，聲道的共鳴調整是可量測的動作——這也說明「靠近唱」和「用力唱」不能混為一談。
+- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量太大時，音準反而變差——台上把監聽或耳機開得太大，是走音常見的原因。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時靠聽覺與身體感覺；麥克風改變了你聽到的比例，所以你必須重新校準。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。唱得更大聲時，聲道的共鳴調整是可量測的動作——這也說明「靠近唱」和「用力唱」不能混為一談。

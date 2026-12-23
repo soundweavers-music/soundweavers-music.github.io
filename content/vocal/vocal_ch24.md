@@ -118,10 +118,10 @@
 
 ## 延伸查證
 
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 換聲區是兩種閉合狀態交接的地方，不是一條聲帶換成另一條。PMID 25235006。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 胸聲、混聲、假聲在參數上可以區分，但界線是連續的。PMID 33518476。
-- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* 音域圖是客觀量測，不是憑感覺說「我唱得到」。PMID 32402662。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* 音準同時依賴聽覺與身體感覺，兩者要一起用。PMID 12002886。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 換聲區是兩種閉合狀態交接的地方，不是一條聲帶換成另一條。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 胸聲、混聲、假聲在參數上可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
+- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* 音域圖是客觀量測，不是憑感覺說「我唱得到」。[PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/)。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* 音準同時依賴聽覺與身體感覺，兩者要一起用。[PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-24-7.svg)
 

@@ -689,6 +689,7 @@ def site_footer(page_path):
     return f"""  <footer class="site-footer">
     <div class="footer-inner">
       <span>世界聲音 — 世界樂器、音樂教學、線上編曲軟體</span>
+      <span class="footer-links"><a href="{resolve_url(page_path, '/instruments/')}">樂器百科</a> · <a href="{resolve_url(page_path, '/learn/')}">課程</a> · <a href="{resolve_url(page_path, '/tools/')}">工具</a> · <a href="{resolve_url(page_path, '/about/')}">關於</a> · <a href="{resolve_url(page_path, '/contact/')}">聯絡</a></span>
       <span>作者：<a href="https://www.youtube.com/@NextDoorSoundWeavers/" target="_blank" rel="noopener">隔壁織音人</a></span>
     </div>
   </footer>
@@ -1311,10 +1312,20 @@ def build_detail_pages(instruments):
             f'<meta property="og:type" content="article">',
             article_tags if article_tags else "",
         ]))
-        related_pool = [i for i in by_category[item["category"]] if i["slug"] != item["slug"]]
+        # 同類推薦：先看樂器家族，再看子分類，最後才用主分類補滿；
+        # 同分時以 slug 種子決定順序，每個頁面的推薦固定不跳動。
         seed = int(hashlib.md5(item["slug"].encode()).hexdigest(), 16)
+        related_pool = [i for i in instruments if i["slug"] != item["slug"]]
         random.Random(seed).shuffle(related_pool)
-        related = related_pool[:4]
+
+        def related_score(candidate):
+            return (
+                (3 if candidate.get("family") and candidate.get("family") == item.get("family") else 0)
+                + (2 if candidate.get("subcategory") and candidate.get("subcategory") == item.get("subcategory") else 0)
+                + (1 if candidate.get("category") == item["category"] else 0)
+            )
+
+        related = sorted(related_pool, key=related_score, reverse=True)[:4]
         related_html = ""
         if related:
             related_cards = "\n".join(card(r) for r in related)
@@ -2337,6 +2348,8 @@ if (dropdownResults) {{
       if (select) select.value = '';
     }}
     try {{ localStorage.removeItem('wmi_filters'); }} catch(e) {{}}
+    if (input) input.value = '';
+    if (results) results.replaceChildren();
     renderDropdownResults();
   }});
   renderDropdownResults();

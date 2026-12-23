@@ -63,6 +63,6 @@ Next chapter records harmony: the lead vocal is already there, and you have to l
 
 ## Further reading
 
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers reach the same result with different torso strategies — so on a punch-in you copy your own set, not someone else's. PMID 12269638.
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Postural control and balance strategies in singing: posture is an anchor you can repeat, a feeling is not. PMID 32456837.
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Pitch relies on hearing and on body sensation at once; on a punch-in you have to rebuild both, and rebuilding only one leaves a join. PMID 12002886.
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers reach the same result with different torso strategies — so on a punch-in you copy your own set, not someone else's. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Postural control and balance strategies in singing: posture is an anchor you can repeat, a feeling is not. [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/).
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Pitch relies on hearing and on body sensation at once; on a punch-in you have to rebuild both, and rebuilding only one leaves a join. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).

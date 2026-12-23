@@ -107,10 +107,10 @@
 
 ## 延伸查證
 
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* PMID: 32513553。古典唱法裡的「頭腔共鳴」與 imposto，內視鏡看到的是聲道形狀改變，不是聲音跑進頭骨。
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* PMID: 19434279。歌手共振峰（約 2.8–3.2 kHz 的能量群）可以用長期平均頻譜量到。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* PMID: 32624371。音量改變時，聲道共鳴的調整是可量測的動作，不只是「感覺比較亮」。
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* PMID: 25819162。同一段旋律，belt 與中性唱法的氣壓、聲壓與共振峰策略不同，音色是整套參數，不是單一開關。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。古典唱法裡的「頭腔共鳴」與 imposto，內視鏡看到的是聲道形狀改變，不是聲音跑進頭骨。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。歌手共振峰（約 2.8–3.2 kHz 的能量群）可以用長期平均頻譜量到。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。音量改變時，聲道共鳴的調整是可量測的動作，不只是「感覺比較亮」。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。同一段旋律，belt 與中性唱法的氣壓、聲壓與共振峰策略不同，音色是整套參數，不是單一開關。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-31-7.svg)
 

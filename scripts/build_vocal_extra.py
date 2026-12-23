@@ -526,6 +526,7 @@ def site_footer_en(page_path):
     return f"""  <footer class="site-footer">
     <div class="footer-inner">
       <span>World Sound — world instruments, music courses, and a browser DAW</span>
+      <span class="footer-links"><a href="{resolve_url(page_path, '/en/instruments/')}">Instruments</a> · <a href="{resolve_url(page_path, '/en/learn/')}">Courses</a> · <a href="{resolve_url(page_path, '/en/tools/')}">Tools</a> · <a href="{resolve_url(page_path, '/en/about/')}">About</a> · <a href="{resolve_url(page_path, '/en/contact/')}">Contact</a></span>
       <span>By <a href="https://www.youtube.com/@NextDoorSoundWeavers/" target="_blank" rel="noopener">Next Door Sound Weavers</a></span>
     </div>
   </footer>"""

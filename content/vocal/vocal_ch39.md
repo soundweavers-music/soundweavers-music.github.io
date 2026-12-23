@@ -113,10 +113,10 @@
 
 ## 延伸查證
 
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* PMID: 27096021。氣泡音是低張力、低頻的振動，對嗓音與共鳴有可量測的影響。
-- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* PMID: 31708370。氣泡音有呼氣與吸氣兩個方向，兩者在治療與歌唱教學上都有用途。
-- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* PMID: 32513553。所謂的「共鳴位置」其實是聲道形狀的改變；哭腔的往前上方，也是同一種調整。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* PMID: 19342952。補水、避免清喉嚨、安排聲音休息，是專業用聲者的基本保養。
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* [PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。氣泡音是低張力、低頻的振動，對嗓音與共鳴有可量測的影響。
+- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* [PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/)。氣泡音有呼氣與吸氣兩個方向，兩者在治療與歌唱教學上都有用途。
+- **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。所謂的「共鳴位置」其實是聲道形狀的改變；哭腔的往前上方，也是同一種調整。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、安排聲音休息，是專業用聲者的基本保養。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-39-7.svg)
 

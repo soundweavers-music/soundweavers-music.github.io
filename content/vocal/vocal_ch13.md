@@ -111,6 +111,6 @@
 
 ## 延伸查證
 
-- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* 音域圖是標準化的客觀量測，不是憑感覺說「我唱得到」。PMID 32402662。
-- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* 音準同時依賴聽覺與身體感覺；戴耳機或監聽比例改變時，兩者會衝突。PMID 12002886。
-- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* 外部回饋音量太大，音準反而變差。PMID 26948385。
+- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* 音域圖是標準化的客觀量測，不是憑感覺說「我唱得到」。[PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/)。
+- **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* 音準同時依賴聽覺與身體感覺；戴耳機或監聽比例改變時，兩者會衝突。[PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。
+- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* 外部回饋音量太大，音準反而變差。[PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。

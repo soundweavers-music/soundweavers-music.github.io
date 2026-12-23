@@ -125,6 +125,6 @@
 
 ## 延伸查證
 
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 聲帶的閉合有兩種穩定狀態，換聲區是兩種狀態交接的地方。PMID 25235006。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 胸聲、混聲、假聲在聲學與氣動參數上可以區分，但界線是連續的。PMID 33518476。
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加，那是代償。PMID 16301107。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 聲帶的閉合有兩種穩定狀態，換聲區是兩種狀態交接的地方。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 胸聲、混聲、假聲在聲學與氣動參數上可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加，那是代償。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。

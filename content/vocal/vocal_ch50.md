@@ -79,6 +79,6 @@
 
 ## 延伸查證
 
-- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* PMID: 32402662。音域圖是客觀量測，不是憑感覺；畫一次就知道自己的黃金區在哪。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* PMID: 19342952。補水、避免清喉嚨、聲音休息的實證建議；特色不能建立在每天磨聲帶的動作上。
-- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* PMID: 19850446。顫音的速率與幅度是可以被訓練改變的獨立參數——你以為的「天生音色」，有一部分其實是習慣。
+- **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* [PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/)。音域圖是客觀量測，不是憑感覺；畫一次就知道自己的黃金區在哪。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、聲音休息的實證建議；特色不能建立在每天磨聲帶的動作上。
+- **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。顫音的速率與幅度是可以被訓練改變的獨立參數——你以為的「天生音色」，有一部分其實是習慣。

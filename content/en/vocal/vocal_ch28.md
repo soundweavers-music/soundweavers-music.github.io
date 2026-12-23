@@ -109,9 +109,9 @@ Next is Chapter 29: the soft palate. Together with the pharynx it gives you most
 
 ## Further reading
 
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured. PMID 19434279.
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* A small epilaryngeal cavity (a narrowed pharynx) concentrates high-frequency energy. PMID 39218756.
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* Adjusting vocal tract resonance is a measurable action, not just a feeling. PMID 32624371.
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* With a tube adding resistance in the mouth, vocal tract and glottal function both change, the same kind of impedance adjustment as narrowing the pharynx. PMID 23683806.
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured. [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* A small epilaryngeal cavity (a narrowed pharynx) concentrates high-frequency energy. [PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/).
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* Adjusting vocal tract resonance is a measurable action, not just a feeling. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* With a tube adding resistance in the mouth, vocal tract and glottal function both change, the same kind of impedance adjustment as narrowing the pharynx. [PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-28-7.svg)

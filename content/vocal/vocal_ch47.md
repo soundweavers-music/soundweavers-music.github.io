@@ -81,6 +81,6 @@
 
 ## 延伸查證
 
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* PMID: 16301107。越大聲、越高音，頸肩的肌肉活動越明顯——那是代償，不是支撐。
-- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* PMID: 26948385。外部回饋音量太大時音準反而變差；台上把監聽開爆，是走音的常見來源。
-- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* PMID: 32456837。歌唱時的姿勢控制與平衡策略；膝蓋微彎、重心可移，是可以用來對抗緊張的具體變數。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。越大聲、越高音，頸肩的肌肉活動越明顯——那是代償，不是支撐。
+- **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量太大時音準反而變差；台上把監聽開爆，是走音的常見來源。
+- **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略；膝蓋微彎、重心可移，是可以用來對抗緊張的具體變數。

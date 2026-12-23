@@ -118,10 +118,10 @@
 
 ## 延伸查證
 
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 厚而有力的高音，氣壓與共振峰策略都和中性唱法不同。PMID 25819162。
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt 不是單一參數，是多項特徵的組合。PMID 20236798。
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 把有力的高音分成 overdrive 與 belting 兩種模式，差別在金屬感與音域。PMID 37226281。
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的代償活動越明顯；爆發力不該長在脖子上。PMID 16301107。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 厚而有力的高音，氣壓與共振峰策略都和中性唱法不同。[PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt 不是單一參數，是多項特徵的組合。[PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/)。
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 把有力的高音分成 overdrive 與 belting 兩種模式，差別在金屬感與音域。[PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的代償活動越明顯；爆發力不該長在脖子上。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-27-7.svg)
 

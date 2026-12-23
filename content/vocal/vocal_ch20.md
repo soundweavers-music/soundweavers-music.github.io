@@ -114,10 +114,10 @@
 
 ## 延伸查證
 
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 口腔後方增加阻力後，聲帶可以用較低的壓力振動，對閉合過緊的人特別有用。PMID 16671856。
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管與共鳴管發聲會改變聲道與聲門功能，是量測得到的。PMID 23683806。
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音是低張力、低氣壓下的振動，可以當作放鬆閉合的練習。PMID 27096021。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 不同登記在氣動與聲學參數上可以區分，但界線連續，閉合是滑動的。PMID 33518476。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 口腔後方增加阻力後，聲帶可以用較低的壓力振動，對閉合過緊的人特別有用。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管與共鳴管發聲會改變聲道與聲門功能，是量測得到的。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音是低張力、低氣壓下的振動，可以當作放鬆閉合的練習。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 不同登記在氣動與聲學參數上可以區分，但界線連續，閉合是滑動的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-20-7.svg)
 

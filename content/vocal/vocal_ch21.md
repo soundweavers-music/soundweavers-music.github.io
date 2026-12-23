@@ -109,10 +109,10 @@
 
 ## 延伸查證
 
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 真音與假音是同一條聲帶的兩種閉合狀態，不是兩條不同的聲帶。PMID 25235006。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 三種登記在聲學與氣動參數上可以區分，但界線是連續的。PMID 33518476。
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音越高、越大聲，頸肩的代償活動越明顯。PMID 16301107。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 彈唇、哼鳴這類半閉口練習為什麼能讓聲帶在較低的壓力下振動。PMID 16671856。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 真音與假音是同一條聲帶的兩種閉合狀態，不是兩條不同的聲帶。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 三種登記在聲學與氣動參數上可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音越高、越大聲，頸肩的代償活動越明顯。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 彈唇、哼鳴這類半閉口練習為什麼能讓聲帶在較低的壓力下振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-21-7.svg)
 

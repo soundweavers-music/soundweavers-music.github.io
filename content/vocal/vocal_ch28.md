@@ -118,10 +118,10 @@
 
 ## 延伸查證
 
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測。PMID 19434279。
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 小體積的會厭腔（咽部收窄）能集中高頻能量。PMID 39218756。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 聲道共鳴的調整是可量測的動作，不只是「感覺」。PMID 32624371。
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 用管子製造口腔阻力時，聲道與聲門功能會跟著改變——和收窄咽腔是同一類的阻抗調整。PMID 23683806。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 小體積的會厭腔（咽部收窄）能集中高頻能量。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 聲道共鳴的調整是可量測的動作，不只是「感覺」。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 用管子製造口腔阻力時，聲道與聲門功能會跟著改變——和收窄咽腔是同一類的阻抗調整。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-28-7.svg)
 

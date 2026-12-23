@@ -107,6 +107,6 @@
 
 ## 延伸查證
 
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音量與音高上升時，頸肩肌肉的活動會跟著改變，這是代償的實測依據。PMID 16301107。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 量測歌手投射聲音時的軀幹動作，發現支撐不是單一固定動作，不同歌手用不同策略達到同一結果。PMID 12269638。
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 下腹與骨盆底在呼吸時的角色，也是「丹田」在解剖上大致對應的位置。PMID 30447797。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音量與音高上升時，頸肩肌肉的活動會跟著改變，這是代償的實測依據。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 量測歌手投射聲音時的軀幹動作，發現支撐不是單一固定動作，不同歌手用不同策略達到同一結果。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 下腹與骨盆底在呼吸時的角色，也是「丹田」在解剖上大致對應的位置。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。

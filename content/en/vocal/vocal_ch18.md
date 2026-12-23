@@ -115,6 +115,6 @@ Next chapter deals with the vocal folds themselves: why some people crack on hig
 
 ## Further reading
 
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The pelvic floor and the deep abdominal muscles take part in the stability of breathing: the anatomical counterpart of what is called the "dantian". PMID 30447797.
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not one action; different singers reach the same result with different torso strategies. PMID 12269638.
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, the vocal tract's resonance adjustments are a measurable action, not just a feeling. PMID 32624371.
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The pelvic floor and the deep abdominal muscles take part in the stability of breathing: the anatomical counterpart of what is called the "dantian". [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not one action; different singers reach the same result with different torso strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, the vocal tract's resonance adjustments are a measurable action, not just a feeling. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).

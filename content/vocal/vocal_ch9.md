@@ -125,6 +125,6 @@
 
 ## 延伸查證
 
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音（vocal fry）對嗓音與共鳴的立即影響，是低張力振動的實測。PMID 27096021。
-- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* 氣泡音有呼氣與吸氣兩個方向，兩者在治療與歌唱教學上的用途不同。PMID 31708370。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 聲道共鳴的調整是可量測的動作；厚度來自形狀與能量分布，不是力氣。PMID 32624371。
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音（vocal fry）對嗓音與共鳴的立即影響，是低張力振動的實測。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
+- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* 氣泡音有呼氣與吸氣兩個方向，兩者在治療與歌唱教學上的用途不同。[PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/)。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 聲道共鳴的調整是可量測的動作；厚度來自形狀與能量分布，不是力氣。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。

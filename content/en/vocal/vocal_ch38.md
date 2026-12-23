@@ -97,6 +97,6 @@ Next chapter moves the camera in: if the verse is that small, how do you make it
 
 ## Further reading
 
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not a single parameter but a combination of features; "singing big" is not the same as turning the volume up. PMID 20236798.
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume increases, the adjustment of vocal tract resonance is a measurable action, not only a subjective sensation. PMID 32624371.
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action, and different singers reach the same result with different trunk strategies. That is also why there can be several ways to drive a chorus. PMID 12269638.
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not a single parameter but a combination of features; "singing big" is not the same as turning the volume up. [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/).
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume increases, the adjustment of vocal tract resonance is a measurable action, not only a subjective sensation. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action, and different singers reach the same result with different trunk strategies. That is also why there can be several ways to drive a chorus. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).

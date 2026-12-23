@@ -109,9 +109,9 @@ Next is Chapter 28, which pulls the focus in the pharynx out and trains it on it
 
 ## Further reading
 
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* A thick, powerful high note differs from neutral singing in both air pressure and formant strategy. PMID 25819162.
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not one parameter but a combination of several features. PMID 20236798.
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT divides the powerful high note into two modes, overdrive and belting, differing in metal and in range. PMID 37226281.
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you sing, the more obvious the compensating activity in neck and shoulders; punch should not be grown in the neck. PMID 16301107.
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* A thick, powerful high note differs from neutral singing in both air pressure and formant strategy. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not one parameter but a combination of several features. [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/).
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT divides the powerful high note into two modes, overdrive and belting, differing in metal and in range. [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/).
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you sing, the more obvious the compensating activity in neck and shoulders; punch should not be grown in the neck. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-27-7.svg)

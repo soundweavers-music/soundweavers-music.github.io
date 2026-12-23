@@ -124,6 +124,6 @@
 
 ## 延伸查證
 
-- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹肌參與呼吸時的穩定，是「丹田」的解剖對應。PMID 30447797。
-- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同軀幹策略達到同樣結果。PMID 12269638。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的動作，不只是一個「感覺」。PMID 32624371。
+- **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹肌參與呼吸時的穩定，是「丹田」的解剖對應。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
+- **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同軀幹策略達到同樣結果。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的動作，不只是一個「感覺」。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。

@@ -109,9 +109,9 @@ The next step is chapter 27, working up the other end: a high note with power th
 
 ## Further reading
 
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Mixed voice and falsetto can be told apart by their parameters, and one of the keys is the ratio of closure to airflow. PMID 33518476.
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Light and heavy are two different strategies of air pressure and formant tuning, not just a difference in volume. PMID 25819162.
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, the vocal tract's resonance adjustments are a measurable action. PMID 32624371.
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT's neutral mode is exactly the light kind, with closure still clear. PMID 37226281.
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Mixed voice and falsetto can be told apart by their parameters, and one of the keys is the ratio of closure to airflow. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Light and heavy are two different strategies of air pressure and formant tuning, not just a difference in volume. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, the vocal tract's resonance adjustments are a measurable action. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT's neutral mode is exactly the light kind, with closure still clear. [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/).
 
 ![Key points from the further reading](/assets/vocal/en/kp-26-7.svg)

@@ -113,10 +113,10 @@
 
 ## 延伸查證
 
-- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* PMID: 39218756。小體積的會厭腔能集中歌手共振峰的能量群；咽腔形狀會直接改變高頻輸出。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. PMID: 16671856。聲道的窄化與阻力，會直接影響聲帶振動所需的壓力。
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* PMID: 23683806。用共鳴管與吸管發聲時，聲道與聲門功能會改變；練完之後的變化也被量到。
-- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* PMID: 16301107。唱得越大聲、越高，頸肩肌肉越容易代償；這也是「集中練成夾」時第一個出現的訊號。
+- **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* [PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。小體積的會厭腔能集中歌手共振峰的能量群；咽腔形狀會直接改變高頻輸出。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。聲道的窄化與阻力，會直接影響聲帶振動所需的壓力。
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* [PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。用共鳴管與吸管發聲時，聲道與聲門功能會改變；練完之後的變化也被量到。
+- **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。唱得越大聲、越高，頸肩肌肉越容易代償；這也是「集中練成夾」時第一個出現的訊號。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-32-7.svg)
 

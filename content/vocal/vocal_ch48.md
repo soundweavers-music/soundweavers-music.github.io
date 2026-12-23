@@ -83,10 +83,10 @@
 
 ## 延伸查證
 
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* PMID: 25819162。belt 與中性唱法在聲壓、氣壓與共振峰策略上不同：曲風的差別有物理基礎，不只是「感覺」。
-- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* PMID: 20236798。belt 不是單一參數，是多項特徵的組合；只抓其中一項硬做，容易受傷。
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* PMID: 37226281。CVT 的四大模式與教學成效：一套好用的分類法，不是唯一的正解。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* PMID: 33518476。三種登記在聲學上可區分，但界線是連續的——所以你練的是滑動，不是三個開關。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。belt 與中性唱法在聲壓、氣壓與共振峰策略上不同：曲風的差別有物理基礎，不只是「感覺」。
+- **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/)。belt 不是單一參數，是多項特徵的組合；只抓其中一項硬做，容易受傷。
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。CVT 的四大模式與教學成效：一套好用的分類法，不是唯一的正解。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。三種登記在聲學上可區分，但界線是連續的——所以你練的是滑動，不是三個開關。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-48-7.svg)
 

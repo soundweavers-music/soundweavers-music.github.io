@@ -116,10 +116,10 @@
 
 ## 延伸查證
 
-- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 量測氣泡音對嗓音與軟顎—咽部關閉的影響。PMID 27096021。
-- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* 氣泡音有呼氣與吸氣兩個方向，兩者都被用在治療與歌唱教學上。PMID 31708370。
-- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、聲音休息的實證建議。PMID 19342952。
-- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 氣流與口腔阻力怎麼改變聲帶的工作條件。PMID 16671856。
+- **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 量測氣泡音對嗓音與軟顎—咽部關閉的影響。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
+- **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* 氣泡音有呼氣與吸氣兩個方向，兩者都被用在治療與歌唱教學上。[PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/)。
+- **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、聲音休息的實證建議。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。
+- **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 氣流與口腔阻力怎麼改變聲帶的工作條件。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-23-7.svg)
 

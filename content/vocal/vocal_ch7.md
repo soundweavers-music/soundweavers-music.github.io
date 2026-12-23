@@ -111,6 +111,6 @@
 
 ## 延伸查證
 
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量增加時，聲道共鳴的調整是可量測的動作，不只是「感覺」；改的是形狀，不是力氣。PMID 32624371。
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 母音與聲道形狀會改變高頻能量群（歌手共振峰約在 2.8–3.2 kHz 附近）。PMID 19434279。
-- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管發聲對聲道與聲門的影響；拿它檢查母音線條有沒有斷，很好用。PMID 23683806。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量增加時，聲道共鳴的調整是可量測的動作，不只是「感覺」；改的是形狀，不是力氣。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 母音與聲道形狀會改變高頻能量群（歌手共振峰約在 2.8–3.2 kHz 附近）。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
+- **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管發聲對聲道與聲門的影響；拿它檢查母音線條有沒有斷，很好用。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。

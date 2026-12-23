@@ -106,10 +106,10 @@
 
 ## 延伸查證
 
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 三種登記在聲學與氣動參數上可以區分，但界線是連續的。PMID 33518476。
-- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 混聲不是第三種發聲器官，是兩種閉合狀態之間的比例。PMID 25235006。
-- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 把歌唱音色分成四種模式，每種模式的差別在於金屬感與重量的比例。PMID 37226281。
-- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 同一句話用不同風格唱，氣壓與共振峰策略會跟著改變。PMID 25819162。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 三種登記在聲學與氣動參數上可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
+- **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 混聲不是第三種發聲器官，是兩種閉合狀態之間的比例。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
+- **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 把歌唱音色分成四種模式，每種模式的差別在於金屬感與重量的比例。[PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。
+- **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* 同一句話用不同風格唱，氣壓與共振峰策略會跟著改變。[PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。
 
 ![延伸查證的重點整理](../../assets/vocal/kp-25-7.svg)
 

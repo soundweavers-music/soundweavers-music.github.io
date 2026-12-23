@@ -79,6 +79,6 @@
 
 ## 延伸查證
 
-- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* PMID: 19434279。歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測；這是人聲穿得過伴奏的物理依據。
-- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* PMID: 32624371。音量增加時，共鳴的調整是可量測的動作；唱大聲而聲音變刺，通常是這裡沒做。
-- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* PMID: 33518476。三種登記在聲學與氣動參數上可區分，界線是連續的；選哪一種會直接決定這一軌好不好混。
+- **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測；這是人聲穿得過伴奏的物理依據。
+- **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。音量增加時，共鳴的調整是可量測的動作；唱大聲而聲音變刺，通常是這裡沒做。
+- **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。三種登記在聲學與氣動參數上可區分，界線是連續的；選哪一種會直接決定這一軌好不好混。
