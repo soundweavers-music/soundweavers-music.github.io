@@ -2921,7 +2921,7 @@ def discography_section(page_path: Path) -> str:
             cover_html = (f'<img src="{resolve_url(page_path, f"/assets/brand/albums/{cover_file}")}" '
                           f'alt="《{title}》專輯封面" width="480" height="480" loading="lazy" decoding="async">')
         else:
-            cover_html = '<span class="album-cover-pending">封面待補</span>'
+            cover_html = '<span class="album-cover album-cover-pending" aria-hidden="true"></span>'
         # 還沒上架的專輯沒有連結可指，就不要包成 <a>：about:blank 會讓連結檢查
         # 抓到一個壞連結，按下去也是一片空白。只上架 KKBOX 的專輯（近年新作常常先
         # 上 KKBOX、Apple Music 還沒開賣）封面就指向 KKBOX，不然點了沒反應。
@@ -2943,7 +2943,7 @@ def discography_section(page_path: Path) -> str:
             links.append(f'<a class="album-link is-kkbox" href="https://www.kkbox.com/tw/tc/album/{kkbox_id}" target="_blank" rel="noopener">KKBOX</a>')
         if spotify_id:
             links.append(f'<a class="album-link is-spotify" href="https://open.spotify.com/album/{spotify_id}" target="_blank" rel="noopener">Spotify</a>')
-        links_html = ('<p class="album-links">' + "".join(links) + '</p>') if links else                      '<p class="album-meta">平台連結上架後補上</p>'
+        links_html = ('<p class="album-links">' + "".join(links) + '</p>') if links else ''
         tl = a.get("tracklist") or []
         track_html = (f'<details class="album-tracks"><summary>曲目 {len(tl)} 首</summary><ol>'
                       + "".join(f"<li>{escape(t)}</li>" for t in tl) + '</ol></details>') if tl else ""
