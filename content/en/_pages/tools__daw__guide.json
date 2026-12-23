@@ -1059,7 +1059,6 @@
  "只用來下載": "for downloading only",
  "AI 模型，例如 AI 作曲；第一次使用時才會下載）。瀏覽器會擋下對": "AI models, for example AI composition, which are downloaded only the first time you use them). The browser blocks",
  "的連線。本站是純靜態網站（只有檔案，沒有會執行的伺服器程式），頁面裡也沒有任何上傳檔案的程式；Hugging Face 的模型網址只能下載、不能寫入。所以不是「我們承諾不上傳」，而是": " connections. This site is a pure static site (files only, with no server program that runs), and there is no code on the page to upload files; Hugging Face's model URLs can only be downloaded from and never written to. So it is not “we promise not to upload”; it is that",
- "次打開空白專案時，會先問你要做什麼，並把軌道配好（只問一次；之後可以從軌道空白處右鍵叫回來）：": "The first time you open a blank project, it asks what you want to do and sets the tracks up for you (it only asks once; you can bring the menu back later by right-clicking an empty spot in the track area):",
  "情境": "Scenario",
  "幫你建立的東西": "What it sets up for you",
  "兩條音訊軌：「主唱」（已按 R 錄音待命）與「伴奏」；開啟預備拍": "Two audio tracks: “Lead vocal” (already armed with R for recording) and “Accompaniment”; the count-in is switched on",
@@ -1309,5 +1308,6 @@
  "換風格＝換編制": "A new style means new instrumentation",
  "：每個風格各自指定六個聲部用什麼樂器（華語抒情是平台鋼琴＋古典吉他，City Pop 是 Rhodes＋清音電吉他，Funk 是放克 Clav＋擊弦貝斯＋放克刷弦，中國風是古箏／琵琶／二胡／笛）。你在聲部列自己挑過音色的聲部，換風格時不會被蓋掉。": ": each style specifies which instrument each of the six voices uses (C-pop ballad is grand piano + classical guitar, City Pop is Rhodes + clean electric guitar, Funk is funky Clav + slap bass + funky strumming, Chinese style is guzheng / pipa / erhu / dizi). Any voice you have picked a sound for yourself in the voice row is not overwritten when you change style.",
  "過門、": "fill,",
- "調速度。": "change the tempo."
+ "調速度。": "change the tempo.",
+ "第一次打開空白專案時，會先問你要做什麼，並把軌道配好（只問一次；之後可以從軌道空白處右鍵叫回來）：": "The first time you open a blank project, it asks what you want to do and sets the tracks up for you (it only asks once; you can bring the menu back later by right-clicking an empty spot in the track area):"
 }

@@ -2919,7 +2919,7 @@ def discography_section(page_path: Path) -> str:
         cover_file = a.get("cover") or (f"{apple_id}.webp" if apple_id else "")
         if cover_file:
             cover_html = (f'<img src="{resolve_url(page_path, f"/assets/brand/albums/{cover_file}")}" '
-                          f'alt="《{title}》專輯封面" width="480" height="480" loading="lazy">')
+                          f'alt="《{title}》專輯封面" width="480" height="480" loading="lazy" decoding="async">')
         else:
             cover_html = '<span class="album-cover-pending">封面待補</span>'
         # 還沒上架的專輯沒有連結可指，就不要包成 <a>：about:blank 會讓連結檢查
