@@ -8,7 +8,7 @@ family_std: 敲擊金屬棒
 sound_hs: 111.211
 playing_method: 馬蹄形金屬敲棒敲擊長鋼棒
 interface_tags: 金屬敲棒
-region_culture: 加勒比海地區｜單一地區／文化圈
+region_culture: 加勒比海地區
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

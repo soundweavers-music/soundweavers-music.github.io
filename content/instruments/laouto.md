@@ -8,7 +8,7 @@ family_std: 魯特琴／長頸撥弦
 sound_hs: 321.321
 playing_method: 一手在指板按弦，另一手持長撥片或羽毛撥奏四組雙弦
 interface_tags: 
-region_culture: 希臘｜單一地區／文化圈
+region_culture: 希臘
 listening_sound_tags: 舞曲推進、和聲支撐、島嶼民俗｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

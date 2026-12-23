@@ -8,7 +8,7 @@ family_std: 敲擊音管
 sound_hs: 111.231
 playing_method: 雙手握住竹管中段，垂直落地撞擊地面發聲
 interface_tags: 
-region_culture: 南美洲（瓜拉尼人地區）｜單一地區／文化圈
+region_culture: 南美洲（瓜拉尼人地區）
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

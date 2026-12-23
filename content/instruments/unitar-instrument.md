@@ -8,7 +8,7 @@ family_std: 電吉他
 sound_hs: 321.322
 playing_method: 撥弦，常用滑音
 interface_tags: 拾音器、滑管／瓶身滑音
-region_culture: 美國南方（美國南部）｜單一地區／文化圈
+region_culture: 美國南方（美國南部）
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

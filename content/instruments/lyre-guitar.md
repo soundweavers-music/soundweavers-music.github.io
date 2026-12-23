@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 如吉他般抱持，一手撥弦，一手按弦
 interface_tags: 
-region_culture: 伊朗／亞塞拜然／高加索｜地區／文化圈
+region_culture: 伊朗／亞塞拜然／高加索
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

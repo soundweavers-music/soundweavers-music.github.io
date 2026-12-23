@@ -8,7 +8,7 @@ family_std: 棒狀齊特琴
 sound_hs: 311
 playing_method: 橫放胸前，手指撥弦，手臂開閉葫蘆共鳴孔
 interface_tags: 
-region_culture: 非洲中部｜單一地區／文化圈
+region_culture: 非洲中部
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

@@ -285,5 +285,6 @@
  "學習頁八張課程卡補上「程度／先修／適合誰／需備器材」欄位，英文翻譯同步": "The eight course cards on the Learn page now include level, prerequisite, intended audience and equipment needed, with English translations",
  "影片對應修正：吉他換為木吉他 Malagueña 示範（xpRgR-tZEpk）、伽倻琴換為傳統散調兩支（wfiJO-pNB4U、pob6NbRcmBw）、大廣弦第二支換為七字調大廣弦示範（QYlyDqqqnkE），皆以 YouTube oEmbed 核對標題": "Video matching corrected: the guitar page now features an acoustic-guitar Malagueña demo (xpRgR-tZEpk), gayageum uses two traditional sanjo performances (wfiJO-pNB4U, pob6NbRcmBw), and daguangxian's second video is a qizidiao daguangxian demonstration (QYlyDqqqnkE); titles checked via YouTube oEmbed",
  "錄音第 1 章補參考來源（Focusrite、MOTU、Shure、Audio-Technica、Sony 官方產品頁，中英文同步）": "Recording chapter 1 now has a references list (official Focusrite, MOTU, Shure, Audio-Technica and Sony product pages), in Chinese and English",
- "音樂新聞 iframe 移除 1040px 上限，改為滿版寬度": "The music-news iframe no longer caps at 1040px and is now full width"
+ "音樂新聞 iframe 移除 1040px 上限，改為滿版寬度": "The music-news iframe no longer caps at 1040px and is now full width",
+ "地區欄位收斂：移除 300 件「｜單一地區／文化圈」等舊標籤尾綴，地區寫法由 397 種降為 341 種（國家 facet 395→339），顯示改為乾淨地區名，英文翻譯同步": "Region field consolidation: the old label suffixes such as “| single region / culture area” were removed from 300 entries, reducing region spellings from 397 to 341 (country facets 395 to 339); clean region names are now shown and English translations were updated"
 }

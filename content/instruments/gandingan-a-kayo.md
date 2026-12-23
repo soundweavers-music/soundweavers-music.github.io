@@ -8,7 +8,7 @@ family_std: 打擊木琴
 sound_hs: 111.212
 playing_method: 雙手各持木槌，交替敲擊排列的木條發聲
 interface_tags: 木槌
-region_culture: 菲律賓｜單一地區／文化圈
+region_culture: 菲律賓
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證（部分欄位待補）

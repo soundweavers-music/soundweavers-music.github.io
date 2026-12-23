@@ -8,7 +8,7 @@ family_std: 打擊竹琴
 sound_hs: 111.232
 playing_method: 以木或橡膠槌敲擊竹製琴鍵，巨型者由兩人交替演奏
 interface_tags: 
-region_culture: 印尼峇里島｜單一地區／文化圈
+region_culture: 印尼峇里島
 listening_sound_tags: 低頻竹聲、集體律動、巨大共鳴｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

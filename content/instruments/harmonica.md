@@ -8,7 +8,7 @@ family_std: 口琴類
 sound_hs: 412.132
 playing_method: 嘴唇含吹嘴，以吹氣與吸氣使氣室簧片振動，舌頭導氣換孔
 interface_tags: 
-region_culture: 歐洲／德國｜單一地區／文化圈
+region_culture: 歐洲／德國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

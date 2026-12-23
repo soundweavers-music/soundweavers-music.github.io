@@ -8,7 +8,7 @@ family_std: 薩克斯風
 sound_hs: 422.212-71
 playing_method: 含大型單簧片吹嘴吹奏，雙手按鍵，S形管身垂於身前
 interface_tags: 
-region_culture: 比利時｜單一地區／文化圈
+region_culture: 比利時
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

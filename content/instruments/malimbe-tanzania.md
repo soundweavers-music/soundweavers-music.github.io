@@ -8,7 +8,7 @@ family_std: 撥奏體鳴／舌片琴
 sound_hs: 122.1
 playing_method: 撥奏金屬或竹製舌片，口腔與共鳴箱放大
 interface_tags: 拇指、共鳴箱
-region_culture: 非洲／坦尚尼亞｜單一地區／文化圈
+region_culture: 非洲／坦尚尼亞
 listening_sound_tags: 拇指、舌片、循環、低鳴｜拇指與舌片排成的音階（卡林巴、姆比拉與梳狀舌片琴）
 ensemble_links: 
 verification_status: 待考（來源不足）

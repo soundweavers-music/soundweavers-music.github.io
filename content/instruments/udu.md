@@ -8,7 +8,7 @@ family_std: 陶罐鼓
 sound_hs: 111.24+413.2
 playing_method: 手掌擊打大孔，另一手遮蓋頂部小孔變音
 interface_tags: 
-region_culture: 非洲／西非（奈及利亞）｜地區／文化圈
+region_culture: 非洲／西非（奈及利亞）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

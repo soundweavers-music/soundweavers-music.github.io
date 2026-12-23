@@ -8,7 +8,7 @@ family_std: 早期自由簧風琴
 sound_hs: 412.132
 playing_method: 鍵盤選音，風箱送風振動自由簧
 interface_tags: 鍵盤、風箱
-region_culture: 德國｜單一地區／文化圈
+region_culture: 德國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

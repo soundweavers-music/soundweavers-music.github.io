@@ -8,7 +8,7 @@ family_std: 唇振氣鳴／天然號角
 sound_hs: 423.121.11
 playing_method: 唇振吹奏、循環呼吸
 interface_tags: 吹口（無指孔、無活塞、無簧片）
-region_culture: 大洋洲／澳洲｜單一地區／文化圈
+region_culture: 大洋洲／澳洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

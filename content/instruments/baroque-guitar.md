@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 懷抱五組腸弦，右手撥弦或刷奏和弦，左手按品
 interface_tags: 
-region_culture: 西班牙／伊比利亞半島｜地區／文化圈
+region_culture: 西班牙／伊比利亞半島
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 里拉琴
 sound_hs: 3
 playing_method: 雙手托持琴身，以手指或撥片撥動張於琴箱的弦
 interface_tags: 
-region_culture: 埃及／紅海沿岸｜區域／港口文化
+region_culture: 埃及／紅海沿岸
 listening_sound_tags: 港口歌唱、開放弦、群體合唱｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 擦弦魯特
 sound_hs: 321.321-71
 playing_method: 以弓拉單弦，拇指輕觸弦上節點奏泛音
 interface_tags: 弓
-region_culture: 歐洲｜歷史文化圈
+region_culture: 歐洲
 listening_sound_tags: 號角般泛音、修院聲響、古樂奇異感｜弓毛拉出的哭與唱（擦弦、輪弦與提琴家族）
 ensemble_links: 
 verification_status: 已查證

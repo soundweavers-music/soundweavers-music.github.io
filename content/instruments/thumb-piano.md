@@ -8,7 +8,7 @@ family_std: 舌簧琴
 sound_hs: 122.1
 playing_method: 雙手持琴，以拇指撥動金屬舌片
 interface_tags: 撥片
-region_culture: 非洲｜單一地區／文化圈
+region_culture: 非洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

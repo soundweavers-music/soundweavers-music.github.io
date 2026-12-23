@@ -8,7 +8,7 @@ family_std: 風笛類
 sound_hs: 422.122.2+422.221.1
 playing_method: 右臂擠壓風箱充氣，手指按孔奏旋律管
 interface_tags: 風箱
-region_culture: 愛爾蘭｜單一國家或文化源流
+region_culture: 愛爾蘭
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

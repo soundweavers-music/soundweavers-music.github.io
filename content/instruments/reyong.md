@@ -8,7 +8,7 @@ family_std: 金屬鑼
 sound_hs: 111.241.2
 playing_method: 四位演奏者各持兩槌，敲擊懸掛的排鑼
 interface_tags: 鼓槌
-region_culture: 印尼峇里島｜單一地區／文化圈
+region_culture: 印尼峇里島
 listening_sound_tags: 交錯節奏、金屬閃光、群體分工｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

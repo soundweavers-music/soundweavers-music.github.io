@@ -8,7 +8,7 @@ family_std: 地弦琴
 sound_hs: 3
 playing_method: 以棍敲擊繃緊的水平繩兩段，長段低音短段高音
 interface_tags: 
-region_culture: 越南／非洲｜地區／文化圈
+region_culture: 越南／非洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

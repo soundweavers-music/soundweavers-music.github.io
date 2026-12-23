@@ -8,7 +8,7 @@ family_std: 竹片體鳴
 sound_hs: 1
 playing_method: 雙手各持一片竹片，指尖轉動敲擊，配歌唱與舞蹈
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 民俗舞蹈、竹片連鎖、顆粒節奏｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）
 ensemble_links: 
 verification_status: 已查證

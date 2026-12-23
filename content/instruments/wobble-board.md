@@ -8,7 +8,7 @@ family_std: 彈性板體鳴
 sound_hs: 153
 playing_method: 雙手彎折並搖晃彈性板
 interface_tags: 雙手掌
-region_culture: 大洋洲／澳洲｜單一地區／文化圈
+region_culture: 大洋洲／澳洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 豎琴
 sound_hs: 322.212.1
 playing_method: 以手指撥動單列十二半音琴弦，滑音僅能半音進行
 interface_tags: 
-region_culture: 德國｜單一地區／文化圈
+region_culture: 德國
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

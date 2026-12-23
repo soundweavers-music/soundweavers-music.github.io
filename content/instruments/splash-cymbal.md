@@ -8,7 +8,7 @@ family_std: 鈸類
 sound_hs: 111.24
 playing_method: 以鼓棒重擊小鈸面，發出短促重音
 interface_tags: 
-region_culture: 歐洲｜地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 爵士編制
 verification_status: 已查證

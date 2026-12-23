@@ -8,7 +8,7 @@ family_std: 摩擦體鳴
 sound_hs: 131.21
 playing_method: 以粗黑馬尾弓摩擦半圓板上長短不一的釘子
 interface_tags: 弓
-region_culture: 德國｜單一地區／文化圈
+region_culture: 德國
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

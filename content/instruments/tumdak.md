@@ -8,7 +8,7 @@ family_std: 筒形鼓
 sound_hs: 211.2
 playing_method: 雙手與手指直接敲擊雙面鼓皮
 interface_tags: 手
-region_culture: 印度東部／孟加拉國｜地區／文化圈
+region_culture: 印度東部／孟加拉國
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

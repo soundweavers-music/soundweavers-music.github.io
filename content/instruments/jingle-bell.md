@@ -8,7 +8,7 @@ family_std: 馬鈴
 sound_hs: 112.1
 playing_method: 鈴身下垂，以拳輕敲持器手腕，或搖動作持續聲
 interface_tags: 
-region_culture: 歐洲｜單一地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

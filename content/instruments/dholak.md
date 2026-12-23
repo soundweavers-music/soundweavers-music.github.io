@@ -8,7 +8,7 @@ family_std: 桶形鼓
 sound_hs: 211.22.2
 playing_method: 置於腿上或懸掛，一手敲小面高音，一手敲大面低音
 interface_tags: 
-region_culture: 亞洲／南亞（印度）｜地區／文化圈
+region_culture: 亞洲／南亞（印度）
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 大型桶鼓
 sound_hs: 211.212.1
 playing_method: 懸掛大鼓，以軟槌敲擊鼓面，節奏由慢漸快
 interface_tags: 
-region_culture: 印尼／馬來群島｜區域／多國
+region_culture: 印尼／馬來群島
 listening_sound_tags: 清真寺信號、低頻召喚、地方時間感｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

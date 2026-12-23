@@ -8,7 +8,7 @@ family_std: 無簧笛類
 sound_hs: 421
 playing_method: 橫持竹笛吹奏，手指開閉六個指孔
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 高音線條、宮廷舞樂、清亮穿透｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

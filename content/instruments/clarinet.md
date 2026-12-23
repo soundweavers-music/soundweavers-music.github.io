@@ -8,7 +8,7 @@ family_std: 單簧木管
 sound_hs: 422.211.2-71
 playing_method: 口含吹口包覆簧片吹氣，手指按鍵改變音高
 interface_tags: 吹口、按鍵
-region_culture: 歐洲／德國｜地區／文化圈
+region_culture: 歐洲／德國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

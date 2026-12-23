@@ -8,7 +8,7 @@ family_std: 電子控制器
 sound_hs: 542
 playing_method: 手指按力度感應鍵陣，吹氣與滑帶控制音高
 interface_tags: 觸控按鍵、吹嘴、滑帶
-region_culture: 英國｜現代／電子音樂
+region_culture: 英國
 listening_sound_tags: 多維控制、現場電子表情｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

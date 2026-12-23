@@ -8,7 +8,7 @@ family_std: 按鍵齊特琴
 sound_hs: 314.1-8
 playing_method: 撥片撥弦或刷弦，打字機式按鍵按弦
 interface_tags: 鍵盤按鍵、撥片、拾音器
-region_culture: 印度／南亞｜地區／文化圈
+region_culture: 印度／南亞
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

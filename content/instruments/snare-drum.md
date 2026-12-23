@@ -8,7 +8,7 @@ family_std: 小鼓族
 sound_hs: 211.212.11
 playing_method: 以鼓棒或刷棒敲擊上鼓面，響弦發聲
 interface_tags: 
-region_culture: 歐洲｜單一地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 管弦樂團
 verification_status: 已查證

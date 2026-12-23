@@ -8,7 +8,7 @@ family_std: 日本橫笛／能樂吹管
 sound_hs: 4
 playing_method: 橫持竹笛，氣流吹過橢圓吹口邊稜，手指按七指孔奏音
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 細窄高音、戲劇張力、幽微間隔｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

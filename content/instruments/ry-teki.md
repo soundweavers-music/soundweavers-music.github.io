@@ -8,7 +8,7 @@ family_std: 雅樂橫笛
 sound_hs: 421.121.12
 playing_method: 橫持笛身於唇邊吹氣，指腹按孔可微抬作半音
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 宮廷空間、長線條、雅樂呼吸｜一口氣走過山谷（無簧吹管、長音與氣息樂器）
 ensemble_links: 
 verification_status: 已查證

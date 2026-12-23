@@ -8,7 +8,7 @@ family_std: 樂弓
 sound_hs: 311.111
 playing_method: 左手持弓身將葫蘆貼身，右手以木棒敲弦取音
 interface_tags: 弓
-region_culture: 東非（蒲隆地／盧安達）｜地區／文化圈
+region_culture: 東非（蒲隆地／盧安達）
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

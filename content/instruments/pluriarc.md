@@ -8,7 +8,7 @@ family_std: 豎琴魯特
 sound_hs: 321.1
 playing_method: 懷抱琴身，手指撥動多根彎曲琴頸上的各條弦
 interface_tags: 弓
-region_culture: 非洲｜單一地區／文化圈
+region_culture: 非洲
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 排鑼
 sound_hs: 111.241.21
 playing_method: 以較高的木槌敲擊側放的鑼面凸鈕
 interface_tags: 
-region_culture: 印尼爪哇島｜單一地區／文化圈
+region_culture: 印尼爪哇島
 listening_sound_tags: 句點、段落標記、金屬尾音｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證（部分欄位待補）

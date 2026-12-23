@@ -8,7 +8,7 @@ family_std: 撥奏體鳴／梳狀舌片琴
 sound_hs: 122.1
 playing_method: 拇指與手指撥金屬舌片
 interface_tags: 金屬舌片；拾音／擴音
-region_culture: 美洲／美國｜單一地區／文化圈
+region_culture: 美洲／美國
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
 verification_status: 已查證

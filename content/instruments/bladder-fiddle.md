@@ -8,7 +8,7 @@ family_std: 擦弦魯特
 sound_hs: 321.321-7
 playing_method: 以缺口木棍或馬尾弓拉腸弦，或以棍敲擊發聲
 interface_tags: 弓
-region_culture: 歐洲和美洲｜單一地區／文化圈
+region_culture: 歐洲和美洲
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

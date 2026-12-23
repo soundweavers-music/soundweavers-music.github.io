@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 321.322-5
 playing_method: 以特殊撥片撥奏四或五條尼龍弦
 interface_tags: 撥片
-region_culture: 墨西哥｜單一地區／文化圈
+region_culture: 墨西哥
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 定音金屬盤
 sound_hs: 111.22
 playing_method: 以硬槌敲擊小金屬圓盤，亦可互擊或弓拉
 interface_tags: 
-region_culture: 歐洲｜跨文化／古典與現代
+region_culture: 歐洲
 listening_sound_tags: 高亮泛音、星點音色、樂團空間｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

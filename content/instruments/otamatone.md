@@ -8,7 +8,7 @@ family_std: 小型電子玩具樂器
 sound_hs: 5
 playing_method: 一手擠壓頭部開合嘴巴，另一手滑動桿上帶狀控制器變音
 interface_tags: 電子控制、觸控
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 可愛滑音、人聲模仿、生活幽默｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）
 ensemble_links: 
 verification_status: 已查證

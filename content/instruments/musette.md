@@ -8,7 +8,7 @@ family_std: 風笛
 sound_hs: 422.12-62
 playing_method: 以風箱送氣，手指按旋律管鍵，雙簧振動
 interface_tags: 風箱
-region_culture: 法國｜單一國家或文化源流
+region_culture: 法國
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

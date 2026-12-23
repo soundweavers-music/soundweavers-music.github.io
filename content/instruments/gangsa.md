@@ -8,7 +8,7 @@ family_std: 金屬音板
 sound_hs: 111.222
 playing_method: 以木槌敲擊金屬琴鍵，另一手按條止住餘音
 interface_tags: 
-region_culture: 印尼／菲律賓｜區域／多國
+region_culture: 印尼／菲律賓
 listening_sound_tags: 金屬鍵音列、地方合奏分工｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

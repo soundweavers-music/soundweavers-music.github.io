@@ -8,7 +8,7 @@ family_std: 低音木琴
 sound_hs: 1
 playing_method: 雙手持軟頭竹槌，敲擊排列在箱上的金屬板
 interface_tags: 
-region_culture: 泰國｜單一地區／文化圈
+region_culture: 泰國
 listening_sound_tags: 低音木鍵、泰國古典合奏、柔厚回聲｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 
 verification_status: 已查證

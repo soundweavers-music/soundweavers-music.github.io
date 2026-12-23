@@ -8,7 +8,7 @@ family_std: 銅鈸
 sound_hs: 111.24
 playing_method: 腳踏踏板控制上下鈸開合，並以鼓棍敲擊發聲
 interface_tags: 踏板
-region_culture: 美洲／北美｜單一地區／文化圈
+region_culture: 美洲／北美
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 爵士編制
 verification_status: 已查證

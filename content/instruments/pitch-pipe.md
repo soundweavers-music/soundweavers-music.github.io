@@ -8,7 +8,7 @@ family_std: 定音笛
 sound_hs: 412.131
 playing_method: 吹氣入吹口，直笛式拉動滑桿定位，自由簧式對標記孔吹氣取音
 interface_tags: 
-region_culture: 歐洲｜單一地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 氣息、胸腔、長音、空間｜一口氣走過山谷（竹管、陶管、長音與世界笛聲）
 ensemble_links: 
 verification_status: 已查證

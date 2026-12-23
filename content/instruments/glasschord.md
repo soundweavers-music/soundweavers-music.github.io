@@ -8,7 +8,7 @@ family_std: 玻璃音板琴
 sound_hs: 111.212
 playing_method: 鍵盤帶動布包木槌敲擊玻璃條
 interface_tags: 鍵盤、內置小槌
-region_culture: 歐洲｜單一地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

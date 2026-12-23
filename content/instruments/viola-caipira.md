@@ -8,7 +8,7 @@ family_std: 十弦吉他族
 sound_hs: 3
 playing_method: 懷抱琴身，右手以手指彈撥五組雙弦，左手按弦
 interface_tags: 
-region_culture: 巴西｜單一地區／文化圈
+region_culture: 巴西
 listening_sound_tags: 鄉村敘事、雙弦共鳴、民歌生活感｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

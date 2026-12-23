@@ -8,7 +8,7 @@ family_std: 雙面沙漏鼓
 sound_hs: 211.24
 playing_method: 以手擊打沙漏形鼓面，並擠壓繩索變音
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 能樂節奏、乾亮高音、身體張力｜皮膜敲醒的地心脈動（膜鳴鼓類、框鼓、杯鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

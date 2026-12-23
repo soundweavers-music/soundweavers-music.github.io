@@ -8,7 +8,7 @@ family_std: 棒狀齊特琴
 sound_hs: 311
 playing_method: 以手或木枝撥動單弦或多弦，藉口腔、葫蘆共鳴
 interface_tags: 弓
-region_culture: 非洲｜單一地區／文化圈
+region_culture: 非洲
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

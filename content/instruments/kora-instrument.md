@@ -8,7 +8,7 @@ family_std: 非洲豎琴與橋弦
 sound_hs: 323.2
 playing_method: 雙手手指撥動二十一弦，經雙排琴橋支撐，葫蘆作共鳴箱
 interface_tags: 
-region_culture: 非洲／西非｜地區／文化圈
+region_culture: 非洲／西非
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

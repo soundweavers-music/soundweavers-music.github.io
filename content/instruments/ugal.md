@@ -8,7 +8,7 @@ family_std: 金屬琴
 sound_hs: 111.222
 playing_method: 單手持小木槌，敲擊懸掛青銅琴鍵
 interface_tags: 
-region_culture: 印尼｜單一地區／文化圈
+region_culture: 印尼
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

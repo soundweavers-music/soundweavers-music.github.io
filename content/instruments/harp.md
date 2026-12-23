@@ -8,7 +8,7 @@ family_std: 豎琴
 sound_hs: 322-5
 playing_method: 以手指撥動琴弦，可坐或站立演奏，踏板改變音高
 interface_tags: 
-region_culture: 多地｜單一地區／文化圈
+region_culture: 多地
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 管弦樂團
 verification_status: 已查證

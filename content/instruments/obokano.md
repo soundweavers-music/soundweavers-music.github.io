@@ -8,7 +8,7 @@ family_std: 碗形里拉
 sound_hs: 322
 playing_method: 抱持碗形琴身，手指撥動八弦
 interface_tags: 
-region_culture: 肯亞｜單一地區／文化圈
+region_culture: 肯亞
 listening_sound_tags: 低音支撐、歌唱伴奏、柔軟循環｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 吹壺
 sound_hs: 421.13
 playing_method: 嘴唇振動吹氣對準壺口，壺身作共鳴腔，唇部鬆緊控音高
 interface_tags: 
-region_culture: 美洲／北美｜單一地區／文化圈
+region_culture: 美洲／北美
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

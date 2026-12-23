@@ -8,7 +8,7 @@ family_std: 框鼓
 sound_hs: 211.311
 playing_method: 手拍厚鼓面，或搖動使框上小鈸發聲
 interface_tags: 
-region_culture: 非洲／中東｜地區／文化圈
+region_culture: 非洲／中東
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

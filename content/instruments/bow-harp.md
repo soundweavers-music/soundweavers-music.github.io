@@ -8,7 +8,7 @@ family_std: 豎琴支系
 sound_hs: 322.11
 playing_method: 抱琴於胸前，雙手手指撥動弧形琴框上的琴弦
 interface_tags: 弓
-region_culture: 非洲／亞洲｜區域／文化圈
+region_culture: 非洲／亞洲
 listening_sound_tags: 開放弦、身體旁的長線條｜開放弦的天空與河流（豎琴、里拉與開放弦樂器）
 ensemble_links: 
 verification_status: 已查證

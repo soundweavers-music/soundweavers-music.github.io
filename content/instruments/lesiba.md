@@ -8,7 +8,7 @@ family_std: 口鳴樂弓
 sound_hs: 311.121.222
 playing_method: 雙手環握羽管置唇間，急促吸氣或呼氣使弦振動
 interface_tags: 弓
-region_culture: 非洲／南非｜單一地區／文化圈
+region_culture: 非洲／南非
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

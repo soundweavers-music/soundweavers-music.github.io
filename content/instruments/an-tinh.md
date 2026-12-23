@@ -8,7 +8,7 @@ family_std: 葫蘆頸魯特／天琴
 sound_hs: 321.31
 playing_method: 撥弦，邊彈邊唱
 interface_tags: 手指或撥片、葫蘆共鳴箱
-region_culture: 亞洲／越南／諒山｜地區／文化圈
+region_culture: 亞洲／越南／諒山
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

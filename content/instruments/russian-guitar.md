@@ -8,7 +8,7 @@ family_std: 吉他族
 sound_hs: 3
 playing_method: 手指撥弦或掃弦，拇指按弦，不用撥片
 interface_tags: 
-region_culture: 俄羅斯｜單一地區／文化圈
+region_culture: 俄羅斯
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

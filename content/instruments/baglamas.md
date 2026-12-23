@@ -8,7 +8,7 @@ family_std: 小型長頸魯特琴
 sound_hs: 321.321-6
 playing_method: 抱持小琴，左手按弦，右手手指或撥片撥動三組弦
 interface_tags: 
-region_culture: 希臘｜單一地區／文化圈
+region_culture: 希臘
 listening_sound_tags: 高音陪伴、民謠小琴、親密歌唱｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

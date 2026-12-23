@@ -8,7 +8,7 @@ family_std: 擊弦揚琴
 sound_hs: 314.122
 playing_method: 平放琴身，雙手各持槌敲擊金屬弦與腸弦
 interface_tags: 
-region_culture: 歐洲（法國／德國）｜地區／文化圈
+region_culture: 歐洲（法國／德國）
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

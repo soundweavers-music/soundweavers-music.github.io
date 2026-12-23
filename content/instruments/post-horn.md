@@ -8,7 +8,7 @@ family_std: 唇振號角
 sound_hs: 423.1
 playing_method: 嘴唇振動吹嘴，無按鍵，以唇形與氣流奏泛音
 interface_tags: 活塞
-region_culture: 歐洲｜歷史文化圈
+region_culture: 歐洲
 listening_sound_tags: 訊號、道路、遠方抵達感｜吹向遠方的號角（唇振氣鳴、天然號角與銅管）
 ensemble_links: 
 verification_status: 已查證

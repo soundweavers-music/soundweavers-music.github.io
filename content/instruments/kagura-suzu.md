@@ -8,7 +8,7 @@ family_std: 鈴束
 sound_hs: 1
 playing_method: 手持短柄搖動，使三層懸掛的小鈴群同時作響
 interface_tags: 
-region_culture: 日本｜單一地區／文化圈
+region_culture: 日本
 listening_sound_tags: 祭儀、手勢、明亮顆粒｜掌心搖落的節奏星塵（小型節奏體鳴、沙鈴、刮器與身體打擊）
 ensemble_links: 
 verification_status: 已查證

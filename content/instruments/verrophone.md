@@ -8,7 +8,7 @@ family_std: 摩擦玻璃琴
 sound_hs: 133.2
 playing_method: 濕手摩擦玻璃管口，也可用特殊槌摩擦或敲擊
 interface_tags: 手指、特殊槌
-region_culture: 歐洲｜單一地區／文化圈
+region_culture: 歐洲
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

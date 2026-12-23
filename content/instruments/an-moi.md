@@ -8,7 +8,7 @@ family_std: 口簧琴
 sound_hs: 121.2
 playing_method: 撥奏簧片，口腔共鳴
 interface_tags: 
-region_culture: 越南｜單一地區／文化圈
+region_culture: 越南
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

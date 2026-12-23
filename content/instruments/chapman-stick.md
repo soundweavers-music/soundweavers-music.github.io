@@ -8,7 +8,7 @@ family_std: 現代敲擊／點弦弦樂器
 sound_hs: 321.322
 playing_method: 雙手點弦／敲弦
 interface_tags: 
-region_culture: 美國／全球現代｜跨文化／現代
+region_culture: 美國／全球現代
 listening_sound_tags: 手指節奏、貝斯與旋律同時行走、身體協調｜旅人懷裡撥動的故事線（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 爵士編制
 verification_status: 已查證

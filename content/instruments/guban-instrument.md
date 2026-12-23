@@ -8,7 +8,7 @@ family_std: 鼓板
 sound_hs: 111.12+211.2
 playing_method: 一手持鼓棒敲小鼓，另一手拍合兩片拍板
 interface_tags: 
-region_culture: 中國｜單一地區／文化圈
+region_culture: 中國
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
