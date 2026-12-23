@@ -14,7 +14,7 @@ ensemble_links:
 verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源五：Chinese bowed two-stringed musical instrument in the huq｜P0 複核（25）：二弦弓擦胡琴，不應歸撥弦，地區不宜只寫中國。｜來源：https://en.wikipedia.org/wiki/Daguangxian
 source_url: https://soundweavers-music.github.io/instruments/daguangxian/
-youtube_ids: vUIJWumrz2w L0ONFDJLKsA
+youtube_ids: vUIJWumrz2w QYlyDqqqnkE
 ---
 
 ## 介紹

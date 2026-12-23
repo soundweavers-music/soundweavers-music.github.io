@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（312.22-5）；依據：英文維基簡述「Traditional Korean string instrument」與分類標籤「Zithers」；W
 source_url: https://soundweavers-music.github.io/instruments/gayageum/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/%ED%92%8D%EB%A5%98%EA%B0%80%EC%95%BC%EA%B8%88.jpg/500px-%ED%92%8D%EB%A5%98%EA%B0%80%EC%95%BC%EA%B8%88.jpg
-youtube_ids: NfOHjeI-Bns KFiyZB5ucgo
+youtube_ids: wfiJO-pNB4U pob6NbRcmBw
 ---
 
 ## 介紹

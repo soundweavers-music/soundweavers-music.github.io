@@ -157,3 +157,11 @@ CPU 就像是廚房裡的主廚，決定了處理資料的速度。主廚動作�
 
 ![結語：萬事起頭難，先求有再求好的重點整理](../../assets/digitalmusic/kp-1-7.svg)
 
+## 參考來源
+
+- Focusrite，*Scarlett 2i2* 官方產品頁：https://focusrite.com/products/scarlett-2i2
+- MOTU，*M2* 官方產品頁：https://motu.com/en-us/products/m-series/m2/
+- Shure，*SM58* 官方產品頁：https://www.shure.com/en-US/products/microphones/sm58
+- Audio-Technica，*AT2020* 官方產品頁：https://www.audio-technica.com/en-us/at2020
+- Sony，*MDR-7506* 官方產品頁：https://www.sony.com/electronics/headband-headphones/mdr-7506
+- Audio-Technica，*ATH-M50x* 官方產品頁：https://www.audio-technica.com/en-us/ath-m50x

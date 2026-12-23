@@ -67,7 +67,7 @@
       var f = document.createElement("iframe");
       f.title = "音樂新聞";
       f.setAttribute("loading", "lazy");
-      f.style.cssText = "width:100%;max-width:1040px;margin:0 auto;border:0;display:block;min-height:800px";
+      f.style.cssText = "width:100%;max-width:none;margin:0 auto;border:0;display:block;min-height:800px";
       f.srcdoc = injected;
 
       var fit = function () {

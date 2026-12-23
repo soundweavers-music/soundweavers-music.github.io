@@ -140,3 +140,12 @@ After this long gear guide you may feel a little dizzy. So here, to finish, is t
 Put together, this set usually costs under NT$10,000–20,000, and it covers more than 90% of what music production asks for. Remember: gear is only a tool. What gives music its soul is your ideas and your feeling. Set the gear up, connect the cables, open the software and record your first sound. See you in the next lesson.
 
 ![Key points: the first step is the hard one; get something first, then make it good](/assets/digitalmusic/en/kp-1-7.svg)
+
+## References
+
+- Focusrite, official *Scarlett 2i2* product page: https://focusrite.com/products/scarlett-2i2
+- MOTU, official *M2* product page: https://motu.com/en-us/products/m-series/m2/
+- Shure, official *SM58* product page: https://www.shure.com/en-US/products/microphones/sm58
+- Audio-Technica, official *AT2020* product page: https://www.audio-technica.com/en-us/at2020
+- Sony, official *MDR-7506* product page: https://www.sony.com/electronics/headband-headphones/mdr-7506
+- Audio-Technica, official *ATH-M50x* product page: https://www.audio-technica.com/en-us/ath-m50x

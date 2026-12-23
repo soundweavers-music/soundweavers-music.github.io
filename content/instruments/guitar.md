@@ -15,7 +15,7 @@ verification_status: 已查證
 issue_note: 分類查證：弦鳴（321.322-5-6）；依據：來源二/三/五：H-S 321.322、chordophone、stringed instrument
 source_url: https://soundweavers-music.github.io/instruments/guitar/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gitarre_und_Schattenspiel_01.jpg/500px-Gitarre_und_Schattenspiel_01.jpg
-youtube_ids: L007GhpMR3U dztb6wqUVNg
+youtube_ids: xpRgR-tZEpk L007GhpMR3U
 ---
 
 ## 介紹
