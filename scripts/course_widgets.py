@@ -83,7 +83,16 @@ PLUCK_OK = {"fretboard", "rhythm", "circle"}
 VOCAL_ONLY = {"pitch", "formant", "breath", "vibrato"}
 
 
+CHAPTER_OVERRIDE = {
+    ("mandolin", 1): "circle",      # 五度調弦：用五度圈看調弦關係
+    ("mandolin", 6): "rhythm",      # 顫音與樂句：用節奏器練穩定重複
+    ("songwriting", 3): "scale",    # 旋律與四個音：音階工具取代誤配的五度圈
+}
+
+
 def pick(course: str, num: int, title: str) -> str:
+    if (course, num) in CHAPTER_OVERRIDE:
+        return CHAPTER_OVERRIDE[(course, num)]
     low = (title or "").lower()
     for kind, words in TITLE_RULES:
         if any(w.lower() in low for w in words):
