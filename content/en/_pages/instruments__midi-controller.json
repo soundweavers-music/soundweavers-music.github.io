@@ -17,5 +17,8 @@
  "連接電源和音響設備。": "Connect the power supply and the sound equipment.",
  "鍵盤／按鍵、風箱、電子控制": "keyboard / keys, bellows, electronic control",
  "鍵盤／電鳴／機械混合｜542": "keyboard / electrophonic / mechanical hybrid | 542",
- "馬特諾電子波琴": "Ondes Martenot"
+ "馬特諾電子波琴": "Ondes Martenot",
+ "按壓琴鍵或觸控，動作轉成 MIDI 訊號": "Press the keys or touch, and the action is converted into a MIDI signal",
+ "鍵盤／按鍵、觸控、電子控制": "Keyboard/keys, touch, electronic controls",
+ "MIDI控制器本身不產生聲音，而是透過電子訊號控制音樂軟體或合成器發聲。其音色完全取決於所連接的音源設備或軟體音色庫。可呈現從明亮清晰的電子合成音到溫潤厚重的模擬器樂器音色。音域理論上無限寬廣，可覆蓋所有樂器頻率範圍。MIDI控制器的優勢在於靈活多變，能即時切換數千種音色，模擬鋼琴、弦樂、管樂或創造完全虛擬的音景。不同於傳統樂器依賴物理振動產生共鳴，MIDI音色由數位演算法決定，可精確複製真實樂器特性或創造超現實音效，是現代音樂製作的核心工具。": "The MIDI controller itself does not produce sound, but uses electronic signals to control music software or synthesizers to produce sounds. Its sound depends entirely on the connected sound source device or software sound library. It can produce sounds ranging from bright and clear electronic synthesis sounds to warm and thick analog instrument sounds. The sound range is theoretically infinite and can cover the frequency range of all musical instruments. The advantage of a MIDI controller is that it is flexible and can switch thousands of timbres instantly, simulate piano, strings, wind instruments or create completely virtual soundscapes. Unlike traditional instruments that rely on physical vibrations to resonate, MIDI timbre is determined by digital algorithms and can accurately replicate the characteristics of real instruments or create surreal sound effects. It is a core tool for modern music production."
 }

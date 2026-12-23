@@ -15,5 +15,9 @@
  "日本／美國": "Japan / USA",
  "特雷門": "Theremin",
  "鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面": "keys / electrophones / mechanical hybrid | 412/31/52 keyboards, free reeds, electrophones and mechanical interfaces",
- "電子琴": "Electric Organ"
+ "電子琴": "Electric Organ",
+ "按鍵或觸發裝置播放取樣，可移調": "Key or trigger device plays samples, transposable",
+ "鍵盤／按鍵、取樣墊": "Keyboard/keys, sampling pad",
+ "取樣器是電鳴樂器，能錄音、抽樣與編輯各種聲音，將節奏、旋律、語音、音效或較長音樂片段存入數位記憶體，再由接駁的MIDI鍵盤、音序器或其他觸發裝置播放。單一取樣可移調成音階與和弦，並常具濾波、效果、低頻振盪調變、多音色與複音能力。演奏者可在現代音樂製作、仿造其他樂器或劇院舞台現場音效等場合使用。": "A sampler is an electronic musical instrument that can record, sample and edit various sounds. It can store rhythm, melody, voice, sound effects or longer music clips into digital memory, and then play them through a connected MIDI keyboard, sequencer or other triggering device. A single sample can be transposed into scales and chords, and often has filtering, effects, LFO modulation, multitimbral and polyphonic capabilities. Players can use it in modern music production, imitation of other musical instruments or live sound effects on theater stages.",
+ "取樣器以連接鍵盤、外接控制器或觸發裝置操作。初學先載入或錄製樣本，將聲音分配到鍵區，設定中心音與音高追蹤；按下鍵位即播放對應樣本，可依力度改變層次。進階可調整濾波、效果、循環與多音色配置。": "The sampler operates by connecting a keyboard, external controller or triggering device. For beginners, load or record a sample first, assign the sound to the key area, set the center tone and pitch tracking; press the key to play the corresponding sample, and the level can be changed according to the intensity. Advanced adjustments to filters, effects, loops and multi-timbral configurations."
 }

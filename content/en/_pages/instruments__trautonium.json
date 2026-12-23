@@ -15,5 +15,9 @@
  "連接電源和音響設備。": "Connect the power supply and the sound equipment.",
  "鍵盤／電鳴／機械混合｜531.1": "keyboard / electrophone / mechanical hybrid | 531.1",
  "電吉他": "Electric guitar",
- "電子鼓": "Electronic Drums"
+ "電子鼓": "Electronic Drums",
+ "手指按壓電阻線，滑動位置決定音高": "Press the resistor wire with your finger, and the sliding position determines the pitch.",
+ "電阻線指板、踏板": "Resistor wire fingerboard, pedal",
+ "特勞託尼琴屬電鳴樂器，發聲原理為電阻線與金屬板觸控、振盪器與濾波器；地區見於歐洲、美國與全球現代錄音室。它用於公開音樂會、協奏曲與三重奏編制，如亨德密特《特勞託尼琴與弦樂四重奏協奏曲》、根茲默《特勞託尼琴與管弦樂協奏曲》；亦見於工業電影、希區考克《鳥》的鳥鳴、史特勞斯《日本節慶音樂》鑼鈸鐘聲、華格納《帕西法爾》鐘聲、巴蘭欽舞劇《電子》、音樂劇場、電影配樂與專輯。": "The troutoni is an electric musical instrument whose sound production principle is resistive wire and metal plate touch, oscillator and filter; it is found in Europe, the United States and modern recording studios around the world. It is used in public concerts, concertos and trio arrangements, such as Hindemith's \"Concerto for Trautoni and String Quartet\" and Genzmer's \"Concerto for Trautoni and Orchestra\"; it can also be seen in industrial films, the birdsong of Hitchcock's \"Birds\", the gongs and cymbal bells of Strauss's \"Japanese Festival Music\", the bells of Wagner's \"Parsifal\", Balanchine's ballet \"Electronics\", musical theater, film scores and albums.",
+ "特勞託尼琴的手操部件為金屬板上的電阻線，演奏時以手指壓住電阻線使其與金屬板接觸；發聲線路早期使用氖管弛張振盪器，後改用閘流管與電晶體，輸出經兩組並聯諧振濾波電路，再由踏板控制音量比例並送入放大器。": "The hand-operated part of the Trautonic instrument is a resistance wire on a metal plate. When playing, press the resistance wire with your fingers to make it contact with the metal plate. In the early days, the sound generation circuit used a neon tube relaxation oscillator, and later switched to a thyristor and a transistor. The output went through two sets of parallel resonant filter circuits, and then the volume ratio was controlled by a pedal and sent to the amplifier."
 }
