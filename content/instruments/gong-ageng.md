@@ -8,7 +8,7 @@ family_std: 大型懸鑼
 sound_hs: 1
 playing_method: 以軟槌敲擊懸於架上的大青銅鑼中央鑼心
 interface_tags: 
-region_culture: 印尼爪哇與巴厘
+region_culture: 印尼爪哇與峇里
 listening_sound_tags: 段落終點、低頻回聲、儀式重量｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

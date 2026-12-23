@@ -8,7 +8,7 @@ family_std: 里拉琴
 sound_hs: 321.22
 playing_method: 左手撥弦或以撥片掃弦，手指悶音，琴橋共鳴
 interface_tags: 
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 非洲／衣索比亞
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

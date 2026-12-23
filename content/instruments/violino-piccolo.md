@@ -8,7 +8,7 @@ family_std: 提琴族
 sound_hs: 321.322-71
 playing_method: 按小提琴方式夾持，持弓拉弦取音
 interface_tags: 弓
-region_culture: 亞洲／歐洲｜地區／文化圈
+region_culture: 歐洲／義大利
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

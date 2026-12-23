@@ -8,7 +8,7 @@ family_std: 懸掛管鈴
 sound_hs: 111.232
 playing_method: 以手指或鼓棒掃過懸掛的長短金屬管
 interface_tags: 
-region_culture: 拉丁美洲／非洲
+region_culture: 美洲／美國
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

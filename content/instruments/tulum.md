@@ -8,7 +8,7 @@ family_std: 風笛類
 sound_hs: 待確認
 playing_method: 吹管向風袋充氣，手臂擠壓送氣，手指按旋律管孔
 interface_tags: 指孔、風袋
-region_culture: 亞洲／中東
+region_culture: 美洲／墨西哥
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）

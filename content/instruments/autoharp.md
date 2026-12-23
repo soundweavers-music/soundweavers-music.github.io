@@ -8,7 +8,7 @@ family_std: 齊特琴
 sound_hs: 314.122-5
 playing_method: 一手按下和弦桿使他弦靜音，另一手撥弦發聲
 interface_tags: 按鍵
-region_culture: 東亞／中亞｜地區／文化圈
+region_culture: 美洲／美國
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

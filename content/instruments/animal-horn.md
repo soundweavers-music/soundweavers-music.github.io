@@ -8,7 +8,7 @@ family_std: 唇振號角
 sound_hs: 423.121.2
 playing_method: 以唇振動吹入角尖開孔，靠氣流與唇張力奏泛音
 interface_tags: 
-region_culture: 中東／歐洲
+region_culture: 多地
 listening_sound_tags: 嘴唇、遠方、召喚、空間方向｜吹向遠方的號角（天然號、宗教號角、山谷長號與銅管）
 ensemble_links: 
 verification_status: 已查證

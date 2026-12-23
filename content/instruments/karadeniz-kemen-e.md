@@ -8,7 +8,7 @@ family_std: 膝上／臂上擦弦
 sound_hs: 321.322
 playing_method: 琴身直立置膝或身前，指腹按弦，以馬尾弓拉奏三弦
 interface_tags: 弓
-region_culture: 亞洲／歐洲｜地區／文化圈
+region_culture: 土耳其／希臘｜區域／多國
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

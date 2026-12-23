@@ -8,7 +8,7 @@ family_std: 齊特琴
 sound_hs: 314.122
 playing_method: 平放琴身，以撥片或指尖撥動多條琴弦
 interface_tags: 撥片
-region_culture: 亞洲／歐洲
+region_culture: 歐洲／奧地利、巴伐利亞
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 待考（來源不足）

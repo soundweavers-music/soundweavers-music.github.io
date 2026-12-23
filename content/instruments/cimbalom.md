@@ -8,7 +8,7 @@ family_std: 擊弦揚琴
 sound_hs: 314.122-4
 playing_method: 站於琴前，雙手各持棉頭琴槌敲擊琴弦，腳踏制音
 interface_tags: 
-region_culture: 東亞／中亞｜地區／文化圈
+region_culture: 歐洲／匈牙利
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

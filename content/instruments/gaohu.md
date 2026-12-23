@@ -8,7 +8,7 @@ family_std: 胡琴族
 sound_hs: 321.312
 playing_method: 夾共鳴箱於雙膝間，以弓拉兩弦，左手按弦取音
 interface_tags: 弓
-region_culture: 亞洲／歐洲
+region_culture: 東亞／中國（廣東）
 listening_sound_tags: 胸口、嗓音、拉長的情緒｜像人聲一樣哭與唱（擦弦、輪弦、鍵弓琴與提琴家族）
 ensemble_links: 
 verification_status: 已查證

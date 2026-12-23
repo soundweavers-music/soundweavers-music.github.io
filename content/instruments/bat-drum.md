@@ -8,7 +8,7 @@ family_std: 雙面沙漏鼓
 sound_hs: 211.242.12
 playing_method: 雙腿夾持沙漏形鼓，雙手掌與手指拍擊兩端鼓面
 interface_tags: 
-region_culture: 非洲／中東｜地區／文化圈
+region_culture: 非洲／西非（奈及利亞）、古巴
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

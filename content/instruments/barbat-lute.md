@@ -8,7 +8,7 @@ family_std: 短頸魯特琴
 sound_hs: 321.321-6
 playing_method: 坐姿抱琴，左手按弦，右手以羽管或塑膠撥片彈撥
 interface_tags: 
-region_culture: 中東／歐亞
+region_culture: 中東／伊朗
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

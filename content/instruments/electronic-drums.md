@@ -8,7 +8,7 @@ family_std: 電子鼓
 sound_hs: 21
 playing_method: 以鼓棒敲擊感應鼓墊，訊號經纜線傳回模組發聲
 interface_tags: 
-region_culture: 非洲／中東｜地區／文化圈
+region_culture: 多地｜現代電子樂器
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證

@@ -8,7 +8,7 @@ family_std: 單簧木管
 sound_hs: 422.22
 playing_method: 口含三管簧片循環換氣，手指開閉旋律管孔
 interface_tags: 吹口、指孔
-region_culture: 歐洲／中東｜地區／文化圈
+region_culture: 歐洲／義大利（撒丁島）
 listening_sound_tags: 口腔、舌頭、簧片震動、鼻音｜簧片裡的鼻音與歌聲（口簧、自由簧、單簧雙簧與風袋聲音）
 ensemble_links: 
 verification_status: 已查證

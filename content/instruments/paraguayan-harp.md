@@ -8,7 +8,7 @@ family_std: 豎琴
 sound_hs: 322.211
 playing_method: 留長指甲，右手彈高音、左手奏低音
 interface_tags: 
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 美洲／巴拉圭
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

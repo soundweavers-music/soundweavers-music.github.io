@@ -8,7 +8,7 @@ family_std: 音樂弓
 sound_hs: 311.121.222
 playing_method: 以棒敲擊弓上的植物纖維弦，葫蘆共鳴
 interface_tags: 擊弦小棒
-region_culture: 亞洲／歐洲
+region_culture: 非洲／模里西斯、留尼旺
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

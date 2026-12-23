@@ -8,7 +8,7 @@ family_std: 電豎琴
 sound_hs: 322
 playing_method: 以手指撥動琴弦，弦底壓電拾音器經擴音系統發聲
 interface_tags: 拾音／擴音
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 多地｜現代電聲樂器
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

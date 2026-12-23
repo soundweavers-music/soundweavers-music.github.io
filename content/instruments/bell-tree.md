@@ -4,10 +4,10 @@ frontend_class: 鼓與打擊樂器
 subcategory: 鑼鐘與金屬敲擊
 title_zh: 樹鈴
 title_original: Bell tree
-family_std: 樹鈴
+family_std: 懸掛金屬碗鈴
 sound_hs: 111.242.221
 playing_method: 以槌沿串掛的金屬碗滑下敲擊，發出滑音
-interface_tags: 
+interface_tags: 琴槌
 region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
@@ -27,7 +27,7 @@ youtube_ids: tdLtlwUsjHA F4aAfHWjc7Q
 
 ## 歷史背景
 
-※此段資料有限：僅見樹鈴在現代音樂中的使用。Chick Corea與其樂團Return To Forever在專輯Hymn of the Seventh Galaxy偶爾使用樹鈴，Santana亦曾使用。Isaac Howie有時在作品中使用。搖滾樂團America在1975年專輯Hearts的歌曲「Bell Tree」使用；Rush的Neil Peart在1978年專輯Hemispheres的歌曲「The Trees」使用，並見於該曲官方音樂錄影帶與現場專輯Exit... Stage Left。
+現有文獻多見樹鈴在現代音樂中的使用。Chick Corea與其樂團Return To Forever在專輯Hymn of the Seventh Galaxy偶爾使用樹鈴，Santana亦曾使用。Isaac Howie有時在作品中使用。搖滾樂團America在1975年專輯Hearts的歌曲「Bell Tree」使用；Rush的Neil Peart在1978年專輯Hemispheres的歌曲「The Trees」使用，並見於該曲官方音樂錄影帶與現場專輯Exit... Stage Left。
 
 ## 音色描述
 

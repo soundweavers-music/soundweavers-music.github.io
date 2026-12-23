@@ -8,7 +8,7 @@ family_std: 頌缽
 sound_hs: 133.2
 playing_method: 以包皮槌敲擊，或沿口緣旋轉摩擦發聲
 interface_tags: 撥片
-region_culture: 非洲／亞洲／現代療癒與街頭音樂
+region_culture: 亞洲／中國（西藏）、尼泊爾
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身共鳴、舌片琴與療癒金屬聲響）
 ensemble_links: 
 verification_status: 已查證

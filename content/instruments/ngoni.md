@@ -8,7 +8,7 @@ family_std: 豎琴魯特
 sound_hs: 323.1
 playing_method: 抱琴於身前，手指撥弦，木製音箱共鳴
 interface_tags: 
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 非洲／西非（馬利、幾內亞）
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

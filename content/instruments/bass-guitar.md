@@ -8,7 +8,7 @@ family_std: 電貝斯
 sound_hs: 513
 playing_method: 背掛琴身，以手指、拇指或撥片撥奏四弦
 interface_tags: 撥片
-region_culture: 中東／歐亞
+region_culture: 美洲／美國
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

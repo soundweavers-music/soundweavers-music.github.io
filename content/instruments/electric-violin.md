@@ -4,7 +4,7 @@ frontend_class: 電子與電聲樂器
 subcategory: 電聲改造樂器
 title_zh: 電小提琴
 title_original: Electric Violin
-family_std: 電小提琴
+family_std: 提琴族（電聲）
 sound_hs: 513
 playing_method: 以琴弓擦弦發聲，亦可撥弦，訊號經擴大機與效果器
 interface_tags: 弓、拾音／擴音

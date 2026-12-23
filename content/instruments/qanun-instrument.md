@@ -8,7 +8,7 @@ family_std: 中東與歐亞箱式齊特
 sound_hs: 314.122-6
 playing_method: 平置膝上，雙手各持撥片或指甲撥動多組弦
 interface_tags: 
-region_culture: 東亞／中亞｜地區／文化圈
+region_culture: 中東／北非、西亞
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化收束）
 ensemble_links: 
 verification_status: 已查證

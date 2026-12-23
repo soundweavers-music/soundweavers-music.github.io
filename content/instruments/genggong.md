@@ -8,7 +8,7 @@ family_std: 口簧／體鳴近身聲
 sound_hs: 1
 playing_method: 琴框貼臉頰，拉動繩子使簧舌振動，以口腔共鳴變化泛音
 interface_tags: 
-region_culture: 印尼巴厘島｜單一地區／文化圈
+region_culture: 印尼峇里島｜單一地區／文化圈
 listening_sound_tags: 嘴裡的空間、忽明忽暗、身體換形｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
 verification_status: 已查證

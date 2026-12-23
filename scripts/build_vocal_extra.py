@@ -447,6 +447,7 @@ EN_TOOLS = [
     ("/en/tools/lrc/", "📝 AI lyric recognition"),
     ("/en/tools/daw/", "🎛 Zhiyin AI online DAW"),
     ("/en/tools/create/", "🎵 Zhiyin AI music creation"),
+    ("/en/tools/dubbing/", "🎙️ Zhiyin AI dubbing and editing"),
 ]
 
 
@@ -493,6 +494,7 @@ def site_header_en(page_path):
         ("/en/learn/", "All courses"),
     ] + [(u, "%s %s" % (icon, name)) for u, icon, name in EN_COURSES])
     tools = _en_dropdown(page_path, "Tools", "/en/tools/", EN_TOOLS)
+    news = '      <a href="%s">Music News</a>' % resolve_url(page_path, "/en/news/")
     journey = _en_dropdown(page_path, "Sound Journey", "/en/sound-journey/", [
         ("/en/sound-journey/", "The gateway"),
     ], soon=EN_JOURNEY_SOON)
@@ -510,6 +512,7 @@ def site_header_en(page_path):
 {ensembles}
 {courses}
 {tools}
+{news}
 {journey}
 {about}
       {bss.lang_selector(page_path, "en")}

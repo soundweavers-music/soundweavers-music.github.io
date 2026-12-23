@@ -8,7 +8,7 @@ family_std: 弓形豎琴
 sound_hs: 322.11
 playing_method: 以手指撥動七或八條弦，伴奏男聲歌唱
 interface_tags: 弓
-region_culture: 非洲／歐洲｜地區／文化圈
+region_culture: 非洲／烏干達
 listening_sound_tags: 循環、河流感、開放弦、吟唱｜開放弦的天空與河流（豎琴、里拉、科拉與跨文化開放弦）
 ensemble_links: 
 verification_status: 已查證

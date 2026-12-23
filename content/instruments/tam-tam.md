@@ -8,7 +8,7 @@ family_std: 金屬鑼
 sound_hs: 111.241
 playing_method: 懸掛金屬圓盤，以槌敲擊盤面發聲
 interface_tags: 
-region_culture: 亞洲／歐洲｜地區／文化圈
+region_culture: 東南亞／東亞
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證

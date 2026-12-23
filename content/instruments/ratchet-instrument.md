@@ -8,7 +8,7 @@ family_std: 小打擊延伸
 sound_hs: 112.24
 playing_method: 揮動樂器或以手柄轉動齒輪，使木片撞擊齒牙
 interface_tags: 
-region_culture: 拉丁美洲／非洲
+region_culture: 多地
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證

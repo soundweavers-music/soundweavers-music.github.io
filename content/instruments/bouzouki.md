@@ -8,7 +8,7 @@ family_std: 魯特琴族
 sound_hs: 321.321
 playing_method: 抱住長頸琴身，以撥子撥動鋼弦，左手按品
 interface_tags: 撥片
-region_culture: 中東／歐亞
+region_culture: 歐洲／希臘
 listening_sound_tags: 懷抱、手指、腳步、敘事｜旅人手中的撥弦故事（魯特琴、短頸長頸撥弦與民謠弦聲）
 ensemble_links: 
 verification_status: 已查證

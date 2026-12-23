@@ -8,7 +8,7 @@ family_std: 編鐘
 sound_hs: 111.242.222
 playing_method: 雙手握木製琴鍵敲擊，腳踩踏板，經鋼線槌子敲鐘
 interface_tags: 槓桿式鍵盤、踏板
-region_culture: 中國｜單一地區／文化圈
+region_culture: 歐洲／比利時、荷蘭
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
