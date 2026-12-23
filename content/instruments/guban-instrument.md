@@ -5,14 +5,14 @@ subcategory: 鼓皮與鼓類
 title_zh: 鼓板
 title_original: Guban (instrument)
 family_std: 鼓板
-sound_hs: 待確認
+sound_hs: 111.12+211.2
 playing_method: 一手持鼓棒敲小鼓，另一手拍合兩片拍板
 interface_tags: 
 region_culture: 中國｜單一地區／文化圈
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：複合；依據：來源五：guban refers collectively to a small drum and paiban (cl；內文段落來源不足未改寫：歷史背景
+issue_note: 分類查證：複合；依據：來源五：guban refers collectively to a small drum and paiban (cl；內文段落來源不足未改寫：歷史背景｜2026-12-23 複核：英文維基 infobox 列 111.12（拍板類體鳴）與 211.2（筒形／框鼓），補複合編號。
 source_url: https://soundweavers-music.github.io/instruments/guban-instrument/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/%E6%88%B2%E7%8F%AD%E6%89%80%E7%94%A8%E6%9D%BF%E9%BC%93.jpg/500px-%E6%88%B2%E7%8F%AD%E6%89%80%E7%94%A8%E6%9D%BF%E9%BC%93.jpg
 ---

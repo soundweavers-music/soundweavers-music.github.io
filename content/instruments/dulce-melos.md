@@ -5,14 +5,14 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 甜蜜琴
 title_original: Dulce melos
 family_std: 鍵盤擊弦
-sound_hs: 待確認
+sound_hs: 314.122-4-8
 playing_method: 按鍵帶動小槌擊弦
 interface_tags: 鍵盤／按鍵、琴槌
 region_culture: 歐洲（中世紀歐洲）｜單一地區／文化圈
 listening_sound_tags: 手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）
 ensemble_links: 
 verification_status: 已查證（部分欄位待補）
-issue_note: 分類查證：弦鳴；依據：英文維基全文摘錄：type of zither, similar to a hammered dulcimer, but；內文段落來源不足未改寫：聆聽示範、樂器材質
+issue_note: 分類查證：弦鳴；依據：英文維基全文摘錄：type of zither, similar to a hammered dulcimer, but；內文段落來源不足未改寫：聆聽示範、樂器材質｜2026-12-23 複核：早期鍵盤擊弦齊特琴，依鍵盤擊弦箱形齊特琴構造型制給 314.122-4-8（同小鍵琴、鋼琴）。
 source_url: https://soundweavers-music.github.io/instruments/dulce-melos/
 youtube_ids: a0e6tV6jd8Y aNS3HUOvuJc
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1440_Dulce_Melos.png/500px-1440_Dulce_Melos.png

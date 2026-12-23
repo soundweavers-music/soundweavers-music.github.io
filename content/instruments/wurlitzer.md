@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 武利澤公司
 title_original: Wurlitzer
 family_std: 樂器製造公司
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 非單一樂器（樂器製造公司），無單一演奏方式
 interface_tags: 不適用（樂器公司）
 region_culture: 美洲／北美
@@ -16,8 +16,11 @@ issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡�
 source_url: https://soundweavers-music.github.io/instruments/wurlitzer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Wurlitzer_125_band_organ_%281924%29_trimmed%2C_Pullen_Park_Carousel.jpg/500px-Wurlitzer_125_band_organ_%281924%29_trimmed%2C_Pullen_Park_Carousel.jpg
 youtube_ids: I2S72eajLzw spXqh95bg74
+entry_type: reference
+reference_kind: 廠牌
 ---
 
+> 這是**廠牌**，不是單一樂器，不計入樂器總數。武利澤公司（Wurlitzer）是美國樂器與點唱機製造公司，不是單一樂器。
 ## 介紹
 
 魯道夫·武利澤公司（通常簡稱為武利澤公司）是一家美國公司，由德國移民（弗朗茲）魯道夫·武利澤於1853年在辛辛那提創辦。該公司最初從德國進口弦樂器、木管樂器和銅管樂器，用於在美國轉售。武利澤公司初期取得了成功，主要得益於向美國軍方提供樂器的國防合同。1880年，該公司開始製造鋼琴，並最終遷至紐約州北托納瓦達。

@@ -12,7 +12,7 @@ region_culture: 美洲／美國
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.232）；依據：英文維基：percussion idiophones；Wikidata P1762：111.232
+issue_note: 分類查證：體鳴（111.232）；依據：英文維基：percussion idiophones；Wikidata P1762：111.232｜2026-12-23 複核：成組懸掛金屬管，111.232 成組打擊管正確，保留。
 source_url: https://soundweavers-music.github.io/instruments/mark-tree/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Meinl_CH-12_Chimes.jpg/500px-Meinl_CH-12_Chimes.jpg
 youtube_ids: NwBTUa5s3iY

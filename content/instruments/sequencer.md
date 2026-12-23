@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 音序器
 title_original: Sequencer
 family_std: 音序器
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 在介面編排音符與步進，觸發音源播放
 interface_tags: 按鍵、旋鈕
 region_culture: 歐洲／美國／全球現代錄音室
@@ -16,8 +16,11 @@ issue_note: 分類查證：非樂器／非單一樂器；依據：來源一簡�
 source_url: https://soundweavers-music.github.io/instruments/sequencer/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Yamaha_QY10.jpg/500px-Yamaha_QY10.jpg
 youtube_ids: fDEWodkztUo
+entry_type: reference
+reference_kind: 音樂器材
 ---
 
+> 這是**音樂器材**，不是單一樂器，不計入樂器總數。音序器是記錄、編輯與控制音樂資訊的設備或軟體，本身不直接發聲，不是單一樂器。
 ## 介紹
 
 音序器在發聲分類上屬非樂器／非單一樂器，是記錄、編輯或播放音符與演奏資訊的設備或軟體，處理控制電壓／閘門、樂器數位介面、開放音效控制等資料，也能在數位音訊工作站中處理音訊與自動化資料。它通常以圖形介面、樂器數位介面控制器、鍵盤或音源操作，可控制虛擬樂器外掛程式，也見於工作站鍵盤、鼓機、貝斯機與家用鍵盤的內建步驟音序器。其使用場合包括作曲、錄音室製作與現場演出，地區涵蓋歐洲、美國與全球現代錄音室。

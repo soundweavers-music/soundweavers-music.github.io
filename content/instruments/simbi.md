@@ -5,7 +5,7 @@ subcategory: 豎琴、里拉與開放弦
 title_zh: 辛比（水靈）
 title_original: Simbi
 family_std: 非樂器
-sound_hs: 322
+sound_hs: 不適用
 playing_method: 非樂器；無演奏方式（中非巴剛果的水靈信仰）
 interface_tags: 
 region_culture: 非洲／中非（剛果）
@@ -14,8 +14,11 @@ ensemble_links:
 verification_status: 已查證
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一、三、五均顯示 Simbi 為中非水靈／守護靈，非樂器
 source_url: https://soundweavers-music.github.io/instruments/simbi/
+entry_type: reference
+reference_kind: 非樂器
 ---
 
+> 這是**非樂器**，不是單一樂器，不計入樂器總數。辛比（Simbi）是中非巴剛果宗教中的水靈信仰，不是樂器。
 ## 介紹
 
 辛比（也拼寫為Cymbee和Sim'bi，複數形式為Bisimbi或Basimbi）是中非傳統巴剛果宗教中的守護水和自然的靈體，也存在於非洲散居精神傳統中，例如美國南方的根源巫術（Hoodoo）和古巴的帕羅教（Palo）。歷史上，辛比被認為是水族人類或美人魚、陶器、蛇、葫蘆和火的化身。由於大西洋奴隸貿易，大量班圖人民被從非洲買賣或掠奪到美洲。

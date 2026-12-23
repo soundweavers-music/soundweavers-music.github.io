@@ -2134,6 +2134,13 @@ body.music-frame-open .back-top { bottom:264px; }
   .journey-article { font-size:16px; }
 }
 """
+    hs_groups = {"1": "體鳴樂器", "2": "膜鳴樂器", "3": "弦鳴樂器", "4": "氣鳴樂器", "5": "電鳴樂器"}
+
+    def sound_group(value):
+        """把裸 H-S 編號收斂成五大類，篩選選單才不會變成 249 個代碼。"""
+        code = (value or "").strip()
+        return hs_groups.get(code[:1], code)
+
     search_index = [
         {
             "title": item["title"],
@@ -2142,6 +2149,7 @@ body.music-frame-open .back-top { bottom:264px; }
             "country": item["country"],
             "subcategory": item.get("subcategory", ""),
             "sound_class": item.get("sound_class", ""),
+            "sound_group": sound_group(item.get("sound_class", "")),
             "url": site_url(f"/instruments/{item['slug']}/"),
             # was hard-coded to "", which left every search result thumbnailless
             "image": item.get("image", ""),
@@ -2219,7 +2227,7 @@ if (input && results) {{
     const scored = SEARCH_INDEX.flatMap(item => {{
       const t = item.title.toLowerCase();
       const o = (item.original_name || '').toLowerCase();
-      const haystack = [t, o, item.category, item.country, item.era, item.sound_class].join(' ').toLowerCase();
+      const haystack = [t, o, item.category, item.country, item.era, item.sound_class, item.sound_group].join(' ').toLowerCase();
       if (!haystack.includes(q)) return [];
       const score = t === q ? 0 : t.startsWith(q) ? 1 : o.startsWith(q) ? 2 : 3;
       return [{{item, score}}];
@@ -2294,9 +2302,10 @@ function renderDropdownResults() {{
   // one hit above and 833 rows below.
   const kw = (input && input.value.trim().toLowerCase()) || '';
   currentHits = SEARCH_INDEX.filter(item =>
-    Object.entries(filters).every(([field, value]) => !value || item[field] === value)
+    Object.entries(filters).every(([field, value]) => !value ||
+      (field === 'sound_class' ? item.sound_group : item[field]) === value)
     && (!kw || [item.title, item.original_name, item.category, item.country,
-                item.subcategory, item.sound_class]
+                item.subcategory, item.sound_class, item.sound_group]
           .join(' ').toLowerCase().includes(kw))
   );
   shownCount = 0;
@@ -2310,7 +2319,7 @@ if (dropdownResults) {{
   fillSelect(filterControls.category, 'category');
   fillSelect(filterControls.country, 'country');
   fillSelect(filterControls.subcategory, 'subcategory');
-  fillSelect(filterControls.sound_class, 'sound_class');
+  fillSelect(filterControls.sound_class, 'sound_group');
 
   // Restore saved filters
   try {{

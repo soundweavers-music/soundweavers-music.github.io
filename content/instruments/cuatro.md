@@ -5,7 +5,7 @@ subcategory: 撥弦與抱持弦樂
 title_zh: 夸特羅
 title_original: Cuatro
 family_std: 吉他族
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 抱持四弦琴身，以手指或撥片刷奏和弦
 interface_tags: 撥片
 region_culture: 美洲
@@ -15,8 +15,11 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：弦鳴；依據：來源五：Cuatro (instruments) 為拉丁美洲弦樂器家族｜H-S 分類待確認：原群組候選無法對應單一標準編號
 source_url: https://soundweavers-music.github.io/instruments/cuatro/
 image: https://upload.wikimedia.org/wikipedia/commons/3/3b/Cuatro_Ramon_Blanco.jpg
+entry_type: reference
+reference_kind: 消歧義
 ---
 
+> 這是**消歧義**，不是單一樂器，不計入樂器總數。夸特羅（Cuatro）是拉丁美洲四弦樂器家族與多義詞的泛稱，不是單一樂器；委內瑞拉夸特羅另有專頁。
 ## 介紹
 
 夸特羅（西班牙語及其他羅曼語族語言中表示數字4），可能指：

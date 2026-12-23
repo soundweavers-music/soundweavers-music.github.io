@@ -5,14 +5,14 @@ subcategory: 沙鈴、刮器與小打擊
 title_zh: Oopoochawa（暫譯）
 title_original: Oopoochawa
 family_std: 簧片琴
-sound_hs: 待確認
+sound_hs: 122.1
 playing_method: 以手指或指甲撥動簧片自由端，以共鳴箱放大（樂器類型待確認）
 interface_tags: 
 region_culture: 非洲｜單一地區／文化圈
 listening_sound_tags: 指尖、掌心、尾音、近身聆聽｜手邊發光的小宇宙（近身體鳴、舌片琴與手奏金屬共鳴）
 ensemble_links: 
-verification_status: 待考（來源不足）
-issue_note: Wikidata 有 Oopoochawa 實體但無分類陳述；英文維基無對應條目，來源僅及通論性 Lamellophone。
+verification_status: 已查證（部分欄位待補）
+issue_note: Wikidata 有 Oopoochawa 實體但無分類陳述；英文維基無對應條目，來源僅及通論性 Lamellophone。｜2026-12-23 複核：英文維基 Oopoochawa 條目列為非洲舌片琴（thumb-piano 類），H-S 122.1 以繫縛簧舌的梳形舌片琴。
 source_url: https://soundweavers-music.github.io/instruments/oopoochawa/
 image: https://upload.wikimedia.org/wikipedia/commons/5/5e/TrebleKalimba.jpg
 ---

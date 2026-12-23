@@ -5,18 +5,21 @@ subcategory: 取樣與磁帶
 title_zh: 迴圈站
 title_original: Loop Station
 family_std: 取樣器
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 按壓踏板或按鈕，即時錄音並疊放多層音軌
 interface_tags: 踏板、按鍵
 region_culture: 美洲／北美
 listening_sound_tags: 手指、機械距離、記憶、電聲｜按鍵、機械與現代耳朵（風箱鍵盤、鋼琴、合成器與取樣）
 ensemble_links: 
-verification_status: 已查證（部分欄位待補）
-issue_note:｜H-S 分類待確認：原群組候選無法對應單一標準編號 
+verification_status: 已查證
+issue_note:｜H-S 分類待確認：原群組候選無法對應單一標準編號｜2026-12-23 複核：迴圈站為即時錄音與疊層播放的電子器材，非單一發聲樂器、H-S 無對應編號；改列音樂器材參考頁，不計入樂器總數。
 source_url: https://soundweavers-music.github.io/instruments/loop-station/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Boss_RC-50_Loop_Station.jpg/500px-Boss_RC-50_Loop_Station.jpg
+entry_type: reference
+reference_kind: 音樂器材
 ---
 
+> 這是**音樂器材**，不是單一樂器，不計入樂器總數。迴圈站是即時錄音、迴放與疊層播放的電子器材／效果器，本身不直接以傳統方式發聲。
 ## 介紹
 
 迴圈站是一種電子音樂製作設備，外型為便攜式控制台或腳踏板，集錄音、回放與即時音效處理於一身。主要用途是在現場演奏中即時錄製多軌音樂層次，使表演者能夠單獨創造豐富的樂隊效果。其特色在於具備直觀的觸發介面、高品質的音訊處理與多樣化的效果器，適合民謠、電子音樂與街頭表演。迴圈站音色清晰現代，音域寬廣，透過數位疊層營造飽滿聲場，已成為當代音樂表演的重要工具。

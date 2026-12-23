@@ -5,21 +5,21 @@ subcategory: 鑼鐘與金屬敲擊
 title_zh: 塔誇普
 title_original: Takuapu
 family_std: 敲擊音管
-sound_hs: 1.11.231
+sound_hs: 111.231
 playing_method: 雙手握住竹管中段，垂直落地撞擊地面發聲
 interface_tags: 
 region_culture: 南美洲（瓜拉尼人地區）｜單一地區／文化圈
 listening_sound_tags: 手腕、腳踝、短音、節奏對齊｜手裡搖動的節奏星塵（沙鈴、刮器、鈴串與身體小打擊）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：體鳴（1.11.231）；依據：英文維基全文：takuara is a type of idiophone and can be classified 
+issue_note: 分類查證：體鳴（111.231）；依據：英文維基全文：takuara is a type of idiophone and can be classified｜2026-12-23 複核：英文維基條目寫 111.231（多餘點號），正規化為 111.231 個別打擊管。
 source_url: https://soundweavers-music.github.io/instruments/takuapu/
 youtube_ids: j8dcPn4F4jw
 ---
 
 ## 介紹
 
-塔誇普鼓是南美洲瓜拉尼人使用的體鳴打擊樂器，由空心竹管製成，可歸類於霍恩博斯特爾–薩克斯分類1.11.231（個別打擊管）。樂器長可達兩公尺、直徑二十至三十公分，保留靠近地面的一節竹隔，側面常鑽孔，有時放入小石子。演奏者握住中段，垂直落下撞擊地面，發出低沉聲音；戶外或泥地演奏時常墊木板以增大音量。它原本僅由女性在瓜拉尼宗教儀式中使用，配合舞蹈與歌曲，男性則以沙槌伴奏。
+塔誇普鼓是南美洲瓜拉尼人使用的體鳴打擊樂器，由空心竹管製成，可歸類於霍恩博斯特爾–薩克斯分類111.231（個別打擊管）。樂器長可達兩公尺、直徑二十至三十公分，保留靠近地面的一節竹隔，側面常鑽孔，有時放入小石子。演奏者握住中段，垂直落下撞擊地面，發出低沉聲音；戶外或泥地演奏時常墊木板以增大音量。它原本僅由女性在瓜拉尼宗教儀式中使用，配合舞蹈與歌曲，男性則以沙槌伴奏。
 
 ## 聆聽示範
 

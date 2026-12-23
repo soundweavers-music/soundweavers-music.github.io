@@ -8,11 +8,11 @@ family_std: 管鐘
 sound_hs: 111.232
 playing_method: 懸掛金屬長管，以琴槌敲擊管頂，踏板延音
 interface_tags: 
-region_culture: 亞洲／東亞｜單一地區／文化圈
+region_culture: 歐洲／英國
 listening_sound_tags: 材料、回聲、群體分工、音列｜木石金屬的回聲城市（木琴、石琴、編鐘、鑼群與甘美朗）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴（111.232）；依據：來源二與來源三均列 Hornbostel–Sachs 111.232；來源一分類含 Tube percussion id
+issue_note: 分類查證：體鳴（111.232）；依據：來源二與來源三均列 Hornbostel–Sachs 111.232；來源一分類含 Tube percussion id｜2026-12-23 複核：英文維基 infobox 作 111.232（成組打擊管），保留。｜2026-12-23 複核：管鐘為十九世紀英國發展的管弦樂敲擊樂器，地區由亞洲／東亞改歐洲／英國。
 source_url: https://soundweavers-music.github.io/instruments/tubular-bell/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tubular-bells.JPG/500px-Tubular-bells.JPG
 youtube_ids: nbYQYOM66MA

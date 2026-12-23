@@ -5,7 +5,7 @@ subcategory: 風箱與自由簧
 title_zh: 蓋塔笛/風笛
 title_original: Gaita
 family_std: 風笛類
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 吹氣入風袋擠壓送氣，雙手按旋律管孔（笛類則口吹按孔）
 interface_tags: 指孔、風袋
 region_culture: 西班牙／葡萄牙／拉丁美洲｜地區／文化圈
@@ -16,8 +16,11 @@ issue_note: 分類查證：非樂器／非單一樂器；依據：來源一與�
 source_url: https://soundweavers-music.github.io/instruments/gaita/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gaita_nafarra.jpg/500px-Gaita_nafarra.jpg
 youtube_ids: OJi-uKOlLV4 1ELybx8Efow
+entry_type: reference
+reference_kind: 消歧義
 ---
 
+> 這是**消歧義**，不是單一樂器，不計入樂器總數。蓋塔（Gaita）是西班牙、葡萄牙與拉丁美洲多種樂器與音樂類型的統稱／消歧義詞，不是單一樂器。
 ## 介紹
 
 蓋塔笛／風笛（Gaita）是西班牙、葡萄牙與拉丁美洲多個樂器或音樂類型的統稱，包括西班牙北部與葡萄牙的風笛、安達盧西亞埃爾加斯托爾的號管樂器、納瓦拉的笛、委內瑞拉音樂類型，以及哥倫比亞與巴拿馬部分地區的哨口笛。依霍恩博斯特爾—薩克斯分類 412/422，屬氣鳴，涉及簧鳴與自由簧、單簧或雙簧。

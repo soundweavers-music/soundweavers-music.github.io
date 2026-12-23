@@ -12,7 +12,7 @@ region_culture: 烏克蘭、羅馬尼亞、摩爾多瓦、匈牙利、立陶宛�
 listening_sound_tags: 手掌、腳底、低音、舞步｜手掌、皮膜與舞步（手鼓、框鼓、杯鼓、語言鼓與鼓組）
 ensemble_links: 
 verification_status: 已查證
-issue_note: 分類查證：膜鳴（232.11-92）；依據：來源五：buhay 被描述為 friction drum，且構造有羊皮膜；來源二與來源五均給出 Hornbostel–S
+issue_note: 分類查證：膜鳴（232.11-92）；依據：來源五：buhay 被描述為 friction drum，且構造有羊皮膜；來源二與來源五均給出 Hornbostel–S｜2026-12-23 複核：buhai（羅馬尼亞拼法）與 Buhay 為同一種羊皮膜、馬尾束摩擦鼓，已併入本頁。
 source_url: https://soundweavers-music.github.io/instruments/buhay/
 image: https://upload.wikimedia.org/wikipedia/commons/c/cb/%D0%91%D1%83%D0%B3%D0%B0%D0%B9_%28%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D1%96%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%29.jpg
 ---
@@ -21,6 +21,8 @@ image: https://upload.wikimedia.org/wikipedia/commons/c/cb/%D0%91%D1%83%D0%B3%D0
 
 烏克蘭摩擦鼓（Buhay）是摩擦鼓類樂器，霍恩博斯特爾—薩克斯分類編號232.11-92。其主體為圓錐形桶，有時以木桶製成，一端蒙羊皮膜，膜中央開孔，穿過一束末端打結的馬毛。演奏時通常由兩人操作：一人持器，另一人以濕潤手指拉動馬毛；近年亦有以腳固定、可一人演奏的版本。樂器見於烏克蘭，並在羅馬尼亞、摩爾多瓦、匈牙利、立陶宛、波蘭等地有地方變體。
 
+
+Buhai 是 Buhay 的羅馬尼亞語拼法；兩者都是羊皮膜中央穿馬尾束、以濕手指摩擦發聲的摩擦鼓，常見於羅馬尼亞冬季報佳音與歲末儀式。
 ## 聆聽示範
 
 聆聽示範可從烏克蘭民間音樂入手，並留意羅馬尼亞、摩爾多瓦、匈牙利、立陶宛與波蘭等地的當地變體。示範重點在於摩擦鼓在烏克蘭民間音樂與各地變體中的出現方式。

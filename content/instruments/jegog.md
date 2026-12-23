@@ -12,7 +12,7 @@ region_culture: 印尼峇里島｜單一地區／文化圈
 listening_sound_tags: 低頻竹聲、集體律動、巨大共鳴｜木石金屬的回聲城市（定音體鳴、材料敲擊與鑼鐘木琴系統）
 ensemble_links: 甘美朗合奏
 verification_status: 已查證
-issue_note: 分類查證：體鳴；依據：來源五：Jegog instruments have bamboo keys struck with mallets, 
+issue_note: 分類查證：體鳴；依據：來源五：Jegog instruments have bamboo keys struck with mallets,｜2026-12-23 複核：印尼文維基稱琴鍵為整根竹管並以槌敲擊，111.232 成組打擊管正確，保留。
 source_url: https://soundweavers-music.github.io/instruments/jegog/
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Gamelan_Jegog.jpg/500px-Gamelan_Jegog.jpg
 youtube_ids: K-pko0vruGo VoDHP_fPOkc

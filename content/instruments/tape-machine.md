@@ -5,7 +5,7 @@ subcategory: 取樣與磁帶
 title_zh: 磁帶機
 title_original: Tape Machine
 family_std: 磁帶樂器
-sound_hs: 待確認
+sound_hs: 不適用
 playing_method: 掛上磁帶迴圈，變速播放與剪接取聲
 interface_tags: 磁帶盤、按鍵、旋鈕
 region_culture: 歐洲／美國／全球現代錄音室
@@ -15,8 +15,11 @@ verification_status: 已查證（部分欄位待補）
 issue_note: 分類查證：非樂器／非單一樂器；依據：來源一英文維基 Tape recorder 開頭稱 tape machine 為 sound recording and｜H-S 分類待確認：原群組候選無法對應單一標準編號｜2026-12-21 別名複核：Tape Machine 即 Tape recorder（磁帶機，非單一樂器），站內僅此一頁；保留並註明英文別名。
 source_url: https://soundweavers-music.github.io/instruments/tape-machine/
 image: https://upload.wikimedia.org/wikipedia/commons/1/13/Women_in_Waldorf-Astoria.jpg
+entry_type: reference
+reference_kind: 音樂器材
 ---
 
+> 這是**音樂器材**，不是單一樂器，不計入樂器總數。磁帶機是使用磁帶錄音與播放的設備，本身不是單一樂器。
 ## 介紹
 
 磁帶機是使用磁帶錄音與播放的設備，起源於1930年代德國的磁帶錄音技術；先鋒派作曲家也把它當作樂器使用。其外型為箱型機械裝置，配備播放頭、馬達與磁帶迴圈系統。除作為錄音工具外，60年代起被先鋒派作曲家創意改造為樂器，透過磁帶迴圈、變速播放等技術進行實驗音樂創作。磁帶機音色兼具溫潤與機械質感，低頻飽滿、中頻溫暖、高頻帶柔和磁性光澤，具有典型類比質感與復古魅力，廣泛應用於電子音樂、工業音樂及聲音藝術領域。
