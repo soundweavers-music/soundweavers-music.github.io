@@ -1309,5 +1309,13 @@
  "：每個風格各自指定六個聲部用什麼樂器（華語抒情是平台鋼琴＋古典吉他，City Pop 是 Rhodes＋清音電吉他，Funk 是放克 Clav＋擊弦貝斯＋放克刷弦，中國風是古箏／琵琶／二胡／笛）。你在聲部列自己挑過音色的聲部，換風格時不會被蓋掉。": ": each style specifies which instrument each of the six voices uses (C-pop ballad is grand piano + classical guitar, City Pop is Rhodes + clean electric guitar, Funk is funky Clav + slap bass + funky strumming, Chinese style is guzheng / pipa / erhu / dizi). Any voice you have picked a sound for yourself in the voice row is not overwritten when you change style.",
  "過門、": "fill,",
  "調速度。": "change the tempo.",
- "第一次打開空白專案時，會先問你要做什麼，並把軌道配好（只問一次；之後可以從軌道空白處右鍵叫回來）：": "The first time you open a blank project, it asks what you want to do and sets the tracks up for you (it only asks once; you can bring the menu back later by right-clicking an empty spot in the track area):"
+ "第一次打開空白專案時，會先問你要做什麼，並把軌道配好（只問一次；之後可以從軌道空白處右鍵叫回來）：": "The first time you open a blank project, it asks what you want to do and sets the tracks up for you (it only asks once; you can bring the menu back later by right-clicking an empty spot in the track area):",
+ "參考曲比對": "Reference track comparison",
+ "母帶面板下方的「參考曲比對」可以載入一首參考音檔，用與分析相同的 BS.1770 標準比較整首混音與參考曲的整合響度（LUFS）、True Peak、LRA 與最大短期，並算出建議的 Limiter 推大；上限維持目前設定。": "The Reference track comparison section below the mastering panel lets you load a reference audio file and compare the full mix and the reference using the same BS.1770 standard for integrated loudness (LUFS), True Peak, LRA and max short-term, and derive a suggested Limiter gain; the ceiling keeps its current setting.",
+ "▶ 播放參考曲": "▶ Play reference",
+ "：切換播放／停止參考曲；關閉母帶視窗或專案開始播放時會自動停止。": ": toggles playback of the reference track; it stops automatically when the mastering panel closes or project playback starts.",
+ "套用參考響度": "Match reference loudness",
+ "：依比較結果調整 Limiter 的推大（上限維持目前設定），可用 Ctrl+Z 復原；若母帶開關原本關閉，套用時會自動啟用。": ": adjusts the Limiter gain from the comparison (the ceiling keeps its current setting); undo with Ctrl+Z. If the mastering switch was off, it is enabled automatically when applied.",
+ "載入參考曲時若尚未分析過目前混音，會先自動分析一次；同一首參考曲可重複選取重新載入。": "If the current mix has not been analysed yet when a reference is loaded, it is analysed once automatically; the same reference file can be selected again to reload it.",
+ "參考曲只在本機解碼，不會上傳；LRA 與 True Peak 差異仍請用耳朵與實際聆聽確認。": "The reference track is decoded locally and never uploaded; please confirm LRA and True Peak differences by ear and actual listening."
 }
