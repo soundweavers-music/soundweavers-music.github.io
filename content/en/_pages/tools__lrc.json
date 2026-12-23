@@ -150,5 +150,6 @@
  "🎯 線上調音器與節拍器": "🎯 Online tuner & metronome",
  "🎸 世界樂器指版與和弦圖": "🎸 Fretboard & Chord Charts",
  "🎹 世界樂器體驗": "🎹 Instrument demo",
- "🎼 織音AI自動轉譜": "🎼 Zhiyin AI auto transcription"
+ "🎼 織音AI自動轉譜": "🎼 Zhiyin AI auto transcription",
+ "先載入音檔。按「偵測並填入時間」會先請 AI 聽歌詞、把每一行對到真的唱出來的地方（第一次要先安裝約 251 MB 的模型，跟「織音AI自動轉譜」與配音剪輯共用，存在這個瀏覽器裡）；模型載入不了或聽不到，才退回用音量起伏切樂句、按字數分配時間。中括號的 [前奏]、[間奏] 這類標記會跳過不排歌詞。全部在本機計算。": "Load an audio file first. Pressing “Detect and fill timings” asks AI to listen to the lyrics and align each line to where it is actually sung (the first use installs a model of about 251 MB, shared with Zhiyin AI Auto-Transcription and dubbing and stored in this browser); if the model cannot load or cannot hear the audio, it falls back to splitting phrases by volume changes and distributing time by character count. Bracketed markers such as [intro] and [interlude] are skipped and not given lyrics. Everything is computed locally."
 }
