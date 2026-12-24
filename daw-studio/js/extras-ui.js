@@ -3,7 +3,7 @@ import { store } from './state.js';
 import { engine } from './engine.js';
 import { uid, computePeaks, toast } from './util.js';
 import { WORLD_PRESETS, presetInfo, applySamplerPreset, normalizeSampler } from './sampler.js';
-import { BUILTIN_TUNINGS, blockTuning, parseScala, tuningName, formatCents } from './tuning.js';
+import { BUILTIN_TUNINGS, blockTuning, parseScala, parseTun, tuningName, formatCents } from './tuning.js';
 import { extState, openExtMidiPanel, extStatus, setupExtMidi } from './ext-midi.js';
 import { midiState } from './midi-input.js';
 
@@ -116,8 +116,8 @@ export function tuningSection(t) {
   const sec = document.createElement('div');
   sec.className = 'sec tune-sec';
   const tuning = store.project.tuning;
-  sec.innerHTML = `<h4 style="margin-top:0">微分音律制 <span style="color:var(--tx2);font-weight:400">（Scala .scl）</span></h4>
-    <div class="row"><span>目前</span><span class="tune-cur">${tuning ? `${tuningName(tuning)}（${tuning.cents.length} 音／八度）` : '12 平均律'}</span></div>
+  sec.innerHTML = `<h4 style="margin-top:0">微分音律制 <span style="color:var(--tx2);font-weight:400">（Scala .scl／.tun）</span></h4>
+    <div class="row"><span>目前</span><span class="tune-cur">${tuning ? `${tuningName(tuning)}（${tuning.tun ? '128 音 .tun' : `${tuning.cents.length} 音／八度`}）` : '12 平均律'}</span></div>
     <div class="row"><button class="tbtn" style="width:100%;height:24px">開啟律制／Scala 設定…</button></div>
     <p class="note">套用後所有 MIDI 軌與取樣器都依此律制發聲；音高以分數 MIDI 換算，原本的音符資料不變。</p>`;
   sec.querySelector('button').onclick = () => openTuningPanel();
@@ -138,7 +138,7 @@ export function openTuningPanel() {
     const t = store.project.tuning;
     q('.tune-cur')?.remove?.();
     q('.tune-list').innerHTML = t
-      ? `<div class="ext-row"><span>目前套用</span><b>${t.name}</b></div><div class="tune-cents">${t.cents.map((c, i) => `${i + 1}. ${formatCents(c)}`).join('　')}</div>`
+      ? `<div class="ext-row"><span>目前套用</span><b>${t.name}</b></div><div class="tune-cents">${t.tun ? `${t.noteHz.slice(60, 72).map((hz, i) => `${60 + i}: ${hz.toFixed(2)} Hz`).join('　')}…（.tun 128 音表）` : t.cents.map((c, i) => `${i + 1}. ${formatCents(c)}`).join('　')}</div>`
       : '目前為 12 平均律（未套用微分音）';
     q('.tune-builtin').value = t?.builtin || (t ? '12tet' : '12tet');
   };
@@ -162,13 +162,14 @@ export function openTuningPanel() {
     const f = e.target.files?.[0]; e.target.value = '';
     if (!f) return;
     try {
-      const tuning = parseScala(await f.text(), f.name);
+      const text = await f.text();
+      const tuning = /\.tun$/i.test(f.name) ? parseTun(text, f.name) : parseScala(text, f.name);
       store.checkpoint('匯入 Scala 律制');
       store.project.tuning = tuning;
       store.changed('transport');
-      toast(`已載入 Scala 律制：${tuning.name}（${tuning.cents.length} 音）`);
+      toast(tuning.tun ? `已載入 .tun 律制：${tuning.name}（128 音表）` : `已載入 Scala 律制：${tuning.name}（${tuning.cents.length} 音）`);
       render();
-    } catch (err) { toast('Scala 檔解析失敗：' + err.message, 'error'); }
+    } catch (err) { toast(/\.tun$/i.test(f.name) ? '.tun 檔解析失敗：' + err.message : 'Scala 檔解析失敗：' + err.message, 'error'); }
   };
   render();
   const r = panel.getBoundingClientRect();

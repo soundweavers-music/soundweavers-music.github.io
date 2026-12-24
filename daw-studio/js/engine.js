@@ -275,6 +275,7 @@ class Engine {
     this.voices = new Set();   // 正在發聲的合成器 voice（停止時要全部消音）
     this.live = new Map();     // 即時彈奏（鍵盤/試聽）的 voice：key -> voice
     this.transport = [];       // Harmony 用的「ctx 時刻 ↔ 專案秒數」對照
+    this.loopCycle = 0;        // 循環播放第幾圈（MIDI 循環錄音分 take 用）
   }
 
   async ensure() {
@@ -483,8 +484,8 @@ class Engine {
   _scheduleAll(from, when) {
     const c = this.ctx, p = store.project;
     const fresh = when === undefined;
-    if (fresh) { when = c.currentTime + 0.03; this.prevCtxTime = undefined; }
-    else { this.prevCtxTime = this.startCtxTime; this.prevPos = this.startPos; }
+    if (fresh) { when = c.currentTime + 0.03; this.prevCtxTime = undefined; this.loopCycle = 0; }
+    else { this.prevCtxTime = this.startCtxTime; this.prevPos = this.startPos; this.loopCycle = (this.loopCycle || 0) + 1; }
     this.startCtxTime = when;
     this.startPos = from;
     const L = p.loop;
@@ -503,8 +504,8 @@ class Engine {
       const f2 = from + (w2 - (when - lat));     // 開頭來不及提早的那一小段直接略過
       for (const clip of t.clips) {
         if (isMidiClip(clip)) {
-          // 正在錄的片段不播放：彈的聲音已經即時發出來了，再播一次會變成兩個音
-          if (recordingClips.has(clip.id)) continue;
+          // 正在錄的片段不播放：彈的聲音已經即時發出來了，再播一次會變成兩個音；未啟用的 take 也不播
+          if (recordingClips.has(clip.id) || clip.compActive === false) continue;
           // 只收從 from 之後才開始的音符（不從音符中間起音）
           for (const ev of midiEvents(clip, t.transpose || 0, t)) if (ev.s >= f2 - 1e-6 && ev.s < until) {
             const pm = tuningMidi(ev.p, p.tuning);
@@ -647,6 +648,7 @@ class Engine {
     if (!this.playing) return;
     this.position = this.currentTime();
     this.playing = false;
+    this.loopCycle = 0;
     this._stopSources();
     this._setTransport([]);
     clearTimeout(this.loopTimer);
@@ -817,6 +819,7 @@ class Engine {
       const lat = dry ? 0 : trackLatency(t);
       for (const clip of t.clips) {
         if (isMidiClip(clip)) {
+          if (clip.compActive === false) continue;
           for (const e of midiEvents(clip, t.transpose || 0, t)) {
             if (e.s < start + lat - 1e-6 || e.s >= end) continue;
             const pm = tuningMidi(e.p, p.tuning);

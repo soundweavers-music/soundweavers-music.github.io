@@ -115,7 +115,7 @@ class Recorder {
     // 循環錄音：每一圈是一個 take，錄音從循環起點開始並跟著循環跑，停止後切片成多個 take
     const L = p.loop;
     const loopLen = L && L.on ? L.end - L.start : 0;
-    this.loopTake = (this.audioRec && loopLen > 0.12) ? { start: L.start, end: L.end, len: loopLen } : null;
+    this.loopTake = ((this.audioRec || midiArmed) && loopLen > 0.12) ? { start: L.start, end: L.end, len: loopLen } : null;
     if (this.loopTake) from = L.start;
     // 預備拍：往前退一小節，錄音仍從原位置開始（循環 Take 模式不倒退，避免跨過循環邊界）
     const bar = (60 / p.bpm) * p.sigNum;
@@ -133,7 +133,7 @@ class Recorder {
     const startCtx = engine.startCtxTime + (from - playFrom);
     if (this.audioRec) this.node.port.postMessage({ start: startCtx });
     // MIDI：預備拍期間彈的音也收（片段從小節線開始，音符時間用播放位置計算）
-    if (midiArmed) startMidiRecording(from);
+    if (midiArmed) startMidiRecording(from, this.loopTake ? { start: this.loopTake.start, len: this.loopTake.len } : null);
     // 預備拍結束後節拍器回到原本設定（只影響聲音，時間不需要精準）
     this._startTimer = setTimeout(() => { p.metronome = this.metroWas; },
       Math.max(0, (startCtx - engine.ctx.currentTime) * 1000));
@@ -157,6 +157,7 @@ class Recorder {
     engine.ignoreLoop = false;
     store.emit('record', { recording: false });
     if (this.audioRec) this._commit();
+    this.loopTake = null;
   }
 
   _commit() {

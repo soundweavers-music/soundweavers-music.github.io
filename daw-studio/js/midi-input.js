@@ -3,7 +3,7 @@
 // 錄音時把音符寫進新的 MIDI 片段。
 import { store, spb, newMidiClip, recordingClips } from './state.js';
 import { engine } from './engine.js';
-import { toast } from './util.js';
+import { toast, uid } from './util.js';
 
 const state = {
   access: null,
@@ -96,7 +96,7 @@ export function noteOn(key, vel = state.velocity, channel = null) {
   // 相對偏移：保留原本的輕重，只整體加減
   const useVel = Math.max(1, Math.min(127, Math.round(vel + (t.inputVel || 0))));
   engine.noteOn(t.id, midi, useVel);
-  state.held.set(hkey, { trackId: t.id, midi, vel: useVel, startPos: engine.currentTime(), ch: channel, key });
+  state.held.set(hkey, { trackId: t.id, midi, vel: useVel, startPos: engine.currentTime(), ch: channel, key, cycle: state.recording ? (engine.loopCycle || 0) : null });
   store.emit('midi-activity', { midi, on: true, vel: useVel, ch: channel });
 }
 
@@ -135,11 +135,47 @@ function setSustain(on) {
   store.emit('midi-pedal', { on });
 }
 
+function recLocalBeat() {
+  const r = state.recording;
+  const b = spb();
+  if (!r) return 0;
+  const pos = engine.currentTime() / b;
+  if (r.loop) {
+    const raw = pos - r.loop.startBeat;
+    return ((raw % r.loop.lenBeats) + r.loop.lenBeats) % r.loop.lenBeats;
+  }
+  return Math.max(0, pos - r.clip.startBeat);
+}
+
+function passClip(cycle) {
+  const r = state.recording;
+  if (!r) return null;
+  if (!r.loop) return r.clip;
+  const cyc = Math.max(0, cycle | 0);
+  let c = r.passes.get(cyc);
+  if (!c) {
+    c = newMidiClip(r.loop.startBeat, r.loop.lenBeats);
+    c.name = `錄音 pass ${cyc + 1}`;
+    c.takeGroup = r.group;
+    c.compActive = true;
+    recordingClips.add(c.id);
+    r.passes.set(cyc, c);
+    const t = store.track(r.trackId);
+    if (t) t.clips.push(c);
+    store.emit('midi-rec', { clipId: c.id });
+  }
+  return c;
+}
+
+function recTarget() { return passClip(engine.loopCycle || 0); }
+
 function recordPedal(on) {
   const r = state.recording;
-  const t = engine.currentTime() / spb() - r.clip.startBeat;
-  if (!r.clip.pedal) r.clip.pedal = [];
-  r.clip.pedal.push({ t: Math.max(0, t), on });
+  if (!r) return;
+  const clip = recTarget();
+  const t = recLocalBeat();
+  if (!clip.pedal) clip.pedal = [];
+  clip.pedal.push({ t, on });
   store.dirty = true;
   scheduleRecRedraw();
 }
@@ -147,33 +183,37 @@ function recordPedal(on) {
 function recordCc(cc, val, ch) {
   const r = state.recording;
   if (!r) return;
-  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
-  if (!r.clip.cc) r.clip.cc = [];
-  r.clip.cc.push({ t, cc, val, ch: ch ?? 0 });
+  const clip = recTarget();
+  const t = recLocalBeat();
+  if (!clip.cc) clip.cc = [];
+  clip.cc.push({ t, cc, val, ch: ch ?? 0 });
   store.dirty = true;
 }
 function recordBend(val, ch) {
   const r = state.recording;
   if (!r) return;
-  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
-  if (!r.clip.bend) r.clip.bend = [];
-  r.clip.bend.push({ t, val, ch: ch ?? 0 });
+  const clip = recTarget();
+  const t = recLocalBeat();
+  if (!clip.bend) clip.bend = [];
+  clip.bend.push({ t, val, ch: ch ?? 0 });
   store.dirty = true;
 }
 function recordPressure(val, ch) {
   const r = state.recording;
   if (!r) return;
-  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
-  if (!r.clip.at) r.clip.at = [];
-  r.clip.at.push({ t, val, ch: ch ?? 0 });
+  const clip = recTarget();
+  const t = recLocalBeat();
+  if (!clip.at) clip.at = [];
+  clip.at.push({ t, val, ch: ch ?? 0 });
   store.dirty = true;
 }
 function recordPolyAt(p, val, ch) {
   const r = state.recording;
   if (!r) return;
-  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
-  if (!r.clip.polyAt) r.clip.polyAt = [];
-  r.clip.polyAt.push({ t, p, val, ch: ch ?? 0 });
+  const clip = recTarget();
+  const t = recLocalBeat();
+  if (!clip.polyAt) clip.polyAt = [];
+  clip.polyAt.push({ t, p, val, ch: ch ?? 0 });
   store.dirty = true;
 }
 
@@ -184,13 +224,33 @@ function recordPolyAt(p, val, ch) {
 function commitNote(h) {
   const r = state.recording;
   const b = spb();
+  if (r.loop) {
+    const cyc = h.cycle ?? (engine.loopCycle || 0);
+    const clip = passClip(cyc);
+    const curCyc = engine.loopCycle || 0;
+    let endPos = engine.currentTime();
+    if (curCyc > cyc) endPos += r.loop.lenSec * (curCyc - cyc);
+    let startPos = h.startPos;
+    if (endPos < startPos) endPos += r.loop.lenSec;
+    let t = startPos / b - r.loop.startBeat;
+    let d = Math.max(1 / 32, (endPos - startPos) / b);
+    if (t < 0) { d += t; t = 0; }
+    const maxD = r.loop.lenBeats - t;
+    if (maxD <= 0) return;
+    d = Math.min(d, maxD);
+    clip.notes.push({ p: h.midi, t, d, v: h.vel, ch: h.ch ?? 0 });
+    store.dirty = true;
+    scheduleRecRedraw();
+    return;
+  }
+  const clip = r.clip;
   const endPos = engine.currentTime();
-  const t = h.startPos / b - r.clip.startBeat;
+  const t = h.startPos / b - clip.startBeat;
   const d = Math.max(1 / 32, (endPos - h.startPos) / b);
   if (t + d <= 0) return;
-  r.clip.notes.push({ p: h.midi, t: Math.max(0, t), d: t < 0 ? d + t : d, v: h.vel, ch: h.ch ?? 0 });
+  clip.notes.push({ p: h.midi, t: Math.max(0, t), d: t < 0 ? d + t : d, v: h.vel, ch: h.ch ?? 0 });
   const end = t + d;
-  if (end > r.clip.lengthBeats) r.clip.lengthBeats = Math.ceil(end / store.project.sigNum) * store.project.sigNum;
+  if (end > clip.lengthBeats) clip.lengthBeats = Math.ceil(end / store.project.sigNum) * store.project.sigNum;
   store.dirty = true;
   scheduleRecRedraw();
 }
@@ -202,19 +262,51 @@ function scheduleRecRedraw() {
 }
 
 // ---------------- 錄 MIDI ----------------
-// recorder.js 在按下錄音時呼叫；回傳 true 表示有 MIDI 軌在待命
-export function startMidiRecording(fromSec) {
+// recorder.js 在按下錄音時呼叫；回傳 true 表示有 MIDI 軌在待命。
+// loop = { start, len }（秒）時採循環多圈錄音：每一圈的自動寫成獨立 take、共用 takeGroup。
+export function startMidiRecording(fromSec, loop = null) {
   const t = store.project.tracks.find(x => x.kind === 'midi' && x.arm);
   if (!t) return false;
   store.checkpoint();
+  const b = spb();
+  if (loop && loop.len > 0.1) {
+    const startBeat = loop.start / b;
+    const lenBeats = Math.max(0.25, loop.len / b);
+    const endBeat = startBeat + lenBeats;
+    const group = uid('take');
+    let nextTake = 1;
+    // 既有同區間的 MIDI 片段保留並歸入同一 take 群組（先靜音，之後可切換）
+    for (const c of t.clips) {
+      if (!Array.isArray(c.notes) || recordingClips.has(c.id)) continue;
+      if (c.startBeat < endBeat - 1e-4 && c.startBeat + c.lengthBeats > startBeat + 1e-4) {
+        if (!c.takeGroup) c.takeGroup = group;
+        if (c.takeGroup === group) {
+          c.compActive = false;
+          nextTake = Math.max(nextTake, (c.takeNo || 0) + 1);
+        }
+      }
+    }
+    const clip = newMidiClip(startBeat, lenBeats);
+    clip.name = '錄音';
+    clip.takeGroup = group; clip.takeNo = nextTake; clip.compActive = true;
+    recordingClips.add(clip.id);
+    t.clips.push(clip);
+    state.recording = {
+      trackId: t.id, clip, loop: { startBeat, lenBeats, startSec: loop.start, lenSec: loop.len },
+      passes: new Map([[0, clip]]), group, nextTake,
+    };
+    if (state.sustain) clip.pedal = [{ t: Math.max(0, fromSec / b - startBeat), on: true }];
+    store.changed('structure');
+    return true;
+  }
   const bar = store.project.sigNum;
-  const startBeat = Math.floor(fromSec / spb() / bar + 1e-6) * bar;
+  const startBeat = Math.floor(fromSec / b / bar + 1e-6) * bar;
   const clip = newMidiClip(startBeat, bar);
   clip.name = '錄音';
   recordingClips.add(clip.id);    // engine 不排程這個片段（不放進專案資料，undo／存檔不會帶到）
   t.clips.push(clip);
   state.recording = { trackId: t.id, clip };
-  if (state.sustain) clip.pedal = [{ t: Math.max(0, fromSec / spb() - startBeat), on: true }];
+  if (state.sustain) clip.pedal = [{ t: Math.max(0, fromSec / b - startBeat), on: true }];
   store.changed('structure');
   return true;
 }
@@ -223,18 +315,42 @@ export function stopMidiRecording() {
   const r = state.recording;
   if (!r) return;
   // 停止時：還按著的鍵以現在位置結束；踏板還踩著就補一個「放開」，播放時才不會一路延音到底
-  for (const [k, h] of state.held) if (!h.written) { commitNote(h); h.written = true; }
+  for (const k of [...state.held.keys()]) { const h = state.held.get(k); if (h && !h.written) { commitNote(h); h.written = true; } }
   if (state.sustain) recordPedal(false);
   state.recording = null;
-  recordingClips.delete(r.clip.id);
-  // 停止錄音不切斷正在延音的聲音（使用者可能還踩著踏板）
   const t = store.track(r.trackId);
-  if (t && !r.clip.notes.length) {
-    t.clips = t.clips.filter(c => c !== r.clip);
-    toast('MIDI 錄音期間沒有彈任何音，已捨棄', 'warn');
-  } else if (t) {
-    // 去掉片段開頭多餘的空白小節不做，維持與小節線對齊
-    toast(`已錄下 ${r.clip.notes.length} 個音符`);
+  if (!r.loop) {
+    recordingClips.delete(r.clip.id);
+    if (t && !r.clip.notes.length) {
+      t.clips = t.clips.filter(c => c !== r.clip);
+      toast('MIDI 錄音期間沒有彈任何音，已捨棄', 'warn');
+    } else if (t) {
+      toast(`已錄下 ${r.clip.notes.length} 個音符`);
+    }
+  } else {
+    const passes = [...r.passes.entries()].sort((a, b) => a[0] - b[0]);
+    const keep = [];
+    let totalNotes = 0;
+    for (const [cyc, c] of passes) {
+      recordingClips.delete(c.id);
+      const n = c.notes?.length || 0;
+      if (n) { totalNotes += n; keep.push([cyc, c]); }
+    }
+    if (t) {
+      const passSet = new Set([...r.passes.values()]);
+      const keepSet = new Set(keep.map(x => x[1]));
+      t.clips = t.clips.filter(c => !passSet.has(c) || keepSet.has(c));
+      keep.forEach(([cyc, c], i) => {
+        const no = r.nextTake + i;
+        c.takeGroup = r.group; c.takeNo = no;
+        c.takeName = `Take ${no}（第 ${cyc + 1} 圈）`;
+        c.name = `錄音 take ${no}`;
+        c.compActive = i === keep.length - 1;
+        c.startBeat = r.loop.startBeat; c.lengthBeats = r.loop.lenBeats;
+      });
+    }
+    if (!keep.length) toast('MIDI 錄音期間沒有彈任何音，已捨棄', 'warn');
+    else toast(`已錄下 ${totalNotes} 個音符（${keep.length} 圈／take）`);
   }
   store.changed('structure');
 }
@@ -291,26 +407,55 @@ export function handleMidiMessage(ev) {
   }
 }
 
-// MIDI 2.0 UMP（32 位元訊息）→ 套用與 MIDI 1.0 相同的輸入邏輯。
-// 支援 Message Type 0x0 Utility、0x2 MIDI 1.0 Channel Voice、0x4 MIDI 2.0 Channel Voice。
-export function handleUmpData(words) {
-  const arr = words instanceof Uint32Array ? [...words] : Array.isArray(words) ? words : [];
+// MIDI 2.0 UMP：支援 32 位元（MIDI 1.0 Channel Voice）與 64 位元（MIDI 2.0 Channel Voice）訊息。
+// 輸入可以是 Uint32Array、32 位元字組陣列、或 Uint8Array／ArrayBuffer（big-endian UMP 位元組流）。
+export function umpWordsFrom(data) {
+  if (data instanceof Uint32Array) return [...data];
+  if (data instanceof Uint8Array || data instanceof ArrayBuffer) {
+    const u8 = data instanceof Uint8Array ? data : new Uint8Array(data);
+    const out = [];
+    for (let i = 0; i + 3 < u8.length; i += 4) {
+      out.push(((u8[i] << 24) | (u8[i + 1] << 16) | (u8[i + 2] << 8) | u8[i + 3]) >>> 0);
+    }
+    return out;
+  }
+  return Array.isArray(data) ? data : [];
+}
+
+// 組出 MIDI 2.0 Note On 64-bit UMP 字組（word0, word1）；velocity 為 1..127
+export function encodeUmpNoteOn(group = 0, ch = 0, note = 60, velocity = 100, attrType = 0) {
+  const vel16 = Math.max(1, Math.min(65535, Math.round((Math.max(1, Math.min(127, velocity)) / 127) * 65535)));
+  const w0 = ((0x4 << 28) | ((group & 0xf) << 24) | (0x9 << 20) | ((ch & 0xf) << 16) | ((note & 0x7f) << 8) | (attrType & 0xff)) >>> 0;
+  const w1 = (vel16 & 0xffff) >>> 0;
+  return [w0, w1];
+}
+
+export function handleUmpData(input) {
+  const arr = umpWordsFrom(input);
   let handled = 0;
-  for (const w of arr) {
+  for (let i = 0; i < arr.length; i++) {
+    const w = arr[i] >>> 0;
     const mt = (w >>> 28) & 0xf;
     if (mt === 0x2) {
       const st = (w >>> 16) & 0xff, a = (w >>> 8) & 0x7f, b = w & 0x7f;
       handleMidiMessage({ data: [st, a, b] });
       handled++;
     } else if (mt === 0x4) {
+      if (i + 1 >= arr.length) break;
+      const w1 = arr[++i] >>> 0;
       state.midi2 = true;
-      const st = (w >>> 20) & 0xf, ch = (w >>> 16) & 0xf, a = (w >>> 8) & 0x7f, b = w & 0x7f;
-      const type = st;
-      if (type === 0x9) handleMidiMessage({ data: [0x90 | ch, a, b] });
-      else if (type === 0x8) handleMidiMessage({ data: [0x80 | ch, a, b] });
-      else if (type === 0xB) handleMidiMessage({ data: [0xB0 | ch, a, b] });
-      else if (type === 0xD) handleMidiMessage({ data: [0xD0 | ch, a, 0] });
-      else if (type === 0xA) handleMidiMessage({ data: [0xA0 | ch, a, b] });
+      const status = (w >>> 20) & 0xf, ch = (w >>> 16) & 0xf, idx = (w >>> 8) & 0x7f;
+      const d16 = w1 & 0xffff;
+      const to7 = v => Math.max(0, Math.min(127, Math.round(v / 65535 * 127)));
+      if (status === 0x9) handleMidiMessage({ data: [0x90 | ch, idx, Math.max(1, to7(d16))] });
+      else if (status === 0x8) handleMidiMessage({ data: [0x80 | ch, idx, to7(d16)] });
+      else if (status === 0xB) handleMidiMessage({ data: [0xB0 | ch, idx, to7(d16)] });
+      else if (status === 0xD) handleMidiMessage({ data: [0xD0 | ch, to7(d16), 0] });
+      else if (status === 0xA) handleMidiMessage({ data: [0xA0 | ch, idx, to7(d16)] });
+      else if (status === 0xE) {
+        const raw = Math.round((w1 / 0xffffffff) * 16383);
+        handleMidiMessage({ data: [0xE0 | ch, raw & 0x7f, (raw >> 7) & 0x7f] });
+      }
       handled++;
     }
   }

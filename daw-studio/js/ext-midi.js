@@ -50,12 +50,32 @@ export function clockTick() {
   if (S.clockMode !== 'master' || !S.enabled) return;
   send([0xF8]);
 }
+// MIDI Song Position Pointer：位置以 16 分音符（MIDI beat）為單位，14-bit
+export function songPositionBeats(sec, bpm = store.project.bpm) {
+  return Math.max(0, Math.min(16383, Math.round(sec * bpm / 60 * 4)));
+}
+export function sendSongPosition(sec) {
+  const v = songPositionBeats(sec);
+  return send([0xF2, v & 0x7f, (v >> 7) & 0x7f]);
+}
+// 以 performance.now 為基準、逐 tick 補償 JS 計時器漂移的 MIDI Clock 輸出
 function startClockOut() {
   stopClockOut();
-  const tick = () => { clockTick(); };
-  S.timer = setInterval(tick, clockIntervalMs(store.project.bpm));
+  let next = performance.now();
+  const loop = () => {
+    if (!S.enabled || S.clockMode !== 'master' || !engine.playing) { stopClockOut(); return; }
+    const now = performance.now();
+    const step = clockIntervalMs(store.project.bpm);
+    let guard = 0;
+    while (next <= now + 3 && guard < 6) { clockTick(); next += step; guard++; }
+    if (next < now - 50) next = now + step;   // 分頁被暫停後重新對齊
+    S.timer = setTimeout(loop, Math.max(1, next - performance.now()));
+  };
+  loop();
 }
-function stopClockOut() { if (S.timer) { clearInterval(S.timer); S.timer = null; } }
+function stopClockOut() {
+  if (S.timer) { clearTimeout(S.timer); clearInterval(S.timer); S.timer = null; }
+}
 
 export function setClockMode(mode) {
   S.clockMode = ['off', 'master', 'slave'].includes(mode) ? mode : 'off';
@@ -241,7 +261,12 @@ export function sendSurfaceFeedback() {
       ok = send1([0x90, 0x18 + i, t.solo ? 127 : 0]) || ok;
       ok = send1([0x90, 0x20 + i, t.arm ? 127 : 0]) || ok;
     }
+    // 推桿位置回饋（14-bit pitch bend；ch0–7 軌道、ch8 Master）
+    const v = dbToFader14(t.volumeDb);
+    ok = send1([0xE0 | i, v & 0x7f, (v >> 7) & 0x7f]) || ok;
   });
+  const mv = dbToFader14(store.project.masterDb ?? 0);
+  ok = send1([0xE8, mv & 0x7f, (mv >> 7) & 0x7f]) || ok;
   // LCD：Mackie Control 的 universal device query／文字顯示（sysex 權限被拒時就略過）
   try {
     if (S.surface === 'mackie') {
@@ -286,7 +311,12 @@ export function setupExtMidi() {
     S.transportHooked = true;
     store.on('transport', ({ playing }) => {
       if (S.clockMode === 'master' && S.enabled) {
-        if (playing) { send([0xFA]); startClockOut(); }
+        if (playing) {
+          const pos = engine.startPos ?? engine.position ?? 0;
+          if (pos > 0.01) { sendSongPosition(pos); send([0xFB]); }
+          else send([0xFA]);
+          startClockOut();
+        }
         else { send([0xFC]); stopClockOut(); }
       }
       sendSurfaceFeedback();

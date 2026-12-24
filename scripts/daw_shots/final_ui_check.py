@@ -38,6 +38,11 @@ JS = r"""
     // ---- 新按鈕與對話框選項 ----
     ok('folder button in arrange corner', !!document.getElementById('btnAddFolder'));
     ok('export dialog has CUE/DDP/AAF/DAWproject', ['cue', 'ddp', 'aaf', 'dawproject'].every(v => !!document.querySelector('#dlgExport option[value="' + v + '"]')));
+    ok('interchange import input present', !!document.getElementById('fileInterchange'));
+    $('btnFile').click(); await sleep(50);
+    let fileMenuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
+    ok('file menu has import exchange format', fileMenuTxt.includes('匯入交換格式'));
+    closeMenu(); await sleep(30);
     // settings menu items
     $('btnSettings').click(); await sleep(50);
     let menuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
@@ -143,7 +148,7 @@ JS = r"""
     ok('warp panel opens with canvas + marker tools', !!document.querySelector('.warp-panel .warp-cv') && !!document.querySelector('.warp-panel .warp-add') && !!document.querySelector('.warp-panel .warp-auto'));
     document.querySelector('.warp-panel .warp-cancel').click(); await sleep(40);
     window.__daw.openRepairPanel(clipForPanel.id); await sleep(120);
-    ok('audio repair panel opens with stats/options', !!document.querySelector('.ar-panel .ar-stats') && document.querySelectorAll('.ar-panel input[type=checkbox]').length >= 4 && !!document.querySelector('.ar-panel .ar-run'));
+    ok('audio repair panel opens with stats/options', !!document.querySelector('.ar-panel .ar-stats') && document.querySelectorAll('.ar-panel input[type=checkbox]').length >= 6 && !!document.querySelector('.ar-panel [name=spectral]') && !!document.querySelector('.ar-panel [name=reverb]') && !!document.querySelector('.ar-panel .ar-run'));
     document.querySelector('.ar-panel .ar-cancel').click(); await sleep(40);
     // 建兩個 take 測 Take 面板
     const takeTrack = atr;

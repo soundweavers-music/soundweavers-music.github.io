@@ -1,6 +1,6 @@
 // 織音AI線上編曲製作 PWA Service Worker
 // 目標：安靜更新（network-first）＋離線時仍能開啟已快取過的介面與程式模組。
-const CACHE = 'zhiyin-daw-v1';
+const CACHE = 'zhiyin-daw-v2';
 const CORE = ['./', './index.html', './daw.css', './js/main.js', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {

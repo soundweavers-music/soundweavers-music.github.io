@@ -2,17 +2,17 @@
 // MIDI CC／Aftertouch／MPE／MIDI 2.0、外部 MIDI Clock／Mackie／HUI、IR 卷積、音訊修復、交換格式。
 import { store, newProject, newTrack, migrateProject } from './js/state.js';
 import { engine, midiEvents, trackGainDb } from './js/engine.js';
-import { parseScala, tuningFrequency, tuningMidi, blockTuning, BUILTIN_TUNINGS, exportScala } from './js/tuning.js';
+import { parseScala, parseTun, tuningFrequency, tuningMidi, blockTuning, BUILTIN_TUNINGS, exportScala } from './js/tuning.js';
 import { WORLD_PRESETS, builtinBuffer, samplerVoice, scheduleSamplerNote, applySamplerPreset, DEFAULT_SAMPLER } from './js/sampler.js';
 import { warpBuffer, mapSourceToDest, mapDestToSource, addWarpMarker, autoDetectWarpMarkers, resetWarpMarkers, ensureWarp, sortedMarkers } from './js/warp.js';
 import { registerTake, autoComp, setActiveTake, cycleTakeAt, takeClips, groupsOf } from './js/takes.js';
-import { analyzeAudio, deHumBuffer, deClickBuffer, deClipBuffer, deNoiseBuffer, repairBuffer } from './js/audio-repair.js';
+import { analyzeAudio, deHumBuffer, deClickBuffer, deClipBuffer, deNoiseBuffer, spectralDenoiseBuffer, deReverbBuffer, repairBuffer } from './js/audio-repair.js';
 import { parseMidi, writeMidi } from './js/midifile.js';
-import { handleMidiMessage, handleUmpData, midiState } from './js/midi-input.js';
+import { handleMidiMessage, handleUmpData, encodeUmpNoteOn, umpWordsFrom, startMidiRecording, stopMidiRecording, noteOn, noteOff, midiState } from './js/midi-input.js';
 import {
   parseSurfaceMessage, applySurfaceAction, dbToFader14, fader14ToDb, handleExtMessage,
   clockIntervalMs, extState, setMockOutput, setExtEnabled, setClockMode, setSurface,
-  setOutputId, sendSurfaceFeedback, clockTick,
+  setOutputId, sendSurfaceFeedback, clockTick, songPositionBeats,
 } from './js/ext-midi.js';
 import { addFolder, assignFolder, addBus, removeBus, setOutBus, isDescendant, toggleCollapse } from './js/routing.js';
 import {
@@ -21,7 +21,7 @@ import {
 } from './js/interchange.js';
 import { convolutionImpulse, buildFx, newFx } from './js/effects.js';
 import { recorder } from './js/recorder.js';
-import { exportInterchange } from './js/interchange.js';
+import { exportInterchange, importInterchangeFile } from './js/interchange.js';
 
 const out = document.getElementById('out');
 const checks = [];
@@ -65,6 +65,10 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
     check('19tet one key = 63.16 cents', Math.abs((tuningMidi(61, t19) - tuningMidi(60, t19)) - (1200 / 19 / 100)) < 0.001, `d=${(tuningMidi(61, t19) - tuningMidi(60, t19)).toFixed(4)}`);
     check('tuning octave doubles freq', Math.abs(tuningFrequency(60 + 19, t19) / tuningFrequency(60, t19) - 2) < 1e-6);
     check('exportScala has header + count', exportScala(sc).includes('19\r\n') && exportScala(sc).includes('1200.000.'));
+    const tunText = '! Custom Twelve\nnote 60=261.625565\nnote 61=277.182631\nnote 62=293.664768\nnote 69=440.0\nnote 72=523.251131\n';
+    const tun = parseTun(tunText, 'custom.tun');
+    check('.tun parser reads note frequencies', tun.tun === true && tun.noteHz.length === 128 && Math.abs(tun.noteHz[69] - 440) < 1e-6 && Math.abs(tuningFrequency(69, tun) - 440) < 1e-6);
+    check('.tun interpolates missing notes', tun.noteHz[63] > tun.noteHz[62] && tun.noteHz[63] < tun.noteHz[69] && Math.abs(tuningMidi(60, tun) - 60) < 0.05);
 
     // ============ 2. 取樣器與世界樂器取樣庫 ============
     const off = new OfflineAudioContext(1, 4800, 48000);
@@ -170,8 +174,22 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
     const ndOut = deNoiseBuffer(nb, 0.8);
     const nrms1 = analyzeAudio(ndOut).rmsDb;
     check('deNoise attenuates low-level noise', nrms1 < nrms0 - 1, `${nrms0.toFixed(1)} -> ${nrms1.toFixed(1)} dB`);
-    const rep = await repairBuffer(rb, { hum: true, clicks: true, clip: true, noise: false, humFreq: 50 });
-    check('repairBuffer returns report', rep.steps.length >= 3 && rep.after.clipSamples < rep.before.clipSamples);
+    const rep = await repairBuffer(rb, { hum: true, clicks: true, clip: true, noise: false, spectral: true, reverb: true, humFreq: 50 });
+    check('repairBuffer returns report with spectral/reverb', rep.steps.length >= 5 && rep.steps.includes('光譜降噪') && rep.steps.includes('去殘響') && rep.after.clipSamples < rep.before.clipSamples);
+    // FFT 光譜降噪：對白噪音＋正弦，降噪後總能量下降且保留主要訊號
+    const snb = rctx.createBuffer(1, 48000, 48000); const snd = snb.getChannelData(0);
+    for (let i = 0; i < 48000; i++) snd[i] = 0.2 * Math.sin(2 * Math.PI * 440 * i / 48000) + nr() * 0.08;
+    const sn0 = analyzeAudio(snb);
+    const snOut = spectralDenoiseBuffer(snb, 0.7);
+    const sn1 = analyzeAudio(snOut);
+    check('spectralDenoise reduces noise floor RMS', sn1.rmsDb < sn0.rmsDb - 1.5, `${sn0.rmsDb.toFixed(1)} -> ${sn1.rmsDb.toFixed(1)}`);
+    // 去殘響：把脈衝後の尾巴壓低
+    const rvb = rctx.createBuffer(1, 48000, 48000); const rvd = rvb.getChannelData(0);
+    rvd[1000] = 1;
+    for (let i = 1100; i < 30000; i++) rvd[i] = (nr() * 0.3) * Math.exp(-(i - 1100) / 12000);
+    const tailRms = (b) => { const d = b.getChannelData(0); let s = 0; for (let i = 6000; i < 20000; i++) s += d[i] * d[i]; return Math.sqrt(s / 14000); };
+    const rvbOut = deReverbBuffer(rvb, 0.8);
+    check('deReverb attenuates reverb tail', tailRms(rvbOut) < tailRms(rvb) * 0.9, `${tailRms(rvb).toFixed(4)} -> ${tailRms(rvbOut).toFixed(4)}`);
 
     // ============ 6. MIDI CC / Aftertouch / MPE / MIDI 2.0 ============
     store.project = fakeProject([]);
@@ -210,11 +228,26 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
     check('handleMidiMessage updates CC/AT/bend/polyAT state', midiState.cc[1] === 99 && midiState.pressure === 45 && midiState.polyAt[60] === 66 && midiState.bend > 8192);
     let activity = 0; const actListener = () => { activity++; };
     store.on('midi-activity', actListener);
-    const umpCount = handleUmpData([
-      (0x2 << 28) | (0x90 << 16) | (60 << 8) | 100,
-      (0x4 << 28) | (0 << 24) | (0x9 << 20) | (3 << 16) | (64 << 8) | 110,
-    ]);
-    check('MIDI 2.0 UMP parsed', umpCount === 2 && midiState.midi2 === true && activity >= 1, `count=${umpCount}`);
+    const umpNote = encodeUmpNoteOn(0, 3, 64, 110);
+    check('UMP encode 64-bit note on', umpNote.length === 2 && ((umpNote[0] >>> 28) & 0xf) === 4 && ((umpNote[0] >>> 20) & 0xf) === 9 && ((umpNote[0] >>> 16) & 0xf) === 3 && ((umpNote[0] >>> 8) & 0x7f) === 64 && (umpNote[1] & 0xffff) > 50000);
+    const umpBytes = new Uint8Array([0x20, 0x90, 60, 100, ...umpNote.flatMap(w => [(w >>> 24) & 255, (w >>> 16) & 255, (w >>> 8) & 255, w & 255])]);
+    const umpCount = handleUmpData(umpBytes);
+    check('MIDI 2.0 UMP parsed from bytes', umpCount === 2 && umpWordsFrom(umpBytes).length === 3 && midiState.midi2 === true && activity >= 1, `count=${umpCount}`);
+    // MIDI 循環錄音：兩圈各自成為 take，同一 takeGroup
+    const midiRecTrack = { id: 'MR', kind: 'midi', name: 'MR', arm: true, instrument: 'piano', transpose: 0, clips: [], inserts: [], sends: [], auto: {} };
+    store.project = fakeProject([midiRecTrack], { loop: { on: true, start: 0, end: 2 } });
+    const oldNoteOn = engine.noteOn, oldNoteOff = engine.noteOff, oldCT = engine.currentTime;
+    engine.noteOn = () => {};
+    engine.noteOff = () => {};
+    let fakePos = 0;
+    engine.currentTime = () => fakePos;
+    startMidiRecording(0, { start: 0, len: 2 });
+    engine.loopCycle = 0; fakePos = 0.5; noteOn(60, 100, 1); fakePos = 1.0; noteOff(60, false, 1);
+    engine.loopCycle = 1; fakePos = 0.5; noteOn(64, 100, 1); fakePos = 1.0; noteOff(64, false, 1);
+    stopMidiRecording();
+    engine.noteOn = oldNoteOn; engine.noteOff = oldNoteOff; engine.currentTime = oldCT;
+    const mrClips = midiRecTrack.clips.filter(c => c.takeGroup);
+    check('MIDI loop recording creates takes per pass', mrClips.length === 2 && mrClips[0].takeGroup === mrClips[1].takeGroup && mrClips[0].compActive === false && mrClips[1].compActive === true && mrClips[0].notes[0].p === 60 && mrClips[1].notes[0].p === 64 && Math.abs(mrClips[0].notes[0].t - 1) < 0.01, `n=${mrClips.length}`);
 
     // ============ 7. 外部 MIDI Clock / Mackie / HUI ============
     const mock = { id: 'mock-out', name: 'Mock Out', sent: [], send(b) { this.sent.push(Array.from(b)); } };
@@ -243,6 +276,7 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
     let tnow = 0;
     for (let i = 0; i < 32; i++) { handleExtMessage([0xF8], tnow); tnow += 20.8333; }
     check('slave clock estimates 120 BPM', Math.abs(extState.clockBpm - 120) < 0.5 && Math.abs(store.project.bpm - 120) < 0.5, `bpm=${extState.clockBpm}/${store.project.bpm}`);
+    check('song position pointer units', songPositionBeats(1, 120) === 8 && songPositionBeats(0, 120) === 0);
     check('slave transport start/stop consumed', handleExtMessage([0xFA], tnow) === true && handleExtMessage([0xFC], tnow) === true);
     setSurface('off'); setClockMode('off'); setExtEnabled(false); setMockOutput(null);
 
@@ -334,13 +368,22 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
       check('exportInterchange DDP zip contains DDP descriptors + IMAGE.DAT', ddpRes.format === 'ddp' && !!ddpZip.file('DDPID') && !!ddpZip.file('PQDESCR') && !!ddpZip.file('IMAGE.DAT') && !!ddpZip.file('SONGS'));
       lastBlob = null;
       const aafRes = await exportInterchange('aaf', { range: 'all', sampleRate: 48000 });
+      const aafBlob = lastBlob;
       const aafZip = await window.JSZip.loadAsync(lastBlob);
       check('exportInterchange AAF zip contains XML/EDL/audio', aafRes.format === 'aaf' && !!aafZip.file('meta/AAF.xml') && !!aafZip.file('meta/EDL.txt') && Object.keys(aafZip.files).some(n => n.startsWith('audio/')));
       lastBlob = null;
       const dpRes = await exportInterchange('dawproject', { range: 'all', sampleRate: 48000 });
+      const dpBlob = lastBlob;
       const dpZip = await window.JSZip.loadAsync(lastBlob);
       const px = await dpZip.file('project.xml')?.async('string');
       check('exportInterchange DAWproject zip contains project.xml/audio', dpRes.format === 'dawproject' && !!px && px.includes('<Project') && !!dpZip.file('metadata.xml') && Object.keys(dpZip.files).some(n => n.startsWith('audio/')));
+      // 匯入回專案（append 測試軌，之後還原）
+      const beforeTracks = store.project.tracks.length;
+      const impDp = await importInterchangeFile(new File([dpBlob], 'roundtrip.dawproject'));
+      const impAaf = await importInterchangeFile(new File([aafBlob], 'roundtrip.aaf'));
+      check('DAWproject import restores tracks/clips', impDp.format === 'dawproject' && impDp.tracks === 2 && impDp.clips === 2 && store.project.tracks.length === beforeTracks + 4);
+      check('AAF package import restores tracks/clips', impAaf.format === 'aaf' && impAaf.tracks === 2 && impAaf.clips === 2, JSON.stringify(impAaf));
+      store.project.tracks.splice(beforeTracks);
     } finally {
       URL.createObjectURL = oldCreate; HTMLAnchorElement.prototype.click = oldClick; URL.revokeObjectURL = oldRevoke;
     }

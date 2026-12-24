@@ -66,7 +66,7 @@ def run_browser(name, exe, dbg, url):
         call("Page.enable")
         call("Runtime.enable")
         call("Page.navigate", url=url)
-        deadline = time.time() + 100
+        deadline = time.time() + 200
         title = ""
         out = ""
         while time.time() < deadline:

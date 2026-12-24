@@ -58,7 +58,20 @@ export function parseScala(text, fileName = '') {
 }
 
 export function tuningFrequency(midi, tuning) {
-  if (!tuning || !Array.isArray(tuning.cents) || !tuning.cents.length) return 440 * Math.pow(2, (midi - 69) / 12);
+  if (!tuning) return 440 * Math.pow(2, (midi - 69) / 12);
+  // AnaMark .tun：直接以 128 個 MIDI 音頻率表查表，音與音之間以對數頻率內插
+  if (Array.isArray(tuning.noteHz) && tuning.noteHz.length) {
+    const table = tuning.noteHz;
+    const maxM = table.length - 1;
+    const m = Math.max(0, Math.min(maxM, midi));
+    const i0 = Math.floor(m), i1 = Math.min(maxM, i0 + 1);
+    const a = table[i0], b = table[i1];
+    if (!(a > 0)) return 440 * Math.pow(2, (midi - 69) / 12);
+    if (!(b > 0) || i1 === i0) return a;
+    const t = m - i0;
+    return a * Math.pow(b / a, t);
+  }
+  if (!Array.isArray(tuning.cents) || !tuning.cents.length) return 440 * Math.pow(2, (midi - 69) / 12);
   const refMidi = tuning.refMidi ?? 60;
   const refHz = tuning.refHz || 261.625565;
   const cents = tuning.cents;
@@ -73,6 +86,60 @@ export function tuningFrequency(midi, tuning) {
   const next = i + 1 < n ? cents[i + 1] : cents[0] + period;
   const c = base + frac * (next - cents[i]);
   return refHz * Math.pow(2, c / 1200);
+}
+
+// AnaMark .tun：note N=frequencyHz（可只列部分音，其餘以八度／頻率比補齊）
+export function parseTun(text, fileName = '') {
+  const lines = String(text || '').split(/\r?\n/);
+  const freq = new Map();
+  let name = fileName || '.tun';
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith('!') && name === (fileName || '.tun')) {
+      const h = line.replace(/^!\s*/, '').replace(/\.tun$/i, '').trim();
+      if (h) name = h;
+      continue;
+    }
+    if (line.startsWith('!') || line.startsWith(';')) continue;
+    const m = line.match(/^note\s+(\d+)\s*=\s*([0-9]*\.?[0-9]+)/i);
+    if (m) {
+      const n = Number(m[1]), f = Number(m[2]);
+      if (n >= 0 && n <= 127 && f > 0) freq.set(n, f);
+      continue;
+    }
+    // 也接受「0 261.625」這種兩欄式寫法
+    const m2 = line.match(/^(\d+)\s+([0-9]*\.?[0-9]+)\s*(?:Hz)?$/i);
+    if (m2) {
+      const n = Number(m2[1]), f = Number(m2[2]);
+      if (n >= 0 && n <= 127 && f > 0) freq.set(n, f);
+    }
+  }
+  if (freq.size < 2) throw new Error('.tun 檔案裡找不到足夠的 note N=frequency 設定');
+  const keys = [...freq.keys()].sort((a, b) => a - b);
+  // 缺的音以最接近的已知音對數內插或 2^(n/12) 延伸
+  const noteHz = new Array(128).fill(0);
+  for (const k of keys) noteHz[k] = freq.get(k);
+  const first = keys[0], last = keys[keys.length - 1];
+  for (let n = first - 1; n >= 0; n--) noteHz[n] = noteHz[first] * Math.pow(2, (n - first) / 12);
+  for (let n = last + 1; n <= 127; n++) noteHz[n] = noteHz[last] * Math.pow(2, (n - last) / 12);
+  for (let i = 0; i < keys.length - 1; i++) {
+    const a = keys[i], b = keys[i + 1];
+    if (b === a + 1) continue;
+    for (let n = a + 1; n < b; n++) {
+      const t = (n - a) / (b - a);
+      noteHz[n] = noteHz[a] * Math.pow(noteHz[b] / noteHz[a], t);
+    }
+  }
+  const f60 = noteHz[60] || noteHz[first] || 261.625565;
+  const cents = Array.from({ length: 12 }, (_, i) => {
+    const hz = noteHz[60 + i] || f60;
+    return 1200 * Math.log2(hz / f60);
+  });
+  return {
+    name, noteHz, cents, period: 1200, refMidi: 60, refHz: f60,
+    source: fileName || '', tun: true,
+  };
 }
 
 // 把一般 MIDI 音高依律制轉成「分數 MIDI」：既有合成器只要吃分數 MIDI 就能發出微分音。

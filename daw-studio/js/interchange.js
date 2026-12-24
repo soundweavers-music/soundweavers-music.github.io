@@ -1,8 +1,8 @@
 // 交換格式：CUE（cue+wav zip）、DDP（DDP 2.00 交換包 zip）、AAF（AAF 編輯決策 XML＋EDL＋分軌 wav zip）、
 // DAWproject（project.xml＋metadata.xml＋audio/ 的開放 zip 格式）。密碼學／專利格式不依賴外部服務。
-import { store, clipStart, clipDur, isMidiClip } from './state.js';
+import { store, clipStart, clipDur, isMidiClip, newTrack } from './state.js';
 import { engine } from './engine.js';
-import { encodeWav, downloadBlob, toast } from './util.js';
+import { encodeWav, downloadBlob, toast, computePeaks, uid } from './util.js';
 
 const safe = s => String(s || 'project').replace(/[\\/:*?"<>|]/g, '_');
 const xmlEsc = s => String(s).replace(/[<>&"']/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c]));
@@ -255,4 +255,123 @@ export async function exportInterchange(format, opts = {}) {
 
 function toneDuration(buf, range) {
   return buf ? Math.min(range.end - range.start, buf.duration) : range.end - range.start;
+}
+
+// ---------------- 匯入交換格式（DAWproject／AAF 交換包）----------------
+function xmlNum(el, sel, attr, def) {
+  const n = el?.querySelector(sel);
+  if (!n) return def;
+  const v = Number(n.getAttribute(attr) ?? n.textContent);
+  return Number.isFinite(v) ? v : def;
+}
+
+async function decodeZipAudio(ctx, zip, filePath) {
+  const f = zip.file(filePath) || zip.file(filePath.replace(/^\/+/, ''));
+  if (!f) return null;
+  try { return await ctx.decodeAudioData(await f.async('arraybuffer')); }
+  catch (_) { return null; }
+}
+
+export async function importInterchangeFile(file, opts = {}) {
+  if (!window.JSZip) throw new Error('交換格式匯入需要 JSZip');
+  const zip = await window.JSZip.loadAsync(file);
+  const hasDawproject = !!zip.file('project.xml');
+  const hasAaf = !!zip.file('meta/AAF.xml');
+  if (!hasDawproject && !hasAaf) throw new Error('不是 DAWproject（project.xml）或 AAF 交換包（meta/AAF.xml）');
+  const ctx = await engine.ensure();
+  const p = store.project;
+  store.checkpoint(hasDawproject ? '匯入 DAWproject' : '匯入 AAF 交換包');
+  const added = [];
+  const addAudio = async (spec) => {
+    const buf = await decodeZipAudio(ctx, zip, spec.file);
+    if (!buf) return null;
+    const bid = uid('buf');
+    store.buffers.set(bid, buf);
+    store.bufferMeta.set(bid, { name: spec.name || spec.file.split('/').pop(), peaks: computePeaks(buf) });
+    return bid;
+  };
+  if (hasDawproject) {
+    const xml = await zip.file('project.xml').async('string');
+    const doc = new DOMParser().parseFromString(xml, 'application/xml');
+    if (doc.querySelector('parsererror')) throw new Error('DAWproject project.xml 格式錯誤');
+    const projEl = doc.querySelector('Project');
+    const name = projEl?.getAttribute('name');
+    if (!p.tracks.length || opts.replace) { if (name) p.name = name; }
+    const tempo = xmlNum(doc, 'Transport Tempo', 'value', null);
+    if (tempo != null && (!p.tracks.length || opts.replace)) p.bpm = Math.max(30, Math.min(300, tempo));
+    const sig = doc.querySelector('Transport TimeSignature');
+    if (sig && (!p.tracks.length || opts.replace)) {
+      const num = Number(sig.getAttribute('numerator') || p.sigNum), den = Number(sig.getAttribute('denominator') || p.sigDen);
+      if (num >= 1 && den >= 1) { p.sigNum = num; p.sigDen = den; }
+    }
+    const tracksEls = [...doc.querySelectorAll('Structure > Track')];
+    for (const te of tracksEls) {
+      const tid = te.getAttribute('id');
+      const t = newTrack(p.tracks.length, 'audio');
+      t.name = (te.getAttribute('name') || 'Track').slice(0, 40);
+      if (te.getAttribute('color')) t.color = te.getAttribute('color');
+      t.volumeDb = xmlNum(te, 'Channel Volume', 'value', 0);
+      t.pan = xmlNum(te, 'Channel Pan', 'value', 0);
+      const mute = te.querySelector('Channel Mute'); if (mute) t.mute = /true|1/i.test(mute.getAttribute('value') || mute.getAttribute('value') === '');
+      const solo = te.querySelector('Channel Solo'); if (solo) t.solo = /true|1/i.test(solo.getAttribute('value') || '');
+      // 找對應的 Arrangement Lanes trackId，該軌的所有 Clip 都放進時間軸
+      const lane = [...doc.querySelectorAll('Arrangement Lanes Lanes')].find(l => l.getAttribute('trackId') === tid)
+        || [...doc.querySelectorAll('Lanes')].find(l => l.getAttribute('trackId') === tid);
+      let clipsAdded = 0;
+      for (const ce of [...(lane?.querySelectorAll('Clips Clip') || [])]) {
+        const audioEl = ce.querySelector('Audio');
+        const filePath = audioEl?.getAttribute('file');
+        if (!filePath) continue;
+        const bid = await addAudio({ file: filePath, name: filePath.split('/').pop() });
+        if (!bid) continue;
+        const buf = store.buffers.get(bid);
+        const start = Math.max(0, Number(ce.getAttribute('time')) || 0);
+        const dur = Math.min(buf.duration, Math.max(0.01, Number(ce.getAttribute('duration')) || buf.duration));
+        t.clips.push({
+          id: uid('clip'), bufferId: bid, name: (ce.getAttribute('name') || t.name).slice(0, 60),
+          start, offset: 0, duration: dur, gainDb: 0, fadeIn: 0, fadeOut: 0,
+        });
+        clipsAdded++;
+      }
+      p.tracks.push(t);
+      added.push({ track: t, clips: clipsAdded });
+    }
+  } else {
+    const xml = await zip.file('meta/AAF.xml').async('string');
+    const doc = new DOMParser().parseFromString(xml, 'application/xml');
+    if (doc.querySelector('parsererror')) throw new Error('AAF XML 格式錯誤');
+    const root = doc.querySelector('AAFExchange');
+    if (root?.getAttribute('project') && (!p.tracks.length || opts.replace)) p.name = root.getAttribute('project');
+    for (const te of [...doc.querySelectorAll('Tracks Track')]) {
+      const t = newTrack(p.tracks.length, 'audio');
+      t.name = (te.getAttribute('name') || 'Track').slice(0, 40);
+      t.volumeDb = Number(te.getAttribute('volumeDb')) || 0;
+      t.pan = Number(te.getAttribute('pan')) || 0;
+      t.mute = te.getAttribute('mute') === 'true';
+      t.solo = te.getAttribute('solo') === 'true';
+      const filePath = te.getAttribute('audioFile');
+      let clipsAdded = 0;
+      if (filePath) {
+        const bid = await addAudio({ file: filePath, name: filePath.split('/').pop() });
+        if (bid) {
+          const buf = store.buffers.get(bid);
+          const dur = Math.min(buf.duration, Number(te.getAttribute('duration')) || buf.duration);
+          t.clips.push({
+            id: uid('clip'), bufferId: bid, name: t.name, start: 0, offset: 0, duration: dur,
+            gainDb: 0, fadeIn: 0, fadeOut: 0,
+          });
+          clipsAdded = 1;
+        }
+      }
+      p.tracks.push(t);
+      added.push({ track: t, clips: clipsAdded });
+    }
+  }
+  if (!added.length) {
+    store.undo();
+    throw new Error('交換包裡沒有可匯入的軌道');
+  }
+  store.changed('structure');
+  store.emit('select', {});
+  return { format: hasDawproject ? 'dawproject' : 'aaf', tracks: added.length, clips: added.reduce((n, x) => n + x.clips, 0) };
 }

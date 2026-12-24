@@ -40,7 +40,7 @@ import { openWarpPanel } from './warp.js';
 import { openRepairPanel } from './audio-repair.js';
 import { openTakePanel } from './takes.js';
 import { openExtMidiPanel } from './ext-midi.js';
-import { exportInterchange } from './interchange.js';
+import { exportInterchange, importInterchangeFile } from './interchange.js';
 
 // 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
 registerTerms({
@@ -182,6 +182,7 @@ function bindTopbar() {
       '-',
       { label: '匯入音檔…（也可以選分軌 .zip）', key: 'Ctrl+I', action: () => $('fileAudio').click() },
       { label: '匯入 MIDI…', action: () => $('fileMidi').click() },
+      { label: '匯入交換格式…（.dawproject／.aaf）', action: () => $('fileInterchange').click() },
       { label: '匯入和弦（來自「自動抓和弦」）…', action: () => $('fileChords').click() },
       '-',
       { label: '專案會自動暫存到這個瀏覽器', disabled: true },
@@ -196,6 +197,16 @@ function bindTopbar() {
     const at = consumeImportAt() || { trackId: store.selection.trackId, at: snap(engine.currentTime()) };
     busy(`正在讀取 ${files.length} 個音檔…`);
     try { await importAudioFiles(files, at.trackId, at.at); } finally { busy(null); }
+  });
+  $('fileInterchange').addEventListener('change', async e => {
+    const f = e.target.files[0]; e.target.value = '';
+    if (!f) return;
+    busy('正在匯入交換格式…');
+    try {
+      const res = await importInterchangeFile(f);
+      toast(`已匯入 ${res.format === 'dawproject' ? 'DAWproject' : 'AAF 交換包'}：${res.tracks} 軌、${res.clips} 個片段`);
+    } catch (err) { toast('交換格式匯入失敗：' + err.message, 'error'); }
+    finally { busy(null); }
   });
   // 自動抓和弦工具匯出的 .zychords.json → 直接變成和弦軌
   $('fileChords').addEventListener('change', async e => {
@@ -1206,7 +1217,7 @@ $('btnArranger').onclick = () => toggleArranger();
 
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
-    openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange };
+    openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

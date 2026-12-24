@@ -63,11 +63,52 @@ export function rmsOfSlice(buffer, startSec, durSec) {
   return Math.sqrt(sum / ((s1 - s0) * buffer.numberOfChannels));
 }
 
+// MIDI take 拼接：以拍為單位切段，每段挑音符最多／力度最飽滿的 take，組成 COMP MIDI 片段。
+function autoCompMidi(track, groupId, takes, sliceSec) {
+  const b = 60 / store.project.bpm;
+  const sliceBeats = sliceSec ? Math.max(0.25, sliceSec / b) : store.project.sigNum;
+  const start = Math.min(...takes.map(c => c.startBeat));
+  const end = Math.max(...takes.map(c => c.startBeat + c.lengthBeats));
+  track.clips = track.clips.filter(c => !(c.takeGroup === groupId && c.isComp));
+  for (const c of takes) c.compActive = false;
+  let n = 0;
+  for (let a = start; a < end - 1e-4; a += sliceBeats) {
+    const z = Math.min(end, a + sliceBeats);
+    let best = null, bestScore = -1;
+    for (const c of takes) {
+      if (c.startBeat > a + 1e-4 || c.startBeat + c.lengthBeats < z - 1e-4) continue;
+      let score = 0;
+      for (const note of (c.notes || [])) if (note.t < z - c.startBeat && note.t + note.d > a - c.startBeat) score += 1 + (note.v || 0) / 127;
+      if (score > bestScore) { bestScore = score; best = c; }
+    }
+    if (!best) continue;
+    // 直接用 state 裡的 MIDI clip 格式（避免循環 import）
+    const clip = { id: uid('clip'), name: `COMP ${n + 1}`, startBeat: a, lengthBeats: z - a, notes: [] };
+    for (const note of (best.notes || [])) {
+      const ns = Math.max(note.t, a - best.startBeat);
+      const ne = Math.min(note.t + note.d, z - best.startBeat);
+      if (ne <= ns) continue;
+      clip.notes.push({ ...note, t: ns - (a - best.startBeat), d: Math.max(1 / 64, ne - ns) });
+    }
+    clip.takeGroup = groupId; clip.isComp = true; clip.compActive = true;
+    clip.takeName = `拼接・${best.takeName || best.name}`;
+    // 也帶入片段內的踏板／CC／bend 事件
+    for (const key of ['pedal', 'cc', 'bend', 'at', 'polyAt']) {
+      const arr = (best[key] || []).filter(e => e.t >= a - best.startBeat && e.t < z - best.startBeat).map(e => ({ ...e, t: e.t - (a - best.startBeat) }));
+      if (arr.length) clip[key] = arr;
+    }
+    track.clips.push(clip);
+    n++;
+  }
+  return n;
+}
+
 // 依「每段時間」在 take 裡挑品質最好的片段：優先不削波，再看音量與 RMS
 export function autoComp(track, groupId, sliceSec = null) {
   const all = takeClips(track, groupId);
   const takes = all.filter(c => !c.isComp);
   if (takes.length < 2) return null;
+  if (takes.every(c => Array.isArray(c.notes))) return autoCompMidi(track, groupId, takes, sliceSec);
   const start = Math.min(...takes.map(c => c.start));
   const end = Math.max(...takes.map(c => c.start + c.duration));
   const bar = (60 / store.project.bpm) * store.project.sigNum;
@@ -115,6 +156,7 @@ export function autoComp(track, groupId, sliceSec = null) {
 export function cycleTakeAt(track, groupId, pos, dir = 1) {
   const takes = takeClips(track, groupId).filter(c => !c.isComp);
   if (takes.length < 2) return false;
+  if (takes.some(c => Array.isArray(c.notes))) return false;
   const cur = takes.find(c => c.compActive && pos >= c.start && pos < c.start + c.duration);
   if (!cur) return false;
   const idx = takes.indexOf(cur);
@@ -177,7 +219,7 @@ export function openTakePanel(trackId) {
         const row = document.createElement('div');
         row.className = 'take-row' + (active ? ' active' : '');
         row.innerHTML = `<span class="take-name">${(c.takeName || c.name || 'Take').replace(/[<>&]/g, '')}</span>
-          <span class="take-meta">${(c.start).toFixed(2)}–${(c.start + c.duration).toFixed(2)} 秒</span>
+          <span class="take-meta">${Array.isArray(c.notes) ? `${(c.startBeat).toFixed(2)}–${(c.startBeat + c.lengthBeats).toFixed(2)} 拍` : `${(c.start).toFixed(2)}–${(c.start + c.duration).toFixed(2)} 秒`}</span>
           <button class="tbtn ghost take-use">${active ? '使用中' : '選用'}</button>`;
         row.querySelector('.take-use').onclick = () => {
           store.checkpoint('切換 Take');

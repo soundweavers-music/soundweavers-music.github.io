@@ -159,7 +159,7 @@
 - **電腦鍵盤彈奏**：按 **Caps Lock** 開關。A S D F G H J K L 是白鍵，W E T Y U O P 是黑鍵，Z / X 換八度，C / V 調力度。
 - **錄 MIDI**：按 MIDI 軌的 R，再按錄音鍵，邊彈邊錄成新的 MIDI 片段。
 - **延音踏板**：接在 MIDI 鍵盤上的踏板（CC64）會被錄下來。音符長度記錄的是「手實際按住的長度」，踏板另外記在鋼琴捲簾下方的「踏板」列，播放時再把延音套上去——所以鋼琴捲簾不會被踏板拉成一大片重疊的長條。踏板列可以直接編輯：點空白新增一段、拖兩端改長度、右鍵刪除。匯出／匯入 .mid 時踏板也會一起保留。
-- **CC／Aftertouch／Pitch Bend／MPE／MIDI 2.0**：MIDI 鍵盤送來的控制器（CC1、CC7、CC11 等）、Channel／Poly Aftertouch、Pitch Bend 都會記錄在片段裡；檢閱器「MPE／MIDI 2.0」可啟用 MPE 模式（每個聲道的 bend／pressure 對應同聲道音符）並調整 Bend 範圍。播放時 CC7／CC11 會調整音量、Pitch Bend 會改變音高，.mid 匯入／匯出與 MIDI 2.0 UMP Channel Voice 輸入解析都支援。
+- **CC／Aftertouch／Pitch Bend／MPE／MIDI 2.0**：MIDI 鍵盤送來的控制器（CC1、CC7、CC11 等）、Channel／Poly Aftertouch、Pitch Bend 都會記錄在片段裡；檢閱器「MPE／MIDI 2.0」可啟用 MPE 模式（每個聲道的 bend／pressure 對應同聲道音符）並調整 Bend 範圍。播放時 CC7／CC11 會調整音量、Pitch Bend 會改變音高，.mid 匯入／匯出與 MIDI 2.0 UMP Channel Voice 輸入解析都支援；UMP 支援 32 位元 MIDI 1.0 與 64 位元 MIDI 2.0 Note On／Off、CC、Pitch Bend、Aftertouch（可由位元組流或 32 位元字組輸入）。
 - **輸入移調**：上方的「− 0 ＋」可以讓鍵盤彈的音整體升降（±24 半音），錄進去的就是移調後的音。快捷鍵 `[` `]` 一次半音、`Shift+[` `Shift+]` 一次八度，雙擊數字歸零。
 
 ### 力度（velocity）怎麼運作
@@ -867,6 +867,7 @@ MIDI 軌的檢閱器有「這一軌移調」：±1 半音或 ±8 度。它只影
 | 分軌乾聲 | 勾選「分軌輸出乾聲」可輸出不含插入效果器與 Send 的乾聲（保留音量與聲像），與一般濕聲分軌分開做乾／濕分離 |
 
 整首混音會依照目前的靜音／獨奏狀態，並套用母帶處理（若有開啟）。分軌預設**不**套用母帶，因為分軌通常是要交給別人混音的。節拍器的聲音不會被輸出。
+檔案 ▾→「匯入交換格式…（.dawproject／.aaf）」可把先前匯出的 DAWproject 或 AAF 交換包載回專案，還原軌道、音量、聲像與音訊片段。
 
 ## 資料夾、VCA 與任意 Bus 路由
 
@@ -877,7 +878,7 @@ MIDI 軌的檢閱器有「這一軌移調」：±1 半音或 ±8 度。它只影
 
 ## Take Lanes／多軌循環錄音與 Comping
 
-- **循環錄音**：按 C（循環）設定區間後開始錄音，每一圈會自動切成一個 take，全部疊在循環起點；停止後軌道會保留多個 take（而非互相覆蓋）。
+- **循環錄音**：按 C（循環）設定區間後開始錄音，每一圈會自動切成一個 take，全部疊在循環起點；停止後軌道會保留多個 take（而非互相覆蓋）。MIDI 軌也支援循環多圈錄音，每一圈自動成為不同 take，可用 Take 面板切換或自動拼接。
 - **Take Lanes／Comping**：在軌道或片段右鍵選「Take Lanes／Comping…」打開面板；可切換要播放的 take、按每小節或每 0.5 秒**自動拼接**（挑音量／品質最好的片段），或在播放頭手動切到下一個 take。
 - 拼接結果是一組 `COMP` 片段，原始 take 都保留、可用 Ctrl+Z 復原；未啟用的 take 不會被引擎播放，也不影響輸出。
 
@@ -891,6 +892,8 @@ MIDI 軌的檢閱器有「這一軌移調」：±1 半音或 ±8 度。它只影
 - **去嗡嗡**：自動判別 50／60 Hz 與諧波， notch 濾波
 - **去咔噠／爆音**：以鄰近中位數修補脈衝
 - **去削波**：內插重建平頂削波段
+- 光譜降噪：FFT 頻譜閘，先用最低能量訊框估算底噪再抑制
+- 去殘響：追蹤每個頻率的衰減尾巴，降低空間尾音
 - **去底噪**：依低電平段做弱訊噪擴展
 
 所有分析與修復都在瀏覽器本機完成、不上傳；套用後產生新音訊緩衝並保留原音訊（Ctrl+Z 可復原）。
@@ -899,7 +902,7 @@ MIDI 軌的檢閱器有「這一軌移調」：±1 半音或 ±8 度。它只影
 
 - 在 MIDI 軌檢閱器把「音色」選為 **取樣器 Sampler**，即可選擇內建世界樂器取樣庫（卡林巴、班蘇里笛、頌缽、手鼓、迪吉里杜管、鑼、世界撥弦、沙鈴；由程式即時算出的 one-shot 樣本，不需要下載），或按「＋ 載入自訂取樣」放入 WAV／MP3 等音檔。
 - 每個 zone 可設定根音、低／高音域、微調 cents、增益與循環；依彈奏音高自動換算 playbackRate，多個 zone 會依音域自動選取。自訂取樣會存在專案 buffers 裡，存檔與自動暫存都會一起保留。
-- **Scala 微分音**：設定 ▾→「微分音律制（Scala .scl／.tun）…」可選內建律制（12／19／24／31 平均律、純律、畢氏律、Slendro／Pelog）或匯入 `.scl` 檔。套用後所有 MIDI 軌與取樣器都以分數 MIDI 發聲，原本的音符資料不變；也可用「回到 12 平均律」清除。
+- **Scala 微分音**：設定 ▾→「微分音律制（Scala .scl／.tun）…」可選內建律制（12／19／24／31 平均律、純律、畢氏律、Slendro／Pelog）或匯入 `.scl` 檔。也支援 AnaMark `.tun`（note N=頻率Hz 的 128 音表，缺的音以對數頻率內插）。套用後所有 MIDI 軌與取樣器都以分數 MIDI 發聲，原本的音符資料不變；也可用「回到 12 平均律」清除。
 
 ## IR 卷積殘響
 
@@ -908,8 +911,8 @@ MIDI 軌的檢閱器有「這一軌移調」：±1 半音或 ±8 度。它只影
 ## 外部 MIDI：MIDI Clock 同步與 Mackie／HUI
 
 設定 ▾→「外部 MIDI…」：
-- **MIDI Clock**：Master 模式在播放時送出 24 ppq MIDI Clock（0xF8）與 Start／Stop；Slave 模式接收外部時鐘，收到約 24 個脈衝後估測 BPM（30–300）並套用，Start／Continue／Stop／Song Position 控制播放。
-- **控制介面**：Mackie Control 或 HUI 模式可用外部推桿控制前 8 軌音量、Pan、Send、Mute／Solo／Arm 與播放／停止／錄音／快轉倒轉；按鍵 LED 與 Mackie LCD 會回送狀態（若瀏覽器拒絕 sysex，仍可用按鍵與推桿）。
+- **MIDI Clock**：Master 模式以 performance.now 錨定並補償計時器漂移，播放時送出 24 ppq MIDI Clock（0xF8）與 Start／Stop，從中途播放會先送 Song Position Pointer（0xF2）再送 Continue；Slave 模式接收外部時鐘，收到約 24 個脈衝後估測 BPM（30–300）並套用，Start／Continue／Stop／Song Position 控制播放。
+- **控制介面**：Mackie Control 或 HUI 模式可用外部推桿控制前 8 軌音量、Pan、Send、Mute／Solo／Arm 與播放／停止／錄音／快轉倒轉；按鍵 LED、8 軌推桿位置與 Mackie LCD 會回送狀態（若瀏覽器拒絕 sysex，仍可用按鍵與推桿）。
 - 沒有硬體時可用同一頁面的虛擬鋼琴或電腦鍵盤測試；外部 MIDI 權限只在第一次打開此面板時要求。
 
 ## 影片、文字與字幕

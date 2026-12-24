@@ -139,6 +139,140 @@ export function deClipBuffer(buffer) {
   return makeBufferFrom(chans, buffer.sampleRate);
 }
 
+// ---------- FFT 光譜修復（光譜降噪／去殘響）----------
+function fft(re, im, inverse = false) {
+  const n = re.length;
+  for (let i = 1, j = 0; i < n; i++) {
+    let bit = n >> 1;
+    for (; j & bit; bit >>= 1) j ^= bit;
+    j ^= bit;
+    if (i < j) { let t = re[i]; re[i] = re[j]; re[j] = t; t = im[i]; im[i] = im[j]; im[j] = t; }
+  }
+  for (let len = 2; len <= n; len <<= 1) {
+    const ang = (inverse ? 2 : -2) * Math.PI / len;
+    const wRe0 = Math.cos(ang), wIm0 = Math.sin(ang);
+    for (let i = 0; i < n; i += len) {
+      let wRe = 1, wIm = 0;
+      const half = len >> 1;
+      for (let k = 0; k < half; k++) {
+        const a = i + k, b = a + half;
+        const uRe = re[a], uIm = im[a];
+        const vRe = re[b] * wRe - im[b] * wIm;
+        const vIm = re[b] * wIm + im[b] * wRe;
+        re[a] = uRe + vRe; im[a] = uIm + vIm;
+        re[b] = uRe - vRe; im[b] = uIm - vIm;
+        const nr = wRe * wRe0 - wIm * wIm0;
+        wIm = wRe * wIm0 + wIm * wRe0; wRe = nr;
+      }
+    }
+  }
+  if (inverse) for (let i = 0; i < n; i++) { re[i] /= n; im[i] /= n; }
+}
+
+function hann(n) {
+  const w = new Float32Array(n);
+  for (let i = 0; i < n; i++) w[i] = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / (n - 1));
+  return w;
+}
+
+// STFT → 每格呼叫 fn(frameIndex, re, im, mag)；回傳重疊相加後的新緩衝
+function spectralProcess(buffer, fn, frameSize = 1024, hop = 256) {
+  const sr = buffer.sampleRate;
+  const win = hann(frameSize), half = frameSize / 2;
+  const nCh = buffer.numberOfChannels;
+  const out = [];
+  for (let c = 0; c < nCh; c++) out.push(new Float32Array(buffer.length));
+  const norm = new Float32Array(buffer.length + frameSize);
+  for (let c = 0; c < nCh; c++) {
+    const d = buffer.getChannelData(c);
+    const total = Math.max(1, Math.ceil((buffer.length - frameSize) / hop) + 1);
+    for (let f = 0; f < total; f++) {
+      const start = f * hop;
+      const re = new Float32Array(frameSize), im = new Float32Array(frameSize);
+      const n = Math.min(frameSize, buffer.length - start);
+      for (let i = 0; i < n; i++) re[i] = d[start + i] * win[i];
+      fft(re, im, false);
+      const mag = new Float32Array(half + 1);
+      for (let b = 0; b <= half; b++) mag[b] = Math.hypot(re[b], im[b]);
+      fn(f, re, im, mag, start, win);
+      // 對稱鏡像（實數訊號）
+      for (let b = 1; b < half; b++) { re[frameSize - b] = re[b]; im[frameSize - b] = -im[b]; }
+      fft(re, im, true);
+      for (let i = 0; i < frameSize && start + i < buffer.length; i++) {
+        const w = win[i];
+        out[c][start + i] += re[i] * w;
+        if (c === 0) norm[start + i] += w * w;
+      }
+    }
+  }
+  for (let c = 0; c < nCh; c++) {
+    for (let i = 0; i < buffer.length; i++) {
+      const g = norm[i] > 1e-4 ? norm[i] : 1;
+      out[c][i] = Math.max(-1, Math.min(1, out[c][i] / g));
+    }
+  }
+  return makeBufferFrom(out, sr);
+}
+
+// 光譜降噪：先用最低能量的 20% 訊框估各頻率底噪，再 Wiener 型增益抑制
+export function spectralDenoiseBuffer(buffer, strength = 0.6) {
+  const st = Math.max(0, Math.min(1, strength));
+  const N = 1024, hop = 256, half = N / 2;
+  const win = hann(N);
+  const sr = buffer.sampleRate;
+  const nCh = buffer.numberOfChannels;
+  // 以第一聲道（或平均）估底噪頻譜
+  const d0 = buffer.getChannelData(0);
+  const frames = Math.max(1, Math.ceil((buffer.length - N) / hop) + 1);
+  const rms = [];
+  for (let f = 0; f < frames; f++) {
+    let s = 0; const start = f * hop, n = Math.min(N, buffer.length - start);
+    for (let i = 0; i < n; i++) { const v = d0[start + i] * win[i]; s += v * v; }
+    rms.push({ f, r: s });
+  }
+  rms.sort((a, b) => a.r - b.r);
+  const quiet = rms.slice(0, Math.max(1, Math.floor(frames * 0.2)));
+  const noise = new Float32Array(half + 1);
+  for (const { f } of quiet) {
+    const start = f * hop;
+    const re = new Float32Array(N), im = new Float32Array(N);
+    for (let i = 0; i < N && start + i < buffer.length; i++) re[i] = d0[start + i] * win[i];
+    fft(re, im, false);
+    for (let b = 0; b <= half; b++) noise[b] += Math.hypot(re[b], im[b]);
+  }
+  for (let b = 0; b <= half; b++) noise[b] /= quiet.length;
+  const over = 1 + st * 2.5;
+  const floor = 0.04;
+  return spectralProcess(buffer, (f, re, im, mag) => {
+    for (let b = 0; b <= half; b++) {
+      const th = noise[b] * over;
+      const m = mag[b];
+      let g = m > th && m > 1e-9 ? Math.sqrt(Math.max(0, 1 - (th * th) / (m * m))) : floor;
+      g = Math.max(floor, Math.min(1, g));
+      re[b] *= g; im[b] *= g;
+    }
+  }, N, hop);
+}
+
+// 去殘響：追蹤每個頻率的衰減尾巴，把比當下訊號「多出來」的殘響能量壓低
+export function deReverbBuffer(buffer, strength = 0.6) {
+  const st = Math.max(0, Math.min(1, strength));
+  const N = 1024, hop = 256, half = N / 2;
+  const late = new Float32Array(half + 1);
+  const decay = 0.94;
+  const gate = 0.15 + st * 0.7;
+  return spectralProcess(buffer, (f, re, im, mag) => {
+    for (let b = 0; b <= half; b++) {
+      const m = mag[b];
+      late[b] = Math.max(m, late[b] * decay);
+      const tail = Math.max(0, late[b] - m);
+      const ratio = tail / (late[b] + 1e-9);
+      const g = Math.max(1 - gate, 1 - st * (0.55 * ratio + 0.35 * Math.sqrt(ratio)));
+      re[b] *= g; im[b] *= g;
+    }
+  }, N, hop);
+}
+
 export function deNoiseBuffer(buffer, strength = 0.5) {
   const chans = channelArrays(buffer);
   const sr = buffer.sampleRate;
@@ -175,6 +309,8 @@ export async function repairBuffer(buffer, opts = {}) {
   if (opts.hum !== false) { out = deHumBuffer(out, opts.humFreq || before.humFreq || 50, opts.harmonics ?? 5); steps.push('去嗡嗡'); }
   if (opts.clicks !== false) { out = deClickBuffer(out, opts.clickStrength ?? 1); steps.push('去咔噠'); }
   if (opts.clip !== false) { out = deClipBuffer(out); steps.push('去削波'); }
+  if (opts.spectral) { out = spectralDenoiseBuffer(out, opts.spectral === true ? 0.6 : Number(opts.spectral)); steps.push('光譜降噪'); }
+  if (opts.reverb) { out = deReverbBuffer(out, opts.reverb === true ? 0.6 : Number(opts.reverb)); steps.push('去殘響'); }
   if (opts.noise) { out = deNoiseBuffer(out, opts.noise === true ? 0.6 : Number(opts.noise)); steps.push('去底噪'); }
   const after = analyzeAudio(out);
   return { buffer: out, before, after, steps };
@@ -225,6 +361,8 @@ export function openRepairPanel(clipId) {
       <label><input type="checkbox" name="hum" ${a.humLevel > 0.0004 ? 'checked' : ''}> 去除嗡嗡聲（自動判別 50／60 Hz 與諧波）</label>
       <label><input type="checkbox" name="clicks" checked> 去除咔噠／爆音（脈衝修補）</label>
       <label><input type="checkbox" name="clip" checked> 修復削波（飽和段內插）</label>
+      <label><input type="checkbox" name="spectral"> 光譜降噪（FFT 頻譜閘）</label>
+      <label><input type="checkbox" name="reverb"> 去殘響（降低空間尾音）</label>
       <label><input type="checkbox" name="noise"> 降低底噪（弱訊噪擴展）　強度 <input type="range" name="noiseAmt" min="0" max="1" step="0.05" value="0.6"></label>
       <p class="ar-note">全部在本機分析與修復，不上傳。套用後會換成新的音訊緩衝，原音訊可用 Ctrl+Z 復原。</p>
       <div class="ar-actions"><button class="tbtn primary ar-run">開始修復</button><button class="tbtn ghost ar-cancel">取消</button></div>
@@ -237,6 +375,8 @@ export function openRepairPanel(clipId) {
       hum: panel.querySelector('[name=hum]').checked,
       clicks: panel.querySelector('[name=clicks]').checked,
       clip: panel.querySelector('[name=clip]').checked,
+      spectral: panel.querySelector('[name=spectral]').checked ? 0.6 : false,
+      reverb: panel.querySelector('[name=reverb]').checked ? 0.6 : false,
       noise: panel.querySelector('[name=noise]').checked ? Number(panel.querySelector('[name=noiseAmt]').value) : false,
     };
     const btn = panel.querySelector('.ar-run'); btn.disabled = true; btn.textContent = '修復中…';
