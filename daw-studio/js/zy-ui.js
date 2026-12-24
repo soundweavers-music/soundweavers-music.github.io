@@ -7,11 +7,11 @@ import { ZY_PATCHES, ZY_CATS } from './zy-patches.js';
 import { zyArt } from './zy-art.js';
 import { MACROS } from './zy-synth.js';
 import { addInputHook } from './midi-input.js';
-import { isEN, t, registerTerms } from './i18n.js';
+import { isEN, isZh, t, registerTerms } from './i18n.js';
 import { toast } from './util.js';
 
 const $ = id => document.getElementById(id);
-const nm = p => (isEN() && p.nameEn ? p.nameEn : p.name);
+const nm = p => (!isZh() && p.nameEn ? p.nameEn : p.name);
 
 let curTrack = null;     // 目前正在挑音色的軌道
 let curCat = ZY_CATS[0];
@@ -88,7 +88,7 @@ function renderList() {
     || p.id.includes(q) || (p.nameEn || '').toLowerCase().includes(q) || p.cat.includes(q))));
   if (!rows.length) { box.innerHTML = '<p class="zy-empty">找不到符合的音色</p>'; return; }
   box.innerHTML = rows.map(p => `<button type="button" class="zy-item${p.id === picked ? ' on' : ''}" data-i="${p.id}">
-      <i class="zy-art">${zyArt(p.id)}</i><b>${nm(p)}</b><span>${isEN() ? p.name : (p.nameEn || '')}</span><em>${p.drum ? 'GM 鼓位' : p.cat}</em>
+      <i class="zy-art">${zyArt(p.id)}</i><b>${nm(p)}</b><span>${isZh() ? (p.nameEn || '') : p.name}</span><em>${p.drum ? 'GM 鼓位' : p.cat}</em>
     </button>`).join('');
   box.onclick = e => {
     const b = e.target.closest('.zy-item');
@@ -123,7 +123,7 @@ registerTerms(TERMS);
 // 這個音色是怎麼「發聲」的（也讓人知道為什麼每個音色聽起來不一樣）
 function howItSounds(p) {
   const s = howItSoundsZh(p);
-  if (!isEN()) return s;
+  if (isZh()) return s;
   if (TERMS[s]) return t(s);
   const parts = s.replace(/。$/, '').split('、').map(t);
   const out = parts.join(', ') + '.';
@@ -153,7 +153,7 @@ function renderPreview() {
   const p = ZY_PATCHES.find(x => x.id === picked);
   if (!p) { box.innerHTML = `<p>${t('點一個音色試聽，再用下面的虛擬鋼琴彈彈看。')}</p>`; return; }
   box.innerHTML = `<div class="zy-prev-art">${zyArt(p.id)}</div>
-    <b>${nm(p)}</b><span>${isEN() ? p.name : (p.nameEn || '')} · ${t(p.cat)}</span>
+    <b>${nm(p)}</b><span>${isZh() ? (p.nameEn || '') : p.name} · ${t(p.cat)}</span>
     <p>${howItSounds(p)}</p>`;
 }
 

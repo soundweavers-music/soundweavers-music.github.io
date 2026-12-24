@@ -101,11 +101,24 @@ def main() -> int:
     for k, v in sorted(cache.items(), key=lambda kv: kv[0] != norm(kv[0])):
         clean.setdefault(norm(k), v)
     body = json.dumps(clean, ensure_ascii=False, indent=1)
+    # 日文介面（選用）：work/daw-i18n-ja-cache.json 存在時一起輸出 JA
+    ja_cache_path = BASE / "work" / "daw-i18n-ja-cache.json"
+    ja_body = "{}"
+    ja_count = 0
+    if ja_cache_path.exists():
+        ja_cache = json.loads(ja_cache_path.read_text(encoding="utf-8"))
+        ja_clean: dict[str, str] = {}
+        for k, v in sorted(ja_cache.items(), key=lambda kv: kv[0] != norm(kv[0])):
+            if isinstance(v, str) and v.strip():
+                ja_clean.setdefault(norm(k), v)
+        ja_body = json.dumps(ja_clean, ensure_ascii=False, indent=1)
+        ja_count = len(ja_clean)
     OUT.write_text(
-        "// 由 scripts/daw_i18n_translate.py 產生，請不要手改（要修翻譯請改 work/daw-i18n-cache.json 再 --rebuild）\n"
-        "export const EN = " + body + ";\n",
+        "// 由 scripts/daw_i18n_translate.py 產生，請不要手改（要修翻譯請改 work/daw-i18n-cache.json／daw-i18n-ja-cache.json 再 --rebuild）\n"
+        "export const EN = " + body + ";\n"
+        "export const JA = " + ja_body + ";\n",
         encoding="utf-8")
-    print(f"{len(cache)} 條翻譯 → {OUT.relative_to(BASE)}")
+    print(f"{len(cache)} 條英文、{ja_count} 條日文翻譯 → {OUT.relative_to(BASE)}")
     return 0
 
 

@@ -6,7 +6,7 @@ import { store, migrateProject } from './state.js';
 import { engine } from './engine.js';
 import { encodeWav, computePeaks, downloadBlob, toast, uid } from './util.js';
 import { getMedia, putMedia } from './media-store.js';
-import { t as tr, isEN } from './i18n.js';
+import { t as tr, isZh } from './i18n.js';
 
 const EXT = '.zyproj';
 let fileHandle = null;
@@ -296,7 +296,7 @@ export async function openAutosaveHistoryPanel() {
   el.querySelector('.ah-x').onclick = () => el.remove();
   const list = await listAutosaveHistory();
   const body = el.querySelector('.ext-body');
-  const en = isEN();
+  const en = !isZh();
   body.innerHTML = list.length
     ? `<p class="note">${tr('選擇一個版本還原（最多保留最近 8 個自動暫存，音訊素材仍在這個瀏覽器裡）。')}</p><div class="ah-list">${list.map(h => `<div class="ah-row"><span><b>${String(h.name || tr('未命名專案')).replace(/[<>&]/g, '')}</b><br><small>${en ? `${new Date(h.at).toLocaleString('en-US')} · ${h.tracks} tracks · ${h.clips} clips` : `${new Date(h.at).toLocaleString('zh-TW')}・${h.tracks} 軌・${h.clips} 片段`}</small></span><button class="tbtn ghost" data-id="${h.id}">${tr('還原')}</button></div>`).join('')}</div>`
     : `<p class="note">${tr('還沒有自動暫存版本。')}</p>`;

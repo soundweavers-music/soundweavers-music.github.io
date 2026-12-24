@@ -50,7 +50,7 @@ JS = r"""
     let menuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
     ok('settings menu has external MIDI + Scala', menuTxt.includes('外部 MIDI') && menuTxt.includes('微分音律制'));
     ok('settings menu has MIDI Learn / sequencer / arp / groove / mix audit / perf', menuTxt.includes('MIDI Learn') && menuTxt.includes('步進音序器') && menuTxt.includes('琶音器') && menuTxt.includes('Groove') && menuTxt.includes('AI 混音健檢') && menuTxt.includes('效能監控'));
-    ok('settings menu has tempo map / loops / podcast', menuTxt.includes('速度地圖') && menuTxt.includes('循環素材庫') && menuTxt.includes('Podcast'));
+    ok('settings menu has tempo map / loops / podcast / advanced synth', menuTxt.includes('速度地圖') && menuTxt.includes('循環素材庫') && menuTxt.includes('Podcast') && menuTxt.includes('進階合成器'));
     closeMenu(); await sleep(30);
 
     // ---- 資料夾（VCA）＋指派子軌道＋收合 ----
@@ -204,6 +204,26 @@ JS = r"""
     document.querySelector('#autoHistPanel .ah-x').click(); await sleep(40);
 
     // ---- 第四批：速度地圖／循環素材庫／Podcast 模式 ----
+    // ---- 進階合成器編輯器（波表／顆粒／模組矩陣）----
+    if (midiTrack) {
+      st.selection.trackId = midiTrack.id; st.emit('select', {}); await sleep(100);
+      const iSel = document.querySelector('.inst-sel');
+      if (iSel) { iSel.value = 'advsynth'; iSel.dispatchEvent(new Event('change')); }
+      await sleep(160);
+      ok('advanced synth inspector section appears', !!document.querySelector('.adv-sec') && !!document.querySelector('.adv-open'));
+      document.querySelector('.adv-open').click(); await sleep(160);
+      const ap = document.getElementById('advSynthPanel');
+      ok('advanced synth panel has wavetable / granular / matrix', !!ap && !!ap.querySelector('.adv-wave') && ap.querySelectorAll('.adv-harm-grid input').length === 16 && !!ap.querySelector('.adv-grain-on') && ap.querySelectorAll('.adv-mtx-row').length >= 2);
+      if (ap) {
+        const h0 = ap.querySelector('.adv-harm-grid input');
+        h0.value = '0.5'; h0.dispatchEvent(new Event('input'));
+        const beforeRows = ap.querySelectorAll('.adv-mtx-row').length;
+        ap.querySelector('.adv-mtx-add').click(); await sleep(80);
+        ok('advanced synth wavetable edit + matrix add', st.track(midiTrack.id).advSynth.wavetable[0] === 0.5 && ap.querySelectorAll('.adv-mtx-row').length === beforeRows + 1);
+        ap.querySelector('.adv-x').click(); await sleep(50);
+      }
+    }
+
     window.__daw.openTempoPanel(); await sleep(120);
     const tpp = document.getElementById('tempoPanel');
     ok('tempo map panel opens with base row', !!tpp && tpp.querySelectorAll('.tp-row').length === 1 && !!tpp.querySelector('.tp-add'));

@@ -1131,7 +1131,7 @@ def build_index(instruments):
           </a>
           <a class="featured-card" href="{resolve_url(index_path, '/tools/daw/')}" style="background:linear-gradient(135deg,#1f2937,#111827);border:1px solid #374151;color:#e5e7eb;">
             <strong>🎚️ 織音AI線上編曲製作</strong>
-            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／速度地圖／取樣器與 Scala .kbm 微分音（16 種世界取樣）／音訊轉 MIDI／步進音序器／琶音器／Groove 量化／循環素材庫／IR 卷積／外部 MIDI（Clock／MTC／MIDI Learn）；AI 混音健檢、Podcast／有聲書模式、SRT／VTT 字幕、可存專案與輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject；音檔不會上傳雲端</span>
+            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／速度地圖／取樣器與 Scala .kbm 微分音（16 種世界取樣）／進階合成器（波表／顆粒／模組矩陣）／音訊轉 MIDI／步進音序器／琶音器／Groove 量化／循環素材庫／IR 卷積／外部 MIDI（Clock／MTC／MIDI Learn）；AI 混音健檢、Podcast／有聲書模式、SRT／VTT 字幕、可存專案與輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject；手機觸控版面與中／英／日介面，音檔不會上傳雲端</span>
           </a>
         </div>
       </section>

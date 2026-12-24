@@ -130,6 +130,9 @@ CHAPTER_OVERRIDE = {
     ("dawcourse", 28): "interval", ("dawcourse", 29): "keys", ("dawcourse", 30): "chord",
     ("dawcourse", 31): "pan", ("dawcourse", 32): None, ("dawcourse", 33): "comp",
     ("dawcourse", 34): None, ("dawcourse", 35): None,
+    ("dawcourse", 36): "rhythm", ("dawcourse", 37): "rhythm",
+    ("dawcourse", 38): "timbre", ("dawcourse", 39): "timbre",
+    ("dawcourse", 40): "harmonics", ("dawcourse", 41): None,
 }
 
 

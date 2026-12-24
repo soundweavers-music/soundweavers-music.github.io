@@ -1,9 +1,9 @@
-// 介面語言：繁體中文（預設）或英文。
-// 設定裡可以選「自動／中文／English」；自動模式在非中文語系就切英文。
+// 介面語言：繁體中文（預設）、英文或日文。
+// 設定裡可以選「自動／中文／English／日本語」；自動模式跟隨網頁語系，其次瀏覽器語系。
 // 翻譯字典由 scripts/daw_i18n_translate.py 產生（i18n-dict.js）。
-import { EN } from './i18n-dict.js';
+import { EN, JA } from './i18n-dict.js';
 
-const KEY = 'zhiyin-daw-lang';          // auto | zh | en
+const KEY = 'zhiyin-daw-lang';          // auto | zh | en | ja
 const ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
 const CJK = /[㐀-鿿]/;
 
@@ -13,19 +13,22 @@ export function langPref() {
 
 export function detectLang() {
   const pref = langPref();
-  if (pref === 'zh' || pref === 'en') return pref;
-  // 自動模式先看這一頁屬於哪個語系：英文站（/en/tools/daw/）的 <html lang="en">，
-  // 開英文頁就是英文介面，不會因為瀏覽器是中文又跳回中文。
-  // 中文頁（lang="zh-Hant"／"zh-Hans"）維持原本看瀏覽器的行為。
+  if (pref === 'zh' || pref === 'en' || pref === 'ja') return pref;
+  // 自動模式先看這一頁屬於哪個語系：英文站或日文頁
   const docLang = (document.documentElement.lang || '').toLowerCase();
+  if (docLang.startsWith('ja')) return 'ja';
   if (docLang.startsWith('en')) return 'en';
   const list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
-  // 只要介面語言裡有一個是中文就用中文，其餘一律英文
-  return list.some(l => /^zh\b/i.test(l)) ? 'zh' : 'en';
+  // 介面語言裡只要有中文就用中文；沒有中文但有日文就用日文；其餘英文
+  if (list.some(l => /^zh\b/i.test(l))) return 'zh';
+  if (list.some(l => /^ja\b/i.test(l))) return 'ja';
+  return 'en';
 }
 
 export const LANG = detectLang();
 export const isEN = () => LANG === 'en';
+export const isJA = () => LANG === 'ja';
+export const isZh = () => LANG === 'zh';
 
 export function setLang(v) {
   try { localStorage.setItem(KEY, v); } catch (_) { /* ignore */ }
@@ -41,8 +44,9 @@ export function registerTerms(map) {
 
 // 單一字串翻譯（給 JS 內動態組字用）
 export function t(zh) {
-  if (LANG !== 'en') return zh;
-  return EN[zh] || EXTRA.get(zh) || zh;
+  if (LANG === 'zh') return zh;
+  const dict = LANG === 'ja' ? JA : EN;
+  return dict[zh] || EN[zh] || EXTRA.get(zh) || zh;
 }
 
 // 帶數字、名稱的字串（音量 -12.0 dB、音訊 3、已暫存 下午09:12…）不可能逐條收進字典，
@@ -104,6 +108,50 @@ const RULES = [
   { re: /^音色改成「(.+)」$/, fn: (m, n) => `Instrument changed to "${t(n)}"`, sample: '音色改成「平台鋼琴」' },
 ];
 
+// 日文介面的動態字串規則（時間、進度、~度、段落…）；未列出的規則會退回英文規則
+const RULES_JA = [
+  { re: /^音量 (-?\d+(?:\.\d+)? dB)$/, fn: (m, v) => `音量 ${v}`, sample: '音量 -12.0 dB' },
+  { re: /^音訊 (\d+)$/, fn: (m, v) => `オーディオ ${v}`, sample: '音訊 3' },
+  { re: /^已暫存 (上午|下午)(\d{1,2}):(\d{2})$/, sample: '已暫存 下午09:12',
+    fn: (m, ap, h, mi) => `保存済み ${Number(h)}:${mi} ${ap === '上午' ? '午前' : '午後'}` },
+  { re: /^已暫存 (.+)$/, fn: (m, v) => `保存済み ${v.replace('上午', '午前 ').replace('下午', '午後 ')}`, sample: '已暫存 昨天' },
+  { re: /^([AB]) 殘響：(關|-?\d+(?:\.\d+)? dB)$/, sample: 'A 殘響：-13.0 dB',
+    fn: (m, b, v) => `リバーブ ${b}: ${v === '關' ? 'オフ' : v}` },
+  { re: /^([A-G][♭♯]?\d) 以下$/, fn: (m, n) => `${n} 以下`, sample: 'C♯3 以下' },
+  { re: /^([A-G][♭♯]?) 大調$/, fn: (m, r) => `${r} メジャー`, sample: 'F♯ 大調' },
+  { re: /^([A-G][♭♯]?) 小調$/, fn: (m, r) => `${r} マイナー`, sample: 'E♭ 小調' },
+  { re: /^(.+?)・(\d+) 個音符・(\d+) 小節$/, sample: '弦樂合奏・28 個音符・24 小節',
+    fn: (m, name, n, b) => `${t(name)}・${n} 音・${b} 小節` },
+  { re: /^MIDI 輸入移調 ([-+]?\d+) 半音$/, fn: (m, n) => `MIDI 入力トランスポーズ ${n} 半音`, sample: 'MIDI 輸入移調 +1 半音' },
+  { re: /^([−＋+-]?\d+)\s*度$/, fn: (m, n) => `${n.replace('＋', '+')} オクターブ`, sample: '＋8度' },
+  { re: /^示範：(.+)$/, sample: '示範：卡農（D 大調）', fn: (m, name) => {
+    const mm = name.match(/^(.+?)（(.+?)(?:・(.+))?\s*(大調|小調)）$/);
+    if (mm) return `デモ：${t(mm[1].replace('卡農', 'Canon'))}（${mm[2]} ${mm[4] === '大調' ? 'メジャー' : 'マイナー'}${mm[3] ? `・${t(mm[3])}` : ''}）`;
+    return `デモ：${t(name.replace('卡農', 'Canon'))}`;
+  } },
+  { re: /^♪ (.+)$/, fn: (m, name) => `♪ ${t(name)}`, sample: '♪ 小提琴 1（主旋律）' },
+  { re: /^・(\d+) 個音色・(.+)$/, fn: (m, n, size) => `・${n} 音色・${size}`, sample: '・3 個音色・7.3 MB' },
+  { re: /^(\d+) = 用風格自己的長度$/, fn: (m, n) => `${n} = スタイル本来の長さ`, sample: '0 = 用風格自己的長度' },
+  { re: /^(.+?)編碼中…$/, fn: (m, label) => `${label.trim()} エンコード中…`, sample: 'WAV 編碼中…' },
+  { re: /^已用 (\d+) 秒　剩約 (.+?) 秒　(\d+)%$/, sample: '已用 7 秒　剩約 不到 1 秒　99%',
+    fn: (m, a, b, c) => `経過 ${a} 秒・残り約 ${b === '不到 1' ? '1 秒未満' : b + ' 秒'}・${c}%` },
+  { re: /^已用 (\d+) 秒　(\d+)%$/, fn: (m, a, c) => `経過 ${a} 秒・${c}%`, sample: '已用 12 秒　57%' },
+  { re: /^(\d+) 段$/, fn: (m, n) => `${n} セクション`, sample: '4 段' },
+  { re: /^段落軌有 (\d+) 段$/, fn: (m, n) => `セクショントラックに ${n} セクション`, sample: '段落軌有 4 段' },
+  { re: /^目前：(.+)$/, fn: (m, name) => `現在：${t(name)}`, sample: '目前：副歌 1' },
+  { re: /^改成 (.+)$/, fn: (m, name) => `${t(name)} に変更`, sample: '改成 副歌 1' },
+  { re: /^新增 (.+)（從這裡開始）$/, fn: (m, name) => `${t(name)} を追加（ここから）`, sample: '新增 主歌 A（從這裡開始）' },
+  { re: /^在第 (\d+) 小節新增段落$/, fn: (m, n) => `${n} 小節目にセクションを追加`, sample: '在第 3 小節新增段落' },
+  { re: /^已排好 (\d+) 段並寫進段落軌；要改就在尺規下方的段落軌上點$/, sample: '已排好 5 段並寫進段落軌；要改就在尺規下方的段落軌上點',
+    fn: (m, n) => `${n} セクションを配置してセクショントラックに書き込みました。変更はルーラーの下のセクショントラックをクリック` },
+  { re: /^已把 (\d+) 段寫進段落軌$/, fn: (m, n) => `${n} セクションをセクショントラックに書き込みました`, sample: '已把 5 段寫進段落軌' },
+  { re: /^織音・(.+)$/, fn: (m, g) => `織音・${t(g)}`, sample: '織音・鋼琴' },
+  { re: /^內建 (\S+) 種音色，即時合成、不用下載$/, sample: '內建 232 種音色，即時合成、不用下載',
+    fn: (m, n) => `内蔵 ${n} 音色、リアルタイム合成・ダウンロード不要` },
+  { re: /^套用「(.+)」$/, fn: (m, n) => `「${t(n)}」を適用`, sample: '套用「平台鋼琴」' },
+  { re: /^音色改成「(.+)」$/, fn: (m, n) => `音色を「${t(n)}」に変更`, sample: '音色改成「平台鋼琴」' },
+];
+
 // 給 scripts/daw_i18n_test.py 用：字典的鍵與每條規則的樣本
 export function dictKeys() {
   return Object.keys(EN).filter(k => CJK.test(k));
@@ -118,13 +166,15 @@ function tr(text) {
   if (!s) return null;
   // 已經翻過的就不再處理，避免 MutationObserver 自己觸發自己
   if (!CJK.test(s)) return null;
-  if (EN[s]) return EN[s];
+  const dict = LANG === 'ja' ? JA : EN;
+  if (dict[s]) return dict[s];
   if (EXTRA.has(s)) return EXTRA.get(s);
   // 選單會在前面加「✓ 」或全角空白表示目前選項：拆掉再查，查到了再放回去
   const m = s.match(/^([✓　\s]+)(.+)$/);
-  if (m && (EN[m[2].trim()] || EXTRA.has(m[2].trim()))) return m[1] + (EN[m[2].trim()] || EXTRA.get(m[2].trim()));
+  if (m && (dict[m[2].trim()] || EXTRA.has(m[2].trim()))) return m[1] + (dict[m[2].trim()] || EXTRA.get(m[2].trim()));
   const bare = m ? m[2].trim() : s;
-  for (const { re, fn } of RULES) {
+  const rules = LANG === 'ja' ? [...RULES_JA, ...RULES] : RULES;
+  for (const { re, fn } of rules) {
     const hit = bare.match(re);
     if (hit) return (m ? m[1] : '') + fn(...hit);
   }
@@ -204,6 +254,7 @@ const HTML_EN = {
     + 'Space to play · Ctrl+S saves the project to your computer',
 };
 function applyHtmlEn() {
+  if (LANG !== 'en') return;
   for (const [id, html] of Object.entries(HTML_EN)) {
     const el = document.getElementById(id);
     if (el && CJK.test(el.textContent)) el.innerHTML = html;
@@ -240,9 +291,10 @@ function walk(root) {
 
 // 把整個介面換成英文，並持續處理之後才產生的節點（選單、對話框、提示）
 export function translateDom() {
-  if (LANG !== 'en') return;
-  document.documentElement.lang = 'en';
-  const ttl = EN[document.title];
+  if (LANG === 'zh') return;
+  document.documentElement.lang = LANG === 'ja' ? 'ja' : 'en';
+  const dict = LANG === 'ja' ? JA : EN;
+  const ttl = dict[document.title];
   if (ttl) document.title = ttl;
   applyHtmlEn();
   walk(document.body);

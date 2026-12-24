@@ -58,7 +58,14 @@ def find_chrome(override: str | None) -> str:
 
 def load_dict() -> dict[str, str]:
     src = DICT.read_text(encoding="utf-8")
-    return json.loads(src[src.find("{"): src.rfind("}") + 1])
+    start = src.find("export const EN = ")
+    if start < 0:
+        return json.loads(src[src.find("{"): src.rfind("}") + 1])
+    start = src.find("{", start)
+    end = src.find(";\n", start)
+    if end < 0:
+        end = src.rfind("}") + 1
+    return json.loads(src[start:end])
 
 
 def norm(s: str) -> str:

@@ -8,7 +8,7 @@
 
 import { isZY, zyVoice, zyTail } from './zy-synth.js';
 import { ZY_PATCHES, ZY_CATS } from './zy-patches.js';
-import { isEN } from './i18n.js';
+import { isZh } from './i18n.js';
 
 const midiHz = m => 440 * Math.pow(2, (m - 69) / 12);
 
@@ -84,6 +84,12 @@ export const PRESETS = {
   sampler: { name: '取樣器 Sampler（世界樂器取樣）', group: '取樣', sampler: true,
              osc: [{ type: 'sine', gain: 0.5 }], filter: { type: 'lowpass', freq: 8000, q: 0.5 },
              amp: { a: 0.003, d: 1.5, s: 0.2, r: 0.1 } },
+};
+// 進階合成器（模組矩陣／顆粒／波表）由 adv-synth.js 發聲，這裡只給選單與名稱使用。
+PRESETS.advsynth = {
+  name: '進階合成器（模組矩陣／顆粒／波表）',
+  nameEn: 'Advanced Synth (mod matrix / granular / wavetable)',
+  group: '合成器', adv: true,
 };
 // 取樣器由 engine 以 sampler.js 發聲（見 startSamplerVoice）；PRESETS 這筆只給選單與名稱使用。
 export const PRESET_GROUPS = ['鍵盤', '吉他', '弦樂', '合成器', '貝斯', '打擊', '鼓', '取樣'];
@@ -408,10 +414,10 @@ export function releaseTail(presetId, opts) {
 
 // 音色顯示名稱（英文介面用音色的英文名）
 export const instName = id => {
-  if (id === 'sampler') return isEN() ? 'Sampler (world instrument samples)' : '取樣器 Sampler（世界樂器取樣）';
+  if (id === 'sampler') return !isZh() ? 'Sampler (world instrument samples)' : '取樣器 Sampler（世界樂器取樣）';
   const P = PRESETS[id];
   if (!P) return '';
-  return isEN() && P.nameEn ? P.nameEn : P.name;
+  return !isZh() && P.nameEn ? P.nameEn : P.name;
 };
 
 export const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];

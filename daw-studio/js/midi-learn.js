@@ -5,7 +5,7 @@ import { engine } from './engine.js';
 import { FX_TYPES } from './effects.js';
 import { addInputHook } from './midi-input.js';
 import { toast } from './util.js';
-import { t as tr, isEN } from './i18n.js';
+import { t as tr, isZh } from './i18n.js';
 
 const KEY = 'daw.midiLearn';
 let bindings = [];
@@ -170,7 +170,7 @@ function render() {
   sel.innerHTML = `<option value="">${tr('— 選擇要學習的參數 —')}</option>` + targets.map(t => `<option value="${t.target.replace(/[<>&"]/g, '')}">${t.label.replace(/[<>&]/g, '')}</option>`).join('');
   if (targets.some(t => t.target === cur)) sel.value = cur;
   panel.querySelector('.ml-hint').textContent = learning
-    ? tr('正在等待控制器訊號…') + (isEN() ? ` (${learning.label})` : `（${learning.label}）`)
+    ? tr('正在等待控制器訊號…') + (isZh() ? `（${learning.label}）` : ` (${learning.label})`)
     : tr('選擇參數後按「開始學習」，轉動外接 MIDI 旋鈕或推桿、或按一個鍵。');
   list.innerHTML = bindings.length
     ? bindings.map((b, i) => `<div class="ml-row"><span>${(b.label || b.target).replace(/[<>&]/g, '')}</span><code>${b.type.toUpperCase()} ${b.num}${b.type === 'cc' ? '' : ''}・ch ${b.ch < 0 ? tr('任意') : b.ch + 1}</code><button class="tbtn ghost" data-x="${i}">✕</button></div>`).join('')

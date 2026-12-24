@@ -41,6 +41,11 @@ import {
   chaptersOf, addChapter, removeChapter, chaptersFromSections, chaptersFromSubtitles,
   buildChaptersText, buildChaptersSrt, buildShowNotes, applyPodcastChain, applyPodcastMasterTarget, fmtChapterStamp,
 } from './js/podcast.js';
+import {
+  defaultAdvSynth, normalizeAdvSynth, wavetableSamples, makePeriodicWave, ADV_PRESETS,
+  applyAdvPreset, getAdvSynth, startAdvVoice, scheduleAdvNote, advSynthTail, normalizeMatrix,
+  WAVETABLE_PRESETS, HARMONICS,
+} from './js/adv-synth.js';
 
 const out = document.getElementById('out');
 const checks = [];
@@ -652,6 +657,40 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
     check('applyPodcastMasterTarget sets -16 LUFS / -1.5 dBTP preset', pcMaster.on && pcMaster.target === 'podcast' && pcMaster.eq.hpf === 80 && pcMaster.limiter.ceiling === -1.5);
     const chId = chaptersOf(podP)[0].id;
     check('removeChapter removes one chapter', removeChapter(podP, chId) && chaptersOf(podP).length === 3);
+
+    // ============ 12o. 進階合成器：波表／顆粒／模組矩陣 ============
+    const advDef = defaultAdvSynth();
+    const advSine = wavetableSamples(WAVETABLE_PRESETS.sine, 64);
+    const advSaw = wavetableSamples(WAVETABLE_PRESETS.saw, 64);
+    check('advanced synth wavetable pure samples', advDef.wavetable.length === HARMONICS && advSine.length === 64 && Math.abs(advSine[16] - 1) < 1e-6 && advSaw.some(v => Math.abs(v) > 0.2) && advSaw.every(v => Math.abs(v) <= 1.0001));
+    const advNorm = normalizeAdvSynth({ osc1: { wave: 'bogus', level: 99 }, filter: { cutoff: 999999, resonance: -5 }, matrix: [{ src: 'lfo1', dest: 'cutoff', amount: 250 }, { src: 'bad', dest: 'cutoff', amount: 10 }, { src: 'velocity', dest: 'nope', amount: 10 }, { src: 'none', dest: 'level', amount: 10 }, { src: 'keytrack', dest: 'pitch', amount: -40 }], wavetable: [2, -3] });
+    check('advanced synth normalize clamps + matrix filters', advNorm.osc1.wave === 'sawtooth' && advNorm.osc1.level === 1 && advNorm.filter.cutoff === 16000 && advNorm.filter.resonance === 0.1 && advNorm.matrix.length === 2 && advNorm.matrix[0].amount === 100 && advNorm.matrix[1].amount === -40 && advNorm.wavetable.length === HARMONICS && advNorm.wavetable[0] === 1 && advNorm.wavetable[1] === -1);
+    check('advanced synth matrix presets + tail', ADV_PRESETS.length >= 4 && ADV_PRESETS.some(p => p.patch.grain && p.patch.grain.on) && advSynthTail(advDef) > 0.3 && advNorm.matrix.every(r => r.src && r.dest));
+    const advTrack = newTrack(0, 'midi'); advTrack.instrument = 'advsynth';
+    applyAdvPreset(advTrack, 'granular');
+    check('applyAdvPreset sets granular patch', advTrack.advSynth.grain.on === true && advTrack.advSynth.master > 0 && getAdvSynth(advTrack).grain.density > 5);
+    const ocAdv = new OfflineAudioContext(1, 48000, 48000);
+    const advP = normalizeAdvSynth({ ...defaultAdvSynth(), amp: { attack: 0.002, decay: 0.1, sustain: 0.8, release: 0.05 } });
+    const advV = scheduleAdvNote(ocAdv, ocAdv.destination, advP, 60, 100, 0, 0.35, new Map());
+    check('advanced synth voice object', !!advV && typeof advV.release === 'function' && typeof advV.kill === 'function' && isFinite(advV.end) && advV.nodes.length > 4);
+    const advRendered = await ocAdv.startRendering();
+    const advData = advRendered.getChannelData(0);
+    let advPeak = 0; for (let i = 0; i < advData.length; i++) advPeak = Math.max(advPeak, Math.abs(advData[i]));
+    check('advanced synth renders audible voice', advPeak > 0.02, `peak=${advPeak.toFixed(3)}`);
+    const ocGran = new OfflineAudioContext(1, 48000, 48000);
+    const granP = normalizeAdvSynth({ ...defaultAdvSynth(), ...applyAdvPreset({ advSynth: null }, 'granular').advSynth });
+    scheduleAdvNote(ocGran, ocGran.destination, granP, 60, 110, 0, 0.4, new Map());
+    const granRendered = await ocGran.startRendering();
+    const granData = granRendered.getChannelData(0);
+    let granPeak = 0; for (let i = 0; i < granData.length; i++) granPeak = Math.max(granPeak, Math.abs(granData[i]));
+    check('advanced synth granular layer renders audio', granPeak > 0.01, `peak=${granPeak.toFixed(3)}`);
+    // 引擎離線輸出也要能吃 advsynth 樂器
+    const advEngineTrack = newTrack(0, 'midi'); advEngineTrack.id = 'ADV1'; advEngineTrack.instrument = 'advsynth';
+    advEngineTrack.clips.push(newMidiClip(0, 4, [{ p: 60, t: 0, d: 1, v: 100 }]));
+    store.project = fakeProject([advEngineTrack], { bpm: 120 });
+    const advMix = await engine.render({ start: 0, end: 0.45, dry: true, masterFx: false, tail: 0.2, sampleRate: 24000 });
+    let advMixPeak = 0; for (const v of advMix.getChannelData(0)) advMixPeak = Math.max(advMixPeak, Math.abs(v));
+    check('engine.render plays advsynth MIDI track', advMixPeak > 0.01, `peak=${advMixPeak.toFixed(3)}`);
 
     // ============ 13. migration ============
     const oldP = { version: 6, bpm: 120, tracks: [{ id: 't', kind: 'audio', clips: [] }] };

@@ -1,7 +1,7 @@
 // 效能監控面板：取樣率、延遲、軌道／效果器數、活躍發聲數、畫面更新時間與記憶體估算。
 import { store } from './state.js';
 import { engine } from './engine.js';
-import { t as tr, isEN } from './i18n.js';
+import { t as tr, isZh } from './i18n.js';
 
 let panel = null, raf = 0, lastT = 0, frameAvg = 16.7, frames = 0;
 
@@ -29,7 +29,7 @@ function snapshot() {
 function render() {
   if (!panel) return;
   const s = snapshot();
-  const en = isEN();
+  const en = !isZh();
   const rows = [
     [tr('音訊狀態'), s.state], [tr('取樣率'), s.sr ? `${(s.sr / 1000).toFixed(1)} kHz` : '—'],
     [tr('輸出延遲'), `${s.latencyMs} ms`],

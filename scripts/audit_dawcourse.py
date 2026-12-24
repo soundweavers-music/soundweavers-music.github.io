@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""機械稽核 content/dawcourse/*.md（織音AI線上編曲製作 35 堂）。
+"""機械稽核 content/dawcourse/*.md（織音AI線上編曲製作 41 堂）。
 
 檢查的是「一定錯」的東西，不是品味：
   1. 檔名連續、從 01 開始，而且前後相鄰（少了第 N 堂要看得出來）
@@ -30,7 +30,7 @@ CJK = re.compile(r"[一-鿿]")
 IMG = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 # 「靈魂」是曲風名（R&B／靈魂樂），不算行銷語，所以不在名單裡
 BANNED = ["完美", "極致", "神器", "震撼", "絕對", "保證", "零失誤", "業界第一"]
-LESSONS = 35
+LESSONS = 41
 
 
 def check(path: Path, en: bool) -> list[str]:

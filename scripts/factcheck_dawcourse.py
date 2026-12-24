@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adversarial fact-check of content/dawcourse/*.md（織音AI線上編曲製作 35 堂）。
+"""Adversarial fact-check of content/dawcourse/*.md（織音AI線上編曲製作 41 堂）。
 
 三個人審同一篇，各自帶著不同的敵意：
 

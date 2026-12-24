@@ -53,6 +53,9 @@ import { openTempoPanel } from './tempo-ui.js';
 import { setBaseBpm, beatToSec, secToBeat } from './tempo.js';
 import { openLoopPanel } from './loops.js';
 import { openPodcastPanel } from './podcast.js';
+import { advSynthSection, openAdvSynthPanel } from './adv-synth-ui.js';
+import { getAdvSynth } from './adv-synth.js';
+import { setupMobileUi, applyMobileLayout } from './mobile-ui.js';
 
 // 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
 registerTerms({
@@ -77,7 +80,7 @@ import { pitchShiftClips } from './pitch-render.js';
 import { THEMES, setTheme, currentTheme } from './theme.js';
 import { draw as drawPianoRoll } from './pianoroll.js';
 import { seedDemo } from './demo-project.js';
-import { translateDom, setLang, langPref, isEN } from './i18n.js';
+import { translateDom, setLang, langPref, isEN, isZh } from './i18n.js';
 
 const $ = id => document.getElementById(id);
 
@@ -343,6 +346,7 @@ function renderInspector() {
     if (t.instrument === 'sampler') { normalizeSampler(t); box.appendChild(samplerSection(t)); }
     // 織音合成器的音色才有「音色調整」旋鈕
     if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) box.appendChild(macrosSection(t));
+    if (t.instrument === 'advsynth') { getAdvSynth(t); box.appendChild(advSynthSection(t)); }
     box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t));
     box.appendChild(velCurveSection(t)); box.appendChild(transposeSection(t));
     box.appendChild(midiExtSection(t));
@@ -1172,6 +1176,7 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: '速度地圖（Tempo Map）…', action: openTempoPanel },
       { label: '循環素材庫（Loops）…', action: openLoopPanel },
       { label: 'Podcast／有聲書模式…', action: openPodcastPanel },
+      { label: '進階合成器（模組矩陣／顆粒／波表）…', action: () => openAdvSynthPanel(store.selection.trackId) },
       { label: '微分音律制（Scala .scl／.tun／.kbm）…', action: openTuningPanel },
       { label: 'AI 混音健檢…', action: openMixAuditPanel },
       { label: '效能監控…', action: openPerfPanel },
@@ -1182,10 +1187,11 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: (langPref() === 'auto' ? '✓ ' : '　 ') + '自動（跟隨網頁語系，其次瀏覽器）', action: () => setLang('auto') },
       { label: (langPref() === 'zh' ? '✓ ' : '　 ') + '中文', action: () => setLang('zh') },
       { label: (langPref() === 'en' ? '✓ ' : '　 ') + 'English', action: () => setLang('en') },
+      { label: (langPref() === 'ja' ? '✓ ' : '　 ') + '日本語', action: () => setLang('ja') },
       '-',
       { label: '配色', disabled: true },
       ...THEMES.map(t => ({
-        label: (t.id === cur ? '✓ ' : '　 ') + (isEN() ? t.en : t.name),
+        label: (t.id === cur ? '✓ ' : '　 ') + (isZh() ? t.name : t.en),
         swatch: t.sw,
         action: () => setTheme(t.id),
       })),
@@ -1243,6 +1249,7 @@ $('btnArranger').onclick = () => toggleArranger();
   }, true);
 
   requestAnimationFrame(frame);
+  setupMobileUi();
   translateDom();          // 非中文語系：整個介面換成英文
 
   // PWA：線上時註冊 Service Worker，離線也能開啟已快取的編曲介面（只在 http/https）
@@ -1255,7 +1262,7 @@ $('btnArranger').onclick = () => toggleArranger();
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
     openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile,
-    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel };
+    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel, openAdvSynthPanel, applyMobileLayout };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

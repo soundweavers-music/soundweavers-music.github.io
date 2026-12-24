@@ -10,6 +10,7 @@ import { isActive, schedule as autoSchedule, AUTO_PARAMS, valueAt as valueAtBeat
 import { fadeEnv } from './clip-ops.js';
 import { tuningMidi } from './tuning.js';
 import { samplerVoice, scheduleSamplerNote, samplerTail } from './sampler.js';
+import { startAdvVoice, scheduleAdvNote, advSynthTail, getAdvSynth } from './adv-synth.js';
 import { midiOutNoteOn, midiOutNoteOff, midiOutScheduleNote, cancelMidiOutTimers } from './midi-out.js';
 import { beatToSec, secToBeat, tempoAtBeat, nextBeatSec } from './tempo.js';
 
@@ -589,7 +590,9 @@ class Engine {
         }
         const v = e.track.instrument === 'sampler'
           ? scheduleSamplerNote(this.ctx, e.strip.input, e.track.sampler, e.p, vel, whenAt, dur, store.buffers)
-          : scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p, vel, whenAt, dur, { synth: e.track.synth });
+          : e.track.instrument === 'advsynth'
+            ? scheduleAdvNote(this.ctx, e.strip.input, getAdvSynth(e.track), e.p, vel, whenAt, dur, store.buffers)
+            : scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p, vel, whenAt, dur, { synth: e.track.synth });
         this.voices.add(v);
       }
     }
@@ -614,8 +617,10 @@ class Engine {
     }
     const v = t.instrument === 'sampler'
       ? samplerVoice(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime, store.buffers)
-      : startVoice(this.ctx, strip.input, t.instrument || 'piano', pm, curveVel(vel, t.velCurve),
-          this.ctx.currentTime, { synth: t.synth });
+      : t.instrument === 'advsynth'
+        ? startAdvVoice(this.ctx, strip.input, getAdvSynth(t), pm, curveVel(vel, t.velCurve), this.ctx.currentTime, store.buffers)
+        : startVoice(this.ctx, strip.input, t.instrument || 'piano', pm, curveVel(vel, t.velCurve),
+            this.ctx.currentTime, { synth: t.synth });
     this.live.set(key, v);
   }
 
@@ -643,6 +648,10 @@ class Engine {
     }
     if (t.instrument === 'sampler') {
       scheduleSamplerNote(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime + 0.005, dur, store.buffers);
+      return;
+    }
+    if (t.instrument === 'advsynth') {
+      scheduleAdvNote(this.ctx, strip.input, getAdvSynth(t), pm, curveVel(vel, t.velCurve), this.ctx.currentTime + 0.005, dur, store.buffers);
       return;
     }
     scheduleNote(this.ctx, strip.input, t.instrument || 'piano',
@@ -776,7 +785,9 @@ class Engine {
     // 尾巴長度：MIDI 釋音、殘響、延遲回授（tail 明確給 0 就不加，例如輸出循環區間）
     if (opts.tail === undefined || opts.tail > 0) {
       for (const t of p.tracks) if (t.kind === 'midi' && t.clips.length) {
-        tail = Math.max(tail, t.instrument === 'sampler' ? samplerTail(t.sampler) : releaseTail(t.instrument, { synth: t.synth }));
+        tail = Math.max(tail, t.instrument === 'sampler' ? samplerTail(t.sampler)
+          : t.instrument === 'advsynth' ? advSynthTail(getAdvSynth(t))
+          : releaseTail(t.instrument, { synth: t.synth }));
         for (const z of (t.sampler?.zones || [])) {
           if (z.bufferId) { const b = store.buffers.get(z.bufferId); if (b) tail = Math.max(tail, Math.min(8, b.duration * Math.pow(2, Math.max(0, (60 - (z.root ?? 60)) / 12)))); }
         }
@@ -851,6 +862,7 @@ class Engine {
             const vel = curveVel(e.v, t.velCurve);
             const at = e.s - start - lat, dur = Math.min(e.e, end) - e.s;
             if (t.instrument === 'sampler') scheduleSamplerNote(oc, strip.input, t.sampler, pm, vel, at, dur, store.buffers);
+            else if (t.instrument === 'advsynth') scheduleAdvNote(oc, strip.input, getAdvSynth(t), pm, vel, at, dur, store.buffers);
             else scheduleNote(oc, strip.input, t.instrument, pm, vel, at, dur, { synth: t.synth });
           }
         } else {
