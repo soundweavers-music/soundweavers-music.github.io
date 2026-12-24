@@ -227,6 +227,92 @@ FEATURES = {
     },
 }
 
+CURSOR_JS = r"""
+(function(){
+  if (window.__curReady) return; window.__curReady = true;
+  var css='.zy-cur-wrap{position:fixed;left:0;top:0;width:0;height:0;z-index:2147483647;pointer-events:none}'
+    +'.zy-cur{position:absolute;left:0;top:0;width:26px;height:30px;margin:-2px 0 0 -3px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45));transition:transform .16s ease-out;will-change:transform}'
+    +'.zy-cur svg{display:block;width:26px;height:30px}'
+    +'.zy-rip{position:absolute;left:0;top:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:2px solid #ffd25a;background:rgba(255,210,90,.28);box-sizing:border-box;opacity:0;transform:scale(.4)}'
+    +'.zy-rip.go{animation:zyrip .48s ease-out}'
+    +'@keyframes zyrip{0%{opacity:.95;transform:scale(.35)}100%{opacity:0;transform:scale(2.1)}}';
+  function ensure(){
+    if (window.__curWrap) return;
+    var st=document.createElement('style'); st.id='zy-cur-style'; st.textContent=css; (document.head||document.documentElement).appendChild(st);
+    var w=document.createElement('div'); w.className='zy-cur-wrap'; w.id='zy-cur-wrap';
+    var rip=document.createElement('div'); rip.className='zy-rip';
+    var cur=document.createElement('div'); cur.className='zy-cur';
+    cur.innerHTML='<svg viewBox="0 0 26 30"><path d="M4 2 L4 24 L10 18 L14 27 L18.5 25 L13.5 16.2 L21.5 16.2 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>';
+    w.appendChild(rip); w.appendChild(cur); (document.body||document.documentElement).appendChild(w);
+    window.__curWrap=w; window.__curEl=cur; window.__ripEl=rip;
+  }
+  function move(target, click){
+    try{
+      ensure();
+      if(!target || !target.getBoundingClientRect) return;
+      var r=target.getBoundingClientRect();
+      if(!r.width && !r.height) return;
+      var x=Math.max(8,Math.min(window.innerWidth-24,r.left+r.width/2));
+      var y=Math.max(8,Math.min(window.innerHeight-24,r.top+r.height/2));
+      window.__curEl.style.transform='translate('+x+'px,'+y+'px)';
+      if(click){
+        window.__ripEl.style.left=x+'px'; window.__ripEl.style.top=y+'px';
+        window.__ripEl.classList.remove('go'); void window.__ripEl.offsetWidth; window.__ripEl.classList.add('go');
+      }
+    }catch(e){}
+  }
+  window.__curMove=move;
+  window.__curHide=function(){ if(window.__curWrap) window.__curWrap.style.visibility='hidden'; };
+  window.__curShow=function(){ if(window.__curWrap) window.__curWrap.style.visibility=''; };
+  try{
+    var oc=HTMLElement.prototype.click;
+    HTMLElement.prototype.click=function(){ move(this,true); return oc.apply(this,arguments); };
+  }catch(e){}
+  document.addEventListener('DOMContentLoaded', ensure);
+  document.addEventListener('pointerdown',function(e){ move(e.target,true); },true);
+  document.addEventListener('mousedown',function(e){ move(e.target,true); },true);
+  document.addEventListener('contextmenu',function(e){ move(e.target,true); },true);
+  document.addEventListener('input',function(e){ move(e.target,false); },true);
+  document.addEventListener('change',function(e){ move(e.target,false); },true);
+  document.addEventListener('focusin',function(e){ move(e.target,false); },true);
+})();
+"""
+
+AUDIO_JS = r"""
+(async () => {
+  const dur = __DUR__;
+  try {
+    const d = window.__daw;
+    const buf = await d.engine.render({ start: 0, end: dur, sampleRate: 44100, tail: 0 });
+    const n = buf.length, ch = Math.min(2, buf.numberOfChannels), sr = buf.sampleRate;
+    const bytes = 44 + n * ch * 2;
+    const ab = new ArrayBuffer(bytes);
+    const dv = new DataView(ab);
+    const wr = (o, s) => { for (let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+    wr(0, 'RIFF'); dv.setUint32(4, bytes - 8, true); wr(8, 'WAVE'); wr(12, 'fmt ');
+    dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, ch, true);
+    dv.setUint32(24, sr, true); dv.setUint32(28, sr * ch * 2, true); dv.setUint16(32, ch * 2, true); dv.setUint16(34, 16, true);
+    wr(36, 'data'); dv.setUint32(40, n * ch * 2, true);
+    const chans = [];
+    for (let c = 0; c < ch; c++) chans.push(buf.getChannelData(c));
+    let o = 44, peak = 0;
+    for (let i = 0; i < n; i++) {
+      for (let c = 0; c < ch; c++) {
+        const v = Math.max(-1, Math.min(1, chans[c][i]));
+        if (Math.abs(v) > peak) peak = Math.abs(v);
+        dv.setInt16(o, v < 0 ? v * 32768 : v * 32767, true); o += 2;
+      }
+    }
+    const u8 = new Uint8Array(ab);
+    let bin = '';
+    for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+    return { wav: btoa(bin), dur: buf.duration, peak, sr };
+  } catch (e) {
+    return { err: String(e && e.stack ? e.stack : e) };
+  }
+})()
+"""
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -270,7 +356,7 @@ def run_lang(lang: str, feats: list[str]) -> int:
                 try: call('Page.removeScriptToEvaluateOnNewDocument', identifier=script_id)
                 except Exception: pass
             r = call('Page.addScriptToEvaluateOnNewDocument',
-                     source=f"try{{localStorage.setItem('zhiyin-daw-lang','{lang}')}}catch(e){{}};window.__ERRS=[];")
+                     source="try{localStorage.setItem('zhiyin-daw-lang','" + lang + "')}catch(e){};window.__ERRS=[];" + CURSOR_JS)
             script_id = r.get('identifier')
             mobile = cfg['mobile']
             call('Emulation.setDeviceMetricsOverride', width=390 if mobile else 1280, height=844 if mobile else 720,
@@ -303,8 +389,14 @@ def run_lang(lang: str, feats: list[str]) -> int:
                     raw = base64.b64decode(data)
                     fn = tmp / f'f{frames:05d}.jpg'
                     fn.write_bytes(raw)
-                    if flags.get('s1') and stills_saved['still1'] is None: stills_saved['still1'] = raw
-                    if flags.get('s2') and stills_saved['still2'] is None: stills_saved['still2'] = raw
+                    # 截圖用乾淨畫面（暫時隱藏滑鼠游標），影片畫面則保留游標
+                    for skey, fkey in (('still1', 's1'), ('still2', 's2')):
+                        if flags.get(fkey) and stills_saved[skey] is None:
+                            call('Runtime.evaluate', expression='window.__curHide&&window.__curHide()')
+                            clean = call('Page.captureScreenshot', format='jpeg', quality=84)
+                            call('Runtime.evaluate', expression='window.__curShow&&window.__curShow()')
+                            if clean.get('data'):
+                                stills_saved[skey] = base64.b64decode(clean['data'])
                     frames += 1
                 if done and frames > 20: break
                 if el > cfg['duration']: break
@@ -312,10 +404,34 @@ def run_lang(lang: str, feats: list[str]) -> int:
             dur = max(0.5, time.time() - t0)
             fps = frames / dur
             outmp4 = outdir / cfg['video']
+            video_only = tmp / 'video_only.mp4'
             cmd = [FFMPEG, '-y', '-loglevel', 'error', '-framerate', f'{fps:.3f}', '-i', str(tmp / 'f%05d.jpg'),
                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '25', '-pix_fmt', 'yuv420p',
-                   '-movflags', '+faststart', str(outmp4)]
+                   '-movflags', '+faststart', str(video_only)]
             subprocess.run(cmd, check=False)
+            # 用 DAW 離線算圖產生對應的專案音訊，正規化後混進 MP4
+            audio_path = tmp / 'demo.wav'
+            audio_info = ''
+            try:
+                ares = call('Runtime.evaluate', expression=AUDIO_JS.replace('__DUR__', f'{dur:.2f}'),
+                            awaitPromise=True, returnByValue=True)
+                aval = ares.get('result', {}).get('value')
+                if isinstance(aval, dict) and aval.get('wav'):
+                    audio_path.write_bytes(base64.b64decode(aval['wav']))
+                    audio_info = f" audio={float(aval.get('dur', 0)):.1f}s peak={float(aval.get('peak', 0)):.3f}"
+                else:
+                    err = aval.get('err') if isinstance(aval, dict) else str(ares)[:200]
+                    print(f'  audio render failed: {err}', flush=True)
+            except Exception as e:
+                print(f'  audio render error: {e}', flush=True)
+            if audio_path.exists() and audio_path.stat().st_size > 1000 and video_only.exists():
+                mux = [FFMPEG, '-y', '-loglevel', 'error', '-i', str(video_only), '-i', str(audio_path),
+                       '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy',
+                       '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,apad', '-ar', '44100',
+                       '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', str(outmp4)]
+                subprocess.run(mux, check=False)
+            else:
+                shutil.copyfile(video_only, outmp4)
             def save_webp(jpg_bytes, name):
                 im = Image.open(io.BytesIO(jpg_bytes)).convert('RGB')
                 if mobile:
@@ -329,7 +445,7 @@ def run_lang(lang: str, feats: list[str]) -> int:
             if stills_saved['still1']:
                 save_webp(stills_saved['still1'], cfg['video'].replace('.mp4', '-poster.webp'))
             errs = call('Runtime.evaluate', expression='window.__ERRS||[]', returnByValue=True).get('result', {}).get('value') or []
-            print(f'  {cfg["video"]}: {frames} frames, {dur:.1f}s, {outmp4.stat().st_size if outmp4.exists() else 0} bytes' + (f', errs={errs[:3]}' if errs else ''), flush=True)
+            print(f'  {cfg["video"]}: {frames} frames, {dur:.1f}s, {outmp4.stat().st_size if outmp4.exists() else 0} bytes{audio_info}' + (f', errs={errs[:3]}' if errs else ''), flush=True)
             shutil.rmtree(tmp, ignore_errors=True)
     finally:
         try:

@@ -4135,10 +4135,42 @@ def build_daw_tool():
         md_html = markdown.markdown(md, extensions=["extra", "tables", "toc"], output_format="html5")
         # 「開啟工具」那個連結在 Markdown 裡寫成 ../，指向 /tools/daw/
         md_html = md_html.replace('href="../"', f'href="{resolve_url(gout, "/tools/daw/")}"')
+        heads = [(m.group(1), m.group(2), re.sub(r"<[^>]+>", "", m.group(2)))
+                 for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', md_html)]
+        # 目錄分成七組，左欄可獨立捲動、可收合、可搜尋，避免 50 多個項目在視窗底下被切掉
+        guide_groups = [
+            ("入門與介面", ["你的檔案不會離開電腦", "建議環境", "第一次開始：這個專案想做什麼？", "軌道圖示", "畫面介紹", "快速開始", "編輯片段"]),
+            ("MIDI、音色與效果器", ["MIDI", "音色", "效果器"]),
+            ("混音、母帶與自動化", ["去除呼吸聲", "每一軌的移調", "裝置設定", "混音台", "母帶與專輯（批次）", "自動化"]),
+            ("編曲與人聲工具", ["和弦軌", "段落軌", "智慧編曲", "智慧混音", "AI 作曲（ACE-Step 1.5）", "人聲修音", "殘響（Reverb）", "立體聲寬度（Stereo Width）", "人聲和聲（Harmony）", "升降音（轉調）", "人聲／伴奏分離"]),
+            ("母帶、輸出與工作流", ["母帶", "自動伴奏電子琴", "專輯母帶（批次處理）", "輸出", "資料夾、VCA 與任意 Bus 路由", "Take Lanes／多軌循環錄音與 Comping", "Audio Warp 時間標記", "AI 音訊修復（本機）"]),
+            ("音源、MIDI 與製作工具", ["取樣器、世界樂器取樣庫與 Scala 微分音", "進階合成器（波表／顆粒／模組矩陣）", "手機觸控版面與日文介面", "IR 卷積殘響", "外部 MIDI：MIDI Clock 同步與 Mackie／HUI", "MIDI Learn 與外部 MIDI 輸出", "循環素材庫（Loops）", "Podcast／有聲書模式", "音訊轉 MIDI（旋律／貝斯／鼓組／和弦）", "MIDI 產生工具：步進音序器、琶音器、Groove 量化", "AI 混音健檢", "自動暫存版本、最近專案與效能監控"]),
+            ("影片、專案與附錄", ["影片、文字與字幕", "影像編輯：濾鏡、調色、轉場、淡入淡出", "從「自動抓和弦」帶東西進來", "專案檔", "快捷鍵", "常見問題", "授權與致謝", "站上內建的音色庫與授權"]),
+        ]
+        by_title = {}
+        for hid, hhtml, hplain in heads:
+            by_title.setdefault(hplain.strip(), (hid, hhtml))
+        grouped = []
+        used = set()
+        for gname, gtitle_list in guide_groups:
+            items = []
+            for t in gtitle_list:
+                item = by_title.get(t)
+                if item and item[0] not in used:
+                    used.add(item[0])
+                    items.append(item)
+            if items:
+                grouped.append((gname, items))
+        extra = [(hid, hhtml) for hid, hhtml, _ in heads if hid not in used]
+        if extra:
+            grouped.append(("其他", extra))
         toc = "".join(
-            f'<a href="#{m.group(1)}">{m.group(2)}</a>'
-            for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', md_html)
+            '<details class="daw-guide-group" open><summary>' + gname + ' <span>' + str(len(items)) + '</span></summary>'
+            + "".join(f'<a href="#{hid}">{hhtml}</a>' for hid, hhtml in items)
+            + "</details>"
+            for gname, items in grouped
         )
+        n_sections = len(heads)
         body = f"""<main class="page daw-guide">
   <section class="hero" style="padding-bottom:12px">
     <p class="eyebrow">Tools · Browser DAW</p>
@@ -4148,24 +4180,125 @@ def build_daw_tool():
        <a class="btn" href="{resolve_url(gout, '/tools/')}">全部工具</a></p>
   </section>
   <div class="daw-guide-wrap">
-    <nav class="daw-guide-toc" aria-label="目錄">{toc}</nav>
+    <aside class="daw-guide-side">
+      <div class="daw-guide-side-head">
+        <strong>章節目錄</strong><span class="daw-guide-count">{n_sections} 節</span>
+        <button type="button" class="daw-guide-toggle" aria-expanded="true" aria-controls="dawGuideToc"><span class="lbl-close">收合目錄</span><span class="lbl-open">展開目錄</span></button>
+      </div>
+      <div class="daw-guide-filter">
+        <input type="search" id="dawGuideSearch" placeholder="搜尋章節，例如：速度、混音、輸出…" aria-label="搜尋使用說明章節" autocomplete="off" spellcheck="false">
+      </div>
+      <nav class="daw-guide-toc" id="dawGuideToc" aria-label="目錄">{toc}<p class="daw-guide-empty" hidden>找不到符合的章節</p></nav>
+    </aside>
     <article class="daw-guide-body">{md_html}</article>
   </div>
-</main>"""
+</main>
+<script>
+(function(){{
+  var wrap=document.querySelector('.daw-guide-wrap'); if(!wrap) return;
+  var side=wrap.querySelector('.daw-guide-side');
+  var btn=wrap.querySelector('.daw-guide-toggle');
+  var nav=wrap.querySelector('.daw-guide-toc');
+  var search=wrap.querySelector('#dawGuideSearch');
+  var empty=nav.querySelector('.daw-guide-empty');
+  var groups=[].slice.call(nav.querySelectorAll('details.daw-guide-group'));
+  var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var heads=[].slice.call(document.querySelectorAll('.daw-guide-body h2[id]'));
+  var mq=window.matchMedia('(max-width:900px)');
+  function setToggle(open){{ side.classList.toggle('is-collapsed', !open); btn.setAttribute('aria-expanded', String(open)); }}
+  if(mq.matches) setToggle(false);
+  btn.addEventListener('click', function(){{ setToggle(side.classList.contains('is-collapsed')); }});
+  function filter(){{
+    var q=(search.value||'').trim().toLowerCase();
+    var any=false;
+    groups.forEach(function(g){{
+      var shown=0;
+      [].forEach.call(g.querySelectorAll('a[href^="#"]'), function(a){{
+        var ok=!q || a.textContent.toLowerCase().indexOf(q)>=0;
+        a.hidden=!ok; if(ok) shown++;
+      }});
+      if(q){{
+        if(g.dataset.wasOpen===undefined) g.dataset.wasOpen=g.open?'1':'0';
+        g.hidden=shown===0; if(shown) g.open=true;
+      }} else {{
+        g.hidden=false;
+        if(g.dataset.wasOpen!==undefined){{ g.open=g.dataset.wasOpen==='1'; delete g.dataset.wasOpen; }}
+      }}
+      if(shown) any=true;
+    }});
+    empty.hidden=any;
+  }}
+  search.addEventListener('input', function(){{ if(side.classList.contains('is-collapsed')) setToggle(true); filter(); }});
+  search.addEventListener('keydown', function(e){{ if(e.key==='Escape' && search.value){{ search.value=''; filter(); }} }});
+  nav.addEventListener('click', function(e){{
+    var a=e.target.closest && e.target.closest('a[href^="#"]');
+    if(a && mq.matches) setTimeout(function(){{ setToggle(false); }}, 120);
+  }});
+  var current=null, ticking=false;
+  function syncActive(){{
+    ticking=false;
+    if(!heads.length) return;
+    var cur=heads[0];
+    if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4){{
+      cur=heads[heads.length-1];
+    }} else {{
+      for(var i=0;i<heads.length;i++){{
+        if(heads[i].getBoundingClientRect().top<=140) cur=heads[i]; else break;
+      }}
+    }}
+    var link=nav.querySelector('a[href="#'+cur.id+'"]');
+    if(!link || link===current) return;
+    if(current) current.classList.remove('active');
+    current=link; link.classList.add('active');
+    var nr=nav.getBoundingClientRect(), lr=link.getBoundingClientRect();
+    if(lr.top<nr.top+10 || lr.bottom>nr.bottom-10){{
+      nav.scrollTop += lr.top - nr.top - nr.height/2 + lr.height/2;
+    }}
+  }}
+  window.addEventListener('scroll', function(){{
+    if(!ticking){{ ticking=true; requestAnimationFrame(syncActive); }}
+  }}, {{passive:true}});
+  requestAnimationFrame(syncActive);
+}})();
+</script>"""
         css = """<style>
-.daw-guide-wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start;margin:8px 0 48px}
-.daw-guide-toc{position:sticky;top:84px;display:flex;flex-direction:column;gap:2px;font-size:14px;border-left:2px solid var(--line,#e5e0d8);padding-left:12px}
-.daw-guide-toc a{color:var(--muted,#6b6257);text-decoration:none;padding:3px 0}
-.daw-guide-toc a:hover{color:var(--accent,#a0522d)}
-.daw-guide-body{max-width:820px;line-height:1.85}
-.daw-guide-body h2{margin-top:2.2em;padding-top:.4em;border-top:1px solid var(--line,#e5e0d8)}
+.daw-guide-wrap{display:grid;grid-template-columns:264px minmax(0,1fr);gap:32px;align-items:start;margin:8px auto 48px}
+.daw-guide-side{position:sticky;top:84px;display:flex;flex-direction:column;max-height:calc(100vh - 104px);border:1px solid var(--line,#e5e0d8);border-radius:14px;background:var(--paper-2,#f8f4ee);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.daw-guide-side-head{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line,#e5e0d8);background:var(--paper,#fffdf9)}
+.daw-guide-side-head strong{font-size:14px;color:var(--ink,#2b2622)}
+.daw-guide-count{font-size:12px;color:var(--muted,#6b6257)}
+.daw-guide-toggle{margin-left:auto;border:1px solid var(--line,#e5e0d8);background:transparent;border-radius:999px;padding:3px 10px;font-size:12px;color:var(--muted,#6b6257);cursor:pointer;font-family:inherit}
+.daw-guide-toggle:hover{color:var(--accent,#a0522d);border-color:var(--accent,#a0522d)}
+.daw-guide-toggle .lbl-open{display:none}
+.daw-guide-side.is-collapsed .daw-guide-toggle .lbl-open{display:inline}
+.daw-guide-side.is-collapsed .daw-guide-toggle .lbl-close{display:none}
+.daw-guide-side.is-collapsed .daw-guide-filter,.daw-guide-side.is-collapsed .daw-guide-toc{display:none}
+.daw-guide-filter{padding:10px 10px 6px;border-bottom:1px solid var(--line,#e5e0d8)}
+.daw-guide-filter input{width:100%;box-sizing:border-box;border:1px solid var(--line,#e5e0d8);border-radius:8px;padding:7px 10px;font-size:13px;font-family:inherit;background:var(--paper,#fffdf9);color:var(--ink,#2b2622)}
+.daw-guide-filter input:focus{outline:2px solid var(--accent,#a0522d);outline-offset:-1px}
+.daw-guide-toc{overflow-y:auto;padding:4px 8px 10px;font-size:13.5px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line,#d8d0c4) transparent}
+.daw-guide-toc::-webkit-scrollbar{width:8px}
+.daw-guide-toc::-webkit-scrollbar-thumb{background:var(--line,#d8d0c4);border-radius:8px}
+.daw-guide-group{margin:2px 0 6px}
+.daw-guide-group summary{display:flex;align-items:center;gap:6px;list-style:none;cursor:pointer;padding:7px 8px;border-radius:8px;font-weight:700;font-size:12.5px;color:var(--ink,#2b2622);letter-spacing:.02em;position:sticky;top:0;background:var(--paper-2,#f8f4ee);z-index:1}
+.daw-guide-group summary::-webkit-details-marker{display:none}
+.daw-guide-group summary::before{content:'▸';font-size:11px;color:var(--muted,#6b6257);flex:none}
+.daw-guide-group[open] summary::before{content:'▾'}
+.daw-guide-group summary span{margin-left:auto;font-weight:400;font-size:11px;color:var(--muted,#6b6257)}
+.daw-guide-group a{display:block;color:var(--muted,#6b6257);text-decoration:none;padding:6px 10px 6px 22px;border-radius:7px;line-height:1.45}
+.daw-guide-group a:hover{color:var(--accent,#a0522d);background:rgba(160,82,45,.07)}
+.daw-guide-group a.active{color:var(--accent,#a0522d);background:rgba(160,82,45,.12);font-weight:700}
+.daw-guide-group a[hidden]{display:none}
+.daw-guide-empty{margin:14px 8px;font-size:13px;color:var(--muted,#6b6257)}
+.daw-guide-body{max-width:820px;min-width:0;line-height:1.85}
+.daw-guide-body h2{margin-top:2.2em;padding-top:.4em;border-top:1px solid var(--line,#e5e0d8);scroll-margin-top:96px}
 .daw-guide-body h2:first-child{border-top:0;margin-top:0}
 .daw-guide-body table{width:100%;border-collapse:collapse;margin:1em 0;font-size:15px}
 .daw-guide-body th,.daw-guide-body td{border:1px solid var(--line,#e5e0d8);padding:7px 10px;text-align:left;vertical-align:top}
 .daw-guide-body th{background:var(--paper-2,#f6f2ec)}
 .daw-guide-body code{background:var(--paper-2,#f3efe8);padding:1px 5px;border-radius:4px;font-size:.92em}
 .daw-guide-body blockquote{margin:1em 0;padding:8px 14px;border-left:3px solid var(--accent,#a0522d);background:var(--paper-2,#f8f4ee)}
-@media (max-width:900px){.daw-guide-wrap{grid-template-columns:1fr}.daw-guide-toc{position:static;flex-direction:row;flex-wrap:wrap;gap:4px 12px;border-left:0;padding-left:0}}
+@media (max-width:900px){.daw-guide-wrap{grid-template-columns:1fr;gap:16px}.daw-guide-side{position:static;max-height:none}.daw-guide-toc{max-height:min(58vh,520px)}.daw-guide-body{max-width:none}.daw-guide-body h2{scroll-margin-top:80px}}
 </style>"""
         build_daw_course(page_dir)
         write(gout, page(
