@@ -54,6 +54,7 @@ import { setBaseBpm, beatToSec, secToBeat } from './tempo.js';
 import { openLoopPanel } from './loops.js';
 import { openPodcastPanel } from './podcast.js';
 import { advSynthSection, openAdvSynthPanel } from './adv-synth-ui.js';
+import { initVirtualPiano, openVirtualPiano, closeVirtualPiano, toggleVirtualPiano, isVirtualPianoOpen } from './virtual-piano.js';
 import { getAdvSynth } from './adv-synth.js';
 import { setupMobileUi, applyMobileLayout } from './mobile-ui.js';
 
@@ -277,6 +278,7 @@ function bindTopbar() {
     } finally { busy(null); }
   });
   $('btnPiano').onclick = togglePiano;
+  initVirtualPiano();
   $('btnZoomIn').onclick = () => setZoom(view.pxPerBeat * 1.4);
   $('btnZoomOut').onclick = () => setZoom(view.pxPerBeat / 1.4);
   $('btnMixer').onclick = toggleMixer;
@@ -713,11 +715,11 @@ function bindEditMenu() {
 
 function bindKeys() {
   window.addEventListener('keyup', e => {
-    if (e.target.closest('input,select,textarea') && e.target.type !== 'range') return;
+    if (e.target && e.target.closest && e.target.closest('input,select,textarea') && e.target.type !== 'range') return;
     if (handleTypingKey(e, false)) e.preventDefault();
   });
   window.addEventListener('keydown', e => {
-    if (e.target.closest('input,select,textarea') && e.target.type !== 'range') return;
+    if (e.target && e.target.closest && e.target.closest('input,select,textarea') && e.target.type !== 'range') return;
     if (document.querySelector('dialog[open]')) return;
     const mod = e.ctrlKey || e.metaKey;
     const k = e.key.toLowerCase();
@@ -1170,6 +1172,7 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: '錄音延遲校正…', action: openLatency },
       { label: '外部 MIDI（MIDI Clock 同步、Mackie／HUI 控制介面）…', action: openExtMidiPanel },
       { label: 'MIDI Learn（控制器學習）…', action: () => openMidiLearnPanel() },
+      { label: '虛擬鋼琴（無 MIDI 也能彈）…', action: () => openVirtualPiano() },
       { label: '步進音序器（Step Sequencer）…', action: () => openStepPanel(store.selection.trackId) },
       { label: '琶音器（Arpeggiator）…', action: () => openArpPanel(store.selection.trackId) },
       { label: 'Groove 律動量化…', action: openGroovePanel },
@@ -1262,7 +1265,8 @@ $('btnArranger').onclick = () => toggleArranger();
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
     openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile,
-    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel, openAdvSynthPanel, applyMobileLayout };
+    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel, openAdvSynthPanel, applyMobileLayout,
+    openVirtualPiano, closeVirtualPiano, toggleVirtualPiano, isVirtualPianoOpen };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

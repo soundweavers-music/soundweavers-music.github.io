@@ -2692,3 +2692,84 @@ dialog input[type=checkbox], dialog input[type=radio],
 .daw-mobile .inspector .row { margin: 7px 0; font-size: 13px; }
 .daw-mobile .inspector select, .daw-mobile .inspector input[type=text], .daw-mobile .inspector input[type=number] { min-height: 32px; font-size: 13px; }
 .daw-mobile .ext-body, .daw-mobile .ar-body { max-height: calc(80dvh - 44px); overflow: auto; }
+
+/* ---------- 虛擬鋼琴視窗（可用滑鼠、觸控、電腦鍵盤，不需要 MIDI 硬體） ---------- */
+.vp-panel{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(980px,calc(100vw - 28px));background:var(--bg2,#1c2028);color:var(--tx1,#eee);border:1px solid var(--line2,#39414e);border-radius:16px;box-shadow:0 18px 60px rgba(0,0,0,.55);z-index:138;overflow:hidden;font-family:inherit}
+.vp-head{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line2,#39414e);cursor:grab;user-select:none;touch-action:none}
+.vp-head:active{cursor:grabbing}
+.vp-head b{font-size:15px;white-space:nowrap}
+.vp-sub{font-size:12px;color:var(--tx2,#aeb6c3);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vp-close{margin-left:auto;min-width:32px}
+.vp-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line2,#39414e);font-size:12px}
+.vp-field{display:inline-flex;align-items:center;gap:6px;color:var(--tx2,#aeb6c3);white-space:nowrap}
+.vp-track{max-width:170px;height:28px;border-radius:8px;background:var(--bg3,#252b36);color:var(--tx1,#eee);border:1px solid var(--line2,#39414e);padding:0 6px;font-family:inherit;font-size:12px}
+.vp-vel{width:96px;height:22px;accent-color:var(--accent,#e0a23c)}
+.vp-velv{min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+.vp-range{font-variant-numeric:tabular-nums;font-weight:700;color:var(--tx1,#eee);min-width:60px;text-align:center}
+.vp-bar .tbtn{height:28px;font-size:12px;padding:0 8px}
+.vp-sus.on{background:var(--accent,#e0a23c);color:#1a1408;border-color:transparent}
+.vp-kb{height:180px;padding:10px 12px 12px;background:var(--bg,#141820);overflow:hidden;touch-action:none}
+.vp-kb-in{position:relative;height:100%;user-select:none;-webkit-user-select:none;touch-action:none}
+.vp-key{position:absolute;top:0;box-sizing:border-box;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.vp-w{height:100%;background:linear-gradient(#fbfbf8,#e7e2d6);border:1px solid #9da0a6;border-radius:0 0 6px 6px;z-index:1;box-shadow:inset 0 -4px 0 rgba(0,0,0,.08)}
+.vp-b{height:62%;background:linear-gradient(#3a3f49,#16181d);border:1px solid #08090b;border-radius:0 0 5px 5px;z-index:2;box-shadow:0 3px 4px rgba(0,0,0,.35)}
+.vp-w.on{background:linear-gradient(#ffe6a8,#f2c66d);box-shadow:inset 0 -3px 0 rgba(160,90,0,.25)}
+.vp-b.on{background:linear-gradient(#c8903d,#8f5c18)}
+.vp-note{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:10px;color:#6b6257;pointer-events:none}
+.vp-k{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:10px;font-weight:700;color:#a0522d;background:transparent;border:0;padding:0;pointer-events:none}
+.vp-hint{margin:0;padding:8px 12px 10px;font-size:12px;line-height:1.5;color:var(--tx2,#aeb6c3);background:var(--bg2,#1c2028)}
+
+/* ---------- 手機版優化：兩列資訊列、8 鍵底部導覽、安全區與虛擬鋼琴 ---------- */
+.daw-mobile .topbar{flex-wrap:wrap;overflow:visible;gap:4px 5px;padding:5px 7px;align-items:center}
+.daw-mobile .topbar > .spacer{display:none}
+.daw-mobile .topbar .brand{order:1;flex:1 1 auto;min-width:0;gap:4px}
+.daw-mobile .topbar .brand a.home span{display:none}
+.daw-mobile .topbar .brand .title{min-width:0}
+.daw-mobile .topbar .brand .title input{width:min(34vw,120px);height:30px;font-size:12px}
+.daw-mobile .topbar .menubar{order:2;display:flex;align-items:center;gap:4px;flex:0 0 auto}
+.daw-mobile .topbar .menubar .tbtn{height:34px;min-width:0;padding:0 7px;font-size:11px}
+.daw-mobile .topbar #btnLearn, .daw-mobile .topbar #btnHelp{display:none}
+.daw-mobile .topbar .transport, .daw-mobile .topbar .extras, .daw-mobile .topbar .tb-master, .daw-mobile .topbar .saveinfo{display:none!important}
+.daw-mobile .topbar .views{order:3;display:flex;align-items:center;flex:0 0 auto;margin-left:0;gap:0}
+.daw-mobile .topbar .views .vb{display:none!important}
+.daw-mobile .topbar .views #btnExport{height:34px;padding:0 8px;font-size:11px}
+.daw-mobile .topbar .views #btnExport .k{display:none}
+.daw-mobile .topbar .lcd{order:4;flex:1 0 100%;display:flex;justify-content:space-between;align-items:center;gap:3px;padding:3px 6px;border-radius:10px;min-height:38px}
+.daw-mobile .topbar .lcd .cell{flex:1 1 auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;padding:1px 3px}
+.daw-mobile .topbar .lcd .cell:first-child{flex:1.4 1 auto}
+.daw-mobile .topbar .lcd .lbl{display:block;font-size:8px;line-height:1.1}
+.daw-mobile .topbar .lcd .big,.daw-mobile .topbar .lcd input,.daw-mobile .topbar .lcd select{font-size:13px;height:20px;line-height:20px;padding:0}
+.daw-mobile .topbar .lcd input{width:36px}
+.daw-mobile .topbar .lcd select{width:44px}
+.daw-mobile .arrange{grid-template-columns:124px minmax(0,1fr);--header-w:124px;--ruler-h:28px}
+.daw-mobile .thead{--track-h:64px}
+.daw-mobile .corner .tbtn{height:28px;font-size:10px;padding:0 4px;min-width:0}
+.daw-mobile .mob-bar{grid-template-columns:repeat(8,minmax(0,1fr));width:100vw;box-sizing:border-box;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);height:calc(58px + env(safe-area-inset-bottom))}
+.daw-mobile .mob-btn{min-height:46px;min-width:0;padding:0 1px;font-size:11px;white-space:nowrap}
+.daw-mobile .mob-btn.play,.daw-mobile .mob-btn.rec{font-size:17px}
+.daw-mobile .inspector{bottom:calc(64px + env(safe-area-inset-bottom))}
+.daw-mobile .mob-backdrop.on{inset:0 0 calc(58px + env(safe-area-inset-bottom)) 0}
+.daw-mobile .mixer,.daw-mobile .pianoroll,.daw-mobile .master-panel{bottom:calc(58px + env(safe-area-inset-bottom));max-height:60dvh}
+.daw-mobile [id$="Panel"], .daw-mobile .ext-panel, .daw-mobile .ar-panel, .daw-mobile .adv-panel, .daw-mobile .warp-panel, .daw-mobile .take-panel, .daw-mobile .zy-dlg, .daw-mobile dialog{bottom:calc(58px + env(safe-area-inset-bottom))!important;max-height:76dvh!important}
+.daw-mobile dialog{top:50%!important;bottom:auto!important}
+.daw-mobile .vp-panel{left:6px!important;right:6px!important;top:auto!important;bottom:calc(66px + env(safe-area-inset-bottom))!important;width:auto!important;max-width:none!important;max-height:62dvh!important;transform:none!important;border-radius:16px 16px 12px 12px!important;z-index:140!important;overflow:auto!important;box-shadow:0 -8px 30px rgba(0,0,0,.5)}
+.daw-mobile .vp-head{cursor:default;padding:8px 10px;touch-action:auto}
+.daw-mobile .vp-head b{font-size:14px}
+.daw-mobile .vp-sub{display:none}
+.daw-mobile .vp-bar{gap:6px;padding:7px 10px}
+.daw-mobile .vp-bar .tbtn{height:32px;padding:0 8px;font-size:12px}
+.daw-mobile .vp-track{height:32px;max-width:112px;font-size:12px}
+.daw-mobile .vp-vel{width:72px;height:26px}
+.daw-mobile .vp-kb{height:148px;padding:8px 8px 10px}
+.daw-mobile .vp-hint{font-size:11px;padding:6px 10px 8px}
+body.vp-open .load-panel{display:none!important}
+.daw-mobile .thead{grid-template-columns:minmax(0,1fr);gap:0;padding:4px 4px 4px 7px}
+.daw-mobile .thead .color, .daw-mobile .thead .num, .daw-mobile .thead .tico{display:none}
+.daw-mobile .thead .body{gap:3px;width:100%;min-width:0}
+.daw-mobile .thead .nrow{gap:2px}
+.daw-mobile .thead .name{font-size:11px;padding:0 2px;text-overflow:ellipsis}
+.daw-mobile .thead .inst{display:none}
+.daw-mobile .thead .ctrls{gap:2px;flex-wrap:nowrap}
+.daw-mobile .thead .mini{min-width:22px;min-height:22px;padding:0;font-size:10px}
+.daw-mobile .thead .vol{min-width:0;height:10px;flex:1 1 24px}
+.daw-mobile .thead .tmeter{display:none}

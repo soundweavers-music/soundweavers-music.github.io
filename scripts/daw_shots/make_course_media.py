@@ -245,6 +245,7 @@ CURSOR_JS = r"""
     cur.innerHTML='<svg viewBox="0 0 26 30"><path d="M4 2 L4 24 L10 18 L14 27 L18.5 25 L13.5 16.2 L21.5 16.2 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>';
     w.appendChild(rip); w.appendChild(cur); (document.body||document.documentElement).appendChild(w);
     window.__curWrap=w; window.__curEl=cur; window.__ripEl=rip;
+    cur.style.transform='translate('+Math.round(window.innerWidth*0.62)+'px,'+Math.round(window.innerHeight*0.38)+'px)';
   }
   function move(target, click){
     try{

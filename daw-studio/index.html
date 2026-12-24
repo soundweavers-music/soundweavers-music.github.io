@@ -41,7 +41,7 @@
         <input id="projName" type="text" value="未命名專案" maxlength="60" aria-label="專案名稱">
       </div>
     </div>
-    <div class="group">
+    <div class="group menubar">
       <button class="tbtn ghost" id="btnFile" title="檔案：新專案、開啟、儲存、匯入">檔案 ▾</button>
       <button class="tbtn ghost" id="btnEdit" title="編輯：復原、剪下、複製、貼上、刪除、全選">編輯 ▾</button>
       <button class="tbtn ghost" id="btnSettings" title="設定：音訊裝置、MIDI、錄音延遲、音色庫、配色">設定 ▾<span class="bank-badge" id="bankBadge"></span></button>
@@ -72,7 +72,7 @@
       <div class="cell"><span class="lbl">速度</span><input id="bpm" type="number" min="30" max="300" step="1" value="120" aria-label="BPM"></div>
       <div class="cell"><span class="lbl">拍號</span><select id="sig" aria-label="拍號"><option>2/4</option><option>3/4</option><option selected>4/4</option><option>5/4</option><option>6/4</option><option>7/4</option></select></div>
     </div>
-    <div class="group">
+    <div class="group extras">
       <button class="tbtn metro stack" id="btnMetro" title="節拍器 (K)"><svg viewBox="0 0 16 16"><path d="M6 1h4l3 14H3zm1.6 2L5.5 13h5L8.4 3zM8 6l4-3 .6.8L8.6 7z"/></svg><kbd class="k">K</kbd></button>
       <button class="tbtn countin" id="btnCountIn" title="錄音前預備一小節">1234</button>
       <button class="tbtn snap" id="btnSnap" title="對齊格線 (G)">對齊<kbd class="k">G</kbd></button>
@@ -87,10 +87,11 @@
     </div>
     <div class="spacer"></div>
     <span class="saveinfo" id="saveInfo"></span>
-    <div class="group">
+    <div class="group views">
       <button class="tbtn ghost vb" id="btnInspector" title="檢閱器 (I)"><i>☰</i><span>檢閱器</span><kbd class="k">I</kbd></button>
       <button class="tbtn ghost vb" id="btnMixer" title="混音台 (X)"><i>⫼</i><span>混音台</span><kbd class="k">X</kbd></button>
       <button class="tbtn ghost vb" id="btnPiano" title="鋼琴捲簾 (P)：編輯選取的 MIDI 片段"><i>♪</i><span>鋼琴捲簾</span><kbd class="k">P</kbd></button>
+      <button class="tbtn ghost vb" id="btnVPiano" title="虛擬鋼琴：沒有 MIDI 鍵盤也能用滑鼠、觸控或電腦鍵盤彈奏"><i>🎹</i><span>虛擬鋼琴</span></button>
       <button class="tbtn ghost vb" id="btnMaster" title="母帶處理與響度表 (Shift+M)"><i>◎</i><span>母帶</span><kbd class="k">⇧M</kbd></button>
       <button class="tbtn ghost vb" id="btnArranger" title="自動伴奏電子琴：左手和弦、段落與過門"><i>♫</i><span>伴奏</span></button>
       <button class="tbtn ghost vb" id="btnAI" title="智慧編曲：旋律自動配和弦、依和弦軌一鍵編成整首伴奏 MIDI"><i>✦</i><span>智慧編曲</span></button>

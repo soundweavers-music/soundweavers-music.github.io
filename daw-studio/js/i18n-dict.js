@@ -3757,7 +3757,22 @@ export const EN = {
  "（波表／顆粒／模組矩陣）": "(wavetable / granular / mod matrix)",
  "＋ 新增調變": "+ Add modulation",
  "更多": "More",
- "檢閱": "Inspector"
+ "檢閱": "Inspector",
+ "沒有 MIDI 鍵盤也能用滑鼠、觸控或電腦鍵盤彈奏": "Play with mouse, touch or computer keyboard even without a MIDI keyboard",
+ "虛擬鋼琴視窗": "Virtual piano window",
+ "關閉虛擬鋼琴": "Close virtual piano",
+ "選擇要彈奏的 MIDI 軌": "Choose the MIDI track to play",
+ "降低八度": "Octave down",
+ "提高八度": "Octave up",
+ "延音（Space）：手放開後聲音繼續留著": "Sustain (Space): notes keep ringing after you let go",
+ "全部放開": "All notes off",
+ "虛擬鋼琴鍵盤": "Virtual piano keyboard",
+ "點琴鍵越下方越大聲；電腦鍵盤 A–; 白鍵、W E T Y U O P 黑鍵、Z／X 換八度、Space 延音開關。沒有 MIDI 鍵盤也能直接彈目前 MIDI 軌的音色。": "Press lower on a key to play louder; computer keys A–; are white keys, W E T Y U O P black keys, Z/X shift octave, Space toggles sustain. Play the current MIDI track sound without a MIDI keyboard.",
+ "請先新增一條 MIDI 軌": "Add a MIDI track first",
+ "虛擬鋼琴（無 MIDI 也能彈）…": "Virtual piano (works without MIDI)…",
+ "琴鍵": "Keys",
+ "虛擬鋼琴：沒有 MIDI 也能彈": "Virtual piano: play without MIDI",
+ "虛擬鋼琴：沒有 MIDI 鍵盤也能用滑鼠、觸控或電腦鍵盤彈奏": "Virtual piano: play with mouse, touch or computer keyboard without a MIDI keyboard"
 };
 export const JA = {
  "樂團感：八分音貝斯、強力和弦，副歌開疊音鈸。": "バンド感：8分音符ベース、パワーコード、サビでクラッシュシンバル。",
@@ -7517,5 +7532,20 @@ export const JA = {
  "（波表／顆粒／模組矩陣）": "（Wavetable／Granular／モッド マトリクス）",
  "＋ 新增調變": "＋ モジュレーションを追加",
  "更多": "その他",
- "檢閱": "インスペクター"
+ "檢閱": "インスペクター",
+ "沒有 MIDI 鍵盤也能用滑鼠、觸控或電腦鍵盤彈奏": "MIDIキーボードがなくてもマウス・タッチ・パソコンキーボードで演奏できます",
+ "虛擬鋼琴視窗": "バーチャルピアノウィンドウ",
+ "關閉虛擬鋼琴": "バーチャルピアノを閉じる",
+ "選擇要彈奏的 MIDI 軌": "演奏するMIDIトラックを選択",
+ "降低八度": "1オクターブ下げる",
+ "提高八度": "1オクターブ上げる",
+ "延音（Space）：手放開後聲音繼續留著": "サステイン（Space）：指を離しても音が残ります",
+ "全部放開": "すべての音を止める",
+ "虛擬鋼琴鍵盤": "バーチャルピアノ鍵盤",
+ "點琴鍵越下方越大聲；電腦鍵盤 A–; 白鍵、W E T Y U O P 黑鍵、Z／X 換八度、Space 延音開關。沒有 MIDI 鍵盤也能直接彈目前 MIDI 軌的音色。": "鍵盤の下の方を押すほど強く鳴ります。パソコンキーボードの A–; が白鍵、W E T Y U O P が黒鍵、Z／X でオクターブ切替、Space でサステイン切替。MIDIキーボードがなくても現在のMIDIトラックの音色を直接演奏できます。",
+ "請先新增一條 MIDI 軌": "先にMIDIトラックを追加してください",
+ "虛擬鋼琴（無 MIDI 也能彈）…": "バーチャルピアノ（MIDIなしでも演奏）…",
+ "琴鍵": "鍵盤",
+ "虛擬鋼琴：沒有 MIDI 也能彈": "バーチャルピアノ：MIDIなしでも演奏",
+ "虛擬鋼琴：沒有 MIDI 鍵盤也能用滑鼠、觸控或電腦鍵盤彈奏": "バーチャルピアノ：MIDIキーボードがなくてもマウス・タッチ・パソコンキーボードで演奏"
 };

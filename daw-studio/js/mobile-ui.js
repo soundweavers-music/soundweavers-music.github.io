@@ -13,6 +13,10 @@ function clickBtn(id) {
   if (el) el.click();
 }
 
+function closeVP() {
+  if (document.getElementById('vpPanel')) window.__daw?.closeVirtualPiano?.();
+}
+
 function ensureBar() {
   if (bar) return bar;
   bar = document.createElement('nav');
@@ -24,6 +28,7 @@ function ensureBar() {
     <button type="button" class="mob-btn rec" data-act="rec" title="錄音">●</button>
     <button type="button" class="mob-btn" data-act="mixer" title="混音台">混音</button>
     <button type="button" class="mob-btn" data-act="piano" title="鋼琴捲簾">鋼琴</button>
+    <button type="button" class="mob-btn" data-act="keys" title="虛擬鋼琴：沒有 MIDI 也能彈">琴鍵</button>
     <button type="button" class="mob-btn" data-act="inspector" title="檢閱器">檢閱</button>
     <button type="button" class="mob-btn" data-act="more" title="設定與更多">更多</button>`;
   document.body.appendChild(bar);
@@ -34,19 +39,22 @@ function ensureBar() {
     if (act === 'home') clickBtn('btnHome');
     else if (act === 'play') clickBtn('btnPlay');
     else if (act === 'rec') clickBtn('btnRec');
-    else if (act === 'mixer') { toggleInspector(false); clickBtn('btnMixer'); }
-    else if (act === 'piano') { toggleInspector(false); clickBtn('btnPiano'); }
-    else if (act === 'inspector') toggleInspector();
-    else if (act === 'more') { toggleInspector(false); clickBtn('btnSettings'); }
+    else if (act === 'mixer') { toggleInspector(false); clickBtn('btnMixer'); closeVP(); }
+    else if (act === 'piano') { toggleInspector(false); clickBtn('btnPiano'); closeVP(); }
+    else if (act === 'keys') { toggleInspector(false); window.__daw?.toggleVirtualPiano?.(); sync(); }
+    else if (act === 'inspector') { closeVP(); toggleInspector(); }
+    else if (act === 'more') { toggleInspector(false); clickBtn('btnSettings'); closeVP(); }
   });
-  // 更新播放／錄音按鈕狀態
+  // 更新播放／錄音／虛擬鋼琴按鈕狀態
   const sync = () => {
     if (!bar) return;
     const play = bar.querySelector('[data-act=play]');
     const rec = bar.querySelector('[data-act=rec]');
+    const keys = bar.querySelector('[data-act=keys]');
     const eng = window.__daw?.engine;
     if (play) play.textContent = eng?.playing ? '⏸' : '▶';
     if (rec) rec.classList.toggle('on', !!document.getElementById('btnRec')?.classList.contains('on'));
+    if (keys) keys.classList.toggle('on', !!document.getElementById('vpPanel'));
   };
   setInterval(sync, 350);
   // 共用事件通知（main.js 的 store 也會觸發）

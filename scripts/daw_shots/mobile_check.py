@@ -35,7 +35,7 @@ JS = r"""
     const bar = document.querySelector('.mob-bar');
     const btns = bar ? [...bar.querySelectorAll('.mob-btn')] : [];
     const barRect = bar ? bar.getBoundingClientRect() : null;
-    ok('bottom navigation bar visible with 7 touch buttons', !!bar && getComputedStyle(bar).display === 'grid' && btns.length === 7 && barRect.bottom <= window.innerHeight + 1 && barRect.top >= window.innerHeight - 70);
+    ok('bottom navigation bar visible with 8 touch buttons', !!bar && getComputedStyle(bar).display === 'grid' && btns.length === 8 && barRect.bottom <= window.innerHeight + 1 && barRect.top >= window.innerHeight - 70);
     ok('mobile touch targets >= 40px high', btns.every(b => b.getBoundingClientRect().height >= 40) && [...document.querySelectorAll('.topbar .tbtn')].slice(0, 3).every(b => b.getBoundingClientRect().height >= 34));
     ok('page has no horizontal overflow', document.documentElement.scrollWidth <= window.innerWidth + 2, `${document.documentElement.scrollWidth}/${window.innerWidth}`);
     // 檢閱器抽屜

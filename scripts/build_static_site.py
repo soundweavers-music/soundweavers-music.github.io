@@ -1131,7 +1131,7 @@ def build_index(instruments):
           </a>
           <a class="featured-card" href="{resolve_url(index_path, '/tools/daw/')}" style="background:linear-gradient(135deg,#1f2937,#111827);border:1px solid #374151;color:#e5e7eb;">
             <strong>🎚️ 織音AI線上編曲製作</strong>
-            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／速度地圖／取樣器與 Scala .kbm 微分音（16 種世界取樣）／進階合成器（波表／顆粒／模組矩陣）／音訊轉 MIDI／步進音序器／琶音器／Groove 量化／循環素材庫／IR 卷積／外部 MIDI（Clock／MTC／MIDI Learn）；AI 混音健檢、Podcast／有聲書模式、SRT／VTT 字幕、可存專案與輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject；手機觸控版面與中／英／日介面，音檔不會上傳雲端</span>
+            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／速度地圖／取樣器與 Scala .kbm 微分音（16 種世界取樣）／進階合成器（波表／顆粒／模組矩陣）／虛擬鋼琴（無 MIDI 也能用滑鼠、觸控、電腦鍵盤彈）／音訊轉 MIDI／步進音序器／琶音器／Groove 量化／循環素材庫／IR 卷積／外部 MIDI（Clock／MTC／MIDI Learn）；AI 混音健檢、Podcast／有聲書模式、SRT／VTT 字幕、可存專案與輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject；手機觸控版面與中／英／日介面，音檔不會上傳雲端</span>
           </a>
         </div>
       </section>
@@ -4144,7 +4144,7 @@ def build_daw_tool():
             ("混音、母帶與自動化", ["去除呼吸聲", "每一軌的移調", "裝置設定", "混音台", "母帶與專輯（批次）", "自動化"]),
             ("編曲與人聲工具", ["和弦軌", "段落軌", "智慧編曲", "智慧混音", "AI 作曲（ACE-Step 1.5）", "人聲修音", "殘響（Reverb）", "立體聲寬度（Stereo Width）", "人聲和聲（Harmony）", "升降音（轉調）", "人聲／伴奏分離"]),
             ("母帶、輸出與工作流", ["母帶", "自動伴奏電子琴", "專輯母帶（批次處理）", "輸出", "資料夾、VCA 與任意 Bus 路由", "Take Lanes／多軌循環錄音與 Comping", "Audio Warp 時間標記", "AI 音訊修復（本機）"]),
-            ("音源、MIDI 與製作工具", ["取樣器、世界樂器取樣庫與 Scala 微分音", "進階合成器（波表／顆粒／模組矩陣）", "手機觸控版面與日文介面", "IR 卷積殘響", "外部 MIDI：MIDI Clock 同步與 Mackie／HUI", "MIDI Learn 與外部 MIDI 輸出", "循環素材庫（Loops）", "Podcast／有聲書模式", "音訊轉 MIDI（旋律／貝斯／鼓組／和弦）", "MIDI 產生工具：步進音序器、琶音器、Groove 量化", "AI 混音健檢", "自動暫存版本、最近專案與效能監控"]),
+            ("音源、MIDI 與製作工具", ["取樣器、世界樂器取樣庫與 Scala 微分音", "進階合成器（波表／顆粒／模組矩陣）", "手機觸控版面與日文介面", "虛擬鋼琴（沒有 MIDI 也能彈）", "IR 卷積殘響", "外部 MIDI：MIDI Clock 同步與 Mackie／HUI", "MIDI Learn 與外部 MIDI 輸出", "循環素材庫（Loops）", "Podcast／有聲書模式", "音訊轉 MIDI（旋律／貝斯／鼓組／和弦）", "MIDI 產生工具：步進音序器、琶音器、Groove 量化", "AI 混音健檢", "自動暫存版本、最近專案與效能監控"]),
             ("影片、專案與附錄", ["影片、文字與字幕", "影像編輯：濾鏡、調色、轉場、淡入淡出", "從「自動抓和弦」帶東西進來", "專案檔", "快捷鍵", "常見問題", "授權與致謝", "站上內建的音色庫與授權"]),
         ]
         by_title = {}
