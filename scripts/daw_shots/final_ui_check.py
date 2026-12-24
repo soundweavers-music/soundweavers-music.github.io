@@ -38,15 +38,18 @@ JS = r"""
     // ---- 新按鈕與對話框選項 ----
     ok('folder button in arrange corner', !!document.getElementById('btnAddFolder'));
     ok('export dialog has CUE/DDP/AAF/DAWproject', ['cue', 'ddp', 'aaf', 'dawproject'].every(v => !!document.querySelector('#dlgExport option[value="' + v + '"]')));
+    ok('export dialog has M4A/AAC option', !!document.querySelector('#dlgExport option[value="m4a"]'));
     ok('interchange import input present', !!document.getElementById('fileInterchange'));
     $('btnFile').click(); await sleep(50);
     let fileMenuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
     ok('file menu has import exchange format', fileMenuTxt.includes('匯入交換格式'));
+    ok('file menu has autosave version history', fileMenuTxt.includes('復原自動暫存版本'));
     closeMenu(); await sleep(30);
     // settings menu items
     $('btnSettings').click(); await sleep(50);
     let menuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
     ok('settings menu has external MIDI + Scala', menuTxt.includes('外部 MIDI') && menuTxt.includes('微分音律制'));
+    ok('settings menu has MIDI Learn / sequencer / arp / groove / mix audit / perf', menuTxt.includes('MIDI Learn') && menuTxt.includes('步進音序器') && menuTxt.includes('琶音器') && menuTxt.includes('Groove') && menuTxt.includes('AI 混音健檢') && menuTxt.includes('效能監控'));
     closeMenu(); await sleep(30);
 
     // ---- 資料夾（VCA）＋指派子軌道＋收合 ----
@@ -102,6 +105,8 @@ JS = r"""
       const psel = document.querySelector('.sp-preset');
       psel.value = 'bowl'; psel.dispatchEvent(new Event('change')); await sleep(100);
       ok('sampler preset switches zone', midiTrack.sampler && midiTrack.sampler.preset === 'bowl' && midiTrack.sampler.zones.some(z => z.preset === 'bowl'));
+      ok('sampler zone has velocity layers / round robin / reverse', !!document.querySelector('.sp-zone .z-vlo') && !!document.querySelector('.sp-zone .z-vhi') && !!document.querySelector('.sp-zone .z-rr') && !!document.querySelector('.sp-zone .z-rev'));
+      ok('MIDI track inspector has external MIDI out section', !!document.querySelector('.midi-out-sec .mo-port') && !!document.querySelector('.midi-out-sec .mo-ch') && document.querySelectorAll('.midi-out-sec .mo-ch option').length === 16);
 
       // ---- MPE / MIDI2 / tuning 介面 ----
       ok('MPE/MIDI2 section in inspector', !!document.querySelector('.midi-ext-sec') && !!document.querySelector('.midi-ext-sec .mpe-on'));
@@ -161,6 +166,41 @@ JS = r"""
     window.__daw.openTakePanel(takeTrack.id); await sleep(120);
     ok('take lanes panel opens with rows/comp tools', !!document.querySelector('.take-panel .take-row') && document.querySelectorAll('.take-panel .take-row').length === 2 && !!document.querySelector('.take-panel .take-comp'));
     document.querySelector('.take-panel .take-x').click(); await sleep(40);
+
+    // ---- 第三批：MIDI Learn / 音序器 / 琶音 / 律動 / 音轉 MIDI / 切片 / 健檢 / 效能 / 自動暫存歷史 ----
+    window.__daw.openMidiLearnPanel(); await sleep(90);
+    const mlp = document.querySelector('.ml-panel');
+    ok('MIDI Learn panel opens with target list', !!mlp && mlp.querySelectorAll('.ml-target option').length > 1 && !!mlp.querySelector('.ml-learn'));
+    window.__daw.openMidiLearnPanel(); await sleep(40);
+    window.__daw.openStepPanel(midiTrack && midiTrack.id); await sleep(90);
+    ok('step sequencer panel opens with 16 steps', document.querySelectorAll('.pt-step').length === 16 && !!document.querySelector('.pt-go'));
+    document.querySelector('.pt-x').click(); await sleep(40);
+    window.__daw.openArpPanel(midiTrack && midiTrack.id); await sleep(90);
+    ok('arpeggiator panel opens with quality/pattern', !!document.querySelector('.pt-quality') && document.querySelectorAll('.pt-pattern option').length >= 6 && !!document.querySelector('.pt-go'));
+    document.querySelector('.pt-x').click(); await sleep(40);
+    window.__daw.openGroovePanel(); await sleep(90);
+    ok('groove quantize panel opens with templates', document.querySelectorAll('.pt-groove option').length >= 8 && !!document.querySelector('.pt-apply'));
+    document.querySelector('.pt-x').click(); await sleep(40);
+    const uiClipId = (takeTrack.clips[0] && takeTrack.clips[0].id) || clipForPanel.id;
+    window.__daw.openAudioToMidiPanel(uiClipId); await sleep(100);
+    ok('audio-to-MIDI panel opens with 4 modes', document.querySelectorAll('.am-panel .am-mode option').length === 4 && !!document.querySelector('.am-panel .am-run'));
+    document.querySelector('.am-x').click(); await sleep(40);
+    window.__daw.openSlicePanel(uiClipId); await sleep(100);
+    ok('Slice to MIDI panel opens with count/mode', !!document.querySelector('.sl-panel .sl-mode') && !!document.querySelector('.sl-panel .sl-count') && !!document.querySelector('.sl-panel .sl-run'));
+    document.querySelector('.sl-x').click(); await sleep(40);
+    window.__daw.openMixAuditPanel(); await sleep(100);
+    ok('AI mix audit panel opens', !!document.querySelector('.ma-panel') && !!document.querySelector('.ma-panel .ma-status'));
+    for (let i = 0; i < 80 && document.querySelector('.ma-status') && document.querySelector('.ma-status').textContent.includes('正在分析'); i++) await sleep(100);
+    const maStat = (document.querySelector('.ma-status') || {}).textContent || '';
+    ok('AI mix audit finishes with score or stats', maStat.includes('分數') || maStat.includes('失敗'), maStat);
+    if (document.querySelector('.ma-panel .ma-x')) document.querySelector('.ma-panel .ma-x').click();
+    await sleep(40);
+    window.__daw.openPerfPanel(); await sleep(120);
+    ok('performance panel shows live metrics', !!document.getElementById('perfPanel') && document.querySelectorAll('#perfPanel .perf-grid > div').length >= 6 && !!document.querySelector('#perfPanel .perf-warn'));
+    document.querySelector('#perfPanel .perf-x').click(); await sleep(40);
+    window.__daw.openAutosaveHistoryPanel(); await sleep(120);
+    ok('autosave history panel opens', !!document.getElementById('autoHistPanel') && !!document.querySelector('#autoHistPanel .ext-body'));
+    document.querySelector('#autoHistPanel .ah-x').click(); await sleep(40);
 
     // ---- 還原示範專案狀態 ----
     st.project.tracks = JSON.parse(savedTracks);

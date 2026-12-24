@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- connect-src 'self'：這個頁面只能讀取本站自己的程式檔（AI 模型的執行引擎），不能連到任何其他伺服器；本站是純靜態網站，沒有接收上傳的地方 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>織音AI線上編曲製作 — 免安裝、不上傳的瀏覽器 DAW</title>
-<meta name="description" content="在瀏覽器裡多軌錄音、編曲、混音與輸出。16 軌起跳、可錄音、讀取本機音檔、儲存專案；所有音訊只在你的電腦上處理，不會上傳到雲端。">
+<!-- connect-src 'self' + Hugging Face：這個頁面只能讀取本站自己的程式檔，以及從 Hugging Face 下載 AI 模型（只下載、不上傳；GitHub Release 沒有 CORS，網頁不能直接下載，所以模型放 HF）。其他伺服器一律擋下；本站是純靜態網站，沒有接收上傳的地方 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.hf.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>織音AI線上編曲製作 — 免費、免登入的線上 DAW（免安裝）</title>
+<meta name="description" content="免費、免登入的線上編曲軟體（DAW）：多軌錄音、MIDI 編曲、混音與母帶輸出全在瀏覽器完成，不用下載安裝、音檔不會上傳。內建 232 種音色、智慧編曲與混音、自動伴奏、人聲分離與修音，開網頁就能開始寫歌。">
+<meta name="keywords" content="免費編曲軟體,免費DAW,免登入DAW,免註冊,免安裝,不用下載,線上編曲,瀏覽器編曲,線上音樂製作,多軌錄音,混音,母帶,自動伴奏,人聲分離,修音,織音AI">
+<meta property="og:site_name" content="世界聲音">
+<meta property="og:type" content="website">
+<meta property="og:title" content="織音AI線上編曲製作 — 免費、免登入的線上 DAW（免安裝）">
+<meta property="og:description" content="免費、免登入的線上編曲軟體（DAW）：多軌錄音、編曲、混音與輸出都在瀏覽器完成，不用下載安裝，音檔不會上傳。內建 232 種音色、智慧編曲與混音、自動伴奏、人聲分離與修音。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="織音AI線上編曲製作 — 免費、免登入的線上 DAW">
+<meta name="twitter:description" content="免費、免登入的線上編曲軟體：多軌錄音、編曲、混音與輸出都在瀏覽器完成，不用下載安裝，音檔不會上傳。">
 <!--CANONICAL-->
+<!--DAW_SEO-->
 <link rel="icon" href="../assets/brand/favicon.png" type="image/png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171a21">
 <link rel="stylesheet" href="daw.css">
 <script src="_shot-errors.js"></script>
 <script src="_shot-theme.js"></script>
@@ -23,7 +34,6 @@
   <link id="builtinBank" rel="alternate" type="application/x-soundfont" href="../assets/daw-bank/builtin-gm.sf2">
 </head>
 <body>
-<img src="/__SLOW__/shot.png" alt="" style="position:fixed;width:1px;height:1px;opacity:0">
 <div class="app" id="app">
   <header class="topbar">
     <div class="brand">
@@ -86,6 +96,7 @@
       <button class="tbtn ghost vb" id="btnMaster" title="母帶處理與響度表 (Shift+M)"><i>◎</i><span>母帶</span><kbd class="k">⇧M</kbd></button>
       <button class="tbtn ghost vb" id="btnArranger" title="自動伴奏電子琴：左手和弦、段落與過門"><i>♫</i><span>伴奏</span></button>
       <button class="tbtn ghost vb" id="btnAI" title="智慧編曲：旋律自動配和弦、依和弦軌一鍵編成整首伴奏 MIDI"><i>✦</i><span>智慧編曲</span></button>
+      <button class="tbtn ghost vb" id="btnAceStep" title="AI 作曲：用文字描述風格、寫好歌詞，AI 產生一整首有人聲的歌，放進新軌道（ACE-Step 1.5，在你的電腦上算）"><i>✧</i><span>AI 作曲</span></button>
       <button class="tbtn ghost vb" id="btnSmartMix" title="智慧混音：先問你幾個偏好，再分析每一軌的頻譜、噪聲與呼吸聲，算出 EQ、壓縮、空間與音量"><i>◈</i><span>智慧混音</span></button>
       <button class="tbtn ghost vb" id="btnAlbum" title="專輯母帶：批次處理多首歌（母帶、統一響度、淡入淡出）"><i>◫</i><span>專輯</span></button>
       <button class="tbtn ghost vb" id="btnPreview" title="預覽：影片、文字與字幕畫面 (V)"><i>▷</i><span>預覽</span><kbd class="k">V</kbd></button>
@@ -119,6 +130,19 @@
     </section>
   </div>
 
+  <div class="mixer-bar hidden" id="mixerBar">
+    <span class="mb-title">混音快照</span>
+    <select id="mixSnapSel" class="tbtn ghost" aria-label="混音快照"><option value="">— 選擇快照 —</option></select>
+    <button class="tbtn ghost" id="mixSnapSave" title="把目前所有軌道的混音設定存成快照（可用 Ctrl+Z 復原）">＋ 存快照</button>
+    <button class="tbtn ghost" id="mixSnapApply" title="套用選取的混音快照">套用</button>
+    <button class="tbtn ghost" id="mixSnapDel" title="刪除選取的混音快照">刪除</button>
+    <span class="mb-sep"></span>
+    <span class="mb-title">A/B 全域比對</span>
+    <button class="tbtn ghost" id="abSaveA" title="把目前混音存到 A">存到 A</button>
+    <button class="tbtn ghost" id="abSaveB" title="把目前混音存到 B">存到 B</button>
+    <button class="tbtn ghost" id="abSwap" title="切換 A/B 並套用另一個混音">A/B 切換</button>
+    <span id="abState" class="mb-state">尚未存 A/B</span>
+  </div>
   <section class="mixer hidden" id="mixer"></section>
   <section class="pianoroll hidden" id="pianoroll"></section>
   <section class="master-panel hidden" id="masterPanel"></section>
@@ -143,10 +167,16 @@
       <label class="f">格式
         <select name="format">
           <option value="wav">WAV（無損，最通用）</option>
+          <option value="aiff">AIFF（無損 PCM，Mac／專業交換）</option>
           <option value="flac">FLAC（無損，約小 30–50%）</option>
           <option value="mp3">MP3（有損，檔案最小）</option>
+          <option value="m4a">M4A／AAC（有損，Apple／網路通用）</option>
           <option value="mp4">影片 MP4（H.264 + AAC，含時間軸上的影片、文字與字幕）</option>
           <option value="mid">MIDI（.mid，只含 MIDI 軌的音符）</option>
+          <option value="cue">CUE＋WAV（.zip，CD 曲目表＋混音 WAV）</option>
+          <option value="ddp">DDP 2.00 交換包（.zip，描述檔＋IMAGE.DAT）</option>
+          <option value="aaf">AAF 交換包（.aaf／ZIP，AAF XML＋EDL＋分軌 WAV）</option>
+          <option value="dawproject">DAWproject（.dawproject／ZIP，project.xml＋audio）</option>
         </select>
       </label>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
@@ -161,10 +191,11 @@
         </label>
       </div>
       <label class="f">範圍
-        <select name="range"><option value="all">整個專案（到最後一個片段）</option><option value="loop">循環區間</option></select>
+        <select name="range"><option value="all">整個專案（到最後一個片段）</option><option value="loop">循環區間</option><option value="selection">選取片段範圍</option></select>
       </label>
       <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="normalize"> 峰值正規化到 −1 dBFS（只用於整首混音；母帶開啟時不需要）</label>
       <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="stemMaster"> 分軌也套用母帶處理（一般不建議：分軌要交給別人混音時應該保持原樣）</label>
+      <label style="display:flex;gap:8px;align-items:center;color:var(--tx1)"><input type="checkbox" name="stemDry"> 分軌輸出乾聲（不套用插入效果器與 Send，保留音量與聲像，可另輸出濕聲做乾／濕分離）</label>
       <p class="note" id="exportNote"></p>
     </div>
     <footer><button class="tbtn ghost" value="cancel">取消</button><button class="tbtn primary" value="ok" id="exportGo">開始輸出</button></footer>
@@ -291,6 +322,7 @@
 <input type="file" id="fileVideo" accept="video/*,.mp4,.m4v,.webm,.mov" multiple hidden>
 <input type="file" id="fileChords" accept=".json,.zychords,application/json" hidden>
 <input type="file" id="fileMidi" accept=".mid,.midi,audio/midi" hidden>
+<input type="file" id="fileInterchange" accept=".dawproject,.aaf,.zip,application/zip" hidden>
 <input type="file" id="fileSf2" accept=".sf2" multiple hidden>
 <div id="toast" role="status" aria-live="polite"></div>
 <div class="busy" id="busy"><div id="busyText">處理中…</div><div class="busy-bar" id="busyBar" hidden><i id="busyFill"></i></div><div class="busy-eta" id="busyEta"></div></div>

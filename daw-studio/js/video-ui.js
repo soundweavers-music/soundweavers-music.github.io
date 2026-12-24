@@ -7,6 +7,7 @@ import {
 } from './video.js';
 import { engine } from './engine.js';
 import { toast } from './util.js';
+import { importSubtitles, exportSubtitles } from './subtitles.js';
 
 const $ = id => document.getElementById(id);
 let panel = null, body = null, tab = 'filter', shownClipId = null;
@@ -43,6 +44,9 @@ export function initVideoPanel() {
       </div>
       <span class="vp-name" id="vpName"></span>
       <span class="spacer"></span>
+      <button class="tbtn ghost" id="vpSubIn" title="匯入 SRT／WebVTT 字幕到字幕軌">匯入字幕</button>
+      <button class="tbtn ghost" id="vpSubSrt" title="匯出 SRT 字幕">SRT</button>
+      <button class="tbtn ghost" id="vpSubVtt" title="匯出 WebVTT 字幕">VTT</button>
       <button class="tbtn ghost" id="vpPrev" title="開啟／關閉預覽視窗">預覽</button>
       <button class="tbtn ghost" id="vpClose" title="關閉">✕</button>
     </div>
@@ -54,6 +58,22 @@ export function initVideoPanel() {
   });
   panel.querySelector('#vpClose').onclick = () => toggleVideoPanel(false);
   panel.querySelector('#vpPrev').onclick = () => store.emit('toggle-preview', {});
+  // 字幕 SRT／VTT 匯入匯出
+  const subInput = document.createElement('input');
+  subInput.type = 'file'; subInput.accept = '.srt,.vtt,text/vtt,application/x-subrip'; subInput.hidden = true;
+  panel.appendChild(subInput);
+  panel.querySelector('#vpSubIn').onclick = () => subInput.click();
+  subInput.onchange = async () => {
+    const f = subInput.files?.[0]; subInput.value = '';
+    if (!f) return;
+    try {
+      const res = importSubtitles(await f.text());
+      toast(`已匯入 ${res.cues} 條字幕到「${res.track.name}」`);
+      render();
+    } catch (e) { toast('字幕匯入失敗：' + e.message, 'error'); }
+  };
+  panel.querySelector('#vpSubSrt').onclick = () => exportSubtitles('srt');
+  panel.querySelector('#vpSubVtt').onclick = () => exportSubtitles('vtt');
   store.on('change', () => { if (videoPanelOpen()) render(true); });
   store.on('select', () => { if (videoPanelOpen()) render(); });
 }

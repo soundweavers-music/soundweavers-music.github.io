@@ -133,10 +133,59 @@ export function bufferForZone(ctx, zone, buffers) {
   return null;
 }
 
-export function zoneForMidi(sampler, midi) {
+// 依 zone 的切片範圍與反向設定，回傳實際播放的 buffer（有快取）
+const sliceCache = new WeakMap();
+function zonePlaybackBuffer(ctx, zone, buffers) {
+  const raw = bufferForZone(ctx, zone, buffers);
+  if (!raw) return null;
+  const start = Math.max(0, zone.start || 0);
+  const dur = zone.duration != null ? Math.max(0.01, Math.min(zone.duration, raw.duration - start)) : raw.duration - start;
+  const rev = !!zone.reverse;
+  if (start === 0 && !zone.duration && !rev) return raw;
+  let m = sliceCache.get(raw);
+  if (!m) { m = new Map(); sliceCache.set(raw, m); }
+  const key = `${start.toFixed(3)}|${dur.toFixed(3)}|${rev ? 'r' : 'n'}`;
+  if (m.has(key)) return m.get(key);
+  const sr = raw.sampleRate;
+  const s0 = Math.round(start * sr), n = Math.max(1, Math.min(raw.length - s0, Math.round(dur * sr)));
+  const out = ctx.createBuffer(raw.numberOfChannels, n, sr);
+  for (let c = 0; c < raw.numberOfChannels; c++) {
+    const src = raw.getChannelData(c), dst = out.getChannelData(c);
+    for (let i = 0; i < n; i++) dst[i] = src[s0 + (rev ? n - 1 - i : i)];
+  }
+  m.set(key, out);
+  return out;
+}
+
+const rrCounters = new Map();
+export function zoneForMidi(sampler, midi, vel = 100) {
   const zones = sampler?.zones || [];
-  const hit = zones.find(z => midi >= (z.low ?? 0) && midi <= (z.high ?? 127));
-  if (hit) return hit;
+  const inKey = z => midi >= (z.low ?? 0) && midi <= (z.high ?? 127);
+  const inVel = z => vel >= (z.velLow ?? 0) && vel <= (z.velHigh ?? 127);
+  const cands = zones.filter(z => inKey(z) && inVel(z));
+  if (cands.length === 1) return cands[0];
+  if (cands.length > 1) {
+    // 有指定 roundRobinGroup 時，同群組輪流播放（Round Robin）
+    const groups = new Map();
+    for (const z of cands) {
+      if (!z.roundRobinGroup) continue;
+      if (!groups.has(z.roundRobinGroup)) groups.set(z.roundRobinGroup, []);
+      groups.get(z.roundRobinGroup).push(z);
+    }
+    for (const [g, list] of groups) {
+      if (list.length > 1) {
+        const key = `${g}:${list[0].low ?? 0}:${list[0].high ?? 127}`;
+        const n = rrCounters.get(key) || 0;
+        rrCounters.set(key, (n + 1) % list.length);
+        return list[n % list.length];
+      }
+    }
+    // 優先挑音域與力度範圍最窄的（最專屬的 zone）
+    cands.sort((a, b) => ((a.high - a.low) + (a.velHigh - a.velLow)) - ((b.high - b.low) + (b.velHigh - b.velLow)));
+    return cands[0];
+  }
+  const keyOnly = zones.filter(inKey);
+  if (keyOnly.length) return keyOnly[0];
   // 沒有落在任何 zone：挑根音最接近的 zone，才不會突然無聲
   let best = zones[0] || null, bd = Infinity;
   for (const z of zones) {
@@ -147,8 +196,8 @@ export function zoneForMidi(sampler, midi) {
 }
 
 export function samplerVoice(ctx, dest, sampler, midi, vel, when, buffers = null) {
-  const zone = zoneForMidi(sampler, midi);
-  const buf = bufferForZone(ctx, zone, buffers);
+  const zone = zoneForMidi(sampler, midi, vel);
+  const buf = zonePlaybackBuffer(ctx, zone, buffers);
   if (!buf) {
     // 沒有可用樣本：產生一個短靜音，讓排程與 voice 介面保持一致
     const g = ctx.createGain(); g.gain.value = 0; g.connect(dest);
@@ -162,8 +211,8 @@ export function samplerVoice(ctx, dest, sampler, midi, vel, when, buffers = null
     src.loop = true;
     const ls = Math.max(0, zone.loopStart ?? 0);
     const le = Math.min(buf.duration, zone.loopEnd ?? buf.duration);
-    src.loopStart = Math.min(ls, buf.duration - 0.01);
-    src.loopEnd = Math.max(ls + 0.02, le || buf.duration);
+    src.loopStart = Math.min(ls, Math.max(0, buf.duration - 0.01));
+    src.loopEnd = Math.max(src.loopStart + 0.02, Math.min(buf.duration, le || buf.duration));
   }
   const gainDb = zone.gainDb || 0;
   const g = ctx.createGain();
@@ -178,8 +227,8 @@ export function samplerVoice(ctx, dest, sampler, midi, vel, when, buffers = null
   }
   src.connect(g);
   out.connect(dest);
-  const stopAt = zone.loop ? Infinity : when + (buf.duration - (zone.start || 0)) / Math.max(0.01, rate);
-  try { src.start(when, Math.max(0, zone.start || 0)); } catch (_) { /* 已經開始 */ }
+  const stopAt = zone.loop ? Infinity : when + buf.duration / Math.max(0.01, rate);
+  try { src.start(when, 0); } catch (_) { /* 已經開始 */ }
   if (!zone.loop) {
     try { src.stop(stopAt + 0.04); } catch (_) { /* noop */ }
   }
@@ -197,6 +246,43 @@ export function samplerVoice(ctx, dest, sampler, midi, vel, when, buffers = null
     },
   };
   return voice;
+}
+
+// 偵測切片點：以能量包絡上升峰為主，太少時退回等分
+export function detectSlices(buffer, opts = {}) {
+  const sr = buffer.sampleRate, dur = buffer.duration;
+  const d = buffer.getChannelData(0);
+  const hop = Math.max(1, Math.round(sr * 0.01));
+  const env = [];
+  for (let i = 0; i < d.length; i += hop) {
+    let e = 0; const end = Math.min(d.length, i + hop);
+    for (let k = i; k < end; k++) e += d[k] * d[k];
+    env.push(Math.sqrt(e / Math.max(1, end - i)));
+  }
+  const peaks = [];
+  for (let i = 2; i < env.length - 1; i++) {
+    if (env[i] > env[i - 1] * 1.8 && env[i] > 0.02 && env[i] >= env[i + 1]) {
+      const t = i * hop / sr;
+      if (!peaks.length || t - peaks[peaks.length - 1] > 0.04) peaks.push(t);
+    }
+  }
+  let cuts = [0, ...peaks.filter(t => t > 0.03 && t < dur - 0.02), dur];
+  cuts = [...new Set(cuts.map(x => Math.round(x * 1000) / 1000))].sort((a, b) => a - b);
+  const maxSlices = opts.maxSlices || 24;
+  if (cuts.length - 1 < 2 && opts.count) {
+    const n = Math.max(2, Math.min(64, Math.round(opts.count)));
+    cuts = Array.from({ length: n + 1 }, (_, i) => dur * i / n);
+  }
+  if (cuts.length - 1 > maxSlices) {
+    const n = maxSlices;
+    cuts = Array.from({ length: n + 1 }, (_, i) => dur * i / n);
+  }
+  const out = [];
+  for (let i = 0; i < cuts.length - 1; i++) {
+    const a = cuts[i], z = cuts[i + 1];
+    if (z - a > 0.015) out.push({ start: a, duration: z - a });
+  }
+  return out;
 }
 
 export function scheduleSamplerNote(ctx, dest, sampler, midi, vel, when, dur, buffers = null) {

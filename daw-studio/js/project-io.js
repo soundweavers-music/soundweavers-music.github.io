@@ -6,6 +6,7 @@ import { store, migrateProject } from './state.js';
 import { engine } from './engine.js';
 import { encodeWav, computePeaks, downloadBlob, toast, uid } from './util.js';
 import { getMedia, putMedia } from './media-store.js';
+import { t as tr, isEN } from './i18n.js';
 
 const EXT = '.zyproj';
 let fileHandle = null;
@@ -50,6 +51,7 @@ export async function saveProject(saveAs = false) {
       const w = await fileHandle.createWritable();
       await w.write(blob); await w.close();
       store.dirty = false;
+      rememberRecentProject();
       toast(`已存到你的電腦：${fileHandle.name}`);
       store.emit('saved', {});
       return;
@@ -60,6 +62,7 @@ export async function saveProject(saveAs = false) {
   }
   downloadBlob(blob, fname);
   store.dirty = false;
+  rememberRecentProject();
   toast('已下載專案檔');
   store.emit('saved', {});
 }
@@ -112,6 +115,7 @@ export async function openProjectFile(file, handle = null) {
   engine.stop(); engine.seek(0);
   store.replaceProject(doc, buffers, meta);
   fileHandle = handle;
+  rememberRecentProject();
   toast(`已開啟：${doc.name}`);
   await applyEmbeddedArrangement(doc);
 }
@@ -203,17 +207,36 @@ export async function autosave() {
         { sr: b.sampleRate, chans, name: store.bufferMeta.get(id)?.name }, id));
       savedBufferIds.add(id);
     }
+    const now = Date.now();
     await tx(db, ['kv'], 'readwrite', t => t.objectStore('kv').put(
-      { project: store.project, savedAt: Date.now() }, 'current'));
+      { project: store.project, savedAt: now }, 'current'));
+    // 自動暫存歷史：最多保留 8 個版本（至少間隔 15 秒或軌道結構變了才新增）
+    let history = await tx(db, ['kv'], 'readonly', t => reqP(t.objectStore('kv').get('history'))) || [];
+    if (!Array.isArray(history)) history = [];
+    const snapshot = JSON.stringify(store.project);
+    const last = history[history.length - 1];
+    if (!last || last.snapshot !== snapshot) {
+      const structural = !last || last.tracks !== store.project.tracks.length;
+      if (structural || now - (last.at || 0) > 15000) {
+        history.push({ id: uid('auto'), at: now, name: store.project.name || '未命名專案', tracks: store.project.tracks.length, clips: store.project.tracks.reduce((n, t) => n + (t.clips?.length || 0), 0), snapshot });
+        if (history.length > 8) history = history.slice(-8);
+        await tx(db, ['kv'], 'readwrite', t => t.objectStore('kv').put(history, 'history'));
+      }
+    }
+    // 清掉目前專案與歷史版本都沒用到的音訊 buffer
+    const keep = new Set(used);
+    for (const h of history) {
+      try { for (const id of projectBufferIds(JSON.parse(h.snapshot))) keep.add(id); } catch (_) { /* noop */ }
+    }
     // tx 以 reqP 的 promise resolve，await 會自動攤平
     const all = await tx(db, ['buffers'], 'readonly', t => reqP(t.objectStore('buffers').getAllKeys()));
-    const stale = all.filter(k => !used.has(k));
+    const stale = all.filter(k => !keep.has(k));
     if (stale.length) {
       await tx(db, ['buffers'], 'readwrite', t => { for (const k of stale) t.objectStore('buffers').delete(k); });
       stale.forEach(k => savedBufferIds.delete(k));
     }
     db.close();
-    store.emit('autosaved', { at: Date.now() });
+    store.emit('autosaved', { at: now });
   } catch (e) {
     console.warn('autosave failed', e);
     store.emit('autosaved', { error: e.message });
@@ -227,6 +250,63 @@ export async function readAutosave() {
     db.close();
     return cur;
   } catch (_) { return null; }
+}
+
+export async function listAutosaveHistory() {
+  try {
+    const db = await idb();
+    const hist = await tx(db, ['kv'], 'readonly', t => reqP(t.objectStore('kv').get('history'))) || [];
+    db.close();
+    return (hist || []).map(h => ({ id: h.id, at: h.at, name: h.name, tracks: h.tracks, clips: h.clips })).sort((a, b) => b.at - a.at);
+  } catch (_) { return []; }
+}
+
+export async function restoreAutosaveVersion(id) {
+  const db = await idb();
+  try {
+    const hist = await tx(db, ['kv'], 'readonly', t => reqP(t.objectStore('kv').get('history'))) || [];
+    const hit = hist.find(h => h.id === id);
+    if (!hit) return false;
+    const project = JSON.parse(hit.snapshot);
+    const buffers = new Map(), meta = new Map();
+    const ids = projectBufferIds(project);
+    for (const bid of ids) {
+      const rec = await tx(db, ['buffers'], 'readonly', t => reqP(t.objectStore('buffers').get(bid)));
+      if (!rec) continue;
+      const buf = new AudioBuffer({ numberOfChannels: rec.chans.length, length: rec.chans[0].length, sampleRate: rec.sr });
+      rec.chans.forEach((d, c) => buf.copyToChannel(d, c));
+      buffers.set(bid, buf);
+      meta.set(bid, { name: rec.name || bid, peaks: computePeaks(buf) });
+      savedBufferIds.add(bid);
+    }
+    db.close();
+    engine.stop(); engine.seek(0);
+    store.replaceProject(migrateProject(project), buffers, meta);
+    return true;
+  } catch (_) { try { db.close(); } catch (__) {} return false; }
+}
+
+export async function openAutosaveHistoryPanel() {
+  const old = document.getElementById('autoHistPanel'); if (old) old.remove();
+  const el = document.createElement('div');
+  el.id = 'autoHistPanel';
+  el.className = 'ext-panel';
+  el.innerHTML = `<div class="ext-head"><b>${tr('自動暫存版本')}</b><button class="tbtn ghost ah-x">✕</button></div><div class="ext-body"><p class="note">${tr('載入中…')}</p></div>`;
+  document.body.appendChild(el);
+  el.querySelector('.ah-x').onclick = () => el.remove();
+  const list = await listAutosaveHistory();
+  const body = el.querySelector('.ext-body');
+  const en = isEN();
+  body.innerHTML = list.length
+    ? `<p class="note">${tr('選擇一個版本還原（最多保留最近 8 個自動暫存，音訊素材仍在這個瀏覽器裡）。')}</p><div class="ah-list">${list.map(h => `<div class="ah-row"><span><b>${String(h.name || tr('未命名專案')).replace(/[<>&]/g, '')}</b><br><small>${en ? `${new Date(h.at).toLocaleString('en-US')} · ${h.tracks} tracks · ${h.clips} clips` : `${new Date(h.at).toLocaleString('zh-TW')}・${h.tracks} 軌・${h.clips} 片段`}</small></span><button class="tbtn ghost" data-id="${h.id}">${tr('還原')}</button></div>`).join('')}</div>`
+    : `<p class="note">${tr('還沒有自動暫存版本。')}</p>`;
+  body.querySelectorAll('[data-id]').forEach(btn => btn.onclick = async () => {
+    if (!confirm(tr('還原這個自動暫存版本？目前的專案會先放進復原紀錄。'))) return;
+    store.checkpoint(tr('還原自動暫存版本'));
+    const ok = await restoreAutosaveVersion(btn.dataset.id);
+    if (ok) { toast(tr('已還原自動暫存版本')); el.remove(); }
+    else { store.dropUndo(); toast(tr('還原失敗'), 'error'); }
+  });
 }
 
 function projectBufferIds(project) {
@@ -260,6 +340,7 @@ export async function restoreAutosave() {
   }
   db.close();
   store.replaceProject(migrateProject(project), buffers, meta);
+  rememberRecentProject();
   return true;
 }
 
@@ -271,6 +352,21 @@ export async function clearAutosave() {
     db.close();
   } catch (_) { /* noop */ }
 }
+
+// 最近專案（只存在這個瀏覽器）：檔案選單與開始嚮導可以快速切換
+const RECENT_KEY = 'daw.recent';
+export function recentProjects() {
+  try { const a = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]'); return Array.isArray(a) ? a.slice(0, 8) : []; } catch (_) { return []; }
+}
+export function rememberRecentProject() {
+  try {
+    const one = { name: store.project.name || '未命名專案', at: Date.now(), tracks: store.project.tracks.length, clips: store.project.tracks.reduce((n, t) => n + (t.clips?.length || 0), 0) };
+    const list = recentProjects().filter(x => x.name !== one.name || Math.abs((x.at || 0) - one.at) > 60000);
+    list.unshift(one);
+    localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 8)));
+  } catch (_) { /* noop */ }
+}
+export function clearRecentProjects() { try { localStorage.removeItem(RECENT_KEY); } catch (_) {} }
 
 // 分軌 zip（例如「自動抓和弦」匯出的人聲／伴奏，或別的分軌包）→ 解成一個一個音檔
 async function expandZip(file) {

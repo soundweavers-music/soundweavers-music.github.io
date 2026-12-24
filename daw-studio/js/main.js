@@ -12,7 +12,7 @@ import { saveProject, pickAndOpenProject, openProjectFile, autosave, readAutosav
   clearAutosave, importAudioFiles, resetHandle, canSaveInPlace, autoSave } from './project-io.js';
 import { exportAudio } from './exporter.js';
 import { importChordFile } from './chord-import.js';
-import { exportVideoMp4 } from './video-export.js';
+import { exportVideoMp4, exportAudioM4a } from './video-export.js';
 import { importVideoFiles, addTextClip, toggleVideoPreview, initVideoPreview, videoSettings } from './video.js';
 import { initVideoPanel, toggleVideoPanel, openVideoPanel, videoPanelOpen } from './video-ui.js';
 import { view, setZoom, beatSec, snap } from './view.js';
@@ -34,13 +34,21 @@ import { openRig } from './rig-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
 import { registerTerms } from './i18n.js';
 import { routingSection, setupRoutingUi } from './routing.js';
-import { samplerSection, tuningSection, openTuningPanel, midiExtSection, extStatusSection, setupExtrasUi } from './extras-ui.js';
+import { samplerSection, tuningSection, openTuningPanel, midiExtSection, extStatusSection, midiOutSection, setupExtrasUi } from './extras-ui.js';
+import { openMidiLearnPanel } from './midi-learn.js';
+import { initMidiOut } from './midi-out.js';
 import { normalizeSampler } from './sampler.js';
 import { openWarpPanel } from './warp.js';
 import { openRepairPanel } from './audio-repair.js';
 import { openTakePanel } from './takes.js';
 import { openExtMidiPanel } from './ext-midi.js';
 import { exportInterchange, importInterchangeFile } from './interchange.js';
+import { openStepPanel, openArpPanel, openGroovePanel } from './pattern-tools.js';
+import { openAudioToMidiPanel } from './audio-to-midi.js';
+import { openSlicePanel } from './slice-ui.js';
+import { openMixAuditPanel } from './mix-audit.js';
+import { openPerfPanel } from './perf-ui.js';
+import { openAutosaveHistoryPanel, recentProjects, rememberRecentProject } from './project-io.js';
 
 // 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
 registerTerms({
@@ -184,6 +192,9 @@ function bindTopbar() {
       { label: '匯入 MIDI…', action: () => $('fileMidi').click() },
       { label: '匯入交換格式…（.dawproject／.aaf）', action: () => $('fileInterchange').click() },
       { label: '匯入和弦（來自「自動抓和弦」）…', action: () => $('fileChords').click() },
+      '-',
+      { label: '復原自動暫存版本…', action: () => openAutosaveHistoryPanel() },
+      ...recentProjects().slice(0, 4).map(r => ({ label: `最近：${r.name}（${new Date(r.at).toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })}）→ 自動暫存版本`, action: () => openAutosaveHistoryPanel() })),
       '-',
       { label: '專案會自動暫存到這個瀏覽器', disabled: true },
     ]);
@@ -331,6 +342,7 @@ function renderInspector() {
     box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t));
     box.appendChild(velCurveSection(t)); box.appendChild(transposeSection(t));
     box.appendChild(midiExtSection(t));
+    box.appendChild(midiOutSection(t));
     box.appendChild(tuningSection(t));
     box.appendChild(extStatusSection());
   }
@@ -387,9 +399,12 @@ function renderInspector() {
     f('#insFi', Math.round((clip.fadeIn || 0) * 1000), v => { clip.fadeIn = Math.max(0, Math.min(clip.duration - (clip.fadeOut || 0), Number(v) / 1000 || 0)); });
     f('#insFo', Math.round((clip.fadeOut || 0) * 1000), v => { clip.fadeOut = Math.max(0, Math.min(clip.duration - (clip.fadeIn || 0), Number(v) / 1000 || 0)); });
     const tools = document.createElement('div'); tools.className = 'sec clip-extra-tools';
-    tools.innerHTML = `<div class="row"><button class="tbtn" data-a="warp" style="flex:1;height:24px">Warp 時間標記…</button><button class="tbtn" data-a="repair" style="flex:1;height:24px">AI 音訊修復…</button></div>`;
+    tools.innerHTML = `<div class="row"><button class="tbtn" data-a="warp" style="flex:1;height:24px">Warp 時間標記…</button><button class="tbtn" data-a="repair" style="flex:1;height:24px">AI 音訊修復…</button></div>
+      <div class="row"><button class="tbtn" data-a="a2m" style="flex:1;height:24px">音訊轉 MIDI…</button><button class="tbtn" data-a="slice" style="flex:1;height:24px">Slice to MIDI…</button></div>`;
     tools.querySelector('[data-a=warp]').onclick = () => openWarpPanel(clip.id);
     tools.querySelector('[data-a=repair]').onclick = () => openRepairPanel(clip.id);
+    tools.querySelector('[data-a=a2m]').onclick = () => openAudioToMidiPanel(clip.id);
+    tools.querySelector('[data-a=slice]').onclick = () => openSlicePanel(clip.id);
     box.appendChild(tools);
   } else if (sel.length > 1) {
     const cs = document.createElement('div'); cs.className = 'sec';
@@ -428,14 +443,14 @@ function openExport() {
   const exchangeNote = `<br><b>交換格式</b>：CUE 會包成 ZIP（.cue＋.wav）；DDP 會產生 DDP 2.00 描述檔＋IMAGE.DAT（44.1 kHz／16-bit）；AAF 是 AAF XML 編輯決策＋EDL＋分軌 WAV 的 ZIP 交換包；DAWproject 是 project.xml＋metadata.xml＋audio/ 的開放 ZIP。`;
   const syncFmt = () => {
     const f = fmt.value;
-    $('fBitDepth').hidden = f === 'mp3' || f === 'mid' || f === 'mp4' || f === 'ddp';
-    $('fBitrate').hidden = f !== 'mp3';
+    $('fBitDepth').hidden = f === 'mp3' || f === 'mid' || f === 'mp4' || f === 'ddp' || f === 'm4a';
+    $('fBitrate').hidden = !(f === 'mp3' || f === 'm4a');
     $('fSampleRate').hidden = f === 'mp4' || f === 'ddp';
     $('exportNote').innerHTML = baseNote + (f === 'mp4' ? videoNote : '') + (['cue', 'ddp', 'aaf', 'dawproject'].includes(f) ? exchangeNote : '');
     const bd = d.querySelector('[name=bitDepth]');
     bd.querySelector('option[value="32"]').disabled = f === 'flac' || f === 'aiff';
     if ((f === 'flac' || f === 'aiff') && bd.value === '32') bd.value = '24';
-    d.querySelector('[name=sampleRate] option[value="96000"]').disabled = f === 'mp3';
+    d.querySelector('[name=sampleRate] option[value="96000"]').disabled = f === 'mp3' || f === 'm4a';
     if (f === 'mp3' && d.querySelector('[name=sampleRate]').value === '96000') d.querySelector('[name=sampleRate]').value = '48000';
   };
   fmt.onchange = syncFmt; syncFmt();
@@ -449,6 +464,14 @@ function openExport() {
       try {
         await exportVideoMp4({ range: fd.get('range'), width: vs.w, height: vs.h, fps: vs.fps });
       } catch (e) { toast('影片輸出失敗：' + e.message, 'error'); console.error(e); }
+      finally { busy(null); }
+      return;
+    }
+    if (fd.get('format') === 'm4a') {
+      busy('輸出 M4A…');
+      try {
+        await exportAudioM4a({ range: fd.get('range'), sampleRate: Number(fd.get('sampleRate')) || 48000, bitrate: (Number(fd.get('kbps')) || 192) * 1000 });
+      } catch (e) { toast('M4A 輸出失敗：' + e.message, 'error'); console.error(e); }
       finally { busy(null); }
       return;
     }
@@ -1138,7 +1161,13 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: 'MIDI 設定（輸入裝置）…', action: () => openDevices('midi') },
       { label: '錄音延遲校正…', action: openLatency },
       { label: '外部 MIDI（MIDI Clock 同步、Mackie／HUI 控制介面）…', action: openExtMidiPanel },
-      { label: '微分音律制（Scala .scl／.tun）…', action: openTuningPanel },
+      { label: 'MIDI Learn（控制器學習）…', action: () => openMidiLearnPanel() },
+      { label: '步進音序器（Step Sequencer）…', action: () => openStepPanel(store.selection.trackId) },
+      { label: '琶音器（Arpeggiator）…', action: () => openArpPanel(store.selection.trackId) },
+      { label: 'Groove 律動量化…', action: openGroovePanel },
+      { label: '微分音律制（Scala .scl／.tun／.kbm）…', action: openTuningPanel },
+      { label: 'AI 混音健檢…', action: openMixAuditPanel },
+      { label: '效能監控…', action: openPerfPanel },
       '-',
       { label: `音色庫（SoundFont）…${nBanks ? `　已載入 ${nBanks} 個` : ''}`, action: () => $('btnBanks').click() },
       '-',
@@ -1202,6 +1231,7 @@ $('btnArranger').onclick = () => toggleArranger();
   // 第一次點擊任何地方時啟動音訊引擎（瀏覽器規定要使用者互動）
   window.addEventListener('pointerdown', function once() {
     engine.ensure().then(updateStatus);
+    initMidiOut().catch(() => {});
     window.removeEventListener('pointerdown', once, true);
   }, true);
 
@@ -1217,7 +1247,8 @@ $('btnArranger').onclick = () => toggleArranger();
 
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
-    openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile };
+    openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile,
+    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

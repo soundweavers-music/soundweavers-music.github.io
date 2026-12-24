@@ -110,40 +110,40 @@ function trak({ id, isVideo, width, height, timescale, duration, movieDuration, 
  */
 export function buildMp4({ width, height, fps, videoSamples, avcC, audio }) {
   const vt = 90000;
-  const step = Math.round(vt / fps);
-  let acc = 0;
-  const vs = videoSamples.map((s, i) => {
-    const next = Math.round((i + 1) * vt / fps);
-    const duration = next - acc;
-    acc = next;
-    return { data: s.data, duration, key: !!s.key };
-  });
-  const vDuration = acc;
+  const hasVideo = !!(videoSamples && videoSamples.length && avcC);
+  const vs = hasVideo ? videoSamples.map((s, i) => ({
+    data: s.data, key: !!s.key,
+    duration: Math.round((i + 1) * vt / (fps || 30)) - Math.round(i * vt / (fps || 30)),
+  })) : [];
+  const vDuration = hasVideo ? vs.reduce((a, s) => a + s.duration, 0) : 0;
   const movieTs = 1000;
-  const movieDuration = Math.round(vDuration / vt * movieTs);
-
   const as = audio && audio.samples.length ? audio.samples.map(s => ({ data: s.data, duration: s.duration, key: true })) : null;
   const aDuration = as ? as.reduce((a, s) => a + s.duration, 0) : 0;
+  const movieDuration = Math.round((hasVideo ? vDuration / vt : (as ? aDuration / audio.sampleRate : 0)) * movieTs);
 
-  const ftyp = box('ftyp', str('isom'), u32(512), str('isom'), str('iso2'), str('avc1'), str('mp41'));
+  const ftyp = box('ftyp', str('isom'), u32(512), str('isom'), str('iso2'),
+    str(hasVideo ? 'avc1' : 'M4A '), str('mp41'));
 
   // moov 兩次：第一次算長度（偏移量先填 0），第二次填真正的偏移量
   const makeMoov = (vOff, aOff) => {
-    const tracks = [trak({
-      id: 1, isVideo: true, width, height, timescale: vt, duration: vDuration, movieDuration,
-      samples: Object.assign([...vs], { offsets: vOff }),
-      sampleEntry: avc1(width, height, avcC),
-    })];
+    const tracks = [];
+    if (hasVideo) {
+      tracks.push(trak({
+        id: 1, isVideo: true, width, height, timescale: vt, duration: vDuration, movieDuration,
+        samples: Object.assign([...vs], { offsets: vOff }),
+        sampleEntry: avc1(width, height, avcC),
+      }));
+    }
     if (as) {
       tracks.push(trak({
-        id: 2, isVideo: false, width: 0, height: 0, timescale: audio.sampleRate,
+        id: hasVideo ? 2 : 1, isVideo: false, width: 0, height: 0, timescale: audio.sampleRate,
         duration: aDuration, movieDuration,
         samples: Object.assign([...as], { offsets: aOff }),
         sampleEntry: mp4a(audio.sampleRate, audio.channels, audio.asc, audio.bitrate || 192000),
       }));
     }
     const mvhd = full('mvhd', 0, 0, u32(0), u32(0), u32(movieTs), u32(movieDuration),
-      u32(0x00010000), u16(0x0100), zero(10), MATRIX, zero(24), u32(as ? 3 : 2));
+      u32(0x00010000), u16(0x0100), zero(10), MATRIX, zero(24), u32(tracks.length + 1));
     return box('moov', mvhd, ...tracks);
   };
 

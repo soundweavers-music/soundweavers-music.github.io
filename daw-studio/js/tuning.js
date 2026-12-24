@@ -57,8 +57,97 @@ export function parseScala(text, fileName = '') {
   };
 }
 
+// Scala .kbm 鍵盤映射：把 MIDI 鍵對應到音階度數（可設參考音、八度度數、未指定鍵與逐鍵映射）
+export function parseKbm(text, fileName = '') {
+  const raw = String(text || '').split(/\r?\n/);
+  const lines = [];
+  let name = (fileName || 'keyboard.kbm').replace(/\.kbm$/i, '');
+  for (const r of raw) {
+    const clean = r.replace(/!.*$/, '').trim();
+    if (!clean) continue;
+    if (!lines.length && !/^[-+]?\d/.test(clean) && !/^x$/i.test(clean)) { name = clean; continue; }
+    lines.push(clean);
+  }
+  const nums = [];
+  let idx = 0;
+  while (idx < lines.length && nums.length < 8) {
+    const tok = lines[idx++];
+    if (/^x$/i.test(tok)) break;
+    const v = Number(tok.split(/\s+/)[0]);
+    if (!Number.isFinite(v)) break;
+    nums.push(v);
+  }
+  if (nums.length < 7) throw new Error('.kbm 檔案欄位不完整（需要至少 7 個數值）');
+  const [first, last, middle, refNote, refFreq, octaveDegree, unmapped] = nums;
+  if (!(refFreq > 0) || !(octaveDegree > 0) || !(last >= first)) throw new Error('.kbm 數值無效');
+  const count = nums.length >= 8 ? Math.max(0, Math.floor(nums[7])) : 0;
+  const map = [];
+  for (let i = 0; i < count && idx < lines.length; i++) {
+    const row = lines[idx++].split(/\s+/);
+    if (/^x$/i.test(row[0])) { map[i] = null; continue; }
+    const deg = Number(row[0]);
+    if (!Number.isFinite(deg)) { map[i] = null; continue; }
+    const off = row.length > 1 && Number.isFinite(Number(row[1])) ? Number(row[1]) : 0;
+    map[i] = { degree: deg, offsetCents: off };
+  }
+  return {
+    name, kbm: {
+      first: Math.max(0, Math.min(127, Math.floor(first))),
+      last: Math.max(0, Math.min(127, Math.floor(last))),
+      middle, refNote, refFreq, octaveDegree, unmapped, map,
+    }, source: fileName || '',
+  };
+}
+
+export function applyKbm(tuning, kbm) {
+  if (!tuning) throw new Error('請先匯入 Scala .scl 音階，再套用 .kbm 鍵盤映射');
+  return { ...tuning, kbm: kbm.kbm, kbmName: kbm.name, name: `${tuning.name} × ${kbm.name}` };
+}
+
+function degreeCents(tuning, degree, offsetCents = 0) {
+  const cents = tuning.cents || [];
+  const n = cents.length;
+  if (!n) return degree * 100 + offsetCents;
+  const period = tuning.period || 1200;
+  const lo = Math.floor(degree + 1e-9);
+  const frac = degree - lo;
+  const oct = Math.floor(lo / n);
+  const i = ((lo % n) + n) % n;
+  const base = cents[i] + oct * period;
+  if (frac < 1e-9) return base + offsetCents;
+  const next = i + 1 < n ? cents[i + 1] + oct * period : cents[0] + (oct + 1) * period;
+  return base + frac * (next - base) + offsetCents;
+}
+
+function kbmDegree(tuning, midi) {
+  const k = tuning.kbm;
+  if (!k) return null;
+  const key = Math.round(midi);
+  if (k.map && k.map.length && key >= k.first && key <= k.last) {
+    const e = k.map[key - k.first];
+    if (e) return { degree: e.degree, offsetCents: e.offsetCents || 0 };
+    if (k.unmapped >= 0) return { degree: k.unmapped, offsetCents: 0 };
+    return { degree: (key - k.middle) * k.octaveDegree / 12, offsetCents: 0 };
+  }
+  if (key >= k.first && key <= k.last) {
+    return { degree: (key - k.middle) * k.octaveDegree / 12, offsetCents: 0 };
+  }
+  // 範圍外：以最近的邊界延伸
+  const clamped = Math.max(k.first, Math.min(k.last, key));
+  const d = (clamped - k.middle) * k.octaveDegree / 12 + (key - clamped) * k.octaveDegree / 12;
+  return { degree: d, offsetCents: 0 };
+}
+
 export function tuningFrequency(midi, tuning) {
   if (!tuning) return 440 * Math.pow(2, (midi - 69) / 12);
+  if (tuning.kbm && Array.isArray(tuning.cents)) {
+    const k = tuning.kbm;
+    const dRef = kbmDegree(tuning, k.refNote);
+    const refCents = degreeCents(tuning, dRef.degree, dRef.offsetCents);
+    const m = kbmDegree(tuning, midi);
+    const c = degreeCents(tuning, m.degree, m.offsetCents);
+    return k.refFreq * Math.pow(2, (c - refCents) / 1200);
+  }
   // AnaMark .tun：直接以 128 個 MIDI 音頻率表查表，音與音之間以對數頻率內插
   if (Array.isArray(tuning.noteHz) && tuning.noteHz.length) {
     const table = tuning.noteHz;

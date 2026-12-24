@@ -2,8 +2,8 @@
 // MIDI CC／Aftertouch／MPE／MIDI 2.0、外部 MIDI Clock／Mackie／HUI、IR 卷積、音訊修復、交換格式。
 import { store, newProject, newTrack, migrateProject } from './js/state.js';
 import { engine, midiEvents, trackGainDb } from './js/engine.js';
-import { parseScala, parseTun, tuningFrequency, tuningMidi, blockTuning, BUILTIN_TUNINGS, exportScala } from './js/tuning.js';
-import { WORLD_PRESETS, builtinBuffer, samplerVoice, scheduleSamplerNote, applySamplerPreset, DEFAULT_SAMPLER } from './js/sampler.js';
+import { parseScala, parseTun, parseKbm, applyKbm, tuningFrequency, tuningMidi, blockTuning, BUILTIN_TUNINGS, exportScala } from './js/tuning.js';
+import { WORLD_PRESETS, builtinBuffer, samplerVoice, scheduleSamplerNote, applySamplerPreset, DEFAULT_SAMPLER, zoneForMidi, detectSlices } from './js/sampler.js';
 import { warpBuffer, mapSourceToDest, mapDestToSource, addWarpMarker, autoDetectWarpMarkers, resetWarpMarkers, ensureWarp, sortedMarkers } from './js/warp.js';
 import { registerTake, autoComp, setActiveTake, cycleTakeAt, takeClips, groupsOf } from './js/takes.js';
 import { analyzeAudio, deHumBuffer, deClickBuffer, deClipBuffer, deNoiseBuffer, spectralDenoiseBuffer, deReverbBuffer, repairBuffer } from './js/audio-repair.js';
@@ -22,6 +22,15 @@ import {
 import { convolutionImpulse, buildFx, newFx } from './js/effects.js';
 import { recorder } from './js/recorder.js';
 import { exportInterchange, importInterchangeFile } from './js/interchange.js';
+import { buildSliceData } from './js/slice-ui.js';
+import { quantizeToGroove, buildArpeggio, buildStepNotes, GROOVES } from './js/pattern-tools.js';
+import { melodyToNotes, drumsToNotes, analyzeChords } from './js/audio-to-midi.js';
+import { auditMix } from './js/mix-audit.js';
+import { parseSubtitles, buildSrt, buildVtt, importSubtitles, projectSubtitleCues } from './js/subtitles.js';
+import { buildMp4 } from './js/mp4-writer.js';
+import { startLearn, cancelLearn, midiLearnIncomingForTest, getBindings, clearBindings, applyMidiLearn } from './js/midi-learn.js';
+import { setMidiOutMock, midiOutSent, midiOutNoteOn, midiOutScheduleNote, cancelMidiOutTimers } from './js/midi-out.js';
+import { rememberRecentProject, recentProjects } from './js/project-io.js';
 
 const out = document.getElementById('out');
 const checks = [];
@@ -388,7 +397,153 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
       URL.createObjectURL = oldCreate; HTMLAnchorElement.prototype.click = oldClick; URL.revokeObjectURL = oldRevoke;
     }
 
-    // ============ 12. migration ============
+    // ============ 12. 第三批補完功能 ============
+    // 12a. Scala .kbm 鍵盤映射
+    const twelve = { name: '12', cents: [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100], period: 1200, refMidi: 60, refHz: 261.625565 };
+    const kbmLin = parseKbm('Linear Map\n0\n127\n60\n69\n440\n12\n-1\n0\n', 'linear.kbm');
+    const tKbm = applyKbm(twelve, kbmLin);
+    check('.kbm linear mapping: A4=440, C4~261.63, A3=220', Math.abs(tuningFrequency(69, tKbm) - 440) < 1e-4 && Math.abs(tuningFrequency(60, tKbm) - 261.625565) < 1e-3 && Math.abs(tuningFrequency(57, tKbm) - 220) < 1e-3, `${tuningFrequency(69, tKbm).toFixed(3)}/${tuningFrequency(57, tKbm).toFixed(3)}`);
+    const kbmMap = parseKbm('Tiny Map\n60\n61\n60\n60\n261.625565\n12\n-1\n2\n0\n2\n', 'tiny.kbm');
+    const tKbm2 = applyKbm(twelve, kbmMap);
+    check('.kbm explicit key->degree mapping', kbmMap.kbm.map.length === 2 && Math.abs(tuningFrequency(60, tKbm2) - 261.625565) < 1e-3 && Math.abs(tuningFrequency(61, tKbm2) - 261.625565 * Math.pow(2, 200 / 1200)) < 1e-2, `f61=${tuningFrequency(61, tKbm2).toFixed(3)}`);
+    let kbmGuard = false; try { applyKbm(null, kbmLin); } catch (_) { kbmGuard = true; }
+    check('.kbm requires loaded scale', kbmGuard);
+
+    // 12b. MIDI Learn
+    store.project = fakeProject([audioTrack('ML1')]);
+    clearBindings();
+    const mlVolHi = applyMidiLearn('track|ML1|volume', 1) && Math.abs(store.track('ML1').volumeDb - 6) < 1e-6;
+    const mlVolLo = applyMidiLearn('track|ML1|volume', 0) && Math.abs(store.track('ML1').volumeDb + 60) < 1e-6;
+    const mlPan = applyMidiLearn('track|ML1|pan', 0.5) && store.track('ML1').pan === 0;
+    check('MIDI Learn maps volume/pan parameters', mlVolHi && mlVolLo && mlPan);
+    startLearn('track|ML1|volume', 'ML1 volume');
+    const mlCaught = midiLearnIncomingForTest([0xB0 | 2, 7, 64]);
+    const mlBound = getBindings();
+    const mlApplied = midiLearnIncomingForTest([0xB0 | 2, 7, 127]) && Math.abs(store.track('ML1').volumeDb - 6) < 1e-6;
+    check('MIDI Learn captures CC and drives bound param', mlCaught && mlBound.length === 1 && mlBound[0].type === 'cc' && mlBound[0].ch === 2 && mlBound[0].num === 7 && mlApplied, JSON.stringify(mlBound));
+    cancelLearn(); clearBindings();
+    check('MIDI Learn clearBindings empties bindings', getBindings().length === 0);
+
+    // 12c. 外部 MIDI 輸出（mock port）
+    const mSent = [];
+    const mockPort = { id: 'mock-out', name: 'Mock Synth', send: bytes => mSent.push(bytes) };
+    setMidiOutMock(mockPort);
+    const moOn = midiOutNoteOn('mock-out', 1, 60, 100);
+    check('MIDI Out sends note on bytes', moOn && mSent.length === 1 && mSent[0][0] === 0x91 && mSent[0][1] === 60 && mSent[0][2] === 100, JSON.stringify(mSent));
+    midiOutScheduleNote('mock-out', 0, 64, 90, 0, 0.03);
+    await new Promise(r => setTimeout(r, 80));
+    check('MIDI Out scheduled note sends on then off', mSent.some(b => b[0] === 0x90 && b[1] === 64) && mSent.some(b => b[0] === 0x80 && b[1] === 64), JSON.stringify(mSent));
+    cancelMidiOutTimers(); setMidiOutMock(null);
+
+    // 12d. Step Sequencer / Arpeggiator / Groove Quantize
+    const gq = quantizeToGroove([{ p: 60, t: 0.25, d: 0.25, v: 100 }], { grooveId: 'swing8', grid: 0.25, strength: 1 });
+    const gqs = quantizeToGroove([{ p: 60, t: 0.25, d: 0.25, v: 100 }], { grooveId: 'straight', grid: 0.25, strength: 1 });
+    check('Groove quantize swing shifts off-beat', GROOVES.length >= 8 && Math.abs(gq[0].t - 0.335) < 1e-6 && Math.abs(gqs[0].t - 0.25) < 1e-9, `t=${gq[0].t}`);
+    const arpUp = buildArpeggio({ root: 60, quality: 'maj', pattern: 'up', rate: 0.25, bars: 1, sigNum: 4 });
+    const arpChord = buildArpeggio({ root: 60, quality: 'maj', pattern: 'chord', rate: 0.5, bars: 1, sigNum: 4 });
+    check('Arpeggiator builds up sequence', arpUp.lengthBeats === 4 && arpUp.notes.length === 16 && arpUp.notes[0].p === 60 && arpUp.notes[1].p === 64 && arpUp.notes[3].p === 60, `${arpUp.notes.length}/${arpUp.notes[1]?.p}`);
+    check('Arpeggiator chord pattern stacks tones', arpChord.notes.length === 24 && arpChord.notes[0].t === 0 && arpChord.notes[1].p === 64 && arpChord.notes[2].p === 67, `${arpChord.notes.length}`);
+    const stp = buildStepNotes([{ on: true }, { on: false }, { on: true, accent: true }], { note: 60, rate: 0.25, bars: 2 });
+    check('Step sequencer expands looped steps + accent', stp.notes.length === 4 && stp.lengthBeats === 1.5 && stp.notes[1].v === 122 && Math.abs(stp.notes[2].t - 0.75) < 1e-9, `${stp.notes.length}/${stp.lengthBeats}`);
+
+    // 12e. 音訊轉 MIDI（合成測試音）
+    const mkBuf = (sec, fn, ch = 1, sr = 48000) => {
+      const b = new AudioBuffer({ numberOfChannels: ch, length: Math.round(sec * sr), sampleRate: sr });
+      for (let c = 0; c < ch; c++) { const d = b.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] = fn(i / sr, c, i); }
+      return b;
+    };
+    const melBuf = mkBuf(0.8, t => {
+      const env = Math.min(1, t / 0.03) * Math.min(1, (t < 0.4 ? 0.4 - t : 0.8 - t) / 0.03);
+      return 0.45 * env * Math.sin(2 * Math.PI * (t < 0.4 ? 440 : 660) * t);
+    });
+    const melRes = melodyToNotes(melBuf, { bpm: 120, grid: 0 });
+    const melPs = new Set(melRes.notes.map(n => n.p));
+    check('melodyToNotes detects A4 then E5', melRes.notes.length >= 2 && melPs.has(69) && melPs.has(76), JSON.stringify(melRes.notes.map(n => n.p)));
+    const drumBuf = mkBuf(1.2, t => {
+      let v = 0;
+      const burst = (at, amp, decay, f1, f2 = 0) => { if (t >= at) { const dt = t - at; const e = Math.exp(-dt * decay); v += amp * e * (Math.sin(2 * Math.PI * f1 * dt) + (f2 ? 0.5 * Math.sin(2 * Math.PI * f2 * dt) : 0)); } };
+      burst(0.1, 0.9, 25, 55); burst(0.3, 0.6, 35, 900, 1400); burst(0.5, 0.9, 25, 55);
+      burst(0.7, 0.5, 70, 7500); burst(0.9, 0.6, 35, 900, 1400); burst(1.1, 0.5, 70, 7500);
+      return Math.max(-1, Math.min(1, v));
+    });
+    const drumRes = drumsToNotes(drumBuf, { bpm: 120, grid: 0 });
+    const drumPs = new Set(drumRes.notes.map(n => n.p));
+    check('drumsToNotes detects kick/snare/hat', drumRes.notes.length >= 4 && drumPs.has(36) && drumPs.has(38) && drumPs.has(42), JSON.stringify(drumRes.notes.map(n => n.p)));
+    const chordBuf = mkBuf(1.1, t => 0.3 * (Math.sin(2 * Math.PI * 261.6256 * t) + Math.sin(2 * Math.PI * 329.6276 * t) + Math.sin(2 * Math.PI * 392.0 * t)));
+    const chordRes = analyzeChords(chordBuf, { bpm: 120, resolution: 1 });
+    check('analyzeChords detects C major', chordRes.chords.length >= 1 && chordRes.chords[0].root === 0 && chordRes.chords[0].q === 'maj', JSON.stringify(chordRes.chords));
+
+    // 12f. 取樣器反向／力度層／Round Robin／切片
+    const zSoft = { id: 'zs', low: 0, high: 127, velLow: 0, velHigh: 60, root: 60, name: 'soft' };
+    const zLoud = { id: 'zl', low: 0, high: 127, velLow: 61, velHigh: 127, root: 60, name: 'loud' };
+    const velSmp = { zones: [zSoft, zLoud], attack: 0.003, release: 0.08 };
+    check('Sampler selects velocity layer', zoneForMidi(velSmp, 60, 30).name === 'soft' && zoneForMidi(velSmp, 60, 100).name === 'loud');
+    const rrGroup = 'rr' + Math.random().toString(36).slice(2, 7);
+    const rrSmp = { zones: [
+      { id: 'rr1', low: 0, high: 127, velLow: 0, velHigh: 127, root: 60, name: 'R1', roundRobinGroup: rrGroup },
+      { id: 'rr2', low: 0, high: 127, velLow: 0, velHigh: 127, root: 60, name: 'R2', roundRobinGroup: rrGroup },
+    ] };
+    const rrPicks = [zoneForMidi(rrSmp, 60, 100).name, zoneForMidi(rrSmp, 60, 100).name, zoneForMidi(rrSmp, 60, 100).name].join(',');
+    check('Sampler round robin alternates zones', rrPicks === 'R1,R2,R1', rrPicks);
+    const revBuf = new AudioBuffer({ numberOfChannels: 1, length: 4, sampleRate: 48000 });
+    revBuf.copyToChannel(Float32Array.of(0.1, 0.2, 0.3, 0.4), 0);
+    const revSmp = { zones: [{ id: 'rz', bufferId: 'revbuf', root: 60, low: 0, high: 127, gainDb: 0, pan: 0, tuneCents: 0, reverse: true }], attack: 0.001, release: 0.05 };
+    const ocRev = new OfflineAudioContext(1, 480, 48000);
+    const vRev = samplerVoice(ocRev, ocRev.destination, revSmp, 60, 127, 0, new Map([['revbuf', revBuf]]));
+    check('Sampler reverse plays buffer backwards', !!vRev.buffer && Math.abs(vRev.buffer.getChannelData(0)[0] - 0.4) < 1e-6 && Math.abs(vRev.buffer.getChannelData(0)[3] - 0.1) < 1e-6);
+    const slBuf = new AudioBuffer({ numberOfChannels: 1, length: 48000, sampleRate: 48000 });
+    const slData = buildSliceData(slBuf, { count: 4, root: 60, grid: 0.25, bufferId: 'revbuf' });
+    check('Slice to MIDI builds zones + trigger notes', slData.zones.length === 4 && slData.notes.length === 4 && slData.zones[3].root === 63 && slData.lengthBeats === 1, `${slData.zones.length}/${slData.lengthBeats}`);
+    const hitBuf = mkBuf(1.0, t => {
+      let v = 0;
+      for (const at of [0.2, 0.5, 0.8]) if (t >= at && t < at + 0.04) v += 0.8 * Math.exp(-(t - at) * 70) * Math.sin(2 * Math.PI * 1000 * (t - at));
+      return v;
+    });
+    const slDet = detectSlices(hitBuf);
+    check('detectSlices finds transient cuts', slDet.length >= 3, `n=${slDet.length}`);
+
+    // 12g. AI 混音健檢
+    const clipMix = mkBuf(0.3, () => 1.0);
+    const clipAudit = auditMix(clipMix, [], { loudness: { integrated: -8, truePeakDb: 0 } });
+    check('Mix audit flags clipping + loudness', clipAudit.metrics.clipSamples > 0 && clipAudit.issues.some(i => i.code === 'clipping') && clipAudit.issues.some(i => i.code === 'loudness') && clipAudit.score < 100, `score=${clipAudit.score}`);
+    const phaseMix = mkBuf(0.3, (t, c) => (c === 0 ? 0.5 : -0.5) * Math.sin(2 * Math.PI * 440 * t), 2);
+    const phaseAudit = auditMix(phaseMix, [], { loudness: { integrated: -14, truePeakDb: -3 } });
+    check('Mix audit detects out-of-phase stereo', phaseAudit.metrics.corr < -0.9 && phaseAudit.issues.some(i => i.code === 'phase') && phaseAudit.issues.some(i => i.code === 'mono'), `corr=${phaseAudit.metrics.corr.toFixed(3)}`);
+    const sameTone = await tone(0.3, 440, 0.3);
+    const maskAudit = auditMix(sameTone, [{ name: 'A', buffer: sameTone }, { name: 'B', buffer: sameTone }], { loudness: { integrated: -14, truePeakDb: -3 } });
+    check('Mix audit reports spectral masking', maskAudit.issues.some(i => i.code === 'masking'), JSON.stringify(maskAudit.issues.map(i => i.code)));
+
+    // 12h. 字幕 SRT / WebVTT
+    const srtIn = '1\n00:00:01,000 --> 00:00:02,500\nHello <i>world</i>\n\n2\n00:00:03,000 --> 00:00:04,000\nSecond line\n';
+    const cueParsed = parseSubtitles(srtIn);
+    check('parseSubtitles SRT strips tags + sorts', cueParsed.length === 2 && cueParsed[0].start === 1 && cueParsed[0].end === 2.5 && cueParsed[0].text === 'Hello world' && cueParsed[1].text === 'Second line', JSON.stringify(cueParsed));
+    const srtOut = buildSrt(cueParsed), vttOut = buildVtt(cueParsed);
+    check('buildSrt/buildVtt roundtrip', srtOut.includes('00:00:01,000 --> 00:00:02,500') && vttOut.startsWith('WEBVTT') && parseSubtitles(vttOut).length === 2);
+    store.project = fakeProject([]);
+    const subImp = importSubtitles(srtIn, { replace: true });
+    check('importSubtitles creates sub track + clips', subImp.track.kind === 'sub' && subImp.cues === 2 && subImp.track.clips.length === 2 && projectSubtitleCues().length === 2 && projectSubtitleCues()[0].start === 1);
+
+    // 12i. 純音訊 M4A 封裝
+    const m4aBytes = buildMp4({
+      width: 0, height: 0, fps: 30, videoSamples: [], avcC: null,
+      audio: { sampleRate: 48000, channels: 2, asc: Uint8Array.of(0x11, 0x90), bitrate: 192000, samples: [
+        { data: Uint8Array.of(1, 2, 3), duration: 1024 }, { data: Uint8Array.of(4, 5), duration: 1024 },
+      ] },
+    });
+    const m4aTag = Array.from(m4aBytes).map(c => String.fromCharCode(c)).join('');
+    check('buildMp4 audio-only writes M4A ftyp/moov/mp4a/mdat', m4aBytes.length > 200 && m4aTag.includes('ftyp') && m4aTag.includes('M4A ') && m4aTag.includes('moov') && m4aTag.includes('mp4a') && m4aTag.includes('mdat') && !m4aTag.includes('avc1'), `len=${m4aBytes.length}`);
+
+    // 12j. 最近專案
+    try {
+      localStorage.removeItem('daw.recent');
+      store.project = fakeProject([audioTrack('RC1')], { name: 'RecentCheck' });
+      rememberRecentProject();
+      const rec = recentProjects();
+      check('recentProjects remembers saved project', rec.length === 1 && rec[0].name === 'RecentCheck' && rec[0].tracks === 1 && rec[0].clips === 0, JSON.stringify(rec));
+      localStorage.removeItem('daw.recent');
+    } catch (_) { check('recentProjects remembers saved project', false, 'localStorage unavailable'); }
+
+    // ============ 13. migration ============
     const oldP = { version: 6, bpm: 120, tracks: [{ id: 't', kind: 'audio', clips: [] }] };
     migrateProject(oldP);
     check('migrateProject fills new fields', oldP.version === 7 && oldP.tracks[0].parentId === null && oldP.tracks[0].outBus === null && oldP.tuning === null && oldP.tracks[0].mpe === false);

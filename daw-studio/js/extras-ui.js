@@ -3,8 +3,10 @@ import { store } from './state.js';
 import { engine } from './engine.js';
 import { uid, computePeaks, toast } from './util.js';
 import { WORLD_PRESETS, presetInfo, applySamplerPreset, normalizeSampler } from './sampler.js';
-import { BUILTIN_TUNINGS, blockTuning, parseScala, parseTun, tuningName, formatCents } from './tuning.js';
+import { BUILTIN_TUNINGS, blockTuning, parseScala, parseTun, parseKbm, applyKbm, tuningName, formatCents } from './tuning.js';
 import { extState, openExtMidiPanel, extStatus, setupExtMidi } from './ext-midi.js';
+import { initMidiOut, midiOutList, midiOutProgram } from './midi-out.js';
+import { initMidiLearn } from './midi-learn.js';
 import { midiState } from './midi-input.js';
 
 function openPanel(id, cls, html) {
@@ -85,7 +87,11 @@ export function samplerSection(t) {
           <label>高 <input type="number" class="z-high" min="0" max="127" value="${z.high ?? 127}"></label>
           <label>微調c <input type="number" class="z-cents" min="-1200" max="1200" value="${z.tuneCents ?? 0}"></label>
           <label>增益dB <input type="number" class="z-gain" min="-30" max="24" step="0.5" value="${z.gainDb ?? 0}"></label>
+          <label>力度低 <input type="number" class="z-vlo" min="0" max="127" value="${z.velLow ?? 0}"></label>
+          <label>力度高 <input type="number" class="z-vhi" min="0" max="127" value="${z.velHigh ?? 127}"></label>
+          <label>RR群組 <input type="text" class="z-rr" maxlength="16" style="width:56px" value="${String(z.roundRobinGroup || '').replace(/"/g, '')}"></label>
           <label class="z-loop"><input type="checkbox" ${loopOn ? 'checked' : ''}> 循環</label>
+          <label class="z-rev"><input type="checkbox" ${z.reverse ? 'checked' : ''}> 反向</label>
         </div>`;
       row.querySelectorAll('input').forEach(inp => inp.addEventListener('keydown', e => e.stopPropagation()));
       row.querySelector('.sp-try').onclick = () => engine.audition(t.id, z.root ?? 60, 105, 0.8);
@@ -100,7 +106,11 @@ export function samplerSection(t) {
         z.high = Math.max(z.root, Math.min(127, Number(row.querySelector('.z-high').value) || 127));
         z.tuneCents = Number(row.querySelector('.z-cents').value) || 0;
         z.gainDb = Number(row.querySelector('.z-gain').value) || 0;
+        z.velLow = Math.max(0, Math.min(127, Number(row.querySelector('.z-vlo').value) || 0));
+        z.velHigh = Math.max(z.velLow, Math.min(127, Number(row.querySelector('.z-vhi').value) || 127));
+        z.roundRobinGroup = row.querySelector('.z-rr').value.trim() || undefined;
         z.loop = row.querySelector('.z-loop input').checked;
+        z.reverse = row.querySelector('.z-rev input').checked;
         store.dirty = true; store.emit('fx-live', {});
       };
       row.querySelectorAll('input').forEach(inp => inp.addEventListener('change', () => { store.checkpoint('調整取樣 zone'); upd(); store.changed('structure'); }));
@@ -129,7 +139,7 @@ export function openTuningPanel() {
     <div class="tune-body">
       <div class="ext-row"><span>內建律制</span><select class="tune-builtin">${BUILTIN_TUNINGS.map(b => `<option value="${b.id}">${b.name}（${b.cents.length} 音）</option>`).join('')}</select></div>
       <div class="ext-row"><button class="tbtn ghost tune-apply-builtin">套用內建律制</button><button class="tbtn ghost tune-clear">回到 12 平均律</button></div>
-      <div class="ext-row"><span>匯入 Scala 檔</span><input type="file" class="tune-file" accept=".scl,.tun,.txt"></div>
+      <div class="ext-row"><span>匯入 Scala 檔</span><input type="file" class="tune-file" accept=".scl,.tun,.kbm,.txt"></div>
       <div class="tune-list"></div>
       <p class="note">支援 Scala .scl 標準格式（分音或 a/b 比率，第一音為 1/1）；套用後 MIDI 軌與取樣器都以律制發聲。</p>
     </div>`);
@@ -163,13 +173,16 @@ export function openTuningPanel() {
     if (!f) return;
     try {
       const text = await f.text();
-      const tuning = /\.tun$/i.test(f.name) ? parseTun(text, f.name) : parseScala(text, f.name);
+      let tuning;
+      if (/\.kbm$/i.test(f.name)) tuning = applyKbm(store.project.tuning, parseKbm(text, f.name));
+      else if (/\.tun$/i.test(f.name)) tuning = parseTun(text, f.name);
+      else tuning = parseScala(text, f.name);
       store.checkpoint('匯入 Scala 律制');
       store.project.tuning = tuning;
       store.changed('transport');
-      toast(tuning.tun ? `已載入 .tun 律制：${tuning.name}（128 音表）` : `已載入 Scala 律制：${tuning.name}（${tuning.cents.length} 音）`);
+      toast(/\.kbm$/i.test(f.name) ? `已套用 .kbm 鍵盤映射：${tuning.kbmName}` : tuning.tun ? `已載入 .tun 律制：${tuning.name}（128 音表）` : `已載入 Scala 律制：${tuning.name}（${tuning.cents.length} 音）`);
       render();
-    } catch (err) { toast(/\.tun$/i.test(f.name) ? '.tun 檔解析失敗：' + err.message : 'Scala 檔解析失敗：' + err.message, 'error'); }
+    } catch (err) { toast(/\.kbm$/i.test(f.name) ? '.kbm 檔解析失敗：' + err.message : /\.tun$/i.test(f.name) ? '.tun 檔解析失敗：' + err.message : 'Scala 檔解析失敗：' + err.message, 'error'); }
   };
   render();
   const r = panel.getBoundingClientRect();
@@ -218,8 +231,46 @@ export function extStatusSection() {
   return sec;
 }
 
+export function midiOutSection(t) {
+  const sec = document.createElement('div');
+  sec.className = 'sec midi-out-sec';
+  sec.innerHTML = `<h4 style="margin-top:0">外部 MIDI 輸出 <span style="color:var(--tx2);font-weight:400">（External Instrument）</span></h4>
+    <div class="row"><span>輸出埠</span><select class="mo-port"><option value="">（內建音源）</option></select></div>
+    <div class="row"><span>聲道</span><select class="mo-ch">${Array.from({ length: 16 }, (_, i) => `<option value="${i}"${(t.midiOutCh || 0) === i ? ' selected' : ''}>${i + 1}</option>`).join('')}</select></div>
+    <div class="row"><button class="tbtn ghost mo-refresh" style="width:100%;height:24px">重新整理 MIDI 輸出埠</button></div>
+    <p class="note">選一個外部合成器或鼓機後，這一軌的即時彈奏與播放音符會從該埠送出（不再發內建音源）。外部音源的聲音需用音訊界面錄回或直接監聽；離線輸出不含外部 MIDI 音源。</p>`;
+  const sel = sec.querySelector('.mo-port');
+  const fill = () => {
+    const list = midiOutList();
+    const cur = t.midiOutId || '';
+    sel.innerHTML = '<option value="">（內建音源）</option>' + list.map(o => `<option value="${String(o.id).replace(/[<>&"]/g, '')}">${(o.name || o.id).replace(/[<>&]/g, '')}</option>`).join('');
+    if (list.some(o => o.id === cur)) sel.value = cur;
+  };
+  fill();
+  sel.addEventListener('keydown', e => e.stopPropagation());
+  sec.querySelector('.mo-ch').addEventListener('keydown', e => e.stopPropagation());
+  sel.onchange = () => {
+    store.checkpoint('變更外部 MIDI 輸出');
+    t.midiOutId = sel.value || null;
+    store.changed('structure');
+    toast(t.midiOutId ? `外部 MIDI 輸出：${sel.options[sel.selectedIndex].textContent}` : '改用內建音源');
+  };
+  sec.querySelector('.mo-ch').onchange = e => {
+    store.checkpoint('變更外部 MIDI 聲道');
+    t.midiOutCh = Number(e.target.value) || 0;
+    store.changed('structure');
+  };
+  sec.querySelector('.mo-refresh').onclick = async () => {
+    const r = await initMidiOut(true);
+    fill();
+    toast(r.denied ? 'MIDI 權限被拒絕' : r.supported ? `找到 ${midiOutList().length} 個 MIDI 輸出埠` : '這個瀏覽器不支援 Web MIDI');
+  };
+  return sec;
+}
+
 export function setupExtrasUi() {
   setupExtMidi();
+  initMidiLearn();
   store.on('midi-cc', () => {}) ;
   store.on('midi-bend', () => {});
   store.on('midi-pressure', () => {});

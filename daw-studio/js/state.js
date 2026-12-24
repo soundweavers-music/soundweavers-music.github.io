@@ -34,6 +34,8 @@ export function newTrack(index, kind = 'audio') {
     outBus: null,            // 輸出路由：null = Master；數字 = buses 索引
     mpe: false,              // MPE／每聲道表情
     bendRange: 2,            // pitch bend 範圍（半音）
+    midiOutId: null,         // 外部 MIDI 輸出埠（External Instrument）；null = 用內建音源
+    midiOutCh: 0,            // 外部輸出聲道 0–15
   };
   if (kind === 'midi') t.instrument = 'piano';
   if (kind === 'video') t.h = 74;      // 影片軌預設高一點，看得到畫面
@@ -289,6 +291,8 @@ export function migrateProject(p) {
     if (t.outBus === undefined) t.outBus = null;
     if (typeof t.mpe !== 'boolean') t.mpe = false;
     if (typeof t.bendRange !== 'number') t.bendRange = 2;
+    if (t.midiOutId === undefined) t.midiOutId = null;
+    if (typeof t.midiOutCh !== 'number') t.midiOutCh = 0;
     if (typeof t.isVCA !== 'boolean') t.isVCA = t.kind === 'folder';
     if (t.kind === 'midi' && t.instrument === 'sampler' && !t.sampler) {
       t.sampler = { preset: 'kalimba', zones: [{ id: 'zone_default', preset: 'kalimba', root: 60, low: 0, high: 127, gainDb: 0, pan: 0, tuneCents: 0, loop: false, name: '卡林巴 Kalimba' }], attack: 0.003, release: 0.08 };

@@ -1,6 +1,6 @@
 // 輸出 MP4：聲音先用離線算圖混好（跟輸出音檔完全同一條鏈），影像逐格畫到 canvas，
 // 再用瀏覽器的 WebCodecs 編成 H.264 + AAC，最後自己封裝成 MP4。全部在本機完成。
-import { store } from './state.js';
+import { store, clipStart, clipDur } from './state.js';
 import { engine } from './engine.js';
 import { buildMp4 } from './mp4-writer.js';
 import { composeFrame, videoSettings } from './video.js';
@@ -9,7 +9,7 @@ import { downloadBlob, toast } from './util.js';
 const safe = s => (s || '未命名').replace(/[\\/:*?"<>|]/g, '_');
 
 // AAC：先問瀏覽器支不支援，再把整段聲音切塊送進去
-async function encodeAac(buf, bitrate = 192000) {
+export async function encodeAac(buf, bitrate = 192000) {
   const sr = buf.sampleRate, ch = Math.min(2, buf.numberOfChannels);
   const cfg = { codec: 'mp4a.40.2', sampleRate: sr, numberOfChannels: ch, bitrate };
   const sup = await AudioEncoder.isConfigSupported(cfg).catch(() => ({ supported: false }));
@@ -124,5 +124,34 @@ export async function exportVideoMp4(opts = {}) {
   if (opts.download !== false) downloadBlob(blob, `${safe(p.name)}.mp4`);
   store.emit('export-progress', { done: true });
   if (opts.download !== false) toast(`已輸出 MP4（${W}×${H}・${fps}fps・${(bytes.length / 1048576).toFixed(1)} MB）`);
+  return blob;
+}
+
+// 純音訊 M4A（AAC-LC）：與 MP4 共用同一套 AAC 編碼與 MP4 音訊封裝
+export async function exportAudioM4a(opts = {}) {
+  await engine.ensure();
+  const p = store.project;
+  const end = store.projectEnd();
+  if (end <= 0) throw new Error('專案裡沒有任何片段可以輸出');
+  let range = { start: 0, end };
+  if (opts.range === 'loop' && p.loop.end > p.loop.start) range = { start: p.loop.start, end: p.loop.end };
+  else if (opts.range === 'selection') {
+    const items = [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean);
+    if (items.length) {
+      const s = Math.min(...items.map(x => clipStart(x.clip)));
+      const z = Math.max(...items.map(x => clipStart(x.clip) + clipDur(x.clip)));
+      range = { start: s, end: z };
+    }
+  }
+  const sr = [44100, 48000].includes(opts.sampleRate) ? opts.sampleRate : 48000;
+  store.emit('export-progress', { text: '混音算圖中…', frac: 0 });
+  const audioBuf = await engine.render({ start: range.start, end: range.end, sampleRate: sr, onProgress: f => store.emit('export-progress', { text: '混音算圖中…', frac: f * 0.55 }) });
+  store.emit('export-progress', { text: 'AAC 編碼中…', frac: 0.6 });
+  const audio = await encodeAac(audioBuf, opts.bitrate || 192000);
+  const bytes = buildMp4({ width: 0, height: 0, fps: 30, videoSamples: [], avcC: null, audio });
+  const blob = new Blob([bytes], { type: 'audio/mp4' });
+  if (opts.download !== false) downloadBlob(blob, `${safe(p.name)}.m4a`);
+  store.emit('export-progress', { done: true });
+  if (opts.download !== false) toast(`已輸出 M4A（AAC ${Math.round((opts.bitrate || 192000) / 1000)} kbps）`);
   return blob;
 }

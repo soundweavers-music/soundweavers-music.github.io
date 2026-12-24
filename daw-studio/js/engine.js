@@ -10,6 +10,7 @@ import { isActive, schedule as autoSchedule, AUTO_PARAMS, valueAt as valueAtBeat
 import { fadeEnv } from './clip-ops.js';
 import { tuningMidi } from './tuning.js';
 import { samplerVoice, scheduleSamplerNote, samplerTail } from './sampler.js';
+import { midiOutNoteOn, midiOutNoteOff, midiOutScheduleNote, cancelMidiOutTimers } from './midi-out.js';
 
 const LOOKAHEAD = 0.12;   // 節拍器排程預看秒數
 const MIDI_AHEAD = 0.25;  // MIDI 音符排程預看秒數（不一次排完，長曲子也不會建出上萬個節點）
@@ -576,6 +577,10 @@ class Engine {
         const endPos = Math.min(e.e, seg.posEnd);
         const vel = curveVel(e.v, e.track.velCurve);
         const whenAt = Math.max(at, ctxNow), dur = endPos - e.s;
+        if (e.track.midiOutId) {
+          midiOutScheduleNote(e.track.midiOutId, e.track.midiOutCh || 0, Math.round(e.p), vel, Math.max(0, whenAt - ctxNow), dur);
+          continue;
+        }
         const v = e.track.instrument === 'sampler'
           ? scheduleSamplerNote(this.ctx, e.strip.input, e.track.sampler, e.p, vel, whenAt, dur, store.buffers)
           : scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p, vel, whenAt, dur, { synth: e.track.synth });
@@ -595,6 +600,12 @@ class Engine {
     const key = trackId + ':' + midi;
     this.live.get(key)?.release(this.ctx.currentTime);
     const pm = tuningMidi(Math.max(0, Math.min(127, midi + (t.transpose || 0))), store.project.tuning);
+    if (t.midiOutId) {
+      const port = t.midiOutId, ch = t.midiOutCh || 0, note = Math.round(pm), v = curveVel(vel, t.velCurve);
+      midiOutNoteOn(port, ch, note, v);
+      this.live.set(key, { end: Infinity, release() { midiOutNoteOff(port, ch, note); }, kill() { midiOutNoteOff(port, ch, note); } });
+      return;
+    }
     const v = t.instrument === 'sampler'
       ? samplerVoice(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime, store.buffers)
       : startVoice(this.ctx, strip.input, t.instrument || 'piano', pm, curveVel(vel, t.velCurve),
@@ -620,6 +631,10 @@ class Engine {
     const t = store.track(trackId), strip = this.strips.get(trackId);
     if (!t || !strip) return;
     const pm = tuningMidi(Math.max(0, Math.min(127, midi + (t.transpose || 0))), store.project.tuning);
+    if (t.midiOutId) {
+      midiOutScheduleNote(t.midiOutId, t.midiOutCh || 0, Math.round(pm), curveVel(vel, t.velCurve), 0.005, dur);
+      return;
+    }
     if (t.instrument === 'sampler') {
       scheduleSamplerNote(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime + 0.005, dur, store.buffers);
       return;
@@ -649,6 +664,7 @@ class Engine {
     this.position = this.currentTime();
     this.playing = false;
     this.loopCycle = 0;
+    cancelMidiOutTimers();
     this._stopSources();
     this._setTransport([]);
     clearTimeout(this.loopTimer);
@@ -820,6 +836,7 @@ class Engine {
       for (const clip of t.clips) {
         if (isMidiClip(clip)) {
           if (clip.compActive === false) continue;
+          if (t.midiOutId) continue;   // 外部 MIDI 音源不參與離線算圖（需錄成音訊或另用 Bounce）
           for (const e of midiEvents(clip, t.transpose || 0, t)) {
             if (e.s < start + lat - 1e-6 || e.s >= end) continue;
             const pm = tuningMidi(e.p, p.tuning);

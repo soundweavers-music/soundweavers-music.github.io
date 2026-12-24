@@ -35,7 +35,7 @@
 
 | 工具 | 做什麼 |
 |---|---|
-| 🎚️ **織音AI線上編曲製作** | 免安裝的多軌 DAW：最多 64 軌、Take Lanes／Comping、Warp 時間標記、MIDI 與 CC／MPE／MIDI 2.0、取樣器與 Scala 微分音、資料夾／VCA／任意 Bus 路由、效果器與 IR 卷積、混音台、母帶與響度、智慧編曲與創作、人聲修音與和聲、本機 AI 音訊修復、外部 MIDI Clock／Mackie／HUI；輸出 WAV／AIFF／FLAC／MP3／MP4、CUE／DDP／AAF／DAWproject 與分軌，支援 PWA 離線。 |
+| 🎚️ **織音AI線上編曲製作** | 免安裝的多軌 DAW：最多 64 軌、Take Lanes／Comping、Warp 時間標記、MIDI 與 CC／MPE／MIDI 2.0、取樣器與 Scala／.kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI／取樣切片、資料夾／VCA／任意 Bus 路由、效果器與 IR 卷積、混音台與 AI 混音健檢、母帶與響度、智慧編曲與創作、人聲修音與和聲、本機 AI 音訊修復、外部 MIDI Clock／Mackie／HUI／MIDI Learn／外部 MIDI 輸出；SRT／VTT 字幕、自動暫存版本與效能監控；輸出 WAV／AIFF／FLAC／MP3／M4A／MP4、CUE／DDP／AAF／DAWproject 與分軌，支援 PWA 離線。 |
 | 🎼 **織音AI自動轉譜** | 上傳歌曲自動抓出和弦與旋律，變成可移調、可編輯、可列印的簡譜式小節表。 |
 | 🎸 **世界樂器指版與和弦圖** | 19 種彈撥樂器的調弦、各調性和弦、指版音位與順階和弦。 |
 | 🎯 **線上調音器與節拍器** | 麥克風即時測音高與音分偏差，15 種樂器調弦、參考音與節拍器。 |

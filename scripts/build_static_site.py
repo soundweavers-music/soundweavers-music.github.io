@@ -1131,7 +1131,7 @@ def build_index(instruments):
           </a>
           <a class="featured-card" href="{resolve_url(index_path, '/tools/daw/')}" style="background:linear-gradient(135deg,#1f2937,#111827);border:1px solid #374151;color:#e5e7eb;">
             <strong>🎚️ 織音AI線上編曲製作</strong>
-            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／取樣器／Scala 微分音／IR 卷積／外部 MIDI；可存專案與輸出 WAV／AIFF／FLAC／MP3／CUE／DDP／AAF／DAWproject；音檔不會上傳雲端</span>
+            <span>瀏覽器裡的多軌錄音與混音，最多 64 軌、Take Lanes／Warp／取樣器與 Scala .kbm 微分音／音訊轉 MIDI／步進音序器／琶音器／Groove 量化／IR 卷積／外部 MIDI 與 MIDI Learn；AI 混音健檢、SRT／VTT 字幕、可存專案與輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject；音檔不會上傳雲端</span>
           </a>
         </div>
       </section>
@@ -3093,7 +3093,7 @@ def build_about_page():
           <li><strong>{link('/chord-detection/', '織音AI自動轉譜')}</strong>　上傳歌曲，AI 自動轉成簡譜（旋律＋和弦＋歌詞），可即時編輯、播放、列印成出版譜；檔案不會離開你的電腦。</li>
           <li><strong>{link('/tools/tuner/', '線上調音器與節拍器')}</strong>　用麥克風測音高與音分偏差，內建 15 種樂器調弦與節拍器。</li>
           <li><strong>{link('/tools/lrc/', '織音AI歌詞自動辨識')}</strong>　沒有歌詞也能用：AI 直接聽出歌詞與時間，再邊聽邊微調，輸出 .lrc 或 .srt。</li>
-          <li><strong>{link('/tools/daw/', '織音AI線上編曲製作')}</strong>　免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、Take Lanes／Comping、Warp 時間標記、MIDI 編曲與 CC／MPE／MIDI 2.0、資料夾／VCA／Bus 路由、取樣器與 Scala 微分音、IR 卷積、AI 音訊修復、外部 MIDI Clock／Mackie／HUI、效果器、混音、母帶與 CUE／DDP／AAF／DAWproject 交換輸出。（{link('/tools/daw/guide/', '使用說明')}）</li>
+          <li><strong>{link('/tools/daw/', '織音AI線上編曲製作')}</strong>　免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、Take Lanes／Comping、Warp 時間標記、MIDI 編曲與 CC／MPE／MIDI 2.0、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、資料夾／VCA／Bus 路由、取樣器與 Scala／.kbm 微分音、IR 卷積、AI 音訊修復與 AI 混音健檢、外部 MIDI Clock／Mackie／HUI／MIDI Learn／外部 MIDI 輸出、SRT／VTT 字幕、自動暫存版本、效果器、混音、母帶與 CUE／DDP／AAF／DAWproject 交換輸出。（{link('/tools/daw/guide/', '使用說明')}）</li>
           <li><strong>{link('/tools/create/', '織音AI線上音樂創作')}</strong>　一句話描述風格、寫好歌詞，AI 在瀏覽器裡做出整首歌，可試聽、下載 WAV／MP3 或送進編曲工具。</li>
           <li><strong>{link('/tools/dubbing/', '織音AI配音剪輯')}</strong>　把字幕變成配音，或在瀏覽器裡分段錄口白、AI 判斷還缺哪一句再補錄；自動對齊、調速、降噪與呼吸處理。</li>
         </ul>
@@ -3107,12 +3107,12 @@ def build_about_page():
         <p><strong>檔案不會上傳。</strong>這個頁面的安全政策（Content-Security-Policy 的 <code>connect-src</code>）只允許連到本站自己，以及 Hugging Face——後者<strong>只用來下載 AI 模型</strong>（例如 AI 作曲，第一次使用時才下載），其他伺服器一律擋下。本站是沒有後端的靜態網站，頁面裡也沒有任何上傳檔案的程式，所以你的錄音、匯入的音檔與專案，在技術上就不可能離開你的電腦。專案存成 <code>.zyproj</code> 檔放在你自己的硬碟，瀏覽器另外會自動暫存一份，避免關掉分頁時遺失。</p>
         <ul class="about-index">
           <li><strong>多軌錄音與編輯</strong>　最多 64 軌；可錄麥克風、拖入本機音檔，切割、修剪、淡入淡出、鎖定／群組、等功率交叉淡變與 Ripple 刪除；支援多軌循環錄音、Take Lanes 與自動／手動 Comping，以及片段 Warp 時間標記。</li>
-          <li><strong>MIDI 編曲</strong>　鋼琴捲簾、232 種織音合成音色與鼓組；可接 MIDI 鍵盤，支援 CC、Aftertouch、Pitch Bend、MPE 與 MIDI 2.0 UMP 輸入、.mid 匯入／匯出，也能載入 SoundFont（.sf2）音色庫；另有取樣器／世界樂器取樣庫與 Scala 微分音律制。</li>
+          <li><strong>MIDI 編曲</strong>　鋼琴捲簾、232 種織音合成音色與鼓組；可接 MIDI 鍵盤，支援 CC、Aftertouch、Pitch Bend、MPE 與 MIDI 2.0 UMP 輸入、.mid 匯入／匯出，也能載入 SoundFont（.sf2）音色庫；另有取樣器／世界樂器取樣庫與 Scala .scl／.tun／.kbm 微分音律制、步進音序器、琶音器、Groove 律動量化、音訊轉 MIDI（旋律／貝斯／鼓組／和弦）與 Slice to MIDI、取樣器力度層／Round Robin／反向、MIDI Learn 與外部 MIDI 輸出。</li>
           <li><strong>效果器與自動化</strong>　多段 EQ、壓縮、殘響、IR 卷積殘響、延遲、合唱、飽和度、去齒音、噪音閘與 8 套效果鏈預設；自動化支援曲線形狀與 Read／Touch／Latch／Write 寫入，以及 Sidechain Ducking、軌道凍結與 Bounce。</li>
-          <li><strong>混音與母帶</strong>　混音台、Send 匯流排、任意 Bus 路由、資料夾／VCA 群組、Mix Snapshots、A／B 全域比對；母帶處理鏈附 LUFS 響度表、參考曲比對與一鍵最佳化。</li>
+          <li><strong>混音與母帶</strong>　混音台、Send 匯流排、任意 Bus 路由、資料夾／VCA 群組、Mix Snapshots、A／B 全域比對、AI 混音健檢（峰值／相位／遮蔽／響度）；母帶處理鏈附 LUFS 響度表、參考曲比對與一鍵最佳化。</li>
           <li><strong>人聲／伴奏分離與修復</strong>　簡易版人聲／伴奏分離、Demucs AI 分離，以及本機 AI 音訊修復（去嗡嗡、咔噠、削波、底噪）。</li>
-          <li><strong>外部 MIDI</strong>　MIDI Clock Master／Slave 同步與 Mackie Control／HUI 控制介面。</li>
-          <li><strong>輸出與離線安裝</strong>　WAV、AIFF、FLAC、MP3、影片 MP4、MIDI、CUE＋WAV、DDP 2.00 交換包、AAF 交換包、DAWproject、分軌與乾聲分軌；支援 PWA 安裝與 Service Worker 離線快取。</li>
+          <li><strong>外部 MIDI</strong>　MIDI Clock Master／Slave 同步、Mackie Control／HUI 控制介面、MIDI Learn 控制器學習與外部 MIDI 樂器輸出。</li>
+          <li><strong>輸出與離線安裝</strong>　WAV、AIFF、FLAC、MP3、M4A／AAC、影片 MP4、MIDI、CUE＋WAV、DDP 2.00 交換包、AAF 交換包、DAWproject、分軌與乾聲分軌；字幕 SRT／WebVTT 匯入匯出、自動暫存版本、效能監控；支援 PWA 安裝與 Service Worker 離線快取。</li>
         </ul>
         <p>建議使用桌機版 Chrome 或 Edge。瀏覽器的錄音延遲比原生軟體高，錄音時請使用有線耳機。詳細操作請看{link('/tools/daw/guide/', '使用說明')}。</p>
       </div>
@@ -3453,7 +3453,7 @@ def build_llms_txt():
 
 ## 線上工具（免費、免登入、免安裝）
 
-- [織音AI線上編曲製作（DAW）]({site}/tools/daw/)：瀏覽器裡的編曲軟體。最多 64 軌多軌錄音、Take Lanes／Comping、Warp 時間標記、MIDI 編曲與 CC／MPE／MIDI 2.0、232 種音色、取樣器與 Scala 微分音、資料夾／VCA／Bus 路由、效果器（含 IR 卷積）、混音與母帶、參考曲比對、AI 音訊修復、外部 MIDI Clock／Mackie／HUI，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／AIFF／FLAC／MP3／MP4、CUE／DDP／AAF／DAWproject 與分軌，並支援 PWA 離線安裝。
+- [織音AI線上編曲製作（DAW）]({site}/tools/daw/)：瀏覽器裡的編曲軟體。最多 64 軌多軌錄音、Take Lanes／Comping、Warp 時間標記、MIDI 編曲與 CC／MPE／MIDI 2.0、232 種音色、取樣器與 Scala／.kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、Slice to MIDI、資料夾／VCA／Bus 路由、效果器（含 IR 卷積）、混音與母帶、AI 混音健檢、參考曲比對、AI 音訊修復、外部 MIDI Clock／Mackie／HUI／MIDI Learn／外部 MIDI 輸出、SRT／VTT 字幕、自動暫存版本與效能監控，另有智慧編曲、智慧混音、自動伴奏、人聲分離與修音。音檔不上傳，可匯出 WAV／AIFF／FLAC／MP3／M4A／MP4、CUE／DDP／AAF／DAWproject 與分軌，並支援 PWA 離線安裝。
 - [織音AI自動轉譜]({site}/chord-detection/)：自動抓和弦、旋律與歌詞，可移調、算出 Capo 位置，匯出簡譜或五線譜。
 - [織音AI歌詞]({site}/tools/lrc/)：直接聽歌辨識歌詞。
 - [織音AI配音剪輯]({site}/tools/dubbing/)：貼上文字產生人聲，可逐句調整。
@@ -4035,17 +4035,20 @@ def daw_seo_block(canonical: str) -> str:
         "featureList": [
             "多軌錄音與剪輯（最多 64 軌，含鎖定、群組、交叉淡變、Ripple 刪除、Take Lanes／Comping 與 Warp 時間標記）",
             "MIDI 捲簾編輯與 232 種內建音色；CC、Aftertouch、MPE、MIDI 2.0 UMP 與 .mid 匯入匯出",
-            "取樣器與世界樂器取樣庫、Scala .scl 微分音律制",
+            "取樣器與世界樂器取樣庫、Scala .scl／.tun／.kbm 微分音律制",
+            "步進音序器、琶音器、Groove 律動量化與音訊轉 MIDI（旋律／貝斯／鼓組／和弦）",
             "EQ、壓縮、殘響、IR 卷積殘響、延遲、飽和、去齒音等效果器與 8 套效果鏈預設",
             "混音台、Send、任意 Bus 路由、資料夾／VCA、Mix Snapshots、A/B 比對與自動化曲線（含 Read／Touch／Latch／Write）",
+            "AI 混音健檢（峰值／相位／遮蔽／響度）",
             "Sidechain Ducking、軌道凍結與 Bounce in Place",
             "母帶處理、LUFS 響度表與參考曲比對",
             "智慧編曲、智慧混音、專輯母帶",
             "自動伴奏電子琴（15 種曲風）",
             "人聲修音、和聲、人聲分離與本機 AI 音訊修復",
-            "外部 MIDI Clock 同步與 Mackie／HUI 控制介面",
-            "影片字幕軌與 MP4 輸出",
-            "輸出 WAV／AIFF／FLAC／MP3、CUE＋WAV、DDP 2.00、AAF、DAWproject、分軌與乾聲分軌",
+            "外部 MIDI Clock 同步、Mackie／HUI 控制介面、MIDI Learn 與外部 MIDI 輸出",
+            "影片字幕軌（SRT／VTT 匯入匯出）與 MP4 輸出",
+            "輸出 WAV／AIFF／FLAC／MP3／M4A、CUE＋WAV、DDP 2.00、AAF、DAWproject、分軌與乾聲分軌",
+            "自動暫存版本歷史與效能監控",
             "PWA 安裝與 Service Worker 離線快取",
             "專案存成 .zyproj 檔，存在自己的電腦上",
         ],
@@ -4164,14 +4167,14 @@ def build_daw_tool():
         build_daw_course(page_dir)
         write(gout, page(
             "織音AI線上編曲製作　使用說明", body, gout, extra_head=css,
-            meta_description="織音AI線上編曲製作的完整使用說明：錄音、Take Lanes／Comping、Warp、MIDI 與 MPE／MIDI 2.0、SoundFont 音色庫、取樣器與 Scala 微分音、效果器與 IR 卷積、資料夾／VCA／Bus 路由、混音、自動化、AI 音訊修復、外部 MIDI、母帶與 CUE／DDP／AAF／DAWproject 輸出。",
+            meta_description="織音AI線上編曲製作的完整使用說明：錄音、Take Lanes／Comping、Warp、MIDI 與 MPE／MIDI 2.0、SoundFont 音色庫、取樣器與 Scala／.kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、效果器與 IR 卷積、資料夾／VCA／Bus 路由、混音、自動化、AI 音訊修復與混音健檢、外部 MIDI／MIDI Learn、SRT／VTT 字幕、母帶與 CUE／DDP／AAF／DAWproject／M4A 輸出。",
             meta_keywords="DAW,線上編曲,瀏覽器編曲,錄音軟體,混音,母帶,LUFS,MIDI,MPE,SoundFont,人聲分離,IR,Warp,Take Lanes,DAWproject,DDP",
         ))
 
 
 # 全站工具清單：/tools/ 總覽頁與各工具頁的「相關工具」都用這一份，新增工具只要改這裡
 TOOLS = [
-    ("/tools/daw/", "🎚️", "織音AI線上編曲製作", "", "免安裝的瀏覽器編曲軟體：最多 64 軌的多軌錄音、Take Lanes／Comping、Warp、MIDI 編曲與 CC／MPE／MIDI 2.0、取樣器與 Scala 微分音、資料夾／VCA／Bus 路由、效果器與 IR 卷積、混音、母帶、AI 音訊修復、外部 MIDI Clock／Mackie／HUI，輸出 WAV／AIFF／FLAC／MP3／MP4、CUE／DDP／AAF／DAWproject 與分軌。檔案不會上傳，可安裝成 PWA 離線使用。", "/tools/daw/guide/"),
+    ("/tools/daw/", "🎚️", "織音AI線上編曲製作", "", "免安裝的瀏覽器編曲軟體：最多 64 軌的多軌錄音、Take Lanes／Comping、Warp、MIDI 編曲與 CC／MPE／MIDI 2.0、取樣器與 Scala .kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、資料夾／VCA／Bus 路由、效果器與 IR 卷積、混音、AI 混音健檢、母帶、AI 音訊修復、外部 MIDI Clock／Mackie／HUI／MIDI Learn／外部 MIDI 輸出、SRT／VTT 字幕、自動暫存版本與效能監控，輸出 WAV／AIFF／FLAC／MP3／M4A／MP4、CUE／DDP／AAF／DAWproject 與分軌。檔案不會上傳，可安裝成 PWA 離線使用。", "/tools/daw/guide/"),
     ("/tools/create/", "🎵", "織音AI線上音樂創作", "New", "一句話描述風格、寫好歌詞，AI 就在瀏覽器裡做出整首歌：有人聲、有編曲。可試聽、下載 WAV／MP3，或送進編曲工具繼續編輯。", "/tools/create/guide/"),
     ("/chord-detection/", "🎼", "織音AI自動轉譜", "", "上傳歌曲，AI 自動轉成簡譜：旋律、和弦、歌詞一次排好，可即時編輯、播放、移調、列印成出版譜。", "/chord-detection/guide/"),
     ("/tools/tuner/", "🎯", "線上調音器與節拍器", "", "麥克風即時測音高與音分偏差，內建 15 種樂器調弦與參考音，右欄還有節拍器。", "/tools/tuner/guide/"),

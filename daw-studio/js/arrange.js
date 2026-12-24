@@ -28,6 +28,8 @@ import { openWarpPanel } from './warp.js';
 import { openRepairPanel } from './audio-repair.js';
 import { openTakePanel } from './takes.js';
 import { addFolder, assignFolder, toggleCollapse } from './routing.js';
+import { openAudioToMidiPanel } from './audio-to-midi.js';
+import { openSlicePanel } from './slice-ui.js';
 
 const $ = id => document.getElementById(id);
 let lanes, lanesInner, headersInner, ruler, rulerWrap, grid, loopbar, playhead, phCap;
@@ -1164,6 +1166,8 @@ function onLanesContext(e) {
         { label: '分離人聲／伴奏（簡易版）', disabled: n > 1, action: () => separateClip(id) },
         { label: 'Warp 時間標記…', disabled: n > 1 || !found.bufferId, action: () => openWarpPanel(id) },
         { label: 'AI 音訊修復…（去嗡嗡／咔噠／削波／底噪）', disabled: n > 1 || !found.bufferId, action: () => openRepairPanel(id) },
+        { label: '音訊轉 MIDI…（旋律／貝斯／鼓組／和弦）', disabled: n > 1 || !found.bufferId, action: () => openAudioToMidiPanel(id) },
+        { label: 'Slice to MIDI…（取樣切片）', disabled: n > 1 || !found.bufferId, action: () => openSlicePanel(id) },
         { label: '去除呼吸聲…', disabled: n > 1 || !found.bufferId, action: () => openBreathPanel(store.findClip(id).track.id, id) },
         { label: 'AI 分離人聲／伴奏（Demucs）…', disabled: n > 1, action: () => openAiSeparate(id) },
         ...(found.takeGroup ? [{ label: 'Take Lanes／Comping…', action: () => openTakePanel(store.findClip(id).track.id) }] : []),
