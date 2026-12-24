@@ -1,4 +1,5 @@
 // 共用小工具：dB 換算、時間格式、WAV 編碼、id、波形峰值
+import { secToBeat } from './tempo.js';
 export const dbToGain = db => (db <= -60 ? 0 : Math.pow(10, db / 20));
 export const gainToDb = g => (g <= 0.000001 ? -Infinity : 20 * Math.log10(g));
 export const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -20,8 +21,14 @@ export function fmtTime(sec) {
 
 // 秒 → 小節.拍.十六分.tick（以 4 分音符為一拍，譜號分母目前固定 4）
 export function fmtBars(sec, bpm, sigNum) {
-  const beatLen = 60 / bpm;
-  const beats = Math.max(0, sec / beatLen);
+  let beats;
+  if (bpm && typeof bpm === 'object') {
+    beats = Math.max(0, secToBeat(bpm, sec));
+    sigNum = bpm.sigNum || sigNum || 4;
+  } else {
+    const beatLen = 60 / bpm;
+    beats = Math.max(0, sec / beatLen);
+  }
   const bar = Math.floor(beats / sigNum) + 1;
   const beat = Math.floor(beats % sigNum) + 1;
   const frac = beats - Math.floor(beats);

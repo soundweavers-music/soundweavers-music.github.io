@@ -5,6 +5,7 @@
 //        移調與對齊音階、長度工具、反轉／倒影／速度加倍減半、選取工具
 //  檢視：顏色依據、音符標籤、音高列高度、水平縮放、跟隨播放頭、時間尺拖曳播放頭
 import { store, isMidiClip, spb, clipStart } from './state.js';
+import { beatToSec, secToBeat } from './tempo.js';
 import { engine, pedalSpans } from './engine.js';
 import { PRESETS, DRUM_NAMES, noteName } from './synth.js';
 import { toast } from './util.js';
@@ -338,7 +339,7 @@ export function draw() {
   const mask = scaleMask();
 
   // 播放時跟著播放頭
-  const ph = engine.currentTime() / spb() - clip.startBeat;
+  const ph = secToBeat(store.project, engine.currentTime()) -clip.startBeat;
   if (pr.follow && engine.playing) {
     const px = xOf(ph) - sx;
     if (px < 4 || px > W - 4) wrap.scrollLeft = Math.max(0, xOf(ph) - W * 0.12);
@@ -417,7 +418,7 @@ function drawRuler(W, sx) {
   // 播放頭三角
   const f = cur();
   if (f) {
-    const x = KEYS_W + xOf(engine.currentTime() / spb() - f.clip.startBeat) - sx;
+    const x = KEYS_W + xOf(secToBeat(store.project, engine.currentTime()) -f.clip.startBeat) - sx;
     if (x >= KEYS_W && x <= W) {
       g.fillStyle = cssVar('--playhead');
       g.beginPath(); g.moveTo(x - 4, RULER_H - 8); g.lineTo(x + 4, RULER_H - 8); g.lineTo(x, RULER_H - 1); g.closePath(); g.fill();
@@ -668,7 +669,7 @@ function bindRuler() {
     const r = body.getBoundingClientRect();
     const seek = ev => {
       const x = Math.max(0, ev.clientX - r.left - KEYS_W + wrap.scrollLeft);
-      engine.seek((f.clip.startBeat + bOf(x)) * spb());
+      engine.seek(beatToSec(store.project, f.clip.startBeat + bOf(x)));
     };
     seek(e);
     const mv = ev => seek(ev);
@@ -1490,7 +1491,7 @@ function splitNoteAt(note, beat) {
 
 export function splitAtPlayhead() {
   const f = cur(); if (!f) return;
-  const t = engine.currentTime() / spb() - f.clip.startBeat;
+  const t = secToBeat(store.project, engine.currentTime()) -f.clip.startBeat;
   const pool = pr.sel.size ? [...pr.sel] : f.clip.notes;
   const ns = pool.filter(n => t > n.t + 1e-3 && t < n.t + n.d - 1e-3);
   if (!ns.length) { toast('把播放頭移到要切開的音符上（或用剪刀工具直接點音符）', 'warn'); return; }
@@ -1546,7 +1547,7 @@ export function pasteNotes() {
   const f = cur(); const cb = pr.clipboard;
   if (!f || !cb) return false;
   store.checkpoint();
-  const ph = engine.currentTime() / spb() - f.clip.startBeat;
+  const ph = secToBeat(store.project, engine.currentTime()) -f.clip.startBeat;
   const at = ph >= 0 && ph <= f.clip.lengthBeats ? snapB(ph) : cb.at;
   const added = cb.notes.map(o => ({ ...o, t: Math.max(0, at + o.t) }));
   f.clip.notes.push(...added);

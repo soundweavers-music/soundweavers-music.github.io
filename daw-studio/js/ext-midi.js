@@ -4,6 +4,10 @@ import { store } from './state.js';
 import { engine } from './engine.js';
 import { toast, clamp } from './util.js';
 import { addInputHook, setRawInputActive } from './midi-input.js';
+import { beatToSec, secToBeat, tempoAtBeat, setBaseBpm } from './tempo.js';
+import {
+  secToMtc, encodeMtcQuarterFrames, decodeMtcQuarterFrames, mtcMessage, MtcDecoder, mtcFpsFromCode,
+} from './mtc.js';
 
 const S = {
   access: null,
@@ -21,6 +25,14 @@ const S = {
   lastTickAt: 0,
   transportHooked: false,
   mockOut: null,
+  mtcOut: localStorage.getItem('daw.mtcOut') === '1',
+  mtcFps: Number(localStorage.getItem('daw.mtcFps') || 25),
+  mtcTimer: null,
+  mtcNext: 0,
+  mtcPhase: 0,
+  mtcSent: 0,
+  mtcTc: null,
+  mtcDecoder: new MtcDecoder(),
 };
 
 export const extState = S;
@@ -50,22 +62,28 @@ export function clockTick() {
   if (S.clockMode !== 'master' || !S.enabled) return;
   send([0xF8]);
 }
-// MIDI Song Position Pointer：位置以 16 分音符（MIDI beat）為單位，14-bit
-export function songPositionBeats(sec, bpm = store.project.bpm) {
-  return Math.max(0, Math.min(16383, Math.round(sec * bpm / 60 * 4)));
+// MIDI Song Position Pointer：位置以 16 分音符（MIDI beat = 4 分音符的 1/4）為單位，14-bit
+export function songPositionBeats(sec, bpm = store.project) {
+  const q = typeof bpm === 'object'
+    ? secToBeat(bpm, sec) * 4
+    : sec * (bpm || 120) / 60 * 4;
+  return Math.max(0, Math.min(16383, Math.round(q)));
 }
 export function sendSongPosition(sec) {
   const v = songPositionBeats(sec);
   return send([0xF2, v & 0x7f, (v >> 7) & 0x7f]);
 }
 // 以 performance.now 為基準、逐 tick 補償 JS 計時器漂移的 MIDI Clock 輸出
+// 速度地圖：每一段循環重新讀目前位置的速度，速度變化時 clock 間隔跟著改變
 function startClockOut() {
   stopClockOut();
   let next = performance.now();
   const loop = () => {
     if (!S.enabled || S.clockMode !== 'master' || !engine.playing) { stopClockOut(); return; }
     const now = performance.now();
-    const step = clockIntervalMs(store.project.bpm);
+    const pos = engine.currentTime();
+    const bpmNow = tempoAtBeat(store.project, secToBeat(store.project, pos));
+    const step = clockIntervalMs(bpmNow);
     let guard = 0;
     while (next <= now + 3 && guard < 6) { clockTick(); next += step; guard++; }
     if (next < now - 50) next = now + step;   // 分頁被暫停後重新對齊
@@ -75,6 +93,57 @@ function startClockOut() {
 }
 function stopClockOut() {
   if (S.timer) { clearTimeout(S.timer); clearInterval(S.timer); S.timer = null; }
+}
+
+// ---------------- MIDI Time Code（MTC）Master 輸出 ----------------
+export function setMtcOut(on, fps = S.mtcFps) {
+  S.mtcOut = !!on;
+  const f = Number(fps);
+  S.mtcFps = [24, 25, 29.97, 30].includes(f) ? f : 25;
+  localStorage.setItem('daw.mtcOut', S.mtcOut ? '1' : '0');
+  localStorage.setItem('daw.mtcFps', String(S.mtcFps));
+  stopMtcOut();
+  if (S.mtcOut && S.enabled && engine.playing) { sendMtcFull(engine.currentTime()); startMtcOut(); }
+  store.emit('ext-midi', extStatus());
+  return S.mtcOut;
+}
+export function stopMtcOut() {
+  if (S.mtcTimer) { clearTimeout(S.mtcTimer); S.mtcTimer = null; }
+  S.mtcNext = 0; S.mtcPhase = 0;
+}
+export function sendMtcFull(sec = engine.currentTime()) {
+  const tc = secToMtc(sec, S.mtcFps);
+  const bytes = encodeMtcQuarterFrames(tc);
+  for (const b of bytes) send(mtcMessage(b));
+  S.mtcSent += bytes.length;
+  S.mtcTc = tc;
+  return tc;
+}
+export function mtcTick() {
+  if (!S.enabled || !S.mtcOut) return false;
+  const sec = engine.playing ? engine.currentTime() : engine.position;
+  const tc = secToMtc(sec, S.mtcFps);
+  const bytes = encodeMtcQuarterFrames(tc);
+  const ok = send(mtcMessage(bytes[S.mtcPhase & 7]));
+  if (ok) S.mtcSent++;
+  S.mtcPhase = (S.mtcPhase + 1) & 7;
+  S.mtcTc = tc;
+  return ok;
+}
+function startMtcOut() {
+  stopMtcOut();
+  if (!S.enabled || !S.mtcOut) return;
+  let next = performance.now();
+  const step = 1000 / (S.mtcFps * 4);
+  const loop = () => {
+    if (!S.enabled || !S.mtcOut || !engine.playing) { stopMtcOut(); return; }
+    const now = performance.now();
+    let guard = 0;
+    while (next <= now + 2 && guard < 8) { mtcTick(); next += step; guard++; }
+    if (next < now - 50) next = now + step;
+    S.mtcTimer = setTimeout(loop, Math.max(1, next - performance.now()));
+  };
+  loop();
 }
 
 export function setClockMode(mode) {
@@ -100,8 +169,9 @@ export function setExtEnabled(on) {
   S.enabled = !!on;
   setRawInputActive(S.enabled);
   localStorage.setItem('daw.extMidi', S.enabled ? '1' : '0');
-  if (!S.enabled) { stopClockOut(); }
+  if (!S.enabled) { stopClockOut(); stopMtcOut(); }
   else if (S.clockMode === 'master' && engine.playing) startClockOut();
+  if (S.enabled && S.mtcOut && engine.playing) startMtcOut();
   store.emit('ext-midi', extStatus());
 }
 
@@ -115,6 +185,12 @@ export function setOutputId(id) {
 export function handleExtMessage(data, nowMs = performance.now()) {
   if (!S.enabled) return false;
   const st = data[0];
+  // MTC quarter frame（0xF1 + data）：累積一輪 8 個 nibble 後更新目前 timecode 顯示
+  if (st === 0xF1 && data.length >= 2) {
+    const tc = S.mtcDecoder.feed(data[1]);
+    if (tc) { S.mtcTc = tc; store.emit('ext-midi', extStatus()); }
+    return true;
+  }
   // realtime clock
   if (st === 0xF8) {
     if (S.clockMode === 'slave') {
@@ -132,7 +208,7 @@ export function handleExtMessage(data, nowMs = performance.now()) {
             if (S.pulseCount > 24 && S.slaveReady) {
               const nb = Math.round(S.clockBpm * 10) / 10;
               if (Math.abs(nb - store.project.bpm) > 0.05) {
-                store.project.bpm = nb;
+                setBaseBpm(store.project, nb);
                 store.changed('transport');
               }
             }
@@ -157,10 +233,10 @@ export function handleExtMessage(data, nowMs = performance.now()) {
     if (S.clockMode === 'slave') engine.stop();
     return true;
   }
-  if (st === 0xF2) {   // song position pointer
+  if (st === 0xF2) {   // song position pointer（16 分音符數 → 拍 → 秒）
     if (S.clockMode === 'slave') {
-      const beats = ((data[1] | (data[2] << 7)) / 24) * 0.25 * store.project.sigNum;
-      engine.seek(beats * 60 / store.project.bpm);
+      const sixteenths = (data[1] | (data[2] << 7));
+      engine.seek(beatToSec(store.project, sixteenths / 4));
     }
     return true;
   }
@@ -218,8 +294,8 @@ export function applySurfaceAction(action) {
       case 'play': if (!engine.playing) engine.play().catch(() => {}); break;
       case 'stop': engine.stop(); break;
       case 'record': store.emit('toggle-rec', {}); break;
-      case 'rewind': engine.seek(Math.max(0, engine.currentTime() - (60 / store.project.bpm) * store.project.sigNum)); break;
-      case 'forward': engine.seek(engine.currentTime() + (60 / store.project.bpm) * store.project.sigNum); break;
+      case 'rewind': { const b = secToBeat(store.project, engine.currentTime()) - store.project.sigNum; engine.seek(Math.max(0, beatToSec(store.project, Math.max(0, b)))); break; }
+      case 'forward': { const b = secToBeat(store.project, engine.currentTime()) + store.project.sigNum; engine.seek(beatToSec(store.project, b)); break; }
       case 'cycle': store.project.loop.on = !store.project.loop.on; store.changed('transport'); break;
     }
     sendSurfaceFeedback();
@@ -298,6 +374,7 @@ export function extStatus() {
   return {
     enabled: S.enabled, clockMode: S.clockMode, surface: S.surface,
     clockBpm: S.clockBpm, pulses: S.pulseCount,
+    mtcOut: S.mtcOut, mtcFps: S.mtcFps, mtcTc: S.mtcTc, mtcSent: S.mtcSent,
     output: activeOutput()?.name || '', outputs: S.outputs.length,
   };
 }
@@ -318,6 +395,10 @@ export function setupExtMidi() {
           startClockOut();
         }
         else { send([0xFC]); stopClockOut(); }
+      }
+      if (S.mtcOut && S.enabled) {
+        if (playing) { sendMtcFull(engine.startPos ?? engine.position ?? 0); startMtcOut(); }
+        else stopMtcOut();
       }
       sendSurfaceFeedback();
     });
@@ -345,27 +426,37 @@ export function openExtMidiPanel() {
         <option value="mackie">Mackie Control（傳輸、8 軌推桿、Mute／Solo／Arm）</option>
         <option value="hui">HUI（傳輸、8 軌推桿、Mute／Solo／Arm）</option>
       </select></label>
+      <label class="ext-row"><input type="checkbox" name="mtc" ${S.mtcOut ? 'checked' : ''}> <span>送出 MIDI Time Code（MTC Quarter Frame）</span>
+        <select name="mtcfps">
+          <option value="24">24 fps</option><option value="25">25 fps</option><option value="29.97">29.97 fps（drop）</option><option value="30">30 fps</option>
+        </select></label>
       <label class="ext-row"><span>MIDI 輸出埠</span><select name="out"><option value="">（自動選第一個）</option></select></label>
       <div class="ext-row"><button class="tbtn ghost ext-refresh">重新整理 MIDI 裝置</button><button class="tbtn ghost ext-test">送出測試 Note</button></div>
       <p class="ext-status"></p>
-      <p class="ext-note">Mackie Control／HUI 走一般 MIDI 按鍵與 14-bit 推桿訊息；LCD 文字使用 Mackie sysex（若瀏覽器拒絕 sysex 仍可用按鍵與推桿）。外部時鐘 Slave 模式會在收到 24 個脈衝後套用估測 BPM，Start／Continue／Stop 控制播放。</p>
+      <p class="ext-note">Mackie Control／HUI 走一般 MIDI 按鍵與 14-bit 推桿訊息；LCD 文字使用 Mackie sysex（若瀏覽器拒絕 sysex 仍可用按鍵與推桿）。外部時鐘 Slave 模式會在收到 24 個脈衝後套用估測 BPM，Start／Continue／Stop 控制播放。MTC 會依速度地圖把目前播放位置編成 0xF1 quarter-frame 訊息，適合與影片／燈光／其他 DAW 同步。</p>
     </div>`;
   document.body.appendChild(panel);
   const q = s => panel.querySelector(s);
   q('[name=enabled]').checked = S.enabled;
   q('[name=clock]').value = S.clockMode;
   q('[name=surface]').value = S.surface;
+  q('[name=mtc]').checked = !!S.mtcOut;
+  q('[name=mtcfps]').value = String(S.mtcFps);
   const fill = () => {
     const sel = q('[name=out]');
     sel.innerHTML = '<option value="">（自動選第一個）</option>' + S.outputs.map(o => `<option value="${o.id}">${String(o.name || o.id).replace(/[<>&]/g, '')}</option>`).join('');
     sel.value = S.outputs.some(o => o.id === S.outputId) ? S.outputId : '';
     const st = extStatus();
-    q('.ext-status').textContent = `狀態：${st.enabled ? '啟用' : '停用'}・時鐘 ${st.clockMode}${st.clockBpm ? `（${st.clockBpm} BPM／${st.pulses} 脈衝）` : ''}・控制介面 ${st.surface}・輸出 ${st.output || '未選擇'}`;
+    const tc = st.mtcTc;
+    const tcTxt = tc ? `・MTC ${st.mtcFps} fps ${String(tc.hours).padStart(2, '0')}:${String(tc.minutes).padStart(2, '0')}:${String(tc.seconds).padStart(2, '0')}:${String(tc.frames).padStart(2, '0')}${st.mtcOut ? `（已送 ${st.mtcSent} 格）` : ''}` : '';
+    q('.ext-status').textContent = `狀態：${st.enabled ? '啟用' : '停用'}・時鐘 ${st.clockMode}${st.clockBpm ? `（${st.clockBpm} BPM／${st.pulses} 脈衝）` : ''}・控制介面 ${st.surface}・輸出 ${st.output || '未選擇'}${tcTxt}`;
   };
   const show = () => {
     q('[name=enabled]').onchange = e => { setExtEnabled(e.target.checked); fill(); };
     q('[name=clock]').onchange = e => { setClockMode(e.target.value); fill(); };
     q('[name=surface]').onchange = e => { setSurface(e.target.value); fill(); };
+    q('[name=mtc]').onchange = e => { setMtcOut(e.target.checked, Number(q('[name=mtcfps]').value) || 25); fill(); };
+    q('[name=mtcfps]').onchange = e => { setMtcOut(q('[name=mtc]').checked, Number(e.target.value) || 25); fill(); };
     q('[name=out]').onchange = e => { setOutputId(e.target.value); fill(); };
     q('.ext-refresh').onclick = async () => { await refreshExtMidi().catch(() => {}); fill(); toast('已重新整理外部 MIDI 裝置'); };
     q('.ext-test').onclick = () => { const ok = send([0x90, 60, 100]) && send([0x80, 60, 0]); toast(ok ? '已送出測試 Note（C4）' : '沒有可用的 MIDI 輸出埠', ok ? 'info' : 'warn'); };

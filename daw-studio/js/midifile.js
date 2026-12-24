@@ -1,6 +1,7 @@
 // Standard MIDI File 讀寫（format 0 / 1），只處理編曲需要的事件：
 // note on/off、tempo、拍號、program change、軌道名稱；其他事件略過。
 import { ZY_PATCHES } from './zy-patches.js';
+import { tempoMapFromMidi, tempoMapToMidi } from './tempo.js';
 
 // ---------- 讀取 ----------
 export function parseMidi(arrayBuffer) {
@@ -99,6 +100,7 @@ export function parseMidi(arrayBuffer) {
     format, ppq,
     bpm: tempos.length ? Math.round(60000000 / tempos[0].uspq * 100) / 100 : 120,
     tempoChanges: tempos.length,
+    tempoMap: tempoMapFromMidi(tempos, ppq, 120),
     sig: sig || { num: 4, den: 4 },
     tracks: out,
   };
@@ -140,7 +142,7 @@ function legacyPresetForProgram(prog) {
 
 // ---------- 寫出 ----------
 // tracks: [{ name, channel, program, notes:[{p,t,d,v}] }]（t/d 以拍為單位）
-export function writeMidi({ bpm, sigNum = 4, sigDen = 4, tracks, ppq = 480 }) {
+export function writeMidi({ bpm, sigNum = 4, sigDen = 4, tracks, ppq = 480, tempoMap = null }) {
   const bytes = [];
   const push = (...b) => bytes.push(...b);
   const u32 = v => push((v >>> 24) & 255, (v >>> 16) & 255, (v >>> 8) & 255, v & 255);
@@ -153,14 +155,20 @@ export function writeMidi({ bpm, sigNum = 4, sigDen = 4, tracks, ppq = 480 }) {
   const chunk = (id, body) => { for (const c of id) push(c.charCodeAt(0)); u32(body.length); bytes.push(...body); };
   const text = s => [...new TextEncoder().encode(s)];
 
-  // 標頭：format 1，第 0 軌放 tempo/拍號
+  // 標頭：format 1，第 0 軌放 tempo／拍號（支援多段速度地圖）
   push(...'MThd'.split('').map(c => c.charCodeAt(0))); u32(6); u16(1); u16(tracks.length + 1); u16(ppq);
-  const uspq = Math.round(60000000 / bpm);
-  const t0 = [
-    0, 0xff, 0x51, 3, (uspq >> 16) & 255, (uspq >> 8) & 255, uspq & 255,
-    0, 0xff, 0x58, 4, sigNum, Math.round(Math.log2(sigDen)), 24, 8,
-    0, 0xff, 0x2f, 0,
-  ];
+  const tempoEvents = tempoMap && tempoMap.length
+    ? tempoMapToMidi({ bpm, tempoMap }, ppq)
+    : tempoMapToMidi({ bpm, tempoMap: [{ beat: 0, bpm }] }, ppq);
+  const t0 = [];
+  let lastTick = 0;
+  const addT0 = (tick, arr) => { t0.push(...vlq(Math.max(0, tick - lastTick)), ...arr); lastTick = tick; };
+  addT0(0, [0xff, 0x58, 4, sigNum, Math.round(Math.log2(sigDen)), 24, 8]);
+  for (const ev of tempoEvents) {
+    const uspq = ev.uspq;
+    addT0(ev.tick, [0xff, 0x51, 3, (uspq >> 16) & 255, (uspq >> 8) & 255, uspq & 255]);
+  }
+  addT0(lastTick, [0xff, 0x2f, 0]);
   chunk('MTrk', t0);
 
   for (const tr of tracks) {

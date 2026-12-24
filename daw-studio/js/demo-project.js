@@ -3,6 +3,7 @@
 import { store, newTrack, newMidiClip } from './state.js';
 import { newFx } from './effects.js';
 import { computePeaks, uid } from './util.js';
+import { setBaseBpm } from './tempo.js';
 
 const SR = 48000;
 
@@ -287,7 +288,7 @@ function buildCanon() {
 export function seedDemo() {
   const p = store.project;
   p.name = '示範：卡農（D 大調・弦樂）';
-  p.bpm = 96; p.sigNum = 4; p.sigDen = 4;
+  p.bpm = 96; p.tempoMap = [{ beat: 0, bpm: 96 }]; p.sigNum = 4; p.sigDen = 4;
   p.tracks.length = 0;
   store.buffers.clear(); store.bufferMeta.clear();
 

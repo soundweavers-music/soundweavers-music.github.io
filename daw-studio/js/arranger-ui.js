@@ -10,6 +10,7 @@ import { addInputHook, noteOn as kbOn, noteOff as kbOff, midiState, setFallbackT
 import { toast } from './util.js';
 import { toggleAI } from './ai-ui.js';
 import { registerTerms } from './i18n.js';
+import { setBaseBpm } from './tempo.js';
 
 // 風格名稱、說明與吉他型名稱都是「由資料產生」的字串，翻譯字典收不到（新增風格就得重跑
 // 翻譯腳本），所以在這裡直接註冊英文。代號（T1213121、↓ ↓↑、T-3-T-2）原樣保留。
@@ -208,7 +209,7 @@ function build() {
     if (taps.length >= 3) { const d = (taps[taps.length - 1] - taps[0]) / (taps.length - 1); arranger.setTempo(60000 / d); }
   };
   $('.arr-reset').onclick = () => arranger.setTempo(arranger.style.bpm);
-  $('.arr-proj').onclick = () => { store.checkpoint(); store.project.bpm = arranger.tempo; store.changed('structure'); toast(`專案速度改為 ${arranger.tempo} BPM`); };
+  $('.arr-proj').onclick = () => { store.checkpoint(); setBaseBpm(store.project, arranger.tempo); store.changed('structure'); toast(`專案速度改為 ${arranger.tempo} BPM`); };
   // 選項
   const mode = $('.arr-mode'), split = $('.arr-split');
   for (let m = 36; m <= 72; m++) split.insertAdjacentHTML('beforeend', `<option value="${m}">${nn(m)} 以下</option>`);

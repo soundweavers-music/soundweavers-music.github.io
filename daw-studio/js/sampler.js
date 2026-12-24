@@ -11,6 +11,14 @@ export const WORLD_PRESETS = [
   { id: 'gong', name: '鑼 Gong', nameEn: 'Gong', dur: 3.2, root: 60, desc: '金屬泛音緩慢展開、拍頻起伏' },
   { id: 'pluck', name: '世界撥弦 World Pluck', nameEn: 'World Pluck', dur: 1.8, root: 60, desc: '短促撥弦、適合烏德／曼陀林類音型' },
   { id: 'shaker', name: '沙鈴 Shaker', nameEn: 'Shaker', dur: 0.45, root: 60, desc: '顆粒噪音與篩網質感' },
+  { id: 'guzheng', name: '古箏 Guzheng', nameEn: 'Guzheng', dur: 2.4, root: 60, desc: '鋼弦撥奏、清脆泛音與按音下滑' },
+  { id: 'erhu', name: '二胡 Erhu', nameEn: 'Erhu', dur: 2.6, root: 60, desc: '絲弦拉奏、滑音與細膩顫音' },
+  { id: 'sitar', name: '西塔琴 Sitar', nameEn: 'Sitar', dur: 2.6, root: 60, desc: '共鳴弦嗡嗡聲與明亮撥弦' },
+  { id: 'marimba', name: '馬林巴 Marimba', nameEn: 'Marimba', dur: 1.6, root: 60, desc: '木條敲擊、圓潤的四度泛音' },
+  { id: 'gamelan', name: '甘美朗 Gamelan', nameEn: 'Gamelan', dur: 2.6, root: 60, desc: '青銅鍵琴成對微失諧的拍頻' },
+  { id: 'gayageum', name: '伽倻琴 Gayageum', nameEn: 'Gayageum', dur: 2.2, root: 60, desc: '韓國十二弦箏、指尖推音與共鳴' },
+  { id: 'duduk', name: '杜讀克 Duduk', nameEn: 'Duduk', dur: 2.8, root: 60, desc: '亞美尼亞蘆笛、厚實鼻音與氣息' },
+  { id: 'taiko', name: '太鼓 Taiko', nameEn: 'Taiko', dur: 1.2, root: 60, desc: '大型鼓皮的低頻衝擊與鼓腔餘韻' },
 ];
 
 export const DEFAULT_SAMPLER = () => ({
@@ -110,6 +118,58 @@ function synthWorldSample(ctx, id, P) {
     } else if (id === 'shaker') {
       const env = Math.exp(-t * 22) * Math.min(1, t / 0.008) * Math.min(1, (P.dur - t) / 0.05);
       v = rnd() * env * 0.55;
+    } else if (id === 'guzheng') {
+      const bend = 1 + 0.006 * Math.exp(-t * 4) + 0.004 * Math.sin(twoPi() * 1.8 * t) * Math.min(1, t * 3);
+      for (let k = 1; k <= 9; k++) v += Math.sin(twoPi() * f0 * bend * k * t) * Math.exp(-t * (3.2 + k * 1.9)) / k;
+      if (t < 0.012) v += rnd() * 0.22 * (1 - t / 0.012);
+      v *= 0.62;
+    } else if (id === 'erhu') {
+      const vib = 1 + 0.009 * Math.sin(twoPi() * 5.6 * t) * Math.min(1, Math.max(0, t - 0.12) * 2.5);
+      const glide = 1 + 0.03 * Math.exp(-t * 16);
+      const env = Math.min(1, t / 0.09) * Math.min(1, Math.max(0, (P.dur - t) / 0.28));
+      let s = 0;
+      for (let k = 1; k <= 8; k++) s += Math.sin(twoPi() * f0 * glide * vib * k * t) / Math.pow(k, 1.25) * (k % 2 ? 1 : 0.52);
+      v = (s * 0.34 + rnd() * 0.045) * env;
+      lp = lp * 0.72 + v * 0.28; v = lp * 1.12;
+    } else if (id === 'sitar') {
+      const buzz = 1 + 0.035 * Math.sin(twoPi() * f0 * 6 * t) * Math.exp(-t * 2.5);
+      for (let k = 1; k <= 10; k++) v += Math.sin(twoPi() * f0 * buzz * k * t) * Math.exp(-t * (3.4 + k * 1.3)) / Math.pow(k, 0.85) * (k % 2 ? 1 : 0.6);
+      v += Math.sin(twoPi() * f0 * 0.5 * t) * 0.08 * Math.exp(-t * 1.4);
+      if (t < 0.016) v += rnd() * 0.25 * (1 - t / 0.016);
+      v *= 0.5;
+    } else if (id === 'marimba') {
+      v = Math.sin(twoPi() * f0 * t) * Math.exp(-t * 6.5)
+        + 0.28 * Math.sin(twoPi() * f0 * 4 * t) * Math.exp(-t * 18)
+        + 0.08 * Math.sin(twoPi() * f0 * 9.2 * t) * Math.exp(-t * 34);
+      if (t < 0.008) v += rnd() * 0.18 * (1 - t / 0.008);
+      v *= 0.8;
+    } else if (id === 'gamelan') {
+      const pair = (r, det, a, dec) => a * Math.sin(twoPi() * f0 * r * t) * Math.exp(-t * dec)
+        + a * 0.7 * Math.sin(twoPi() * f0 * r * det * t + 0.7) * Math.exp(-t * dec * 1.15);
+      v = pair(1, 1.006, 0.55, 2.4) + pair(2.76, 1.004, 0.24, 3.8) + pair(5.4, 1.003, 0.12, 6.2)
+        + pair(0.5, 1.002, 0.18, 1.8);
+      if (t < 0.006) v += rnd() * 0.16;
+      v *= 0.62;
+    } else if (id === 'gayageum') {
+      const bend = 1 + 0.018 * Math.sin(Math.PI * Math.min(1, t / 0.45)) * Math.exp(-t * 2);
+      for (let k = 1; k <= 8; k++) v += Math.sin(twoPi() * f0 * bend * k * t) * Math.exp(-t * (3.8 + k * 2.2)) / k;
+      v += 0.12 * Math.sin(twoPi() * f0 * 2.02 * t) * Math.exp(-t * 2.2);
+      if (t < 0.02) v += rnd() * 0.18 * (1 - t / 0.02);
+      v *= 0.58;
+    } else if (id === 'duduk') {
+      const vib = 1 + 0.0045 * Math.sin(twoPi() * 4.7 * t) * Math.min(1, t * 2);
+      const env = Math.min(1, t / 0.16) * Math.min(1, Math.max(0, (P.dur - t) / 0.35));
+      let s = Math.sin(twoPi() * f0 * vib * t) * 0.7 + Math.sin(twoPi() * f0 * 2 * vib * t) * 0.22
+        + Math.sin(twoPi() * f0 * 3 * vib * t) * 0.1 + Math.sin(twoPi() * f0 * 4 * vib * t) * 0.04;
+      v = (s * 0.3 + rnd() * 0.08) * env;
+      lp = lp * 0.86 + v * 0.14; v = lp * 1.25;
+    } else if (id === 'taiko') {
+      const f = f0 * 0.42 * (1 + 1.4 * Math.exp(-t * 22));
+      v = Math.sin(twoPi() * f * t) * Math.exp(-t * 7.5) * 0.95
+        + Math.sin(twoPi() * f * 1.52 * t) * 0.28 * Math.exp(-t * 11)
+        + Math.sin(twoPi() * f * 2.7 * t) * 0.12 * Math.exp(-t * 17)
+        + rnd() * 0.38 * Math.exp(-t * 52);
+      v *= 0.85;
     }
     // 頭尾淡入淡出，避免接縫爆音
     if (i < 32) v *= i / 32;

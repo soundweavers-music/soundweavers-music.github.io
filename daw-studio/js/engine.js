@@ -11,6 +11,7 @@ import { fadeEnv } from './clip-ops.js';
 import { tuningMidi } from './tuning.js';
 import { samplerVoice, scheduleSamplerNote, samplerTail } from './sampler.js';
 import { midiOutNoteOn, midiOutNoteOff, midiOutScheduleNote, cancelMidiOutTimers } from './midi-out.js';
+import { beatToSec, secToBeat, tempoAtBeat, nextBeatSec } from './tempo.js';
 
 const LOOKAHEAD = 0.12;   // 節拍器排程預看秒數
 const MIDI_AHEAD = 0.25;  // MIDI 音符排程預看秒數（不一次排完，長曲子也不會建出上萬個節點）
@@ -61,7 +62,8 @@ export function curveVel(v, curve) {
 // 把 MIDI 片段攤平成「專案秒數」的音符：{ s, e, p, v }，已裁掉片段結尾之後的部分；踏板延音已套用
 // 也把 CC7/CC11、pitch bend、aftertouch 套進音符：expression 調整力度、bend 變成微分音。
 export function midiEvents(clip, transpose = 0, track = null) {
-  const b = spb(), c0 = clip.startBeat, len = clip.lengthBeats;
+  const project = store.project;
+  const c0 = clip.startBeat, len = clip.lengthBeats;
   // 靜音的音符（note.m）不發聲，但留在專案裡
   const notes = clip.notes.filter(n => n.t < len && n.t >= 0 && !n.m);
   const ends = sustainedEnd(clip, notes, pedalSpans(clip));
@@ -94,7 +96,11 @@ export function midiEvents(clip, transpose = 0, track = null) {
     const ae = latest(at, n.t, match);
     const press = ae ? ae.val / 127 : 0;
     const vel = Math.max(1, Math.min(127, Math.round((n.v || 100) * vol * (1 + press * 0.15))));
-    out.push({ s: (c0 + n.t) * b, e: (c0 + e) * b, p: n.p + transpose + bendSemis, v: vel, at: ae?.val ?? 0, ch });
+    const sBeat = c0 + n.t, eBeat = c0 + e;
+    out.push({
+      s: beatToSec(project, sBeat), e: beatToSec(project, eBeat),
+      p: n.p + transpose + bendSemis, v: vel, at: ae?.val ?? 0, ch,
+    });
   });
   return out.sort((a, z) => a.s - z.s);
 }
@@ -435,7 +441,7 @@ class Engine {
   // 播放中某軌某參數的目前值（給推桿/旋鈕跟著自動化動）
   autoValue(track, param) {
     if (!this.playing || !isActive(track, param)) return null;
-    return valueAtBeat(track.auto[param].points, this.currentTime() / spb());
+    return valueAtBeat(track.auto[param].points, secToBeat(store.project, this.currentTime()));
   }
 
   rebuildWorkletChains() {
@@ -683,10 +689,9 @@ class Engine {
     store.emit('seek', { pos });
   }
 
-  // ---- 節拍器 ----
+  // ---- 節拍器（速度地圖：每一拍長度由 current beat 的速度決定）----
   _nextBeatTime(from) {
-    const beat = 60 / store.project.bpm;
-    return Math.ceil(from / beat - 1e-6) * beat;
+    return nextBeatSec(store.project, from);
   }
 
   _startMetro() {
@@ -698,24 +703,27 @@ class Engine {
   _metroTick() {
     if (!this.playing) return;
     this._midiTick();
-    const p = store.project, beat = 60 / p.bpm, L = p.loop;
+    const p = store.project, L = p.loop;
     const ctxNow = this.ctx.currentTime;
     if (this.metroNextCtx < ctxNow - 0.05) {   // 落後太多（分頁在背景）：重新對齊
       const pos = this.currentTime();
       this.metroNext = this._nextBeatTime(pos);
       this.metroNextCtx = ctxNow + (this.metroNext - pos);
     }
-    while (this.metroNextCtx < ctxNow + LOOKAHEAD) {
+    let guard = 0;
+    while (this.metroNextCtx < ctxNow + LOOKAHEAD && guard++ < 64) {
       if (this.loopEndCtx !== undefined && this.metroNext >= L.end - 1e-6) {
         const nb = this._nextBeatTime(L.start);
         this.metroNextCtx = this.metroNextCtx - (this.metroNext - L.end) + (nb - L.start);
         this.metroNext = nb;
         continue;
       }
-      const idx = Math.round(this.metroNext / beat);
-      if (p.metronome && this.metroNextCtx >= ctxNow) this.click(this.metroNextCtx, idx % p.sigNum === 0);
-      this.metroNext += beat;
-      this.metroNextCtx += beat;
+      const beatIdx = Math.round(secToBeat(p, this.metroNext));
+      if (p.metronome && this.metroNextCtx >= ctxNow) this.click(this.metroNextCtx, beatIdx % p.sigNum === 0);
+      const nextT = beatToSec(p, beatIdx + 1);
+      const delta = Math.max(0.001, nextT - this.metroNext);
+      this.metroNext = nextT;
+      this.metroNextCtx += delta;
     }
   }
 

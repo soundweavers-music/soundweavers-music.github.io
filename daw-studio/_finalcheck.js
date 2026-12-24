@@ -1,6 +1,6 @@
 // 最終功能回歸檢查：資料夾／VCA／Bus、取樣器、Scala、Warp、Take Lanes／Comping、
 // MIDI CC／Aftertouch／MPE／MIDI 2.0、外部 MIDI Clock／Mackie／HUI、IR 卷積、音訊修復、交換格式。
-import { store, newProject, newTrack, migrateProject } from './js/state.js';
+import { store, newProject, newTrack, migrateProject, newMidiClip, clipStart, clipDur } from './js/state.js';
 import { engine, midiEvents, trackGainDb } from './js/engine.js';
 import { parseScala, parseTun, parseKbm, applyKbm, tuningFrequency, tuningMidi, blockTuning, BUILTIN_TUNINGS, exportScala } from './js/tuning.js';
 import { WORLD_PRESETS, builtinBuffer, samplerVoice, scheduleSamplerNote, applySamplerPreset, DEFAULT_SAMPLER, zoneForMidi, detectSlices } from './js/sampler.js';
@@ -12,7 +12,7 @@ import { handleMidiMessage, handleUmpData, encodeUmpNoteOn, umpWordsFrom, startM
 import {
   parseSurfaceMessage, applySurfaceAction, dbToFader14, fader14ToDb, handleExtMessage,
   clockIntervalMs, extState, setMockOutput, setExtEnabled, setClockMode, setSurface,
-  setOutputId, sendSurfaceFeedback, clockTick, songPositionBeats,
+  setOutputId, sendSurfaceFeedback, clockTick, songPositionBeats, setMtcOut, sendMtcFull, mtcTick, stopMtcOut,
 } from './js/ext-midi.js';
 import { addFolder, assignFolder, addBus, removeBus, setOutBus, isDescendant, toggleCollapse } from './js/routing.js';
 import {
@@ -31,6 +31,16 @@ import { buildMp4 } from './js/mp4-writer.js';
 import { startLearn, cancelLearn, midiLearnIncomingForTest, getBindings, clearBindings, applyMidiLearn } from './js/midi-learn.js';
 import { setMidiOutMock, midiOutSent, midiOutNoteOn, midiOutScheduleNote, cancelMidiOutTimers } from './js/midi-out.js';
 import { rememberRecentProject, recentProjects } from './js/project-io.js';
+import {
+  tempoMapOf, beatToSec, secToBeat, tempoAtBeat, nextBeatSec,
+  setTempoChange, removeTempoChange, clearTempoMap, setBaseBpm, tempoMapFromMidi, tempoMapToMidi, barBeatAtSec,
+} from './js/tempo.js';
+import { secToMtc, mtcToSec, encodeMtcQuarterFrames, decodeMtcQuarterFrames, MtcDecoder, mtcMessage } from './js/mtc.js';
+import { LOOPS, LOOP_CATEGORIES, buildLoop, listLoops, insertLoop, toggleLoopFavorite, favoriteLoops } from './js/loops.js';
+import {
+  chaptersOf, addChapter, removeChapter, chaptersFromSections, chaptersFromSubtitles,
+  buildChaptersText, buildChaptersSrt, buildShowNotes, applyPodcastChain, applyPodcastMasterTarget, fmtChapterStamp,
+} from './js/podcast.js';
 
 const out = document.getElementById('out');
 const checks = [];
@@ -88,7 +98,7 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
       for (let i = 0; i < d.length; i += 97) if (Math.abs(d[i]) > 1e-4) nz++;
       if (b.duration > 0.2 && nz > 10) sampleOk++;
     }
-    check('world sampler 8 presets produce buffers', WORLD_PRESETS.length === 8 && sampleOk === 8, `${sampleOk}/8`);
+    check('world sampler 16 presets produce buffers', WORLD_PRESETS.length === 16 && sampleOk === 16, `${sampleOk}/16`);
     const smpTrack = { id: 'S', instrument: 'sampler' };
     const smp = applySamplerPreset(smpTrack, 'bowl');
     check('applySamplerPreset sets sampler zone', smpTrack.instrument === 'sampler' && smp.preset === 'bowl' && smp.zones[0].preset === 'bowl');
@@ -542,6 +552,106 @@ const audioClip = (id, bufferId, start, dur, extra = {}) => ({
       check('recentProjects remembers saved project', rec.length === 1 && rec[0].name === 'RecentCheck' && rec[0].tracks === 1 && rec[0].clips === 0, JSON.stringify(rec));
       localStorage.removeItem('daw.recent');
     } catch (_) { check('recentProjects remembers saved project', false, 'localStorage unavailable'); }
+
+    // ============ 12k. 速度地圖（Tempo Map）與 MIDI 速度事件 ============
+    const tp = { bpm: 120, sigNum: 4, tempoMap: [{ beat: 0, bpm: 120 }, { beat: 16, bpm: 60 }] };
+    check('tempo map beatToSec piecewise', Math.abs(beatToSec(tp, 16) - 8) < 1e-9 && Math.abs(beatToSec(tp, 20) - 12) < 1e-9 && Math.abs(beatToSec(tp, 0)) < 1e-9);
+    check('tempo map secToBeat inverse', Math.abs(secToBeat(tp, 12) - 20) < 1e-9 && Math.abs(secToBeat(tp, 8) - 16) < 1e-9);
+    check('tempo map tempoAtBeat + nextBeatSec', tempoAtBeat(tp, 15) === 120 && tempoAtBeat(tp, 16) === 60 && Math.abs(nextBeatSec(tp, 8.1) - 9) < 1e-6);
+    check('tempo map barBeatAtSec', JSON.stringify(barBeatAtSec(tp, 9, 4)) === JSON.stringify({ bar: 4, beat: 1, frac: 0, beats: 17 }));
+    const tp2 = { bpm: 120, tempoMap: [{ beat: 0, bpm: 120 }] };
+    setTempoChange(tp2, 16, 90);
+    check('setTempoChange adds change and clamps base bpm', tempoMapOf(tp2).length === 2 && tp2.bpm === 120 && Math.abs(beatToSec(tp2, 20) - (8 + 4 * 60 / 90)) < 1e-9);
+    removeTempoChange(tp2, 16);
+    setBaseBpm(tp2, 100);
+    check('removeTempoChange + setBaseBpm', tempoMapOf(tp2).length === 1 && tp2.bpm === 100 && tempoAtBeat(tp2, 99) === 100);
+    clearTempoMap(tp2);
+    const midiTempos = tempoMapFromMidi([{ tick: 0, uspq: 500000 }, { tick: 960, uspq: 400000 }], 480, 120);
+    const midiTempoOut = tempoMapToMidi({ bpm: 120, tempoMap: midiTempos }, 480);
+    check('MIDI tempo meta events ↔ tempo map', midiTempos.length === 2 && Math.abs(midiTempos[0].bpm - 120) < 1e-3 && Math.abs(midiTempos[1].bpm - 150) < 1e-3 && midiTempos[1].beat === 2 && midiTempoOut.map(x => x.tick).join(',') === '0,960');
+    store.project = fakeProject([], { bpm: 120, tempoMap: [{ beat: 0, bpm: 120 }, { beat: 16, bpm: 60 }] });
+    const TMT = newTrack(0, 'midi'); TMT.id = 'TMT'; TMT.instrument = 'piano';
+    const tmClip = newMidiClip(16, 8, [{ p: 60, t: 0, d: 4, v: 100 }, { p: 64, t: 4, d: 4, v: 100 }]);
+    TMT.clips.push(tmClip);
+    store.project.tracks = [TMT];
+    const tmEvents = midiEvents(tmClip);
+    check('tempo map drives MIDI clip seconds/projectEnd', Math.abs(clipStart(tmClip) - 8) < 1e-6 && Math.abs(clipDur(tmClip) - 8) < 1e-6 && Math.abs(store.projectEnd() - 16) < 1e-6);
+    check('tempo map drives midiEvents note seconds', tmEvents.length === 2 && Math.abs(tmEvents[0].s - 8) < 1e-6 && Math.abs(tmEvents[0].e - 12) < 1e-6 && Math.abs(tmEvents[1].s - 12) < 1e-6 && Math.abs(tmEvents[1].e - 16) < 1e-6, JSON.stringify(tmEvents.map(e => [e.s, e.e])));
+    const tempoBlob = writeMidi({ bpm: 120, sigNum: 4, sigDen: 4, ppq: 480, tempoMap: tp.tempoMap, tracks: [{ name: 'TempoTest', channel: 0, notes: [{ p: 60, t: 16, d: 2, v: 100 }] }] });
+    const tempoParsed = parseMidi(await tempoBlob.arrayBuffer());
+    check('MIDI file write/parse preserves tempo map', tempoParsed.tempoChanges === 2 && tempoParsed.tempoMap.length === 2 && Math.abs(tempoParsed.tempoMap[1].bpm - 60) < 1e-3 && Math.abs(tempoParsed.tempoMap[1].beat - 16) < 1e-6 && tempoParsed.tracks[0].notes[0].t === 16, JSON.stringify(tempoParsed.tempoMap));
+
+    // ============ 12l. MIDI Time Code（MTC）============
+    const mtcTc = secToMtc(3661.5, 25);
+    const mtcBytes = encodeMtcQuarterFrames(mtcTc);
+    const mtcBack = decodeMtcQuarterFrames(mtcBytes);
+    check('MTC timecode conversion + quarter frames', mtcTc.hours === 1 && mtcTc.minutes === 1 && mtcTc.seconds === 1 && mtcTc.frames === 12 && mtcBytes.length === 8 && mtcBack.hours === 1 && mtcBack.minutes === 1 && mtcBack.seconds === 1 && mtcBack.frames === 12 && mtcBack.fps === 25);
+    check('MTC seconds roundtrip', Math.abs(mtcToSec({ ...mtcTc, fps: 25 }) - 3661.48) < 0.04);
+    let mdecGot = null; const mdec = new MtcDecoder();
+    for (const b of mtcBytes) mdecGot = mdec.feed([0xf1, b]);
+    check('MTC decoder state machine', !!mdecGot && mdecGot.frames === 12 && mdecGot.seconds === 1);
+    const mtcMock = { id: 'mock-mtc', name: 'Mock MTC', sent: [], send(b) { this.sent.push(Array.from(b)); } };
+    setMockOutput(mtcMock); setExtEnabled(true); setOutputId('mock-mtc');
+    setMtcOut(true, 25); stopMtcOut(); mtcMock.sent = [];
+    const sentTc = sendMtcFull(2);
+    check('MTC master sends 8 quarter-frame messages', mtcMock.sent.length === 8 && mtcMock.sent.every(b => b[0] === 0xf1) && sentTc.seconds === 2 && decodeMtcQuarterFrames(mtcMock.sent.map(b => b[1])).seconds === 2, JSON.stringify(mtcMock.sent));
+    const mtcBefore = mtcMock.sent.length;
+    mtcTick();
+    check('MTC mtcTick advances quarter-frame phase', mtcMock.sent.length === mtcBefore + 1 && extState.mtcPhase === 1, `${mtcMock.sent.length}/${mtcBefore}/${extState.mtcPhase}`);
+    stopMtcOut(); setMtcOut(false); setExtEnabled(false); setMockOutput(null);
+
+    // ============ 12m. 循環素材庫（Loops）============
+    let loopsOk = LOOPS.length >= 14 && LOOP_CATEGORIES.length >= 4;
+    let loopsNoteCount = 0;
+    for (const l of LOOPS) {
+      const b = buildLoop(l.id);
+      if (!b || b.lengthBeats !== l.bars * 4 || !b.tracks.length) { loopsOk = false; continue; }
+      for (const tr of b.tracks) {
+        if (!tr.notes.length) loopsOk = false;
+        for (const nt of tr.notes) {
+          loopsNoteCount++;
+          if (!(nt.p >= 0 && nt.p <= 127 && nt.t >= 0 && nt.d > 0 && nt.t + nt.d <= b.lengthBeats + 1e-6)) loopsOk = false;
+        }
+      }
+    }
+    check('built-in loop library has 15 valid loops', loopsOk && LOOPS.length === 15, `${LOOPS.length} loops / ${loopsNoteCount} notes`);
+    check('loop library filter + category', listLoops({ category: '世界音樂' }).length >= 8 && listLoops({ query: 'bossa' }).length === 1 && listLoops({ category: '全部' }).length === LOOPS.length);
+    try {
+      localStorage.removeItem('daw.loopFavs');
+      const favOn = toggleLoopFavorite('gamelan');
+      const favList = listLoops({ favorites: true });
+      const afterOn = favoriteLoops();
+      const favOff = toggleLoopFavorite('gamelan');
+      check('loop favorites stored + filtered', favOn && afterOn.includes('gamelan') && favList.length === 1 && favList[0].id === 'gamelan' && !favOff && favoriteLoops().length === 0);
+      localStorage.removeItem('daw.loopFavs');
+    } catch (_) { check('loop favorites stored + filtered', false, 'localStorage unavailable'); }
+    store.project = fakeProject([], { name: 'LoopInsert' });
+    const loopIns = insertLoop('bossa', { atBeat: 4 });
+    check('insertLoop creates tracks + MIDI clips at playback bar', loopIns.tracks.length === 3 && store.project.tracks.length === 3 && loopIns.clips.every(c => c.startBeat === 4 && c.lengthBeats === 8 && c.notes.length > 0), `${loopIns.tracks.length} tracks`);
+
+    // ============ 12n. Podcast／有聲書模式 ============
+    const podTrack = audioTrack('PA');
+    const podP = fakeProject([podTrack], { name: 'Podcast Test', chapters: [], sections: [{ t: 8, d: 8, sec: 'verse1' }] });
+    store.project = podP;
+    addChapter(podP, 0, '開場');
+    addChapter(podP, 16, '訪談');
+    check('podcast chapters sorting + stamps', fmtChapterStamp(65) === '01:05' && fmtChapterStamp(3661) === '1:01:01' && chaptersOf(podP).length === 2 && chaptersOf(podP)[1].sec === 8);
+    const chTxt = buildChaptersText(podP);
+    const chSrt = buildChaptersSrt(podP);
+    check('podcast chapters text + SRT', chTxt.includes('00:00 開場') && chTxt.includes('00:08 訪談') && chSrt.includes('00:00:08,000 -->') && chSrt.includes('訪談'), chTxt);
+    const secAdd = chaptersFromSections(podP);
+    check('podcast chapters from section track', secAdd === 1 && chaptersOf(podP).some(c => c.sec === 4 && c.title.length > 0));
+    podP.tracks.push({ id: 'SUB1', kind: 'sub', clips: [{ id: 'sc1', text: '第一句字幕', start: 6, duration: 2 }] });
+    const subAdd = chaptersFromSubtitles(podP);
+    check('podcast chapters from subtitle track', subAdd === 1 && chaptersOf(podP).some(c => c.title === '第一句字幕' && Math.abs(c.sec - 6) < 1e-6));
+    const notesMd = buildShowNotes(podP, { date: '2026-01-01', includeTranscript: true });
+    check('podcast show notes markdown', notesMd.startsWith('# Podcast Test') && notesMd.includes('## Chapters') && notesMd.includes('Podcast / Spoken Word') && notesMd.includes('第一句字幕') && notesMd.includes('## Transcript'));
+    const pcChain = applyPodcastChain('PA');
+    check('applyPodcastChain inserts 4 effects', pcChain.count === 4 && podTrack.inserts.length === 4 && podTrack.inserts.every(f => f.on !== false));
+    const pcMaster = applyPodcastMasterTarget();
+    check('applyPodcastMasterTarget sets -16 LUFS / -1.5 dBTP preset', pcMaster.on && pcMaster.target === 'podcast' && pcMaster.eq.hpf === 80 && pcMaster.limiter.ceiling === -1.5);
+    const chId = chaptersOf(podP)[0].id;
+    check('removeChapter removes one chapter', removeChapter(podP, chId) && chaptersOf(podP).length === 3);
 
     // ============ 13. migration ============
     const oldP = { version: 6, bpm: 120, tracks: [{ id: 't', kind: 'audio', clips: [] }] };

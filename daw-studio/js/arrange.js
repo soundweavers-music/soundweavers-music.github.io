@@ -30,6 +30,7 @@ import { openTakePanel } from './takes.js';
 import { addFolder, assignFolder, toggleCollapse } from './routing.js';
 import { openAudioToMidiPanel } from './audio-to-midi.js';
 import { openSlicePanel } from './slice-ui.js';
+import { beatToSec, secToBeat, tempoAtBeat, tempoMapOf } from './tempo.js';
 
 const $ = id => document.getElementById(id);
 let lanes, lanesInner, headersInner, ruler, rulerWrap, grid, loopbar, playhead, phCap;
@@ -177,32 +178,45 @@ function setupCanvas(c, w, h) {
 function drawRuler() {
   const w = rulerWrap.clientWidth, h = rulerWrap.clientHeight;
   const g = setupCanvas(ruler, w, h);
-  const p = store.project, sx = lanes.scrollLeft;
-  const beat = beatSec(), bar = beat * p.sigNum;
-  const barPx = secToPx(bar);
+  const p = store.project, sx = lanes.scrollLeft, sig = p.sigNum;
+  const b0 = secToBeat(p, pxToSec(sx));
+  const b1 = secToBeat(p, pxToSec(sx + w));
+  const firstBar = Math.floor(b0 / sig);
+  const lastBar = Math.ceil(b1 / sig);
+  const localBarSec = beatToSec(p, (firstBar + 1) * sig) - beatToSec(p, firstBar * sig);
+  const barPx = Math.max(1, secToPx(localBarSec));
   // 小節數字每隔幾小節標一次，避免擠在一起
   let every = 1;
   while (barPx * every < 44) every *= 2;
-  const first = Math.floor(pxToSec(sx) / bar);
-  const last = Math.ceil(pxToSec(sx + w) / bar);
   const secH = sectionLaneHeight();
   const chordH = chordLaneHeight();
   const rulerH = h - secH - chordH;
   g.font = '11px ui-monospace, Consolas, monospace';
   g.textBaseline = 'middle';
-  for (let b = first; b <= last; b++) {
-    const x = Math.round(secToPx(b * bar) - sx) + 0.5;
+  for (let b = firstBar; b <= lastBar; b++) {
+    const barBeat = b * sig;
+    const x = Math.round(secToPx(beatToSec(p, barBeat)) - sx) + 0.5;
     const major = b % every === 0;
     g.strokeStyle = major ? cssVar('--cv-ruler-major') : cssVar('--cv-ruler-minor');
     g.beginPath(); g.moveTo(x, major ? 14 : 24); g.lineTo(x, rulerH); g.stroke();
     if (major) { g.fillStyle = cssVar('--cv-ruler-tx'); g.fillText(String(b + 1), x + 4, 23); }
-    if (barPx / p.sigNum >= 12) {
+    if (view.pxPerBeat >= 12) {
       g.strokeStyle = cssVar('--cv-ruler-beat');
-      for (let k = 1; k < p.sigNum; k++) {
-        const bx = Math.round(x + secToPx(k * beat)) + 0.5;
+      for (let k = 1; k < sig; k++) {
+        const bx = Math.round(secToPx(beatToSec(p, barBeat + k)) - sx) + 0.5;
         g.beginPath(); g.moveTo(bx, 28); g.lineTo(bx, rulerH); g.stroke();
       }
     }
+  }
+  // 速度變化標記（小旗子＋BPM）
+  for (const e of tempoMapOf(p)) {
+    if (e.beat < 1e-6) continue;
+    const x = Math.round(secToPx(beatToSec(p, e.beat)) - sx) + 0.5;
+    if (x < -30 || x > w + 30) continue;
+    g.fillStyle = cssVar('--accent') || '#f5b83d';
+    g.beginPath(); g.moveTo(x, 2); g.lineTo(x + 9, 6); g.lineTo(x, 10); g.closePath(); g.fill();
+    g.fillRect(x - 0.5, 2, 1, Math.min(rulerH, 18));
+    g.fillText(`${Math.round(e.bpm * 10) / 10}`, x + 11, 8);
   }
   // 段落軌、和弦軌（尺規下半部；段落在上、和弦在下）
   if (secH) drawSectionLane(g, w, rulerH, secH, sx, view.pxPerBeat);
@@ -236,12 +250,14 @@ function drawGrid() {
       g.fillRect(0, y, w, th);
     }
   });
-  const step = gridStep(), bar = beatSec() * p.sigNum;
-  const first = Math.floor(pxToSec(sx) / step), last = Math.ceil(pxToSec(sx + w) / step);
-  for (let k = first; k <= last; k++) {
-    const t = k * step;
-    const x = Math.round(secToPx(t) - sx) + 0.5;
-    const isBar = Math.abs(t / bar - Math.round(t / bar)) < 1e-6;
+  // 格線依速度地圖以拍換算位置：速度變化時格線仍貼著每一拍
+  const sub = view.pxPerBeat >= 160 ? 0.25 : view.pxPerBeat >= 70 ? 0.5 : view.pxPerBeat >= 18 ? 1 : p.sigNum;
+  const gb0 = secToBeat(p, pxToSec(sx)), gb1 = secToBeat(p, pxToSec(sx + w));
+  const firstK = Math.floor(gb0 / sub), lastK = Math.ceil(gb1 / sub);
+  for (let k = firstK; k <= lastK; k++) {
+    const beat = k * sub;
+    const x = Math.round(secToPx(beatToSec(p, beat)) - sx) + 0.5;
+    const isBar = Math.abs(beat / p.sigNum - Math.round(beat / p.sigNum)) < 1e-6;
     g.strokeStyle = isBar ? cssVar('--cv-grid-bar') : cssVar('--cv-grid-sub');
     g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke();
   }
@@ -782,7 +798,7 @@ function drawMidiPreview(g, c, x0, cw, h) {
   lo -= 2; hi += 2;
   const rows = Math.max(12, hi - lo + 1);
   const rh = Math.max(1.5, Math.min(5, (h - 4) / rows));
-  const pxb = secToPx(spb());
+  const pxb = c.lengthBeats ? secToPx(clipDur(c) / c.lengthBeats) : secToPx(spb());
   g.fillStyle = cssVar('--cv-midi');
   for (const n of notes) {
     const x = n.t * pxb - x0, w = Math.max(1.5, Math.min(n.d, c.lengthBeats - n.t) * pxb - 1);
@@ -811,7 +827,7 @@ function shiftPedal(pedal, delta) {
 export function addMidiClipAt(track, sec) {
   if (track.kind !== 'midi') return null;
   const bar = store.project.sigNum;
-  const startBeat = Math.floor(sec / spb() / bar + 1e-6) * bar;
+  const startBeat = Math.floor(secToBeat(store.project, sec) / bar + 1e-6) * bar;
   store.checkpoint();
   const c = newMidiClip(startBeat, bar * 4);
   track.clips.push(c);
@@ -1000,16 +1016,18 @@ function startMidiTrim(e, clip, handle) {
   if (isLocked(clip)) { toast('片段已鎖定，先解除鎖定才能修剪', 'warn'); return; }
   const x0 = e.clientX;
   const o = structuredClone(clip);
-  const b = spb();
+  const project = store.project;
   const minBeats = 0.25;
   store.checkpoint('修剪 MIDI 片段');
   drag(e, ev => {
-    const dBeats = pxToSec(ev.clientX - x0) / b;
+    const dSec = pxToSec(ev.clientX - x0);
     if (handle === 'trimR') {
-      const end = snap((o.startBeat + o.lengthBeats + dBeats) * b) / b;
-      clip.lengthBeats = Math.max(minBeats, end - o.startBeat);
+      const endSec = beatToSec(project, o.startBeat + o.lengthBeats) + dSec;
+      const endBeat = secToBeat(project, snap(endSec));
+      clip.lengthBeats = Math.max(minBeats, endBeat - o.startBeat);
     } else {
-      let ns = snap((o.startBeat + dBeats) * b) / b;
+      const nsSec = beatToSec(project, o.startBeat) + dSec;
+      let ns = secToBeat(project, snap(nsSec));
       ns = Math.max(0, Math.min(o.startBeat + o.lengthBeats - minBeats, ns));
       const delta = ns - o.startBeat;
       clip.startBeat = ns; clip.lengthBeats = o.lengthBeats - delta;
@@ -1314,7 +1332,7 @@ export function splitSelected(at) {
   for (const { track, clip } of targets) {
     if (isMidiClip(clip)) {
       // MIDI：跨越切點的音符留在左半（截短），右半從切點後的音符開始
-      const cut = at / spb() - clip.startBeat;
+      const cut = secToBeat(store.project, at) - clip.startBeat;
       const right = { ...newMidiClip(clip.startBeat + cut, clip.lengthBeats - cut), name: clip.name,
         notes: clip.notes.filter(n => n.t >= cut).map(n => ({ ...n, t: n.t - cut })) };
       if (clip.pedal) {
@@ -1345,9 +1363,11 @@ export function duplicateSelected() {
   store.checkpoint('複製片段');
   const s = Math.min(...items.map(i => clipStart(i.clip)));
   const e = Math.max(...items.map(i => clipStart(i.clip) + clipDur(i.clip)));
-  // 複製後對齊到下一個小節線
-  const bar = beatSec() * store.project.sigNum;
-  const shift = Math.ceil((e - s) / bar - 1e-6) * bar || (e - s);
+  // 複製後對齊到下一個小節線（依速度地圖換算）
+  const p = store.project, sig = p.sigNum;
+  const sb = secToBeat(p, s), eb = secToBeat(p, e);
+  const nextBarBeat = Math.ceil(eb / sig - 1e-6) * sig;
+  const shift = beatToSec(p, nextBarBeat) - s || (e - s);
   const newSel = new Set();
   for (const { track, clip } of items) {
     const c = structuredClone(clip);

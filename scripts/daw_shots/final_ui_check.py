@@ -50,6 +50,7 @@ JS = r"""
     let menuTxt = (document.querySelector('.ctxmenu') || {}).textContent || '';
     ok('settings menu has external MIDI + Scala', menuTxt.includes('外部 MIDI') && menuTxt.includes('微分音律制'));
     ok('settings menu has MIDI Learn / sequencer / arp / groove / mix audit / perf', menuTxt.includes('MIDI Learn') && menuTxt.includes('步進音序器') && menuTxt.includes('琶音器') && menuTxt.includes('Groove') && menuTxt.includes('AI 混音健檢') && menuTxt.includes('效能監控'));
+    ok('settings menu has tempo map / loops / podcast', menuTxt.includes('速度地圖') && menuTxt.includes('循環素材庫') && menuTxt.includes('Podcast'));
     closeMenu(); await sleep(30);
 
     // ---- 資料夾（VCA）＋指派子軌道＋收合 ----
@@ -101,7 +102,7 @@ JS = r"""
       const inst = document.querySelector('.inst-sel');
       ok('instrument select includes sampler', !!inst && [...inst.options].some(o => o.value === 'sampler'));
       inst.value = 'sampler'; inst.dispatchEvent(new Event('change')); await sleep(140);
-      ok('sampler section rendered with 8 presets', !!document.querySelector('.sampler-sec') && document.querySelectorAll('.sp-preset option').length === 8 && !!document.querySelector('.sp-zone'));
+      ok('sampler section rendered with 16 presets', !!document.querySelector('.sampler-sec') && document.querySelectorAll('.sp-preset option').length === 16 && !!document.querySelector('.sp-zone'));
       const psel = document.querySelector('.sp-preset');
       psel.value = 'bowl'; psel.dispatchEvent(new Event('change')); await sleep(100);
       ok('sampler preset switches zone', midiTrack.sampler && midiTrack.sampler.preset === 'bowl' && midiTrack.sampler.zones.some(z => z.preset === 'bowl'));
@@ -130,7 +131,7 @@ JS = r"""
     // ---- 外部 MIDI 面板 ----
     window.__daw.openExtMidiPanel(); await sleep(100);
     const ep = document.getElementById('extMidiPanel');
-    ok('external MIDI panel opens with modes', !!ep && ep.querySelectorAll('[name=clock] option').length === 3 && ep.querySelectorAll('[name=surface] option').length === 3);
+    ok('external MIDI panel opens with modes', !!ep && ep.querySelectorAll('[name=clock] option').length === 3 && ep.querySelectorAll('[name=surface] option').length === 3 && !!ep.querySelector('[name=mtc]') && ep.querySelectorAll('[name=mtcfps] option').length === 4);
     ep.querySelector('.ext-x').click(); await sleep(50);
 
     // ---- Warp / 修復 / Take 面板 ----
@@ -201,6 +202,31 @@ JS = r"""
     window.__daw.openAutosaveHistoryPanel(); await sleep(120);
     ok('autosave history panel opens', !!document.getElementById('autoHistPanel') && !!document.querySelector('#autoHistPanel .ext-body'));
     document.querySelector('#autoHistPanel .ah-x').click(); await sleep(40);
+
+    // ---- 第四批：速度地圖／循環素材庫／Podcast 模式 ----
+    window.__daw.openTempoPanel(); await sleep(120);
+    const tpp = document.getElementById('tempoPanel');
+    ok('tempo map panel opens with base row', !!tpp && tpp.querySelectorAll('.tp-row').length === 1 && !!tpp.querySelector('.tp-add'));
+    if (tpp) {
+      tpp.querySelector('.tp-bar').value = '3'; tpp.querySelector('.tp-bpm').value = '90';
+      tpp.querySelector('.tp-add').click(); await sleep(120);
+      ok('tempo map panel adds tempo change', Array.isArray(st.project.tempoMap) && st.project.tempoMap.length === 2 && st.project.tempoMap[1].beat === st.project.sigNum * 2);
+      tpp.querySelector('.tp-clear').click(); await sleep(100);
+      ok('tempo map panel clears changes', st.project.tempoMap.length === 1 && st.project.tempoMap[0].beat === 0);
+      tpp.querySelector('.tp-x').click(); await sleep(40);
+    }
+    window.__daw.openLoopPanel(); await sleep(120);
+    const lpp = document.getElementById('loopPanel');
+    ok('loop library panel opens with 15 loops', !!lpp && lpp.querySelectorAll('.lp-row').length === 15 && !!lpp.querySelector('.lp-search'));
+    if (lpp) {
+      const beforeLoops = st.project.tracks.length;
+      lpp.querySelector('.lp-row .lp-add').click(); await sleep(150);
+      ok('loop library inserts loop tracks + clips', st.project.tracks.length > beforeLoops && st.project.tracks.slice(beforeLoops).every(t => t.kind === 'midi' && t.clips.length === 1 && t.clips[0].notes.length > 0));
+    }
+    window.__daw.openPodcastPanel(); await sleep(120);
+    const pcp = document.getElementById('podcastPanel');
+    ok('podcast mode panel opens with chapter + export tools', !!pcp && !!pcp.querySelector('.pc-chain') && !!pcp.querySelector('.pc-master') && !!pcp.querySelector('.pc-notes') && !!pcp.querySelector('.pc-srt') && !!pcp.querySelector('.pc-add'));
+    if (pcp) pcp.querySelector('.pc-x').click(); await sleep(40);
 
     // ---- 還原示範專案狀態 ----
     st.project.tracks = JSON.parse(savedTracks);

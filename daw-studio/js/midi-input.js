@@ -4,6 +4,7 @@
 import { store, spb, newMidiClip, recordingClips } from './state.js';
 import { engine } from './engine.js';
 import { toast, uid } from './util.js';
+import { secToBeat } from './tempo.js';
 
 const state = {
   access: null,
@@ -137,9 +138,8 @@ function setSustain(on) {
 
 function recLocalBeat() {
   const r = state.recording;
-  const b = spb();
   if (!r) return 0;
-  const pos = engine.currentTime() / b;
+  const pos = secToBeat(store.project, engine.currentTime());
   if (r.loop) {
     const raw = pos - r.loop.startBeat;
     return ((raw % r.loop.lenBeats) + r.loop.lenBeats) % r.loop.lenBeats;
@@ -223,7 +223,7 @@ function recordPolyAt(p, val, ch) {
 // 改送 'midi-rec'，只讓畫面重畫；錄音中的片段 engine 也不會播放（避免重複發聲）。
 function commitNote(h) {
   const r = state.recording;
-  const b = spb();
+  const p = store.project;
   if (r.loop) {
     const cyc = h.cycle ?? (engine.loopCycle || 0);
     const clip = passClip(cyc);
@@ -232,8 +232,8 @@ function commitNote(h) {
     if (curCyc > cyc) endPos += r.loop.lenSec * (curCyc - cyc);
     let startPos = h.startPos;
     if (endPos < startPos) endPos += r.loop.lenSec;
-    let t = startPos / b - r.loop.startBeat;
-    let d = Math.max(1 / 32, (endPos - startPos) / b);
+    let t = secToBeat(p, startPos) - r.loop.startBeat;
+    let d = Math.max(1 / 32, secToBeat(p, startPos + (endPos - startPos)) - secToBeat(p, startPos));
     if (t < 0) { d += t; t = 0; }
     const maxD = r.loop.lenBeats - t;
     if (maxD <= 0) return;
@@ -245,8 +245,8 @@ function commitNote(h) {
   }
   const clip = r.clip;
   const endPos = engine.currentTime();
-  const t = h.startPos / b - clip.startBeat;
-  const d = Math.max(1 / 32, (endPos - h.startPos) / b);
+  const t = secToBeat(p, h.startPos) - clip.startBeat;
+  const d = Math.max(1 / 32, secToBeat(p, endPos) - secToBeat(p, h.startPos));
   if (t + d <= 0) return;
   clip.notes.push({ p: h.midi, t: Math.max(0, t), d: t < 0 ? d + t : d, v: h.vel, ch: h.ch ?? 0 });
   const end = t + d;
@@ -268,10 +268,10 @@ export function startMidiRecording(fromSec, loop = null) {
   const t = store.project.tracks.find(x => x.kind === 'midi' && x.arm);
   if (!t) return false;
   store.checkpoint();
-  const b = spb();
+  const p = store.project;
   if (loop && loop.len > 0.1) {
-    const startBeat = loop.start / b;
-    const lenBeats = Math.max(0.25, loop.len / b);
+    const startBeat = secToBeat(p, loop.start);
+    const lenBeats = Math.max(0.25, secToBeat(p, loop.start + loop.len) - startBeat);
     const endBeat = startBeat + lenBeats;
     const group = uid('take');
     let nextTake = 1;
@@ -295,18 +295,18 @@ export function startMidiRecording(fromSec, loop = null) {
       trackId: t.id, clip, loop: { startBeat, lenBeats, startSec: loop.start, lenSec: loop.len },
       passes: new Map([[0, clip]]), group, nextTake,
     };
-    if (state.sustain) clip.pedal = [{ t: Math.max(0, fromSec / b - startBeat), on: true }];
+    if (state.sustain) clip.pedal = [{ t: Math.max(0, secToBeat(p, fromSec) - startBeat), on: true }];
     store.changed('structure');
     return true;
   }
   const bar = store.project.sigNum;
-  const startBeat = Math.floor(fromSec / b / bar + 1e-6) * bar;
+  const startBeat = Math.floor(secToBeat(p, fromSec) / bar + 1e-6) * bar;
   const clip = newMidiClip(startBeat, bar);
   clip.name = '錄音';
   recordingClips.add(clip.id);    // engine 不排程這個片段（不放進專案資料，undo／存檔不會帶到）
   t.clips.push(clip);
   state.recording = { trackId: t.id, clip };
-  if (state.sustain) clip.pedal = [{ t: Math.max(0, fromSec / b - startBeat), on: true }];
+  if (state.sustain) clip.pedal = [{ t: Math.max(0, secToBeat(p, fromSec) - startBeat), on: true }];
   store.changed('structure');
   return true;
 }

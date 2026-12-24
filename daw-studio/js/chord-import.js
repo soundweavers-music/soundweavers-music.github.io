@@ -5,6 +5,7 @@ import { store } from './state.js';
 import { toast } from './util.js';
 import { normSec, sectionsOf, writePlanToSections } from './section-ui.js';
 import { autoPlan, planWithBars, chordRange } from './ai-arrange.js';
+import { setBaseBpm } from './tempo.js';
 
 const $ = id => document.getElementById(id);
 
@@ -32,7 +33,7 @@ export async function importChordFile(file) {
     const go = confirm(`這份和弦是 ${srcBpm} BPM 抓的，目前專案是 ${p.bpm} BPM。\n要把專案速度改成 ${srcBpm} BPM 嗎？（取消＝維持目前速度，和弦可能對不上音檔）`);
     if (go) {
       store.checkpoint();
-      p.bpm = srcBpm;
+      setBaseBpm(p, srcBpm);
       const bpmEl = $('bpm'); if (bpmEl) bpmEl.value = String(srcBpm);
     }
   }

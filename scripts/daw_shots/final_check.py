@@ -81,7 +81,13 @@ def run_browser(name, exe, dbg, url):
         ok = title.startswith("PASS") and "FAIL" not in out
         print(f"{name}: {'PASS' if ok else 'FAIL'} — {title}")
         if not ok:
-            print(out[:5000])
+            lines = out.splitlines()
+            fails = [l for l in lines if l.startswith("- FAIL")]
+            fatal = [l for l in lines if "FATAL" in l]
+            if fails or fatal:
+                print("\n".join(fatal + fails))
+            else:
+                print(out[:5000])
         return ok
     except Exception as e:
         print(f"{name}: ERROR {e}")

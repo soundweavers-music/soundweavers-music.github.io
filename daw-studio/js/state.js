@@ -1,6 +1,7 @@
 // 專案資料模型 + 事件 + 復原堆疊
 // 音訊資料（AudioBuffer）不放進 JSON，另存在 buffers Map，以 bufferId 參照。
 import { uid, TRACK_COLORS } from './util.js';
+import { beatToSec, secToBeat, tempoMapOf } from './tempo.js';
 import { defaultMastering } from './mastering.js';
 
 export const MAX_TRACKS = 64;
@@ -73,6 +74,7 @@ export function newProject() {
     abCompare: null,         // 全域 A/B 比對：{ active: 'A'|'B', A, B }
     name: '未命名專案',
     bpm: 120,
+    tempoMap: [{ beat: 0, bpm: 120 }],
     sigNum: 4,
     sigDen: 4,
     masterDb: 0,
@@ -263,14 +265,14 @@ export const store = new Store();
 // 正在錄 MIDI 的片段 id（執行期狀態，不存進專案）
 export const recordingClips = new Set();
 
-// ---- 拍 ↔ 秒（以目前 BPM 換算）----
+// ---- 拍 ↔ 秒（支援速度地圖；沒有速度變化時與 60 / bpm 相同）----
 export const spb = () => 60 / store.project.bpm;
 export const isMidiClip = c => Array.isArray(c.notes);
 // 統一以秒取得片段起點/長度，讓編排視窗不必分兩套邏輯
-export const clipStart = c => (isMidiClip(c) ? c.startBeat * spb() : c.start);
-export const clipDur = c => (isMidiClip(c) ? c.lengthBeats * spb() : c.duration);
+export const clipStart = c => (isMidiClip(c) ? beatToSec(store.project, c.startBeat) : c.start);
+export const clipDur = c => (isMidiClip(c) ? beatToSec(store.project, c.startBeat + c.lengthBeats) - beatToSec(store.project, c.startBeat) : c.duration);
 export function setClipStart(c, sec) {
-  if (isMidiClip(c)) c.startBeat = Math.max(0, sec / spb()); else c.start = Math.max(0, sec);
+  if (isMidiClip(c)) c.startBeat = Math.max(0, secToBeat(store.project, sec)); else c.start = Math.max(0, sec);
 }
 
 export function newMidiClip(startBeat, lengthBeats, notes = []) {
@@ -316,6 +318,8 @@ export function migrateProject(p) {
   if (!Array.isArray(p.mixSnapshots)) p.mixSnapshots = [];
   if (!p.abCompare) p.abCompare = null;
   if (p.tuning === undefined) p.tuning = null;
+  if (!Array.isArray(p.tempoMap) || !p.tempoMap.length) p.tempoMap = [{ beat: 0, bpm: p.bpm || 120 }];
+  else { p.tempoMap = tempoMapOf(p); p.bpm = p.tempoMap[0].bpm; }
   p.version = 7;
   return p;
 }

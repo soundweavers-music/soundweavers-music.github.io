@@ -1,5 +1,6 @@
 // 取樣切片（Slice to MIDI）：把音訊片段自動切成多個 zone，建立取樣器 MIDI 軌依序觸發。
 import { store, newTrack, newMidiClip, clipStart } from './state.js';
+import { secToBeat } from './tempo.js';
 import { detectSlices, DEFAULT_SAMPLER } from './sampler.js';
 import { uid, toast } from './util.js';
 
@@ -38,8 +39,7 @@ export function createSliceTrack(clipId, opts = {}) {
   t.name = `切片・${(clip.name || '片段').slice(0, 18)}`;
   t.instrument = 'sampler';
   t.sampler = { ...DEFAULT_SAMPLER(), preset: null, zones: data.zones };
-  const b = 60 / store.project.bpm;
-  const atBeat = Math.round((clipStart(clip) / b) * 4) / 4;
+  const atBeat = Math.round(secToBeat(store.project, clipStart(clip)) * 4) / 4;
   const c = newMidiClip(Math.max(0, atBeat), Math.ceil(data.lengthBeats / store.project.sigNum) * store.project.sigNum, data.notes);
   c.name = '切片觸發';
   t.clips.push(c);

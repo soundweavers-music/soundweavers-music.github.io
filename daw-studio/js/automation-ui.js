@@ -1,7 +1,8 @@
 // 自動化編輯：按 A 或「自動化」按鈕切換顯示。
 // 每條軌道疊一層 SVG：點空白新增點、拖曳移動、雙擊或右鍵刪除；Shift 拖曳 = 不對齊格線。
 // 軌道標頭會多一列：參數選單（音量／聲像／Send A／Send B）＋ 開關（讀取自動化）。
-import { store, spb } from './state.js';
+import { store } from './state.js';
+import { secToBeat, beatToSec } from './tempo.js';
 import { engine } from './engine.js';
 import { view, secToPx, pxToSec, snap } from './view.js';
 import { AUTO_PARAMS, lane, addPoint, removePoint, valueAt } from './automation.js';
@@ -39,7 +40,7 @@ export function initAutomationUi() {
     const def = AUTO_PARAMS[param];
     const L = lane(t, param);
     if (!L.on) L.on = true;
-    const beat = Math.max(0, engine.currentTime() / spb());
+    const beat = Math.max(0, secToBeat(store.project, engine.currentTime()));
     const v = Math.max(def.min, Math.min(def.max, Number(value) || 0));
     const near = L.points.find(p => Math.abs(p.t - beat) < 0.04);
     if (near) near.v = v; else addPoint(L, beat, v);
@@ -86,7 +87,6 @@ function fromY(def, y, h) {
 function decorate() {
   clear();
   const p = store.project;
-  const b = spb();
   for (const t of p.tracks) {
     const laneEl = document.querySelector(`.lane[data-id="${t.id}"]`);
     const head = document.querySelector(`.thead[data-id="${t.id}"]`);
@@ -122,7 +122,7 @@ function decorate() {
     svg.setAttribute('width', w); svg.setAttribute('height', h);
     const pts = L.points;
     const staticV = param === 'volume' ? t.volumeDb : param === 'pan' ? t.pan : t.sends[Number(param.slice(4))];
-    const xy = q => [secToPx(q.t * b), toY(def, q.v, h)];
+    const xy = q => [secToPx(beatToSec(p, q.t)), toY(def, q.v, h)];
     let d = '';
     if (pts.length) {
       const [x0, y0] = xy(pts[0]);
@@ -133,7 +133,7 @@ function decorate() {
           const steps = 12;
           for (let k = 1; k <= steps; k++) {
             const tt = a.t + (z.t - a.t) * k / steps;
-            d += ` L${secToPx(tt * b)} ${toY(def, valueAt(pts, tt), h)}`;
+            d += ` L${secToPx(beatToSec(store.project, tt))} ${toY(def, valueAt(pts, tt), h)}`;
           }
         } else {
           const [x, y] = xy(z);
@@ -191,7 +191,7 @@ function tipNode(svg) {
 function showTip(svg, pt, def, h) {
   if (!pt) return hideTip(svg);
   const g = tipNode(svg);
-  const x = secToPx(pt.t * spb()), y = toY(def, pt.v, h);
+  const x = secToPx(beatToSec(store.project, pt.t)), y = toY(def, pt.v, h);
   const txt = def.fmt(pt.v);
   const tw = Math.max(40, txt.length * 6.6 + 12);
   const tx = Math.max(2, Math.min(Number(svg.getAttribute('width')) - tw - 2, x - tw / 2));
@@ -206,7 +206,6 @@ function showTip(svg, pt, def, h) {
 function hideTip(svg) { const g = svg.querySelector('.auto-tip'); if (g) g.style.display = 'none'; }
 
 function bind(svg, t, param, def, L, h) {
-  const b = spb();
   const local = e => { const r = svg.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
   // 滑過控制點：顯示數值
   svg.addEventListener('pointermove', e => {
@@ -225,7 +224,7 @@ function bind(svg, t, param, def, L, h) {
     let pt = e.target._pt;
     if (!pt) {
       const { x, y } = local(e);
-      const beat = (e.shiftKey ? pxToSec(x) : snap(pxToSec(x))) / b;
+      const beat = secToBeat(store.project, e.shiftKey ? pxToSec(x) : snap(pxToSec(x)));
       // 第一個點：連同起點一起建，曲線從頭就有值
       if (!L.points.length) {
         const sv = param === 'volume' ? t.volumeDb : param === 'pan' ? t.pan : t.sends[Number(param.slice(4))];
@@ -238,7 +237,7 @@ function bind(svg, t, param, def, L, h) {
     showTip(svg, pt, def, h);
     const move = ev => {
       const { x, y } = local(ev);
-      pt.t = Math.max(0, (ev.shiftKey ? pxToSec(x) : snap(pxToSec(x))) / b);
+      pt.t = Math.max(0, secToBeat(store.project, ev.shiftKey ? pxToSec(x) : snap(pxToSec(x))));
       pt.v = fromY(def, y, h);
       L.points.sort((a, z) => a.t - z.t);
       redrawOne(svg, t, def, L, h);
@@ -291,8 +290,8 @@ function bind(svg, t, param, def, L, h) {
 
 // 拖曳時只更新這一條的線與點（不整個重建）
 function redrawOne(svg, t, def, L, h) {
-  const b = spb(), w = Number(svg.getAttribute('width'));
-  const xy = q => [secToPx(q.t * b), toY(def, q.v, h)];
+  const w = Number(svg.getAttribute('width'));
+  const xy = q => [secToPx(beatToSec(store.project, q.t)), toY(def, q.v, h)];
   const pts = L.points;
   let d = '';
   const [x0, y0] = xy(pts[0]);
@@ -303,7 +302,7 @@ function redrawOne(svg, t, def, L, h) {
       const steps = 12;
       for (let k = 1; k <= steps; k++) {
         const tt = a.t + (z.t - a.t) * k / steps;
-        d += ` L${secToPx(tt * b)} ${toY(def, valueAt(pts, tt), h)}`;
+        d += ` L${secToPx(beatToSec(store.project, tt))} ${toY(def, valueAt(pts, tt), h)}`;
       }
     } else {
       const [x, y] = xy(z);

@@ -298,7 +298,10 @@ export async function importInterchangeFile(file, opts = {}) {
     const name = projEl?.getAttribute('name');
     if (!p.tracks.length || opts.replace) { if (name) p.name = name; }
     const tempo = xmlNum(doc, 'Transport Tempo', 'value', null);
-    if (tempo != null && (!p.tracks.length || opts.replace)) p.bpm = Math.max(30, Math.min(300, tempo));
+    if (tempo != null && (!p.tracks.length || opts.replace)) {
+      p.bpm = Math.max(30, Math.min(300, tempo));
+      p.tempoMap = [{ beat: 0, bpm: p.bpm }];
+    }
     const sig = doc.querySelector('Transport TimeSignature');
     if (sig && (!p.tracks.length || opts.replace)) {
       const num = Number(sig.getAttribute('numerator') || p.sigNum), den = Number(sig.getAttribute('denominator') || p.sigDen);

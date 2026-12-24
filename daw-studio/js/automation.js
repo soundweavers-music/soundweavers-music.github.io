@@ -2,7 +2,8 @@
 // 資料：track.auto[param] = { on, show, points: [{ t: 拍, v: 值 }] }（依 t 排序）
 // 值的單位：volume = dB（-60~+6）、pan = -1~1、send = dB（-60~+6）
 // 播放：在 engine 排程時把曲線轉成 AudioParam 的 linearRamp；離線輸出同一套。
-import { spb } from './state.js';
+import { store } from './state.js';
+import { secToBeat, beatToSec } from './tempo.js';
 import { dbToGain } from './util.js';
 
 export const AUTO_PARAMS = {
@@ -47,12 +48,13 @@ export function valueAt(points, beat) {
 // 只排 fromSec 之後的點；until = 循環終點（秒）
 // dB 參數用 linearRamp 在 gain 域會聽起來不線性，所以把每段切成小段（每 50ms 一點）在 dB 域內插
 export function schedule(param, points, def, when, fromSec, untilSec = Infinity) {
-  const b = spb();
-  const fromBeat = fromSec / b, untilBeat = untilSec / b;
+  const project = store.project;
+  const fromBeat = secToBeat(project, fromSec), untilBeat = secToBeat(project, untilSec);
   const v0 = valueAt(points, fromBeat);
   param.cancelScheduledValues(0);
   param.setValueAtTime(def.toParam(v0), when);
   const isDb = def.min === -60;
+  const secOf = beat => beatToSec(project, beat);
   for (let i = 0; i < points.length; i++) {
     const p = points[i];
     if (p.t <= fromBeat) continue;
@@ -66,12 +68,13 @@ export function schedule(param, points, def, when, fromSec, untilSec = Infinity)
     const prevV = valueAt(points, prevT);
     const curved = typeof p.c === 'number' && Math.abs(p.c) > 0.001;
     if ((isDb && Math.abs(p.v - prevV) > 3) || curved) {
-      const steps = Math.min(64, Math.max(8, Math.ceil((p.t - prevT) * b / 0.05)));
+      const segSec = secOf(p.t) - secOf(prevT);
+      const steps = Math.min(64, Math.max(8, Math.ceil(segSec / 0.05)));
       for (let k = 1; k <= steps; k++) {
         const t = prevT + (p.t - prevT) * k / steps;
-        param.linearRampToValueAtTime(def.toParam(valueAt(points, t)), when + (t * b - fromSec));
+        param.linearRampToValueAtTime(def.toParam(valueAt(points, t)), when + (secOf(t) - fromSec));
       }
-    } else param.linearRampToValueAtTime(def.toParam(p.v), when + (p.t * b - fromSec));
+    } else param.linearRampToValueAtTime(def.toParam(p.v), when + (secOf(p.t) - fromSec));
   }
 }
 

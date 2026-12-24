@@ -2595,3 +2595,20 @@ dialog input[type=checkbox], dialog input[type=radio],
 .perf-warn { color: #f5cf7a; }
 .sl-panel .ext-row, .am-panel .ext-row, .pt-panel .ext-row { margin: 6px 0; }
 .ext-row input[type=range] { flex: 1; min-width: 60px; }
+
+/* 速度地圖、循環素材庫、Podcast 模式 */
+.tp-list, .pc-list, .lp-list { max-height: 260px; overflow: auto; margin: 6px 0; }
+.tp-row, .pc-row { display: flex; align-items: center; gap: 8px; padding: 5px 6px; border-bottom: 1px solid var(--line); font-size: 12px; }
+.tp-row > span, .pc-row > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.tp-row small { display: block; color: var(--tx2); font-size: 11px; }
+.tp-row input, .pc-row code { color: var(--tx1); }
+.pc-row code { flex: 0 0 auto; background: var(--bg0); border-radius: 3px; padding: 1px 5px; }
+.lp-panel { width: 520px !important; }
+.lp-row { display: flex; align-items: center; gap: 8px; padding: 6px; border-bottom: 1px solid var(--line); }
+.lp-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lp-info b { font-size: 13px; }
+.lp-info small { color: var(--tx2); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lp-star.on { color: #f5b83d; }
+.lp-row .lp-add { flex: 0 0 auto; }
+.pc-panel { width: 520px !important; }
+.ext-row input[type=search], .ext-row input[type=text] { background: var(--bg0); border: 1px solid var(--line2); color: var(--tx1); border-radius: 4px; padding: 4px 6px; }

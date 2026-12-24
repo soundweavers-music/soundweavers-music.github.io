@@ -1,5 +1,6 @@
 // 音訊轉 MIDI：人聲／單音旋律、貝斯、鼓組（Kick／Snare／Hat）與和弦辨識（本機分析）。
-import { store, newMidiClip, newTrack, spb, clipStart } from './state.js';
+import { store, newMidiClip, newTrack, clipStart } from './state.js';
+import { secToBeat } from './tempo.js';
 import { engine } from './engine.js';
 import { detectFrames, mergeNotes } from './note-detect.js';
 import { uid, toast } from './util.js';
@@ -184,8 +185,7 @@ export function analyzeChords(buf, opts = {}) {
 
 // 把分析結果建立成新軌道／片段
 export function createMidiFromAnalysis(track, clip, res, kind) {
-  const b = spb();
-  const startBeat = clip ? clipStart(clip) / b : 0;
+  const startBeat = clip ? secToBeat(store.project, clipStart(clip)) : 0;
   const nc = newMidiClip(Math.max(0, Math.round(startBeat * 100) / 100), Math.max(0.25, res.lengthBeats), res.notes.map(n => ({ ...n })));
   nc.name = kind;
   track.clips.push(nc);

@@ -12,6 +12,7 @@ import { romanToChord } from './arranger-styles.js';
 import { chordPcs } from './chords.js';
 import { rng } from './ai-arrange.js';
 import { writePlanToSections } from './section-ui.js';
+import { setBaseBpm } from './tempo.js';
 
 // ---------------- 和弦進行庫（級數以大調為準；小調歌 = 關係大調，主和弦是 vi）----------------
 const PROG = {
@@ -402,7 +403,7 @@ export function applyComposition(res, { bpm, instrument = 'lead' } = {}) {
   const p = store.project, bpb = p.sigNum || 4;
   if (bpb !== 4) return { err: '智慧創作目前只支援 4/4 拍，請先把拍號改成 4/4' };
   store.checkpoint();
-  if (bpm) p.bpm = Math.max(30, Math.min(300, Math.round(bpm)));
+  if (bpm) setBaseBpm(p, Math.max(30, Math.min(300, Math.round(bpm))));
   const a = res.startBar * bpb, z = res.endBar * bpb;
   p.chords = (p.chords || []).filter(c => c.t + c.d <= a + 1e-6 || c.t >= z - 1e-6).concat(res.chords.map(c => ({ ...c }))).sort((x, y) => x.t - y.t);
   p.chordKey = { ...res.key };

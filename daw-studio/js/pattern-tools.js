@@ -1,6 +1,6 @@
 // 節奏與 MIDI 產生工具：Step Sequencer（步進音序器）、Arpeggiator（琶音器）、Groove Quantize（律動量化）。
 import { store, newMidiClip, newTrack } from './state.js';
-import { spb } from './state.js';
+import { secToBeat } from './tempo.js';
 import { engine } from './engine.js';
 import { toast, uid } from './util.js';
 
@@ -141,9 +141,8 @@ export function buildArpeggio(opts = {}) {
 export function applyArpeggio(track, clip, opts) {
   const res = buildArpeggio({ ...opts, sigNum: store.project.sigNum });
   // 以播放頭所在小節起點放新片段（不覆蓋原片段，保留可比較）
-  const b = spb();
   const bar = store.project.sigNum;
-  const atBeat = Math.floor(engine.currentTime() / b / bar + 1e-6) * bar;
+  const atBeat = Math.floor(secToBeat(store.project, engine.currentTime()) / bar + 1e-6) * bar;
   const nc = newMidiClip(atBeat, res.lengthBeats, res.notes.map(n => ({ ...n })));
   nc.name = `Arp ${opts.pattern || 'up'}`;
   track.clips.push(nc);
@@ -210,8 +209,8 @@ export function buildStepNotes(steps, opts = {}) {
 
 export function applySteps(track, steps, opts = {}) {
   const res = buildStepNotes(steps, opts);
-  const b = spb(), bar = store.project.sigNum;
-  const atBeat = Math.floor(engine.currentTime() / b / bar + 1e-6) * bar;
+  const bar = store.project.sigNum;
+  const atBeat = Math.floor(secToBeat(store.project, engine.currentTime()) / bar + 1e-6) * bar;
   const c = newMidiClip(atBeat, res.lengthBeats, res.notes);
   c.name = `Steps ${steps.length}`;
   track.clips.push(c);

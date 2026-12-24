@@ -49,6 +49,10 @@ import { openSlicePanel } from './slice-ui.js';
 import { openMixAuditPanel } from './mix-audit.js';
 import { openPerfPanel } from './perf-ui.js';
 import { openAutosaveHistoryPanel, recentProjects, rememberRecentProject } from './project-io.js';
+import { openTempoPanel } from './tempo-ui.js';
+import { setBaseBpm, beatToSec, secToBeat } from './tempo.js';
+import { openLoopPanel } from './loops.js';
+import { openPodcastPanel } from './podcast.js';
 
 // 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
 registerTerms({
@@ -115,10 +119,10 @@ function stopAll() {
 }
 
 function moveBars(n) {
-  const bar = beatSec() * store.project.sigNum;
-  const cur = engine.currentTime();
-  const target = n > 0 ? (Math.floor(cur / bar + 1e-6) + n) * bar : (Math.ceil(cur / bar - 1e-6) + n) * bar;
-  engine.seek(Math.max(0, target));
+  const p = store.project, bar = p.sigNum;
+  const curBeat = secToBeat(p, engine.currentTime());
+  const target = n > 0 ? (Math.floor(curBeat / bar + 1e-6) + n) * bar : (Math.ceil(curBeat / bar - 1e-6) + n) * bar;
+  engine.seek(Math.max(0, beatToSec(p, target)));
 }
 
 // 檔案動作：選單與快捷鍵共用
@@ -164,7 +168,7 @@ function bindTopbar() {
     if (v === store.project.bpm) { e.target.value = v; return; }
     store.checkpoint();
     const k = store.project.bpm / v;
-    store.project.bpm = v;
+    setBaseBpm(store.project, v);
     // MIDI 片段以拍數儲存，自動跟著小節走。
     // 音訊片段「起點」換算到同一個小節位置（音訊本身不做時間伸縮，所以長度不變）。
     for (const t of store.project.tracks) for (const c of t.clips) if (!isMidiClip(c)) c.start *= k;
@@ -1027,7 +1031,7 @@ function frame() {
   const p = store.project;
   $('lcdTime').textContent = fmtTime(pos);
   tickTopMaster();
-  $('lcdBars').textContent = fmtBars(pos, p.bpm, p.sigNum);
+  $('lcdBars').textContent = fmtBars(pos, p, p.sigNum);
   updatePlayhead(pos);
   if (engine.playing) followPlayhead(pos);
   pianoTick();
@@ -1165,6 +1169,9 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: '步進音序器（Step Sequencer）…', action: () => openStepPanel(store.selection.trackId) },
       { label: '琶音器（Arpeggiator）…', action: () => openArpPanel(store.selection.trackId) },
       { label: 'Groove 律動量化…', action: openGroovePanel },
+      { label: '速度地圖（Tempo Map）…', action: openTempoPanel },
+      { label: '循環素材庫（Loops）…', action: openLoopPanel },
+      { label: 'Podcast／有聲書模式…', action: openPodcastPanel },
       { label: '微分音律制（Scala .scl／.tun／.kbm）…', action: openTuningPanel },
       { label: 'AI 混音健檢…', action: openMixAuditPanel },
       { label: '效能監控…', action: openPerfPanel },
@@ -1248,7 +1255,7 @@ $('btnArranger').onclick = () => toggleArranger();
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
     openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile,
-    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel };
+    openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

@@ -7,6 +7,7 @@ import { parseMidi, writeMidi, presetForProgram, PROGRAM_FOR_PRESET } from './mi
 import { initWebMidi, midiState, setTyping, targetTrack, setTranspose } from './midi-input.js';
 import { downloadBlob, toast } from './util.js';
 import { normalizeSampler } from './sampler.js';
+import { secToBeat } from './tempo.js';
 
 const $ = id => document.getElementById(id);
 
@@ -19,9 +20,12 @@ export async function importMidiFile(file, opts = {}) {
   const p = store.project;
   store.checkpoint();
   const empty = !p.tracks.some(t => t.clips.length);
-  // 專案還是空的：採用 MIDI 檔的速度與拍號
+  // 專案還是空的：採用 MIDI 檔的速度（含多段速度地圖）與拍號
   if (empty) {
     p.bpm = Math.round(Math.min(300, Math.max(30, data.bpm)));
+    if (data.tempoMap && data.tempoMap.length) p.tempoMap = data.tempoMap.map(x => ({ ...x }));
+    else p.tempoMap = [{ beat: 0, bpm: p.bpm }];
+    p.bpm = p.tempoMap[0].bpm;
     if ([2, 3, 4, 5, 6, 7].includes(data.sig.num) && data.sig.den === 4) p.sigNum = data.sig.num;
   }
   const startBeat = opts.atBeat ?? 0;
@@ -54,10 +58,11 @@ export async function importMidiFile(file, opts = {}) {
   for (const t of p.tracks) delete t._usedByImport;
   store.changed('structure');
   let msg = `已匯入 ${added} 軌 MIDI`;
-  if (empty) msg += `，速度設為 ${p.bpm} BPM`;
-  if (data.tempoChanges > 1) msg += '（檔案內有變速，只採用第一個速度）';
+  const mapSegs = (p.tempoMap || []).length;
+  if (empty) msg += mapSegs > 1 ? `，套用速度地圖（${mapSegs} 段）` : `，速度設為 ${p.bpm} BPM`;
+  if (!empty && data.tempoChanges > 1) msg += '（檔案內有變速，保留目前專案速度）';
   if (skipped) msg += `，${skipped} 軌超過 ${MAX_TRACKS} 軌上限沒有匯入`;
-  toast(msg, skipped || data.tempoChanges > 1 ? 'warn' : 'info');
+  toast(msg, skipped || (!empty && data.tempoChanges > 1) ? 'warn' : 'info');
 }
 
 // ---------------- 匯出 .mid ----------------
@@ -98,7 +103,7 @@ export function exportMidi(clipIds = null) {
     tracks.push({ name: t.name, channel, mpe: !!t.mpe, program: PRESETS[t.instrument]?.gm ?? PROGRAM_FOR_PRESET[t.instrument] ?? 0, notes, pedal, cc, at, polyAt, bend });
   }
   if (!tracks.length) { toast('沒有可匯出的 MIDI 音符', 'warn'); return false; }
-  const blob = writeMidi({ bpm: p.bpm, sigNum: p.sigNum, sigDen: p.sigDen, tracks });
+  const blob = writeMidi({ bpm: p.bpm, sigNum: p.sigNum, sigDen: p.sigDen, tracks, tempoMap: p.tempoMap });
   downloadBlob(blob, `${(p.name || '專案').replace(/[\\/:*?"<>|]/g, '_')}.mid`);
   toast(`已匯出 ${tracks.length} 軌 MIDI`);
   return true;
@@ -169,13 +174,13 @@ export function initMidiUi() {
     await importMidiFile(f, at ? { atBeat: at.atBeat } : {});
   });
   store.on('import-midi', ({ at }) => {
-    pendingImport = { atBeat: Math.floor(at / (60 / store.project.bpm) / store.project.sigNum + 1e-6) * store.project.sigNum };
+    pendingImport = { atBeat: Math.floor(secToBeat(store.project, at) / store.project.sigNum + 1e-6) * store.project.sigNum };
     $('fileMidi').click();
   });
   store.on('export-midi', ({ clipIds }) => exportMidi(clipIds));
   store.on('drop-midi', ({ file, at }) => {
     const bar = store.project.sigNum;
-    importMidiFile(file, { atBeat: Math.floor(at / (60 / store.project.bpm) / bar + 1e-6) * bar });
+    importMidiFile(file, { atBeat: Math.floor(secToBeat(store.project, at) / bar + 1e-6) * bar });
   });
 
   $('btnTyping').onclick = () => setTyping(!midiState.typing);

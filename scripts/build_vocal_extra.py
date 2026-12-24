@@ -836,7 +836,7 @@ def build_portal_homepage(instruments):
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/daw/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎚️</div>
       <div class="card-label">織音AI線上編曲製作</div>
-      <div class="card-desc">免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、Take Lanes／Comping、Warp、MIDI 與 MPE／MIDI 2.0、取樣器與 Scala .kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、資料夾／VCA／Bus 路由、效果器與 IR 卷積、混音與 AI 混音健檢、母帶、AI 音訊修復、外部 MIDI／MIDI Learn、SRT／VTT 字幕、PWA 離線安裝；輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
+      <div class="card-desc">免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、Take Lanes／Comping、Warp、速度地圖、MIDI 與 MPE／MIDI 2.0、16 種世界取樣與 Scala .kbm 微分音、步進音序器／琶音器／Groove 量化、音訊轉 MIDI、循環素材庫、資料夾／VCA／Bus 路由、效果器與 IR 卷積、混音與 AI 混音健檢、母帶、AI 音訊修復、外部 MIDI／MTC／MIDI Learn、Podcast／有聲書模式、SRT／VTT 字幕、PWA 離線安裝；輸出 WAV／AIFF／FLAC／MP3／M4A／CUE／DDP／AAF／DAWproject／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
       <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/chord-detection/')}" style="border-color:var(--accent);">

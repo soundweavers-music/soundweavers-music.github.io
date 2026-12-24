@@ -9,6 +9,7 @@ import { engine } from './engine.js';
 import { scheduleNote, startVoice } from './synth.js';
 import { PARTS, SECTIONS, STYLES, styleById, romanToChord } from './arranger-styles.js';
 import { toast } from './util.js';
+import { setBaseBpm } from './tempo.js';
 
 const AHEAD = 0.15, TICK = 25;
 // 和弦性質 → 組成音（以根音 = 0）
@@ -439,7 +440,7 @@ class Arranger {
     store.checkpoint();
     const p = store.project;
     // 錄進時間軸：伴奏速度要跟專案一樣，小節線才對得上
-    if (this.tempo !== p.bpm) { p.bpm = this.tempo; store.changed('structure'); toast(`專案速度改為 ${p.bpm} BPM，跟伴奏一致`); }
+    if (this.tempo !== p.bpm) { setBaseBpm(p, this.tempo); store.changed('structure'); toast(`專案速度改為 ${p.bpm} BPM，跟伴奏一致`); }
     const spbSec = 60 / p.bpm;
     // 從播放頭所在的小節開始：DAW 沒在播放就一起開始播
     if (!engine.playing) {

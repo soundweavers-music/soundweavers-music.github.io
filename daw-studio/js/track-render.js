@@ -1,14 +1,10 @@
 // 軌道算圖：凍結（Freeze）與 Bounce in Place（另開一軌）。
 // 兩者都用 engine.render({trackIds:[id]}) 在瀏覽器離線算圖，不經過伺服器。
-import { store, newTrack } from './state.js';
+import { store, newTrack, clipStart, clipDur } from './state.js';
 import { engine } from './engine.js';
 import { uid, computePeaks, toast } from './util.js';
 
-const trackEnd = t => (t.clips || []).reduce((m, c) => {
-  const s = Array.isArray(c.notes) ? c.startBeat * (60 / store.project.bpm) : c.start;
-  const d = Array.isArray(c.notes) ? c.lengthBeats * (60 / store.project.bpm) : c.duration;
-  return Math.max(m, s + d);
-}, 0);
+const trackEnd = t => (t.clips || []).reduce((m, c) => Math.max(m, clipStart(c) + clipDur(c)), 0);
 
 function busy(text) { store.emit('busy', { text }); }
 

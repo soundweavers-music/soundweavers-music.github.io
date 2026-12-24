@@ -41,7 +41,8 @@
             "線上編曲（DAW）完成剩餘大型功能：軌道資料夾／VCA 與任意 Bus 路由（可新增／刪除 Bus、把軌道輸出導到指定 Bus、頁面收合）、多軌循環錄音／Take Lanes／自動與手動 Comping（每圈自動切片、保留原 take）、Audio Warp 時間標記（WSOLA 保持音高、瞬態偵測、可套用並復原）；介面、i18n 與操作說明同步更新",
             "線上編曲（DAW）MIDI 與音訊進階：CC／Aftertouch／Pitch Bend／MPE／MIDI 2.0 UMP 輸入與 .mid 來回、外部 MIDI Clock Master／Slave 與 Mackie Control／HUI 控制介面、取樣器與 8 種內建世界樂器取樣庫、Scala .scl 微分音律制、IR 卷積殘響（內建 5 種脈衝響應＋自訂 IR 檔）、本機 AI 音訊修復（去嗡嗡／咔噠／削波／底噪）、CUE＋WAV／DDP 2.00／AAF 交換包／DAWproject 匯出；經 Chrome 與 Edge 各 67 項功能檢查與各 30 項介面整合檢查通過",
             "DAW 完成度補強：AnaMark .tun 微分音解析、MIDI 軌多圈循環錄音自動分 take 與 MIDI Comp、MIDI 2.0 64-bit UMP 解碼（Note On／Off、CC、Pitch Bend、Aftertouch）、外部 MIDI Clock 漂移補償／Song Position Pointer／推桿回饋、FFT 光譜降噪與去殘響、DAWproject／AAF 交換包匯入還原、Service Worker 快取版本更新；Chrome 與 Edge 功能檢查 76 項、介面檢查 30 項通過",
-            "DAW 第三批補完：Scala .kbm 鍵盤映射、MIDI Learn 控制器學習與外部 MIDI 輸出、步進音序器／琶音器／Groove 律動量化、音訊轉 MIDI（旋律／貝斯／鼓組／和弦辨識）、取樣器反向／力度層／Round Robin 與 Slice to MIDI、AI 混音健檢（峰值／相位／遮蔽／響度）、SRT／WebVTT 字幕匯入匯出、最多 8 個自動暫存版本與最近專案、效能監控面板、純音訊 M4A／AAC 輸出；Chrome 與 Edge 功能檢查 104 項、介面檢查 47 項通過"
+            "DAW 第三批補完：Scala .kbm 鍵盤映射、MIDI Learn 控制器學習與外部 MIDI 輸出、步進音序器／琶音器／Groove 律動量化、音訊轉 MIDI（旋律／貝斯／鼓組／和弦辨識）、取樣器反向／力度層／Round Robin 與 Slice to MIDI、AI 混音健檢（峰值／相位／遮蔽／響度）、SRT／WebVTT 字幕匯入匯出、最多 8 個自動暫存版本與最近專案、效能監控面板、純音訊 M4A／AAC 輸出；Chrome 與 Edge 功能檢查 104 項、介面檢查 47 項通過",
+            "DAW 第四批補完：速度地圖 Tempo Map（多段速度變化、尺規標記、MIDI 多段速度匯入匯出、MIDI 段落與節拍器換算）、MIDI Time Code（MTC Quarter Frame）Master 輸出與解碼、16 種內建世界樂器取樣（新增古箏／二胡／西塔琴／馬林巴／甘美朗／伽倻琴／杜讀克／太鼓）、循環素材庫 Loops（15 組世界與流行 MIDI 循環，可試聽／收藏／插入播放頭小節）、Podcast／有聲書模式（口播鏈、−16 LUFS 母帶目標、章節、Show Notes 與章節 SRT 匯出）；Chrome 與 Edge 功能檢查 131 項、介面檢查 54 項通過"
           ]
         },
         {
