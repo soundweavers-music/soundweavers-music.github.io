@@ -175,6 +175,30 @@ function vmeter() {
 
 // 單條 strip；track = null 代表 Master
 // busIndex：混音台裡的 Bus 推桿
+function folderStrip(t) {
+  const s = document.createElement('div');
+  s.className = 'strip folder';
+  s.dataset.id = t.id;
+  const sp = document.createElement('div'); sp.className = 'val'; sp.textContent = 'VCA'; s.appendChild(sp);
+  const val = document.createElement('div'); val.className = 'val'; val.textContent = fmtDb(t.volumeDb);
+  const box = document.createElement('div'); box.className = 'faderbox';
+  const fd = fader(t.volumeDb, db => {
+    t.volumeDb = db; val.textContent = fmtDb(db);
+    store.dirty = true; engine.applyMix(); store.emit('mixlive', { from: 'mixer' });
+  });
+  box.appendChild(fd); s.appendChild(val); s.appendChild(box);
+  const peak = document.createElement('div'); peak.className = 'peak'; s.appendChild(peak);
+  const btns = document.createElement('div'); btns.className = 'btns';
+  const m = document.createElement('button'); m.className = 'mini m' + (t.mute ? ' on' : ''); m.textContent = 'M';
+  m.onclick = () => { store.checkpoint(); t.mute = !t.mute; store.changed('mix'); };
+  const so = document.createElement('button'); so.className = 'mini s' + (t.solo ? ' on' : ''); so.textContent = 'S';
+  so.onclick = () => { store.checkpoint(); t.solo = !t.solo; store.changed('mix'); };
+  btns.appendChild(m); btns.appendChild(so); s.appendChild(btns);
+  const nm = document.createElement('div'); nm.className = 'sname'; nm.textContent = t.name; nm.style.background = t.color || '#7c8aa5';
+  s.appendChild(nm);
+  return s;
+}
+
 export function busStrip(i) {
   const bd = store.project.buses[i];
   const s = document.createElement('div');
@@ -302,7 +326,7 @@ function render() {
   // 文字／字幕軌沒有聲音，不進混音台；影片軌有影片檔解出來的聲音，照樣可以調
   for (const t of store.project.tracks) {
     if (t.kind === 'text' || t.kind === 'sub') continue;
-    root.appendChild(stripFor(t));
+    root.appendChild(t.kind === 'folder' ? folderStrip(t) : stripFor(t));
   }
   const gap = document.createElement('div'); gap.style.flex = '1 0 8px'; root.appendChild(gap);
   (store.project.buses || []).forEach((_, i) => root.appendChild(busStrip(i)));

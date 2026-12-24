@@ -11,12 +11,19 @@ const state = {
   typing: false,          // 電腦鍵盤彈奏模式
   octave: 4,              // 電腦鍵盤的 C 對應 C4
   velocity: 100,
-  held: new Map(),        // 按下的鍵 -> { trackId, midi(移調後), vel, startPos }
+  held: new Map(),        // 按下的鍵 -> { trackId, midi(移調後), vel, startPos, ch? }
   transpose: Number(localStorage.getItem('daw.midiTranspose') || 0),   // 輸入移調（半音）
   sustain: false,
   sustained: new Set(),
   recording: null,        // { trackId, clip, origin }
   lastActivity: 0,
+  cc: {},                 // 最近收到的控制器數值（CC# -> 0..127）
+  bend: 8192,             // 最近 pitch bend（0..16383，中央 8192）
+  pressure: 0,
+  polyAt: {},
+  bendByCh: {},           // MPE：每個聲道的 bend
+  pressureByCh: {},
+  midi2: false,           // 曾收到 MIDI 2.0 UMP 訊息
 };
 
 export const midiState = state;
@@ -36,9 +43,15 @@ state.midiOn = localStorage.getItem('daw.midiOn') !== '0';
 
 function applyInputHandlers() {
   for (const inp of state.inputs || []) {
-    const ok = state.midiOn && (!state.enabled || state.enabled.has(inp.id));
+    const ok = (state.midiOn || state.rawActive) && (!state.enabled || state.enabled.has(inp.id));
     inp.onmidimessage = ok ? handleMidiMessage : null;
   }
+}
+
+// 外部 MIDI（時鐘／控制介面）需要即使一般 MIDI 輸入關閉也收得到 realtime 與控制訊息
+export function setRawInputActive(on) {
+  state.rawActive = !!on;
+  applyInputHandlers();
 }
 
 export function setMidiEnabled(on) {
@@ -70,32 +83,34 @@ export function targetTrack() {
 // ---------------- 音符進出 ----------------
 // 輸入移調：鍵盤按下的音 + transpose（半音），寫進片段與發聲的都是移調後的音
 // key = 實際按下的鍵；held 以 key 為索引，移調途中改值也能正確放開
-export function noteOn(key, vel = state.velocity) {
+export function noteOn(key, vel = state.velocity, channel = null) {
   if (hookNote(true, key, vel)) { state.eaten = state.eaten || new Set(); state.eaten.add(key); store.emit('midi-activity', { midi: key, on: true, eaten: true }); return; }
   const t = targetTrack();
   if (!t) return;
   state.lastActivity = performance.now();
   // 同一個鍵再按一次（例如踏板踩住時重彈）：先把舊的音收掉
-  if (state.held.has(key)) { state.sustained.delete(key); releaseKey(key); }
+  const hkey = channel != null ? channel + ':' + key : String(key);
+  if (state.held.has(hkey)) { state.sustained.delete(hkey); releaseKey(hkey); }
   const midi = Math.max(0, Math.min(127, key + state.transpose));
   // 這一軌若設了「輸入力度」，就用固定值蓋掉鍵盤送來的力度（錄音也照這個值寫）
   // 相對偏移：保留原本的輕重，只整體加減
   const useVel = Math.max(1, Math.min(127, Math.round(vel + (t.inputVel || 0))));
   engine.noteOn(t.id, midi, useVel);
-  state.held.set(key, { trackId: t.id, midi, vel: useVel, startPos: engine.currentTime() });
-  store.emit('midi-activity', { midi, on: true, vel: useVel });
+  state.held.set(hkey, { trackId: t.id, midi, vel: useVel, startPos: engine.currentTime(), ch: channel, key });
+  store.emit('midi-activity', { midi, on: true, vel: useVel, ch: channel });
 }
 
-export function noteOff(key, force = false) {
+export function noteOff(key, force = false, channel = null) {
+  const hk = channel != null ? channel + ':' + key : String(key);
   if (state.eaten?.has(key)) { state.eaten.delete(key); hookNote(false, key, 0); store.emit('midi-activity', { midi: key, on: false, eaten: true }); return; }
-  const h = state.held.get(key);
+  const h = state.held.get(hk);
   if (!h) return;
   // 錄音：音符長度 = 手實際按住的長度（跟專業 DAW 一樣），踏板另外記成 CC64 事件
   if (!h.written && state.recording && state.recording.trackId === h.trackId) { commitNote(h); h.written = true; }
   // 踏板踩住：手放開了但聲音要繼續，等踏板放開才真正停止發聲
-  if (state.sustain && !force) { state.sustained.add(key); return; }
-  state.sustained.delete(key);
-  releaseKey(key);
+  if (state.sustain && !force) { state.sustained.add(hk); return; }
+  state.sustained.delete(hk);
+  releaseKey(hk);
 }
 
 function releaseKey(key) {
@@ -105,7 +120,7 @@ function releaseKey(key) {
   state.held.delete(key);
   // 停止錄音時還按著的鍵：在這裡補寫
   if (!h.written && state.recording && state.recording.trackId === h.trackId) commitNote(h);
-  store.emit('midi-activity', { midi: h.midi, on: false });
+  store.emit('midi-activity', { midi: h.midi, on: false, ch: h.ch });
 }
 
 function setSustain(on) {
@@ -129,6 +144,39 @@ function recordPedal(on) {
   scheduleRecRedraw();
 }
 
+function recordCc(cc, val, ch) {
+  const r = state.recording;
+  if (!r) return;
+  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
+  if (!r.clip.cc) r.clip.cc = [];
+  r.clip.cc.push({ t, cc, val, ch: ch ?? 0 });
+  store.dirty = true;
+}
+function recordBend(val, ch) {
+  const r = state.recording;
+  if (!r) return;
+  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
+  if (!r.clip.bend) r.clip.bend = [];
+  r.clip.bend.push({ t, val, ch: ch ?? 0 });
+  store.dirty = true;
+}
+function recordPressure(val, ch) {
+  const r = state.recording;
+  if (!r) return;
+  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
+  if (!r.clip.at) r.clip.at = [];
+  r.clip.at.push({ t, val, ch: ch ?? 0 });
+  store.dirty = true;
+}
+function recordPolyAt(p, val, ch) {
+  const r = state.recording;
+  if (!r) return;
+  const t = Math.max(0, engine.currentTime() / spb() - r.clip.startBeat);
+  if (!r.clip.polyAt) r.clip.polyAt = [];
+  r.clip.polyAt.push({ t, p, val, ch: ch ?? 0 });
+  store.dirty = true;
+}
+
 // 寫入錄音中的片段。
 // 注意：這裡「不能」觸發 store.changed('structure')——那會讓 engine 重新排程整個播放，
 // 踏板放開時一次結束十幾個音就會重排十幾次，聽起來像一堆亂跳的音符。
@@ -140,7 +188,7 @@ function commitNote(h) {
   const t = h.startPos / b - r.clip.startBeat;
   const d = Math.max(1 / 32, (endPos - h.startPos) / b);
   if (t + d <= 0) return;
-  r.clip.notes.push({ p: h.midi, t: Math.max(0, t), d: t < 0 ? d + t : d, v: h.vel });
+  r.clip.notes.push({ p: h.midi, t: Math.max(0, t), d: t < 0 ? d + t : d, v: h.vel, ch: h.ch ?? 0 });
   const end = t + d;
   if (end > r.clip.lengthBeats) r.clip.lengthBeats = Math.ceil(end / store.project.sigNum) * store.project.sigNum;
   store.dirty = true;
@@ -212,13 +260,62 @@ export async function initWebMidi() {
 }
 
 export function handleMidiMessage(ev) {
-  for (const h of hooks) if (h.message && h.message(ev.data)) return;
-  const [st, a, b] = ev.data;
-  const type = st & 0xf0;
-  if (type === 0x90 && b > 0) noteOn(a, b);
-  else if (type === 0x80 || (type === 0x90 && b === 0)) noteOff(a);
+  const data = ev && ev.data !== undefined ? ev.data : ev;
+  for (const h of hooks) if (h.message && h.message(data)) return;
+  if (!state.midiOn) return;
+  const [st, a, b] = data;
+  const type = st & 0xf0, ch = st & 0x0f;
+  if (type === 0x90 && b > 0) noteOn(a, b, ch);
+  else if (type === 0x80 || (type === 0x90 && b === 0)) noteOff(a, false, ch);
   else if (type === 0xb0 && a === 64) setSustain(b >= 64);
   else if (type === 0xb0 && (a === 123 || a === 120)) allOff();
+  else if (type === 0xb0) {
+    state.cc[a] = b;
+    if (state.recording) recordCc(a, b, ch);
+    store.emit('midi-cc', { cc: a, val: b, ch });
+  } else if (type === 0xe0) {
+    const val = (a & 0x7f) | ((b & 0x7f) << 7);
+    state.bend = val;
+    state.bendByCh[ch] = val;
+    if (state.recording) recordBend(val, ch);
+    store.emit('midi-bend', { val, ch });
+  } else if (type === 0xd0) {
+    state.pressure = a;
+    state.pressureByCh[ch] = a;
+    if (state.recording) recordPressure(a, ch);
+    store.emit('midi-pressure', { val: a, ch });
+  } else if (type === 0xa0) {
+    state.polyAt[a] = b;
+    if (state.recording) recordPolyAt(a, b, ch);
+    store.emit('midi-polyat', { p: a, val: b, ch });
+  }
+}
+
+// MIDI 2.0 UMP（32 位元訊息）→ 套用與 MIDI 1.0 相同的輸入邏輯。
+// 支援 Message Type 0x0 Utility、0x2 MIDI 1.0 Channel Voice、0x4 MIDI 2.0 Channel Voice。
+export function handleUmpData(words) {
+  const arr = words instanceof Uint32Array ? [...words] : Array.isArray(words) ? words : [];
+  let handled = 0;
+  for (const w of arr) {
+    const mt = (w >>> 28) & 0xf;
+    if (mt === 0x2) {
+      const st = (w >>> 16) & 0xff, a = (w >>> 8) & 0x7f, b = w & 0x7f;
+      handleMidiMessage({ data: [st, a, b] });
+      handled++;
+    } else if (mt === 0x4) {
+      state.midi2 = true;
+      const st = (w >>> 20) & 0xf, ch = (w >>> 16) & 0xf, a = (w >>> 8) & 0x7f, b = w & 0x7f;
+      const type = st;
+      if (type === 0x9) handleMidiMessage({ data: [0x90 | ch, a, b] });
+      else if (type === 0x8) handleMidiMessage({ data: [0x80 | ch, a, b] });
+      else if (type === 0xB) handleMidiMessage({ data: [0xB0 | ch, a, b] });
+      else if (type === 0xD) handleMidiMessage({ data: [0xD0 | ch, a, 0] });
+      else if (type === 0xA) handleMidiMessage({ data: [0xA0 | ch, a, b] });
+      handled++;
+    }
+  }
+  if (handled) store.emit('midi-activity', { midi: 0, on: true, vel: 0, ump: handled });
+  return handled;
 }
 
 export function allOff() {

@@ -3,6 +3,7 @@ import { store } from './state.js';
 import { engine } from './engine.js';
 import { uid, computePeaks, toast } from './util.js';
 import { startMidiRecording, stopMidiRecording } from './midi-input.js';
+import { groupForRange, registerTake } from './takes.js';
 
 class Recorder {
   constructor() {
@@ -111,9 +112,14 @@ class Recorder {
     const p = store.project;
     let from = engine.currentTime();
     if (engine.playing) engine.stop();
-    // 預備拍：往前退一小節，錄音仍從原位置開始
+    // 循環錄音：每一圈是一個 take，錄音從循環起點開始並跟著循環跑，停止後切片成多個 take
+    const L = p.loop;
+    const loopLen = L && L.on ? L.end - L.start : 0;
+    this.loopTake = (this.audioRec && loopLen > 0.12) ? { start: L.start, end: L.end, len: loopLen } : null;
+    if (this.loopTake) from = L.start;
+    // 預備拍：往前退一小節，錄音仍從原位置開始（循環 Take 模式不倒退，避免跨過循環邊界）
     const bar = (60 / p.bpm) * p.sigNum;
-    const preroll = p.countIn ? bar : 0;
+    const preroll = (!this.loopTake && p.countIn) ? bar : 0;
     const playFrom = Math.max(0, from - preroll);
     this.recFrom = from;
     this.armedIds = armed.map(t => t.id);
@@ -122,7 +128,7 @@ class Recorder {
     // 預備拍期間一定要有節拍聲；結束後回到使用者原本的設定
     this.metroWas = p.metronome;
     if (preroll > 0) p.metronome = true;
-    await engine.play(playFrom, { ignoreLoop: true });
+    await engine.play(playFrom, { ignoreLoop: !this.loopTake });
     // 錄音起點對齊：worklet 在 ctx 時間到達「專案 from 秒」那一刻、精確到 sample 開始收音
     const startCtx = engine.startCtxTime + (from - playFrom);
     if (this.audioRec) this.node.port.postMessage({ start: startCtx });
@@ -160,33 +166,77 @@ class Recorder {
     // 延遲補償：丟掉開頭的延遲樣本，讓錄音對齊節拍
     const drop = Math.min(total, Math.round(this.totalLatency() * sr));
     const len = total - drop;
-    if (len < sr * 0.05) { toast('錄音太短，已捨棄', 'warn'); return; }
+    if (len < sr * 0.05) { toast('錄音太短，已捨棄', 'warn'); this.loopTake = null; return; }
     const nCh = chunks[0].length;
-    const buf = new AudioBuffer({ numberOfChannels: Math.max(1, nCh), length: len, sampleRate: sr });
+    const flat = [];
     for (let c = 0; c < nCh; c++) {
-      const out = buf.getChannelData(c);
+      const arr = new Float32Array(len);
       let w = 0, skip = drop;
       for (const ch of chunks) {
         let d = ch[c];
         if (skip > 0) { const k = Math.min(skip, d.length); d = d.subarray(k); skip -= k; }
-        out.set(d, w); w += d.length;
+        arr.set(d, w); w += d.length;
       }
+      flat.push(arr);
     }
+    const makeBuf = (s0, n) => {
+      const b = new AudioBuffer({ numberOfChannels: Math.max(1, nCh), length: n, sampleRate: sr });
+      for (let c = 0; c < nCh; c++) b.copyToChannel(flat[c].subarray(s0, s0 + n), c);
+      return b;
+    };
     store.checkpoint();
     const takeNo = (this._take = (this._take || 0) + 1);
+    const loop = this.loopTake;
+    this.loopTake = null;
+    if (loop) {
+      // 循環錄音：依循環長度切片，每一圈一個 take；全部疊在循環起點，最後一圈預設啟用
+      const passSamples = Math.max(1, Math.round(loop.len * sr));
+      const passes = Math.ceil(len / passSamples);
+      for (const id of this.armedIds) {
+        const t = store.track(id);
+        if (!t) continue;
+        const { group, overlap, nextTake } = groupForRange(t, loop.start, loop.start + loop.len);
+        for (const c of overlap) { if (!c.takeGroup) c.takeGroup = group; if (c.takeGroup === group) c.compActive = false; }
+        for (let pIdx = 0; pIdx < passes; pIdx++) {
+          const s0 = pIdx * passSamples, n = Math.min(passSamples, len - s0);
+          if (n < sr * 0.04) continue;
+          const b = makeBuf(s0, n);
+          const bufferId = uid('buf');
+          store.buffers.set(bufferId, b);
+          const no = nextTake + pIdx;
+          store.bufferMeta.set(bufferId, { name: `${t.name} 錄音 take ${no}.wav`, peaks: computePeaks(b) });
+          t.clips.push({
+            id: uid('clip'), bufferId, name: `錄音 take ${no}`, takeName: `Take ${no}（第 ${pIdx + 1} 圈）`,
+            start: loop.start, offset: 0, duration: b.duration,
+            gainDb: 0, fadeIn: 0.005, fadeOut: 0.005,
+            takeGroup: group, takeNo: no, compActive: pIdx === passes - 1,
+          });
+        }
+      }
+      store.changed('structure');
+      toast(`循環錄音完成：${passes} 圈成為 ${passes} 個 take（在軌道右鍵→Take Lanes／Comping 拼接）`);
+      return;
+    }
+    const buf = makeBuf(0, len);
     for (const id of this.armedIds) {
       const t = store.track(id);
       if (!t) continue;
       const bufferId = uid('buf');
       store.buffers.set(bufferId, buf);
       store.bufferMeta.set(bufferId, { name: `${t.name} 錄音 ${takeNo}.wav`, peaks: computePeaks(buf) });
-      // 新錄音覆蓋同時段的舊片段（裁掉重疊部分）
-      punchIn(t, this.recFrom, this.recFrom + buf.duration);
-      t.clips.push({
-        id: uid('clip'), bufferId, name: `錄音 ${takeNo}`,
+      const clip = {
+        id: uid('clip'), bufferId, name: `錄音 ${takeNo}`, takeName: `Take ${takeNo}`,
         start: this.recFrom, offset: 0, duration: buf.duration,
         gainDb: 0, fadeIn: 0.005, fadeOut: 0.005,
-      });
+      };
+      // 同一段已有錄音時預設保留成 Take Lanes（不覆蓋舊 take）；可在設定關閉 takeLanes
+      const overlap = t.clips.some(c => !c.notes && !c.isComp && c.start < clip.start + clip.duration - 0.01 && c.start + c.duration > clip.start + 0.01);
+      if (overlap && store.project.takeLanes !== false) {
+        registerTake(t, clip, clip.start, clip.start + clip.duration);
+      } else {
+        punchIn(t, this.recFrom, this.recFrom + buf.duration);
+      }
+      t.clips.push(clip);
     }
     store.changed('structure');
     toast(`已錄下 ${buf.duration.toFixed(1)} 秒`);

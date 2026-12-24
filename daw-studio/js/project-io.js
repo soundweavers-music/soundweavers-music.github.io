@@ -229,14 +229,26 @@ export async function readAutosave() {
   } catch (_) { return null; }
 }
 
+function projectBufferIds(project) {
+  const ids = new Set();
+  const scanFx = list => { for (const d of (list || [])) if (d?.params?.irBufferId) ids.add(d.params.irBufferId); };
+  for (const t of project.tracks || []) {
+    for (const c of t.clips || []) if (c.bufferId) ids.add(c.bufferId);
+    for (const z of (t.sampler?.zones || [])) if (z.bufferId) ids.add(z.bufferId);
+    scanFx(t.inserts);
+  }
+  for (const b of project.buses || []) scanFx(b.inserts);
+  scanFx(project.masterInserts);
+  return ids;
+}
+
 export async function restoreAutosave() {
   const db = await idb();
   const cur = await tx(db, ['kv'], 'readonly', t => reqP(t.objectStore('kv').get('current')));
   if (!cur) { db.close(); return false; }
   const project = cur.project;
   const buffers = new Map(), meta = new Map();
-  const ids = new Set();
-  for (const t of project.tracks) for (const c of t.clips) if (c.bufferId) ids.add(c.bufferId);
+  const ids = projectBufferIds(project);
   for (const id of ids) {
     const rec = await tx(db, ['buffers'], 'readonly', t => reqP(t.objectStore('buffers').get(id)));
     if (!rec) continue;

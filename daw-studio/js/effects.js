@@ -2,6 +2,7 @@
 // 每個效果器實例：{ input, output, set(params), dispose(), meter? }
 // 專案裡存的是 { id, type, on, params }，engine 依這份描述建節點。
 import { uid } from './util.js';
+import { store } from './state.js';
 // 母帶的 limiter 模組（zy-limiter）同時給插入用的 Limiter 效果器使用
 import { ensureWorklet as ensureLimiterWorklet } from './mastering.js';
 
@@ -154,6 +155,16 @@ export const FX_TYPES = {
       mod: { label: '調變（飄動）', min: 0, max: 100, step: 1, def: 20, unit: '%' },
       width: { label: '立體寬度', min: 0, max: 100, step: 1, def: 100, unit: '%' },
       mix: { label: '濕度', min: 0, max: 100, step: 1, def: 25, unit: '%' },
+    },
+  },
+  ir: {
+    name: 'IR Convolution 卷積殘響', short: 'IR',
+    params: {
+      preset: { label: '脈衝響應', min: 0, max: 5, step: 1, def: 1, choices: ['房間 Room', '大廳 Hall', '板式 Plate', '教堂 Cathedral', '反向 Reverse', '自訂 IR（載入檔案）'] },
+      mix: { label: '濕度', min: 0, max: 100, step: 1, def: 35, unit: '%' },
+      predelay: { label: '預延遲', min: 0, max: 250, step: 1, def: 20, unit: 'ms' },
+      gain: { label: '濕聲增益', min: -24, max: 12, step: 0.5, def: 0, unit: 'dB' },
+      norm: { label: '自動正規化', min: 0, max: 1, step: 1, def: 1, toggle: true },
     },
   },
   delay: {
@@ -472,7 +483,7 @@ export const FX_CATS = [
   { key: 'drum', name: '鼓組', types: ['drumglue', 'clipper'] },
   { key: 'mod', name: '調變（合唱／鑲邊／相位）', types: ['chorus', 'flanger', 'phaser', 'tremolo'] },
   { key: 'delay', name: '延遲與回音', types: ['delay', 'stereodelay'] },
-  { key: 'space', name: '空間殘響', types: ['reverb'] },
+  { key: 'space', name: '空間殘響', types: ['reverb', 'ir'] },
   { key: 'stereo', name: '立體聲', types: ['width'] },
   { key: 'pitch', name: '音高', types: ['pitch'] },
   { key: 'util', name: '工具', types: ['utility'] },
@@ -1131,6 +1142,37 @@ export function buildFx(ctx, desc, bpm = 120, info = {}) {
       };
       break;
     }
+    case 'ir': {
+      // 卷積殘響：ConvolverNode 讀真正錄下／算好的脈衝響應；可載入自己的 IR 檔
+      const wd = wetDry(ctx);
+      const pre = ctx.createDelay(0.5);
+      const conv = ctx.createConvolver();
+      const trim = ctx.createGain();
+      wd.input.connect(pre).connect(conv).connect(trim).connect(wd.wet);
+      let lastKey = '';
+      fx = {
+        input: wd.input, output: wd.output, conv,
+        irBuffer: () => conv.buffer,
+        set(p) {
+          pre.delayTime.value = Math.max(0, Math.min(0.5, (p.predelay ?? 20) / 1000));
+          trim.gain.value = dbg(p.gain ?? 0);
+          const preset = p.preset | 0;
+          let buf = null;
+          if (preset === 5 && p.irBufferId) buf = store.buffers.get(p.irBufferId) || null;
+          if (!buf) buf = convolutionImpulse(ctx, preset === 5 ? 1 : preset);
+          const key = (preset === 5 ? 'user:' + (p.irBufferId || '') : 'builtin:' + preset) + ':' + (buf ? buf.length + ':' + buf.duration.toFixed(3) : 0);
+          if (key !== lastKey) {
+            conv.normalize = !!p.norm;
+            try { conv.buffer = buf; } catch (_) { /* 重新設定同一 buffer 可能丟錯 */ }
+            lastKey = key;
+          }
+          conv.normalize = !!p.norm;
+          wd.setMix(p.mix ?? 35);
+        },
+      };
+      break;
+    }
+
     case 'width': {
       const wd = wetDry(ctx);
       // 單聲道來源要「複製到左右」再拆，不能用離散上混（那會讓右聲道變成靜音、整體小 6 dB）
@@ -2147,6 +2189,34 @@ export const LIMITER_LATENCY = 0.005;
 // DynamicsCompressorNode 的固定延遲（Chrome 的 m_preDelayFrames = 6 ms）
 export const COMP_LATENCY = 0.006;
 export const WORKLET_FX = new Set(['pitch', 'tune', 'harm', 'gate', 'limiter', 'transient', 'bitcrush', 'wah', 'octaver', 'sub', 'voice']);
+
+// ---------- IR Convolution 內建脈衝響應 ----------
+const convCache = new WeakMap();
+export function convolutionImpulse(ctx, preset = 1) {
+  let m = convCache.get(ctx);
+  if (!m) { m = new Map(); convCache.set(ctx, m); }
+  const key = 'ir' + preset;
+  if (m.has(key)) return m.get(key);
+  const params = [
+    { space: 0, size: 0.65, damp: 8500, predelay: 4, er: 55, width: 80 },
+    { space: 1, size: 2.8, damp: 6500, predelay: 22, er: 35, width: 100 },
+    { space: 2, size: 1.7, damp: 11500, predelay: 0, er: 0, width: 110 },
+    { space: 3, size: 5.5, damp: 4800, predelay: 48, er: 20, width: 120 },
+    { space: 1, size: 2.2, damp: 5200, predelay: 8, er: 25, width: 100 },
+  ][Math.max(0, Math.min(4, preset | 0))];
+  let buf = impulse(ctx, params);
+  if (preset === 4) {
+    // 反向脈衝：把大廳 IR 的時間軸反轉，尾巴反射到前面（經典反向殘響）
+    const rev = ctx.createBuffer(buf.numberOfChannels, buf.length, buf.sampleRate);
+    for (let c = 0; c < buf.numberOfChannels; c++) {
+      const src = buf.getChannelData(c), dst = rev.getChannelData(c);
+      for (let i = 0; i < src.length; i++) dst[i] = src[src.length - 1 - i];
+    }
+    buf = rev;
+  }
+  m.set(key, buf);
+  return buf;
+}
 
 // ---------- Harmony 人聲和聲 ----------
 export const HARMONY_LATENCY = 0.032;

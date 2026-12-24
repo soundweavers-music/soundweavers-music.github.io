@@ -28,7 +28,7 @@ export function parseMidi(arrayBuffer) {
     if (id !== 'MTrk') { o = end; continue; }
     let tick = 0, status = 0;
     const open = new Map();    // (ch<<8|pitch) -> [{tick, vel}]
-    const tr = { name: '', notes: [], channel: null, program: null, pedal: [] };
+    const tr = { name: '', notes: [], channel: null, program: null, pedal: [], cc: [], at: [], polyAt: [], bend: [] };
     const dec = new TextDecoder();
     while (o < end) {
       tick += vlq();
@@ -61,9 +61,12 @@ export function parseMidi(arrayBuffer) {
         const cc = u8(), val = u8();
         // CC64 延音踏板：>= 64 視為踩下；連續相同狀態只留第一個
         if (cc === 64) { const on = val >= 64; const last = tr.pedal[tr.pedal.length - 1]; if (!last || last.on !== on) tr.pedal.push({ tick, on }); }
+        else tr.cc.push({ tick, cc, val, ch });
       }
-      else if (type === 0xd0) o += 1;
-      else o += 2;   // 0xA0 0xE0
+      else if (type === 0xd0) { const val = u8(); tr.at.push({ tick, val, ch }); }
+      else if (type === 0xa0) { const p = u8(), val = u8(); tr.polyAt.push({ tick, p, val, ch }); }
+      else if (type === 0xe0) { const lsb = u8(), msb = u8(); tr.bend.push({ tick, val: (lsb & 0x7f) | ((msb & 0x7f) << 7), ch }); }
+      else o += 2;
     }
     // 沒收到 note-off 的音符，以軌道結尾收掉
     for (const [key, st] of open) for (const on of st) tr.notes.push({ p: key & 0xff, on: on.tick, off: tick, v: on.vel, ch: key >> 8 });
@@ -84,9 +87,13 @@ export function parseMidi(arrayBuffer) {
     channel: tr.channel,
     program: tr.program,
     drums: tr.channel === 9,
-    notes: tr.notes.map(n => ({ p: n.p, t: toBeat(n.on), d: Math.max(1 / 64, toBeat(n.off - n.on)), v: n.v }))
+    notes: tr.notes.map(n => ({ p: n.p, t: toBeat(n.on), d: Math.max(1 / 64, toBeat(n.off - n.on)), v: n.v, ch: n.ch ?? tr.channel ?? 0 }))
       .sort((a, b) => a.t - b.t),
     pedal: tr.pedal.map(e => ({ t: toBeat(e.tick), on: e.on })),
+    cc: tr.cc.map(e => ({ t: toBeat(e.tick), cc: e.cc, val: e.val, ch: e.ch })),
+    at: tr.at.map(e => ({ t: toBeat(e.tick), val: e.val, ch: e.ch })),
+    polyAt: tr.polyAt.map(e => ({ t: toBeat(e.tick), p: e.p, val: e.val, ch: e.ch })),
+    bend: tr.bend.map(e => ({ t: toBeat(e.tick), val: e.val, ch: e.ch })),
   }));
   return {
     format, ppq,
@@ -161,10 +168,18 @@ export function writeMidi({ bpm, sigNum = 4, sigDen = 4, tracks, ppq = 480 }) {
     const ev = [];
     for (const n of tr.notes) {
       const on = Math.round(n.t * ppq), off = Math.max(on + 1, Math.round((n.t + n.d) * ppq));
-      ev.push({ tick: on, b: [0x90 | ch, n.p, Math.max(1, Math.min(127, Math.round(n.v)))], o: 1 });
-      ev.push({ tick: off, b: [0x80 | ch, n.p, 0], o: 0 });
+      const nc = tr.mpe && n.ch != null ? (n.ch & 15) : ch;
+      ev.push({ tick: on, b: [0x90 | nc, n.p, Math.max(1, Math.min(127, Math.round(n.v)))], o: 1 });
+      ev.push({ tick: off, b: [0x80 | nc, n.p, 0], o: 0 });
     }
     for (const e of tr.pedal || []) ev.push({ tick: Math.max(0, Math.round(e.t * ppq)), b: [0xb0 | ch, 64, e.on ? 127 : 0], o: e.on ? 2 : 0 });
+    for (const e of tr.cc || []) if (e.cc !== 64) ev.push({ tick: Math.max(0, Math.round(e.t * ppq)), b: [0xb0 | (e.ch ?? ch), e.cc & 0x7f, Math.max(0, Math.min(127, Math.round(e.val)))], o: 2 });
+    for (const e of tr.at || []) ev.push({ tick: Math.max(0, Math.round(e.t * ppq)), b: [0xd0 | (e.ch ?? ch), Math.max(0, Math.min(127, Math.round(e.val)))], o: 2 });
+    for (const e of tr.polyAt || []) ev.push({ tick: Math.max(0, Math.round(e.t * ppq)), b: [0xa0 | (e.ch ?? ch), e.p & 0x7f, Math.max(0, Math.min(127, Math.round(e.val)))], o: 2 });
+    for (const e of tr.bend || []) {
+      const v = Math.max(0, Math.min(16383, Math.round(e.val)));
+      ev.push({ tick: Math.max(0, Math.round(e.t * ppq)), b: [0xe0 | (e.ch ?? ch), v & 0x7f, (v >> 7) & 0x7f], o: 2 });
+    }
     // 同一 tick：先 note-off 再 note-on，避免同音連續時被提早關掉
     ev.sort((a, b) => a.tick - b.tick || a.o - b.o);
     const body = [];

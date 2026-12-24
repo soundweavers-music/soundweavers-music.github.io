@@ -14,7 +14,7 @@ import { voiceEditor } from './voice-ui.js';
 import { showMenu, showMenuCols } from './menu.js';
 import { fxIcon } from './fx-icons.js';
 import { fxVisual } from './fx-visual.js';
-import { toast, fmtDb } from './util.js';
+import { toast, fmtDb, computePeaks, uid } from './util.js';
 import { CHAIN_PRESETS, applyChainPreset } from './fx-chain-presets.js';
 
 const $ = id => document.getElementById(id);
@@ -381,6 +381,35 @@ export function openFxPanel(owner, fxId) {
     inp.addEventListener('change', () => store.changed('fx'));
     inp.addEventListener('dblclick', () => { store.checkpoint(); d.params[k] = def.def; inp.value = def.toggle ? def.def : Math.round(toPos(def.def) * 1000); show(); store.changed('fx'); });
     box.appendChild(row);
+  }
+  if (d.type === 'ir') {
+    const row = document.createElement('div');
+    row.className = 'fx-row ir-load';
+    const name = d.params.irBufferId ? (store.bufferMeta.get(d.params.irBufferId)?.name || '自訂 IR') : '尚未載入自訂 IR';
+    row.innerHTML = `<span class="fx-lbl">自訂 IR 檔</span><button class="tbtn ghost ir-pick">載入 WAV／AIFF／MP3…</button><span class="fx-val ir-name"></span>`;
+    row.querySelector('.ir-name').textContent = name;
+    const inp = document.createElement('input');
+    inp.type = 'file'; inp.accept = 'audio/*,.wav,.aif,.aiff,.mp3,.flac,.ogg'; inp.hidden = true;
+    row.appendChild(inp);
+    row.querySelector('.ir-pick').onclick = () => inp.click();
+    inp.onchange = async () => {
+      const f = inp.files?.[0]; inp.value = '';
+      if (!f) return;
+      try {
+        const ctx = await engine.ensure();
+        const buf = await ctx.decodeAudioData(await f.arrayBuffer());
+        const id = uid('ir');
+        store.buffers.set(id, buf);
+        store.bufferMeta.set(id, { name: f.name, peaks: computePeaks(buf) });
+        store.checkpoint('載入 IR 脈衝響應');
+        d.params.irBufferId = id;
+        d.params.preset = 5;
+        store.changed('fx');
+        row.querySelector('.ir-name').textContent = f.name;
+        toast(`已載入 IR：${f.name}（${buf.duration.toFixed(2)} 秒）`);
+      } catch (e) { toast('IR 檔讀不進來：' + e.message, 'error'); }
+    };
+    panel.querySelector('.fx-params').appendChild(row);
   }
   // 圖表：EQ／修音／和聲／殘響／寬度有自己的編輯器，其餘都在這裡加一張參數驅動的視覺圖
   if (!T.custom) {

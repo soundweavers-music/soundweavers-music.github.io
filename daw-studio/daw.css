@@ -2525,3 +2525,50 @@ dialog input[type=checkbox], dialog input[type=radio],
 .mixer-bar .mb-state { color: var(--tx1); font-family: var(--mono); font-size: 11px; }
 .mixer-bar .tbtn { height: 22px; padding: 0 7px; font-size: 11px; }
 .mixer-bar select.tbtn { max-width: 220px; }
+
+/* ---- 資料夾／VCA／Take／Warp／修復／取樣器／律制／外部 MIDI ---- */
+.thead.folder { background: color-mix(in srgb, var(--trk) 16%, var(--bg2)); border-left: 3px solid var(--trk); }
+.thead.child .body::before { content: '↳ '; color: var(--tx2); font-size: 10px; }
+.thead.child .body { padding-left: 6px; }
+.thead .fold { font-size: 11px; }
+.lane.flane { pointer-events: none; background: color-mix(in srgb, var(--bg2) 60%, transparent); }
+.clip .clip-badge.take { right: 48px; background: rgba(53,201,165,.65); }
+.clip .clip-badge.comp { right: 48px; background: rgba(245,184,61,.75); color: #1e1a12; }
+.sp-zone { border: 1px solid var(--line); border-radius: 6px; padding: 6px; margin: 6px 0; background: var(--bg0); font-size: 11px; }
+.sp-zhead, .sp-zgrid { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.sp-zhead { justify-content: space-between; margin-bottom: 4px; }
+.sp-zgrid label { display: flex; gap: 3px; align-items: center; color: var(--tx2); }
+.sp-zgrid input[type=number] { width: 52px; height: 20px; }
+.tune-panel, .ar-panel, .warp-panel, .take-panel, .ext-panel { position: fixed; z-index: 400; width: 420px; max-width: calc(100vw - 16px); background: var(--bg2); border: 1px solid var(--line2);
+  border-radius: 8px; box-shadow: 0 10px 34px rgba(0,0,0,.45); color: var(--tx1); font-size: 12px; overflow: hidden; }
+.tune-panel { top: 80px; left: 50%; transform: translateX(-50%); }
+.tune-head, .ar-head, .warp-head, .take-head, .ext-head { display: flex; gap: 8px; align-items: center; padding: 7px 10px; background: var(--bg3); cursor: move; }
+.tune-head b, .ar-head b, .warp-head b, .take-head b, .ext-head b { color: var(--tx0); flex: 1; }
+.tune-head span, .ar-head span, .warp-head span, .take-head span { color: var(--tx2); }
+.tune-body, .ar-body, .warp-panel, .take-body, .ext-body { padding: 10px; }
+.ar-panel { top: 90px; left: 50%; transform: translateX(-50%); width: 460px; }
+.warp-panel { width: 680px; bottom: 60px; left: 50%; transform: translateX(-50%); }
+.take-panel { top: 80px; right: 24px; width: 430px; max-height: 72vh; overflow: auto; }
+.ext-panel { top: 80px; right: 24px; width: 440px; }
+.ar-head, .warp-head, .take-head, .ext-head { margin: -10px -10px 10px; }
+.warp-tools, .warp-actions, .ar-actions, .take-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.warp-info { color: var(--tx2); margin-left: auto; }
+.warp-cv { display: block; width: 100%; background: var(--bg0); border: 1px solid var(--line); border-radius: 4px; cursor: col-resize; }
+.warp-note, .ar-note, .ext-note { color: var(--tx2); line-height: 1.5; margin: 6px 0; }
+.ar-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-bottom: 8px; }
+.ar-stats div { display: flex; justify-content: space-between; gap: 8px; background: var(--bg0); padding: 3px 6px; border-radius: 4px; }
+.ar-stats span { color: var(--tx2); }
+.ar-body label { display: flex; gap: 6px; align-items: center; margin: 4px 0; }
+.take-group { border: 1px solid var(--line); border-radius: 6px; padding: 6px; margin-bottom: 8px; }
+.take-grow-head { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+.take-row { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 4px; }
+.take-row.active { background: color-mix(in srgb, var(--accent) 18%, var(--bg0)); }
+.take-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.take-meta { color: var(--tx2); font-size: 11px; }
+.ext-row { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
+.ext-row span { min-width: 88px; color: var(--tx2); }
+.ext-row select { flex: 1; min-width: 0; }
+.ext-status { color: var(--tx1); background: var(--bg0); border-radius: 4px; padding: 5px 7px; }
+.tune-cents { background: var(--bg0); border-radius: 4px; padding: 5px 7px; max-height: 110px; overflow: auto; line-height: 1.7; color: var(--tx1); }
+.ir-load .ir-name { max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.routing-sec select { max-width: 150px; }

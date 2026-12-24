@@ -24,6 +24,10 @@ import {
 import { freezeTrack, unfreezeTrack, bounceTrackInPlace } from './track-render.js';
 import { applyDuckingToTrack } from './sidechain.js';
 import { isVideoClip, isTextClip, ensureMedia, mediaDuration, firstFrameCanvas, addTextClip, editTextClip, toggleVideoPreview, TRANSITIONS } from './video.js';
+import { openWarpPanel } from './warp.js';
+import { openRepairPanel } from './audio-repair.js';
+import { openTakePanel } from './takes.js';
+import { addFolder, assignFolder, toggleCollapse } from './routing.js';
 
 const $ = id => document.getElementById(id);
 let lanes, lanesInner, headersInner, ruler, rulerWrap, grid, loopbar, playhead, phCap;
@@ -95,14 +99,32 @@ function contentWidth() {
   return Math.max(vw + 200, secToPx(end));
 }
 
-const trackH = t => Math.max(32, Math.round(t && t.h ? t.h : view.trackH));
+function hiddenByFolder(t) {
+  const ts = store.project.tracks;
+  let cur = t;
+  const seen = new Set();
+  while (cur && cur.parentId && !seen.has(cur.parentId)) {
+    seen.add(cur.parentId);
+    const p = ts.find(x => x.id === cur.parentId);
+    if (!p || p.kind !== 'folder') break;
+    if (p.collapsed) return true;
+    cur = p;
+  }
+  return false;
+}
+const trackH = t => (t && hiddenByFolder(t)) ? 0 : Math.max(32, Math.round(t && t.h ? t.h : view.trackH));
 const topOf = i => store.project.tracks.slice(0, i).reduce((a, t) => a + trackH(t), 0);
 const totalH = () => store.project.tracks.reduce((a, t) => a + trackH(t), 0);
 const indexAtY = y => {
   let acc = 0;
   const ts = store.project.tracks;
-  for (let i = 0; i < ts.length; i++) { const h = trackH(ts[i]); if (y < acc + h) return i; acc += h; }
-  return Math.max(0, ts.length - 1);
+  for (let i = 0; i < ts.length; i++) {
+    const h = trackH(ts[i]);
+    if (h > 0 && y < acc + h) return i;
+    acc += h;
+  }
+  const visible = ts.findIndex(t => trackH(t) > 0);
+  return visible >= 0 ? visible : Math.max(0, ts.length - 1);
 };
 // 拖曳片段時看游標落在哪一軌，換算成「移動了幾軌」（每軌高度不一定相同，不能拿固定高度除）
 function trackDelta(items, clientY, lanesTop) {
@@ -256,27 +278,30 @@ export function renderHeaders() {
   const p = store.project;
   headersInner.innerHTML = '';
   p.tracks.forEach((t, i) => {
+    if (hiddenByFolder(t)) return;
     const el = document.createElement('div');
-    el.className = 'thead' + (t.id === store.selection.trackId ? ' sel' : '');
+    el.className = 'thead' + (t.id === store.selection.trackId ? ' sel' : '') + (t.parentId ? ' child' : '') + (t.kind === 'folder' ? ' folder' : '');
     el.style.height = trackH(t) + 'px';
     el.dataset.id = t.id;
     el.style.setProperty('--trk', t.color);        // 標頭與選取色都用這一軌的顏色
     const noAudio = t.kind === 'text' || t.kind === 'sub';      // 文字／字幕軌沒有聲音
     const isVideo = t.kind === 'video';
-    const kindMark = t.kind === 'midi' ? '♪' : isVideo ? '▶' : t.kind === 'text' ? 'T' : t.kind === 'sub' ? '字' : '∿';
+    const isFolder = t.kind === 'folder';
+    const kindMark = t.kind === 'midi' ? '♪' : isVideo ? '▶' : t.kind === 'text' ? 'T' : t.kind === 'sub' ? '字' : isFolder ? (t.collapsed ? '▸' : '▾') : '∿';
     el.innerHTML = `
       <div class="color" style="background:${t.color}"></div>
       <div class="num">${i + 1}<br><span class="kind ${t.kind}">${kindMark}</span></div>
-      <button class="tico" type="button" title="換圖示或圖片">${trackIconHTML(t, 15)}</button>
+      <button class="tico" type="button" title="換圖示或圖片">${isFolder ? '<span aria-hidden="true">📁</span>' : trackIconHTML(t, 15)}</button>
       <div class="body">
         <div class="nrow"><input class="name" value="" maxlength="40" aria-label="軌道名稱">${t.kind === 'midi' ? instLabel(t) : ''}</div>
         <div class="ctrls">
-          <button class="mini m ${t.mute ? 'on' : ''}" data-act="mute" title="${noAudio ? '隱藏這一軌' : '靜音'}">M</button>
-          ${noAudio ? '' : `<button class="mini s ${t.solo ? 'on' : ''}" data-act="solo" title="獨奏">S</button>`}
+          ${isFolder ? `<button class="mini fold" data-act="collapse" title="${t.collapsed ? '展開子軌道' : '收合子軌道'}">${t.collapsed ? '▸' : '▾'}</button>` : ''}
+          <button class="mini m ${t.mute ? 'on' : ''}" data-act="mute" title="${noAudio ? '隱藏這一軌' : (isFolder ? '靜音所有子軌道' : '靜音')}">M</button>
+          ${noAudio ? '' : `<button class="mini s ${t.solo ? 'on' : ''}" data-act="solo" title="${isFolder ? '獨奏所有子軌道' : '獨奏'}">S</button>`}
           ${(t.kind === 'audio' || t.kind === 'midi') ? `<button class="mini r ${t.arm ? 'on' : ''}" data-act="arm" title="${t.kind === 'midi' ? '錄音待命（MIDI 鍵盤）' : '錄音待命'}">R</button>` : ''}
           ${t.kind === 'audio' ? `<button class="mini i ${t.monitor ? 'on' : ''}" data-act="monitor" title="輸入監聽（請戴耳機）">I</button>` : ''}
           ${isVideo ? `<button class="mini e ${t.hidden ? 'on' : ''}" data-act="hidden" title="隱藏畫面（聲音照樣播放）">眼</button>` : ''}
-          ${noAudio ? '' : `<input class="vol" type="range" min="-60" max="6" step="0.1" value="${t.volumeDb}" title="音量 ${t.volumeDb.toFixed(1)} dB">`}
+          ${noAudio ? '' : `<input class="vol" type="range" min="-60" max="6" step="0.1" value="${t.volumeDb}" title="${isFolder ? 'VCA 音量' : '音量'} ${t.volumeDb.toFixed(1)} dB">`}
         </div>
       </div>
       <div class="tmeter"><i></i></div>`;
@@ -313,9 +338,10 @@ export function renderHeaders() {
       window.addEventListener('pointermove', onMove);
       window.addEventListener('pointerup', onUp);
     });
-    el.querySelector('.tico').addEventListener('click', e => { e.stopPropagation(); openTrackIcon(t, el.querySelector('.tico')); });
+    el.querySelector('.tico').addEventListener('click', e => { e.stopPropagation(); if (isFolder) return; openTrackIcon(t, el.querySelector('.tico')); });
     el.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', e => {
       e.stopPropagation();
+      if (b.dataset.act === 'collapse') { toggleCollapse(t.id); return; }
       toggleTrackFlag(t, b.dataset.act, e.altKey);
     }));
     // 影片／文字／字幕軌沒有音量滑桿
@@ -403,21 +429,29 @@ function onHeaderContext(e) {
   if (!el) {
     // 最後一軌下面的空白：跟軌道區空白處一樣，給新增軌道的選單
     e.preventDefault();
-    showMenu(e.clientX, e.clientY, [
-      { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
-      { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
-      '-',
-      { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
-    ]);
+      showMenu(e.clientX, e.clientY, [
+        { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
+        { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
+        { label: '新增資料夾（VCA）', action: () => addFolder() },
+        '-',
+        { label: '從範本建立（錄音／編曲／混音…）', action: () => store.emit('open-start', {}) },
+      ]);
     return;
   }
   e.preventDefault();
   const t = store.track(el.dataset.id);
   selectTrack(t.id);
   const sideSources = store.project.tracks.filter(x => x.id !== t.id && x.kind !== 'text' && x.kind !== 'sub' && x.clips.length);
+  const folders = store.project.tracks.filter(x => x.kind === 'folder' && x.id !== t.id);
+  const hasTakes = t.clips.some(c => c.takeGroup);
   showMenu(e.clientX, e.clientY, [
+    { label: '新增資料夾（VCA）', action: () => addFolder() },
     { label: '新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
     { label: '新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
+    ...(t.kind === 'folder' ? [{ label: t.collapsed ? '展開子軌道' : '收合子軌道', action: () => toggleCollapse(t.id) }] : []),
+    ...(t.parentId ? [{ label: '從資料夾移出', action: () => assignFolder(t.id, null) }] : []),
+    ...folders.slice(0, 6).map(f => ({ label: `放入資料夾：${f.name}`, action: () => assignFolder(t.id, f.id) })),
+    ...(hasTakes ? [{ label: 'Take Lanes／Comping…', action: () => openTakePanel(t.id) }] : []),
     ...(t.kind === 'midi' ? [{ label: '在播放頭新增 4 小節 MIDI 片段', action: () => addMidiClipAt(t, engine.currentTime()) }] : []),
     ...(t.clips && t.clips.some(c => c.bufferId)
       ? [{ label: '去除呼吸聲（整軌）…', action: () => openBreathPanel(t.id) }]
@@ -524,8 +558,9 @@ function renderLanes() {
   lanesInner.querySelectorAll('.lane').forEach(n => n.remove());
   const frag = document.createDocumentFragment();
   store.project.tracks.forEach((t, i) => {
+    if (hiddenByFolder(t)) return;
     const lane = document.createElement('div');
-    lane.className = 'lane';
+    lane.className = 'lane' + (t.kind === 'folder' ? ' flane' : '');
     lane.dataset.id = t.id;
     lane.style.cssText = `position:absolute;left:0;right:0;top:${topOf(i)}px;height:${trackH(t)}px`;
     for (const c of t.clips) lane.appendChild(clipEl(t, c));
@@ -573,6 +608,9 @@ function clipEl(t, c) {
     el.insertAdjacentHTML('beforeend',
       `${isLocked(c) ? '<span class="clip-badge lock" title="已鎖定">鎖</span>' : ''}
        ${clipGroup(c) ? '<span class="clip-badge grp" title="群組：一起選取與移動">組</span>' : ''}`);
+  }
+  if (c.takeGroup) {
+    el.insertAdjacentHTML('beforeend', `<span class="clip-badge ${c.isComp ? 'comp' : 'take'}" title="${c.isComp ? 'Comp 拼接片段' : `Take ${c.takeNo || ''}${c.compActive === false ? '（目前靜音）' : ''}`}">${c.isComp ? 'COMP' : 'T' + (c.takeNo || '')}</span>`);
   }
   const cv = document.createElement('canvas');
   el.appendChild(cv);
@@ -1064,6 +1102,7 @@ function onLanesDbl(e) {
   }
   const t = laneAt(e.clientY);
   if (!t) return;
+  if (t.kind === 'folder') return;
   selectTrack(t.id);
   // MIDI 軌雙擊：建立新的空白片段並打開鋼琴捲簾
   if (t.kind === 'midi') {
@@ -1123,8 +1162,11 @@ function onLanesContext(e) {
         { label: '調整速度（時間伸縮）…', disabled: n > 1 || !found.bufferId, action: () => openStretchPanel(id) },
         { label: '人聲對齊…（以另一軌／MIDI／節拍為參考）', disabled: n > 1 || !found.bufferId, action: () => openAlignPanel(id) },
         { label: '分離人聲／伴奏（簡易版）', disabled: n > 1, action: () => separateClip(id) },
+        { label: 'Warp 時間標記…', disabled: n > 1 || !found.bufferId, action: () => openWarpPanel(id) },
+        { label: 'AI 音訊修復…（去嗡嗡／咔噠／削波／底噪）', disabled: n > 1 || !found.bufferId, action: () => openRepairPanel(id) },
         { label: '去除呼吸聲…', disabled: n > 1 || !found.bufferId, action: () => openBreathPanel(store.findClip(id).track.id, id) },
         { label: 'AI 分離人聲／伴奏（Demucs）…', disabled: n > 1, action: () => openAiSeparate(id) },
+        ...(found.takeGroup ? [{ label: 'Take Lanes／Comping…', action: () => openTakePanel(store.findClip(id).track.id) }] : []),
         '-',
         { label: '片段音量 +1 dB', action: () => nudgeGain(1) },
         { label: '片段音量 −1 dB', action: () => nudgeGain(-1) },
@@ -1162,6 +1204,7 @@ function onLanesContext(e) {
       { label: '把播放頭移到這裡', action: () => engine.seek(snap(at)) },
       { label: '全選片段', key: 'Ctrl+A', action: selectAll },
       '-',
+      { label: '新增資料夾（VCA）', action: () => addFolder() },
       { label: '在下面新增音訊軌', action: () => store.addTrack('audio') || toast('最多 64 軌', 'warn') },
       { label: '在下面新增 MIDI 軌', action: () => store.addTrack('midi') || toast('最多 64 軌', 'warn') },
     ]);

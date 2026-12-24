@@ -33,6 +33,14 @@ import { toggleArranger } from './arranger-ui.js';
 import { openRig } from './rig-ui.js';
 import { initAutomationUi, tickAutomation } from './automation-ui.js';
 import { registerTerms } from './i18n.js';
+import { routingSection, setupRoutingUi } from './routing.js';
+import { samplerSection, tuningSection, openTuningPanel, midiExtSection, extStatusSection, setupExtrasUi } from './extras-ui.js';
+import { normalizeSampler } from './sampler.js';
+import { openWarpPanel } from './warp.js';
+import { openRepairPanel } from './audio-repair.js';
+import { openTakePanel } from './takes.js';
+import { openExtMidiPanel } from './ext-midi.js';
+import { exportInterchange } from './interchange.js';
 
 // 這一節的英文（靜態字串直接在這裡註冊，不必重跑翻譯腳本）
 registerTerms({
@@ -197,16 +205,16 @@ function bindTopbar() {
     try { await importChordFile(f); } catch (err) { toast('和弦匯入失敗：' + err.message, 'error'); }
   });
 
-  $('btnAddTrack').onclick = () => { if (!store.addTrack('audio')) toast('最多 32 軌', 'warn'); };
+  $('btnAddTrack').onclick = () => { if (!store.addTrack('audio')) toast('最多 64 軌', 'warn'); };
   $('btnAddMidi').onclick = () => {
     const t = store.addTrack('midi');
-    if (!t) return toast('最多 32 軌', 'warn');
+    if (!t) return toast('最多 64 軌', 'warn');
     store.selection.trackId = t.id; store.emit('select', {});
   };
   // 影片／文字／字幕
   const addVisualTrack = kind => {
     const t = store.addTrack(kind);
-    if (!t) { toast('最多 32 軌', 'warn'); return null; }
+    if (!t) { toast('最多 64 軌', 'warn'); return null; }
     store.selection.trackId = t.id; store.emit('select', {});
     toggleVideoPreview(true);
     return t;
@@ -292,7 +300,7 @@ function renderInspector() {
   const sec = document.createElement('div'); sec.className = 'sec';
   sec.innerHTML = `
     <div class="row"><input type="text" id="insName" maxlength="40"></div>
-    <div class="row"><span>類型</span><span>${({ audio: '音訊', midi: 'MIDI', video: '影片', text: '文字', sub: '字幕' })[t.kind] || '音訊'}</span></div>
+    <div class="row"><span>類型</span><span>${({ audio: '音訊', midi: 'MIDI', video: '影片', text: '文字', sub: '字幕', folder: '資料夾（VCA）' })[t.kind] || '音訊'}</span></div>
     <div class="row"><span>片段</span><span>${t.clips.length} 個</span></div>
     <div class="row"><span>顏色</span><input type="color" id="insColor" value="${t.color}" style="width:40px;height:20px;border:0;background:none;padding:0"></div>`;
   h.appendChild(sec);
@@ -302,12 +310,18 @@ function renderInspector() {
   nm.addEventListener('keydown', e => e.stopPropagation());
   nm.addEventListener('change', () => { store.checkpoint(); t.name = nm.value.trim() || t.name; store.changed('structure'); });
   sec.querySelector('#insColor').addEventListener('change', e => { store.checkpoint(); t.color = e.target.value; store.changed('structure'); });
+  box.appendChild(routingSection(t));
+  if (t.kind === 'folder') { requestAnimationFrame(relayoutFaders); return; }
   if (t.kind === 'midi') {
     box.appendChild(instrumentSection(t));
+    if (t.instrument === 'sampler') { normalizeSampler(t); box.appendChild(samplerSection(t)); }
     // 織音合成器的音色才有「音色調整」旋鈕
     if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) box.appendChild(macrosSection(t));
     box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t));
     box.appendChild(velCurveSection(t)); box.appendChild(transposeSection(t));
+    box.appendChild(midiExtSection(t));
+    box.appendChild(tuningSection(t));
+    box.appendChild(extStatusSection());
   }
   // 影片／文字／字幕軌只有畫面，沒有音訊處理
   if (t.kind === 'video' || t.kind === 'text' || t.kind === 'sub') {
@@ -361,6 +375,11 @@ function renderInspector() {
     f('#insGain', clip.gainDb || 0, v => { clip.gainDb = Math.max(-30, Math.min(24, Number(v) || 0)); });
     f('#insFi', Math.round((clip.fadeIn || 0) * 1000), v => { clip.fadeIn = Math.max(0, Math.min(clip.duration - (clip.fadeOut || 0), Number(v) / 1000 || 0)); });
     f('#insFo', Math.round((clip.fadeOut || 0) * 1000), v => { clip.fadeOut = Math.max(0, Math.min(clip.duration - (clip.fadeIn || 0), Number(v) / 1000 || 0)); });
+    const tools = document.createElement('div'); tools.className = 'sec clip-extra-tools';
+    tools.innerHTML = `<div class="row"><button class="tbtn" data-a="warp" style="flex:1;height:24px">Warp 時間標記…</button><button class="tbtn" data-a="repair" style="flex:1;height:24px">AI 音訊修復…</button></div>`;
+    tools.querySelector('[data-a=warp]').onclick = () => openWarpPanel(clip.id);
+    tools.querySelector('[data-a=repair]').onclick = () => openRepairPanel(clip.id);
+    box.appendChild(tools);
   } else if (sel.length > 1) {
     const cs = document.createElement('div'); cs.className = 'sec';
     cs.innerHTML = `<h4 style="margin-top:0">片段</h4><p style="color:var(--tx1);margin:0">已選 ${sel.length} 個片段</p>`;
@@ -395,12 +414,13 @@ function openExport() {
   const vs = videoSettings();
   const videoNote = `<br><b>影片</b>：${vs.w}×${vs.h}、${vs.fps} fps（在預覽視窗下方可以改），聲音 48 kHz AAC。`
     + '有影片的段落會逐格算圖，比輸出音檔慢很多。';
+  const exchangeNote = `<br><b>交換格式</b>：CUE 會包成 ZIP（.cue＋.wav）；DDP 會產生 DDP 2.00 描述檔＋IMAGE.DAT（44.1 kHz／16-bit）；AAF 是 AAF XML 編輯決策＋EDL＋分軌 WAV 的 ZIP 交換包；DAWproject 是 project.xml＋metadata.xml＋audio/ 的開放 ZIP。`;
   const syncFmt = () => {
     const f = fmt.value;
-    $('fBitDepth').hidden = f === 'mp3' || f === 'mid' || f === 'mp4';
+    $('fBitDepth').hidden = f === 'mp3' || f === 'mid' || f === 'mp4' || f === 'ddp';
     $('fBitrate').hidden = f !== 'mp3';
-    $('fSampleRate').hidden = f === 'mp4';
-    $('exportNote').innerHTML = baseNote + (f === 'mp4' ? videoNote : '');
+    $('fSampleRate').hidden = f === 'mp4' || f === 'ddp';
+    $('exportNote').innerHTML = baseNote + (f === 'mp4' ? videoNote : '') + (['cue', 'ddp', 'aaf', 'dawproject'].includes(f) ? exchangeNote : '');
     const bd = d.querySelector('[name=bitDepth]');
     bd.querySelector('option[value="32"]').disabled = f === 'flac' || f === 'aiff';
     if ((f === 'flac' || f === 'aiff') && bd.value === '32') bd.value = '24';
@@ -418,6 +438,14 @@ function openExport() {
       try {
         await exportVideoMp4({ range: fd.get('range'), width: vs.w, height: vs.h, fps: vs.fps });
       } catch (e) { toast('影片輸出失敗：' + e.message, 'error'); console.error(e); }
+      finally { busy(null); }
+      return;
+    }
+    if (['cue', 'ddp', 'aaf', 'dawproject'].includes(fd.get('format'))) {
+      busy('輸出交換格式…');
+      try {
+        await exportInterchange(fd.get('format'), { range: fd.get('range'), sampleRate: Number(fd.get('sampleRate')) || 48000, bitDepth: Number(fd.get('bitDepth')) || 24 });
+      } catch (e) { toast('交換格式輸出失敗：' + e.message, 'error'); console.error(e); }
       finally { busy(null); }
       return;
     }
@@ -1029,6 +1057,9 @@ async function boot() {
   initAutomationUi();
   initVideoPreview();
   initVideoPanel();
+  setupExtrasUi();
+  setupRoutingUi();
+  store.on('toggle-rec', () => { toggleRec(); });
   // 下方面板（混音台／鋼琴捲簾／母帶）一次只開一個
   store.on('panel', ({ name }) => {
     if (name && name !== 'mixer' && !$('mixer').classList.contains('hidden')) { showMixer(false); $('btnMixer').classList.remove('on'); }
@@ -1095,6 +1126,8 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: '音訊裝置（麥克風輸入、播放輸出、緩衝區）…', action: () => openDevices() },
       { label: 'MIDI 設定（輸入裝置）…', action: () => openDevices('midi') },
       { label: '錄音延遲校正…', action: openLatency },
+      { label: '外部 MIDI（MIDI Clock 同步、Mackie／HUI 控制介面）…', action: openExtMidiPanel },
+      { label: '微分音律制（Scala .scl／.tun）…', action: openTuningPanel },
       '-',
       { label: `音色庫（SoundFont）…${nBanks ? `　已載入 ${nBanks} 個` : ''}`, action: () => $('btnBanks').click() },
       '-',
@@ -1172,7 +1205,8 @@ $('btnArranger').onclick = () => toggleArranger();
   }
 
   // 除錯／課程截圖用的鉤子（不會影響正常操作）
-  window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig };
+  window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
+    openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

@@ -10,7 +10,7 @@ export const DEFAULT_TRACKS = 3;   // 新專案：2 條音訊 + 1 條 MIDI，其
 //  - 音訊片段：start / duration / offset 以「秒」為單位（音訊本身是秒）
 //  - MIDI 片段：startBeat / lengthBeats，notes[] 內 { p:音高, t:起點拍, d:長度拍, v:力度 }（相對於片段起點）
 //    MIDI 用拍數儲存，改 BPM 時音符會跟著小節走；engine 會換算成秒。
-const KIND_NAME = { audio: '音訊', midi: 'MIDI', video: '影片', text: '文字', sub: '字幕' };
+const KIND_NAME = { audio: '音訊', midi: 'MIDI', video: '影片', text: '文字', sub: '字幕', folder: '資料夾' };
 
 export function newTrack(index, kind = 'audio') {
   const t = {
@@ -30,9 +30,14 @@ export function newTrack(index, kind = 'audio') {
     autoMode: 'read',        // 自動化模式：read / touch / latch / write
     clips: [],
     transpose: 0,            // MIDI 軌專用：這一軌整體升降幾個半音
+    parentId: null,          // 所屬資料夾（folder 軌）
+    outBus: null,            // 輸出路由：null = Master；數字 = buses 索引
+    mpe: false,              // MPE／每聲道表情
+    bendRange: 2,            // pitch bend 範圍（半音）
   };
   if (kind === 'midi') t.instrument = 'piano';
   if (kind === 'video') t.h = 74;      // 影片軌預設高一點，看得到畫面
+  if (kind === 'folder') { t.h = 30; t.collapsed = false; t.isVCA = true; }
   return t;
 }
 
@@ -56,8 +61,9 @@ export function newProject() {
     tracks.push(t);
   });
   return {
-    version: 6,
+    version: 7,
     video: { w: 1280, h: 720, fps: 30, bg: '#000000' },
+    tuning: null,            // 微分音律制：{ name, cents:[0,...], refMidi:60, refHz:440 }；null = 12 平均律
     buses: defaultBuses(),
     masterInserts: [],
     mastering: defaultMastering(),
@@ -214,6 +220,8 @@ class Store extends EventTarget {
     if (i < 0) return;
     this.checkpoint();
     this.project.tracks.splice(i, 1);
+    // 移除資料夾：子軌道回到主層；移除一般軌道：其他軌道不受影響
+    for (const t of this.project.tracks) if (t.parentId === id) t.parentId = null;
     if (this.selection.trackId === id) this.selection.trackId = this.project.tracks[0]?.id ?? null;
     this.pruneSelection();
     this.changed('structure');
@@ -229,7 +237,14 @@ class Store extends EventTarget {
   // 刪掉沒有任何片段參照的音訊（存檔前清理）
   usedBufferIds() {
     const s = new Set();
-    for (const t of this.project.tracks) for (const c of t.clips) if (c.bufferId) s.add(c.bufferId);
+    for (const t of this.project.tracks) {
+      for (const c of t.clips) if (c.bufferId) s.add(c.bufferId);
+      // 取樣器 zone 與 IR 卷積脈衝響應也存在 buffers 裡，存檔時要一起打包
+      for (const z of (t.sampler?.zones || [])) if (z.bufferId) s.add(z.bufferId);
+      for (const d of (t.inserts || [])) if (d?.params?.irBufferId) s.add(d.params.irBufferId);
+    }
+    for (const b of (this.project.buses || [])) for (const d of (b.inserts || [])) if (d?.params?.irBufferId) s.add(d.params.irBufferId);
+    for (const d of (this.project.masterInserts || [])) if (d?.params?.irBufferId) s.add(d.params.irBufferId);
     return s;
   }
 
@@ -262,14 +277,29 @@ export function newMidiClip(startBeat, lengthBeats, notes = []) {
 
 // 舊版（version 1）專案沒有 MIDI 欄位，補齊即可
 export function migrateProject(p) {
+  if (!Array.isArray(p.buses)) p.buses = defaultBuses();
   for (const t of p.tracks) {
     if (t.kind === 'midi' && !t.instrument) t.instrument = 'piano';
     if (typeof t.transpose !== 'number') t.transpose = 0;
     if (!Array.isArray(t.inserts)) t.inserts = [];
     if (!Array.isArray(t.sends)) t.sends = [-60, -60];
+    while (t.sends.length < p.buses.length) t.sends.push(-60);
     if (!t.autoMode) t.autoMode = 'read';
+    if (t.parentId === undefined) t.parentId = null;
+    if (t.outBus === undefined) t.outBus = null;
+    if (typeof t.mpe !== 'boolean') t.mpe = false;
+    if (typeof t.bendRange !== 'number') t.bendRange = 2;
+    if (typeof t.isVCA !== 'boolean') t.isVCA = t.kind === 'folder';
+    if (t.kind === 'midi' && t.instrument === 'sampler' && !t.sampler) {
+      t.sampler = { preset: 'kalimba', zones: [{ id: 'zone_default', preset: 'kalimba', root: 60, low: 0, high: 127, gainDb: 0, pan: 0, tuneCents: 0, loop: false, name: '卡林巴 Kalimba' }], attack: 0.003, release: 0.08 };
+    }
   }
-  if (!Array.isArray(p.buses)) p.buses = defaultBuses();
+  // 清理指向不存在資料夾／Bus 的參照
+  const folderIds = new Set(p.tracks.filter(t => t.kind === 'folder').map(t => t.id));
+  for (const t of p.tracks) {
+    if (t.parentId && !folderIds.has(t.parentId)) t.parentId = null;
+    if (t.outBus != null && (!Number.isInteger(t.outBus) || t.outBus < 0 || t.outBus >= p.buses.length)) t.outBus = null;
+  }
   if (!Array.isArray(p.masterInserts)) p.masterInserts = [];
   if (!p.mastering) p.mastering = defaultMastering();
   for (const t of p.tracks) if (!t.auto) t.auto = {};
@@ -281,6 +311,7 @@ export function migrateProject(p) {
   if (!p.video) p.video = { w: 1280, h: 720, fps: 30, bg: '#000000' };
   if (!Array.isArray(p.mixSnapshots)) p.mixSnapshots = [];
   if (!p.abCompare) p.abCompare = null;
-  p.version = 6;
+  if (p.tuning === undefined) p.tuning = null;
+  p.version = 7;
   return p;
 }

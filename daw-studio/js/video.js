@@ -413,7 +413,7 @@ export async function importVideoFiles(files, trackId, at) {
   if (!t || t.kind !== 'video') t = store.project.tracks.find(x => x.kind === 'video' && !x.clips.length);
   if (!t) {
     t = store.addTrack('video');
-    if (!t) { toast('最多 32 軌', 'warn'); return; }
+    if (!t) { toast('最多 64 軌', 'warn'); return; }
   }
   store.checkpoint();
   let pos = Math.max(0, at || 0);

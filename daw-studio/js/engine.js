@@ -8,6 +8,8 @@ import { buildChain, chainShape, ensureFxWorklets, fxLatency, WORKLET_FX } from 
 import { ensureWorklet, buildMastering, defaultMastering } from './mastering.js';
 import { isActive, schedule as autoSchedule, AUTO_PARAMS, valueAt as valueAtBeat } from './automation.js';
 import { fadeEnv } from './clip-ops.js';
+import { tuningMidi } from './tuning.js';
+import { samplerVoice, scheduleSamplerNote, samplerTail } from './sampler.js';
 
 const LOOKAHEAD = 0.12;   // 節拍器排程預看秒數
 const MIDI_AHEAD = 0.25;  // MIDI 音符排程預看秒數（不一次排完，長曲子也不會建出上萬個節點）
@@ -56,15 +58,42 @@ export function curveVel(v, curve) {
 }
 
 // 把 MIDI 片段攤平成「專案秒數」的音符：{ s, e, p, v }，已裁掉片段結尾之後的部分；踏板延音已套用
-export function midiEvents(clip, transpose = 0) {
+// 也把 CC7/CC11、pitch bend、aftertouch 套進音符：expression 調整力度、bend 變成微分音。
+export function midiEvents(clip, transpose = 0, track = null) {
   const b = spb(), c0 = clip.startBeat, len = clip.lengthBeats;
   // 靜音的音符（note.m）不發聲，但留在專案裡
   const notes = clip.notes.filter(n => n.t < len && n.t >= 0 && !n.m);
   const ends = sustainedEnd(clip, notes, pedalSpans(clip));
+  const cc = (clip.cc || []).slice().sort((a, z) => a.t - z.t);
+  const bend = (clip.bend || []).slice().sort((a, z) => a.t - z.t);
+  const at = (clip.at || []).slice().sort((a, z) => a.t - z.t);
+  const mpe = !!(track && track.mpe);
+  const bendRange = track?.bendRange ?? 2;
+  const latest = (list, t, match) => {
+    let hit = null;
+    for (const e of list) {
+      if (e.t > t + 1e-9) break;
+      if (match && !match(e)) continue;
+      hit = e;
+    }
+    return hit;
+  };
   const out = [];
   notes.forEach((n, i) => {
     const e = Math.min(ends[i], len);
-    out.push({ s: (c0 + n.t) * b, e: (c0 + e) * b, p: n.p + transpose, v: n.v });
+    const ch = n.ch ?? 0;
+    const match = mpe ? (x => (x.ch ?? 0) === ch) : null;
+    const ccAt = (num) => {
+      const e2 = latest(cc.filter(x => x.cc === num), n.t, match);
+      return e2 ? e2.val : 127;
+    };
+    const vol = (ccAt(7) / 127) * (ccAt(11) / 127);
+    const be = latest(bend, n.t, match);
+    const bendSemis = be ? ((be.val - 8192) / 8192) * bendRange : 0;
+    const ae = latest(at, n.t, match);
+    const press = ae ? ae.val / 127 : 0;
+    const vel = Math.max(1, Math.min(127, Math.round((n.v || 100) * vol * (1 + press * 0.15))));
+    out.push({ s: (c0 + n.t) * b, e: (c0 + e) * b, p: n.p + transpose + bendSemis, v: vel, at: ae?.val ?? 0, ch });
   });
   return out.sort((a, z) => a.s - z.s);
 }
@@ -76,10 +105,30 @@ export function trackLatency(t) {
   return L;
 }
 
+function ancestorFolders(track, project) {
+  const out = [];
+  let cur = track;
+  const seen = new Set();
+  while (cur && cur.parentId && !seen.has(cur.parentId)) {
+    seen.add(cur.parentId);
+    const p = project.tracks.find(t => t.id === cur.parentId);
+    if (!p || p.kind !== 'folder') break;
+    out.push(p);
+    cur = p;
+  }
+  return out;
+}
 function anySolo(project) { return project.tracks.some(t => t.solo); }
+function trackSolo(track, project) {
+  return !!track.solo || ancestorFolders(track, project).some(f => f.solo);
+}
 function audible(track, project) {
-  if (track.mute) return false;
-  return anySolo(project) ? track.solo : true;
+  if (track.mute || ancestorFolders(track, project).some(f => f.mute)) return false;
+  return anySolo(project) ? trackSolo(track, project) : true;
+}
+// 軌道實際音量：自己的推桿＋上層資料夾（VCA）推桿
+export function trackGainDb(track, project = store.project) {
+  return (track.volumeDb || 0) + ancestorFolders(track, project).reduce((a, f) => a + (f.volumeDb || 0), 0);
 }
 
 function makeMeter(ctx, node, size = 1024) {
@@ -91,20 +140,22 @@ function makeMeter(ctx, node, size = 1024) {
   return { aL, aR, buf: new Float32Array(size), hold: [0, 0], peakDb: -Infinity };
 }
 
-// 建立一條 strip：input → [插入效果器] → fader → pan → dest（＋ post-fader send 到各 bus）
+// 建立一條 strip：input → [插入效果器] → fader → pan → mute → route → dest（＋ post-fader send 到各 bus）
 // ctx 可以是 AudioContext 或 OfflineAudioContext
 function buildStrip(ctx, dest, withMeter, track, busInputs = [], bpm = 120) {
   const input = ctx.createGain();
   const fader = ctx.createGain();
   const pan = ctx.createStereoPanner();
   const mute = ctx.createGain();
-  const strip = { input, fader, pan, mute, meter: null, chain: null, shape: '', sends: [] };
+  const route = ctx.createGain();
+  const strip = { input, fader, pan, mute, route, meter: null, chain: null, shape: '', sends: [], destKey: 'master' };
   strip.chain = buildChain(ctx, track?.inserts, bpm);
   strip.shape = chainShape(track?.inserts);
   input.connect(strip.chain.input);
   strip.chain.output.connect(fader).connect(pan).connect(mute);
   if (withMeter) strip.meter = makeMeter(ctx, mute);
-  mute.connect(dest);
+  mute.connect(route);
+  route.connect(dest);
   busInputs.forEach((bin, i) => {
     const g = ctx.createGain();
     g.gain.value = dbToGain(track?.sends?.[i] ?? -60);
@@ -112,6 +163,11 @@ function buildStrip(ctx, dest, withMeter, track, busInputs = [], bpm = 120) {
     strip.sends.push(g);
   });
   return strip;
+}
+
+function routeStrip(strip, dest) {
+  try { strip.route.disconnect(); } catch (_) { /* noop */ }
+  strip.route.connect(dest);
 }
 
 // 插入效果器的形狀（數量/順序/開關）變了：只重建效果器鏈，不動 fader/pan/send
@@ -136,7 +192,7 @@ function updateChainParams(strip, list, bpm) {
 // playing = true 時，有自動化的參數由 scheduleAutomation 控制，這裡不覆寫
 function applyStrip(strip, track, project, t = 0, playing = false) {
   strip.mute.gain.setTargetAtTime(audible(track, project) ? 1 : 0, t, 0.01);
-  if (!(playing && isActive(track, 'volume'))) strip.fader.gain.setTargetAtTime(dbToGain(track.volumeDb), t, 0.01);
+  if (!(playing && isActive(track, 'volume'))) strip.fader.gain.setTargetAtTime(dbToGain(trackGainDb(track, project)), t, 0.01);
   if (!(playing && isActive(track, 'pan'))) strip.pan.pan.setTargetAtTime(track.pan, t, 0.01);
   strip.sends.forEach((s, i) => {
     if (!(playing && isActive(track, 'send' + i))) s.gain.setTargetAtTime(dbToGain(track.sends?.[i] ?? -60), t, 0.01);
@@ -155,6 +211,7 @@ function scheduleAutomation(strip, track, when, fromSec, untilSec) {
 // 把一個片段排進 ctx：when = ctx 時間軸上「專案 0 秒」對應的時刻；from = 從專案第幾秒開始播
 function scheduleClip(ctx, clip, buffer, dest, when, from, until = Infinity) {
   if (isMidiClip(clip)) return null;   // MIDI 由排程器另外處理
+  if (clip.compActive === false) return null;   // Take Lanes／Comping 未啟用的 take
   const clipEnd = Math.min(clip.start + clip.duration, until);
   if (clipEnd <= from || !buffer) return null;
   const startAt = Math.max(clip.start, from);
@@ -338,12 +395,20 @@ class Engine {
     }
     const busIn = this.buses.map(b => b.input);
     for (const t of p.tracks) {
-      // 文字／字幕軌沒有聲音；影片軌有（影片檔裡的音軌會解出來放進混音）
-      if (t.kind === 'text' || t.kind === 'sub') continue;
+      // 文字／字幕軌沒有聲音；影片軌有（影片檔裡的音軌會解出來放進混音）；資料夾／VCA 軌不建立 strip
+      if (t.kind === 'text' || t.kind === 'sub' || t.kind === 'folder') continue;
+      const routeKey = t.outBus != null && p.buses[t.outBus] ? 'bus' + t.outBus : 'master';
+      const dest = routeKey === 'master' ? this.masterSum : busIn[t.outBus];
       const s = this.strips.get(t.id);
-      if (!s) this.strips.set(t.id, buildStrip(this.ctx, this.masterSum, true, t, busIn, p.bpm));
-      else if (chainShape(t.inserts) !== s.shape) rebuildChain(this.ctx, s, t.inserts, p.bpm);
-      else updateChainParams(s, t.inserts || [], p.bpm);
+      if (!s) {
+        const ns = buildStrip(this.ctx, dest, true, t, busIn, p.bpm);
+        ns.destKey = routeKey;
+        this.strips.set(t.id, ns);
+      } else {
+        if (routeKey !== s.destKey) { routeStrip(s, dest); s.destKey = routeKey; }
+        if (chainShape(t.inserts) !== s.shape) rebuildChain(this.ctx, s, t.inserts, p.bpm);
+        else updateChainParams(s, t.inserts || [], p.bpm);
+      }
     }
     this.applyMix();
     // 播放中改了片段：從目前位置重新排程
@@ -429,8 +494,8 @@ class Engine {
     for (const t of p.tracks) {
       const strip = this.strips.get(t.id);
       if (!strip) continue;
-      // 文字／字幕軌沒有聲音；影片軌排它解出來的音軌（clip.bufferId）
-      if (t.kind === 'text' || t.kind === 'sub') continue;
+      // 文字／字幕／資料夾軌沒有聲音；影片軌排它解出來的音軌（clip.bufferId）
+      if (t.kind === 'text' || t.kind === 'sub' || t.kind === 'folder') continue;
       scheduleAutomation(strip, t, when, from, until);
       // 延遲補償：這一軌的效果器會晚 lat 秒出聲 → 素材提早 lat 秒送進去，出來剛好對齊其他軌
       const lat = trackLatency(t);
@@ -441,7 +506,10 @@ class Engine {
           // 正在錄的片段不播放：彈的聲音已經即時發出來了，再播一次會變成兩個音
           if (recordingClips.has(clip.id)) continue;
           // 只收從 from 之後才開始的音符（不從音符中間起音）
-          for (const ev of midiEvents(clip, t.transpose || 0)) if (ev.s >= f2 - 1e-6 && ev.s < until) events.push({ ...ev, s: ev.s - lat, e: ev.e - lat, track: t, strip });
+          for (const ev of midiEvents(clip, t.transpose || 0, t)) if (ev.s >= f2 - 1e-6 && ev.s < until) {
+            const pm = tuningMidi(ev.p, p.tuning);
+            events.push({ ...ev, p: pm, s: ev.s - lat, e: ev.e - lat, track: t, strip });
+          }
           continue;
         }
         const buf = store.buffers.get(clip.bufferId);
@@ -505,8 +573,11 @@ class Engine {
         seg.i++;
         if (at < ctxNow - 0.02) continue;   // 已經錯過（分頁在背景）就跳過
         const endPos = Math.min(e.e, seg.posEnd);
-        const v = scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p,
-          curveVel(e.v, e.track.velCurve), Math.max(at, ctxNow), endPos - e.s, { synth: e.track.synth });
+        const vel = curveVel(e.v, e.track.velCurve);
+        const whenAt = Math.max(at, ctxNow), dur = endPos - e.s;
+        const v = e.track.instrument === 'sampler'
+          ? scheduleSamplerNote(this.ctx, e.strip.input, e.track.sampler, e.p, vel, whenAt, dur, store.buffers)
+          : scheduleNote(this.ctx, e.strip.input, e.track.instrument, e.p, vel, whenAt, dur, { synth: e.track.synth });
         this.voices.add(v);
       }
     }
@@ -522,9 +593,12 @@ class Engine {
     if (!t || !strip) return;
     const key = trackId + ':' + midi;
     this.live.get(key)?.release(this.ctx.currentTime);
-    this.live.set(key, startVoice(this.ctx, strip.input, t.instrument || 'piano',
-      Math.max(0, Math.min(127, midi + (t.transpose || 0))), curveVel(vel, t.velCurve),
-      this.ctx.currentTime, { synth: t.synth }));
+    const pm = tuningMidi(Math.max(0, Math.min(127, midi + (t.transpose || 0))), store.project.tuning);
+    const v = t.instrument === 'sampler'
+      ? samplerVoice(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime, store.buffers)
+      : startVoice(this.ctx, strip.input, t.instrument || 'piano', pm, curveVel(vel, t.velCurve),
+          this.ctx.currentTime, { synth: t.synth });
+    this.live.set(key, v);
   }
 
   noteOff(trackId, midi) {
@@ -543,9 +617,14 @@ class Engine {
   async audition(trackId, midi, vel = 100, dur = 0.35) {
     await this.ensure();
     const t = store.track(trackId), strip = this.strips.get(trackId);
-    if (t && strip) scheduleNote(this.ctx, strip.input, t.instrument || 'piano',
-      Math.max(0, Math.min(127, midi + (t.transpose || 0))), curveVel(vel, t.velCurve),
-      this.ctx.currentTime + 0.005, dur, { synth: t.synth });
+    if (!t || !strip) return;
+    const pm = tuningMidi(Math.max(0, Math.min(127, midi + (t.transpose || 0))), store.project.tuning);
+    if (t.instrument === 'sampler') {
+      scheduleSamplerNote(this.ctx, strip.input, t.sampler, pm, curveVel(vel, t.velCurve), this.ctx.currentTime + 0.005, dur, store.buffers);
+      return;
+    }
+    scheduleNote(this.ctx, strip.input, t.instrument || 'piano',
+      pm, curveVel(vel, t.velCurve), this.ctx.currentTime + 0.005, dur, { synth: t.synth });
   }
 
   async play(from = this.position, opts = {}) {
@@ -670,7 +749,12 @@ class Engine {
     const useBuses = !dry && opts.buses !== false;
     // 尾巴長度：MIDI 釋音、殘響、延遲回授（tail 明確給 0 就不加，例如輸出循環區間）
     if (opts.tail === undefined || opts.tail > 0) {
-      for (const t of p.tracks) if (t.kind === 'midi' && t.clips.length) tail = Math.max(tail, releaseTail(t.instrument, { synth: t.synth }));
+      for (const t of p.tracks) if (t.kind === 'midi' && t.clips.length) {
+        tail = Math.max(tail, t.instrument === 'sampler' ? samplerTail(t.sampler) : releaseTail(t.instrument, { synth: t.synth }));
+        for (const z of (t.sampler?.zones || [])) {
+          if (z.bufferId) { const b = store.buffers.get(z.bufferId); if (b) tail = Math.max(tail, Math.min(8, b.duration * Math.pow(2, Math.max(0, (60 - (z.root ?? 60)) / 12)))); }
+        }
+      }
       let fxTail = 0;
       const scan = list => (list || []).forEach(d => {
         if (!d.on) return;
@@ -721,20 +805,25 @@ class Engine {
       return input;
     }) : [];
     for (const t of p.tracks) {
+      if (t.kind === 'folder') continue;
       if (only ? !only.has(t.id) : !audible(t, p)) continue;
       const stripTrack = dry ? { ...t, inserts: [], sends: [] } : t;
-      const strip = buildStrip(oc, sum, false, stripTrack, busIn, p.bpm);
-      // 分軌輸出時不受 solo/mute 影響
-      strip.fader.gain.value = dbToGain(t.volumeDb);
+      const routeTo = (!dry && t.outBus != null && busIn[t.outBus]) ? busIn[t.outBus] : sum;
+      const strip = buildStrip(oc, routeTo, false, stripTrack, busIn, p.bpm);
+      // 分軌輸出時不受 solo/mute 影響；VCA／資料夾音量計入
+      strip.fader.gain.value = dbToGain(trackGainDb(t, p));
       strip.pan.pan.value = t.pan;
       if (!dry) scheduleAutomation(strip, t, 0, start, end);
       const lat = dry ? 0 : trackLatency(t);
       for (const clip of t.clips) {
         if (isMidiClip(clip)) {
-          for (const e of midiEvents(clip, t.transpose || 0)) {
+          for (const e of midiEvents(clip, t.transpose || 0, t)) {
             if (e.s < start + lat - 1e-6 || e.s >= end) continue;
-            scheduleNote(oc, strip.input, t.instrument, e.p, curveVel(e.v, t.velCurve),
-              e.s - start - lat, Math.min(e.e, end) - e.s, { synth: t.synth });
+            const pm = tuningMidi(e.p, p.tuning);
+            const vel = curveVel(e.v, t.velCurve);
+            const at = e.s - start - lat, dur = Math.min(e.e, end) - e.s;
+            if (t.instrument === 'sampler') scheduleSamplerNote(oc, strip.input, t.sampler, pm, vel, at, dur, store.buffers);
+            else scheduleNote(oc, strip.input, t.instrument, pm, vel, at, dur, { synth: t.synth });
           }
         } else {
           // 專案時間 x 要在 ctx 的 (x − start − lat) 送進效果器，出來時剛好在 (x − start)。

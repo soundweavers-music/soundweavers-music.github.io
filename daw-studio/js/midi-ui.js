@@ -6,6 +6,7 @@ import { openSynthPicker, macrosSection } from './zy-ui.js';
 import { parseMidi, writeMidi, presetForProgram, PROGRAM_FOR_PRESET } from './midifile.js';
 import { initWebMidi, midiState, setTyping, targetTrack, setTranspose } from './midi-input.js';
 import { downloadBlob, toast } from './util.js';
+import { normalizeSampler } from './sampler.js';
 
 const $ = id => document.getElementById(id);
 
@@ -41,6 +42,11 @@ export async function importMidiFile(file, opts = {}) {
     const len = Math.max(p.sigNum, Math.ceil(last / p.sigNum) * p.sigNum);
     const c = newMidiClip(startBeat, len, tr.notes.map(n => ({ ...n })));
     if (tr.pedal && tr.pedal.length) c.pedal = tr.pedal.map(e => ({ ...e }));
+    if (tr.cc && tr.cc.length) c.cc = tr.cc.map(e => ({ ...e }));
+    if (tr.at && tr.at.length) c.at = tr.at.map(e => ({ ...e }));
+    if (tr.polyAt && tr.polyAt.length) c.polyAt = tr.polyAt.map(e => ({ ...e }));
+    if (tr.bend && tr.bend.length) c.bend = tr.bend.map(e => ({ ...e }));
+    if (tr.notes.some(n => n.ch != null && n.ch !== tr.channel)) t.mpe = true;
     c.name = base;
     t.clips.push(c);
     added++;
@@ -65,12 +71,12 @@ export function exportMidi(clipIds = null) {
   for (const t of p.tracks) {
     if (t.kind !== 'midi') continue;
     if (!only && (t.mute || (solo && !t.solo))) continue;
-    const notes = [], pedal = [];
+    const notes = [], pedal = [], cc = [], at = [], polyAt = [], bend = [];
     for (const c of t.clips) {
       if (!isMidiClip(c) || (only && !only.has(c.id))) continue;
       for (const n of c.notes) {
         if (n.t >= c.lengthBeats || n.m) continue;   // 靜音的音符不匯出
-        notes.push({ p: n.p, t: c.startBeat + n.t, d: Math.min(n.d, c.lengthBeats - n.t), v: n.v });
+        notes.push({ p: n.p, t: c.startBeat + n.t, d: Math.min(n.d, c.lengthBeats - n.t), v: n.v, ch: n.ch });
       }
       // 踏板：片段範圍內的事件；片段結尾還踩著就補一個放開
       let down = false;
@@ -79,13 +85,17 @@ export function exportMidi(clipIds = null) {
         pedal.push({ t: c.startBeat + e.t, on: e.on }); down = e.on;
       }
       if (down) pedal.push({ t: c.startBeat + c.lengthBeats, on: false });
+      for (const e of (c.cc || [])) if (e.t <= c.lengthBeats) cc.push({ ...e, t: c.startBeat + e.t });
+      for (const e of (c.at || [])) if (e.t <= c.lengthBeats) at.push({ ...e, t: c.startBeat + e.t });
+      for (const e of (c.polyAt || [])) if (e.t <= c.lengthBeats) polyAt.push({ ...e, t: c.startBeat + e.t });
+      for (const e of (c.bend || [])) if (e.t <= c.lengthBeats) bend.push({ ...e, t: c.startBeat + e.t });
     }
     if (!notes.length) continue;
     const drums = PRESETS[t.instrument]?.drum;
     let channel = drums ? 9 : ch++;
     if (channel === 9 && !drums) channel = ch++;
     if (channel > 15) channel = 15;
-    tracks.push({ name: t.name, channel, program: PRESETS[t.instrument]?.gm ?? PROGRAM_FOR_PRESET[t.instrument] ?? 0, notes, pedal });
+    tracks.push({ name: t.name, channel, mpe: !!t.mpe, program: PRESETS[t.instrument]?.gm ?? PROGRAM_FOR_PRESET[t.instrument] ?? 0, notes, pedal, cc, at, polyAt, bend });
   }
   if (!tracks.length) { toast('沒有可匯出的 MIDI 音符', 'warn'); return false; }
   const blob = writeMidi({ bpm: p.bpm, sigNum: p.sigNum, sigDen: p.sigDen, tracks });
@@ -114,16 +124,18 @@ export function instrumentSection(t) {
   sel.addEventListener('change', () => {
     store.checkpoint();
     t.instrument = sel.value;
+    if (sel.value === 'sampler') normalizeSampler(t);
     // 軌道名稱還是預設名或音色名時，跟著換
     const oldNames = new Set(Object.keys(PRESETS).map(id => instName(id)));
     if (/^MIDI \d+$/.test(t.name) || oldNames.has(t.name)) t.name = instName(sel.value);
     store.changed('structure');
-    engine.audition(t.id, PRESETS[sel.value].drum ? 38 : 60, 100, 0.5);
+    engine.audition(t.id, sel.value === 'sampler' ? 60 : (PRESETS[sel.value].drum ? 38 : 60), 100, 0.5);
   });
   sec.querySelector('[data-a=browse]').onclick = () => openSynthPicker(t.id);
   sec.querySelector('[data-a=try]').onclick = () => {
     const P = PRESETS[t.instrument] || { drum: /:128:|drum/i.test(t.instrument) };
-    const seq = P.drum ? [36, 42, 38, 42, 36, 36, 38, 46] : [60, 64, 67, 72];
+    if (t.instrument === 'sampler') normalizeSampler(t);
+    const seq = P.drum ? [36, 42, 38, 42, 36, 36, 38, 46] : (t.instrument === 'sampler' ? [60, 60, 62, 64] : [60, 64, 67, 72]);
     seq.forEach((m, i) => setTimeout(() => engine.audition(t.id, m, 100, P.drum ? 0.1 : 0.3), i * (P.drum ? 160 : 220)));
   };
   return sec;

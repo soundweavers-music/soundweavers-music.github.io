@@ -836,7 +836,7 @@ def build_portal_homepage(instruments):
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/tools/daw/')}" style="border-color:var(--accent);">
       <div class="card-icon">🎚️</div>
       <div class="card-label">織音AI線上編曲製作</div>
-      <div class="card-desc">免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、MIDI 編曲、效果器、混音與母帶、PWA 離線安裝；輸出 WAV／AIFF／FLAC／MP3／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
+      <div class="card-desc">免安裝的瀏覽器編曲軟體：最多 64 軌多軌錄音、Take Lanes／Comping、Warp、MIDI 與 MPE／MIDI 2.0、取樣器與 Scala 微分音、資料夾／VCA／Bus 路由、效果器與 IR 卷積、混音與母帶、AI 音訊修復、外部 MIDI、PWA 離線安裝；輸出 WAV／AIFF／FLAC／MP3／CUE／DDP／AAF／DAWproject／分軌。所有音訊只在你的電腦上處理，不會上傳雲端。</div>
       <span class="card-badge badge-info">免費使用</span>
     </a>
     <a class="portal-card card-tools" href="{resolve_url(index_path, '/chord-detection/')}" style="border-color:var(--accent);">
