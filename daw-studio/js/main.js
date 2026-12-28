@@ -55,6 +55,7 @@ import { openLoopPanel } from './loops.js';
 import { openPodcastPanel } from './podcast.js';
 import { advSynthSection, openAdvSynthPanel } from './adv-synth-ui.js';
 import { initVirtualPiano, openVirtualPiano, closeVirtualPiano, toggleVirtualPiano, isVirtualPianoOpen } from './virtual-piano.js';
+import { initUiLayout, applyInspectorPrefs, openUiLayoutPanel } from './ui-layout.js';
 import { getAdvSynth } from './adv-synth.js';
 import { setupMobileUi, applyMobileLayout } from './mobile-ui.js';
 
@@ -279,6 +280,7 @@ function bindTopbar() {
   });
   $('btnPiano').onclick = togglePiano;
   initVirtualPiano();
+  initUiLayout();
   $('btnZoomIn').onclick = () => setZoom(view.pxPerBeat * 1.4);
   $('btnZoomOut').onclick = () => setZoom(view.pxPerBeat / 1.4);
   $('btnMixer').onclick = toggleMixer;
@@ -326,6 +328,12 @@ function renderInspector() {
   box.innerHTML = '';
   if (!t) { box.innerHTML = '<h4>檢閱器</h4><p style="color:var(--tx2)">選一條軌道</p>'; return; }
   const sel = [...store.selection.clipIds].map(id => store.findClip(id)).filter(Boolean);
+  const vbar = document.createElement('div');
+  vbar.className = 'ins-vis-bar';
+  vbar.innerHTML = '<span>檢閱器</span><button type="button" class="tbtn ghost ins-vis-open" title="勾選要顯示的檢閱器區塊與工具列按鈕">顯示設定…</button>';
+  vbar.querySelector('button').onclick = () => openUiLayoutPanel();
+  box.appendChild(vbar);
+  const add = (el, key) => { if (el) { el.dataset.ins = key; box.appendChild(el); } return el; };
   const h = document.createElement('div');
   h.innerHTML = `<h4>軌道</h4>`;
   const sec = document.createElement('div'); sec.className = 'sec';
@@ -335,26 +343,26 @@ function renderInspector() {
     <div class="row"><span>片段</span><span>${t.clips.length} 個</span></div>
     <div class="row"><span>顏色</span><input type="color" id="insColor" value="${t.color}" style="width:40px;height:20px;border:0;background:none;padding:0"></div>`;
   h.appendChild(sec);
-  box.appendChild(h);
+  add(h, 'track');
   const nm = sec.querySelector('#insName');
   nm.value = t.name;
   nm.addEventListener('keydown', e => e.stopPropagation());
   nm.addEventListener('change', () => { store.checkpoint(); t.name = nm.value.trim() || t.name; store.changed('structure'); });
   sec.querySelector('#insColor').addEventListener('change', e => { store.checkpoint(); t.color = e.target.value; store.changed('structure'); });
-  box.appendChild(routingSection(t));
-  if (t.kind === 'folder') { requestAnimationFrame(relayoutFaders); return; }
+  add(routingSection(t), 'routing');
+  if (t.kind === 'folder') { applyInspectorPrefs(box); requestAnimationFrame(relayoutFaders); return; }
   if (t.kind === 'midi') {
-    box.appendChild(instrumentSection(t));
-    if (t.instrument === 'sampler') { normalizeSampler(t); box.appendChild(samplerSection(t)); }
+    add(instrumentSection(t), 'instrument');
+    if (t.instrument === 'sampler') { normalizeSampler(t); add(samplerSection(t), 'instrument'); }
     // 織音合成器的音色才有「音色調整」旋鈕
-    if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) box.appendChild(macrosSection(t));
-    if (t.instrument === 'advsynth') { getAdvSynth(t); box.appendChild(advSynthSection(t)); }
-    box.appendChild(sfSection(t)); box.appendChild(midiStatusSection()); box.appendChild(inputVelSection(t));
-    box.appendChild(velCurveSection(t)); box.appendChild(transposeSection(t));
-    box.appendChild(midiExtSection(t));
-    box.appendChild(midiOutSection(t));
-    box.appendChild(tuningSection(t));
-    box.appendChild(extStatusSection());
+    if (typeof t.instrument === 'string' && t.instrument.startsWith('zy:')) add(macrosSection(t), 'instrument');
+    if (t.instrument === 'advsynth') { getAdvSynth(t); add(advSynthSection(t), 'instrument'); }
+    add(sfSection(t), 'instrument'); add(midiStatusSection(), 'input'); add(inputVelSection(t), 'input');
+    add(velCurveSection(t), 'input'); add(transposeSection(t), 'input');
+    add(midiExtSection(t), 'input');
+    add(midiOutSection(t), 'input');
+    add(tuningSection(t), 'input');
+    add(extStatusSection(), 'input');
   }
   // 影片／文字／字幕軌只有畫面，沒有音訊處理
   if (t.kind === 'video' || t.kind === 'text' || t.kind === 'sub') {
@@ -363,13 +371,14 @@ function renderInspector() {
     vsec.innerHTML = `<h4 style="margin-top:0">畫面</h4>
       <div class="row"><span>畫布</span><span>${vs.w}×${vs.h}・${vs.fps} fps</span></div>
       <p class="midi-status">這一軌只出現在畫面上：不進混音、輸出音檔時會被略過。按 <b>預覽</b>（V）可以看合成結果，文字可以用滑鼠在預覽畫面上拖曳。</p>`;
-    box.appendChild(vsec);
+    add(vsec, 'video');
+    applyInspectorPrefs(box);
     return;
   }
-  box.appendChild(chordSection(t));
-  box.appendChild(sectionSection());
-  box.appendChild(insertsSection(t.id));
-  box.appendChild(sendSection(t));
+  add(chordSection(t), 'chords');
+  add(sectionSection(), 'sections');
+  add(insertsSection(t.id), 'fx');
+  add(sendSection(t), 'send');
 
   if (sel.length === 1 && isMidiClip(sel[0].clip)) {
     const { clip } = sel[0];
@@ -380,7 +389,7 @@ function renderInspector() {
       <div class="row"><span>長度 拍</span><input type="number" id="insLen" step="1" min="0.25" style="width:64px"></div>
       <div class="row"><span>音符</span><span>${clip.notes.length} 個</span></div>
       <div class="row"><button class="tbtn" id="insOpenPR" style="width:100%;height:24px">打開鋼琴捲簾</button></div>`;
-    box.appendChild(cs);
+    add(cs, 'clip');
     const nmc = cs.querySelector('#insClip'); nmc.value = clip.name;
     nmc.addEventListener('keydown', e => e.stopPropagation());
     nmc.addEventListener('change', () => { store.checkpoint(); clip.name = nmc.value || clip.name; store.changed('structure'); });
@@ -398,7 +407,7 @@ function renderInspector() {
       <div class="row"><span>音量 dB</span><input type="number" id="insGain" step="0.5" min="-30" max="24" style="width:64px"></div>
       <div class="row"><span>淡入 ms</span><input type="number" id="insFi" step="10" min="0" style="width:64px"></div>
       <div class="row"><span>淡出 ms</span><input type="number" id="insFo" step="10" min="0" style="width:64px"></div>`;
-    box.appendChild(cs);
+    add(cs, 'clip');
     const f = (id, v, apply) => {
       const el = cs.querySelector(id); el.value = v;
       el.addEventListener('keydown', e => e.stopPropagation());
@@ -415,20 +424,21 @@ function renderInspector() {
     tools.querySelector('[data-a=repair]').onclick = () => openRepairPanel(clip.id);
     tools.querySelector('[data-a=a2m]').onclick = () => openAudioToMidiPanel(clip.id);
     tools.querySelector('[data-a=slice]').onclick = () => openSlicePanel(clip.id);
-    box.appendChild(tools);
+    add(tools, 'clip');
   } else if (sel.length > 1) {
     const cs = document.createElement('div'); cs.className = 'sec';
     cs.innerHTML = `<h4 style="margin-top:0">片段</h4><p style="color:var(--tx1);margin:0">已選 ${sel.length} 個片段</p>`;
-    box.appendChild(cs);
+    add(cs, 'clip');
   }
   const ss = document.createElement('div'); ss.className = 'sec strip-wrap';
   ss.style.height = '400px';
   ss.appendChild(stripFor(t));
-  box.appendChild(ss);
+  add(ss, 'strip');
   const ms = document.createElement('div'); ms.className = 'sec strip-wrap';
   ms.style.height = '380px';
   ms.appendChild(stripFor(null));
-  box.appendChild(ms);
+  add(ms, 'strip');
+  applyInspectorPrefs(box);
   requestAnimationFrame(relayoutFaders);
 }
 
@@ -1173,6 +1183,7 @@ $('btnArranger').onclick = () => toggleArranger();
       { label: '外部 MIDI（MIDI Clock 同步、Mackie／HUI 控制介面）…', action: openExtMidiPanel },
       { label: 'MIDI Learn（控制器學習）…', action: () => openMidiLearnPanel() },
       { label: '虛擬鋼琴（無 MIDI 也能彈）…', action: () => openVirtualPiano() },
+      { label: '視窗顯示（勾選檢閱器區塊與工具列按鈕）…', action: () => openUiLayoutPanel() },
       { label: '步進音序器（Step Sequencer）…', action: () => openStepPanel(store.selection.trackId) },
       { label: '琶音器（Arpeggiator）…', action: () => openArpPanel(store.selection.trackId) },
       { label: 'Groove 律動量化…', action: openGroovePanel },
@@ -1266,7 +1277,7 @@ $('btnArranger').onclick = () => toggleArranger();
   window.__daw = { store, engine, view, toggleMixer, togglePiano, toggleMaster, toggleArranger, renderInspector, renderArrange, openPianoRoll, openFxPanel, openBreathPanel, openRig,
     openWarpPanel, openRepairPanel, openTakePanel, openTuningPanel, openExtMidiPanel, exportInterchange, importInterchangeFile,
     openStepPanel, openArpPanel, openGroovePanel, openAudioToMidiPanel, openSlicePanel, openMixAuditPanel, openPerfPanel, openAutosaveHistoryPanel, openMidiLearnPanel, openTempoPanel, openLoopPanel, openPodcastPanel, openAdvSynthPanel, applyMobileLayout,
-    openVirtualPiano, closeVirtualPiano, toggleVirtualPiano, isVirtualPianoOpen };
+    openVirtualPiano, closeVirtualPiano, toggleVirtualPiano, isVirtualPianoOpen, openUiLayoutPanel };
 
   // 站上內建的音色庫：背景抓，抓完把示範專案的鋼琴與貝斯換成 GM 音色。
   // 抓不到就維持原本的合成音色，不影響任何功能。

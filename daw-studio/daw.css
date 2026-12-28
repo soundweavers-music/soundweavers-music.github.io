@@ -2773,3 +2773,24 @@ body.vp-open .load-panel{display:none!important}
 .daw-mobile .thead .mini{min-width:22px;min-height:22px;padding:0;font-size:10px}
 .daw-mobile .thead .vol{min-width:0;height:10px;flex:1 1 24px}
 .daw-mobile .thead .tmeter{display:none}
+.ui-hidden{display:none!important}
+.ins-vis-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 9px;margin:0 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);font-size:12px;color:var(--tx2)}
+.ins-vis-bar .tbtn{height:24px;font-size:11px;padding:0 7px}
+.ui-vis-panel{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(640px,calc(100vw - 24px));max-height:84vh;display:flex;flex-direction:column;background:var(--bg2,#1c2028);color:var(--tx1,#eee);border:1px solid var(--line2,#39414e);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.55);z-index:145;overflow:hidden;font-family:inherit}
+.ui-vis-head{display:flex;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line2,#39414e);gap:8px}
+.ui-vis-head b{font-size:15px}
+.ui-vis-x{margin-left:auto}
+.ui-vis-body{padding:12px 14px 14px;overflow:auto}
+.ui-vis-note{margin:0 0 10px;font-size:12px;line-height:1.55;color:var(--tx2,#aeb6c3)}
+.ui-vis-body h4{margin:14px 0 8px;font-size:13px;color:var(--tx1,#eee)}
+.ui-vis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
+.ui-vis-check{display:flex;align-items:center;gap:8px;font-size:13px;padding:5px 7px;border-radius:8px;cursor:pointer;background:var(--bg3);border:1px solid transparent;min-width:0}
+.ui-vis-check:hover{border-color:var(--line2,#39414e)}
+.ui-vis-check input{width:17px;height:17px;accent-color:var(--accent,#e0a23c);flex:none}
+.ui-vis-check span{min-width:0}
+.ui-vis-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.ui-vis-done{display:flex;justify-content:flex-end;margin-top:12px}
+.daw-mobile .ui-vis-panel{left:0!important;right:0!important;top:auto!important;bottom:calc(58px + env(safe-area-inset-bottom))!important;transform:none!important;width:100%!important;max-width:100%!important;max-height:76dvh!important;border-radius:16px 16px 0 0!important;z-index:145!important}
+.daw-mobile .ui-vis-grid{grid-template-columns:1fr}
+.daw-mobile .ui-vis-check{min-height:38px;font-size:14px}
+.daw-mobile .ins-vis-bar .tbtn{height:32px;font-size:12px}
