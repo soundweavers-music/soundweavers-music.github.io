@@ -1,7 +1,9 @@
 // 織音AI線上編曲製作 PWA Service Worker
 // 目標：安靜更新（network-first）＋離線時仍能開啟已快取過的介面與程式模組。
-const CACHE = 'zhiyin-daw-v2';
-const CORE = ['./', './index.html', './daw.css', './js/main.js', './manifest.webmanifest'];
+// 所有同站資源都先試網路，拿到新檔就順手更新快取；只有離線或網路失敗時才退回快取，
+// 避免像以前 cache-first 那樣：HTML 已更新、JS 還是舊版，按鈕看起來沒有反應。
+const CACHE = 'zhiyin-daw-v3';
+const CORE = ['./', './index.html', './daw.css', './js/main.js', './js/virtual-piano.js', './js/mobile-ui.js', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -35,19 +37,12 @@ self.addEventListener('fetch', event => {
   }
 
   event.respondWith(
-    caches.match(req).then(hit => {
-      const network = fetch(req).then(res => {
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then(c => c.put(req, copy)).catch(() => {});
-        }
-        return res;
-      });
-      if (hit) {
-        network.catch(() => {});       // 背景更新，失敗不影響離線使用
-        return hit;
+    fetch(req).then(res => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then(c => c.put(req, copy)).catch(() => {});
       }
-      return network.catch(() => Response.error());
-    })
+      return res;
+    }).catch(() => caches.match(req).then(r => r || Response.error()))
   );
 });

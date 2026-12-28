@@ -20,10 +20,21 @@
 <link rel="icon" href="../assets/brand/favicon.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171a21">
-<link rel="stylesheet" href="daw.css">
+<link rel="stylesheet" href="daw.css?v=20261224">
 <script src="js/theme-boot.js"></script>
 <script src="../assets/vendor/jszip.min.js" defer></script>
-<script type="module" src="js/main.js"></script>
+<script>
+  // 新版 Service Worker 接手時自動重載一次，讓剛部署的 JS 模組立即生效（避免舊快取讓新按鈕沒反應）
+  if ('serviceWorker' in navigator) {
+    var __swReloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (__swReloaded) return;
+      __swReloaded = true;
+      location.reload();
+    });
+  }
+</script>
+<script type="module" src="js/main.js?v=20261224"></script>
   <!-- 內建音色庫的網址：只是「放網址的地方」（建置時 ../ 會改寫成絕對路徑）。
        不用 rel=prefetch：瀏覽器會自己再下載一次，而且不管這台電腦是不是已經存了（每次開頁面多抓 65 MB）。
        真正的下載交給 soundbank.js（有進度條、會先看本機有沒有）。 -->
