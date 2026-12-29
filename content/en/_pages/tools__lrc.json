@@ -34,6 +34,7 @@
  "先載入音檔": "Load an audio file first",
  "先載入音檔。偵測會先用音量起伏切出樂句，再按每行的發音字數分配時間；中括號的 [前奏]、[間奏] 這類標記會跳過不排歌詞。前奏沒抓準的話，播到開口處按「設人聲起點」再偵測一次。全部在本機計算。": "Load an audio file first. Detection cuts phrases by loudness changes, then shares out the time by the number of syllables in each line; bracketed markers such as [intro] and [interlude] are skipped and get no lyrics. If the intro is not caught, play to where the singing starts, press \"Set vocal start\" and detect again. Everything is computed on this computer.",
  "先載入音檔。按「偵測並填入時間」會先請 AI 聽歌詞、把每一行對到真的唱出來的地方（第一次要下載約 251 MB 的模型，跟「織音AI自動轉譜」共用，之後瀏覽器會記住）；模型載入不了或聽不到，才退回用音量起伏切樂句、按字數分配時間。中括號的 [前奏]、[間奏] 這類標記會跳過不排歌詞。全部在本機計算。": "Load an audio file first. “Detect and fill in times” first asks the AI to listen to the lyrics and line each row up with where it is actually sung (about 251 MB of model the first time, shared with Zhiyin AI auto transcription; the browser remembers it). Only if the model cannot load or hears nothing does it fall back to splitting phrases by volume and spreading the time across characters. Bracketed markers like [intro] and [interlude] are skipped. Everything runs on this computer.",
+ "先載入音檔。按「偵測並填入時間」會先請 AI 聽歌詞、把每一行對到真的唱出來的地方（第一次要先安裝約 251 MB 的模型，跟「織音AI自動轉譜」與配音剪輯共用，存在這個瀏覽器裡）；模型載入不了或聽不到，才退回用音量起伏切樂句、按字數分配時間。中括號的 [前奏]、[間奏] 這類標記會跳過不排歌詞。全部在本機計算。": "Load an audio file first. Pressing “Detect and fill timings” asks AI to listen to the lyrics and align each line to where it is actually sung (the first use installs a model of about 251 MB, shared with Zhiyin AI Auto-Transcription and dubbing and stored in this browser); if the model cannot load or cannot hear the audio, it falls back to splitting phrases by volume changes and distributing time by character count. Bracketed markers such as [intro] and [interlude] are skipped and not given lyrics. Everything is computed locally.",
  "先選擇音檔": "Choose an audio file first",
  "全部時間碼": "All timecodes",
  "全體 +0.1s": "All +0.1s",
@@ -150,6 +151,5 @@
  "🎯 線上調音器與節拍器": "🎯 Online tuner & metronome",
  "🎸 世界樂器指版與和弦圖": "🎸 Fretboard & Chord Charts",
  "🎹 世界樂器體驗": "🎹 Instrument demo",
- "🎼 織音AI自動轉譜": "🎼 Zhiyin AI auto transcription",
- "先載入音檔。按「偵測並填入時間」會先請 AI 聽歌詞、把每一行對到真的唱出來的地方（第一次要先安裝約 251 MB 的模型，跟「織音AI自動轉譜」與配音剪輯共用，存在這個瀏覽器裡）；模型載入不了或聽不到，才退回用音量起伏切樂句、按字數分配時間。中括號的 [前奏]、[間奏] 這類標記會跳過不排歌詞。全部在本機計算。": "Load an audio file first. Pressing “Detect and fill timings” asks AI to listen to the lyrics and align each line to where it is actually sung (the first use installs a model of about 251 MB, shared with Zhiyin AI Auto-Transcription and dubbing and stored in this browser); if the model cannot load or cannot hear the audio, it falls back to splitting phrases by volume changes and distributing time by character count. Bracketed markers such as [intro] and [interlude] are skipped and not given lyrics. Everything is computed locally."
+ "🎼 織音AI自動轉譜": "🎼 Zhiyin AI auto transcription"
 }

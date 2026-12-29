@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prepare the mandolin book for the static site.
 
-Source: content/曼陀林知識全書/曼陀林_易讀版_完整.md (22 chapters, 289 images).
+Source: content/曼陀林知識全書/曼陀林_易讀版_完整.md (45 chapters, 289 images).
 Output: content/mandolin/<chapter-slug>.md + assets/mandolin/img/*.webp
 
 Steps

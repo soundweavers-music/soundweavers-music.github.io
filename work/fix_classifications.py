@@ -3,7 +3,8 @@ import os, re, sys
 
 sys.stdout = open(1, 'w', encoding='utf-8', errors='replace', closefd=False)
 
-MD_DIR = "D:/nextdoor/python-python-django-world-musical-instrument/content/instruments"
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MD_DIR = os.path.join(ROOT_DIR, "content", "instruments")
 
 # Build sound class rules from clean string data
 SC_RULES = []

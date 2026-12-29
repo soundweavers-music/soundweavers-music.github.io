@@ -1,6 +1,10 @@
 {
+ "不適用": "Not applicable",
+ "吹奏": "blown",
+ "哨口": "Fipple",
  "圖片：No machine-readable author provided. Reisio assumed (based on copyright claims).／CC0": "Image: No machine-readable author provided. Reisio assumed (based on copyright claims). / CC0",
  "笙": "Sheng",
+ "篳篥": "Hichiriki",
  "簧片": "Reed (mouthpiece)",
  "簧片,Reed (mouthpiece),吹奏與氣息樂器,全球／多地｜地區／文化圈,樂器教學,世界樂器,樂器介紹": "Reed (mouthpiece),Reed (mouthpiece),Aerophones,worldwide / many places | regional / culture area,instrument teaching,world instruments,instrument introduction",
  "簧片,Reed (mouthpiece),吹奏與氣息樂器,多地,樂器教學,世界樂器,樂器介紹": "Reed (mouthpiece),Reed (mouthpiece),Aerophones,multiple regions,instrument teaching,world instruments,instrument introduction",
@@ -17,7 +21,11 @@
  "義大利｜單一國家或文化源流": "Italy | single country or source tradition",
  "蓋塔笛/風笛": "Gaita",
  "西班牙／葡萄牙／拉丁美洲｜地區／文化圈": "Spain / Portugal / Latin America | regional / culture area",
+ "這是": "This is",
  "這是零件，不是單一樂器，不計入樂器總數。簧片與吹嘴是木管的發聲部件，本身不是完整樂器。": "This is a part, not a single instrument, and does not count towards the total number of instruments. The reed and mouthpiece are the sound-producing parts of the woodwind and are not a complete instrument in themselves.",
+ "邦巴德管": "Bombard (music)",
  "鐵口琴": "Temir komuz",
+ "零件": "Parts",
+ "音板": "Sound board (music)",
  "，不是單一樂器，不計入樂器總數。簧片與吹嘴是木管的發聲部件，本身不是完整樂器。": ", is not a single instrument and is not included in the total number of instruments. The reed and mouthpiece are the sound-producing parts of the woodwind and are not a complete instrument in themselves."
 }

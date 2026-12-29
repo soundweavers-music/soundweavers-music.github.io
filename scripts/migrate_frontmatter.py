@@ -11,7 +11,9 @@ import sys
 import openpyxl
 
 EXCEL_PATH = r'C:\Users\timmychi\Downloads\world_instrument_database_restructure_v1_2.xlsx'
-INSTRUMENTS_DIR = r'D:\nextdoor\python-python-django-world-musical-instrument\content\instruments'
+# 專案根目錄（本檔在 scripts/ 底下），資料夾改名或搬移都不用再改這裡
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INSTRUMENTS_DIR = os.path.join(ROOT_DIR, 'content', 'instruments')
 SHEET_INDEX = 1  # 01_單一樂器主表_v1_0
 
 # ─── 從 Excel 讀取新欄位資料 ──────────────────────────────
