@@ -24,6 +24,8 @@ Another misconception is that when you need effort, the harder your belly is the
 
 On the inhale the diaphragm contracts and drops, air enters the lungs, and the lower belly is pushed outward. On the exhale the diaphragm relaxes and rises. Singing needs a slower exhale, so the lower belly and the abdominal muscles draw in gently and resist the diaphragm springing back too quickly, and the air comes out evenly. The pelvic floor relaxes on the inhale and joins in on the exhale and in support; it and the deep abdominal muscles are one action system (Emerich Gordon & Reed, 2020).
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s03.webp" alt="Core Support: Finding Your Dantian (Muscle Memory, Where the Effort Goes, and Daily Training) — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 That is the dantian's job: control the speed of the air, not make the volume. Volume and pitch are decided by the vibration of the vocal folds; the lower belly only delivers the air they need, steadily. So singing loud is not pushing the belly harder. It is closure and airflow working together.
 
 There is also an order to remember: steady airflow first, steady sound second. Add throat effort on top of the airflow and you are stepping on the accelerator and pulling the handbrake at the same time.
@@ -33,6 +35,8 @@ One last thing: support is not a standard action. A study measuring the changes 
 ## An analogy
 
 **Squeezing a water balloon.** Press steadily from the bottom and the water flows well. Pinch at the outlet and it sprays and stutters. The throat is the outlet. Where the analogy breaks: a balloon empties and stays empty, but you can top your air up mid-phrase, so you never have to squeeze it dry in one go.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s04.webp" alt="Core Support: Finding Your Dantian (Muscle Memory, Where the Effort Goes, and Daily Training) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Pumping up a bicycle tyre.** The pump stroke is short and steady, one after another, not one long shove. That is what the short "ss" trains: one stroke, one inward bounce of the lower belly.
 
@@ -112,3 +116,5 @@ Next chapter turns this steady airflow into a line you can control: no blasting,
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the pelvic floor and the deep abdominal muscles in breathing, which is roughly where the "dantian" sits anatomically. [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers use different trunk strategies to reach the same result, so you don't have to memorise one way of using the belly. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on drinking water, avoiding throat clearing and scheduling voice rest, the everyday care that sits alongside support training. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s07.webp" alt="Core Support: Finding Your Dantian (Muscle Memory, Where the Effort Goes, and Daily Training) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

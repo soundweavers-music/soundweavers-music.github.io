@@ -141,6 +141,8 @@ Put together, this set usually costs under NT$10,000–20,000, and it covers mor
 
 ![Key points: the first step is the hard one; get something first, then make it good](/assets/digitalmusic/en/kp-1-7.svg)
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch01-s07.webp" alt="Building a Personal Studio: Hardware and Room Setup — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## References
 
 - Focusrite, official *Scarlett 2i2* product page: https://focusrite.com/products/scarlett-2i2
@@ -149,3 +151,5 @@ Put together, this set usually costs under NT$10,000–20,000, and it covers mor
 - Audio-Technica, official *AT2020* product page: https://www.audio-technica.com/en-us/at2020
 - Sony, official *MDR-7506* product page: https://www.sony.com/electronics/headband-headphones/mdr-7506
 - Audio-Technica, official *ATH-M50x* product page: https://www.audio-technica.com/en-us/ath-m50x
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch01-s09.webp" alt="Building a Personal Studio: Hardware and Room Setup — References (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

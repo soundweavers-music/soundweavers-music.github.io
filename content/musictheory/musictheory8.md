@@ -177,6 +177,8 @@
 - [Wikipedia：String instrument](https://en.wikipedia.org/wiki/String_instrument) —— 弦的長度、張力與質量如何決定音高，對應 35.1。
 - [Wikipedia：Aerophone](https://en.wikipedia.org/wiki/Aerophone) —— 氣鳴樂器以振動的空氣柱發聲，音高隨管長與開閉孔改變，對應 35.2。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch35-s01.webp" alt="弦與管的對話——弦鳴與氣鳴樂器－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 36 章：敲擊與電聲——膜鳴、體鳴與電鳴樂器
 
@@ -264,6 +266,8 @@
 - [Wikipedia：Idiophone](https://en.wikipedia.org/wiki/Idiophone) —— 體鳴樂器以樂器本身的木、金屬等材質振動發聲，對應 36.2。
 - [Wikipedia：Electronic musical instrument](https://en.wikipedia.org/wiki/Electronic_musical_instrument) —— 電鳴樂器以電路與振盪器產生並放大聲音，對應 36.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch36-s01.webp" alt="敲擊與電聲——膜鳴、體鳴與電鳴樂器－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 37 章：探索聲音的邊界——音域的定義與分類
 
@@ -332,6 +336,8 @@
 - [Wikipedia：Vocal range](https://en.wikipedia.org/wiki/Vocal_range) —— 人聲常見音域的上限與下限，可與樂器音域互相對照，對應 37 章的人聲與樂器比較。
 - [Wikipedia：音域](https://zh.wikipedia.org/wiki/音域) —— 以中文說明音域的定義與不同人聲、樂器的音域範圍，對應 37.1。
 - [Wikipedia：Tessitura](https://en.wikipedia.org/wiki/Tessitura) —— 支撐 37.2 舒適音域（Tessitura）：音域三層次中最省力的那一段。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch37-s01.webp" alt="探索聲音的邊界——音域的定義與分類－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 38 章：人聲的奧秘——六大聲部與自然音域
@@ -443,6 +449,8 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 - [Wikipedia：Tessitura](https://en.wikipedia.org/wiki/Tessitura) —— 舒適音域（tessitura）的定義，以及它與整體音域的差別，對應 38.2。
 - [Wikipedia：Human voice](https://en.wikipedia.org/wiki/Human_voice) —— 人聲以聲帶振動、再經咽喉與口腔鼻腔共鳴發聲的原理，對應 38 章開頭。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch38-s01.webp" alt="人聲的奧秘——六大聲部與自然音域－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 39 章：管弦樂團的音色光譜——樂器音域的實務配置
 
@@ -525,6 +533,8 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 - [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 混音時以等化調整各頻段的能量，對應 39.3 的頻譜空間分配。
 - [Wikipedia：配器法](https://zh.wikipedia.org/wiki/配器法) —— 以中文說明配器法的原則與樂器音域的運用，對應 39.1–39.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch39-s01.webp" alt="管弦樂團的音色光譜——樂器音域的實務配置－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 40 章：世界的音調——同一個八度，不同的切法
 
@@ -599,5 +609,7 @@ Tessitura 指的是在歌手的整個可用音域中，那一段能夠發出**�
 - [Wikipedia：Gamelan](https://en.wikipedia.org/wiki/Gamelan) —— 甘美朗的 Slendro 與 Pelog 音階，以及各套樂團調音彼此不同的現象，對應 40.3。
 - [Wikipedia：Pythagorean tuning](https://en.wikipedia.org/wiki/Pythagorean_tuning) —— 支撐 40.4 五度相生：以純五度疊出音階的調律法。
 - [Wikipedia：Pentatonic scale](https://en.wikipedia.org/wiki/Pentatonic_scale) —— 支撐 40.4 由五度相生得到的五聲音階。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch40-s01.webp" alt="世界的音調——同一個八度，不同的切法－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

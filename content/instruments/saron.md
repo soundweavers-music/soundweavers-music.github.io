@@ -24,16 +24,24 @@ youtube_ids: 3bsr07qSi-4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saron-history.webp" alt="薩隆——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 薩隆為印尼甘美蘭合奏中的體鳴樂器，Hornbostel–Sachs編號111.222。已知最早的單八度薩隆形象見於九世紀婆羅浮屠浮雕。過去曾推測薩隆由gambang gangsa分解而來，但Mantle Hood反對，認為單八度偏好與pathet（帕泰）調式終止形態有關；現有證據不足以證明gambang gangsa較薩隆古老，後者甚至可能較晚出現。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saron-timbre.webp" alt="薩隆——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 薩隆為體鳴樂器，以槌敲擊置於共鳴框上的青銅音條發聲。音量與清晰度主要由右手斜擊角度及左手握鍵止音控制：斜擊使聲音較飽滿，止音可避免餘音混濁。同族樂器音域依大小遞減，最小的帕內魯斯最高，巴龍格低八度，德蒙格再低八度；斯倫德羅音階常見六鍵，佩洛格音階常省略第四音。帕內魯斯用水牛角槌，音色較尖銳，常維持穩定節拍；巴龍格與德蒙格多用木槌，演奏較少且較簡單，主要呈現核心旋律。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saron-material.webp" alt="薩隆——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 薩隆的發聲體為青銅琴鍵，通常七片，置於共鳴框架上。演奏用槌依器型不同：薩隆巴隆與德蒙多用木製槌，佩京則使用水牛角製槌，使音色較尖銳。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saron-technique.webp" alt="薩隆——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者坐於地上，薩隆置於共鳴框上，以敲槌擊打青銅音鍵發聲。初學先掌握持槌略向右傾，使音色較飽滿；另一手在敲出新音前握住前一音鍵制音，避免聲音混濁，重複音則提前半拍制音。saron barung 與 demung 宜先練照譜奏核心旋律，再練與同型樂器交錯的互補節奏；saron panerus 則保持恆定節拍，並依速度層級加入重複音或成對音變奏。

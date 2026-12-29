@@ -42,6 +42,8 @@
 
 **借錢。** 你可以先跟朋友借兩百，但下次要還。借得順，關係裡有一種彈性；只借不還，就是欠債。句首借、句尾還，是同一件事。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch36-s04.webp" alt="節奏的微操：搶拍、拖拍與靈魂樂的彈性速度－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **彈簧。** 你把彈簧壓進去，放手它會彈回來。壓得越深，回彈越有力——但你得先放手。很多人搶拍搶得很爽，卻忘了放手，句子就一路往前衝到結束。
 
 **方向盤回正。** 車偏出去不是問題，問題是你有沒有回正。開長途的人一直在微調，乘客不會暈；只有偏出去不回正的人，才會讓人抓緊扶手。
@@ -107,3 +109,5 @@
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一個結果；「借還」時間時，支撐也要跟著分配。
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。下腹與骨盆底在呼吸時的角色，常被誤解成「繃緊」；實際上穩定比用力重要。
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。心裡先聽見，唱出來才穩；偏離拍點之前，內在的拍子要先存在。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch36-s07.webp" alt="節奏的微操：搶拍、拖拍與靈魂樂的彈性速度－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

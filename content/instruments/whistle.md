@@ -28,15 +28,23 @@ youtube_ids: JO1F6eMTDS4 WgGTdZT1dgA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/whistle-history.webp" alt="哨子（樂器）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 哨子起源甚早，史前埃及以小貝殼作哨子，骨、木或石製哨子已使用數千年。古希臘人以哨子控制槳帆船奴隸。英國人十字軍東征時用哨子向弓箭手下令，帆船時代水手哨用於發布命令。1870年喬瑟夫·哈德遜在伯明翰成立公司，與弟詹姆士設計黃銅哨子，1878至1879年英格蘭足總盃首次由裁判使用。1883年起他研究豌豆哨，1884年獲蘇格蘭場合約，後成英國警隊信號工具；一戰期間英軍與美軍軍官亦以哨子溝通、指揮衝鋒與警告砲火。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/whistle-timbre.webp" alt="哨子（樂器）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 哨子音色清亮尖銳，具有穿透力強的特徵。其音質輕盈敏銳，帶有明快的質感，能夠在喧囂環境中清晰傳達。音域相對較窄，主要集中在中高音區，音色明度高而溫度低。哨子主要通過吹奏者的氣流直接激發空氣柱共鳴，共鳴方式簡潔直接，聲音傳播迅速。相比陶笛溫潤渾厚的音色，哨子更顯銳利；相比長笛的柔和圓潤，哨子音色更加剛硬有力。其獨特的尖銳質感使其在樂隊中具有突出的辨識度，常被用於營造活潑歡快的音樂氛圍，亦能在空曠環境中有效傳遞信號。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/whistle-material.webp" alt="哨子（樂器）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 早期哨子有骨製、木製、石製與貝殼製，考古發現赤土哨子；另有黃銅製哨子，並有在哨內放入豌豆以產生顫音的設計。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/whistle-technique.webp" alt="哨子（樂器）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

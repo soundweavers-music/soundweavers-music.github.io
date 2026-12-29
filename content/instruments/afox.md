@@ -28,17 +28,25 @@ Afoxé 是巴西非裔的無固定音高打擊樂器，屬體鳴樂器。其構�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/afox-history.webp" alt="阿福謝——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Afoxé可能源自西非舍凱雷，隨被奴役的西非人傳入巴西後，以葫蘆與椰子種子等材料仿製。十九世紀末至二十世紀初，巴伊亞州薩爾瓦多的坎東布雷儀式鼓樂進入嘉年華公開遊行，形成伊傑沙節奏表演。1949年成立的Filhos de Gandhy確立首次薩爾瓦多Afoxé遊行、音樂、隊形與白色長袍、頭巾等服飾框架，並受甘地形象影響。二十世紀後期，隨巴伊亞非裔巴西人嘉年華團體發展，其宗教儀式色彩與公開文化表達進一步擴展。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/afox-timbre.webp" alt="阿福謝——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿弗歇鼓具有獨特的沙沙聲和金屬質感，音色明亮而富有穿透力。其聲響由內部的珠子或金屬球撞擊鼓身產生，帶有明顯的節奏感和律動特徵。樂器的音域相對固定，主要呈現中高頻的脆亮音質，具有溫暖的民俗色彩。
 
 共鳴方式獨特，鼓腔內部的碰撞物相互摩擦碰撞，產生連續且細緻的振動共鳴，營造出層次豐富的音響效果。與搖鼓相比，阿弗歇鼓的音色更為乾淨有力；與三角鐵相較，其音質則更顯溫潤柔和。這種樂器特別適合營造歡快、熱烈的氛圍，在巴西桑巴音樂中具有不可或缺的地位。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/afox-material.webp" alt="阿福謝——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Afoxé 為巴西體鳴樂器，構造為中空容器外包網，網中穿珠子或種子。早期以葫蘆與椰子種子等材料製作；現代多大量生產，以木材製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/afox-technique.webp" alt="阿福謝——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手持樂器，以敲擊方式發聲。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

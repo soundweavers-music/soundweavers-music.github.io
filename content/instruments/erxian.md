@@ -28,15 +28,23 @@ youtube_ids: SRfGxTEhRmY ybNG1MswZ5Q
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/erxian-history.webp" alt="二弦——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 二弦屬中國廣東弦鳴樂器，為胡琴家族弓弦樂器，兩弦，主要用於廣東音樂與硬弓編制。1920年代高胡發展後使用衰退，20世紀後期多限於粵劇傳統。早期有梆子與二黃兩種形制，後者略大；早期形制接近京劇京胡。早期用重絲弦與硬弓，後多改纏鋼弦，部分演奏者改用二胡弓。近年新編粵劇如《新霸王別姬》《林沖之魂會山神廟》仍要求常規使用。另有潮州音樂頭弦、南管二弦等相似樂器。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/erxian-timbre.webp" alt="二弦——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 二弦琴音色溫潤深沉，具有濃厚的民族特色。其音質帶有顯著的共鳴感，音域寬廣，低音渾厚有力，中高音則清晰明亮，極富表現力。琴體下端粗大的設計使低音共鳴充分，產生溫暖而飽滿的音響效果。弓弦樂器的演奏特性賦予其連貫流暢的音線，可彰顯複雜的情感表達。相比於高胡的尖銳明亮，二弦琴更顯柔和親切；與古琴的清曠悠遠相比，則更具民間活力與溫度。其音響具有很強的穿透力，既能在民歌伴奏中起到烘托作用，亦能獨奏時充分展現樂器的豐富層次感。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/erxian-material.webp" alt="二弦——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 此琴琴身與琴筒以竹製成，琴頸多用硬木，常見酸枝或紫檀；發聲筒前端黏有硬木製的圓環，背面不設如二胡或高胡的格柵，並蒙蟒皮。弦早期用蠶絲，後多改纏鋼弦。拉奏用硬弓，弓桿取厚硬竹材，馬尾較緊；現代亦有改用二胡弓者。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/erxian-technique.webp" alt="二弦——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

@@ -28,16 +28,24 @@ youtube_ids: SqzmsePu_pA dbsJRiDnxyo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/french-horn-history.webp" alt="法國號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 法國號源於獸角與早期狩獵號角。17世紀末名稱開始使用，法國製作者擅長獵號並形成圓圈造型。早期自然號無閥鍵，靠嘴唇與泛音列發聲；18世紀中葉以右手入號口調音，德國製作者以變音管改變調性。1818年Stölzel與Blümel取得轉閥專利，約1839年Périnet在法國引入活塞閥。19世紀中葉德國式三轉閥單號成主流，1897年Kruspe推出F調／降B調雙調性圓號；英國至1930年代仍偏好活塞式，1940年代中期後德國式漸居優勢。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/french-horn-timbre.webp" alt="法國號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 法國號以雙唇振動號嘴發聲，音高受氣流速度、嘴唇張力與左手轉閥影響，右手置入朝後喇叭口可調節細微音高與音色。雙調性型號音域可達C2至C6，超過四個八度。其音色較其他銅管柔和，不同於小號的尖銳；B♭調分支較明亮有力，F調分支較溫厚，能融入木管合奏，也是木管五重奏中唯一銅管。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/french-horn-material.webp" alt="法國號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 法國號主要由黃銅製成，包括彎曲的管身、活塞機制與喇叭口。號嘴通常採用銀或銅製，提供良好的振動傳導。內管採用黃銅或鎳銀合金，外管為黃銜或鍍銀處理，以增強耐久性與音質。喇叭口內部常鍍銀以提升音色。活塞機制由精密的金屬齒輪與彈簧組成，確保音高準確。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/french-horn-technique.webp" alt="法國號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿，法國號抱在身前，號口朝右後方。右手放入號口（用於控制音準和音色），左手按活塞。嘴唇震動發聲。法國號音域寬廣，需要精確的唇部控制。練習泛音列是關鍵。

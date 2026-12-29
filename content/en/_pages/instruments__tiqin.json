@@ -1,4 +1,7 @@
 {
+ "中胡": "Zhonghu",
+ "二胡": "Erhu",
+ "京胡": "Jinghu",
  "圖片：Unknown author Unknown author／CC0": "Image: Unknown author Unknown author / CC0",
  "奚琴／韓國奚琴": "Haegeum",
  "拉桿豎琴": "Lever harp",
@@ -6,6 +9,10 @@
  "提琴,Tiqin,弦樂器,中國,樂器教學,世界樂器,樂器介紹": "Tiqin,Tiqin,Chordophones,China,instrument teaching,world instruments,instrument introduction",
  "提琴,Tiqin,弦樂器,中國｜單一地區／文化圈,樂器教學,世界樂器,樂器介紹": "Tiqin,Tiqin,Chordophones,China | single region / culture area,instrument teaching,world instruments,instrument introduction",
  "提琴,Tiqin,弦樂器,亞洲／中國,樂器教學,世界樂器,樂器介紹": "Tiqin,Tiqin,Chordophones,Asia / China,instrument teaching,world instruments,instrument introduction",
+ "提琴——教學與演奏水彩插圖": "Tiqin — Technique watercolor illustration",
+ "提琴——樂器材質水彩插圖": "Tiqin — Materials watercolor illustration",
+ "提琴——歷史背景水彩插圖": "Tiqin — History watercolor illustration",
+ "提琴——音色描述水彩插圖": "Tiqin — Timbre watercolor illustration",
  "提琴是中國傳統的二弦拉弦樂器，屬於胡琴家族。其起源可追溯到新疆及中亞地區，通過絲綢之路的文化交流傳入中原。提琴在唐宋時期逐漸融入漢族音樂文化，經過數百年的改良與創新，形成多種地方風格。明清時期，提琴已成為民間音樂和戲曲伴奏的重要樂器，廣泛應用於京劇、昆曲等傳統表演藝術。其獨特的音色既能表現高亢尖銳的音調，亦可演繹低沉婉轉的旋律，極富表現力。提琴不僅在中國各地流傳，更隨著華人移民傳播至世界各地，成為傳承中華文化的重要載體，在當代民族音樂中依然佔據重要地位。": "The tiqin is a traditional Chinese two-string bowed instrument of the huqin family. Its origin can be traced to Xinjiang and Central Asia, and it came into the Central Plains through cultural exchange along the Silk Road. During the Tang and Song it gradually became part of Han Chinese musical culture, and over several hundred years of improvement and innovation it produced many local styles. By the Ming and Qing it had become an important instrument of folk music and opera accompaniment, widely used in traditional performing arts such as Peking opera and kunqu. Its distinctive timbre can carry a high, piercing line and also a low, sinuous melody, and it is highly expressive. The tiqin is not only found all over China but has travelled with Chinese emigrants around the world, becoming an important vehicle for passing on Chinese culture, and it still holds an important place in contemporary Chinese music.",
  "提琴為中國弦鳴樂器，來源僅載粵樂竹提琴之材質：琴頸以硬木製成，常用酸枝或紫檀；共鳴箱取一段大型竹材，背板為竹節自然接合處並開音孔；面板不用蛇皮，而以桐木或棕櫚木製成。此名亦偶指四胡，但來源未述其材質；其餘琴弦、弓桿與弓毛等部件亦未載明。": "The tiqin is a Chinese chordophone, and the source states materials only for the bamboo tiqin of Cantonese music: the neck is of hardwood, usually suanzhi rosewood or red sandalwood; the resonator is a section of large bamboo, its back the natural joint of the bamboo nodes with a soundhole cut in it; the top is not snakeskin but paulownia or palm wood. The name also occasionally refers to the sihu, but the source does not describe its materials; nor does it record the strings, bow stick or bow hair.",
  "提琴為中國弦鳴樂器；粵樂竹提琴的琴頸以硬木製成，常用酸枝或紫檀；共鳴箱取一段大型竹材，背板為竹節自然接合處並開音孔；面板不用蛇皮，而以桐木或棕櫚木製成。此名亦偶指四胡。": "The violin is a Chinese stringed instrument. The neck of the Cantonese bamboo violin is made of hardwood, usually rosewood or rosewood. The resonance box is a large piece of bamboo, and the back is the natural joint of the bamboo knots with a sound hole. The top is not made of snakeskin, but made of paulownia or palm wood. This name also occasionally refers to Sihu.",
@@ -18,7 +25,9 @@
  "歐洲西北部（凱爾特地區）／愛爾蘭、蘇格蘭、威爾士、布列塔尼": "Northwest Europe (Celtic regions) / Ireland, Scotland, Wales, Brittany",
  "琴筒置於腿上，弓毛穿於兩弦間擦奏，左手按弦": "The piano tube is placed on the leg, the bow hair is passed between the two strings, and the left hand presses the strings.",
  "美國阿帕拉契亞": "Appalachia, USA",
+ "胡琴族": "Huqin family",
  "葛圖瓦賈姆琴": "Gottuvadyam",
  "阿帕拉契亞杜西莫琴": "Appalachian Dulcimer",
- "韓國｜單一地區／文化圈": "Korea | single region / culture area"
+ "韓國｜單一地區／文化圈": "Korea | single region / culture area",
+ "高胡": "Gaohu"
 }

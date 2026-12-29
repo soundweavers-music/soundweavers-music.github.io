@@ -28,12 +28,18 @@ youtube_ids: bnt4CSZVJy8 3Apy_qE59H8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pipa-history.webp" alt="琵琶——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琵琶起源有爭議，古代文本曾以琵琶泛稱秦至唐多種撥弦樂器。傳統敘事與劉細君有關，現代研究者 Laurence Picken、Shigeo Kishibe、John Myers 則主張非中國起源。梨形琵琶可能經中亞、犍陀羅、印度與絲路傳入，中國圖像見於晉代，隋唐流行，成為宮廷主樂，並傳入日本、韓國、越南。宋代後宮廷式微，轉為民間與文人樂器；明代以指彈取代撥子，增加品與拉長頸；清代至20世紀品數漸增，1920年代起改用24品十二平均律，1950年代金屬弦使音色更明亮。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pipa-timbre.webp" alt="琵琶——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琵琶音色清亮透徹，具有金屬質感與穿透力，特別是在高音區展現出璀璨的光澤。其音域寬廣，從低沉厚重的低音到尖銳明快的高音均有涉獵，音色層次豐富。由於琴體採用蛋形共鳴箱設計，音色既不失溫潤感，又帶有適度的亮度，能夠有效傳遞細微的音樂表情。彈撥時產生的音粒飽滿清晰，具有強烈的指向性和爆發力。與古箏的柔和飄然相比，琵琶音色更加剛健有力；與二胡的絲滑婉轉相異，琵琶的音色更具顆粒感與跳躍性。其獨特的輪指技法能營造出連綿如雨的音響效果，展現出東方弦樂器特有的魅力與表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pipa-material.webp" alt="琵琶——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 琵琶屬弦鳴樂器，琴身為木製梨形共鳴體；早期有相、品，明代在面板加裝竹製品，使品數增加；傳統弦為絲弦，20 世紀中葉改用金屬弦。
 
@@ -57,5 +63,7 @@ youtube_ids: bnt4CSZVJy8 3Apy_qE59H8
 ---
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pipa-technique.webp" alt="琵琶——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 琵琶屬弦鳴撥弦樂器，發聲靠手指或撥子彈撥琴弦；明代以後以手指彈撥為主流。持琴姿勢歷史上有橫抱與直抱，後者自清代漸成常見，部分地方樂派仍橫抱。初學可先認識梨形琴身、琴頸與品柱，練習撥弦發聲與手指位置。

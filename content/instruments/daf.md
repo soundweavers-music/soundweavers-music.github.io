@@ -28,16 +28,24 @@ youtube_ids: aoh3Q-HrlUw cWy0PeosPEg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/daf-history.webp" alt="達夫框鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 達夫框鼓的中古波斯名「達普」與維吾爾傳統手鼓名稱相近。公元前六至五世紀貝希斯敦銘文已見其形，薩珊時期（224–651年）用於諾魯茲節慶與宮廷音樂，並伴隨伊朗古典調式。框鼓經伊斯蘭文化傳入中世紀歐洲；十五世紀僅見於蘇菲儀式，十七世紀由奧斯曼再傳歐洲。印度則於中世紀隨波斯影響傳入，二十世紀中葉後成為民間與電影音樂常用樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/daf-timbre.webp" alt="達夫框鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 達夫的音色來自擊打薄鼓膜與框內金屬環。左手持鼓並擊打邊緣，右手擊打中央，手指併攏後突然彈放，可產生短促、尖銳而快速的聲音；鼓面與金屬環同時發聲，使節奏具有明顯的撞擊感。其音域以膜面振動與金屬環共鳴為主，音量與音色由擊打位置、手指彈放力度及金屬環配置控制。與同族框鼓相比，達夫因裝有金屬小環，除膜鳴外還有環片碰撞聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/daf-material.webp" alt="達夫框鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 達夫框鼓傳統為圓形木框，現代亦有金屬框；鼓框寬約45至50公分、深約5至7公分，木材可浸軟後繞熱金屬圓柱彎曲，兩端黏合。鼓面傳統用魚皮或山羊皮，中文資料亦列蟒皮、羊皮、牛皮，現代可用合成材料或塑料。金屬響片或鐵環裝於框上孔洞或內緣，以鉤或釘固定。其他部件未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/daf-technique.webp" alt="達夫框鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏達夫框鼓時，左手持鼓並敲擊鼓面邊緣，右手敲擊鼓面中央。右手手指可先貼靠相鄰手指，再突然彈開，發出快速、尖銳而響亮的聲音。初學可先練習左手穩定持鼓、右手擊中央與擊邊，再加入手指彈開動作。

@@ -28,16 +28,24 @@ youtube_ids: K-pko0vruGo VoDHP_fPOkc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jegog-history.webp" alt="傑歌克——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 傑歌克起源於印尼巴厘島，是本土甘美蘭音樂形式，傳統中心在西部詹布拉納。近年擴展至巴厘島其他地區，中部出現為遊客表演的團體；透過遊客與錄音引起國際興趣，日本、美國、德國有少數合奏。較小編制歷史較長；伴奏舞蹈時可加入鼓、鈸與小鑼。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jegog-timbre.webp" alt="傑歌克——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傑歌克以竹製體鳴鍵構成，鍵一端剖開、半管去除，另一端保留作共鳴，以木或橡膠槌敲擊。合奏音域約五個八度，最低音器可達六十赫茲，四音階近似屬七和弦；部分鍵成對微調，同音高相擊時產生拍音。音樂快速、響亮、節奏精確，旋律由多件竹鍵器合奏，高音器常奏交錯節奏型。與較小的竹鍵器 tingklik 相比，大型 jegog 以長竹管為鍵，需兩人蹲於琴上交替擊奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jegog-material.webp" alt="傑歌克——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 傑歌克樂器以竹製發聲體為主，琴鍵多取竹管，一端剖開並去除半截管壁，另一端保留作共鳴。竹鍵懸掛於木製框架上，演奏時以木製或橡膠製琴槌敲擊。另有較小的 Jegog tingklik，琴鍵為竹片，置於共鳴箱上方。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jegog-technique.webp" alt="傑歌克——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學者可先從較小的 jegog tingklik 練習，其竹片鍵置於共鳴箱上方，以木製或橡膠製 panggul 敲擊發聲。大型 jegog 因琴鍵長、槌重，需兩人蹲在頂部平台，交替敲擊鍵。undir 也需蹲在平台上演奏。合奏時，barangan 常以交替方式敲出快速旋律，kancil 與 suir 則演奏交錯的 kotekan 節奏型。

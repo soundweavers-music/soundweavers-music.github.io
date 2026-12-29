@@ -28,15 +28,23 @@ youtube_ids: mmJm91UPGfs 6iQUd3S0me4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shekere-history.webp" alt="謝科雷葫蘆鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 謝科雷葫蘆鈴源自約魯巴地區，起源於伊費王國，後在舊奧約帝國時期擴展，涵蓋奈及利亞、貝南與多哥。其後傳布至西非各地與拉丁美洲，成為多國民間音樂傳統的重要樂器，也用於部分流行音樂。在迦納稱 axatse，在拉丁美洲常稱 cabaça；古巴稱 chekeré 或 aggué，用於非洲裔古巴宗教與流行音樂，巴西稱 xequerê，另有較小的 afoxé。現代亦出現塑膠、碳纖維外殼與空手式手柄等變化。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shekere-timbre.webp" alt="謝科雷葫蘆鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 謝科雷葫蘆鈴音色明亮清脆，具有獨特的沙沙質感。其聲響由珠殼碰撞乾燥葫蘆產生，音域集中於中高頻，帶有明顯的節奏感和穿透力。樂器通過葫蘆腔體共鳴放大聲波，產生層次豐富的音響效果，既有清亮的高頻閃爍感，又不失溫潤的低頻基調。與沙鈴相比，謝科雷葫蘆鈴音色更為厚實飽滿；與鈴鼓相較，其音響更柔和自然，不顯尖銳。搖晃時音色連貫流暢，敲打手掌時則音粒明確清晰，兩種演奏方式呈現不同的聲學特性，賦予樂器豐富多變的表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shekere-material.webp" alt="謝科雷葫蘆鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 謝科雷葫蘆鈴傳統琴身多用藤葫蘆，經數月曬乾後去除果肉與種子，再擦洗並加上珠工與顏色；發聲體為串珠或貝殼編成的網，覆蓋於葫蘆外。現代材料另見塑膠或碳纖維外殼，珠網可用塑膠魚網搭配塑膠珠，亦見繩編繩網與手工串珠；巴西版本亦用小塑膠球。其他部件包括木製手柄，舊式為密封式木手柄，另有空手式手柄。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shekere-technique.webp" alt="謝科雷葫蘆鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 作為體鳴樂器，謝科雷葫蘆鈴的發聲來自珠網與葫蘆外殼撞擊或摩擦。演奏時可一手托住曬乾葫蘆，另一手握木柄，或手持木柄搖動樂器。基本順序先練搖，使珠網自然撞擊外殼；再練拍，以手掌拍打珠網，可處理較頻密而準確的節奏，但回音較短、悶音較多；最後練摩擦，以手指或手掌讓珠網與外殼摩擦，產生細緻緊密的聲音。初學宜分別控制手腕扭轉、手掌拍擊與摩擦力度，並注意通常只使用一個。

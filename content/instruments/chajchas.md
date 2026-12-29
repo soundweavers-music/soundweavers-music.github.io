@@ -27,16 +27,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chajchas.jpg/50
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chajchas-history.webp" alt="查查斯蹄鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 查查斯蹄鈴起源於安地斯中部，屬小型搖奏體鳴樂器。其發展與當地傳統儀式、祭典密切相關，以山羊或綿羊蹄殼串於彩色織物上，可成對佩戴於手腕或腳踝，在儀式舞蹈中搖動發聲。後來亦進入區域民俗音樂，常見於哥倫比亞、玻利維亞、秘魯、智利與厄瓜多等地，名稱亦與西班牙語「uñas」（蹄甲）相關。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chajchas-timbre.webp" alt="查查斯蹄鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 查查斯蹄鈴以乾燥蹄甲串成，成對佩戴於手腕或腳踝，搖動或踏步時蹄甲相互撞擊，發出短促、乾硬的節奏聲。與一般搖鈴相比，其發聲體為堅硬蹄甲，聲音較集中、較短，主要提供節奏點而非持續音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chajchas-material.webp" alt="查查斯蹄鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體由乾燥的山羊或綿羊蹄構成，也可能使用駱馬或羊駝蹄。這些蹄片以彩色布料串連，布料常具彈性，使樂器可作為腕部或踝部飾物佩戴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chajchas-technique.webp" alt="查查斯蹄鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將成對查查斯蹄鈴以彈性布帶套於手腕或腳踝，使乾蹄集中於同一處。演奏時以手臂搖動或腳踏步，讓乾蹄相互撞擊發聲。初學可先練習單側套戴與穩定搖動，再配合舞步成對使用。

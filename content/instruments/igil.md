@@ -28,16 +28,24 @@ Igil（伊吉勒馬頭琴）是蒙古與圖瓦的兩弦擦弦樂器，屬弦鳴�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/igil-history.webp" alt="伊吉勒馬頭琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Igil 為蒙古與圖瓦的擦弦樂器，在西蒙古稱 ikili，在蒙古語亦稱 Ikhel。在蒙古、布里亞特與卡爾梅克，傳統上每個遊牧家庭會在蒙古包內保留 Ikhel，並用於夜間伴奏《江格爾》史詩。圖瓦共產時期曾試圖「現代化」Igil，使其更接近歐洲大提琴，但今日多數圖瓦音樂家使用的樂器與演奏風格仍大致保留原始形式。與之相近的土耳其樂器 ıklığ 來自西部托羅斯山脈，由約魯克人演奏，正從沉寂中緩慢復興。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/igil-timbre.webp" alt="伊吉勒馬頭琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 伊吉勒為兩弦擦弦樂器，以弓摩擦傳統馬尾或尼龍弦發聲。演奏時琴身近直立，音箱置於膝上或抵住靴頂；左手以指甲或指尖觸弦而不壓向琴頸，且無品，右手以反手握弓。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/igil-material.webp" alt="伊吉勒馬頭琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為兩條弦。琴頸與魯特形共鳴箱通常以整塊松木或落葉松製成；共鳴箱頂面可能蒙皮或以薄木板覆蓋。琴弦與弓毛傳統上取馬尾毛，亦可用尼龍。琴頸上端、弦軸上方常雕馬頭。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/igil-technique.webp" alt="伊吉勒馬頭琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏伊吉勒馬頭琴時，琴身近乎直立，共鳴箱置於膝上，或抵住靴頂固定。發聲以弓擦弦，弓採反手握法。按弦以指甲或指尖觸弦，不將弦壓向琴頸，且琴無品。初學可先穩定持琴，再練習反手握弓與輕觸兩條平行弦，最後配合拉弓使弦振動發聲。

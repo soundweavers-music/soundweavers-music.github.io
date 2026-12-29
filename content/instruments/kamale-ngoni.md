@@ -28,16 +28,24 @@ youtube_ids: W0O_6kmUMws jWPYut-4t14
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kamale-ngoni-history.webp" alt="卡瑪萊恩貢尼——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 恩貢尼至少於1352年已存在，伊本·白圖泰在曼薩·穆薩宮廷見其存在；1620年代理查·約伯森提及獵人恩貢尼在甘比亞最常用。被奴役的曼德人被帶至北美後，恩貢尼被認為演變為班卓琴。卡瑪萊恩貢尼約1950與1960年代在馬利被稱由阿拉塔·布魯萊創製，後在瓦蘇魯流行，推動瓦蘇魯音樂在1970與1990年代興起；其前身獵人恩貢尼為六弦，卡瑪萊恩貢尼後增至八、十、十二、十四、十六、十八弦。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kamale-ngoni-timbre.webp" alt="卡瑪萊恩貢尼——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡瑪萊恩貢尼屬弦鳴樂器，以琴弦振動經蒙皮共鳴箱發聲，能奏出快速旋律。其音域約一個八度或略多，較傳統五聲音階的東索恩貢尼高四度。與曼丁科拉相比，科拉弦數更多、音域更寬且採自然音階調音；卡瑪萊恩貢尼則多採五聲音階，亦有例外使用七聲音階。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kamale-ngoni-material.webp" alt="卡瑪萊恩貢尼——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡瑪萊恩貢尼的琴身以木頭或葫蘆製成，蒙上乾動物皮，常見為山羊皮。其共鳴箱多用葫蘆，不同於傳統魯特琴式恩貢尼的木製琴身。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kamale-ngoni-technique.webp" alt="卡瑪萊恩貢尼——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡瑪萊恩貢尼為弦鳴樂器，可奏快速旋律。傳統調音多用五聲音階，亦有演奏者改用七聲音階。它較 donso ngoni 小，音高約高四度。初學可先依五聲音階調弦，再以快速旋律配合歌唱；在瓦蘇魯音樂中常與歌唱及 karagnan 同用。

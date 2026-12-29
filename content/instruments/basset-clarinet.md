@@ -28,16 +28,24 @@ youtube_ids: Z7fiYDqpY_I cCmQqG8xHD8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/basset-clarinet-history.webp" alt="巴塞單簧管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 最早現存巴塞單簧管可追溯至1770年，見於巴黎與倫敦博物館。約1788年，維也納宮廷樂器製造商西奧多·洛茲為安東·史塔特勒製作此器；1794年裡加音樂會節目單留有該器圖樣，1796年已見此名稱。莫扎特《單簧管五重奏》、《單簧管協奏曲》與歌劇《迪托的仁慈》皆與之相關。19世紀至20世紀初僅少量生產，多為演奏莫扎特；20世紀中期後因古樂演奏興趣而復興，現代作曲家加入創作，並出現可轉換普通單簧管的低音接駁筒。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/basset-clarinet-timbre.webp" alt="巴塞單簧管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴塞單簧管為氣鳴木管樂器，音色與一般單簧管無異。其管身較長並增設鍵位，使音域比普通單簧管向下延伸四或五個半音；記譜音域自低C或低B至C7，為四個八度。常見為A調移調樂器，另有C、降B與G調。不同喇叭口形式與朝向會影響聲音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/basset-clarinet-material.webp" alt="巴塞單簧管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴塞單簧管主要採用洋槐木或非洲黑木製造管身，具有優良的聲學特性。吹嘴通常由黃楊木或膠木製成，提供穩定的簧片支撐。簧片採用蘆葦材質，經過精心修整以適應樂器特性。按鍵機械系統由銀質或鍍銀黃銅製成，確保精密的音孔控制。軟木塞與皮革墊片用於密封各接合處，保證氣密性與音質穩定。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/basset-clarinet-technique.webp" alt="巴塞單簧管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

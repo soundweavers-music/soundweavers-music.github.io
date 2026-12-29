@@ -30,16 +30,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bulgarian_Tambu
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balkan-tambura-history.webp" alt="坦伯拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴爾幹坦伯拉琴作為民間弦樂器，分布於波士尼亞赫塞哥維納、保加利亞、克羅埃西亞、匈牙利、蒙特內哥羅、北馬其頓、塞爾維亞伏伊伏丁那及斯洛維尼亞等地。其發展出保加利亞與馬其頓兩型：前者琴身多由整塊木料鑿製，後者較多以木條拼合如魯特琴。指板過去曾使用法爾卡斯系統，現多改為西方十二音階排列。演奏方式亦由傳統最高弦奏旋律、其他弦作持續音，轉為在管弦樂團或合奏中以全弦演奏單線旋律。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balkan-tambura-timbre.webp" alt="坦伯拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 以撥片彈奏雙弦鋼弦，短音為下撥，長音以快速顫音維持；傳統獨奏或伴奏時高音弦奏旋律、其餘弦作持續音，樂團則用全弦奏單線旋律。音域依琴頸18至24品及調音決定，保加利亞型四組雙弦同度調音，馬其頓型兩組雙弦可加低組八度弦。琴身有浮動琴橋與金屬尾板；保加利亞型琴身較淺平，馬其頓型較圓碗狀。與曼陀林、巴格拉馬同用撥片，但坦伯拉琴以雙弦組與持續音奏法為主要特徵。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balkan-tambura-material.webp" alt="坦伯拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 坦伯拉琴使用成對配置的鋼弦，琴橋為浮動式，尾柱為金屬製。保加利亞型琴身常由整塊木材鑿製，馬其頓型琴身則多以木條拼成，類似魯特琴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balkan-tambura-technique.webp" alt="坦伯拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 以撥片彈奏，短音由上往下撥出，長音則用快速顫音維持。獨奏或伴奏時，可讓最高弦組奏旋律，其餘弦組作持續音；進入合奏或較現代用法時，則以全部弦組奏單線旋律。初學先練撥片方向、短音清晰度與顫音穩定度，再練習旋律與持續音的分層配合。

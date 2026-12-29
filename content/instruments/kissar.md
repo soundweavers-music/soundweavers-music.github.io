@@ -27,17 +27,25 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kissar.JPG/500p
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kissar-history.webp" alt="基薩爾里拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 基薩爾里拉琴起源於努比亞地區，是東非及中東古老樂器傳統的重要代表。這種里拉琴至今仍在埃及、蘇丹、厄立特里亞和衣索比亞等地廣泛使用，反映了努比亞文明悠久的音樂遺產。其獨特的設計融合了實用性與美學，琴身採用木製淺圓形碗體替代傳統烏龜殼，上覆羊皮音板，展現了不同地區樂器製作工藝的交流。
 
 基薩爾里拉琴的發展與努比亞地區的文化交融密切相關，吸收了古埃及、阿拉伯及東非的音樂元素。隨著時間推移，這種樂器的製作技術與演奏方式代代相傳，成為當地民間音樂的核心樂器。其傳播範圍涵蓋整個撒哈拉以南至中東的廣大區域，是跨越地域的文化連結象徵，至今仍在傳統音樂表演與日常生活中扮演重要角色。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kissar-timbre.webp" alt="基薩爾里拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 基薩爾里拉琴擁有溫潤而富有穿透力的音色，兼具明亮的高音與深沉的低音。其音域寬廣，從低沉的基音到清晰的高音均能表現。由於琴身採用淺圓形木碗與羊皮音板的設計，產生溫暖、略帶鼻音質感的共鳴，音色介於豎琴的清脆與琵琶的厚重之間。兩個音孔增強了中頻的共鳴效應，使聲音具有良好的投射力。演奏時弦聲與琴身木質共鳴交融，呈現出古樸而富有民族特色的音響效果，兼具抒情性與表現力，特別適合演奏細膩的旋律與即興段落。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kissar-material.webp" alt="基薩爾里拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 基薩爾里拉琴的發聲體為五條腸線；琴身不是傳統龜甲背板，而是淺圓形木製碗狀共鳴箱，面板覆羊皮，開兩個小圓音孔。琴臂穿過面板，呈扇形。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kissar-technique.webp" alt="基薩爾里拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴靠於肩上或置於身前。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

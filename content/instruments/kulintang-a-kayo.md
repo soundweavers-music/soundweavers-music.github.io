@@ -28,16 +28,24 @@ Kulintang a kayo 是菲律賓馬京達瑙人的木琴，屬體鳴樂器，字面
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-kayo-history.webp" alt="木質庫林塘琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木質庫林塘琴是菲律賓馬京達瑙人的木琴，傳統上為家庭自製樂器，用於室內自娛，並讓初學者先練習庫林塘曲目，再轉到完整金屬庫林塘組合演奏。其存在被視為早於中國金屬鑼傳入菲律賓，因而成為現代庫林塘的前身。此樂器少見，多保留於具有強烈庫林塘音樂傳承的家庭；直到近期，才進一步被納入木質庫林塘合奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-kayo-timbre.webp" alt="木質庫林塘琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木質庫林塘琴為體鳴樂器，聲音來自八塊調音木板受敲擊後的振動。木板以軟木製成，水平懸於軟墊木架上，音高與音域由這八塊調音板決定。不同於金屬 kulintang 的金屬發聲體，其音色差異主要來自木質發聲體與家用練習用途。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-kayo-material.webp" alt="木質庫林塘琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為八片手工雕刻的軟木條，材質為 bayug（Pterospermum 屬）或更可能為 tamnag（屬未詳）。木條水平懸掛於有墊的木製琴架（antangan）上。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-kayo-technique.webp" alt="木質庫林塘琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木質庫林塘琴的基本操作，是先將八塊調音木板水平懸掛於軟墊木製 antangan 琴架上。初學者可在此木琴上練習庫林塘曲目，熟悉旋律與演奏順序後，再轉至完整金屬庫林塘組合演奏。若用於木製庫林塘合奏，則依合奏編制參與演奏。

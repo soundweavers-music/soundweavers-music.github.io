@@ -44,6 +44,8 @@
 
 **樓梯與溜滑梯。** 轉音是走樓梯，每一階都要踩到；滑音是溜滑梯，中間不停。你不可能用溜滑梯的方式走樓梯——腳不落地，就沒有階。反過來，該滑的地方你硬要一階一階，聽起來會很硬。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch37-s04.webp" alt="裝飾音的藝術：轉音、滑音與顫音 (Vibrato) 的技術拆解－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **吉他揉弦。** 吉他手讓音微微上下，不是抖手腕，是用手指把弦的張力來回改變。同一條弦、同一個音，只是張力在動。顫音就是聲帶的揉弦：動的是張力，不是喉嚨的位置。
 
 **鐘擺。** 你推一下，它自己擺；你一直扶著它，它反而擺不勻。顫音也一樣，你放手它才均勻。這也是為什麼「越用力抖」聽起來越假。
@@ -111,3 +113,5 @@
 - **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/)。一般歌唱者的顫音速率大約落在每秒 5–7 次；速率與幅度是兩個獨立的參數。
 - **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。經過訓練，顫音的速率與幅度都會改變——它不是固定的天賦。
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。彈唇、哼鳴、吸管發聲為什麼能讓聲帶在較低壓力下工作；這是練直音與穩定氣流的基礎。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch37-s07.webp" alt="裝飾音的藝術：轉音、滑音與顫音 (Vibrato) 的技術拆解－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

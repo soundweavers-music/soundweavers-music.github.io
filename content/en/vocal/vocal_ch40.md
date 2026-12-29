@@ -36,6 +36,8 @@ Support deserves a clear word here as well: support is not a fixed action, and d
 
 **Filling the tank.** Nobody drives until the tank is dry, and nobody fills until it overflows. You top up while there is still fuel, to enough. Breathing is like that: small and often beats big and rare. Filling to the brim is overfilling the tank, and the first line gets spluttered.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch40-s04.webp" alt="Designing the Breath Points of a Phrase: Making Breathing Part of the Emotional Tension — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Punctuation.** A full stop is a normal breath, a comma is a sneaked breath, a dash is a suspension. If you paused for three seconds at every comma in a piece of writing, it would fall apart. Lyrics are the same: breath points are punctuation, not paragraphs.
 
 **Drawing a bow.** Can you pull a bow further once it is at the end of its travel? No. Leave a little room and the next stroke draws smoothly. Emptying all the air at the end of a line is pulling the bow to the limit; the next line can only be wrenched.

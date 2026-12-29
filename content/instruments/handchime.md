@@ -28,16 +28,24 @@ youtube_ids: OcQdGIuzwqI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handchime-history.webp" alt="棒鐘——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 棒鐘最初作為手鈴學習者的訓練工具，因較便宜、輕便、耐用，進入學校、教會青年合唱團與長者團體。其設計源自東南亞竹製樂器，經多位美國發明者改良；1982年Malmark生產首批現代棒鐘。2018年美國有三家製造商：Malmark、Schulmerich、Suzuki。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handchime-timbre.webp" alt="棒鐘——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 棒鐘以手持搖動，使外置擊槌敲擊調音方形管發聲；其發聲方式與手鈴相近，但樂器本體為方形管，並配有外部擊槌。手鈴技法多可應用於棒鐘，惟部分技法較難或無法使用。樂譜上以菱形音符標示，有別於手鈴的橢圓形音符。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handchime-material.webp" alt="棒鐘——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：棒鐘的發聲體為調音方形管，並配有外部敲擊裝置；其設計最初源自東南亞的竹製樂器。相較於手鈴，棒鐘較輕便。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handchime-technique.webp" alt="棒鐘——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 棒鐘以手持握，屬小型體鳴樂器，靠管外擊槌敲動發聲。初學可先練習像手鈴般用手搖奏或敲奏，再應用多數手鈴技巧；六鈴同持較困難，槌擊則不可。課堂教學時，學生各自負責指定音，不齊奏，藉此認識樂理、樂器責任與團隊合作。

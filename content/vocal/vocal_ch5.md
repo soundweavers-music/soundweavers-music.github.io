@@ -46,6 +46,8 @@
 
 **三間房間與一扇門。** 三個空間靠同一條走廊連著，門在脖子和下巴。門半關著，你站在哪一間都聽不到聲音。你要做的不是把喇叭開大，是去把門拉開。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch05-s04.webp" alt="身體的共振地圖：解鎖肩頸與下巴的緊繃（唱歌時的正確姿勢與放鬆技巧）－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **看儀表板開車。** 「聲音要靠前」「要打到面罩」這些話，等於叫你憑引擎聲判斷車況。手放胸口、手碰鼻樑，就是儀表板：震動在哪裡，數字就在哪裡。
 
 **窗戶全開，窗簾卻拉著。** 嘴巴張很大、裡面卻悶，就是這個畫面。真正的開在口腔後方，你從外面看不到，只能用聲音與震動感判斷。
@@ -116,3 +118,5 @@
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」對應的是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測，是「亮」的來源之一。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略不同，重點是找到自己站得穩又能呼吸的版本。[PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch05-s07.webp" alt="身體的共振地圖：解鎖肩頸與下巴的緊繃（唱歌時的正確姿勢與放鬆技巧）－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

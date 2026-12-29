@@ -40,6 +40,8 @@ None of the three onsets is the correct one. The hard onset is useful on a stron
 
 **Pushing a door.** The door is the vocal folds, the push is the air. Push before the door opens and the door is knocked open and may bounce back: a hard onset. Push a door that was never properly closed and your push disperses through the gap: a soft onset. Hand on the door, door opening at the same moment: a balanced onset. All three open the door; they differ in the order.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch17-s04.webp" alt="Fine Control of the Breath: Getting the Onset and the Release Exactly Right — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Filling a cup.** To fill a cup you set the cup down and then turn the tap on; you don't turn the tap on and then bring the cup over, or it splashes. A soft onset is turning the tap on first: the air has already been flowing for a moment when the cup (the vocal folds) arrives.
 
 **Stopping at a red light.** A good driver brakes gradually and glides to a stop right at the line. A bad driver slams the brake at the line and the passengers lurch forward. A fading release is the good driver: the air eases off and the sound slides away to nothing. Shutting the mouth abruptly is the bad driver, and the feeling gets thrown forward.
@@ -118,3 +120,5 @@ Next chapter takes the instant switch between loud and soft: how to drop from lo
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Modal voice and falsetto are two closure states of the same vocal folds; a release that passes through the passaggio shows a handover between them. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
 - **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* Vocal fry is vibration at low tension and low pressure, often used to reset an onset that is too tight. [PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/).
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. With resistance added behind the mouth, the vocal folds can start vibrating at lower pressure, which makes the onset easier. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch17-s07.webp" alt="Fine Control of the Breath: Getting the Onset and the Release Exactly Right — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

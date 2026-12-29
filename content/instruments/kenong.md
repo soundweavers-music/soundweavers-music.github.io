@@ -28,16 +28,24 @@ youtube_ids: 0WciFUIoiuQ 24fNVI6ZRPo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kenong-history.webp" alt="克農鑼——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克農鑼為甘美蘭音樂中的鑼類樂器。多數甘美蘭樂器源自印尼爪哇，並傳布至東南亞。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kenong-timbre.webp" alt="克農鑼——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克農鑼屬體鳴樂器，側放於箱架。其槌較bonang所用者高，聲音因音色突出而易辨。與bonang、kempyang、ketuk同為架置鑼相比，克農鑼通常體積較大，但音高明顯較高。成套克農鑼依斯倫德羅（slendro）與佩洛格（pelog）調音系統配置不同音高，在甘美蘭的節拍標記結構中標示比戈南（gongan）更小的段落。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kenong-material.webp" alt="克農鑼——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克農鑼主體採用青銅或黃銅等金屬材料鑄造而成，具有優良的共鳴性能。鑼身表面經過精心打磨，以獲得最佳音響效果。槌頭通常採用木質材料製作，比邦鑼槌更高更厚重，以產生強烈有力的音色。木槌表面有時包裹皮革或棉布材料，以調節音色的柔和度，同時保持明亮響亮的音質特徵。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kenong-technique.webp" alt="克農鑼——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克農鑼橫置於框架（rancak），通常一至兩面排成線或弧，圍繞演奏者。演奏以克農槌敲擊，槌較波囊（bonang）槌高。初學先認清它在甘美蘭節拍結構中的位置：於大鑼間隔（gongan）內標記較小段落，每次敲擊間隔稱克農間隔（nongan）；快速短結構約一秒，慢速度層次（irama）的長樂曲可達數分鐘。通常每音一面，缺音可替代；有時與肯皮揚（kempyang）、肯圖克（ketuk）由同一人演奏。

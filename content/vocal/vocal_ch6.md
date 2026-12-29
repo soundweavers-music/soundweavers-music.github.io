@@ -44,6 +44,8 @@
 
 **氣球的出氣口。** 手指捏太鬆，氣全漏掉；捏太死，一放就爆衝。中間那個「有一點阻力但不鎖死」的力道就是目標。失真的地方是：聲帶不是用手指控制的，你是用氣流與放鬆讓它自己協調。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch06-s04.webp" alt="聲音的源頭：簡單認識聲帶閉合 (為何會破音或漏氣？基礎的彈唇音練習)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **跳繩。** 手轉太快、腳跟不上，就絆倒；手轉太慢，繩子會落地。破音就是手和腳沒對上，不是繩子壞了。
 
 **吹泡泡。** 泡泡棒的口徑固定，你吹太快泡泡會破，吹太慢冒不出來。同一個口徑，差別只在氣送得多快。
@@ -112,3 +114,5 @@
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 彈唇、哼鳴、吸管為什麼有效：口腔後方增加阻力，聲帶可用較低的壓力振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 換音高時的「翻掉」是閉合方式的切換，不是換一條聲帶。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
 - **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管與共鳴管發聲對聲道與聲門功能的影響，和彈唇是同一類練習。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch06-s07.webp" alt="聲音的源頭：簡單認識聲帶閉合 (為何會破音或漏氣？基礎的彈唇音練習)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

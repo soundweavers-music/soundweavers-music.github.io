@@ -28,16 +28,24 @@ youtube_ids: jo6E56_eBbE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombo-leg-ero-history.webp" alt="邦博鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 邦博鼓為阿根廷鼓，源自舊歐洲軍鼓，沿用鼓圈與皮繩調緊鼓面的結構。為與類似大鼓區分，稱legüero。其後成為阿根廷民俗音樂的重要元素，見於尚巴、恰卡雷拉等類型，並由Los Chalchaleros、Tremor、Los Fronterizos、Carlos Rivero、Soledad Pastorutti、Mercedes Sosa等音樂家推廣。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombo-leg-ero-timbre.webp" alt="邦博鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 邦博鼓因鼓皮保留獸毛，並由掏空樹幹共鳴，音色低沉而暗啞，音域偏低。演奏者以軟頭槌與木棒交替敲擊鼓面與木框，鼓面多為雙面，由皮圈與皮繩張緊。它不同於相似大型鼓之處，在於毛面鼓皮與槌棒並用的敲法，使其兼具低音與節奏功能；音量控制方式未見記載。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombo-leg-ero-material.webp" alt="邦博鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身以掏空原木製成，內部經刮鑿；發聲體為雙面鼓皮，取山羊、牛、羊或原駝皮，毛留皮上。緊繃部件有箍、皮條與環，其中皮條為皮革。演奏用軟頭槌與鼓棒，其材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombo-leg-ero-technique.webp" alt="邦博鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將鼓懸掛於身體側面，一手搭在鼓身上方，由上往下擊鼓面，同時也可從正面敲擊。兩手分別持軟頭槌與鼓棒，輪替敲擊鼓面與木製鼓框。初學可先固定懸掛位置，再練習兩手分工，使鼓面與鼓框的擊打交替穩定。

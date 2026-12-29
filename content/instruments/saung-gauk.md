@@ -28,15 +28,23 @@ youtube_ids: 6bgmCdigVNU SyPBc4Sk9Xk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saung-gauk-history.webp" alt="緬甸豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Saung Gauk屬弦鳴樂器，Hornbostel–Sachs編號322.11。其拱形豎琴傳統可能經印度自美索不達米亞傳入緬甸；約六世紀中葉斯里乞瑟拉王朝巴布瓦吉佛塔浮雕已有約五弦拱形豎琴，同期中國史籍記驃人樂工演奏。阿瓦王朝形成十一弦內彎拱形；貢榜王朝因暹羅宮廷樂人帶來新形式，Myawaddy Mingyi U Sa增至十三弦並建立Yodaya類型。十八世紀傳入清朝宮廷，1788年起作為貢品演奏。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saung-gauk-timbre.webp" alt="緬甸豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 緬甸豎琴音色溫潤優雅，具有獨特的金屬質感與清澈透明的音質。高音區明亮清脆，具有玲瓏悅耳的特點；中音區溫暖飽滿，富有表現力；低音區則沉穩深邃，富有共鳴感。其音域寬廣，跨越三個八度以上。豎琴採用馬尾弦與共鳴木箱，弦振動時與箱體產生共振，形成溫潤而富有民族特色的共鳴效果。與西方豎琴相比，緬甸豎琴音色更為溫和內斂，帶有東方神韻；與同為東南亞樂器的泰國豎琴相近，卻更顯深沉。其音響層次豐富，既能表現細膩優雅的獨奏，亦適合與其他樂器交織出溫暖和諧的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saung-gauk-material.webp" alt="緬甸豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 緬甸豎琴 Saung Gauk 屬弦鳴樂器，發聲靠撥弦。琴身頂面覆鹿皮並髹紅漆，開四個圓音孔；琴頸由樹根雕成，沙樹的彎根可提升張力。弦為絲或尼龍，弦端飾紅棉流蘇。琴身與琴架飾雲母、玻璃、鍍金及紅黑漆，頸端作菩提樹葉形裝飾。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saung-gauk-technique.webp" alt="緬甸豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者坐於地面，琴身置於膝上，拱形琴頸在左側。右手自外側撥弦，左手按弦制音，使音清晰並產生斷音；需要止音時，以左拇指指甲自內側壓弦增加張力。調音傳統上靠扭轉調整弦綁，新琴可用調音栓。演奏常伴隨歌手，歌手以鈴與拍板控制速度，琴聲配合歌聲。學習時可先掌握持琴、撥弦、左手制音與調音順序，再練習傳統調音與指法。

@@ -28,16 +28,24 @@ youtube_ids: TjX2REPthNA 8t1itGJ8Zpc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cithara-history.webp" alt="奇薩拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 奇薩拉琴源於愛琴海青銅時代的天鵝頸里拉，為職業樂手使用的七弦里拉。它伴奏舞蹈、史詩吟誦、狂詩曲、頌歌與抒情歌，也獨奏於宴會、競技與技藝考驗；亞里斯多德視其為娛樂而非教育。Phrynnis最早在雅典演奏並勝泛雅典娜節，所奏或為Melanippides創製的十二弦新器。中世紀cythara泛稱里拉與魯特類弦樂器，現代希臘語kithara則指吉他。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cithara-timbre.webp" alt="奇薩拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 以硬皮質撥子彈撥七弦，木製深共鳴箱與兩塊共鳴板產生共鳴；左手伸直按抑不需要的弦，以控制餘音。與較簡易里拉相比，奇薩拉為專業演奏者所用，弦數通常七，偶有更多，適合舞蹈、史詩吟誦等場合。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cithara-material.webp" alt="奇薩拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 奇薩拉琴的琴身為深木製共鳴箱，由兩塊平或微拱的共鳴板與等寬側板構成；發聲體為弦，上端結於橫樑、套環或纏於弦軸，下端經平橋固定於尾板，或橋與尾板合一。撥弦用乾皮革製的硬撥。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cithara-technique.webp" alt="奇薩拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時，右手持乾燥皮革製成的硬撥，肘部伸展、手掌內彎，以撥弦發聲。左手伸直手指，按壓不需發聲的弦以止音。初學重點在於掌握撥弦與止音的配合，使七根弦能清楚發聲。

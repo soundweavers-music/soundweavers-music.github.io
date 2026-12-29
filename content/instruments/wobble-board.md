@@ -23,15 +23,23 @@ youtube_ids: lofgud4wLLo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/wobble-board-history.webp" alt="搖晃板——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 搖晃板由澳洲音樂家與藝術家 Rolf Harris 發明並普及，亦見於其歌曲「Tie Me Kangaroo Down, Sport」。Harris 2001 年受訪稱，1959 年準備為魔術師 Robert Harbin 繪像時，因硬板上油彩未乾，靠石蠟加熱器烘烤，燙手後以手掌夾板搖動，偶然發現其聲音。1970 年代曾有官方 Rolf Harris 搖晃板販售，但多數由演奏者自製；大型有彈性薄片皆可即興使用。兩件 Harris 捐贈搖晃板曾入藏澳洲國家博物館，2013 年因他涉猥褻攻擊逮捕後移除。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/wobble-board-timbre.webp" alt="搖晃板——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 搖晃板發出的聲音具有獨特的低頻「嗚嗚」音，音色沉著而富有共鳴感，帶有明顯的原始與民族特色。其音域主要集中在低至中低音域，音量雖不突出卻充滿穿透力。當雙手快速彈動木板時，木材本身會產生自然共鳴，形成富有韻律感的波動音效。這種音響特徵類似於風吹過山谷的低鳴聲，介於打擊樂器的乾脆與風樂器的悠揚之間。相比鼓類樂器的清晰敲擊聲，搖晃板更具流動性；比起其他弦樂器，其音色更加厚重原始。這種獨特的聲學特性使其成為營造氛圍的理想樂器，尤其適合表現自然與荒野的意象。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/wobble-board-material.webp" alt="搖晃板——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 搖晃板主體為硬板（美國與澳洲稱Masonite），哈里斯首件為2英尺乘3英尺、十分之一英寸厚硬板，短邊中央有凹陷以便手掌支撐。他認為調質硬板效果最佳，也可用薄中密度纖維板，過厚則難以彈跳。任何大型、具彈性且柔軟的片材皆可臨時使用。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/wobble-board-technique.webp" alt="搖晃板——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏搖晃板時，雙手沿長邊握住板緣，將板向外甩動，發出呼呼聲；持板角度與甩動方式會改變音色。初學者可將板夾在兩手掌之間彈跳，而非用手指抓握；板短邊中央有淺凹，寬約手掌、深約四分之一英寸，可防止滑手。練習時每第二拍加重，不要每拍都彈。薄硬板或薄中密度纖維板較易彈跳，過厚則難操作。

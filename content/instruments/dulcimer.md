@@ -28,16 +28,24 @@ youtube_ids: QN3KWbpBsvg mewXe8K_iws
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dulcimer-history.webp" alt="德西馬琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 原指梯形齊特琴，多弦以手持小槌敲擊，變體見於歐洲、中東、亞洲等地。19世紀美國阿帕拉契地區擊弦德西馬琴罕見，德西馬琴一詞因詹姆士王聖經而熟悉，轉指三或四弦有品樂器，通常置於腿上撥奏。20世紀出現多種衍生型，包括加班卓琴式共鳴膜的班卓德西馬琴、加內嵌錐形共鳴器的共鳴德西馬琴、直立用弓拉奏的弓弦德西馬琴，以及用拾音器放大的電聲德西馬琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dulcimer-timbre.webp" alt="德西馬琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 德西馬琴一名涵蓋兩族弦鳴樂器：一為梯形多弦琴，以手持小槌敲擊；另一為美國阿帕拉契地區的三或四弦有品琴，置於膝上撥奏。前者以多弦敲擊發聲，後者以少量弦撥奏發聲，並有加入共鳴膜、圓錐共鳴器、弓拉或拾音器放大的衍生形式。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dulcimer-material.webp" alt="德西馬琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：德西馬琴為弦鳴樂器，有以手持槌擊弦的梯形齊特琴式，以及三或四弦、帶品、放於膝上撥奏的阿帕拉契亞式；另有共鳴膜、內嵌圓錐共鳴器、弓拉式、拾音器等變體。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dulcimer-technique.webp" alt="德西馬琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 德西馬琴的演奏方式依類型而異。敲擊式德西馬琴多置於身前，手持小槌敲擊弦線發聲。阿帕拉契山德西馬琴通常放在腿上，以掃弦方式彈奏。弓奏式則直立持琴，以弓拉弦。初學時應先確認樂器類型，再選擇對應的持琴與發聲方式。

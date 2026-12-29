@@ -27,16 +27,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Left_femur_of_e
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bones-history.webp" alt="樂骨——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 骨頭響板屬體鳴樂器，Hornbostel–Sachs編號111.11。原為動物肋骨或小腿骨，後常見木製棒與湯匙。其技法可能經愛爾蘭及其他歐洲移民傳入美國，歷史可追溯至古代中國、埃及、希臘與羅馬。19世紀它出現在吟遊詩人表演，並進入愛爾蘭、蘇格蘭傳統音樂、藍調、藍草、柴迪科、法裔加拿大音樂與新斯科細亞開普布頓音樂。愛爾蘭多單手演奏，北美多雙手；演奏者包括1902至1974年的Brother Bones等。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bones-timbre.webp" alt="樂骨——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 骨頭響板以兩片骨板或木片相互敲擊發聲，聲音短促、尖銳，呈連續點擊；鬆動肋骨的敲擊比柴迪科洗衣板或摩擦板更銳利。演奏者以手腕擺動讓骨片因慣性相碰，可產生三連擊或雙連擊，雙手各持一對時節奏變化較多。愛爾蘭傳統多單手演奏，北美常見雙手，影響斷句；其功能近似班卓琴滾奏的細分伴奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bones-material.webp" alt="樂骨——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 骨頭響板原始形式使用一對動物骨頭，常見取大肋骨與下肢骨；亦可使用木頭或類似材質，現代更常見木製骨形棍。美國另有以金屬湯匙代替的演奏方式。骨片或木料也可切成平直片狀使用。其發聲體即兩片相互敲擊的骨、木或金屬片，分類為體鳴，編號111.11，地區見於歐洲與北美。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bones-technique.webp" alt="樂骨——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 骨頭響板屬體鳴樂器，Hornbostel–Sachs 編號111.11，見於歐洲與北美。演奏者取約12至18公分、略彎或扁平的一對骨片、木棒或湯匙，凸面相對夾於指間。一手法將骨片置於中指兩側，約三分之二沿掌心，其餘露出指背；手呈鬆拳，靠近無名指的一片由無名指尖輕壓固定，另一片由食指與中指形成鉸鏈，靠手腕前後擺動互擊。關鍵是不用手指強迫相碰，而讓慣性完成敲擊；先練三連擊，再以輕壓抑制第三聲成雙連擊，熟練後組合節奏，也可雙手各持一對。

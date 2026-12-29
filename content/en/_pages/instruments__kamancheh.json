@@ -1,8 +1,13 @@
 {
+ "一弦日本式琴（Japanese fiddle）": "Japanese fiddle",
  "卡曼賈": "Kamancheh",
  "卡曼賈,Kamancheh,弦樂器,中東／伊朗,樂器教學,世界樂器,樂器介紹": "Kamancheh,Kamancheh,Chordophones,Middle East / Iran,instrument teaching,world instruments,instrument introduction",
  "卡曼賈,Kamancheh,弦樂器,中東／伊朗（波斯）,樂器教學,世界樂器,樂器介紹": "Kamancheh,Kamancheh,Chordophones,Middle East / Iran (Persia),instrument teaching,world instruments,instrument introduction",
  "卡曼賈,Kamancheh,弦樂器,亞洲／歐洲／中東／全球,樂器教學,世界樂器,樂器介紹": "Kamancheh,Kamancheh,Chordophones,Asia / Europe / Middle East / worldwide,instrument teaching,world instruments,instrument introduction",
+ "卡曼賈——教學與演奏水彩插圖": "Kamancheh — Technique watercolor illustration",
+ "卡曼賈——樂器材質水彩插圖": "Kamancheh — Materials watercolor illustration",
+ "卡曼賈——歷史背景水彩插圖": "Kamancheh — History watercolor illustration",
+ "卡曼賈——音色描述水彩插圖": "Kamancheh — Timbre watercolor illustration",
  "卡曼賈以可變張力弓拉奏，傳統三絲弦、現代四金屬弦，共鳴箱通常覆以皮膜，通常調音同小提琴。來源未提供其音域與音量控制方式。與土耳其凱曼恰相比，後者結構與聲音顯著不同；與土耳其南瓜形凱曼恰則僅略有差異。": "The kamancheh is bowed with a variable-tension bow; traditionally it has three silk strings and today four metal ones, the resonator is usually covered with a skin, and it is usually tuned like the violin. The source does not give its range or how its volume is controlled. Against the Turkish kemençe, the latter differs markedly in construction and sound; against the Turkish gourd-shaped kabak kemane there is only a slight difference.",
  "卡曼賈以可變張力弓拉奏，傳統三絲弦、現代四金屬弦，共鳴箱通常覆以皮膜，通常調音同小提琴。與土耳其凱曼恰相比，後者結構與聲音顯著不同；與土耳其南瓜形凱曼恰則僅略有差異。": "The kamanja is played with a variable tension bow, with traditional three-wire strings and modern four-metal strings. The resonance box is usually covered with a membrane and is usually tuned like a violin. Compared with the Turkish Caimancha, the latter's structure and sound are significantly different; and the Turkish pumpkin-shaped Caimancha is only slightly different.",
  "卡曼賈是伊朗弓弦樂器，用於波斯、亞塞拜然、亞美尼亞、庫爾德、喬治亞、土庫曼與烏茲別克音樂。它有長頸與指板、琴頭置有四根弦軸，下部為葫蘆或木製碗形共鳴箱，蒙以羊、山羊或魚皮膜，底部有尖腳支撐。演奏者坐姿持琴如大提琴，以可變張力弓拉奏四根金屬弦，通常調音與普通小提琴相同。它屬弦鳴樂器，霍恩博斯特尔-薩克斯編號321.311": "The kamancheh is an Iranian bowed instrument, used in Persian, Azerbaijani, Armenian, Kurdish, Georgian, Turkmen and Uzbek music. It has a long neck and fingerboard, a head carrying four tuning pegs, and below, a gourd or wooden bowl-shaped resonator covered with sheep, goat or fish skin, with a spike at the bottom for support. The player sits and holds it like a cello, bowing its four metal strings with a variable-tension bow; the tuning is usually the same as the ordinary violin. It is a chordophone, Hornbostel-Sachs number 321.311",
@@ -20,5 +25,9 @@
  "大提琴": "Cello",
  "弦鳴｜321.311-7": "Chordophone | 321.311-7",
  "椰胡": "Yehu",
- "演奏者坐姿持琴，琴身如大提琴般立於身前，底部突出的支腳可抵於膝或大腿。先將琴弦調至與小提琴相同的定弦，再以張力可調的弓摩擦琴弦發聲。初學可先穩定琴身與運弓，讓弓接觸弦後再拉奏。": "The player sits and holds the instrument with its body upright in front, as with a cello, the spike at the bottom resting against the knee or thigh. First tune the strings to the same tuning as the violin, then sound them by rubbing with a bow of adjustable tension. A beginner can first steady the body and the bowing arm, letting the bow meet the string before drawing it."
+ "歐洲／瑞典": "Europe / Sweden",
+ "演奏者坐姿持琴，琴身如大提琴般立於身前，底部突出的支腳可抵於膝或大腿。先將琴弦調至與小提琴相同的定弦，再以張力可調的弓摩擦琴弦發聲。初學可先穩定琴身與運弓，讓弓接觸弦後再拉奏。": "The player sits and holds the instrument with its body upright in front, as with a cello, the spike at the bottom resting against the knee or thigh. First tune the strings to the same tuning as the violin, then sound them by rubbing with a bow of adjustable tension. A beginner can first steady the body and the bowing arm, letting the bow meet the string before drawing it.",
+ "薩朗吉琴": "Sarangi",
+ "豬膀胱提琴": "Bladder fiddle",
+ "鍵鈕弓琴": "Nyckelharpa"
 }

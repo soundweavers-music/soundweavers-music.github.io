@@ -28,17 +28,25 @@ youtube_ids: jTbixoiTT64 ytHV9pM6IPA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rattle-percussion-instrument-history.webp" alt="搖鈴（打擊樂器）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 搖鈴在古埃及葬禮儀式中具有重要地位，早期多為卵形陶製，象徵死後重生，並被視為神聖器物，成為叉鈴的前身。前王朝與古王國時期，搖鈴逐漸加上握柄，形狀與材質也轉為籃材、木材與石材。在美洲原住民文化中，搖鈴常用於薩滿儀式與舞蹈，其圖飾被認為連結部落神聖事物；烏鴉搖鈴則象徵權力，在舞蹈中顯示酋長地位與世襲使用權。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rattle-percussion-instrument-timbre.webp" alt="搖鈴（打擊樂器）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 搖鈴具有清脆、明亮的音色特徵，帶有輕快而富有穿透力的質感。其音域集中在中高頻區域，能有效穿過樂隊音樂。搖鈴的共鳴方式獨特——內部的珠粒或金屬片相互碰撞產生聲響，形成持續而略帶顆粒感的音效，音色帶有些許乾淨的「沙沙」質地。
 
 相比於鼓類樂器的厚實低沉，搖鈴音色更輕盈；相比於鈴鼓的清亮，搖鈴更具層次感與複雜性。其音響特徵因內部填充物不同而異——米粒或沙粒填充的搖鈴音色柔和溫潤，而金屬珠粒填充的則更加尖銳明亮。搖鈴在節奏樂隊中提供輕快的律動感，特別適合恰恰舞與拉丁音樂風格。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rattle-percussion-instrument-material.webp" alt="搖鈴（打擊樂器）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 搖鈴的材質依文化與用途而異。古埃及早期卵形搖鈴以陶製成，後期出現籃材、木材與石材。另有蛋形塑料搖鈴，內裝鋼珠，靠搖動使發聲部件相互撞擊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rattle-percussion-instrument-technique.webp" alt="搖鈴（打擊樂器）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

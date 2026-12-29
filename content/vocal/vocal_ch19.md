@@ -58,6 +58,8 @@
 
 **橡皮筋。** 同一條橡皮筋，放鬆時又粗又軟，撥一下聲音低；拉長之後變細變緊，撥一下聲音高。聲帶就是這樣：拉長拉薄（CT）頻率上升，放鬆變厚（TA）頻率下降。橡皮筋不會變成兩條，聲帶也不會。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch19-s04.webp" alt="聲帶解剖學：甲杓肌 (TA) 與環甲肌 (CT) 的連動機制－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **接力賽的交接棒。** 跑者在接力區必須速度相近，棒才交得順。前一棒（TA）跑太慢、後一棒（CT）已經起跑，棒就掉在地上，那就是破音。你練滑音，練的其實是那十公尺的交接區。
 
 **手煞車沒放就踩油門。** 很多人的高音是這樣唱出來的：油門（氣）踩到底，手煞車（TA 的張力）卻還拉著。車子會動，但引擎聲很大、速度上不去，久了還會壞。你要做的是先放手煞車，再加油。
@@ -128,3 +130,5 @@
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 聲帶的閉合有兩種穩定狀態，換聲區是兩種狀態交接的地方。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
 - **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* 胸聲、混聲、假聲在聲學與氣動參數上可以區分，但界線是連續的。[PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加，那是代償。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch19-s07.webp" alt="聲帶解剖學：甲杓肌 (TA) 與環甲肌 (CT) 的連動機制－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -321,11 +321,15 @@ Release 決定壓縮器「訊號低於 Threshold 後，多快停止壓縮」。�
 - [ ] 讀完「五、不同類型的壓縮器：VCA、FET、Optical、Vari-Mu」與「六、不同樂器的實務壓縮設定」，我能說出 VCA、FET、Optical、Vari-Mu 四種類型的聲音特性差異，並針對至少一種樂器說出實務設定的思路。
 - [ ] 讀完「七、常見錯誤與解決方案」與「八、聽覺訓練——練習聽出壓縮的痕跡」，我能列出至少兩個常見錯誤與對應解法，並完成一次章節的聽覺訓練，寫下我聽到的壓縮痕跡。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s09.webp" alt="壓縮器 (Compressor)：動態控制原理與聽覺訓練－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 九、結語：壓縮器是你的聲音雕刻師
 
 壓縮器是聲音工程中最強大的工具之一，也是最容易被誤用的工具。學習壓縮器的正確心態是：**以最小的壓縮量，達到最佳的聽覺效果。** 過度的壓縮不會讓你的混音聽起來更專業，反而會讓它失去生命力與動態感。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s10.webp" alt="壓縮器 (Compressor)：動態控制原理與聽覺訓練－九、結語：壓縮器是你的聲音雕刻師（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 最後送給各位一個黃金原則：**關掉螢幕，打開耳朵。** 當你不再依賴視覺指針和波形，而是真正用耳朵去感受壓縮器對聲音的影響時，你就從一個「操作員」蛻變成了一個真正的「聲音工程師」。
 
@@ -338,5 +342,7 @@ Release 決定壓縮器「訊號低於 Threshold 後，多快停止壓縮」。�
 - [Wikipedia：Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression) —— 支撐第一至三節壓縮器 Threshold、Ratio、Attack、Release 與 Makeup Gain 的原理。
 - [Wikipedia：1176 Peak Limiter](https://en.wikipedia.org/wiki/1176_Peak_Limiter) —— 支撐第五節 FET 壓縮器（UREI 1176）的代表機型與特性。
 - [Wikipedia：Fairchild 660](https://en.wikipedia.org/wiki/Fairchild_660) —— 支撐第五節 Vari-Mu 電子管壓縮器（Fairchild 660，廠方另出立體版 670）的電路背景與特性。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s11.webp" alt="壓縮器 (Compressor)：動態控制原理與聽覺訓練－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

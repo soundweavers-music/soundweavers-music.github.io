@@ -28,16 +28,24 @@ youtube_ids: bqi9B4vtZNo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trough-zither-history.webp" alt="槽形齊特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 槽形齊特琴起源於非洲中部和東部地區，尤其在盧旺達和布隆迪廣泛流傳。這種樂器的發展與當地社群對弦樂器的創新改良密切相關，反映了非洲傳統工藝與音樂文化的深厚根基。早期製作者利用易得的天然材料如木材、葫蘆等，經過長期實踐逐漸完善其音響效果。隨著時間演進，工匠們發展出五種不同類型的槽形設計，並探索多種共鳴器的應用，包括傳統葫蘆和後來引入的錫罐等。從盧旺達和布隆迪為中心，槽形齊特琴逐漸傳播至其他東非和中非地區，成為區域性的重要民族樂器。其傳播過程既受到地理位置的影響，也反映了不同民族之間的文化交流。至今，槽形齊特琴仍是非洲傳統音樂文化的重要代表，承載著深厚的歷史文明與藝術價值。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trough-zither-timbre.webp" alt="槽形齊特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 槽形齊特琴以弦張於木槽開口發聲，音量可因槽形與弦架而偏小，常以葫蘆共鳴器放大，亦見錫罐。音高由旋緊或放鬆弦段調整，演奏中可按壓弦端使音高上升；下方弦段音最低。演奏多為重複節奏旋律，不奏和弦。不同形制如寬淺碗形、狹長形、半管形與平底矩形，造成共鳴與音量差異；共鳴器亦可拍擊作節奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trough-zither-material.webp" alt="槽形齊特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 槽形齊特琴屬弦鳴樂器，Hornbostel–Sachs 315，見於東非與中非。琴身多以單一木塊製成，呈淺碗、鍋或槽形，端部有槽或孔。弦早期用植物纖維或牛腱，一條長弦來回穿繞形成多段，端部可繞木栓固定；鋸齒缺口與木棒可調整張力。共鳴器多為葫蘆，亦有用錫罐；底部可能有音孔。木體乾裂後，曾以錫、釘加固或以繩纏繞。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trough-zither-technique.webp" alt="槽形齊特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 槽形齊特琴屬弦鳴樂器，Hornbostel–Sachs 編號 315，見於東非與中非。初學可將木槽置於腿上或身側，一手固定琴緣，另一手以拇指或手指撥弦；也可平放桌面，由上方雙手彈撥。發聲依靠跨過槽口的長弦，可加繫葫蘆共鳴器增強音量。調音時調整弦段鬆緊，演奏中可壓弦端提高音高。常見做法不彈和弦，而是重複節奏旋律型，並可邊彈邊唱。

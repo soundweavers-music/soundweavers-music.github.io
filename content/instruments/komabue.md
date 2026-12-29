@@ -28,16 +28,24 @@ youtube_ids: A5b4k4HKbYs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/komabue-history.webp" alt="高麗笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 高麗笛長期存在於日本傳統宮廷音樂體系，主要用於雅樂與高麗樂，亦見於國風歌舞、東遊等樂舞場合。其歷史脈絡與這些宮廷樂種密切相關，並非近代才出現的樂器。日本歷史上曾有 Oga 家族專精此笛，顯示其演奏技藝在特定音樂世家之間傳承。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/komabue-timbre.webp" alt="高麗笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 高麗笛屬氣鳴橫吹竹笛，有六個指孔，音域自 F♯5 至 E7，管長 36 公分，較龍笛短。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/komabue-material.webp" alt="高麗笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 高麗笛笛身以竹製成，為橫吹竹笛，設有六個指孔。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/komabue-technique.webp" alt="高麗笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 高麗笛為橫吹竹笛，演奏時將笛身橫向持於身前，以手指覆蓋六個指孔，由吹口送氣發聲。初學可先練習穩定持笛與按孔，確保指孔完全閉合，再以平穩氣流吹出基本音。因笛身較短，口風與指孔位置需配合，避免氣流過急或按孔不全。

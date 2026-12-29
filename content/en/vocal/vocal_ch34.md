@@ -34,6 +34,8 @@ One more point: the faster the phrase, the more it has to be decided in advance.
 
 **The table leg and the pen tip.** If the table is unsteady, your writing on it will be crooked. The jaw is that table leg; it only has to be steady, not to move with the strokes. How fast you write depends on the pen tip, not the leg.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s04.webp" alt="Lips, Teeth and Tongue in Fine Coordination: Fast Phrases and Complex Diction — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A sewing machine.** The needle goes up and down extremely fast while the machine itself sits solidly on the table. You work the pedal to supply the power and take no part in the needle's rhythm. The jaw is the machine body and the tongue tip is the needle: wobble the body and the seam goes crooked; steady the body and the needle can go as fast as it likes and still look neat.
 
 **Typing.** The fingers fly while the wrists hardly move. The people who really mistype are often the ones lifting the whole hand along with each finger. Singing fast works the same way: the front third of the tongue moves, and the back of the tongue should be flat.
@@ -45,6 +47,8 @@ One more point: the faster the phrase, the more it has to be decided in advance.
 1. Bend your thumb and index finger to about a knuckle's width and lay them gently between your upper and lower front teeth. The jaw is now held, and can only open slightly.
 2. In that position, read a fast run of lyrics, at seventy per cent of your usual speed to start with.
 3. Let the tongue tip make larger movements, and let the lips finish the B, P and M.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s05.webp" alt="Lips, Teeth and Tongue in Fine Coordination: Fast Phrases and Complex Diction — Try it now (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 What you should feel: the mouth feels propped open and the tongue suddenly seems very busy. If you get it wrong: if you bite down on your fingers and your cheeks ache, you are propping the jaw up with force. Relax; the fingers only hold it, nothing more.
 
@@ -98,3 +102,5 @@ The next chapter deals with a sense of time: the syllables are all correct, so w
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* As volume and pitch rise, the activity of the neck, shoulders and trunk changes with them; when you articulate with force, the compensation shows up in the neck first. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing control relies on hearing and on bodily sensation at the same time; the sense of where a syllable sits is the same kind of kinaesthetic memory. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Postural control and balance strategy while singing affect the stability of the upper body; the stability of the jaw and neck is not independent of the rest of the body. [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s07.webp" alt="Lips, Teeth and Tongue in Fine Coordination: Fast Phrases and Complex Diction — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -28,16 +28,24 @@ youtube_ids: 8KU5keZlQ6k tU7kmQhXr8k
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-guitar-history.webp" alt="貝斯吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1930年代，Paul Tutmarc 在西雅圖開發現代形式的貝斯吉他，1935年出現實心琴身、四弦、單拾音器型號。1950年代，Leo Fender 推出首批量產型，1951年 Precision Bass 成為標準；因輕便、有品、易調音，取代低音提琴。1953年 Monk Montgomery 隨大樂團巡演，1956年提琴形貝斯因 Paul McCartney 使用而知名。1960年代搖滾樂興起，更多廠商加入，1960年 Jazz Bass、1966年首支商用無品貝斯 AUB-1 出現。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-guitar-timbre.webp" alt="貝斯吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 貝斯吉他屬吉他家族最低音者，四弦通常調為E、A、D、G，比吉他最低四弦低八度；五弦多低B，六弦多高C。其本身發聲安靜，音量須依靠外接擴大機或調音設備控制；電磁或壓電拾音器將弦振轉為電信號後輸出，弦繞法亦影響聲音。長有效弦長有助低B弦共鳴。與吉他相比，琴頸與有效弦長較長、音域更低；與低音提琴相比，經拾音器放大時較不易回授，且有品設計使音準較易控制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-guitar-material.webp" alt="貝斯吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 貝斯吉他琴身有實心與空心設計，亦可見楓木拱面、花梨木、宏木、緬茄木與非洲胡桃木等木材，並有自然貼面；琴弦由鋼、鎳或合金芯線與纏繞線構成，另有合成塗層、塑膠纏繞等變體。拾音器為電磁或壓電式，部分品絲為青銅材質。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-guitar-technique.webp" alt="貝斯吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學者可將琴身置於身前水平彈奏，部分型號亦能直立使用。發聲以手指、拇指或撥片撥弦；因原聲音量小，需經拾音器接擴大機或輸入設備。四弦常見調音較吉他最低四弦低八度，有品設計有助按弦取音。

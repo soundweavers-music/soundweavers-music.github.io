@@ -28,15 +28,23 @@ youtube_ids: q5trNs7M3MU qGutd8VAUec
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rudra-veena-history.webp" alt="魯德拉維納琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 起源年代不詳，但與濕婆相關，北印度稱 bīn，用於印度斯坦音樂，尤其德魯帕德。早於莫臥兒時期的寺廟建築已見其形，1418至1470年 Zain-ul Abidin的宮廷紀錄亦提及，後在莫臥兒宮廷樂人中具重要地位。印度獨立前由王公邦支持，獨立後贊助終止，德魯帕德與此琴皆衰落；19世紀初 surbahar 出現亦影響其流行。20世紀 Zia Mohiuddin Dagar 改製更大葫蘆、更粗琴管與鋼弦，Lalmani Misra 再改製 shruti veena，以取得22個微音。近年因非印度音樂家興趣而回溫。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rudra-veena-timbre.webp" alt="魯德拉維納琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 魯德拉維納琴音色深沉而富有磁性，具有獨特的暗沉質感，音域寬廣且低音區尤為突出，能夠產生震撼人心的深層共鳴。其音質溫潤厚實，帶有悠揚的餘韻，在撥弦時能發出延綿悠長的音聲。樂器通過雙共鳴箱的設計放大低頻，使音波能夠充分共振，營造出醇厚而富有層次感的音響效果。與西方大提琴相比，它的音色更加深邃神秘；與琴瑟類樂器相比，則更具穿透力與表現力。其獨特的音響特徵使其在德魯帕德唱法中能夠完美承托歌手的嗓音，創造出莊嚴肅穆的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rudra-veena-material.webp" alt="魯德拉維納琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 琴身主體為竹或柚木製成的長管，兩端接以葫蘆製共鳴器；早期以皮條固定，現代改用黃銅螺管。琴管兩端有孔雀與獸形雕刻，內部中空以助共鳴。可移動琴格為薄黃銅板，下接彎曲木底，傳統以蠟固定，現代以蠟麻線綁紮。弦為鋼或青銅，調音弦軸為烏木。傳統琴橋與弦支持件用水鹿角製成，因水鹿族群減少與貿易禁令而少用。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rudra-veena-technique.webp" alt="魯德拉維納琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴抱於懷中或放在膝上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

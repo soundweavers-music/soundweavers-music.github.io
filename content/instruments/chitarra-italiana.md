@@ -24,17 +24,25 @@ Chitarra Italiana 是義大利的撥弦樂器，發聲分類屬弦鳴。其外�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chitarra-italiana-history.webp" alt="義大利吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 義大利吉他為魯特形撥弦樂器，調音近似吉他，文藝復興時期在義大利常見。Renato Meucci 指出，「italiana」稱呼出現在平背的 chitarra alla spagnola 傳入義大利後，用以區分兩種版本。它可能源自古代地中海的 panduras，並與北非 kwitra 有關。其低音變體 chitarrone 從13世紀至18世紀存在，後期較少；Laurence Wright 在1976年提到，chitarrone 意為「大吉他」，圓背，易被視為較小魯特，且在曼陀拉流行時偶爾與曼陀拉混淆。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chitarra-italiana-timbre.webp" alt="義大利吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 義大利吉他音色清亮明淨，具有琵琶般的穿透力與溫潤的撥弦質感。其音域偏中高，音色相對輕盈靈動，不似現代古典吉他的厚重圓潤。由於採用單弦或雙弦設計，每一音符的共鳴相對獨立而精緻，具有典雅的文藝復興時期特徵。
 
 與西班牙吉他相比，義大利版本音色更顯清透細緻；與琵琶相比，則少了東方樂器的蒼涼感，更具歡快的歐洲古典氣質。其共鳴方式依靠琵琶形共鳴箱的特殊結構，產生既不過度膨脹也不顯瘦弱的音響效果，適於文藝復興時期的室內樂演奏。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chitarra-italiana-material.webp" alt="義大利吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 義大利吉他的琵琶形共鳴箱通常採用雲杉或樅木製作面板，背板與側板則多用楓木、桃花心木或核桃木等硬木材料。琴頸採用堅硬的楓木或梣木，指板則用烏木或黑檀木製成。琴弦原為羊腸製，後逐漸改為尼龍或金屬材質。額頭與弦軸可能裝飾有骨質、象牙或貝殼鑲嵌，體現文藝復興工藝的精緻特色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chitarra-italiana-technique.webp" alt="義大利吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

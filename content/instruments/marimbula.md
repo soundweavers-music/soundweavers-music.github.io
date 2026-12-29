@@ -28,15 +28,23 @@ Marímbula的聆聽場合以加勒比海與美洲民間音樂為主。在古巴�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbula-history.webp" alt="馬林布拉——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Marímbula具非洲根源，19世紀起源於古巴東方省，早期由加勒比非洲奴隸以廢棄木箱、彈簧、竹片與舊鋸片等製成，演奏者坐於箱上撥動簧舌並拍擊箱側。它隨後傳入海地、多明尼加、波多黎各、牙買加、墨西哥與紐約市，也傳入非洲利比里亞至剛果一帶。在古巴，它是昌古伊與老式頌樂的重要低音支撐，1925年由Terceto Yoyo與Sexteto Habanero留下最早錄音。牙買加則用於門托音樂，目前於嘻哈與姆比拉演奏者間回溫。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbula-timbre.webp" alt="馬林布拉——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬林巴琴的音色低沉而溫潤，具有獨特的共鳴感。其音域集中在中低音區，音量適中但具有良好的穿透力。由於採用撥奏方式發聲，每次撥動金屬簧片都會產生溫暖、略帶鼻音的共鳴音色，帶有輕微的敲擊質感。樂器的木製共鳴箱能夠增強低頻的共鳴效果，使音色更顯厚實。與吉他相比，馬林巴琴音色更為內斂而富有節奏感；與傳統打擊樂器相較，其音色則更具韻律性和親密感。這種獨特的音響特徵使其成為加勒比海民族音樂中不可或缺的節奏樂器，能為音樂增添原始而富有魅力的底層驅動力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbula-material.webp" alt="馬林布拉——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Marímbula 為加勒比海簧片琴類樂器，常見構造是木製共鳴箱，箱面中央開音孔；發聲體為數片金屬簧條，一端固定於箱體，撥動後產生低音。早期因就地取材，多用廢棄木箱、彈力木、竹、舊鋸片與廢棄彈簧等製成。共鳴箱材質與簧片配置因設計而異。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbula-technique.webp" alt="馬林布拉——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Marímbula演奏者通常坐在木箱上方，伸手向下撥動固定在箱體上的金屬簧片發聲，同時可拍擊箱側作節奏。初學先掌握坐姿與手位，讓簧片振動清楚，以低音線為主，再練習簡單旋律與拍箱配合。

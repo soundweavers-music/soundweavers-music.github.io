@@ -28,16 +28,24 @@ Launeddas（撒丁島三管笛）是撒丁島傳統木管氣鳴樂器，Hornbost
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/launeddas-history.webp" alt="撒丁島三管笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 撒丁島三管笛的前身見於北非與中東。西元前2700年，埃及蘆笛稱memet；舊王國時期（前2778–前2723）的薩卡拉（Saqqara）七座墓、吉薩（Giza）六座墓及Khentkaus王后金字塔浮雕中可見。撒丁島三管笛本身至少可追溯至西元前8世紀，努拉吉文明（Nuragic）時期伊蒂里（Ittiri）出土青銅像可證。1930年代為黃金時期，Efisio Melis與Antonio Lara最著名，並各有弟子，如Antonio Lara的Aureliu Porcu。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/launeddas-timbre.webp" alt="撒丁島三管笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Launeddas（撒丁島三管笛）由三根同體單簧管構成，一管作持續音，另兩管以三度與六度演奏旋律，形成多音效果。演奏者以循環呼吸維持連續發聲，使樂音在宗教儀式與舞蹈中不斷延伸。其聲音被描述為歐洲音樂中最原始且具共鳴的音響之一。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/launeddas-material.webp" alt="撒丁島三管笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 撒丁島三管笛由三支簧管組成，其中兩支為五孔旋律管，一支為持續音管；每支管皆以同體單簧片發聲。※此段資料有限：管身、簧片材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/launeddas-technique.webp" alt="撒丁島三管笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 吹奏者持撒丁島三管笛，以循環呼吸讓三管同時發聲。其中一管作持續音，另兩管為五孔旋律管，吹出三度與六度的旋律。初學時先練習循環呼吸與穩定持續音，再掌握少量旋律短句的變化，逐步加入雙管旋律。

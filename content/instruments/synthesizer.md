@@ -28,16 +28,24 @@ youtube_ids: IvUU8joBb1Q mFfe4ZRQOH8 GpCdodqTYtE Rfs78hU11oo MN3J74ghRP0 dZ-XOe9
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/synthesizer-history.webp" alt="合成器——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 20世紀中，美國出現RCA Mark II，以打孔紙帶與真空管控制。1964年Robert Moog推出Moog合成器，確立電壓控制振盪器、包絡與濾波器；1970年Minimoog以內建鍵盤便於現場演奏。1978年Prophet-5用微處理器儲存音色，1982年MIDI（電子樂器同步介面）成為標準，1983年Yamaha DX7推動數位合成。1968年Wendy Carlos的Switched-On Bach使合成器進入主流，1979年Fairlight引入取樣，影響電子與嘻哈音樂；21世紀類比合成器回潮。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/synthesizer-timbre.webp" alt="合成器——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 合成器的音色具有高度可塑性，能呈現從明亮銳利到深沉厚重的多元質感。其音色通常帶有電子的冷冽感，卻因參數調整而富含溫潤的溫度變化。音域範圍極廣，可涵蓋極低的低音至尖銳的高音。共鳴方式純粹依靠電子振盪與放大，不同於木質樂器的自然諧波共鳴，而是透過濾波器精密塑造音色的泛音結構。相比鋼琴的機械溫暖感，合成器更具透明的電子質感；相較於弦樂的流動性，其音色更顯棱角分明。通過包絡線控制，合成器可模擬多種樂器特性，也能創造自然界聞所未聞的音響效果，是當代音樂創作的聲音調色板。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/synthesizer-material.webp" alt="合成器——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 合成器主要由電子元件組成，鍵盤部分採用塑膠或木質外殼，內部含有真空管或晶體管、電容器、電阻等電子零件。機架通常為鐵質或鋁合金框架，提供結構支撐。揚聲器採用紙質或合成材料振膜配合磁鐵發聲。外殼可為塑膠、木質或金屬合成，控制旋鈕多為塑膠或金屬材質，確保耐用性與操作靈活性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/synthesizer-technique.webp" alt="合成器——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐於合成器前，雙手在鍵盤和控制器之間切換。選擇或編輯音色（Patch），透過調整振盪器、濾波器、放大器、效果器等參數塑造聲音。練習使用LFO和包絡產生動態變化。
 

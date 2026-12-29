@@ -34,6 +34,8 @@ One clarification while we are here: part of the "it's up in my head" feeling co
 
 **A tuning fork and a table.** The fork itself is quiet; pressed against the tabletop, the whole table rings. The tabletop is not a speaker, it only spreads the vibration. The tissue of your face is that table.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch30-s04.webp" alt="The High-Frequency End of Head Resonance: Airy, Bright, Focused Overtones — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **The body of a violin.** The sound the strings make on their own is pitifully thin; it only becomes the volume we hear because the body vibrates with them. But the body is made of wood and has a particular shape, while the shape of the vocal tract also decides what gets amplified, except that you can adjust it.
 
 **Speaker placement.** The same pair of speakers in a corner and in the middle of a room sound completely different. The speakers did not change; the space did. Adjusting your vowels and soft palate is moving that pair of speakers.

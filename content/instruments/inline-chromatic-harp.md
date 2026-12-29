@@ -24,16 +24,24 @@ youtube_ids: UfM6Dvy_Qn8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/inline-chromatic-harp-history.webp" alt="直列半音豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 直列半音豎琴的單排形式至少已有百餘年生產紀錄；1902年，漢諾威（德國）的Karel Weigel取得一項直列半音豎琴專利，並製成至少一架54弦、四又四分之一八度音域者，現藏慕尼黑德國博物館。此外，至少一架兩排平行直列半音弦列的例子亦曾生產。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/inline-chromatic-harp-timbre.webp" alt="直列半音豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 直列半音豎琴屬弦鳴樂器，其發聲結構將一個八度內十二個半音集中於同一排弦，而非分置於兩排或交叉排。已知五十四弦模型涵蓋四個八度加四度，音高排列因此較同族多排配置更為集中。此結構使滑音只能以半音方式進行，構成與同族樂器明顯不同的演奏限制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/inline-chromatic-harp-material.webp" alt="直列半音豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 直列半音豎琴的琴體通常採用高品質木材製作，包括雲杉或其他共鳴木作為面板，背板多用楓木或梣木等硬木材料。琴架結構由堅硬的木材（如楓木或橡木）構成，確保整體穩定性。琴弦採用尼龍或鋼絲製成，根據音域調整材質以獲得最佳音色。調音機制和支撐部件使用銅、鋼或其他金屬合金製造，提供精準的張力控制和耐久性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/inline-chromatic-harp-technique.webp" alt="直列半音豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其基本操作為：琴弦依一個八度十二個半音排成單列，演奏者按所需音高選弦；若使用兩平行直列半音排之例，則在兩排中選取對應半音。初學要點是熟悉半音排列，並注意滑音只能以半音方式進行。

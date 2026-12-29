@@ -28,16 +28,24 @@ youtube_ids: FnpaMm_2QYc Rxt60AYe0t4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/archlute-history.webp" alt="拱魯特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拱魯特琴約於1600年發展為歐洲撥弦樂器，介於大型西奧伯琴與文藝復興次中音魯特琴之間。十七世紀前四分之三多作獨奏，少見於數字低音；世紀末低音線更快、音域更高，加上大提琴或維奧拉重複數字低音，使其取代西奧伯琴成為主要撥弦數字低音樂器，也接手三重奏鳴曲的旋律性低音，如Corelli作品1、3。Handel歌劇亦用之，Giulio Cesare（1724）有拱魯特琴與西奧伯琴數字低音。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/archlute-timbre.webp" alt="拱魯特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 拱魯特琴為撥弦樂器，以琴頸延伸可奏出低音聲部中較高的音；因琴身與弦長不及西奧爾伯琴，次中音與低音音量較弱。與巴洛克魯特琴相比，它通常有十四組弦，前六組保留文藝復興魯特琴調音，以純四度包夾三度，而非巴洛克魯特琴前六組構成小調和弦。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/archlute-material.webp" alt="拱魯特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拱魯特琴琴身主要採用楓木或雲杉製作共鳴箱，琴頸多用檀木或桃花心木以確保耐用性與音質。指板通常選用烏木或黃楊木。琴弦傳統採用羊腸弦，低音弦則使用纏繞金屬絲（多為銅或銀）的羊腸弦。琴釘以象牙或骨製成，表現高貴美感。內部音樑結構採用雲杉，以強化音波共鳴與音質表現力。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/archlute-technique.webp" alt="拱魯特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指撥弦發聲。初學先掌握前六組弦的調音，其音程為四度包夾三度；全琴通常有十四組弦。獨奏譜多以指位譜記寫，需依譜面按弦與撥弦。擔任通奏低音時，則看數字低音提示，在低音線上方補出和弦；因琴身與弦長較小，中低音音量較弱，宜以清晰按弦與穩定撥弦取勝。

@@ -36,6 +36,8 @@ Breath support has no single standard posture either. Research comparing the tor
 
 **The same cup of sweet tea.** Drink a fully sweetened cup first and this one at thirty percent tastes of nothing. Drink plain water first and thirty percent is sweet. That is how the ear handles volume and brightness: it compares what came before, not absolute values. The size of the chorus is propped up by the smallness of the verse.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch12-s04.webp" alt="The Standard Shape of a Pop Song: How Verse and Chorus Differ in Level (The Basic Dynamics of a Verse and a Chorus) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A tap and a pinched hose.** To make the jet reach further, do you open the tap wider or pinch the end of the hose? Pinch it and the jet gets thin, fast and sprays everywhere. That is adding volume with the throat: the sound turns harsh and still doesn't carry. Opening the valve is adding air: the jet gets thicker and steadier, and that is what a chorus should do. The difference is at the outlet, not in how hard your hand works.
 
 **Pacing an 800-metre race.** Sprint off the line and you are done by 300 metres. The verse is the first 400, the pre-chorus is the bend, the chorus is the final straight. What you do is save something, not skimp: the verse still has to be clear and have feeling, you just don't spend the last of your breath on it.
@@ -106,6 +108,8 @@ Next chapter is about key. The original singer sounds relaxed on a song and you 
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When you sing louder, the adjustment of vocal tract resonance is a measurable action, not just a feeling. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you go, the more neck and shoulder muscle activity tends to rise. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Breath support is not one action; different singers reach the same projection with different torso strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch12-s07.webp" alt="The Standard Shape of a Pop Song: How Verse and Chorus Differ in Level (The Basic Dynamics of a Verse and a Chorus) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Try it** — click and it plays in the browser, nothing to install:
 

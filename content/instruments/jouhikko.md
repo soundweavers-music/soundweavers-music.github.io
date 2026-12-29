@@ -28,16 +28,24 @@ youtube_ids: bPXR2i7trMM pJ0LxpfssHY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jouhikko-history.webp" alt="約伊希科弓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 約伊希科弓琴為芬蘭與卡累利阿傳統弓奏里拉。最早明確描繪之一見於14世紀第二季挪威特隆赫姆大教堂石雕；18世紀拉丁文作家曾提及相似樂器，約1830年出現第一幅插圖。同類弓奏里拉分布自俄羅斯經斯堪地那維亞至不列顛與愛爾蘭。19世紀末至20世紀初，民俗音樂採集者記錄演奏者、樂器、曲調與錄音，A. O. Väisänen 於1913至1931年採集曲目。其演奏20世紀初一度式微，後復興；現代樂器使用馬尾、尼龍、羊腸或中提琴金屬弦，並受愛沙尼亞塔爾哈爾帕影響擴大手孔與調整奏法。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jouhikko-timbre.webp" alt="約伊希科弓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其發聲以弓拉奏，並有一弦持續作空弦音；旋律弦以手指背面觸按，無指板，傳統音域僅六音。與同族相比，愛沙尼亞 talharpa 手孔較寬、音域較廣且可轉換空弦音；威爾斯 crwth 有指板與六弦，演奏較複雜。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jouhikko-material.webp" alt="約伊希科弓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 約伊希科琴身頂部三分之一為木製平板，並開有供手伸入的孔；發聲弦傳統上以馬毛製成，現代樂器則使用馬毛、尼龍、羊腸或中提琴金屬弦。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jouhikko-technique.webp" alt="約伊希科弓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時手穿過面板上方三分之一處的孔，旋律弦跨過指孔；以弓拉奏，不用指板壓弦，而以手指背面（指節或指甲）觸弦取音。調音時持續音弦不固定絕對音高，旋律弦通常從其上方四度起奏。初學先讓持續音弦常響，傳統曲目多在六音內。三弦琴若調為 g-d-a，g 弦在遠側不可按，a 弦空弦為第二音，第三至第六音以四指指背按 a 弦。

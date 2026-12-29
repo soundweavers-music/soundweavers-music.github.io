@@ -34,6 +34,8 @@ One warning: the nose-pinch test is only a checking tool. Do not sing while pinc
 
 **A level crossing.** Barrier down, the cars can only use the road; barrier up, the other line opens too. The soft palate is that barrier, not the engine. It does not make sound, it only decides which route the sound takes.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch29-s04.webp" alt="Raising and Lowering the Soft Palate: Setting the Balance of Nasal and Oral Resonance — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **The gap in a window screen.** Open a small gap and a little wind comes in; the room is not ventilated, but the smell changes. A half-open soft palate is like that: neither fully open nor fully shut, just a gap.
 
 **Faders on a mixing desk.** One fader for the lead vocal, one for the room reverb. The soft palate is the reverb fader: push it up for more space, push it all the way and everything smears. What you want is not an extreme, it is the right amount.

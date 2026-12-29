@@ -28,16 +28,24 @@ youtube_ids: emkJ0A7IfkY XpNP0cYcJPE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harpsichord-history.webp" alt="大鍵琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 大鍵琴約於十四世紀末出現，早期體積小、音高較高。十六世紀義大利形成輕薄琴殼、低張力黃銅弦、單層鍵盤與兩組弦的傳統；南尼德蘭則以較重結構、高張力鋼弦與雙層鍵盤發展不同路線。文藝復興與巴洛克時期廣泛用於伴奏與獨奏，巴洛克時為通奏低音標準成員。十八世紀其形制傳至法國、英格蘭與德國，並因不同弦組與音栓增加表現力。約一七〇〇年鋼琴出現後，大鍵琴於十八世紀末漸被取代，十九世紀僅在歌劇宣敘調伴奏中延續；二十世紀經歷史考證演奏與仿古製琴復興。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harpsichord-timbre.webp" alt="大鍵琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 大鍵琴以撥子撥弦發聲，音量不隨按鍵力度改變；同一音可經音栓選擇多組弦列，同時撥響以增加音量。不同弦列可改變音色，靠近琴枕撥弦者強調高次泛音，帶有鼻音。早期形制較小、音高較高，後期以多組弦列與雙鍵盤增加音高選擇；與同族的小型撥弦鍵盤樂器相比，大鍵琴通常較大，並可設多組弦列與音栓。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harpsichord-material.webp" alt="大鍵琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 大鍵琴琴身以木製琴箱構成，音板為薄木片，常見雲杉、冷杉，部分義大利琴用柏木。十六世紀義大利設計用低張力黃銅弦，法蘭德斯設計高音弦用高張力鋼弦。撥弦部件為木製撥弦器，上裝羽管、皮革或現代塑膠撥片。弦枕、琴橋與弦軸板為硬木，琴橋有金屬弦釘，制音氈與撥弦器擋條覆毛氈。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harpsichord-technique.webp" alt="大鍵琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者按下琴鍵，鍵尾翹起，帶動木製撥子上的羽管或塑膠撥片撥動琴弦；放鍵時撥片避開琴弦，氈製制音器使音停止。初學可先練習單鍵下壓與放開，確認發聲與止音順序，再使用選擇裝置切換不同弦組，改變音量與音色。

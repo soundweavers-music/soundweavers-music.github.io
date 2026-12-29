@@ -28,16 +28,24 @@ youtube_ids: hebEY3LGR_s RiU_Toi8PeE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tama-history.webp" alt="塔馬變音鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔馬變音鼓屬西非沙漏形膜鳴樂器，歷史可追溯至博諾人、約魯巴人、迦納帝國與豪薩人。十八世紀起，鼓手以音調與節奏傳遞儀式消息與命令，可傳四至五英里。塞內加爾與甘比亞的塞雷爾人亦在少年割禮前舞蹈傳統中使用塔馬，具宗教意涵。二十世紀，此鼓進入西非流行音樂，用於姆巴拉克、富吉與朱朱，並在婚禮、葬禮與樂團編制中延續。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tama-timbre.webp" alt="塔馬變音鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔馬變音鼓為膜鳴樂器，兩面鼓皮以皮繩相連，演奏者夾於腋下，以手臂與身體擠壓或放鬆皮繩，改變鼓皮張力，使音高在單一擊打中上下滑動，產生類似人聲哼鳴的顫音。它可表現人類說話的音高、音量與節奏，不表現母音與子音。亞洲類似沙漏形鼓多不用於模擬對話，idakka 則用於模擬聲樂。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tama-material.webp" alt="塔馬變音鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔馬變音鼓鼓體由當地工匠以硬木材製作，如非洲紅木等，經精心雕刻成圓筒形。鼓面採用天然獸皮製成，通常為羊皮或牛皮，具良好的共鳴特性。側面配有天然麻繩或皮繩組成的張力系統，可調節鼓皮緊度。現代版本部分採用合成皮革與尼龍繩，以增進耐用性與穩定性，但傳統手工鼓仍保持天然材料製作。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tama-technique.webp" alt="塔馬變音鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔馬變音鼓為西非沙漏形膜鳴樂器，演奏時將鼓身夾於腋下，使鼓腰貼近手臂與肋骨。鼓面由皮製張力繩相連，初學先以手臂擠壓或放鬆繩索，改變鼓面張力，再配合敲擊鼓面發聲；擠壓時音高上升，放鬆時下降，單次擊打中也可產生滑音。發聲重點不在模仿母音或子音，而在掌握語調、音量與節奏。學習鼓語時，每個詞需搭配固定短語，初學應先熟記這些對應短語，再練習連續敲擊與停頓。

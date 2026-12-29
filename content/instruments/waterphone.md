@@ -28,15 +28,23 @@ youtube_ids: foSJstDFDfg 2JvTLixLNBI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/waterphone-history.webp" alt="水琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 水琴由美國理查德·沃特斯於1968年至1969年間發明，1973年申請專利、1975年獲准。其構想受西藏鼓影響，亦與釘琴有關。後來發展出四種尺寸，並出現雙腔水琴。水琴進入博物館、紀錄片、交響樂團、錄音室與影視配樂，也用於搖滾錄音與跨物種溝通實驗。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/waterphone-timbre.webp" alt="水琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 水琴的音色飄渺神秘，具有明亮而又帶有幽冷的特質。其聲響空靈詭異，帶有明顯的非諧和性，音域寬廣且音高難以精確界定。當敲擊青銅棒時，聲音會迴盪共鳴於不銹鋼碗體內，內部的水分增添了波動感與濕潤的質地，使音響層次豐富而流動。其共鳴方式獨特，音色介於鐘樂器與環境音響之間，兼具金屬樂器的冷澈與自然水聲的有機感。相比馬林巴琴的溫暖木質感，水琴更顯詭譎；與鐵琴的清脆相比，水琴則更加柔和模糊，常營造出超現實的音景氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/waterphone-material.webp" alt="水琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 水琴為體鳴樂器，美洲／北美地區使用。琴身以不鏽鋼製成共鳴碗或盤，並有圓柱頸；邊緣裝有長短粗細不一的發聲棒（英文資料稱青銅棒，中文資料稱柱狀鋼條）。共鳴腔內可裝少量水，上端有尼龍繩供握持。演奏時使用普通小提琴琴弓或彈力橡膠球摩擦或敲擊，但琴弓與橡膠球材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/waterphone-technique.webp" alt="水琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 水琴為北美體鳴樂器（Hornbostel–Sachs 13），演奏時多採坐姿。一手握住共鳴腔上端尼龍繩，另一手持小提琴琴弓或彈力橡膠球槌；先以弓擦或敲擊共鳴盤與棒條，同時搖晃琴身，使腔內少量液體震盪，讓共鳴盤、棒條與水聲相互疊合。初學可先從少量水開始，穩定握持尼龍繩，再練習持弓或持槌觸點，最後加入搖晃動作，聆聽水移動造成的音響變化。

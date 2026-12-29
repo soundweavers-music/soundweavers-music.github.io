@@ -28,16 +28,24 @@ youtube_ids: UXA_NbtWKvk GnvdnzznPq4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ajaeng-history.webp" alt="牙箏——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 牙箏源自中國 yazheng，高麗時期傳入韓國。1430年，負責整理宮廷音樂與典禮的機構將牙箏納入唐樂演奏；世宗朝史料亦記載其形制。早期牙箏僅用於唐樂，至成宗朝亦用於鄉樂。傳統上分大牙箏與小牙箏，前者用於正樂，後者用於散調與民間音樂。20世紀後半葉起，出現改良牙箏，以擴展音域。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ajaeng-timbre.webp" alt="牙箏——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 牙箏以連翹木細棒或馬尾弓摩擦撚絲弦發聲，音色接近大提琴但較粗澀；改用馬尾弓時聲音較平滑。它主要擔任合奏低音，傳統有七弦或八弦，部分樂器可達九至十二弦，改良型亦用於不同音域。它與日本箏相似，但以拉弦為主，亦可撥弦，因而產生持續摩擦的音響。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ajaeng-material.webp" alt="牙箏——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 牙箏的發聲弦為撚絲製成，傳統以連翹木細條摩擦琴弦；部分現代演奏者改用馬尾弓，認為音色較平滑。可確認的材質集中在弦、木條與弓毛等發聲或摩擦部件。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ajaeng-technique.webp" alt="牙箏——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏牙箏時，先將琴置於草床，演奏者多坐於地上。發聲以細長連翹木棒如弓般拉過絲弦，也可撥弦；部分現代演奏者改用馬尾弓，以求較平滑音色。初學可先掌握置琴、坐姿、拉棒角度與撥弦位置，再練習合奏中的低音聲部。

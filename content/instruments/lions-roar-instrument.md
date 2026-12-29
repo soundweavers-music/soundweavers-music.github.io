@@ -23,16 +23,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Lion%E2%80%99s_
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lions-roar-instrument-history.webp" alt="獅子吼——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 過去演奏方式為雙手操作，一手拉緊繩索，另一手以粗布或手套摩擦上移。二十世紀後期，Kolberg製出固定式模型，使繩索保持張緊，只需單手即可演奏。另有版本將繩端鬆繫於木製手柄，形成旋轉摩擦鼓。這些變化主要反映演奏方式從雙手配合轉為單手持握，並出現便於固定操作的設計。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lions-roar-instrument-timbre.webp" alt="獅子吼——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 獅子吼的聲音來自穿過膜面的繩或馬毛與膜摩擦，產生接近獅吼的聲響。發聲時需拉緊繩索並沿繩滑動，或以粗布、手套摩擦上過松香的繩；後期有固定模型只需一手，另有將繩端鬆繫木柄、旋轉發聲的版本。與同屬膜鳴的鼓相比，它以摩擦激振膜面，Cook分類亦視其為弦鳴。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lions-roar-instrument-material.webp" alt="獅子吼——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 其發聲體為膜；琴身為圓筒或桶狀容器，一端開口，另一端覆膜；膜中央穿有繩索，可為馬毛或腸線，塗松香後以粗布或手套摩擦發聲。另有版本將弦端鬆繫於木製手柄，形成旋轉摩擦鼓。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lions-roar-instrument-technique.webp" alt="獅子吼——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時可將器身置於地面，或依固定式型制單手持握。把穿過鼓膜的繩線拉緊，線端上松香後，以粗布或手套沿線摩擦，或前後移動繩線，使鼓膜振動。初學重點是維持張力穩定，再以均勻速度摩擦；另一型將線端鬆繫於木柄，可甩動發聲。

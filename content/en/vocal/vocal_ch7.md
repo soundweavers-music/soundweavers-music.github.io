@@ -38,6 +38,8 @@ Why can't the jaw take part? Because it is joined to the temporomandibular joint
 
 **A river and a leaf.** The vowel is the river and the consonant is a leaf on the surface. The leaf touches the water and is gone; it doesn't dam the river. Take a knife to the river and it splashes and the river breaks. Where it breaks: a leaf is completely passive, and a consonant needs precise movement. What you want is light and exact, not doing nothing at all.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch07-s04.webp" alt="Diction and Pronunciation: The First Step in Getting the Lyrics Across (Coordinating Lips, Teeth and Tongue Without Biting the Words Shut) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A rubber stamp.** A clear stamp comes from the right position, the right amount of pressure, and lifting straight off. Roll it around and press it flat on the paper and the print blurs.
 
 **A drumstick.** The stick touches the drumhead and leaves; the sound is the drumhead's own. A consonant is that touch, and what rings is the vowel after it. Hold the stick against the drumhead and the drum stops sounding.
@@ -105,3 +107,5 @@ Next chapter moves into resonance. Words placed in the right space are easier to
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume rises, vocal tract resonance adjustments are measurable actions, not just a feeling; you change the shape, not the force. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* Vowels and vocal tract shape change the high-frequency energy cluster (the singer's formant sits around 2.8–3.2 kHz). [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
 - **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* What straw phonation does to the vocal tract and the glottis; it is a very useful way to check whether the vowel line is breaking. [PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch07-s07.webp" alt="Diction and Pronunciation: The First Step in Getting the Lyrics Across (Coordinating Lips, Teeth and Tongue Without Biting the Words Shut) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

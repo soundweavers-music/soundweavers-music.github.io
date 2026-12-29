@@ -23,15 +23,23 @@ image: https://upload.wikimedia.org/wikipedia/commons/3/30/Byzantine_Lyra_Museo_
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/byzantine-lyra-history.webp" alt="拜占庭里拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拜占庭里拉琴屬弓弦樂器，最可能源自長頸梨形撥弦樂器潘杜拉，因改用弓而調整尺寸與構造。九世紀波斯地理學家伊本·胡爾達茲比赫記載其為拜占庭典型樂器；約900至1100年象牙盒上存最古圖像。它沿拜占庭貿易路線傳播，11至12世紀歐洲作家常以中世紀提琴與里拉互稱。此器被視為歐洲弓弦樂器祖先之一，影響中世紀雷貝克、義大利臂式里拉琴等；現代變體仍見於巴爾幹與黑海周邊。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/byzantine-lyra-timbre.webp" alt="拜占庭里拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拜占庭里拉琴音色溫潤而富有穿透力，具有獨特的中世紀弦樂特徵。其音質介於明亮與暗沉之間，帶有溫暖的諧音光澤。由於琴弦數量限制，音域相對較窄，主要集中在中音區，能夠發出清晰的旋律線條。通過弓弦的細微振動，共鳴體內的空氣產生自然的共鳴，使音色具有柔和的鼻音質感。與現代小提琴相比，里拉琴的音色更為樸素內斂，帶有古樸蒼涼的意味；相較於豎琴的明亮琪琪聲，則更具深度與歌唱性。其音響特徵典型地反映了中世紀拜占庭樂器的審美特徵。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/byzantine-lyra-material.webp" alt="拜占庭里拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 拜占庭里拉琴屬弦鳴樂器，現代變體多由整塊木料雕成梨形琴身，面板亦由木料鑿出，並開兩個半圓形音孔；克里特等現代形式受小提琴影響，加入琴頭、指板等造型。拜占庭里拉琴以馬尾弓拉奏。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/byzantine-lyra-technique.webp" alt="拜占庭里拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用弓拉奏弦線，保持弓與弦呈垂直角度，弓速均勻。

@@ -28,17 +28,25 @@ youtube_ids: JO1F6eMTDS4 8ACtll_t6go
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tin-whistle-history.webp" alt="高音哨笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 現代高音哨笛源自歐洲悠久的哨口笛家族。十九世紀，現代便士哨笛在英格蘭工廠化，羅伯特·克拉克自一八四○至一八八九年於曼徹斯特及新莫斯頓生產，一八五一年於大博覽會展出；其指法與六孔愛爾蘭笛及巴洛克笛相近。名稱「錫哨笛」早見於一八二五年，「便士哨笛」則因售價一便士而得名，二十世紀後流行於英格蘭、蘇格蘭、愛爾蘭與美國傳統音樂。一九六○年代愛爾蘭傳統音樂復興時，伯納德·奧弗頓應芬巴·弗瑞之請重製低哨笛。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tin-whistle-timbre.webp" alt="高音哨笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 高音哨笛音色清脆明亮，具有穿透力強的特質，能在樂隊中清晰突出。其音響具有輕快活潑的特徵，帶有些許金屬質感，在高音域尤其顯著。樂器音域約為兩個八度，主要活躍於中高音區，低音較為局限。
 
 哨笛的共鳴方式相對簡單直接，依靠氣流衝擊吹口邊緣產生振動，音色相比木笛更顯銳利。與豎笛相比，哨笛音色更明亮尖銳；與陶笛相比則缺乏溫潤感。其獨特的音響特質使其在凱爾特與愛爾蘭民俗音樂中能營造出歡快、輕靈的氛圍，極具辨識度。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tin-whistle-material.webp" alt="高音哨笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 高音哨笛為哨口氣鳴樂器。近代量產型多用捲製錫片或黃銅；常見現代型為黃銅或鍍鎳黃銅管身，配含哨口的塑膠吹嘴。舊式哨笛有圓柱黃銅管與鉛製哨口塞。另有錐形金屬片製、寬端以木塞形成哨口者，以及全金屬、聚氯乙烯、木製等變體；低音哨笛可用金屬、木或塑膠管，有時附調音滑管。其他部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tin-whistle-technique.webp" alt="高音哨笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

@@ -27,11 +27,15 @@ image: https://upload.wikimedia.org/wikipedia/commons/5/5e/TrebleKalimba.jpg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oopoochawa-history.webp" alt="Oopoochawa（暫譯）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：Oopoochawa 簧片琴起源於非洲中部地區，是傳統打擊樂器家族的重要成員。這種樂器利用多根彈性舌片產生音樂，每根舌片在被彈撥後會振動發聲，演奏者通過手指或指甲的精妙控制，可奏出豐富多變的音色。
 
 該樂器與著名的姆比拉拇指琴有相似之處，但在結構和音域上各具特色。在非洲傳統社區中，Oopoochawa 長期被用於宗教儀式、社交聚會及民間娛樂，承載著深厚的文化內涵。隨著全球化進程，這一樂器逐漸傳入世界各地，吸引音樂家與樂器愛好者的興趣。當代世界音樂運動推動了Oopoochawa的進一步推廣，使其成為跨文化音樂交流的橋樑，在民族音樂學研究與實踐中佔據重要地位。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oopoochawa-timbre.webp" alt="Oopoochawa（暫譯）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：Oopoochawa 簧片琴具有清脆明亮的音色，帶有溫潤的金屬質感。其聲音輕盈而富有彈性，每次按壓舌片時都會產生清晰的音粒感。樂器音域通常侷限於中高音區，但因擁有多根舌片，可奏出豐富的和聲效果。
 
@@ -39,9 +43,13 @@ image: https://upload.wikimedia.org/wikipedia/commons/5/5e/TrebleKalimba.jpg
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oopoochawa-material.webp" alt="Oopoochawa（暫譯）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：Oopoochawa 簧片琴主要由木質共鳴腔與金屬舌片組成。共鳴腔通常採用非洲硬木製作，提供音色的溫潤與共鳴效果。多根彈性舌片由金屬材料鍛造，具備良好的彈性與耐久性，能反覆彈撥而不失音質。舌片的厚度與材質直接影響音高與音色特性。樂器可能搭配皮革或布料作為裝飾或固定結構。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oopoochawa-technique.webp" alt="Oopoochawa（暫譯）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：將樂器以正確姿勢持於手中。
 

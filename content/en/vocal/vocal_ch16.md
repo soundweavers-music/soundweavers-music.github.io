@@ -26,6 +26,8 @@ Others think the belly has to stay pushed out. Pushing out is a result of breath
 
 The diaphragm is an umbrella-shaped muscle sitting below the lungs. When you breathe in it contracts and drops, the chest cavity gets larger, and air is drawn in. The abdominal cavity is pressed downward and the belly therefore moves outward. Note the order: the diaphragm drops first, then the belly moves out. Trying to push the belly out in order to pull air in reverses it.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s03.webp" alt="Deep Training for the Diaphragm: Building a Wide Dynamic Range of Breath — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 When you breathe out, the diaphragm relaxes and rises back into place, and the elastic recoil of the lungs and chest wall helps push the air out. This process is passive to begin with. That is exactly the problem: leave it entirely alone and the air rushes out, a long line runs out halfway, and airflow that strong works against the vocal folds vibrating.
 
 So the advanced training is about not letting it go back so fast. The muscles of the abdomen and the sides of the waist keep a little tension, opposing the rising diaphragm, so the airflow becomes fine and even. Classical singing calls this opposition — keeping the inspiratory posture while breathing out — appoggio. It is not holding your breath: the air keeps coming out, just very slowly.
@@ -39,6 +41,8 @@ One last warning: when the volume rises and the pitch goes up, muscle activity i
 ## An analogy
 
 **A balloon with the neck pinched.** Let go of a full balloon and the air sprays everywhere. Pinch the neck and leave a small opening and the air comes out fine and steady. Pinch too hard and nothing comes out at all, and the sound is gone; don't pinch at all and it is over in two seconds. Breath support is the strength in that hand, and it sits at the outlet, not inside the balloon.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s04.webp" alt="Deep Training for the Diaphragm: Building a Wide Dynamic Range of Breath — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Squeezing a toothpaste tube.** The right way is to press slowly from the end, with even force, so the paste comes out in a neat line. The wrong way is to grab it in the middle: a big blob comes out first and after that there is nothing but air. A long sung line is the same: go easy at the start and there will still be something at the end.
 
@@ -110,3 +114,5 @@ Next chapter takes the two ends of a note: how it starts and how it ends. Howeve
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Breath support is not one action; different singers reach the same projection with different torso strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the pelvic floor and the deep abdominal muscles in breathing: the anatomical counterpart of what is called the "dantian". [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you go, the more neck and shoulder muscle activity tends to rise. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s07.webp" alt="Deep Training for the Diaphragm: Building a Wide Dynamic Range of Breath — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

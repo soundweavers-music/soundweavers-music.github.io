@@ -31,16 +31,24 @@ Boom-ba 是膀胱提琴在部分歐洲與北美民俗傳統中的名稱；本頁
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bladder-fiddle-history.webp" alt="豬膀胱提琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 豬膀胱提琴原為歐洲與美洲民間樂器，早期由流浪樂師與乞丐使用至十九世紀初。其前身是長棒配腸弦與充氣豬膀胱的弓琴式擦弦樂器，後在波蘭、立陶宛、荷蘭等地發展出一至三弦。一六七五年荷蘭已以鼓圈取代膀胱，形成 bumbass；移民帶入美國賓州德裔社群，演變為 boomba等打擊樂器。一次大戰德軍亦以錫罐作共鳴器。現代分為立陶宛 pūslinė等擦弦型，與歐洲、北美、澳洲使用的打擊型。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bladder-fiddle-timbre.webp" alt="豬膀胱提琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 豬膀胱提琴音色依形制分為兩類：傳統擦弦以刻痕棍或馬尾弓拉厚腸弦，豬膀胱共鳴，可發出持續或節奏性低音；按弦改變音高，多弦時以空弦構成一至三音的簡單伴奏。打擊型以棍敲擊、頓地搖動鈴、鈸與木塊，聲音可近鼓滾及其他打擊聲；若保留調音弦，以刻痕棍拉奏會產生粗糙聲響，現代以彈簧取代弦時則純為打擊。與原初擦弦形制相比，後期打擊型以敲擊、頓地與附件搖響為主要聲響。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bladder-fiddle-material.webp" alt="豬膀胱提琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期以長桿為身，配一或多條粗腸線，共鳴器為充氣豬膀胱；拉奏用缺口棒或馬尾弓。後期荷蘭版本以鼓狀圓圈取代膀胱，夾於桿與單條腸線之間。美國打擊版本常見木桿、鈴、木塊、鈸與鈴鼓，部分以長彈簧取代弦，或完全去弦。一戰德國軍人亦用錫罐作共鳴器，另有木盒共鳴器。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bladder-fiddle-technique.webp" alt="豬膀胱提琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

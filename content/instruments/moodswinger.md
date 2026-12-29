@@ -28,16 +28,24 @@ Moodswinger 曾為噪音樂團 Liars 製作，其中一份交由吉他手／鼓�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/moodswinger-history.webp" alt="十二弦電齊特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 2006年3月，Yuri Landman受噪音樂團Liars委託製琴；半年後完成兩架Moodswinger，一架給吉他手兼鼓手Aaron Hemphill，一架自用。2008年推出量產型Moodswinger II。2009年他發展衍生型Home Swinger，供音樂節工作坊，參加者四小時內自製。2010年鳳凰城樂器博物館將兩型納入荷蘭樂器發明區收藏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/moodswinger-timbre.webp" alt="十二弦電齊特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Moodswinger 為十二弦電齊特琴，第三橋將每弦分成兩段，產生泛音多音。彈奏時可見輕柔攻擊音、對應泛音與低基音三音疊合；多數位置攻擊音與泛音同音，特定比例則成純五度或大三度。十二弦以四度圈調音，可彈出平均律音階各音，相鄰五弦與七弦分別構成五聲音階和大音階。不同於一般電吉他，它無琴格與真正琴頸，拾音器與電子裝置建於琴頸。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/moodswinger-material.webp" alt="十二弦電齊特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Moodswinger 有十二條弦，拾音器與電子元件裝設於琴頸而非琴身；第三橋以桿狀部件將弦分為兩段。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/moodswinger-technique.webp" alt="十二弦電齊特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指撥弦，琴上印有音階作為移動第三橋與讀音的依據。第三橋將弦分成兩段，撥擊靠近琴身的一側可產生泛音；簡單整數比的位置泛音清楚，較複雜的位置則不明顯。十二弦按四度圈調音，分成三組四弦，相鄰五弦構成五聲音階、七弦構成大音階，選對調性後可避免錯音。初學先熟悉調音、指彈與第三橋位置。

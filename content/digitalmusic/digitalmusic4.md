@@ -135,6 +135,8 @@
 ## 結語：錄音室裡沒有標準，只有選擇
 記住，在錄音的領域裡，**沒有所謂絕對的「正確」擺位**。如果把麥克風擺在奇怪的角度能錄出你心目中那個獨特的、夢幻般的聲音，那它就是正確的。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch04-s07.webp" alt="麥克風擺位：人聲錄製與噴麥、近接效應控制－結語：錄音室裡沒有標準，只有選擇（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 麥克風是你的畫筆，而你的嘴巴、你的距離、你對麥克風擺位的選擇，就是你的畫法。透過調整距離來控制低頻，透過角度來控制齒音，透過防噴罩來保護錄音品質。當你掌握了這些細節，錄音就不再是一個枯燥的程序，而是一場充滿創意的感官探險。
 
 下一堂課，我們要進一步探討麥克風的「兄弟姊妹」——原聲樂器收音技術。如果你覺得錄人聲已經很有挑戰性，那準備好迎接錄製木吉他時，那一整片「充滿空氣感的立體空間」吧！我們第 05 堂見！
@@ -146,5 +148,7 @@
 - [Wikipedia：Proximity effect (audio)](https://en.wikipedia.org/wiki/Proximity_effect_(audio)) —— 支撐第三節近接效應——心形指向麥克風靠近聲源時低頻增強的成因與運用。
 - [Wikipedia：Pop filter](https://en.wikipedia.org/wiki/Pop_filter) —— 支撐第二節噴麥的成因與防噴罩等減緩方式。
 - [Wikipedia：Microphone](https://en.wikipedia.org/wiki/Microphone) —— 支撐第一節指向性與擺位距離的基本邏輯。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch04-s08.webp" alt="麥克風擺位：人聲錄製與噴麥、近接效應控制－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

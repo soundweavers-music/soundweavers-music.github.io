@@ -28,15 +28,23 @@ youtube_ids: tH_dfASP0UI 4QTFoBM1B60
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ten-string-guitar-history.webp" alt="十弦吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 十弦吉他並非單一起源，早期巴洛克吉他已有五複弦十弦，1750至1850年間流行於歐洲的英式吉他則為六複弦十弦；葡萄牙與巴西民謠亦見十弦複弦吉他。1964年，Narciso Yepes 與 José Ramírez III 合作的十弦古典吉他，因他在柏林愛樂管弦樂團前演奏《阿蘭胡埃斯協奏曲》而受矚目；1963年後他錄音與演出皆用此琴，高品質十弦吉他出現後也促使其他演奏者投入。2008年 Mike Shishkov 示範十弦爵士吉他，2009年實心尼龍弦十弦電吉他推出。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ten-string-guitar-timbre.webp" alt="十弦吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 十弦吉他音色溫潤而富有層次感，兼具明亮與深沉的特質。其額外的弦線賦予樂器更寬廣的音域，低音弦提供深厚而共鳴充分的低頻，高音弦則保持清亮透徹的質感。共鳴方式獨特，複弦設計使得相同音高的弦相互振動共振，產生更飽滿的音量與立體感。相比標準六弦吉他，十弦吉他的低音更為豐富渾厚，接近古典吉他與豎琴的溫暖質感；高音部分則兼具電吉他的清晰與民俗樂器的有機感。其琶音效果尤為悅耳，音色既不失吉他的親和力，又因弦數增多而獲得更多音響層次與表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ten-string-guitar-material.webp" alt="十弦吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 十弦吉他琴身採用歐洲雲杉或西德牌木為面板，背側板使用巴西玫瑰木或印度紫檀等硬木。琴頸由馬哈根尼或雪松製成，指板採用烏木或玫瑰木。琴弦通常為尼龍弦，高音弦為纏繞式尼龍，低音弦採用尼龍纏銅或鋼製弦。琴橋、弦釘等配件由烏木或象牙替代品製成，金屬部件如品絲採用鎳銀合金。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ten-string-guitar-technique.webp" alt="十弦吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

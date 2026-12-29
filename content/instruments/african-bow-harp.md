@@ -28,15 +28,23 @@ youtube_ids: ZvxiJZcml6g jBlmunFVGuc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/african-bow-harp-history.webp" alt="非洲弓豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 起源與獵弓關係不確定；喀拉哈里沙漠桑人會將獵弓轉為音樂用途。有學者推測約西元前一萬三千年洞穴圖像可能描繪演奏音樂弓，但解讀有爭議。薩克斯認為最古老音樂弓過長且不屬獵人儀式，不視為獵弓，但仍視其為弦鳴樂器發展關鍵：從需共鳴器的單弦弓，發展出每弦一音、加弦成弓豎琴、豎琴與里拉，再拉直加橋形成魯特。其後隨文化交流傳至巴西、美國阿帕拉契亞、關島、模里西斯、留尼旺、紐西蘭、夏威夷與古拉索等地。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/african-bow-harp-timbre.webp" alt="非洲弓豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 非洲弓豎琴音色溫潤而富有穿透力，具有獨特的親密感與靈性。其音域跨越中高音區，音色兼具明亮與暗沉的特質，每根弦發聲時帶有微妙的泛音變化。琴身共鳴腔體有限，使其音量相對內斂卻富有層次感。與古典豎琴相比，非洲弓豎琴音色更顯粗糲與質樸，帶有手指彈撥時的觸感質感；與吉他相比，其音色較為柔和溫暖，缺乏吉他的明快銳利。弦與琴身的直接共鳴方式賦予其特有的有機感，使音色具有令人冥想的療癒特質，廣泛應用於世界音樂與環境音樂創作中。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/african-bow-harp-material.webp" alt="非洲弓豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 非洲弓豎琴的琴身多為具彈性的木條，長度約0.5至3公尺，兩端以緊繃弦線相連，弦線通常為金屬。發聲時可用手或木枝撥、擦或敲擊。共鳴部件常見為附於弦桿背側的葫蘆，也可將一端置入口中，或以地面坑洞、葫蘆作共鳴。其他地區另有銅弦、竹身、腸線、椰子殼、馬塔伊木與纖維弦等材質；未載明者不作推定。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/african-bow-harp-technique.webp" alt="非洲弓豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時通常以手或木棒撥動張緊的金屬弦，有時也用輔助弓擦弦；喀拉拉的 Onavillu 則以細棒敲擊。樂器本身沒有內建共鳴器，初學可先將一端置入口中，或把弓身立於地面坑洞、附掛葫蘆，使聲音清楚。口部共鳴可隨演奏改變大小，讓泛音形成旋律。基本操作順序為：固定弓身、保持弦張緊、撥出開放音，再以手指按閉弦段產生另一基本音；科薩語稱開放音為 vu（開放）、按閉音為 ba（按閉），音差多為全音，祖魯或聰加可較小。非洲多由獨奏者演奏，卡波耶拉則在圓形編制中使用。

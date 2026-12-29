@@ -28,6 +28,8 @@ youtube_ids: GDu6w66F5dU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ride-cymbal-history.webp" alt="疊音鈸——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 疊音鈸源於20世紀初的美國爵士樂文化。隨著爵士樂的發展，鼓手們需要一種能夠維持穩定節奏感的銅鈸樂器，疊音鈸應運而生。相比碎音鈸的尖銳音色，疊音鈸提供了更圓潤、更具穩定性的音質，適合長時間的連續敲擊。
 
 1930至1940年代，疊音鈸逐漸成為爵士鼓組的重要組成部分，著名鼓手如Chick Webb和Gene Krupa等人的使用推動了其普及。隨著爵士樂向世界各地傳播，疊音鈸也隨之傳入歐洲、亞洲等地區，成為現代鼓組的標準配置。
@@ -36,11 +38,17 @@ youtube_ids: GDu6w66F5dU
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ride-cymbal-timbre.webp" alt="疊音鈸——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 疊音鈸具有明亮而清脆的音色，帶有適度的溫暖感，音域位於中高頻至高頻範圍。其獨特之處在於具備良好的穿透力，能在樂團中清晰凸顯。敲擊時產生的聲響具有層次感，既能發出清亮的定音，亦可奏出溫潤的延音。與碎音鈸相比，疊音鈸的音色更渾厚飽滿，共鳴更持久深沉；相較於腳踏鈸則顯得更開放明亮。其共鳴方式源於鈸體的自由振動，能產生豐富的泛音，使音色富有質感。無論輕輕敲擊或用力撞擊，都能展現不同的音樂表情，是鼓組中維持穩定律動的重要聲源。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ride-cymbal-material.webp" alt="疊音鈸——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 疊音鈸由黃銅合金製成，通常採用B8或B20銅錫合金，提供明亮而溫暖的音色。鈸面經過精心敲打和車削，形成獨特的音色曲線。鈸心部位可使用不同厚度的金屬片以調整音質，邊緣設計影響泛音特性。鈸片下方配有布墊或皮革墊圈，安裝於鼓架上以減少不必要的振動。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ride-cymbal-technique.webp" alt="疊音鈸——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 疊音鈸屬體鳴，Hornbostel–Sachs 111.24，常見於歐洲鼓組。演奏時通常固定於鼓組最右側、落地鼓上方，以鼓棍敲擊維持穩定節奏，而非作碎音鈸重音。初學可分別練習鈸面與鈸心：敲鈸面得持續閃爍聲，敲鈸心得較明亮、清晰的單音。木頭鼓棒音色較平滑安靜，尼龍頭鼓棒較突出；使用鼓掃或錄音時，輕柔擊打薄碎音鈸亦可作疊音用途。除開合聲外，疊音鈸可代替腳踏鈸節奏。

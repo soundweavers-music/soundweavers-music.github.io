@@ -28,16 +28,24 @@ youtube_ids: MHj9XlV3fFg JTtx42_Bpog
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/drum-history.webp" alt="鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鼓的起源可追溯至新石器時代，中國有西元前5500至前2350年鱷魚皮鼓；西元前六千年兩河文明亦已有鼓。青銅時代越南北部東山文化製作青銅鼓。鼓長期用於通訊與權力象徵：非洲傳訊鼓模仿語言聲調，斯里蘭卡鼓有逾2500年國家與社群溝通史，蒲隆地卡央達鼓象徵王權。軍事上，中國軍隊曾以鼓激勵士氣，瑞士僱傭兵使用早期小鼓；現代流行音樂與爵士中，鼓常指多鼓與銅鈸組成的爵士鼓。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/drum-timbre.webp" alt="鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 作為膜鳴樂器，鼓的音色主要由鼓面振動與鼓身共鳴決定。音域可隨鼓身尺寸與張力改變：張力越高，音高上升、音量下降；鼓身直徑越大音越低，深度與厚度越大音量越高；敲擊速度與角度也影響音量。鼓面越厚或帶塗層、音環，泛音越少，聲音較乾；單層鼓面泛音較多。不同鼓身形狀與單雙面配置使音色差異明顯，例如碗形定音鼓可調至特定音高，截角圓錐或高腳杯形鼓則各有共鳴。爵士鼓手多選高音、共鳴而安靜的鼓，搖滾鼓手偏好大聲、低頻且較乾的鼓。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/drum-material.webp" alt="鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鼓的基本發聲體是張於鼓身開口的膜，歷史上亦見鱷魚皮鼓面；現代鼓面另有雙層、白色塗層、中央銀黑點及周緣音環等處理。鼓身可為木製，如桃花心木、槭木、樺木，亦見掏空樹幹、金屬桶及青銅東山鼓。其他部件包括固定鼓面的鼓圈、張力桿、耳座，以及橫跨鼓面的金屬響弦；敲擊工具有木製鼓棒、氈頭鼓棒與鼓刷。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/drum-technique.webp" alt="鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏鼓時，先將鼓穩置於地面、支架或腿上，使鼓面朝向演奏者；以手掌、指腹或鼓棒、鼓槌敲擊鼓面發聲，亦可使用踏板連槌。初學可先練單手擊打，再加入另一手或鼓刷，保持手腕放鬆。若為成組鼓或爵士鼓，先辨認各鼓與鈸位置，依節奏型交替擊打。調整鼓面張力可改變音高與音量，張力較高時音調較高、音量較低。

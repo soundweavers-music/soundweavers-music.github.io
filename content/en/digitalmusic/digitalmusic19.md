@@ -4,6 +4,8 @@
 
 In the world of digital music production we spend our whole lives chasing "clean": clean recordings, a clean signal chain, a clean mix. And yet what really makes music sound "like a record" is often not clean. It is that layer of exactly the right amount of **dirt**. In this lesson the topic is **saturation**, and its relatives: distortion and overdrive. You will learn how to use saturation to inject analog harmonics into your sound, add presence, give it a warm texture, and bring the mix closer to the "record sound" listeners are used to, without sacrificing dynamic range.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s01.webp" alt="Saturation and Distortion: Injecting Analog Harmonics — What this lesson covers:getting to know distortion, that good friend (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## What is saturation? Adding overtones to a sound
@@ -197,6 +199,8 @@ Conventional saturation applies distortion to the whole spectrum (or to one whol
 
 These are starting points that have held up in real sessions. Adjust them to the material in front of you.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s11.webp" alt="Saturation and Distortion: Injecting Analog Harmonics — Saturation settings that work in practice (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ### Snare saturation
 
 - Plugin: Waves J37 (Tape)
@@ -291,6 +295,11 @@ Today's digital saturation plugins (FabFilter Saturn 2, iZotope Trash 2, Kazrog 
 | Soft clipping | Gentle peak shaving, usable in a mix |
 | Hard clipping | Violent peak shaving, for sound design |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s12.webp" alt="Saturation and Distortion: Injecting Analog Harmonics — Recap (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Saturation is the most underrated mixing tool: it is a **dynamics processor**, a **frequency shaper**, a **harmonic generator** and a **stereo widener** all at once. Learn to use it and your mixes move on from a digital template to a finished piece with analog texture.
 
 Next lesson we look at advanced compressor work, from parallel compression to multiband, so your control over dynamics goes up another level.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s13.webp" alt="Saturation and Distortion: Injecting Analog Harmonics — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

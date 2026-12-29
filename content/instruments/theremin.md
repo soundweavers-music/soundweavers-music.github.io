@@ -28,16 +28,24 @@ youtube_ids: lY7sXKGZl2w K6KbEnGnymk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/theremin-history.webp" alt="特雷門——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 俄國物理學家李昂·特雷門於1920年10月發明特雷門，源自蘇聯政府支持近接感測研究，1928年在美國取得專利。他巡迴歐洲後赴美，授權美國無線電公司生產；1929年推出特雷門琴，商業不順但吸引聽眾。同年約瑟·舒爾凌格為其創作《特雷門與樂隊組曲》，由發明家演奏。第二次世界大戰後因更容易演奏的電子樂器出現而式微，轉由電子愛好者與套件玩家延續，羅伯特·穆格曾製售套件。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/theremin-timbre.webp" alt="特雷門——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 特雷門屬電鳴樂器，Hornbostel–Sachs 531.1。其發聲不靠實體接觸，演奏者以手接近垂直金屬桿改變音高，接近水平環狀圈改變音量；手距音量天線越遠，聲音越強。由於音高由電容式位置感應連續控制，沒有明顯按鍵或指位記號，音色呈現無固定分段的連續變化，音準全憑演奏者感覺。它的聲音常與詭異情境連結，早期電影也以它營造恐怖氣氛。與需實體接觸演奏的樂器相比，差異在於以身體位置直接操控振盪迴路。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/theremin-material.webp" alt="特雷門——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 特雷門的控制部件有兩個金屬天線，一為長直金屬桿，一為水平環狀金屬圈；演奏者手部與天線距離改變電容，影響振盪迴路頻率。樂器屬電鳴，Hornbostel–Sachs編號531.1，地區為歐洲／俄羅斯。發聲由電子振盪迴路產生信號，經放大送至揚聲器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/theremin-technique.webp" alt="特雷門——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 特雷門為電鳴樂器，Hornbostel–Sachs 編號 531.1，地區為歐洲／俄羅斯。演奏時不需持琴，也不需觸碰樂器；演奏者站在兩根金屬天線前，通常右手控制音高、左手控制音量。手與天線距離改變電容，影響振盪迴路而發聲。要奏較高音，手靠近音高天線；要較大音量，手離開音量天線。因手的位置沒有明顯記號，初學需靠感覺控制音準。

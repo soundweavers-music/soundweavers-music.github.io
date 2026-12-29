@@ -192,6 +192,8 @@ The secret to keeping the **groove**: don't use 100% strength, and let each note
 
 Here is a complete vocal timing correction session.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s11.webp" alt="Timing Correction: Using Elastic Audio and Warp — 9. In practice:a vocal timing correction workflow (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ### Step 1: Prepare
 
 1. Import the vocal recording (usually a 44.1 kHz / 24-bit WAV).
@@ -259,4 +261,9 @@ To bring drum loops at different BPMs into one project, warp each loop separatel
 
 Warp and elastic audio are among the most powerful tools in modern production. They give you timing control nobody had before, and at the same time they ask more of your musical judgement. Learning **when to warp and when not to**, and **how much quantising is just right**, is what separates a professional producer from an amateur.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s12.webp" alt="Timing Correction: Using Elastic Audio and Warp — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Remember: the goal of warping is not to put every millisecond on the grid. It is to make the music sound **natural, moving and alive**. The tool is only the means; the musicianship is the point. Next lesson we look at combining this technique with more advanced arrangement ideas to build sound with more depth.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s13.webp" alt="Timing Correction: Using Elastic Audio and Warp — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

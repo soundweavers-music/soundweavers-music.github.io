@@ -36,6 +36,8 @@ One more thing that gets overlooked: singing in tune depends on hearing and on b
 
 **Someone else's shoes.** Half a size out and the same pair of shoes rubs. You wouldn't conclude your feet are wrong because you can't get into someone else's shoes. Keys are the same: the song is fine, your feet are fine, this pair doesn't fit.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch13-s04.webp" alt="The Art of Choosing a Key: Finding the Range Where You Sing Best (A Simple Range Test for People With No Music Background) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A height barrier.** When a truck can't get under the height barrier, it isn't that the truck is bad or the road is bad. The clearance doesn't suit that vehicle. Dropping the key is taking another route; you still get where you were going. Forcing through damages something, and that something is the vocal folds.
 
 **A picture frame and a hook.** The song's range is the frame, a fixed size. Your range is the height of the hook on the wall. The same picture can hang higher or lower; what matters is that all of it is in your line of sight, not half of it up at the ceiling.
@@ -105,3 +107,5 @@ Next chapter is about distributing emotion: in the same song, where to hold back
 - **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* The voice range profile is a standardised objective measurement, not a feeling that "I can sing that". [PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/).
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing in tune depends on hearing and body sensation at once; headphones or a change in the monitoring balance set the two against each other. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* Too much external feedback, and intonation actually gets worse. [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch13-s07.webp" alt="The Art of Choosing a Key: Finding the Range Where You Sing Best (A Simple Range Test for People With No Music Background) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

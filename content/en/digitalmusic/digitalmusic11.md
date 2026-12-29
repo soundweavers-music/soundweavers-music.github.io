@@ -269,14 +269,21 @@ Mistake five: trusting the eyes and not the ears. Many people lean on the visual
 - [ ] After reading "Gentle vs aggressive correction: keeping the performance natural", "Formant correction: keeping the voice natural" and "Correcting vibrato without killing the emotion", I can compare gentle and aggressive correction, explain why formant correction affects how natural a voice sounds, and list ways to keep the emotion while working on vibrato.
 - [ ] After reading "Pitch correction as a creative effect: the T-Pain effect", "A working workflow: from the raw recording to perfect pitch" and "Common mistakes and how to avoid them", I can describe how the T-Pain effect is made and when to reach for it, follow the chapter's workflow once from a raw recording to a corrected take, and list at least two common mistakes with a way to avoid each.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s12.webp" alt="Vocal Correction: Pitch Detection and the Basics of Pitch Correction — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## Closing
 
 Vocal correction is the art of taking things away. A really good mixer does not do a lot to the sound; they make only the most necessary, most precise adjustments, so the original performance can show itself without anything in the way. Once you can detect pitch and correct it with skill, your work moves up from "you can hear what they are singing" to "it sounds like a record".
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s13.webp" alt="Vocal Correction: Pitch Detection and the Basics of Pitch Correction — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 The most important attitude in all of this: every time you open Melodyne or Auto-Tune to correct a vocal, remind yourself that your job is not to turn the singer's voice into what you want. It is to help that voice show the best version of what it already is. Correction is support; the performance is the point.
 
 Remember, the tool is always only support. What matters in the end is your ears and your taste. Every correction is ear training, and every adjustment deepens your understanding of music. With experience and technique, you will find your own balance between precision and naturalness. Don't be afraid of mistakes: every correction you are not happy with makes the next one better.
 
 Next lesson we continue with advanced vocal correction: how to fit a corrected vocal into a mix, how to handle the correction of harmony and doubled vocals, how to use pitch correction as part of the arrangement, and further vocal production techniques. Keep at it, keep practising, and you will keep improving.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s14.webp" alt="Vocal Correction: Pitch Detection and the Basics of Pitch Correction — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

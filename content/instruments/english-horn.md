@@ -28,16 +28,24 @@ youtube_ids: 3PKrFkGiGoU fjoPMmQ-1Fo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/english-horn-history.webp" alt="英國管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 約1720年西里西亞，Weigel家族將球狀喇叭口加於oboe da caccia型彎曲管身，形成現代英國管雛型。此名並非源自英國；因早期形制像中世紀宗教圖像中天使吹奏的號角，德語區稱engellisches Horn，後轉為English horn。1749年起corno inglese見於義、德、奧總譜，最早特定管弦樂聲部為Jommelli歌劇Ezio；1750年代Gluck、Haydn使用，1770年代出現首批協奏曲。19世紀後經貝里尼、羅西尼與白遼士作品更受注意，但1800年前法國、1830年代前英國並不常用。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/english-horn-timbre.webp" alt="英國管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 英國管以雙簧片振動驅動圓錐管身發聲，指法與雙簧管相同，但管身較長、簧片較寬，喇叭口呈梨形，使音色較雙簧管覆蓋、柔和而幽暗，並帶鼻音，較接近同族的愛之雙簧管。其發聲音域通常自中央C下方的E3至中央C上方兩個八度的C6，部分版本可下至E♭3。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/english-horn-material.webp" alt="英國管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 英國管管身通常以非洲黑木（又稱格瑞那迪拉）製作，部分製作者也提供可可波羅木或紫心木；另有塑膠樹脂與楓木製品。發聲體簧片由折成兩片的蘆竹製成，其蘆竹部分較雙簧管簧片更寬更長，基部通常有一段金屬線，用以固定簧片並穩定音色與音高。簧片直接裝在金屬彎管上，不使用雙簧管簧片常見的金屬管與軟木包覆。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/english-horn-technique.webp" alt="英國管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 學習英國管通常由雙簧管演奏者兼任，操作順序為將雙簧片直接裝入彎曲金屬管，再接上管身。發聲原理與雙簧管相同，依靠簧片振動；簧片較寬較長，底部以金屬線固定兩片，穩定音色與音高。初學重點是掌握雙簧管式指法、控制簧片振動，並注意譜面音比實際音高純五度。

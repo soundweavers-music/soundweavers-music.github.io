@@ -28,16 +28,24 @@ youtube_ids: RK9SXtIPw0Y uo5-ci89_zI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/krar-history.webp" alt="克拉爾里拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克拉爾里拉琴在阿姆哈拉社會曾被視為受惡魔啟發的低劣樂器，與神聖的 Begena 相對，多用於讚美女、情歌與肉體愛。德格政權曾禁止演奏，並在阿斯馬拉、亞的斯亞貝巴等地監禁演奏者。它長期與流浪者瓦塔、阿茲馬里及亡命徒相連，前者以琴乞食，後者以琴唱法諾戰歌。後來在厄利垂亞，它從昔日被視為玩物的樂器轉為最受歡迎的弦樂器之一，進入世俗音樂、情歌與詩歌表演。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/krar-timbre.webp" alt="克拉爾里拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克拉爾里拉琴為弦鳴樂器，五或六條弦決定可用音高，並調成五聲音階。音色依演奏技術而異：撥奏產生柔和音色，掃弦則帶來和諧脈動；拉奏亦為演奏方式之一，但其音色細節未見說明。現代克拉爾可擴音，音量控制方式與電吉他、小提琴類似。音域與同族樂器差異未見說明。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/krar-material.webp" alt="克拉爾里拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：克拉爾里拉琴為碗形里拉琴，發聲體為五或六條弦；常見裝飾使用木、布與珠。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/krar-technique.webp" alt="克拉爾里拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克拉爾里拉琴有五或六條弦，弦數決定可用音高，並調成五聲音階。演奏時可依需要選擇拉弓、掃弦或撥弦：撥弦產生柔和音色，掃弦則形成和諧脈動。現代克拉爾里拉琴也可像電吉他或小提琴一樣使用擴音。

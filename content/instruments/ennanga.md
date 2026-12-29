@@ -28,16 +28,24 @@ youtube_ids: 9tLXef8WEeA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ennanga-history.webp" alt="恩南加弓豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 恩南加弓豎琴為烏干達干達人的弓豎琴，屬非洲弓豎琴傳統。此類樂器與古埃及無前柱豎琴相近，早期壁畫可追溯至西元前3000年；西元前2500年已有成熟弓豎琴形象。克勞斯·瓦克斯曼認為可攜式弓豎琴由埃及沿尼羅河傳至東非，烏干達為中心，二十世紀中葉25個族群中12個有豎琴傳統。古埃及後期角形豎琴興起，弓豎琴轉存民間與周邊地區。恩南加採勺入杯式，琴頸鬆置碗形共鳴箱，靠弦張力固定。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ennanga-timbre.webp" alt="恩南加弓豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 恩南加以彈撥發聲，弦振動經半球形木箱與羚羊皮膜放大，音色帶細碎金屬響聲；弦軸上偶加金屬響片，使伴奏男聲時增添沙沙共鳴。七或八弦使音域相對有限。與同族弓豎琴相比，其頸由箱內穿出皮膜並上彎，共鳴膜與響片配置使音色較多金屬響聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ennanga-material.webp" alt="恩南加弓豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 恩南加弓豎琴的琴身由一整塊木料製成，外形近半球；發聲面為張緊的羚羊皮膜，以皮條綁繫於琴身底部。琴頸裝於琴身內部，自膜面小圓孔穿出並向上彎曲。七至八條弦一端固定於琴身內木塊，另一端經皮膜接至琴頸上的調音弦軸。部分樂器在弦軸加裝小型金屬響片以增添音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ennanga-technique.webp" alt="恩南加弓豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 恩南加為撥弦樂器。演奏時先確認七或八條弦由琴內木塊穿出膜面，接至琴頸上的弦軸；以手指撥弦發聲。若弦軸裝有小型金屬響片，撥弦時會增添音色。初學可先逐弦撥響，再配合男聲歌唱練習。

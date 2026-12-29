@@ -32,6 +32,8 @@
 
 子音大部分是無聲的。發 P、T、K 時，氣流被嘴唇、舌尖或舌根短暫擋住，這是塞音；發 S 時，氣流沒有被擋住，而是通過狹窄的齒縫產生摩擦噪音，這是擦音。這幾種音聲帶都會短暫停振。如果每個子音都又重又長，聲帶就得一直重新啟動，喉嚨當然累。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s03.webp" alt="母音與子音的聲學策略：讓咬字成為律動的一部分－原理：為什麼會這樣（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 母音相反。發「啊」「衣」「嗚」時聲帶持續振動，氣流順順通過，這才是聽眾真正聽到的那條線。母音之間真正的差別是共振峰的位置：口腔與咽腔的形狀改變，被放大的頻率就跟著改變（Vurma, 2022）。所以換母音其實是換聲道形狀，不是換一個「共鳴腔」（Aura et al., 2022）。
 
 子音還有一個功能：它決定拍子落在哪裡。你先讓嘴唇或舌尖碰到定位，真正出聲的瞬間留給母音，字就會有彈性。這不是偷跑，是把「接觸」和「發出聲音」拆開。
@@ -43,6 +45,8 @@
 ## 打個比方
 
 **鼓與長音。** 鼓點決定拍子落在哪裡，長音決定音樂是什麼顏色。鼓敲完就沒了，弦可以一直拉。你的嘴巴只有一組器官，所以不是分工，是比例：子音像鼓皮被敲到的那一瞬間，母音是餘響。失真在：鼓和長音是兩件樂器，你的嘴只有一套。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s04.webp" alt="母音與子音的聲學策略：讓咬字成為律動的一部分－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **蓋印章。** 子音是印章碰到紙的那一下，母音是印出來的墨。你不需要把印章壓進桌裡，碰一下、離開，圖案最清楚。壓太久紙會破，那就是喉嚨痛。
 
@@ -57,6 +61,8 @@
 1. 關掉聲音，只用氣做「P、T、K、S」。
 2. 嘴唇、舌尖、舌根像鼓棒，碰一下立刻彈開，不要拖成「Puh」「Tuh」。
 3. 做十次。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s05.webp" alt="母音與子音的聲學策略：讓咬字成為律動的一部分－現在就做（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 感覺：嘴唇中央、舌尖前緣、舌根分別在動，下巴幾乎不動。做錯會怎樣：下巴跟著開合，喉嚨很快就會緊。停下來，手按住下巴，只動嘴唇。
 
@@ -110,3 +116,5 @@
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。聲道共鳴的調整是真實的動作，會反映在頻譜與音量上；換母音就是換這一組調整。
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。內視鏡看到的「共鳴位置」其實是聲道形狀的變化，不是聲音跑到某個空腔裡。
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。半閉口（哼鳴、彈唇）為什麼能幫你維持連續氣流：口腔後方的阻力讓聲帶用較低的壓力工作。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s07.webp" alt="母音與子音的聲學策略：讓咬字成為律動的一部分－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

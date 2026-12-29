@@ -28,16 +28,24 @@ youtube_ids: S4P_ymodXUs o_gXjc2KsPc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/woodblock-instrument-history.webp" alt="響木——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西方響木的起源年份不明，其為單木製小型槽鼓，在管弦樂譜中以法、德、義語標示，雷格泰姆與爵士音樂中另有別稱。中國梆子約於明末清初、十七世紀左右隨梆子腔興起而流傳各地，發展出木棒式、方框式、枕梆子、手梆子與腳梆等形制，用於戲曲、民間合奏與擊節。寺廟木魚成套使用，現代另有塑膠響木，並可固定於爵士鼓大鼓上。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/woodblock-instrument-timbre.webp" alt="響木——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 響木屬體鳴樂器，發聲來自單塊木料上的縱向狹縫。西方管弦樂響木多以硬木製成，以鼓棒敲擊時產生尖銳、短促的爆裂聲；改用較圓的軟槌或硬槌，則音高較低、聲音較飽滿，呈敲擊感。音色可隨槌頭軟硬與敲擊方式改變。與同族樂器相比，中國梆子為小型長方形高音響木，木魚為圓形魚狀體鳴器，廟堂響木由四件以上木塊組成。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/woodblock-instrument-material.webp" alt="響木——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西方管弦樂用的響木（Woodblock）由單塊木頭製成，一般以柚木或其他硬木製作，外形為長方形或圓柱形木塊，並開有一至兩個縱向空腔。演奏時以棒敲擊，亦可用較圓的軟槌或硬槌。現代塑膠版本可代替木頭。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/woodblock-instrument-technique.webp" alt="響木——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手持樂器，以敲擊方式發聲。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

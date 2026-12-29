@@ -28,17 +28,25 @@ youtube_ids: 5rBm9lZ7-ko tTiTbaJWlsc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/portuguese-guitar-history.webp" alt="葡萄牙吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 葡萄牙吉他源自中世紀西特爾，十三世紀已在葡萄牙吟遊詩人與宮廷圈使用，十七至十八世紀進入劇場、酒館與理髮店。約一七五〇年英式吉他傳入，一七八六年辛普森製品流行，影響調音鍵、尺寸與六組雙弦配置。十九世紀中葉後，它與里斯本法朵結合，經本地製琴師加寬琴身、延長有效弦長，成為獨立樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/portuguese-guitar-timbre.webp" alt="葡萄牙吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 葡萄牙吉他音色明亮清脆，具有獨特的金屬質感和穿透力。十二根鋼弦分組排列產生豐富的和聲層次，低音部分溫潤飽滿，中高音則閃爍靈動。其音域寬廣，可覆蓋從深沉的低頻到尖銳的高頻，擅長表現細膩的音樂線條。
 
 相比西班牙古典吉他的溫和圓潤，葡萄牙吉他因鋼弦材質而更具光澤感與穿透性。共鳴腔體精妙設計，使其產生溫暖卻不失明亮的特質，特別適合法多音樂的哀傷與熱烈表達。雙弦組合產生的自然顫音效果，賦予其獨有的音響魅力，在室內空間中能營造親密而富感染力的音樂氛圍。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/portuguese-guitar-material.webp" alt="葡萄牙吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 葡萄牙吉他屬弦鳴樂器，發聲體為十二條鋼弦，以六組雙弦排列。演奏者以指甲撥弦，傳統撥片為玳瑁，今多為尼龍或塑膠。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/portuguese-guitar-technique.webp" alt="葡萄牙吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學葡萄牙吉他時，以十二根鋼弦分六組雙弦撥弦發聲；右手以指甲側角撥弦，避免指肉觸弦，未使用的手指可放在面板上的護板（guarda-unhas）上。先練 figueta（拇指與食指撥奏），再練 dedilho（食指上下撥弦），並掌握 trinado（三連音裝飾）、滑音、單弦撥奏與顫音。伴奏里斯本風格時，先奏出以旋律後半為基礎的前奏，再以短句呼應歌者；科英布拉風格則以拇指下撥後滾過全弦，食指交疊於拇指前，與木吉他共同和聲。

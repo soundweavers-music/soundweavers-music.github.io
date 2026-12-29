@@ -28,16 +28,24 @@ youtube_ids: ths6YHITLTU 3QtHorU1RuA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/timbales-history.webp" alt="蒂姆巴雷斯鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂姆巴雷斯鼓源自十九世紀傳入古巴的定音鼓，先用於典型管樂團；後以金屬鍋、豬油罐製成較淺單面鼓，改用直棒。二十年代中期，因哈瓦那禁止邦戈鼓，出現小型 timbalitos 替代；查朗加樂團取代典型管樂團後，蒂姆巴雷斯鼓成為核心。三十年代 Ulpiano Díaz 加入牛鈴並推廣扇形擊法；五十年代在哈瓦那夜總會與即興演奏會中發展，受爵士鼓影響。七十年代松戈樂團融入倫巴與放克，並與鼓組混用；九十年代出現教學錄影。其後經 Ubaldo Nieto 與 Tito Puente等人在紐約、拉丁爵士、曼波、騷莎、拉丁搖滾、雷鬼與嘻哈中傳播。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/timbales-timbre.webp" alt="蒂姆巴雷斯鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 蒂姆巴雷斯鼓為淺身單面膜鳴鼓，金屬鼓殼；相較單面嗵鼓，鼓身較淺，通常調音較高，尤其相對於尺寸。其中兩鼓的平均直徑不同。演奏者以木棒敲擊鼓面與鼓殼，並運用邊擊、滾奏等手法，產生廣泛打擊表現；鼓殼音與牛鈴、鈸常負責維持節奏。塑料鼓面可提升音量與耐用度，有時也徒手敲擊。與古典定音鼓不同，它不用軟頭槌，而以直棒敲擊，因此可敲出鼓殼音與邊擊。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/timbales-material.webp" alt="蒂姆巴雷斯鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂姆巴雷斯鼓為單面膜鳴鼓，鼓身外殼通常為金屬，亦有木製鼓身；鼓面早期使用小牛皮，現多為塑膠，以取得更大音量與耐久性，並固定於鋼製鼓圈。演奏用鼓棒為木製。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/timbales-technique.webp" alt="蒂姆巴雷斯鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者站立於鼓架前，以木製鼓棒敲擊鼓面與金屬鼓殼，也可用手。初學先練鼓面開放音與悶音、鼓殼節奏（cáscara），並配合牛鈴或鈸維持拍點；再學巴奎特歐（baqueteo）、曼波（mambo）、恰恰（chachachá）等擊法。進階可練獨奏用的滾奏、邊擊，以及同時敲鼓面與邦戈鈴。

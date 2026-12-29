@@ -371,11 +371,15 @@ Play it from beginning to end and confirm the joins are smooth, there is no nois
 - [ ] After reading "Crossfade types: equal power vs equal gain" and "Editing the crossfade by hand", I can explain how equal power and equal gain crossfades differ, and say what I adjust when I edit a crossfade by hand.
 - [ ] After reading "Dealing with clicks and pops at edit points", "Strip Silence: removing the silence between phrases", "Consolidating the comp: the final clean track" and "A full worked example: comping a lead vocal", I can name what causes clicks and pops at edit points and how to deal with them, explain what Strip Silence is for, and follow the chapter's walkthrough to turn a comp into a final track (including the vocal example).
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch09-s12.webp" alt="Track Editing: Comping and Crossfades — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## Recap
 
 Comping and crossfades are the two most important and most used editing techniques. Comping is how you find the precious moments in a pile of takes; the crossfade is how you join those moments smoothly, without leaving a mark.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch09-s13.webp" alt="Track Editing: Comping and Crossfades — Recap (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 From recording several takes, through organising and judging them, to building the comp track and finally crossfading and consolidating, every step takes practice and patience. Start with a short section, a chorus for example, and once the operation is familiar, extend it to the whole song. With experience you will get faster at judging which takes to keep and which to drop, and at reaching a natural result with the fewest crossfades.
 

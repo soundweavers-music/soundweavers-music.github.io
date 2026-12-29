@@ -28,15 +28,23 @@ youtube_ids: W0O_6kmUMws N8mgjtrp1gg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/donso-ngoni-history.webp" alt="頓索恩戈尼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 恩戈尼琴至少於1352年由伊本·白圖泰見於曼薩·穆薩宮廷；1620年代理查德·喬布森記述其在甘比亞常用，具大葫蘆腹、長頸與六弦。頓索恩戈尼琴與瓦蘇盧文化圈的頓索（獵人與說書人階級）有關，多用於儀式，常伴唱並與卡蘭揚（金屬刮管）合奏。卡馬萊恩戈尼琴約1950至1960年代由阿拉塔·布魯萊創製，流行於瓦蘇盧，促成1970至1990年代瓦蘇盧音樂興起；調音以五聲音階為主，後有七聲音階探索，共鳴體多用葫蘆，弦數由六增至八至十八。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/donso-ngoni-timbre.webp" alt="頓索恩戈尼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 頓索恩戈尼琴音色明亮而富有穿透力，具有溫暖的木質感。其音域寬廣，高音清脆靈動，低音渾厚有力，中音區則溫潤飽滿。樂器採用共鳴箱共鳴方式，弦振動時激發木製琴體產生豐富的泛音，營造出層次感強的音響效果。相比於吉他的明快，頓索恩戈尼琴音色更具非洲民族特色；相比於琵琶的清亮，其共鳴更加深厚厚實。撥弦時音色變化多端，輕柔撥弦溫婉如歌，有力撥弦則顯得熱烈奔放。整體音響具有極強的表現力和感染力，常帶有輕微的鼻音特徵，使其在樂隊中易於脫穎而出。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/donso-ngoni-material.webp" alt="頓索恩戈尼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 頓索恩戈尼琴的共鳴箱以木頭或葫蘆製成，箱面蒙乾燥動物皮，常見山羊皮。它有長頸，底部為大葫蘆共鳴體，並張六弦。較小的卡馬雷恩戈尼琴多以葫蘆作共鳴箱，不同於傳統木製魯特型恩戈尼琴。弦數後來增至八、十、十二、十四、十六或十八。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/donso-ngoni-technique.webp" alt="頓索恩戈尼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴靠於肩上或置於身前。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

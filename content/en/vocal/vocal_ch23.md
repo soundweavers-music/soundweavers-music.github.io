@@ -32,6 +32,8 @@ One more thing worth knowing: the grain of vocal fry comes from irregular low-fr
 
 **Turning a tap almost shut.** Turn a tap almost shut and the water doesn't stop, it comes in drops. The shape of a drop is nothing like the full stream, but you didn't change the pipe; you turned the flow to minimum. Vocal fry is the folds working at that almost-shut position.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch23-s04.webp" alt="Vocal Fry: Advanced Muscle Control at Low Volume and How to Use It — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A bus pulling away.** Let the clutch out slowly and the bus lurches forward one notch at a time; let it out suddenly and it shoots off. Lurching doesn't mean the bus is broken; it means the power is being fed just right. The grain of vocal fry is that notch-by-notch. Give the air suddenly and the bus shoots off and becomes an ordinary modal note.
 
 **Sandpaper and glass.** The same sheet dragged over glass goes "shh", over sandpaper "shh-shh-shh". The movement is the same; the difference is how the surfaces meet. Vocal fry adds nothing; the way the folds come together has changed.

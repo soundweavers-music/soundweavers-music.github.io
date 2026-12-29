@@ -290,4 +290,6 @@ Overheads 負責捕捉鈸（cymbal）與整體鼓組的立體感。通常使用�
 - [Wikipedia：Microphone](https://en.wikipedia.org/wiki/Microphone) —— 支撐第一節指向性與收音距離關係的通用原則。
 - [Wikipedia：Comb filter](https://en.wikipedia.org/wiki/Comb_filter) —— 支撐第七節多麥克風相位相關性——延遲疊加造成相位抵消的原理。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch05-s10.webp" alt="麥克風擺位：原聲樂器收音技術－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

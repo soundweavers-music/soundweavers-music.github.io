@@ -28,17 +28,25 @@ Mukkuri的聆聽示範主要見於阿伊努傳統音樂錄音，常與撥弦樂�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mukkuri-history.webp" alt="Mukkuri（暫譯）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 暮樂（Mukkuri）是日本北海道阿伊努民族的傳統樂器，距今已有數百年歷史。該樂器源自阿伊努民族的狩獵文化時期，最初以竹子製作，是民族日常生活和儀式中的重要音樂工具。演奏者將樂器置於口中，通過拉動琴弦使簧片振動發聲，其獨特的音色深深融入阿伊努民族的音樂傳統。
 
 隨著時間推移，暮樂逐漸成為阿伊努文化的象徵樂器。在日本文化交流中，這種樂器從北海道地區逐步為更廣泛的日本社會所認識。進入現代，暮樂作為非物質文化遺產得到重視與保護，許多音樂家致力於傳承和改良這項技藝。如今，暮樂已超越地域限制，在國際民族音樂交流中佔有一席之地，成為介紹阿伊努文化的重要媒介。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mukkuri-timbre.webp" alt="Mukkuri（暫譯）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 暮樂的音色具有獨特的溫潤與穿透力並存的特質。其聲音明亮卻帶有暗沉的底蘊，散發出原始而神秘的氣息。音域集中於中高頻段，音量相對較小卻極具表現力。演奏時，口腔作為共鳴腔體，透過改變舌位與唇形可產生豐富的音色變化，從而賦予樂音迷幻般的質感。相比猶太豎琴的清脆尖銳，暮樂的聲音更顯溫和柔和；與口琴相比，其音色更具東方神韻，更富民族特色。這種原始而精巧的樂器音響，常帶有微妙的諧音與泛音，營造出彷彿來自遠古的音樂意象。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mukkuri-material.webp" alt="Mukkuri（暫譯）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 mukkuri 為日本阿伊努民族的傳統撥奏體鳴樂器，琴身以竹製成。演奏時拉動弦，使簧片振動，並將簧片置於口中。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mukkuri-technique.webp" alt="Mukkuri（暫譯）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

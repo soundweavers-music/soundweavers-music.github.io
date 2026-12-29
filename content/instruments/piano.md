@@ -28,17 +28,25 @@ youtube_ids: WJ3-F02-F_Y fNU-XAZjhzA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/piano-history.webp" alt="鋼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼琴源自歐洲鍵盤與擊弦樂器傳統。中世紀有管風琴與來自中東的擊弦揚琴；17世紀小鍵琴、大鍵琴機制成熟。約1700年，克里斯托福里在義大利製出以槌擊弦、可隨觸鍵強弱變化的古鋼琴，名取自「有強弱的大鍵琴」。1711年Maffei文章傳布製法，希爾伯曼加入延音踏板前身，巴赫1747年認可。18世紀後期分出維也納式與英國式擊弦機，三角、立式漸成主流；19世紀受浪漫音樂影響，鑄鐵框架與分音弦列提高張力、音量與延音，現代88鍵配置普及。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/piano-timbre.webp" alt="鋼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鋼琴屬弦鳴鍵盤樂器，起源歐洲／義大利。發聲時氈槌擊弦，振動經琴橋傳至音板放大；多數音用三弦，低音由一弦漸增至二弦。現代鋼琴88鍵，按平均律半音階調音，音域寬廣，音色宏亮、清脆。音量由按鍵壓力控制，壓力越大槌擊越強，聲音越響；右踏板揚起制音器，使餘音延長並可重疊。與大鍵琴相比，鋼琴能依觸鍵連續改變力度；與小鍵琴相比，槌擊後立即離開琴弦，音量較大且可持續。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/piano-material.webp" alt="鋼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼琴發聲部件以木製槌外包絨氈敲擊鋼絲弦，弦振經橋碼傳至音板；現代琴鍵為黑白相間。十九世紀鋼琴使用鑄鐵框架以承受更大弦張力。早期維也納式鋼琴則以木製框架、每音兩弦，槌外包皮革，部分琴鍵黑白顏色與現代相反。克里斯托福里曾以柏木命名其鍵盤樂器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/piano-technique.webp" alt="鋼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 【鋼琴的歷史】鋼琴起源於1709年，義大利人克里斯多佛利發明了第一台可以控制強弱的鍵盤樂器，命名為「弱強琴」（Pianoforte）。在此之前的大鍵琴只能發出固定音量，無法表現強弱變化。十八世紀後期，維也納風格的鋼琴受到莫札特和海頓喜愛。十九世紀初，貝多芬的鋼琴作品要求更大的動態範圍，推動了鋼琴製造技術革新。1820年代，法國人埃拉爾發明了雙擒縱機構，使琴鍵能快速重複發聲，為浪漫時期華麗技巧奠定基礎。1853年施坦威公司成立，至今仍是頂級鋼琴代名詞。鋼琴從歐洲貴族沙龍走向公眾，成為最受歡迎的樂器。
 

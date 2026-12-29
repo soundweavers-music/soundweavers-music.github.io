@@ -28,16 +28,24 @@ youtube_ids: 51lcyVGorYQ zItjLzXkvG8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/contrabass-sarrusophone-history.webp" alt="倍低音薩魯梭風——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 倍低音薩魯梭風為氣鳴樂器，是薩魯梭風家族最大、音域最低者，有降E、C、降B三種調性。它於十九世紀與二十世紀初主要由發明者Pierre-Louis Gautrot及其後繼Couesnon & Co.、Evette & Schaeffer在法國製造，也在義大利由Romeo Orsi、Rampone & Cazzani，美國由C. G. Conn製造；後者曾為美國軍樂隊製作降E調樂器。Romeo Orsi與德國的Benedikt Eppelsheim可依訂單製作。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/contrabass-sarrusophone-timbre.webp" alt="倍低音薩魯梭風——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 倍低音薩魯梭風為薩魯梭風家族中體積最大、音高最低者，有降E、C、降B三種調性。降E調音色接近帶簧片感的倍低音薩克斯風，C調接近倍低音管；降B調為家族最低音，在降E調八倍次中音單簧管、降B調八倍低音單簧管與降B調次次低音塔克斯問世前，曾是最低音的管樂器。傳統以雙簧片發聲，簧片比倍低音管簧片更大，另有單簧片吹嘴可用。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/contrabass-sarrusophone-material.webp" alt="倍低音薩魯梭風——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：倍低音薩魯梭風以簧片發聲，傳統使用雙簧，亦有單簧吹嘴；其簧片尺寸大於倍低音管簧片，吹嘴尺寸近似高音或中音薩克斯風吹嘴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/contrabass-sarrusophone-technique.webp" alt="倍低音薩魯梭風——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏倍低音薩魯梭風時，先選擇適當簧片；傳統使用雙簧片，也可改用單簧片吹嘴。其簧片比倍低音管簧片大，可自製或購買現成簧片。樂器約四英尺高，重量近似上低音薩克斯風，持琴時以穩固握持為主。初學先練習裝配簧片與吹嘴、穩定持琴，再以氣流驅動簧片發聲。

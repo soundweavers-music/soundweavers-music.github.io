@@ -28,16 +28,24 @@ Khloy的實際演奏場合主要見於柬埔寨高棉傳統音樂中的非正式
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khloy-history.webp" alt="高棉笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克洛伊笛的歷史可從碑文與雕刻追溯。九九四年庫克普拉薩特（Kuk Prasat）寺廟基座已見「kluy」一詞，後演變為現代高棉語的 khluy 或 khloy；九世紀普雷阿科（Preah Ko）寺廟基礎石碑則刻有梵文「venu」。圖像方面，七世紀三波普雷庫克（Sambor Prey Kuk）寺廟門楣已有笛的描繪，九世紀末至十世紀農巴肯（Phnom Bakheng）淺浮雕亦見其形。因東南亞竹材豐富，類似竹笛分布於亞洲各地。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khloy-timbre.webp" alt="高棉笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克洛伊笛屬氣鳴笛，有大小兩制：khloy ek 音高較高，khloy thomm 音高較低；指孔配置為六指孔加拇指孔，或七指孔無拇指孔，主要使用五聲音階。它與泰國 klui 相近，但高棉克洛伊較古老，且不同於 klui，多在非正式場合獨奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khloy-material.webp" alt="高棉笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克洛伊笛琴身以竹製成，屬竹製氣鳴樂器。最高指孔上方的孔可覆以米紙或竹內皮製成的膜。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khloy-technique.webp" alt="高棉笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時先依音域選擇較小的高音 khloy ek 或較大的低音 khloy thomm，將吹口對準氣道口吹入發聲。手指覆蓋六個指孔與一個拇指孔，或依七個指孔、無拇指孔的配置按孔。若最高指孔上方另有孔，可用米紙或竹內皮膜覆蓋。初學宜先熟悉五聲音階的按孔位置，並以非正式場合的獨奏方式練習。

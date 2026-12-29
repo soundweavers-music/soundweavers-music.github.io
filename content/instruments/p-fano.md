@@ -28,16 +28,24 @@ youtube_ids: tcsX-jZWHyk piZX2AqUZK0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/p-fano-history.webp" alt="巴西橫笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 橫笛在歐洲中世紀已有，十七至十八世紀常用於步兵行進樂隊；葡萄牙殖民與移民將此類笛傳入巴西，在東北部形成口傳傳統，並與當地節慶、舞蹈結合。巴西本地以竹、藤或 PVC 製作，發展出多種長度與編制；十九世紀末美國也興起類似的 fifer 傳統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/p-fano-timbre.webp" alt="巴西橫笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴西橫笛管徑較細、音色明亮而尖銳，穿透力強，容易在戶外與鼓聲中傳出；音高由管長決定，低音區較圓潤，中高音明亮清脆，適合演奏快速裝飾與舞曲旋律。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/p-fano-material.webp" alt="巴西橫笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 多為竹、藤、骨或 PVC 管製成，側面開一個吹孔與六個指孔；管長約 40–70 公分，常見三種尺寸。管身內外有時塗漆防潮，現代版本也使用塑膠管。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/p-fano-technique.webp" alt="巴西橫笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 橫持笛身，將吹孔靠近下唇，以穩定氣流吹奏；以六個指孔開合改變音高，嘴唇與氣流控制音色與音量。初學先練長音與音階，再練習與打擊樂器合奏。

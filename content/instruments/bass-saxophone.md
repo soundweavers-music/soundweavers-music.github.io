@@ -28,15 +28,23 @@ youtube_ids: e4yuxAVZdUI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-saxophone-history.webp" alt="低音薩克斯風——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音薩克斯風可能由阿道夫·薩克斯最早製成，一八四二年已由柏遼茲觀察到。它是一八四六年專利前僅有的兩件可運作原型之一，原為取代奧菲克萊德而設計，早期採直立形制，後改為現行曲線形制，並見於一八五〇年銷售目錄。管弦樂用調性版本曾納入專利，但實例少。二十世紀初至二次大戰前，它在爵士與舞蹈樂團擔任低音線，一九三〇年代後因體積、機械複雜與價格而式微；一九五〇年代電貝斯興起更降低需求。其後仍見於自由爵士、薩克斯風合奏、管樂、搖滾與古典、音樂劇編制。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-saxophone-timbre.webp" alt="低音薩克斯風——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音薩克斯風擁有深沉、厚重且富有磁性的音色，音質溫潤而充滿力度。其最低音域呈現出渾厚的暗沉特質，帶有明顯的共鳴感，能產生令人印象深刻的低頻振動。相較於上低音薩克斯風的溫暖明亮，低音薩克斯風的音色更加厚實沉穩，接近大提琴與法國號低音域的深邃感。其共鳴方式依賴於龐大的管身結構，能有效放大並強化低頻波動，使音響具有包容性與穿透力。在樂隊中，低音薩克斯風常作為基礎音色，與銅管樂器的低音部配合，提供穩固的音樂基礎。其音域寬廣而富有表現力，既能表現沉靜深邃的情感，亦能展現威嚴有力的音樂張力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-saxophone-material.webp" alt="低音薩克斯風——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 低音薩克斯風主要由黃銅製成，包括管體、音鍵機械與音孔蓋。內部塗層通常採用鎳銀或金銀合金以增強音色共鳴。吹嘴由橡木或玻璃纖維製作，提供良好的耐久性與音質控制。簧片由蘆葦製成，需定期更換。軟墊採用皮革或人工合成材料製成，確保氣密性。為應對龐大體型的機械應力，低音薩克斯風的支撐桿與彈簧採用高強度合金鋼製造，保證長期使用的穩定性與可靠性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-saxophone-technique.webp" alt="低音薩克斯風——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

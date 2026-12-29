@@ -28,17 +28,25 @@ youtube_ids: FiGLZSr2HZI 7hOto4GbsPs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tumdak-history.webp" alt="坦姆達克鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 坦姆達克鼓源自印度次大陸東部，是桑塔爾人的重要傳統樂器，主要分布於印度東部和孟加拉國地區。作為桑塔爾民族文化的象徵，該鼓在該民族的發展歷程中扮演著關鍵角色。坦姆達克鼓通常由黏土製成的圓柱形鼓身和牛皮鼓面組成，經過世代相傳而逐漸完善其工藝設計。
 
 在桑塔爾人的宗教儀式和傳統節慶中，坦姆達克鼓常與塔瑪克鼓相配合使用，成為不可或缺的樂器組合。歷史上，這項樂器傳統主要由男性演奏者承繼和發展，形成了獨特的演奏文化。隨著時間推移，坦姆達克鼓的製作技藝和演奏方式在桑塔爾社區內不斷傳承，使其成為該民族音樂遺產的重要組成部分，見證了桑塔爾人豐富的文化內涵。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tumdak-timbre.webp" alt="坦姆達克鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 坦姆達克鼓音色溫暖厚實，具有明顯的共鳴感。由於鼓身採用黏土製成，其音質帶有土質的沉穩與溫潤特徵，音色較為暗沉而富有深度。兩面牛皮鼓面的設計使其能發出不同音高，右側較小的鼓面產生較高亮的音調，左側較大的鼓面則發出低沉渾厚的音響。鼓的圓柱形結構提供良好的共鳴腔體，使聲音具有較強的穿透力與迴響。與塔瑪克鼓配合使用時，坦姆達克鼓的低音層次能襯托塔瑪克鼓的高音，兩者形成互補的音色對比，創造出層次豐富、力度充沛的打擊樂效果，適於營造桑塔爾傳統儀式中莊嚴神聖的氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tumdak-material.webp" alt="坦姆達克鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坦姆達克鼓為膜鳴樂器，流行於印度東部與孟加拉國。其圓筒形琴身以黏土製成；兩面鼓皮通常為牛皮，右面略小於左面。每面鼓皮中央有圓形調音糊，用以強化聲音。跳舞演奏時，鼓以繩索或皮帶懸掛於頸部。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tumdak-technique.webp" alt="坦姆達克鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

@@ -28,16 +28,24 @@ youtube_ids: A-Mhfq_OwcQ Ggclmknla8I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/keyed-bugle-history.webp" alt="鍵盤軍號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 軍號是構造單純的信號銅管，早期無按鍵，僅靠口風吹出泛音。十九世紀初出現鍵盤軍號，英國約瑟夫·哈利戴於1811年取得專利，稱肯特軍號。它進入英美軍樂，教材與改編曲眾多，約1850年前廣泛使用，後多被短號取代；西點軍校軍樂隊首任團長理查·威利斯曾為其創作演奏。十九世紀中葉後，軍號普遍改用活塞閥。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/keyed-bugle-timbre.webp" alt="鍵盤軍號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鍵盤軍號屬氣鳴銅管，管身寬圓錐，發聲原理與軍號相同，吹奏者以嘴唇振動與氣流改變音高；一般軍號無按鍵或調節裝置，限於泛音列，僅能吹出有限「軍號音階」，訓練有素者可擴展音域。18世紀騎兵早期號管因錐度較緩、號口較小，聲音近距離較易聽見，遠傳力較弱。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/keyed-bugle-material.webp" alt="鍵盤軍號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鍵盤軍號屬銅管樂器，現代軍號以金屬管製成。早期號角類樂器曾以牛角、其他動物角、貝殼或象牙製成，另有黃銅或銀製直管號。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/keyed-bugle-technique.webp" alt="鍵盤軍號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鍵盤軍號屬氣鳴銅管，初學時先將吹嘴貼唇，以嘴唇振動發聲；音高主要靠改變氣流與口型選取泛音。早期有教材與改編曲，練習可從穩定的口型、均勻送氣與軍號音階中的有限音開始。

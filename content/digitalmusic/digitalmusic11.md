@@ -284,11 +284,15 @@ Logic Pro 提供 Flex Pitch，可以在音軌編輯器中直接調整音高，�
 - [ ] 讀完「微調修正 vs 激進修正：保留自然表現的藝術」、「共振峰修正：讓人聲保持自然」與「修正抖音但不殺死情感」，我能比較微調與激進修正的差別，說明共振峰修正為何影響自然度，並列出處理抖音時保留情感的作法。
 - [ ] 讀完「將音高修正作為創意效果：T-Pain 效果」、「實戰工作流程：從原始錄音到完美音準」與「常見錯誤與避免方法」，我能說明 T-Pain 效果的作法與使用時機，照著章節流程完成一次從原始錄音到修正的練習，並列出至少兩個常見錯誤與避免方式。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s12.webp" alt="人聲修正：音高偵測與修正技巧基礎－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 結語
 
 人聲修正是一門做減法的藝術。一個真正優秀的混音師不是要對聲音做很多事，而是只做最必要、最精準的調整，讓原始表演的光芒能夠毫無遮蔽地自然展現出來。學會掌握音高偵測與修正的技巧之後，你的作品將從聽得出在唱什麼的業餘水準，大幅提升到聽起來就像 CD 一樣的專業層次。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s13.webp" alt="人聲修正：音高偵測與修正技巧基礎－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 這個過程中最重要的心態是：每一次你打開 Melodyne 或 Auto-Tune 準備修正一段人聲時，都要提醒自己，你的任務不是把歌手的聲音變成你想要的樣子，而是幫助歌手的聲音呈現出它本來就應該有的最美好狀態。修正只是輔助，表演才是核心。
 
@@ -303,5 +307,7 @@ Logic Pro 提供 Flex Pitch，可以在音軌編輯器中直接調整音高，�
 - [Wikipedia：Pitch correction](https://en.wikipedia.org/wiki/Pitch_correction) —— 支撐第二、五、六節音高偵測與微調／激進修正，以及以十二平均律為修正目標的概念。
 - [Wikipedia：AutoTune](https://en.wikipedia.org/wiki/AutoTune) —— 支撐第三、九節即時音高修正工具的運作方式與 T-Pain 效果的來源。
 - [Wikipedia：Formant](https://en.wikipedia.org/wiki/Formant) —— 支撐第七節共振峰修正——為何改變音高時需同步處理共振峰才能維持自然音色。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch11-s14.webp" alt="人聲修正：音高偵測與修正技巧基礎－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

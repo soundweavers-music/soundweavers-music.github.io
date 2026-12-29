@@ -24,6 +24,8 @@ youtube_ids: uyezX3VlaPQ MZ74HmKzHEw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yoke-lutes-history.webp" alt="軛型魯特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 軛型魯特琴起源於古代中東和北非地區，最早的實物證據可追溯至約西元前1500年的埃及。這類樂器採用獨特的軛形琴頸設計，琴頸與共鳴箱形成軛狀結構，弦張於兩者之間。
 
 在中世紀時期，軛型魯特琴從伊斯蘭世界傳入西班牙，進而於十至十三世紀間傳播至整個歐洲。歐洲音樂家將其加以改良，發展出各式變體，成為文藝復興時期的重要樂器。同時，這類樂器也沿著絲綢之路向東傳播，深刻影響了中亞、波斯及印度的音樂傳統。
@@ -32,11 +34,17 @@ youtube_ids: uyezX3VlaPQ MZ74HmKzHEw
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yoke-lutes-timbre.webp" alt="軛型魯特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 軛型魯特琴音色清澈明亮，具有水晶般的透明感和柔和的音質。其音域寬廣，從低音的渾厚溫暖到高音的輕盈靈動，層次豐富。琴弦振動時產生共鳴，音色兼具鋼琴的清晰度與吉他的溫潤感，卻更顯晶瑩剔透。相比豎琴的厚重感，其音響更加細膩精緻；與鐵琴相比，則多了幾分柔和的韻味而非金屬的刺激感。音符衰減速度較快，具有撥彈樂器的特徵，每音都清晰獨立。其音響具有良好的穿透力，即使在室外演奏亦能保持音色的完整性和表現力，適合演奏多聲部音樂。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yoke-lutes-material.webp" alt="軛型魯特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 軛型魯特琴的材質依共鳴箱形制而異。碗狀者共鳴器常以龜殼製成，音板則為皮革；箱狀者琴身與音板通常皆為木製。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yoke-lutes-technique.webp" alt="軛型魯特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

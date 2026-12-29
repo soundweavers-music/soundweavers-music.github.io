@@ -28,16 +28,24 @@ Kulintang a tiniok 是菲律賓金屬板琴，屬體鳴樂器。其構造為八�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-tiniok-history.webp" alt="庫林鐺排鑼——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫林鐺排鑼被視為相對較新的樂器。其發展與菲律賓金屬板琴傳統有關，不少樂器以錫罐製成，顯示製作材料簡易。它主要用於家中自娛，也作為初學者學習新曲、再轉用正式 kulintang 前的練習工具。近來在美國，大師藝術家以這類樂器集體訓練學生，使其從家庭練習器具擴展到海外教學場景。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-tiniok-timbre.webp" alt="庫林鐺排鑼——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 kulintang a tiniok 屬體鳴金屬板琴，發聲來自八個調音金屬板；板以繩串起，置於木製 antangan 架上。其音高由調音板決定，部分樂器以錫罐製成。與 kulintang 相比，它主要用於家中自娛，以及初學者練習新曲後再轉用 kulintang，而非正式演奏場合。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-tiniok-material.webp" alt="庫林鐺排鑼——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Kulintang a tiniok的發聲體為八片調音金屬板，板面有凸鈕，並以繩串起，置於木製琴架上。不少此類樂器僅以錫罐製成，金屬板因此可能取自錫罐。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kulintang-a-tiniok-technique.webp" alt="庫林鐺排鑼——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 庫林鐺 a tiniok的練習以基本操作順序為主：先將八個調音金屬板以繩串起，置於木製 antangan（琴架）上。它作為體鳴金屬板琴，發聲來自調音金屬板；初學者先在家中自娛並練習新曲，熟練後再轉用 kulintang。在美國，大師藝術家也以它大量訓練學生。

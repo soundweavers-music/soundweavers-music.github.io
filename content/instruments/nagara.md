@@ -31,17 +31,25 @@ Nagara（納加拉鼓）為膜鳴樂器，分布於印度、中亞與中東。�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nagara-history.webp" alt="納加拉鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 納加拉鼓起源於中東和南亞地區，是一種古老的雙面鼓樂器。其名稱源自阿拉伯語「Naqqāra」，意指用槌敲打的鼓。這種鼓在中世紀伊斯蘭帝國時期得到廣泛使用，特別是在奧斯曼帝國的軍隊樂隊中，成為重要的軍樂樂器。
 
 納加拉鼓隨著伊斯蘭文明的擴張，逐漸傳入印度、波斯和土耳其等地區，並在各地發展出不同的形制和演奏風格。在印度古典音樂傳統中，納加拉鼓被融入室內樂和宗教音樂表演。這種樂器通常由銅或木製的半球形共鳴腔和獸皮鼓面組成，常以成對使用，透過不同的敲打技巧產生多樣化的音色。納加拉鼓在傳統音樂文化中保持著重要地位，至今仍被廣泛應用於中東、南亞和北非的民族音樂表演中。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nagara-timbre.webp" alt="納加拉鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 納加拉鼓具有明亮、清脆而富有穿透力的音色特徵。其高頻泛音豐富，敲擊時能發出鏗鏘有力的聲響，音域偏高，具有良好的定音特性。鼓皮的張力設計使其共鳴迅速而集中，振動衰減速度較快，音色質感偏向金屬質感與膜質的結合，既不過分厚重，亦不至於過於輕薄。相比低音鼓渾厚深沉，納加拉鼓音色更加靈活機敏；與小鼓相較，其音量更大，泛音更為複雜。在樂隊中常扮演節奏骨幹與音色點綴的雙重角色，其聲響在樂團中具有良好的投射力與辨識度。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nagara-material.webp" alt="納加拉鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 納加拉鼓為膜鳴樂器，其鼓身下半部為半球形金屬容器，金屬部分可能為黃銅或銅；鼓膜以山羊皮或類似皮膜製成，並以繩索或金屬條固定於容器。演奏時使用特製鼓槌或彎曲棒敲擊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nagara-technique.webp" alt="納加拉鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐或站，將鼓置於身前合適位置。將鼓穩定放置於地面或夾於雙腿之間。用手掌或鼓棒敲擊鼓面中心或邊緣，不同位置產生不同音色。敲擊力度影響音量大小。以敲擊方式發聲，注意敲擊位置和力度控制。

@@ -275,6 +275,8 @@
 
 請用一枝麥克風完成底噪與相位的檢查，過程大約二十分鐘：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch08-s09.webp" alt="錄音實戰：底噪排查與相位檢查－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 關掉空調、手機轉飛航模式，錄 10 秒完全不發聲的房間音，看波形上的毛邊，確認底噪低於 -50 dBFS；若聽到 60Hz 哼聲，拔掉筆電電源改用電池再錄一次比較。
 2. 對一段乾淨的人聲軌掛雜訊閘：Threshold 設在底噪之上，Release 約 50–200ms、Range 約 20–40dB；再改用溫和的擴展器，比較兩者哪個比較不傷句尾。
 3. 同一軌再掛高通濾波器，截止頻率依課堂表格選（例如男聲 80–100Hz），比較切除前後的差異。
@@ -285,3 +287,5 @@
 ## 結語
 
 底噪排查與相位檢查，是區分野蠻錄音與專業錄音的分水嶺。許多看似「聲音不對」的問題，追根究柢都來自這兩個環節。養成錄音前先檢查環境噪音、錄音後立即核對相位的習慣，能讓你的作品在混音階段省下大量修補時間。下一堂課，我們將進入混音的核心——EQ 與頻率平衡，學習如何讓每個樂器在頻譜中找到自己的位置。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch08-s10.webp" alt="錄音實戰：底噪排查與相位檢查－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

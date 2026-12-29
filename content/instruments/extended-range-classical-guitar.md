@@ -28,16 +28,24 @@ youtube_ids: skDetvnSPG4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/extended-range-classical-guitar-history.webp" alt="擴充套件音域古典吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 擴充音域古典吉他的歷史可追溯至十八世紀末歐洲。七弦吉他雖常被歸因於Andrei Sychra，但吉他史家Matanya Ophee指出當時歐洲或已有七弦古典吉他。Sychra寫下一千多首七弦作品，部分於一八四〇年代、一八八〇年代再版，一九二六年又在蘇聯出版。十九世紀末至二十世紀初另有九弦方法書與浪漫吉他十弦琴。二十世紀後，瑞典製琴師Georg Bolin於一九六〇年代開發十一弦中音吉他；Paul Galbraith與David Rubio亦開發八弦布拉姆斯吉他。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/extended-range-classical-guitar-timbre.webp" alt="擴充套件音域古典吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其音色基於尼龍弦或腸弦古典吉他，額外弦經過指板，可按弦發音，使低音或高音域延伸。十弦型另設共鳴弦，調成可與高弦十二半音或主要泛音共振，用以增強並平衡音響。與豎琴吉他不同，後者額外弦不經過指板，音色層次較少按弦變化。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/extended-range-classical-guitar-material.webp" alt="擴充套件音域古典吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 擴充音域古典吉他以尼龍弦或腸弦為發聲體，七弦歷史版本亦見腸弦。此類樂器主要差異在弦數與調音。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/extended-range-classical-guitar-technique.webp" alt="擴充套件音域古典吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 擴充套件音域古典吉他屬弦鳴樂器，使用尼龍弦或羊腸弦；額外弦經過指板，可用手指按壓改變音高。練習時可先熟悉標準六弦的和弦與音階指型，再將額外低音或高音弦納入按壓與調音。七弦通常在標準六弦外加一條低音弦；八弦可加兩條低音弦，或加一條低音與一條高音弦。演奏前依曲目確認調音，並避免與額外弦不經過指板的豎琴吉他混淆。

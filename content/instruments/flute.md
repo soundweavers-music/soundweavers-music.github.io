@@ -28,16 +28,24 @@ youtube_ids: be1jJCH32OU AWdQJlFXl1g
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/flute-history.webp" alt="長笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 舊石器時代已有笛，德國施瓦本阿爾卑斯山發現約五萬三千年至四萬五千年前的笛，斯洛維尼亞四萬三千年前的骨笛仍有爭議；中國賈湖約九千年前骨笛、秘魯與拉布拉多也有古代笛。竹笛在中國與印度歷史悠久，橫笛經拜占庭、德國傳入歐洲。十九世紀長笛源自德國笛，特奧巴爾德·彪姆於一八三二至一八四七年發展按鍵系統，提升音域與音準。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/flute-timbre.webp" alt="長笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 長笛屬邊稜音樂器，氣流掠過吹口使管內空氣柱振動；開閉音孔改變有效管長與共振頻率，調整氣壓則可讓空氣共振於諧波而非基頻。長笛音色較亮、泛音較多，音域為中央C至第三個高音C，三個八度；短笛高一個八度，中音長笛與低音長笛音域較低。與直笛等哨笛不同，長笛以側吹口發聲；與簫等端吹笛相比，長笛橫吹。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/flute-material.webp" alt="長笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 長笛早期琴身多用烏木或椰木製成，現代則多以金屬材質製作。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/flute-technique.webp" alt="長笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 長笛屬橫笛，吹奏時笛身與嘴唇平行，以氣流掠過側面吹口，使吹口處空氣振動發聲。初學可先穩定吹口位置，再以開閉音孔改變共振管長度，取得不同音高；按鍵系統可讓一個手指同時控制相連音孔。呼吸上宜用橫隔膜呼吸法吸足氣，減少吹奏中斷；進階可練習循環換氣，使鼻吸與口吐同時進行。

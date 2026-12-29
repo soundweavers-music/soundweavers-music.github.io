@@ -4,9 +4,14 @@
  "多維觸控鍵盤": "MPE Controller",
  "按壓琴鍵，並調整面板包絡、濾波與震音": "Press keys and adjust panel envelope, filter and tremolo",
  "特勞託尼琴": "Trautonium",
+ "特雷門": "Theremin",
  "諾瓦科德電子琴": "Novachord",
  "諾瓦科德電子琴,Novachord,電子與電聲樂器,歐洲／美國／全球現代錄音室,樂器教學,世界樂器,樂器介紹": "Novachord,Novachord,Electronic and electroacoustic instruments,Europe / United States / the modern global studio,instrument teaching,world instruments,instrument introduction",
  "諾瓦科德電子琴,Novachord,電子與電聲樂器,美洲／美國,樂器教學,世界樂器,樂器介紹": "Novachord,Novachord,Electrophones,the Americas / the United States,instrument teaching,world instruments,instrument introduction",
+ "諾瓦科德電子琴——教學與演奏水彩插圖": "Novachord — Technique watercolor illustration",
+ "諾瓦科德電子琴——樂器材質水彩插圖": "Novachord — Materials watercolor illustration",
+ "諾瓦科德電子琴——歷史背景水彩插圖": "Novachord — History watercolor illustration",
+ "諾瓦科德電子琴——音色描述水彩插圖": "Novachord — Timbre watercolor illustration",
  "諾瓦科德電子琴屬電鳴樂器，以減法合成產生音色，見於歐洲、美國與全球現代錄音室。它出現在恐怖與科幻電影配樂，包括環球片廠類型片、詹姆士·貝納為漢默《The Gorgon》所作空靈音樂、傑瑞·戈德史密斯多部電影配樂，以及電影《亂世佳人》幕間音樂；亦見於維拉·琳恩歌曲伴奏與史林·蓋拉德《Novachord Boogie》等錄音。": "The Novachord is an electrophone that produces its timbres by subtractive synthesis, and it is found in Europe, the United States and the modern global studio. It appears in horror and science-fiction film scores, including Universal's genre pictures, the ethereal music James Bernard wrote for Hammer's \"The Gorgon\", several scores by Jerry Goldsmith, and the entr'acte music of \"Gone with the Wind\"; it is also heard on recordings such as Vera Lynn's song accompaniments and Slim Gaillard's \"Novachord Boogie\".",
  "諾瓦科德電子琴採用木質外殼，內部主要由真空管、變壓器、電容器等電子元件組成。琴鍵採用標準鋼琴式設計，鍵盤通常為象牙質或塑膠材料。面板控制裝置由金屬製成，包括旋鈕、滑桿等調整機構。整體機械結構結合了金屬框架支撐，電路則採用當時先進的真空管技術，為其提供穩定的電子發聲基礎。": "The Novachord has a wooden case, and inside it is built mainly of electronic components such as vacuum tubes, transformers and capacitors. The keys follow the standard piano design, and the keyboard is usually ivory or plastic. The panel controls are made of metal and include knobs, sliders and other adjusting mechanisms. The mechanical structure combines a metal frame for support, and the circuit uses the advanced vacuum-tube technology of the day, which gives it a stable electronic basis for making sound.",
  "諾瓦科德電子琴為世界首台商用複音合成器，屬電鳴鍵盤樂器，由約翰·M·哈納特、勞倫斯·哈蒙德與 C·N·威廉斯設計，哈蒙德公司製造。其以真空管單穩態電路構成分頻振盪器，從十二個頂音振盪器衍生七十二鍵複音，並配有包絡、濾波與震音控制。演奏不依傳統鋼琴或風琴技巧，需頻繁調整面板參數。一九三九年紐約世界博覽會福特展台曾由費德·": "The Novachord is the world's first commercial polyphonic synthesiser, an electrophone keyboard instrument designed by John M. Hanert, Laurens Hammond and C. N. Williams and built by the Hammond company. It uses vacuum-tube monostable circuits as frequency dividers, deriving 72-note polyphony from twelve top-octave oscillators, and it has envelope, filter and tremolo controls. Playing it does not follow traditional piano or organ technique, and the panel parameters have to be adjusted frequently. At the 1939 New York World's Fair the Ford stand was played daily by Ferde",
@@ -17,5 +22,8 @@
  "連接電源和音響設備。": "Connect the power supply and the sound equipment.",
  "鍵盤／按鍵、旋鈕": "Keyboard/keys, knobs",
  "鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面": "Keyboard / electrophone / mechanical hybrid | 412/31/52 keyboards, free reeds, electrophones and mechanical interfaces",
- "電音蝌蚪": "Otamatone"
+ "電子合成器": "Electronic synthesizer",
+ "電子筆琴": "Stylophone",
+ "電音蝌蚪": "Otamatone",
+ "馬特諾電子波琴": "Ondes Martenot"
 }

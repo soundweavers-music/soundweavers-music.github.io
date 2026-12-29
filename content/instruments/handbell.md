@@ -28,16 +28,24 @@ youtube_ids: sHYp_OTODf0 lOIZLiz1mtY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handbell-history.webp" alt="手鐘——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 手持鐘久已有之，現代手鐘由英格蘭威爾特郡奧爾德本的羅伯特與威廉·科爾兄弟在1696至1724年間發展，改以精調基音與單向鉸接鐘舌。早期調音組供變鐘者離塔練習，19世紀英格蘭北部出現合奏與競賽。1844至1847年經巴南姆巡演傳入美國，1902年瑪格麗特·舒克利夫再引入，後隨美國公會與二次大戰後教會崇拜普及，並擴展至日本與國際交流。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handbell-timbre.webp" alt="手鐘——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 音色由鐘體與鉸接舌片撞擊產生，英式手鐘泛音為基音上方十二度，荷蘭手鐘則強調上方小十度或大十度。音域依套組而定，可含半音階，常見二十五鐘兩個八度，亦可達九十七鐘八個八度。不同於學校鐘，舌片單向擺動、有彈簧使其離鐘，鐘口可朝上。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handbell-material.webp" alt="手鐘——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鐘體以鐘金鑄造、表面為青銅，較低的大鐘因重量考量可能改用鋁。把手傳統上以皮革製成，現代多改用塑膠。擊錘的舌片頭部在傳統英式手鐘為皮革，現代美式手鐘則以塑膠與橡膠等材質達到類似效果。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handbell-technique.webp" alt="手鐘——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏手鐘時，演奏者握住略具彈性的手柄，將鐘口朝上、貼近肩部，以手臂畫出橢圓軌跡，使鉸鏈式鐘舌撞擊鐘體內側發聲。初學可先練習單一鐘的持法與揮動，讓鐘舌擊後能自由振動。合奏時，鐘通常依半音排列於覆泡棉的桌上，每位演奏者負責特定音，樂譜出現該音時才鳴響。

@@ -24,16 +24,24 @@ youtube_ids: HTcuMK5rW4k xL1QRZ1nfro
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/qanun-instrument-history.webp" alt="卡龍琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡龍琴名稱源自古代希臘語「規則、法律、規範、原則」。其起源之一可追溯至舊亞述帝國時期，西元前十九世紀美索不達米亞，刻於尼姆魯德出土象牙盒。它流行於亞美尼亞、伊朗、現代土耳其、希臘、阿拉伯東方與北非馬格里布，後因阿拉伯移民傳至西非與中亞。土耳其音樂學家記載，曼達爾調音小桿約在1922年前三十年出現；電子調音器普及後，調音位置漸趨標準化。亞美尼亞用等距半音、阿拉伯用四分之一音、土耳其用七十二等分，成為演奏調式與轉調的重要變化。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/qanun-instrument-timbre.webp" alt="卡龍琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡龍琴為大型齊特琴，薄梯形共鳴板承弦，弦振經長橋傳入板面，音色常被描述為具戲劇性。阿拉伯式多以五塊皮面支撐單長橋，土耳其式四塊，使阿拉伯式較有空間配置極低與極高音弦。裝飾音孔（kafes）影響慣常音色，位置因地區而異。標準音域約三個半八度，自 A2 至 E6，阿拉伯式可擴至 F2 與 G6。演奏以龜殼挑片或指甲撥弦；調音桿（mandal）可即時微調音高。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/qanun-instrument-material.webp" alt="卡龍琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡龍琴為弦鳴樂器，發聲體為張於薄梯形共鳴面板上的弦；現代阿拉伯設計使用尼龍或其他材質的弦，一端跨於以魚皮支撐的琴橋，另一端接木製弦軸。演奏者以兩片玳瑁撥片或指甲撥弦。每組弦下設有金屬制小槓桿或卡扣（mandal）。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/qanun-instrument-technique.webp" alt="卡龍琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡龍琴為弦鳴樂器，演奏時置於膝上，採坐姿或蹲姿，亦可放在支架上。發聲靠雙手持玳瑁撥片或以指甲撥弦；每組弦下方有曼達爾小槓桿，演奏中可快速升降，改變有效弦長而微調音高。初學宜先熟悉約三個半八度的標準音域與撥弦位置，再依調音器確認曼達爾配置，練習邊撥弦邊操作槓桿。

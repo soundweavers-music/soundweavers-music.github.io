@@ -77,6 +77,8 @@
 - [Wikipedia：Semitone](https://en.wikipedia.org/wiki/Semitone) —— 以半音數計算兩音之間真正聽到的距離，對應 16.2。
 - [Wikipedia：音程](https://zh.wikipedia.org/wiki/音程) —— 以中文同時對照度數算法與半音距離兩套算法，對應 16.1–16.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch16-s01.webp" alt="音與音的距離——度數與半音－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 17 章：音程的品質——大、小、純、增、減
 
@@ -158,6 +160,8 @@
 - [Wikipedia：Major and minor](https://en.wikipedia.org/wiki/Major_and_minor) —— 大、小只用在二、三、六、七度，一、四、五、八度用「純」，對應 17.2–17.3。
 - [Wikipedia：音程](https://zh.wikipedia.org/wiki/音程) —— 中文音程列表把度數與半音數交叉排出純、大、小、增、減，對應 17.5 的一覽表。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch17-s01.webp" alt="音程的品質——大、小、純、增、減－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 18 章：音程的轉位、協和度與聽辨
 
@@ -227,5 +231,7 @@
 - [Wikipedia：Interval (music)](https://en.wikipedia.org/wiki/Interval_(music)) —— 音程轉位的規則（度數相加為 9，大↔小、純↔純、增↔減），對應 18.1–18.2。
 - [Wikipedia：Consonance and dissonance](https://en.wikipedia.org/wiki/Consonance_and_dissonance) —— 協和與不協和的分類與歷史觀點，對應 18.3。
 - [Wikipedia：Inversion (music)](https://en.wikipedia.org/wiki/Inversion_(music)) —— 把下方音移高八度、上方音移低八度的轉位概念，對應 18.1。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch18-s01.webp" alt="音程的轉位、協和度與聽辨－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

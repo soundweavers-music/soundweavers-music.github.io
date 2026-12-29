@@ -44,6 +44,8 @@
 
 **用腳尖踩油門。** 座位太遠，你用腳尖去點油門，車會動，但腳踝很痠、力道也不穩。伸下巴唱高音就是這個動作：你以為在補足距離，其實是讓整條腿歪掉。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch02-s04.webp" alt="身體的覺察：解開肩頸與下巴的緊繃鎖鏈－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **四輪定位。** 方向盤一直偏，不是方向盤壞了，是四個輪子沒對齊。耳、肩、髖、踝疊在一起，就是你的定位；定位準了，唱高音時不用一直「修」。
 
 **被折彎的水管。** 肩膀提起來，等於用手把水管折一個角。你沒有把水關掉，但水過不去。手放開，水自己會走。
@@ -114,3 +116,5 @@
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易跟著上來；這是「聳肩代償」最直接的量測證據。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* 抒情歌手的姿勢控制策略，說明站得穩不是靠單一標準體態，而是各自找到平衡的方式。[PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 不同歌手用不同的軀幹策略達到同樣的支撐效果，所以不必把自己鎖在一種姿勢裡。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch02-s07.webp" alt="身體的覺察：解開肩頸與下巴的緊繃鎖鏈－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

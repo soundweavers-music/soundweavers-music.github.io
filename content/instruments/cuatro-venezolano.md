@@ -28,16 +28,24 @@ youtube_ids: OxQ3cRGBmO0 STYDcGxquDs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cuatro-venezolano-history.webp" alt="委內瑞拉四弦琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 委內瑞拉四弦琴的前身是十六世紀時消失的四弦西班牙文藝復興吉他。一九五〇年代，Fredy Reyna 記錄其演變，並把它重新發展為獨奏樂器。其四弦、小巧設計有助流行。它常被視為加勒比海版烏克麗麗，但實際早三個世紀出現，並傳入委內瑞拉、千里達、哥倫比亞東部與荷屬小安地列斯，用於節慶與民間音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cuatro-venezolano-timbre.webp" alt="委內瑞拉四弦琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 委內瑞拉四弦琴以四根單尼龍弦撥弦發聲，主要調音為A（拉）、D（雷）、升F（升法）、B（西）。其外形與調音接近烏克麗麗，但A與B弦較傳統烏克麗麗D調低八度，因此相同指法形成的和弦轉位不同，音色常被視為加勒比海地區近似烏克麗麗的版本。演奏上多用於掃弦，作為節奏與和聲基礎；近年也能以單音與和聲並進的方式演奏旋律，形成較複雜的聲部層次。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cuatro-venezolano-material.webp" alt="委內瑞拉四弦琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 委內瑞拉四弦琴使用四條尼龍單弦。其指板與面板齊平，面板上半部常覆蓋硬木製刮板。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cuatro-venezolano-technique.webp" alt="委內瑞拉四弦琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 委內瑞拉四弦琴以刷弦與撥弦發聲，指板與面板齊平，面板上半常覆硬木護板，便於刷弦。初學可先調弦：最常用 A、D、F♯、B，由上而下逐弦彈唱「Cambur Pintón」記憶；亦可由下而上唱「Hi-pó-cri-ta」。其指法與烏克麗麗相似，但因音高排列不同，同一指型會產生不同和弦轉位。演奏時以四條尼龍弦構成節奏與和聲基礎，進階可練習同時處理旋律與和聲的獨奏方式。

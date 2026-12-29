@@ -42,6 +42,8 @@
 
 **照片的寬容度。** 曝光正確的照片，亮部和暗部都留得住細節，後製時拉一點就有；曝光過度的照片，亮部一片死白，再怎麼修都是白的。你唱進去的動態就是寬容度：留得夠，混音師有東西可拉；一開始就全亮，他只剩下一片白。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch46-s04.webp" alt="應對人聲混音 (Vocal Mixing) 的演唱法：讓後製更省力的發聲策略－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **搬家前先裝箱。** 混音師不是來幫你從地上撿東西的。你把東西分類裝好（音量一致、母音接近、齒音不刺），他開箱就定位；你全部堆在地上，他還是能搬，但會摔壞幾件。對回機制：分軌的「整齊」指的是每一句的響度與音色接近，不是唱得平板。
 
 **裝潢的批土。** 批土是修牆面的小坑洞，不是拿來填一個沒蓋好的隔間。混音也一樣：修音準、修齒音、修小突起可以；救一個從頭到尾用力喊的副歌，批土再厚也會裂。
@@ -82,3 +84,5 @@
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以被量測；這是人聲穿得過伴奏的物理依據。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。音量增加時，共鳴的調整是可量測的動作；唱大聲而聲音變刺，通常是這裡沒做。
 - **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。三種登記在聲學與氣動參數上可區分，界線是連續的；選哪一種會直接決定這一軌好不好混。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch46-s07.webp" alt="應對人聲混音 (Vocal Mixing) 的演唱法：讓後製更省力的發聲策略－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

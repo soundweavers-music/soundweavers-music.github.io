@@ -24,16 +24,24 @@ youtube_ids: Gia7kqri-Ko YdmRfmuHIeg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guanzi-history.webp" alt="管子——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管子是中國雙簧樂器；「管子」一名亦與法家政治家管仲、以其命名的文本及南宋鈔票共用。這些同名詞條顯示該名稱在中文語境中兼具人物、文本、樂器與貨幣指涉。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guanzi-timbre.webp" alt="管子——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 管子屬氣鳴樂器，發聲分類為412/422簧鳴與自由簧，並標注單簧或雙簧；英文條目稱其為雙簧樂器。其發聲原理以氣流振動簧片為基礎。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guanzi-material.webp" alt="管子——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管子主要由竹材製成，管身採用優質毛竹或蘆竹製作，具有良好的音響特性。雙簧片由蘆葦片製成，是發聲的關鍵部件，需經過精心挑選和加工。管身內部及表面經過拋光處理，部分高檔管子會使用木質或骨質的裝飾環節。音孔邊緣有時採用牛骨或竹質包邊，增強耐久性。整體結構精細，各部位配合緊密，以確保音質清亮穿透。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guanzi-technique.webp" alt="管子——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 管子為中國雙簧氣鳴樂器，演奏時以氣流通過雙簧使其振動發聲；初學先認識雙簧發聲原理，再練習穩定吹氣與控制簧片振動。

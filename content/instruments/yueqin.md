@@ -28,16 +28,24 @@ youtube_ids: lqQhHqtN2RU 9LD77hHTvow
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yueqin-history.webp" alt="月琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 月琴源出中國阮，早期與阮琴同名混用，唐代起有現名，北宋文獻已記其形制。晉代流行，後傳入日本、越南等地；日本於十九世紀三十年代盛行，二戰期間曾遭禁止，戰後恢復。清代出現短頸形制，更適合高音與戲曲伴奏。二十世紀中期，中國大陸將短頸月琴確立為獨立樂器，與阮琴分流；台灣則受明、清及日本月琴影響，形成較複雜的種類與演奏傳統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yueqin-timbre.webp" alt="月琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 月琴音色被描述為清脆柔和、分明而銜接流暢，其發聲來自圓形空心面板與音箱內一端固定的金屬線振動，形成特定共鳴。短頸月琴音域約兩個八度，多定為高音；音量因形制而異，中文資料稱其較小，但同族比較中又說月琴可很響，一具能蓋過全中國管弦樂團。演奏以撥子、小木棒或吉他撥片彈撥，北月琴需持離身體，南月琴有些以音箱內金屬線圈擴大音量。與阮相比，月琴無橋、僅單小音孔，音色介於阮與琵琶之間，且主要取高音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yueqin-material.webp" alt="月琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 月琴為中國傳統撥弦樂器，流傳於東亞，Hornbostel–Sachs 編號 321.322。琴身多為木製圓形音箱，亦有八角形；台灣月琴面板常用泡桐，北方月琴前後板用竹。發聲體為張弦，傳統用蠶絲，今多用尼龍，台灣亦流行釣線。音箱內可見金屬線或金屬線圈，京劇月琴用木製小棒，現代用撥片。音樑、音柱及其他部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yueqin-technique.webp" alt="月琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 月琴演奏時左手按弦、右手持撥子彈奏；傳統撥子長而尖，現代也常用吉他撥片。京劇月琴改用小木棒，且只奏第一把位，旋律需以八度位移完成。北方月琴前後皆竹，演奏者須將琴身離體；南方月琴頸較長，音準較自由。初學先依純五度或同音定弦，再練高品按弦，因品柱高，手指不觸琴身，有利音色與音準控制，但和弦較難。

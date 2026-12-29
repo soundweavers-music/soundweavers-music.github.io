@@ -38,6 +38,8 @@ Posture is still the precondition. With the head directly above the shoulders an
 
 **A bass drum and a snare.** A large, loosely tensioned drumhead gives a low sound; a small, tightly tensioned one gives a high sound. On the same drum you don't hit harder to go lower. You need a different head. Thicker, shorter vocal folds are a change of head.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch09-s04.webp" alt="The Foundation of Pop Singing: A First Look at Warm Chest Resonance (How to Sing a Full, Comforting Low-to-Mid Range) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A denser staircase.** With a low fundamental the harmonics are like steps spaced closer together, so more steps fit into the same stretch of height. The more densely the ear's sensitive band gets filled, the fuller the sound.
 
 **Speaking right into your ear.** The same person saying the same sentence sounds fuller and closer when they say it next to your ear. That is exactly what the proximity effect does. But real-world weight still has to come from your own vocal tract.
@@ -119,3 +121,5 @@ Next chapter goes upward: the nasal and head resonance that high notes need.
 - **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* The immediate effect of vocal fry on the voice and on resonance: a direct measurement of low-effort vibration. [PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/).
 - **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* Vocal fry runs in two directions, expiratory and inspiratory, and the two are used differently in therapy and in singing teaching. [PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/).
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* Adjusting vocal tract resonance is a measurable action; weight comes from shape and energy distribution, not from force. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch09-s07.webp" alt="The Foundation of Pop Singing: A First Look at Warm Chest Resonance (How to Sing a Full, Comforting Low-to-Mid Range) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

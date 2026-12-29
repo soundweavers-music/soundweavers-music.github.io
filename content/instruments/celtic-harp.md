@@ -30,15 +30,23 @@ youtube_ids: 9Xd8xq06FCw qvyijUMqp_U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celtic-harp-history.webp" alt="凱爾特豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 凱爾特豎琴為西北歐凱爾特地區的三角框豎琴，早期歷史有爭議；蓋爾世界早期弦樂器稱cruit，三角框豎琴可能由蘇格蘭命名取代。8世紀皮克特石刻已見三角框豎琴，後傳至盎格魯-撒克遜與高地蓋爾、愛爾蘭。11世紀末起愛爾蘭出現明確圖像，12世紀威爾士文獻頻繁。14至15世紀現存蓋爾豎琴有低頭型，18世紀末式微，19世紀出現腸線新式豎琴，19世紀90年代蘇格蘭文化復興推動新式豎琴，現代琴弦多為尼龍。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celtic-harp-timbre.webp" alt="凱爾特豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 凱爾特豎琴音色溫潤優雅，具有獨特的穿透力與詩意感。其高音區明亮清晰，如同晶瑩的水珠；中音區溫暖柔和，富有歌唱性；低音區深沈共鳴，帶有蒼涼意境。琴弦的振動通過共鳴箱產生豐富的泛音，形成蕩氣迴腸的音色層次。相比古典豎琴的華麗精緻，凱爾特豎琴更顯原始質樸；與鋼琴相比，其音色更溫潤柔軟，缺乏冷硬感。撥弦時產生的自然衰減，營造出夢幻飄渺的氛圍，特別適合表現民族風情與靜謐冥想的意境。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celtic-harp-material.webp" alt="凱爾特豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 凱爾特豎琴的共鳴箱通常由整根木料雕成，常見柳木，現存琴亦見榿木與楊木。愛爾蘭與蘇格蘭傳統琴多用金屬弦，1500年代常見低品質黃銅，現代實驗亦用銅合金、銀、金、軟鐵與黃銅；現代琴弦則多用尼龍。威爾士早期琴有馬毛弦與腸線，琴框為木製，共鳴板用動物皮，弦軸用木或骨，部分有L形木銷。琴柱加固，琴頸兩側有厚黃銅帶；琴臂兩側釘黃銅帶，並穿錐形黃銅調音銷。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celtic-harp-technique.webp" alt="凱爾特豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴靠於肩上或置於身前。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

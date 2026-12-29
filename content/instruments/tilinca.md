@@ -28,15 +28,23 @@ tilinca 屬東歐民間笛樂傳統中的氣鳴樂器，並在2022年一首為�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tilinca-history.webp" alt="羅馬尼亞笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此樂器為東歐民間笛，屬泛音笛，為無指孔的登齊夫卡（dentsivka）原始形態。其流傳顯示跨地區變化：在羅馬尼亞，尤其與烏克蘭布科維納接壤地區常見，稱 tilinca；羅馬尼亞無頂版本常與匈牙利有頂 tilinko 混淆，後者較易初學，近似無指孔的羅馬尼亞卡瓦爾（kaval）。現代的重要使用變化是與索皮爾卡（sopilka）一同在 Kalush Orchestra 2022 年歌曲 Stefania 中顯著出現，該曲為烏克蘭贏得歐洲歌唱大賽。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tilinca-timbre.webp" alt="羅馬尼亞笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 羅馬尼亞笛音色清澈明亮，具有穿透力強的特性。其聲音帶有自然的溫潤感，卻不失清脆的質地，介於民族笛的樸素與現代笛的精致之間。音域相對寬廣，通過改變指法覆蓋面積和呼吸強度，可產生豐富的泛音層次，從低沈厚實到高亢透徹。其共鳴方式獨特，依靠管體內部空氣柱的諧振產生多彩音色。相比西方長笛的華麗與其他民族笛的原始，羅馬尼亞笛兼具樸實與表現力。音色具有濃郁的民族特色，帶有田園風韻，能夠表現既深情又歡快的情緒。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tilinca-material.webp" alt="羅馬尼亞笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 此樂器為氣鳴樂器，Hornbostel–Sachs 編號 421.111-1。管身以椴木、接骨木、懸鈴木或柳木製成。其發聲原理為泛音笛，靠手指遮蓋管口與吹氣強度改變音高，但這些部件所用材料未見記載。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tilinca-technique.webp" alt="羅馬尼亞笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手固定管身，將手指伸入管口開口處，遮蓋一半、三分之一等不同比例，再以吹氣強度改變音高。此笛無指孔，不能以按孔變音，初學重點在穩定氣流與控制遮蓋面積。無頂端的羅馬尼亞 tilinca 常與有頂端的匈牙利 tilinko 混淆；後者較適合初學者。

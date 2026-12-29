@@ -23,16 +23,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/5/56/Teleharmonium1897.jpg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/telharmonium-history.webp" alt="泰爾哈莫尼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 泰爾哈莫尼琴由 Thaddeus Cahill 約一八九六年發展、一八九七年取得專利，屬早期電氣風琴。他構想以電話線傳輸音樂，接收端以金屬錐體發出聲音。其後建三版：一九〇一年原型僅八個發電機；一九〇六年第二版重近二百噸，需兩名演奏者，曾嘗試訂閱服務但遭 Bell Telephone 拒絕，並由 Lee DeForest 以無線電播放；一九一一年第三版設於紐約。因體積、耗電與串音，一九一四年公司失敗，一九六二年拆毀。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/telharmonium-timbre.webp" alt="泰爾哈莫尼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 泰爾哈莫尼琴以交流發電機與齒盤產生正弦波，音色被描述為清澈純淨；每音對應齒盤，另加泛音齒盤，配合風琴式音栓、多鍵盤與踏板，可塑形並模仿長笛、低音管、單簧管與大提琴。全機有153鍵，音量由發電機內可移動鐵芯改變電感控制。它與後世哈蒙德風琴同用齒盤發聲，但本機將電信號直接送入電話線，以錐形受話器發聲；哈蒙德則以拾音器、擴大機與揚聲器輸出。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/telharmonium-material.webp" alt="泰爾哈莫尼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 泰爾哈莫尼琴為電鳴樂器，Hornbostel–Sachs編號52。發聲體以齒狀轉輪與電刷構成，並使用大型發電機供電。接收端以金屬錐體接於話筒，形成原始揚聲器；另有大型紙錐輸出，電磁振膜為較佳的輸出部件。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/telharmonium-technique.webp" alt="泰爾哈莫尼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 。

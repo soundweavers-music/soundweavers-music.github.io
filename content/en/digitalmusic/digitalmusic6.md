@@ -250,12 +250,16 @@ Good gain staging preserves the original crest factor. Many beginners squash the
 
 **Core principle:** first keep healthy levels and dynamic range through gain staging, then control dynamics deliberately with compressor and limiter — rather than being dragged along passively by whatever the plug-ins do to the level.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s10.webp" alt="Gain Staging: Signal Gain Stages and Headroom Management — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Section checkpoints
 
 - [ ] After reading "1. What is gain staging?" and "2. Analogue vs digital: two philosophies of headroom", I can explain in my own words what gain staging is and how the analogue and digital views of headroom differ.
 - [ ] After reading "3. The ideal recording level: -18 dBFS to -12 dBFS" and "4. Why keeping the recording level low preserves headroom", I can say why the recording level is suggested to sit between -18 dBFS and -12 dBFS, and explain how keeping the level low leaves headroom for later processing.
 - [ ] After reading "5. Gain staging inside plug-ins: input / output trim" and "6. VU meters and dBFS meters: two different views", I can tell what input trim and output trim each do, and describe what a VU meter and a dBFS meter are each showing me.
 - [ ] After reading "7. Common mistakes", "8. A practical gain staging workflow" and "9. An advanced idea: crest factor and dynamic range", I can name at least two common mistakes, walk through the chapter's workflow once to set my gains, and explain in my own words how crest factor relates to dynamic range.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s11.webp" alt="Gain Staging: Signal Gain Stages and Headroom Management — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ---
 
@@ -271,6 +275,11 @@ Good gain staging preserves the original crest factor. Many beginners squash the
 | Bus management | Keep each bus peak ≤ -6 dBFS, master bus ≤ -3 dBFS |
 | Crest factor | Check the peak-to-RMS difference, preserve the original dynamics |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s12.webp" alt="Gain Staging: Signal Gain Stages and Headroom Management — 10. Summary (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Gain staging is not a glamorous technique — it will not make your mix suddenly sound better. But it is the foundation of everything. Without correct gain staging, the best EQ curve, the most expensive compressor plug-in, the most refined reverb all lose their effect to clipping, accumulated noise or unnecessary compression. Just as a house needs its foundation first: **get gain staging right and half the road to a good mix is behind you.**
 
 Next time you open your DAW, try looking again at every track's level and plug-in chain with this lesson's method. You'll find that when you are no longer startled by clip lights and no longer chasing loudness blindly, mixing becomes clearer and more controllable than ever before.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s13.webp" alt="Gain Staging: Signal Gain Stages and Headroom Management — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

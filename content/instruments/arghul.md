@@ -28,16 +28,24 @@ youtube_ids: LDQGgtFHbss G6Ix9mkx6GU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/arghul-history.webp" alt="阿爾胡爾雙管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿爾胡爾雙管起源於古代埃及與古代黎凡特文明，例如迦南人時期，其後長期在埃及、巴勒斯坦、敘利亞、黎巴嫩與約旦作為傳統樂器使用。同類雙管簧樂器亦見於土耳其與伊朗：土耳其稱çifte，伊朗稱dozaleh，阿布·納斯爾·法拉比曾稱其為Mezmarol-Mosana或Mozdavadg。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/arghul-timbre.webp" alt="阿爾胡爾雙管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 音色接近單簧管但簧片感較重；旋律管開五至七孔，低音管可拆調長度以改變持續音音高。循環換氣可維持連續發聲。與相似米吉維茲不同，只有旋律管有指孔；土耳其Çifte以兩管同時吹奏，伊朗Dozaleh音色較風笛清晰而低。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/arghul-material.webp" alt="阿爾胡爾雙管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿爾胡爾雙管為木管氣鳴樂器，由兩根管組成：旋律管有指孔，較長的持續音管可拆。土耳其Çifte以兩根簧管並綁，末端加兩個小簧片發聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/arghul-technique.webp" alt="阿爾胡爾雙管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將簧片含入口中，同時向兩管送氣；旋律管用指孔控制音高，較長持續音管提供固定低音，其可拆長度可調整音高。初學先練習穩定吹氣與循環呼吸，使持續音不斷，再配合旋律管按孔。伴奏時先維持持續音，再吹出旋律。

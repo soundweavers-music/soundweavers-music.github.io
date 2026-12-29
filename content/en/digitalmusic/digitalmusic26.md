@@ -356,9 +356,13 @@ Do not let automation fill every moment of the song. Sometimes not automating is
 
 Automation is one of the most powerful creative tools of the DAW era. It lets us "perform" every parameter along the timeline, breathing life, movement and emotion into the music.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch26-s12.webp" alt="Automation: Drawing a Song&#x27;s Dynamics and Emotion — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Start by practising the most basic volume automation, then work outward to filter, pan, reverb and delay. Every piece of automation you add brings your music closer to the shape you have in your head.
 
 Remember: the best automation is automation the listener never notices. It lets the music rise, fall, breathe and flow naturally, instead of making the listener think, "Wow, that automation is impressive." Film scores work the same way: the moment you notice the score, it has failed; when the score disappears into the picture, that is real success.
 
 The same goes for automation: let it serve the music silently, and let the music speak for itself.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch26-s13.webp" alt="Automation: Drawing a Song&#x27;s Dynamics and Emotion — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

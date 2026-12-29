@@ -27,17 +27,25 @@ youtube_ids: j8dcPn4F4jw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/takuapu-history.webp" alt="塔誇普——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔誇普鼓起源於南美洲亞馬遜盆地，是瓜拉尼人在與自然環保相處的長期實踐中發展出的打擊樂器。瓜拉尼人利用當地豐富的竹林資源，選用塔誇拉與塔誇魯蘇等竹種製作空心竹管，逐漸形成了獨特的演奏傳統。樂器名稱由瓜拉尼語「塔夸」（竹子）和「普」（聲音）組合而成，反映了土著民族對自然材料的創意運用。
 
 隨著時間推移，塔誇普鼓在瓜拉尼人的宗教儀式、社交聚會與藝術表演中扮演重要角色，成為部落文化認同的象徵。其沉厚的音色被視為與大地相通的媒介。當代，這一傳統樂器逐漸傳播至其他南美洲地區與國際民族音樂圈，受到世界各地音樂人與文化愛好者的關注，成為瓜拉尼文化遺產的重要代表。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/takuapu-timbre.webp" alt="塔誇普——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔誇普鼓音色沉厚而原始，具有明顯的暗沉質感，帶有空洞竹製樂器特有的溫潤感。其音域屬於低中音域，敲擊地面時產生的聲音深邃而富有穿透力。樂器的共鳴方式獨特，空心竹管內部的空氣震盪與竹質外壁的振動相互作用，形成類似於非洲鼓或原住民戰鼓的低沉共鳴，但相比之下音質更具空靈感。與西方打擊樂器相比，塔誇普鼓的音色更接近大鼓的深厚，卻帶有竹樂器特有的乾淨、清透的質地。其音響特徵兼具原始的粗礪感與自然樂材的溫和特性，適合營造神聖、莊嚴的儀式氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/takuapu-material.webp" alt="塔誇普——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔誇普鼓主體為竹製空心管，發聲體即竹管本身；使用 takuára 與 takuarusu 兩種竹材。竹節內部隔膜大多去除，僅留近地面一端，形成底部封閉的空心管。管側常鑽孔以改變音色，有時放入一小把卵石增加沙沙聲。戶外或泥地演奏時常於地面置木板以增強音量。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/takuapu-technique.webp" alt="塔誇普——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔誇普鼓的基本操作順序為：演奏者以手握住竹管中段，使管身保持垂直，再將管身落下，使其撞擊地面，靠撞擊發出低沉聲音。若於戶外或泥土地面演奏，可在地面放置木板，使聲音較響亮。管內除靠近地面的一節隔層外皆去除，形成底部封閉的空心竹管；側面常鑽孔以改變聲音，有時放入一把小石增加沙沙聲。初學要點為掌握握持位置、垂直落下與撞擊地面。

@@ -28,16 +28,24 @@ youtube_ids: OLvhW9M1QS8 SFIrNjovkow
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonium-history.webp" alt="簧風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 十八世紀前半，笙經俄羅斯傳入歐洲。一七八〇年克拉岑斯坦獲聖彼得堡帝國學院獎，製成西方首件自由簧樂器；沃格勒據其概念建成首台自由簧風琴。一八一〇年格雷尼耶展出「表現風琴」，一八四〇年德班取得「簧風琴」專利。十九世紀中葉後，美國與加拿大大量製造；美國改用吸氣風箱，一八八五年後梅森與哈姆林採用。後傳入印度、日本與中國；日治時期引入臺灣中小學音樂教室，二十世紀末漸被淘汰。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonium-timbre.webp" alt="簧風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 簧風琴屬自由簧氣鳴樂器，發聲原理為空氣通過框架內振動的金屬簧片。其音域一般為三至五個八度，不同音栓可改變音色；音量主要由踩踏風板控制。與管風琴相比，簧風琴較便攜，但音量與音域有限。壓力式簧風琴以壓出空氣發聲，美式吸氣式則以吸入空氣發聲，音色較柔和。高階泵風琴可提供較寬音色範圍，通常配有一至兩個手鍵盤，踏板鍵盤少見。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonium-material.webp" alt="簧風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 簧風琴的發聲體為自由簧片，是裝在框架上的薄金屬片，氣流經過時振動發聲。高級款式常置於精緻琴櫃；特殊出口型號經化學藥劑處理，以防蟲蛀與熱帶害蟲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonium-technique.webp" alt="簧風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 簧風琴以自由簧片發聲，演奏時需先以踩踏風板或手動泵風提供氣流，再按壓鍵盤使簧片振動。初學可先穩定風源，再練習單音與簡單旋律，並透過不同音栓改變音色。美式簧風琴以吸入空氣發聲，一般型則以壓出空氣發聲；印度簧風琴多為便攜式，以手動泵風操作。

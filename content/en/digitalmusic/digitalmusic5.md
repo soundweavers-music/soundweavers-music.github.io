@@ -269,3 +269,6 @@ A quick-reference table for solo instrument placement:
 Next lesson we move into mixing, starting with EQ and frequency balance: how to help every track find its own place in the mix.
 
 ![Key points: summary and practical rules](/assets/digitalmusic/en/kp-5-9.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch05-s10.webp" alt="Microphone Placement: Recording Acoustic Instruments — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

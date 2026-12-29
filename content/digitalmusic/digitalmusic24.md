@@ -339,8 +339,12 @@ Swell 是後搖滾的標誌性技法：吉他音符從無聲平滑地升起。�
 - [ ] 讀完「八、Reverse Reverb、Swells 與聲音設計」與「九、沉默與留白的角色」，我能說明 Reverse Reverb 與 Swells 的用途，並說出沉默與留白在段落中的角色。
 - [ ] 讀完「十、實戰混音：從安靜主歌到爆炸高潮」、「十一、參考樂團與混音特徵分析」與「十二、後搖滾混音檢查清單」，我能照著章節的實戰流程處理一段從安靜主歌到高潮的混音，說出參考樂團混音的特徵，並用檢查清單逐項核對自己的作品。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch24-s13.webp" alt="後搖滾 (Post-rock) 實戰：大動態處理與音牆堆疊－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 結語
 
 後搖滾混音與其說是「技術」，不如說是「敘事」。你不再只是調整 EQ 和壓縮參數，而是在塑造一條情緒弧線——從寂靜到轟鳴，再回到寂靜。每一個 automation 曲線都是一個故事的轉折，每一個 reverb tail 都是一個回憶的殘影。當你成功讓聽眾在最後一個音符消失後，仍然在沉默中等待了 10 秒才意識到音樂已經結束——那就是後搖滾混音的最高成就。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch24-s14.webp" alt="後搖滾 (Post-rock) 實戰：大動態處理與音牆堆疊－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

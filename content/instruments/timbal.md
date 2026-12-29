@@ -28,15 +28,23 @@ youtube_ids: yvdzZJESEzg 3QtHorU1RuA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/timbal-history.webp" alt="蒂姆巴爾鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂姆巴爾鼓（Timbau）為膜鳴樂器，源自 caxambu 鼓，主要見於巴西巴伊亞州，起源於薩爾瓦多。它多用於演奏阿非利加裔巴西節奏，如 axé（阿謝）與 samba-reggae（桑巴雷鬼）。演奏方式類似 atabaque 鼓，後者有版本隨奴隸制度傳入巴西，並用於 Candomblé（坎東布雷）儀式。1980年代，一項音樂與社會運動將蒂姆巴爾鼓推向流行音樂。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/timbal-timbre.webp" alt="蒂姆巴爾鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂姆巴爾鼓音色明亮而富有穿透力，具有清晰的打擊感和獨特的金屬質感。其音域屬於中高頻段，音高相對較高，能在樂隊中清晰突出。由於採用可調音的尼龍鼓皮，演奏者可靈活調整音高，產生溫暖且富有彈性的音響。其圓錐形結構有助於自然共鳴，使聲音具有良好的共鳴深度。相較於傳統鼓組的厚重感，蒂姆巴爾鼓音色更加輕盈靈動；與康加鼓相比，其音色更加清脆亮麗，富有節奏感。這種樂器特別適合演奏非洲-巴西節奏，能營造出熱烈、歡快的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/timbal-material.webp" alt="蒂姆巴爾鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 蒂姆巴爾鼓屬膜鳴樂器，常見於巴西巴伊亞。其鼓身通常輕量，多以漆木或金屬製成，金屬一般為鋁；發聲鼓面為尼龍，並具可調張力設計。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/timbal-technique.webp" alt="蒂姆巴爾鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐或站，將鼓置於身前合適位置。將鼓穩定放置於地面或夾於雙腿之間。用手掌或鼓棒敲擊鼓面中心或邊緣，不同位置產生不同音色。敲擊力度影響音量大小。以敲擊方式發聲，注意敲擊位置和力度控制。

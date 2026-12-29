@@ -40,6 +40,8 @@
 
 **你是燈光師，不是演員。** 你不需要在台上真的哭，你需要把燈打對。同一個房間，換一顆燈泡、改一個角度，整個空間的感覺就變了。你要調的是「光線、溫度、距離」這幾顆燈，不是把自己逼出眼淚。對回機制：真正改變聲音的是呼吸深度、喉部鬆緊和聲道形狀，而這三樣是被具體感官牽動的，不是被形容詞牽動的。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch41-s04.webp" alt="沉浸式演繹：結合畫面感與自我投射的心理建設－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **同一句台詞的兩種講法。** 「你回來啦」——對著剛下班的家人說，和對著三年沒見的人說，字一樣，聲音完全不同。你沒有換演技，你換的是「對誰說、在哪裡說」。設定換了，同一句歌詞的氣、重音、尾音就自己移位。
 
 **導航要輸地址，不是輸「去一個好地方」。** 你給大腦「很孤單」，它不知道要轉哪個彎；你給它「晚上十一點的便利商店，只有你在」，它就有路了。這個比喻失真在於：導航會算出最短路徑，你的身體不會，它只給你一個大概的方向，剩下的每次都要你自己微調。
@@ -82,3 +84,5 @@
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。心裡先聽見、先想像的能力，會實際影響唱出來的準確度——「先在腦中發生」不是玄學，是可以被測量的技能。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時靠耳朵和身體感覺；這也解釋為什麼只想「感覺」而不給具體畫面時，控制會變粗。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略：身體狀態會直接影響發聲，不只是「心情」在影響聲音。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch41-s07.webp" alt="沉浸式演繹：結合畫面感與自我投射的心理建設－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

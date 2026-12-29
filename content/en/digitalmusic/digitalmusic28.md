@@ -298,6 +298,8 @@ LUFS is a scientific tool, but music is finally an art. **Do not let the numbers
 
 ![Key points: the final LUFS check](/assets/digitalmusic/en/kp-28-11.svg)
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s12.webp" alt="Loudness Standards: LUFS and Using a Limiter — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Recap
 
 | Idea | Key point |
@@ -311,5 +313,9 @@ LUFS is a scientific tool, but music is finally an art. **Do not let the numbers
 | **Best practice** | Keep the dynamics, use several stages of processing rather than one limiter pushed hard |
 | **Final check** | Confirm integrated LUFS, true peak and LRA meet the spec |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s13.webp" alt="Loudness Standards: LUFS and Using a Limiter — Recap (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Get LUFS and the limiter right and you have the last mile of music production in your hands. In the streaming era, using loudness tools intelligently is how you keep the emotion in your music while meeting the technical requirements of every playback system.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s14.webp" alt="Loudness Standards: LUFS and Using a Limiter — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

@@ -28,16 +28,24 @@ youtube_ids: T1rcP2_HCIU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/matouqin-variants-history.webp" alt="馬頭琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬頭琴為傳統蒙古弓弦樂器，祖先為馬尾胡琴，由唐宋時期胡琴發展而成，成吉思汗時已流傳民間，並流行於蒙古國及中國內蒙古、遼寧、吉林、黑龍江、甘肅、新疆等地蒙古族。1907年出現最早「馬頭琴」記錄。20世紀後，齊·寶力高自1973年起改革，擴大音量與音域，1996年改用白松木面，並吸收小提琴、二胡、四胡、大提琴技法；1986年組建合奏隊，1989年成立中國馬頭琴學會，2001年千人演奏《萬馬奔騰》。1970年代起亦出現全木音箱，並列為聯合國教科文組織非物質文化遺產代表作。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/matouqin-variants-timbre.webp" alt="馬頭琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 馬頭琴為弦鳴弓弦樂器，發音來自兩條馬尾或尼龍弦經木橋傳至梯形音箱。標準定音多為降B與F；F弦可奏F至F'，降B弦另有降B'、F"、B"等泛音。演奏者以右手下握弓，可調緊馬尾弓毛，控制音色與音量；清晰發音取決於按弦力、弓壓與換弓穩定。中央蒙古琴體較大、音量較高，內蒙古琴體較小。其弓在弦外、以指甲根頂弦，可奏雙音與泛音，音色較其他弓弦樂器圓潤低回、音量較弱。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/matouqin-variants-material.webp" alt="馬頭琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬頭琴屬弦鳴樂器，發聲體為兩束琴弦，傳統以公馬或母馬尾毛製成，現代亦用尼龍弦；琴弓以馬尾毛張弦，並塗落葉松或雪松木樹脂。琴身多為木製框架，音箱蒙馬皮、羊皮或駱駝皮，亦有全木製音箱；面板常見松木或雲杉，背側板多用樺木，部分古典用楓木。弦軸有傳統黑檀或玫瑰木製者，其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/matouqin-variants-technique.webp" alt="馬頭琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏馬頭琴時，琴身近直立，音箱置於腿上或兩腿間；中文資料亦記席地而坐，將音箱左下角挾於兩膝間。右手自下方持馬尾弓，以反手握弓可調整弓毛鬆緊。發聲靠弓毛擦兩弦，可奏雙音與泛音。按弦不用正面壓弦，而以食指、中指指甲根由左向右頂弦，無名指、小指以指尖頂弦；小指夠不到內弦時，可從外弦下方伸入頂弦。初學先練音階與聽覺，使手指自動修正音高；重點是觸弦力度、弓壓與換弓後音量穩定，追求清楚、音量與音高穩定的音。

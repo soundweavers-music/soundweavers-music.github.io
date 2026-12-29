@@ -36,6 +36,8 @@ Another point about runs is the scale. The same five notes, just wandered up and
 
 **Stairs and a slide.** A run is walking down stairs, every step has to be stood on; a glissando is a slide, no stopping in between. You can't walk down stairs the way you go down a slide — if your foot never lands, there are no steps. The other way round, where a slide is called for, forcing it step by step sounds stiff.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch37-s04.webp" alt="The Art of Ornament: A Technical Breakdown of Runs, Glissando and Vibrato — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Bending a guitar string.** A guitarist makes the note go slightly up and down not by shaking the wrist but by changing the string's tension back and forth with the fingers. Same string, same note, only the tension moving. Vibrato is the vocal folds bending the string: what moves is the tension, not the position of the throat.
 
 **A pendulum.** Push it once and it swings by itself; hold on to it and it swings unevenly. Vibrato is the same: let go and it evens out. That is also why "shake harder" sounds faker.
@@ -102,3 +104,5 @@ Next chapter steps back to look at the whole song: how these ornaments, levels a
 - **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* For most singers vibrato rate falls around five to seven times a second; rate and extent are two independent parameters. [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/).
 - **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* With training, both vibrato rate and extent change — it is not a fixed gift. [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/).
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why lip trills, humming and straw phonation let the vocal folds work at lower pressure; this is the basis for practising the straight tone and a steady airflow. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch37-s07.webp" alt="The Art of Ornament: A Technical Breakdown of Runs, Glissando and Vibrato — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

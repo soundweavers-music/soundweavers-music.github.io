@@ -42,6 +42,8 @@
 
 **接力賽的接棒區。** 分段錄音不是四個人各跑各的，是每個人都在接棒區先跑起來、手往後伸，才接到棒子。那個「先跑起來」就是助跑，「手往後伸」就是姿勢與距離。沒有這兩樣，棒子一定掉。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch44-s04.webp" alt="錄音室實戰 (二)：拆解錄音分軌，分段演唱的情緒連貫－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **開車上高速公路。** 從交流道上匝道時，你不會油門踩死，也不會停著等，你是先加速到跟車流一樣快，再切進去。補錄也一樣：先跟著前面的句子把速度帶上來，然後才開口。比喻失真在於：車流是外在的，這裡的「速度」是你自己身體的狀態，所以它需要你主動召回。
 
 **錄影的連戲。** 拍戲不是照順序拍。演員中午拍結局，下午拍開場，靠的是服裝、道具、走位一模一樣。你的錨點就是服裝和走位：重心在哪、眉頭鬆還緊、離麥克風多遠。條件擺回去，情緒就跟著回來。
@@ -80,3 +82,5 @@
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一個結果——所以補錄時要複製的是「你的」那一套，不是別人的。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略；姿勢是可重複的錨點，情緒不是。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時靠聽覺與身體感覺；補錄時兩者都要重建，只重建一樣會接不上。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch44-s07.webp" alt="錄音室實戰 (二)：拆解錄音分軌，分段演唱的情緒連貫－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

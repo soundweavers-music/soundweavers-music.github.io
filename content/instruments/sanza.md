@@ -28,15 +28,23 @@ youtube_ids: Z3b1bz_9gEo dNewvqANUTw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sanza-history.webp" alt="桑薩——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 舌片琴在非洲存在數千年，西非海岸約三千年前有木竹舌片樂器，贊比西河谷約一千三百年前出現金屬舌片樂器，後傳遍大陸，並在辛巴威紹納人間發展出多種形制與社會用途。奈及利亞東南部恩蘇卡地區奧普傑村於二十世紀初也有類似樂器。一九五〇年代末，Hugh Tracey 以 nyunga nyunga 型姆比拉為範本設計卡林巴琴並商業出口，使其在非洲以外流行；一九六〇至七〇年代經 Maurice White、Thomas Mapfumo 等音樂人與現代搖滾樂器同台而擴散。二〇二〇年，馬拉威與辛巴威的姆比拉／桑薩製作與演奏技藝列入聯合國教科文組織非物質文化遺產。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sanza-timbre.webp" alt="桑薩——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 桑薩音色清脆明亮，帶有溫潤的金屬質感與輕盈的木質共鳴。其音域通常跨越中音至高音區域，音符排列具有獨特的音階組織。當手指撥動金屬或竹片時，會產生如珠落玉盤般清晰的聲響，具有優雅的穿透力。樂器的共鳴箱能將細微的振動放大，形成帶有暖度的泛音。與豎琴相比，桑薩音色更加乾脆直接；與木琴相較，則保留更多諧波的柔和感。其聲響介於打擊樂與撥弦樂之間，具有非洲傳統樂器的原始質樸氣質，卻又兼具現代感的清澈音質。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sanza-material.webp" alt="桑薩——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 桑薩屬體鳴樂器中的舌片琴，Hornbostel–Sachs 編號 122.1，傳統上與辛巴威紹納人有關。基本構造為木製琴板，上裝交錯的金屬舌片或彈片，演奏時以手撥動發聲；部分琴板常配有共鳴器。歷史資料另提到舌片早期曾以竹製成，後發展出金屬鍵，因此可確認的材質以木、金屬與竹為主，其餘構件未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sanza-technique.webp" alt="桑薩——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏桑薩時，以雙手持琴，用拇指或手指撥動木製琴板上的金屬舌片發聲。初學可先熟悉舌片排列：最低音多在中央，較高音分列左右，讓拇指轉動時能觸及各舌片。練習時可先以左手維持固定低音，右手奏上方旋律，注意撥奏瞬間泛音較強、隨後轉為接近純音。此類樂器屬舌片琴／撥奏體鳴，Hornbostel–Sachs 編號 122.1，常見於非洲，尤其辛巴威紹納人。

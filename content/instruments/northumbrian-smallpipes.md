@@ -28,16 +28,24 @@ youtube_ids: 13WszW4X80Q ny7ZWDqNBTE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/northumbrian-smallpipes-history.webp" alt="諾桑伯蘭小風笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此樂器源自英格蘭東北部，氣鳴風箱式，霍恩博斯特爾—薩克斯編號422.111.2+422.22-62。約1695年塔爾博特手稿已見三管風笛描述；18世紀初在諾桑伯蘭確立，1730年代威廉·迪克森手稿收有適奏曲調。19世紀初出現有鍵吹管與皮科克曲集，1857年杜布爾戴記其閉指奏法；1928年協會成立推動復興。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/northumbrian-smallpipes-timbre.webp" alt="諾桑伯蘭小風笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 諾桑伯蘭小風笛以風箱供氣，旋律管末端封閉，指法每次只抬起一指或開一鍵，傳統演奏呈斷奏。管徑狹窄，旋律管約 4.3 公釐，使音量較多數其他風笛安靜。無鍵旋律管約一個八度，加鍵可超過兩個八度，不靠超吹，而靠鍵與管長取得音域。音色被描述為清晰、明亮，旋律覆於持續音之上；通常三根持續音發聲，調為主音、屬音與高八度主音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/northumbrian-smallpipes-material.webp" alt="諾桑伯蘭小風笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 諾桑伯蘭小風笛主要採用木材製造，簧管與音管通常選用梧桐木或黃楊木等硬質木材，具有良好的音響特性與耐久性。風箱採用皮革外殼，內部以麻布與羊毛等天然纖維材料製成，確保氣密性與靈活性。管身連接處配備象牙或骨質的裝飾環，既增強結構穩定性又具有美觀效果。金屬配件如簧片使用銅或黃銅製造，部分高級樂器採用銀製裝飾。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/northumbrian-smallpipes-technique.webp" alt="諾桑伯蘭小風笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以風箱向風袋送氣，旋律管與低音管平行固定於共同管座。發聲靠簧片振動；旋律管末端封閉，傳統指法要求一次只抬一指或開一鍵，不靠超吹取得音域，因此音色斷奏、清晰。初學先練穩定送氣與緊密按鍵，再調校四支低音管，通常只讓主音、屬音、八度主音三支發聲，另一支關閉。

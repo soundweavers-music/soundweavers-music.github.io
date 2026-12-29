@@ -24,15 +24,23 @@ youtube_ids: ixAWrA0mTG0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rainstick-history.webp" alt="雨聲器——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雨聲器為南美打擊樂器，Hornbostel–Sachs 編號 112.13+133.1。起源方面，南美認為雨聲器由 Mapuche 發明，演奏時被認為能帶來暴雨；也在智利海岸更北發現，可能曾由印加使用。傳播上，東南亞、中亞、澳洲與非洲另有獨立發展的變體，多以竹子取代乾仙人掌。重要變化包括以紙巾捲、釘子或牙籤等日常材料製作，並常見於拉丁美洲與美國西南部旅遊商品。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rainstick-timbre.webp" alt="雨聲器——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雨聲器的音色柔和溫潤，帶有自然沙沙的質感，整體音響偏向暗沉而寧靜。其音域寬泛但不突出，聲音跨越低中高音域，卻以低頻的沙沙聲為主體特徵。樂器通過內部細小顆粒物（通常為豌豆或小石子）在傾斜管身內不斷滑落碰撞而發聲，共鳴方式為自然衰減，聲音逐漸消散。與馬林巴琴或木琴的清亮音色相比，雨聲器更顯柔和內斂；與三角鐵的金屬質感相比，則多了一分大地感的溫暖。其音響特徵模擬自然界雨水聲，具有冥想性與療癒感，適合營造寧靜、祥和的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rainstick-material.webp" alt="雨聲器——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雨聲器的管身主要為竹或曬乾的仙人掌，內部裝有小石子、米、乾豆或其他硬顆粒。管內表面排列螺旋狀的小釘或刺；仙人掌製者會先曬乾、去刺，再將刺像釘子般插入管壁，兩端封口。其他地區變體多用竹而非乾仙人掌，也有以紙巾卷代替仙人掌、以釘子或牙籤代替刺的做法。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rainstick-technique.webp" alt="雨聲器——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 持握時將雨聲器旋轉後保持直立，使管內小石子、米或乾豆等硬顆粒落到另一端，沿著螺旋排列的小釘或刺彈跳，發出如雨聲。初學要點：確認兩端密封、顆粒量適中，管身可自由旋轉；操作時以手腕控制角度與速度，避免一次傾倒過快。若以紙巾筒、釘子或牙籤製作，同樣依此順序發聲。

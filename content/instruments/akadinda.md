@@ -27,16 +27,24 @@ youtube_ids: xIgXDjI9bMU TVn9lSixQCA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/akadinda-history.webp" alt="阿卡丁達木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木琴起源不明，有學者認為源於東南亞，約公元500年傳入非洲，另有學者主張非洲獨立起源。阿卡丁達與阿馬丁達源自今烏干達布干達。阿馬丁達以十二根調成五聲音階的原木製成，主要由三人演奏；兩人相對而坐，以快速交錯技法同擊相同琴鍵。它沒有葫蘆共鳴器，也不產生其他非洲木琴常見的蜂鳴音色。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/akadinda-timbre.webp" alt="阿卡丁達木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿卡丁達木琴為木琴族樂器，以琴槌敲擊調音木條發聲。與許多非洲木琴相比，同屬布干達的阿馬丁達以十二根原木調成五聲音階，且無葫蘆共鳴器與蜂鳴音色。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/akadinda-material.webp" alt="阿卡丁達木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿卡丁達木琴被定義為木製鍵盤式打擊樂器；阿馬丁達則由十二根原木構成。阿卡丁達沒有葫蘆共鳴器，也不產生其他非洲木琴常見的嗡嗡音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/akadinda-technique.webp" alt="阿卡丁達木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以琴槌敲擊木鍵發聲。與阿卡丁達同類的amadinda主要由三人演奏，兩名演奏者相對而坐，在同一組木鍵上以快速節奏交錯敲擊。初學者可先練習穩定敲擊木鍵，再與另一演奏者交錯進入。此類樂器沒有葫蘆共鳴器，也不產生嗡鳴音色。

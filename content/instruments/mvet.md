@@ -28,15 +28,23 @@ Mvet 可獨奏，也可伴奏歌曲或詩歌，內容涵蓋史詩、戰歌、儀
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mvet-history.webp" alt="Mvet（暫譯）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Mvet為棒狀齊特琴，Hornbostel–Sachs編號311，流行於加蓬、喀麥隆、剛果民主共和國、聖多美與赤道幾內亞的芳族。傳說中，戰士兼音樂家Oyono Ada Ngone在芳—貝提—布魯族群遷徙期間昏迷後甦醒，稱由更高實體Eyo授予此弦鳴樂器與史詩歌曲，醒後製作樂器。Mvet亦指芳族史詩歌手傳統，用以伴奏史詩、戰歌、儀式與哲學、世界知識。二十世紀末，它成為比庫齊音樂的重要樂器。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mvet-timbre.webp" alt="Mvet（暫譯）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 姆維特琴擁有溫潤而深邃的音色，帶有濃厚的非洲民族特色。其音域寬廣，可演奏低沉的基音至明亮的高音，具有良好的音高控制能力。由於配備三個葫蘆形共鳴器的設計，琴聲具有豐富的諧波共鳴，產生溫暖且具穿透力的音響效果。與科拉琴相比，姆維特琴的音色更加醇厚沉穩，共鳴更深沉；與竪琴相較，其音質略顯粗獷自然，帶有打擊感。腸線或金屬弦的撥奏方式賦予樂器靈活的表現力，既能演奏出柔和的旋律，亦能發出清脆有力的撥奏音效，適合表現複雜的民間音樂和敘事歌謠。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mvet-material.webp" alt="Mvet（暫譯）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Mvet 的琴身為管狀木條，以棕櫚纖維或竹製成，長度約一至兩公尺；共鳴體通常為三個葫蘆。弦有四或五條，材質為腸線或金屬線，由中央垂直琴橋分隔，兩側皆可彈奏。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mvet-technique.webp" alt="Mvet（暫譯）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學 Mvet 時，先將管狀琴身橫置胸前，以手臂動作開合中央共鳴器；彈奏時在中央垂直琴橋兩側撥動四或五根腸線或金屬弦，使弦鳴發聲。練習可從獨奏短音開始，再配合歌曲或詩歌。此樂器為芳族使用的棒狀齊特琴，Hornbostel–Sachs 311，見於加蓬、喀麥隆、剛果民主共和國、聖多美與赤道幾內亞。

@@ -28,16 +28,24 @@ youtube_ids: K_qp26NHyTg KnWBF9botX8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/alphorn-history.webp" alt="阿爾卑斯長號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿爾卑斯長號源自阿爾卑斯山區牧人工具，學者咸信與利圖斯號相關；約1400年已有類似樂器，1527年首見德文文獻。歐洲山區亦有類似號角，17至19世紀用於山谷間傳遞訊號與召集牲畜，16世紀末玻璃畫已見吹奏形象。19世紀乳品業轉至村鎮後實用場合減少，20年代伯恩官員Niklaus von Mülinen推動保存，使其轉為純粹樂器與瑞士代表性樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/alphorn-timbre.webp" alt="阿爾卑斯長號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿爾卑斯長號為唇振氣鳴樂器，圓錐木管與杯形吹口使聲音來自自然泛音列。管身無側孔、按鍵或簧片，不能調整音高，只能吹出泛音；熟練者可奏近四個八度，第1至16泛音，基音少用。部分泛音不合西方平均律半音階，尤其第7、11泛音。演奏者以呼出氣流的長短與壓力強弱控制曲調。其聲可傳數公里，與歐洲山區其他木號角同屬信號用樂器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/alphorn-material.webp" alt="阿爾卑斯長號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身傳統以松木整段樹幹製成，現代多由雲杉木塊雕刻而成，並常分為三節以便攜帶。吹口傳統為一體成形的杯狀木吹嘴，現代則多使用可拆式硬木吹嘴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/alphorn-technique.webp" alt="阿爾卑斯長號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏阿爾卑斯長號時，樂器重量多由喇叭口下方的小支架承受。發聲屬唇振氣鳴，吹奏者以嘴唇貼近杯形吹口，依靠呼出氣流的長短與壓力強弱控制音高；管身沒有按鍵、氣孔或簧片，因此只能吹出自然泛音。初學重點在於穩定唇部張力與氣流，先練習發出泛音，再逐步控制音高變化。

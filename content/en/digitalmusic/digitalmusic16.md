@@ -419,12 +419,19 @@ Large amounts of EQ (especially multiband minimum phase EQ) can cause phase prob
 - [ ] After reading "Mid-side EQ: working on the frequency content of a stereo signal" and "Linear phase vs. minimum phase EQ", I can explain what mid-side EQ works on, and describe how linear phase and minimum phase EQ differ and when each is useful.
 - [ ] After reading "A complete workflow for solving masking", "Advanced technique: the art of notch filtering" and "Common mistakes and things to watch", I can follow the chapter's workflow on a pair of tracks that mask each other, say when notch filtering is the right call, and list at least two common mistakes to watch for.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s11.webp" alt="Advanced EQ: Fixing Frequency Masking and Tone Shaping — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## Conclusion
 
 Advanced EQ is not just about moving frequencies up and down; it is the art of allocating space. In a limited spectrum, your job is to give every instrument its own frequency space, so they do not interfere, while each one still plays its role in the mix.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s12.webp" alt="Advanced EQ: Fixing Frequency Masking and Tone Shaping — Conclusion (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Frequency masking is one of the biggest challenges in mixing, but once you have complementary EQ, dynamic EQ and M/S EQ, you can turn a tangle of sound into a professional mix with clear layers and plenty of detail. Tone shaping is the step that takes a mix from "I can hear everything" to "this has character": you are no longer only removing problems, you are actively giving each instrument a sound of its own.
 
 Next lesson we look at advanced compression, from basic dynamic control to parallel compression, multiband compression and sidechain compression. By then you will have the two core tools of mixing: EQ and the compressor.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s13.webp" alt="Advanced EQ: Fixing Frequency Masking and Tone Shaping — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

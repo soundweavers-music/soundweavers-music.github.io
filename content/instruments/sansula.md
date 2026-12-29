@@ -28,15 +28,23 @@ youtube_ids: wSHAHAh-0I0 t5m6ukwmfS4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sansula-history.webp" alt="桑蘇拉——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拇指琴屬簧片琴家族，傳統於辛巴威紹納人。非洲撥奏體鳴樂器存在數千年，簧片初為竹，後轉金屬；約三千年前西非海岸有木竹簧樂器，約一千三百年前贊比西河谷出現金屬簧樂器，並傳遍非洲。二十世紀中葉，休·崔西以傳統簧片琴為範本設計卡林巴琴，五十年代末商業生產，使其在非洲外流行；六十年代至七十年代初，莫里斯·懷特、湯瑪斯·馬普福莫以現代搖滾樂器伴奏推廣。2020年，馬拉威與辛巴威的製作與演奏技藝列入聯合國教科文組織非物質文化遺產名錄。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sansula-timbre.webp" alt="桑蘇拉——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 桑蘇拉具有溫潤柔和的音色，帶有獨特的金屬質感與木質溫度的融合。其音域位於中高音區，音量適中卻具有良好的穿透力。樂器通過金屬舌片振動產生聲音，共鳴腔室增強了音色的共鳴深度，使每個音符都帶有自然的衰減尾音。相較於卡林巴琴的明亮清脆，桑蘇拉的音色更顯沉靜內斂；與手鼓相比，其音響更具金屬質感而非皮膜的溫暖感。音符之間具有輕微的諧波共鳴，營造出禪意且療癒的聽覺氛圍，特別適合冥想與放鬆場景。其音色既不過於明亮刺耳，也不顯得悶沉，而是保持一種恰到好處的音樂表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sansula-material.webp" alt="桑蘇拉——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 桑蘇拉採用不鏽鋼製作金屬舌片，提供耐久性與清晰的金屬音質。共鳴箱採用精選木材製造，通常為椴木或其他共鳴性能良好的軟木，增強音色的溫度與共鳴深度。金屬舌片經過精密調音處理，每片設定不同頻率以產生各音高。底部可能搭配橡膠墊或防滑材料。整體結構結合了現代製造技術與傳統樂器設計原理，確保音質優異與使用耐久性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sansula-technique.webp" alt="桑蘇拉——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手持樂器，以敲擊方式發聲。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

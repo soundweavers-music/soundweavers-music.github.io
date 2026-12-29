@@ -28,15 +28,23 @@ youtube_ids: s9rOtdmtzJ4 zGSeWI2Jo-U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tenor-guitar-history.webp" alt="次中音吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 次中音吉他為四弦吉他，約1920年代末由美國廠商發展，讓四弦次中音班卓琴手兼奏吉他。1924年出現梨形琴身四弦次中音魯特琴，1927年起有木製共鳴箱型。1930年代因爵士樂團與舞蹈管弦樂團改用六弦吉他而興起，後在狄克西安爵士復興與民間音樂熱潮再受重視。1930年代末起有電聲型，1950年代出現實心琴身，21世紀初再興。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tenor-guitar-timbre.webp" alt="次中音吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 次中音吉他音色明亮清脆，具有獨特的溫潤質感，介於標準吉他與班卓琴之間。其四弦配置使音色相較六弦吉他更加凝聚緊湊，音域位於中高音區，具有良好的穿透力與投射性。由於琴體相對較小，共鳴腔體產生的泛音相對含蓄，音色不如全尺寸吉他那般厚實飽滿，卻保有溫暖的木質感。其音響特徵介於民謠吉他的溫潤與班卓琴的明亮之間，兼具兩者的優點。撥弦時音色清晰而靈動，指彈時則呈現出柔和舒暢的特色，特別適合詮釋傳統民謠與鄉村音樂風格。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tenor-guitar-material.webp" alt="次中音吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 次中音吉他為四弦樂器，琴身可為木製、金屬製共鳴器或實心結構，並有平頂或拱頂形式；發聲方式可為木吉他、電吉他或兩者兼具。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tenor-guitar-technique.webp" alt="次中音吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

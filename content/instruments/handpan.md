@@ -28,16 +28,24 @@ youtube_ids: uwEaQk5VeS4 j_3C0z96GE0 xk3BvNLeNgw c0hx_T6ztbs MnqnQHcfnno
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handpan-history.webp" alt="手碟——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Hang於2000年問世後引起全球興趣，多家製造者與品牌出現。2007年，美國鋼鼓製造商以handpan一詞指其Hang替代樂器；2009年，手碟網站取代已停辦的Hang音樂論壇，手碟成為同類樂器通稱。Hang的專利持有者對多間製造者提起訴訟；2025年瑞士聯邦最高法院確認Hang屬應用藝術著作權，2026年商業法院認定送審260種中210種侵權，僅外形有顯著差異者不侵權。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handpan-timbre.webp" alt="手碟——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手碟屬有固定音高打擊樂器，以兩片金屬半殼黏合構成；上方中央音舌與環繞音舌受擊振動發聲，下方開孔形成共鳴。不同製作者因材質、成形、音舌形狀與調音方法不同，使同族樂器間產生差異。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/handpan-material.webp" alt="手碟——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 手碟琴身由兩個金屬半殼黏合而成，上方中央有一個中心音區，周圍至少七個音區，下方有開口。不同製作者使用的材料有差異。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/handpan-technique.webp" alt="手碟——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手碟為有音高打擊樂器，演奏時以手敲擊上方中心音場與周圍至少七個音場，使兩個黏合的金屬半球共鳴發聲；發聲分類屬體鳴、舌片琴與金屬共鳴。

@@ -28,16 +28,24 @@ youtube_ids: xpRgR-tZEpk L007GhpMR3U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guitar-history.webp" alt="吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 吉他名稱源自西班牙語，並經古希臘、阿拉伯語與拉丁語演變。起源說法包括古希臘西塞拉琴、美索不達米亞長頸魯特琴與古埃及哥普特琉特琴；最早類似吉他外觀的浮雕見於三千多年前赫梯遺址。十二世紀後歐洲出現多種弦鳴樂器，十三至十四世紀有吉藤琴，十五至十六世紀有比維拉琴，十六世紀中葉五弦巴洛克吉他流行。十八世紀中後期德國人改六弦單弦，十九世紀中葉西班牙製琴師托雷斯增大琴身。一九三七年電吉他獲專利，一九六〇至七〇年代實心琴體主導市場。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guitar-timbre.webp" alt="吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 吉他屬弦鳴樂器，音高來自兩端固定弦的振動，通常以有品琴頸按弦改變音高，音域依弦數、定弦與按弦位置而異。木吉他以空心共鳴箱擴音，音量受撥弦、刷弦、撥片與面板振動影響；電吉他以拾音器轉成電子訊號，經音箱放大，並可用效果器改變音色。與同屬弦鳴樂器的魯特琴相比，現代吉他通常有品、常見六弦，並可透過拾音器取得更大音量。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guitar-material.webp" alt="吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 吉他傳統以木製琴身，發聲體為振動琴弦與木製共鳴箱；弦早期為羊腸，後有鋼弦與尼龍弦，電吉他可為實心木體。琴頸常見楓木或桃花心木，指板有巴西玫瑰木、印度玫瑰木、黑檀木。琴身面板、側板、背板以木料製成，面板常見雲杉木、桃花心木、紫檀木、楓木、黑檀木，可為單板或合板。弦鈕多為塑膠與金屬或木材與金屬組合，上弦枕與下弦枕見塑膠、駝骨、牛骨、塑鋼、金屬，琴橋多用硬木，弦釘多為塑膠或黑檀木等。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guitar-technique.webp" alt="吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 吉他通常平貼演奏者身體，慣用手以手指或撥片撥弦、刷弦，另一手手指將琴弦按在琴格上；古典吉他多用指彈逐弦撥奏，民謠吉他則常以鋼弦伴奏或自彈自唱。初學可先以弦鈕調整琴弦張力，再練習按弦與撥弦的協調，使琴弦振動經空心琴身或拾音器與音箱發聲。

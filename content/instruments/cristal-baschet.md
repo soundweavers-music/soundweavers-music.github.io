@@ -28,15 +28,23 @@ youtube_ids: XXec9ggTha0 9RZg-AP3zM8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cristal-baschet-history.webp" alt="水晶琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 水晶琴於1952年由法國樂器製作者Bernard和François Baschet兄弟開發。它以濕手指摩擦玻璃棒發聲，振動經金屬棒、玻璃纖維錐與火焰形金屬件轉化放大。最初用於具體音樂，後因Jacques和Yvonne Lasry、Michel Deneuve等演奏者發展技術與曲目。1993年阿爾比音樂學院開設工作坊，2003年布里夫拉蓋亞爾德音樂學院設班，2010年起由Antoine Mas主持，並進入舞蹈、電影音樂、劇場、爵士、即興、當代音樂、法朵、歌曲與搖滾等場合。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cristal-baschet-timbre.webp" alt="水晶琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克里斯塔爾·巴榭琴擁有晶瑩剔透、空靈飄渺的音色，兼具明亮與溫潤的雙重特質。其音域寬闊，橫跨3.5至6個八度，涵蓋從低沉的共鳴到高亮的音域，能表現豐富的音樂層次。當濕潤指尖與玻璃棒相摩擦時，音波清澈如水晶般純淨，帶有微妙的顫音質感。樂器通過玻璃棒本身的體鳴共鳴產生聲音，共鳴方式獨特，音色介於電子合成器與弦樂器之間，既有鋼琴的穿透力，又兼具小提琴的優雅歌唱性，卻更顯虛幻夢幻。其獨特的發聲機制賦予了樂器前所未有的音響特性，是當代古典與實驗音樂的理想選擇。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cristal-baschet-material.webp" alt="水晶琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 水晶琴的發聲體為玻璃棒，每根玻璃棒與金屬棒相連；金屬棒嵌入厚重板件。擴音部件包含玻璃纖維錐體、木製框架，以及火焰形切割金屬部件。側邊用以放大高音的「鬚」，其材質未載明。琴身其他結構亦未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cristal-baschet-technique.webp" alt="水晶琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手持樂器，以敲擊方式發聲。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。

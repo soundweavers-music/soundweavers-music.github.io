@@ -28,16 +28,24 @@ youtube_ids: qFVNdp4XiQY w5dEdGvumpk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cornett-zink-history.webp" alt="木管號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木管號見於中世紀、文藝復興與巴洛克時期，1500至1650年間流行，由職業樂手用於官方與禮儀音樂，尤其伴奏合唱，也見於響亮管樂合奏。它在德國尤為盛行，因小號演奏受限於職業小號公會。樂器發展出彎直兩式與不同音域家族；次中音、低音型較晚出現，低音型於17世紀被蛇形號取代。1836年前後，舊稱轉用於活塞短號，此樂器改用新拼寫。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cornett-zink-timbre.webp" alt="木管號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木管號以唇振動小杯形吹嘴發聲，音色可如小號般強、如直笛般弱，並接近人聲。彎管高音型通常以G調描述，全按為A3，可鬆唇降至G；六指孔加拇指孔可奏自然音階，交叉指法與唇張力可奏半音，1738年有奏者達27個音與半音。高音型音域約A3至A5，中音型約G3至G5，次中音型約C3至D5。啞音木管號吹嘴與管身一體、管徑較窄，音量較小，音色柔和；次中音型因管身比例較寬，聲音較似短號。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cornett-zink-material.webp" alt="木管號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木管號琴身多以胡桃木、黃楊木、李木、櫻桃木或梨木製成，彎管外覆薄黑皮革或羊皮紙；亦有以單片木料車製後蒸氣彎曲者。吹嘴為獨立杯狀，常用角、象牙或骨製成，柄部纏線；吹嘴插座有時加黃銅箍，兩端或有銀或黃銅箍。靜音木管號多用黃楊木，直式木管號則以未覆皮之黃色黃楊木呈現淺色。其他部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cornett-zink-technique.webp" alt="木管號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木管號以杯形吹嘴貼唇，靠嘴唇振動發聲。演奏時以手指覆蓋六個指孔，並按背面拇指孔；音高可借由交叉指法與調整唇部張力改變。全按指孔可吹出一個低音，放鬆唇部可再降一個全音。初學宜先穩定吹嘴貼合與唇部張力，再練習指孔開合。

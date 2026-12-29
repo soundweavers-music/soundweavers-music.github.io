@@ -28,15 +28,23 @@ youtube_ids: f4gOmznzR0A CTXB33n90Gc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jarana-history.webp" alt="哈拉納琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 哈拉納琴源自墨西哥韋拉克魯斯南部，與十六世紀西班牙巴洛克吉他有直接血緣，琴身因而較吉他窄。傳統製法以整塊西班牙雪松鑿空，再貼上獨立面板與指板；這種做法也見於其他源自西班牙的墨西哥與南美民間吉他，例如玻利維亞恰朗戈。其弦制在現代出現變化：傳統多為八弦五組，現亦常見四組雙弦，另有三組三弦的變體，顯示它在製作與演奏需求中持續調整。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jarana-timbre.webp" alt="哈拉納琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 哈拉納琴音色明亮溫暖，具有清晰的穿透力，散發濃郁的拉丁風情。其音域主要集中在中高音區，音色質感介於吉他與曼陀林之間，既具有吉他的溫潤厚度，又帶有曼陀林般的明亮靈動感。琴弦的共鳴方式產生溫暖而富有共鳴感的音質，特別是在快速的撥弦技巧下，能夠產生輕快活躍的連貫音流。相比古典吉他，哈拉納琴音色更加尖銳明亮；相比班卓琴，其音色更柔和溫潤。這種樂器的獨特音響特徵使其特別適合表現熱烈奔放的舞蹈音樂，能夠充分詮釋墨西哥傳統音樂的熱情與活力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jarana-material.webp" alt="哈拉納琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 哈拉納琴為墨西哥韋拉克魯斯南部的弦鳴樂器，琴身傳統以整塊西班牙雪松雕刻成形後掏空，再裝上獨立面板與指板。其發聲體為弦，弦通常為尼龍，過去則使用腸線。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jarana-technique.webp" alt="哈拉納琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 哈拉納琴以撥弦發聲。傳統演奏接近打擊樂，使用重音下撥與雙上撥節奏型，呼應薩帕蒂亞多舞步。初學可先熟悉五組弦配置：兩側單弦、中間三組雙弦；也可認識現代四組雙弦調音 GG CC EE AA。若練習和弦指型與指板移動，可注意缺少底部 G 弦的調音較易上手。不同尺寸音色不同，初學可依所需音色選擇尺寸。

@@ -130,6 +130,9 @@ That is the iron law of how time signatures work. With these rules in place, no 
 **Try it** — click and it plays right in the browser; nothing to install:
 
 <div class="cw" data-cw="rhythm" data-json='{"bpm":80,"beats":8}'></div>
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch12-s01.webp" alt="The Visual Skeleton of Rhythm — The Structure and Meaning of the Time Signature — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 13: A Regular, Even Stride — Simple Time and Its Common Uses
 
 Now that we can read a time signature, we enter the first great family of metre: **simple time**.
@@ -177,6 +180,8 @@ Why is 4/4 so popular? Because it is a perfect compromise. It has the steadiness
 **📜 Historical footnote: why is the 4/4 symbol sometimes written as a "C"?** Looking at scores you may find places where the time signature is not written as numbers but drawn as a capital letter "C". The shape of that C comes from the Middle Ages, but it is also genuinely called Common Time — the shape is history, the name came later out of habit, and the two do not contradict each other.
 
 Go back to the Middle Ages. The church at the time held that the number 3 stood for the Christian Trinity (Father, Son and Holy Spirit), the holiest and most perfect number in the world. So triple time was called "Tempus perfectum", perfect time, and was notated with a **perfect circle (O)**. By contrast, duple or quadruple time, which was not triple, was considered "imperfect". Since it was imperfect, the circle lost a piece and became a **broken semicircle (C)**. As history went on, that broken semicircle stayed in use and became the symbol for modern 4/4. Musicians in the English-speaking world, wanting an easy explanation, then read it as Common Time.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch13-s01.webp" alt="A Regular, Even Stride — Simple Time and Its Common Uses — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 14: Swaying, Flowing Groove — Compound Time Explained
 
@@ -249,6 +254,8 @@ Apart from 6/8, other compound time signatures are common too:
 
 * **9/8**: three big beats per bar (3+3+3).
 * **12/8**: four big beats per bar (3+3+3+3). This is extremely common in the blues, in early R&B and in gospel, and it gives a four-beat frame a thick, lazy swing.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch14-s01.webp" alt="Swaying, Flowing Groove — Compound Time Explained — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 15: Special Time Magic — Cut Time and Asymmetric Time Signatures
 
@@ -326,3 +333,6 @@ Ready for the next stage? With a complete map of "space (pitch)" and "time (beat
 | 2/2 | 2 beats | half note | simple time (cut time) | fast marches |
 | 5/4 | 5 beats | quarter note | irregular time signature | "Take Five", film scores |
 | 7/8 | 7 eighth notes | eighth note | irregular time signature | Balkan music, progressive rock |
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch15-s01.webp" alt="Special Time Magic — Cut Time and Asymmetric Time Signatures — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

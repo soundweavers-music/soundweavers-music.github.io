@@ -28,16 +28,24 @@ youtube_ids: R1_lBpN4AGw Dv6MLK4U06U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fujara-history.webp" alt="富亞拉大笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 富亞拉大笛起源於斯洛伐克中部，為牧羊人使用的低音泛音笛，傳統上用於牧場自娛。其演奏後來從牧羊場景進入民俗節慶舞台，尤其見於維霍德納與德特瓦等斯洛伐克小鎮。此樂器亦傳至西歐與北美，由本土笛愛好者演奏，但境外知名度仍有限。它多為獨奏，亦有兩三人合奏，如庫比內茨家族與雅沃羅瓦胡日瓦三重奏。二〇〇五年與二〇〇八年，其音樂相繼列入聯合國教科文組織非物質文化遺產名錄。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fujara-timbre.webp" alt="富亞拉大笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 富亞拉大笛屬塔博笛類，但設計特殊：主體長一百六十至兩百公分，音域屬低音。發聲靠上端哨口，氣經平行細小氣道管導入。因音腔細長，演奏者以超吹取得泛音，三個指孔可奏自然音階。音色低沉、冥想式；裝飾音包括快速超吹單音與泛音下行。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fujara-material.webp" alt="富亞拉大笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：富亞拉大笛為大型邊棱氣鳴笛，具吹口與平行氣道與三個指孔；笛身材質未見載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fujara-technique.webp" alt="富亞拉大笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時通常站立，琴身垂直，並抵住右大腿。氣流經主體旁的氣道管送入上端哨嘴發聲；正常技巧以超吹泛音為主，因管腔細長，僅用三個指孔即可奏出自然音階。初學宜先穩定持琴與吹氣，再練習單音快速超吹與泛音下滑裝飾。

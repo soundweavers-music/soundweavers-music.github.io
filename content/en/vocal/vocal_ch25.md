@@ -32,6 +32,8 @@ One more distinction: mixed voice is not turning the volume up. It is a combinat
 
 **A zip.** On a low note the zip is almost fully open and the whole fold vibrates; as the pitch goes up the zip closes and the vibrating part gets thinner. The point is slowly, not pulling halfway and suddenly switching to another zip. Where the analogy fails: a zip only goes up and down, while the thickness of the vocal folds can be affected by two muscles at once, which is how you get a state that sounds thick but has in fact already thinned.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch25-s04.webp" alt="Mixed Voice: Building One Seamless Range — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Two hands lifting a table.** At first both hands push equally. To move left, the left hand pushes a little more and the right a little less, but the right doesn't let go. Let go and the table tips over. Mixed voice is both hands still on, and only the ratio changing.
 
 **Mixing a grey scale.** White plus black, with a whole stretch of grey in between. What you want is not white or black but a grey that can stop at any step. Mixed voice is the same: not choosing a side, but being able to stop where you want.

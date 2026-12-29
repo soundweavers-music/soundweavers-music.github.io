@@ -46,6 +46,8 @@
 
 **在鞋子外面擦鞋油。** 你把鞋油塗在鞋面上，擦得再亮，鞋裡面濕了也不會乾。喉糖就是鞋油：它接觸的是口腔與咽喉的表面，不是聲帶那一層。要讓裡面不濕，得從身體補水。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch15-s04.webp" alt="護嗓指南：日常保養與維持治癒好聲音 (水分補充、飲食建議與喉嚨休息法)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **兩扇門猛力對關。** 清喉嚨就像用力甩門，聲音很響，鉸鏈也很快壞。你以為清乾淨了，其實是兩片黏膜互相撞了一下。想清的時候，改成把門輕輕推開：吞口水、喝水。
 
 **乾海綿吸水。** 乾的海綿丟進水裡，要等它慢慢吸；已經濕的海綿，一滴就夠。聲帶的黏膜就是那塊海綿。平常維持含水量，它隨時是濕的；乾了才猛灌水，來不及。
@@ -126,3 +128,5 @@
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、聲音休息的實證建議。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。
 - **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* 蒸氣與半閉口練習都能當早晨暖嗓，蒸氣是舒緩，不是治療。[PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/)。
 - **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* 暖嗓與收操對長時間用聲者的效果。[PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch15-s07.webp" alt="護嗓指南：日常保養與維持治癒好聲音 (水分補充、飲食建議與喉嚨休息法)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

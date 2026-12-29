@@ -28,16 +28,24 @@ youtube_ids: Xb4_V4T_wTI WCFnGhWjkZQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celempung-history.webp" alt="切倫蓬琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 切倫蓬琴為爪哇甘美蘭撥弦樂器，與巽他甘美蘭卡恰皮琴相關；名稱「西特」源自荷蘭語「西特」（citer），對應英語「齊特琴」（zither），「切倫蓬」則與巽他音樂形式 celempungan（切倫蓬岡）有關。不同於以竹製、敲擊竹弦的巽他切倫蓬琴。各種尺寸的西特琴與切倫蓬琴是西特蘭甘美蘭的特色樂器，也見於其他甘美蘭編制。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celempung-timbre.webp" alt="切倫蓬琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 切倫蓬琴以拇指甲撥弦，左右手手指在相鄰弦發聲時制音，控制餘音。其兩側各有十一至十三對弦，音域較siter低一個八度。與同族樂器相比，它較長、置於四足上，作為加花樂器演奏快速旋律。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celempung-material.webp" alt="切倫蓬琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：爪哇切倫蓬琴為撥弦齊特琴，具箱形共鳴體，琴體約三英尺長，置於四腳上。另需與巽他同名樂器區分：該巽他切倫蓬琴以竹製成，發聲體為由竹皮切出的竹弦，演奏時以敲擊竹弦發聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celempung-technique.webp" alt="切倫蓬琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將切倫蓬琴置於四腳上，琴身約三英尺長，調音較西特琴低一個八度。兩側弦分別依佩洛格與斯倫德羅調音。作為甘美蘭中的裝飾性樂器，演奏者需掌握根音旋律所衍生之旋律模式，並與甘邦琴保持相同速度。初學時應先熟悉兩套調音系統與琴弦位置，再練習快速撥弦與制音配合。

@@ -38,6 +38,8 @@ As for warming up, it works, but only to the extent of steadying what you have; 
 
 **Polishing the outside of a shoe.** You work the polish into the upper and get a fine shine, and the inside is still damp. A lozenge is the polish: it touches the surface of the mouth and pharynx, not the layer on the vocal folds. To keep the inside dry you have to hydrate from within.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch15-s04.webp" alt="A Guide to Caring for the Voice: Daily Upkeep and Keeping a Comforting Sound (Hydration, Diet, and How to Rest the Throat) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Slamming two doors together.** Clearing the throat is like throwing a door shut: loud, and the hinges wear out fast. You think you cleared something; what actually happened is that two folds of mucosa hit each other. When you want to clear it, open the door gently instead: swallow, or drink water.
 
 **A dry sponge.** Drop a dry sponge into water and it takes a while to soak it up; a sponge that is already damp needs one drop. The mucosa of the vocal folds is that sponge. Keep your water level up day to day and it stays damp. Flood it only once it has dried out and it is too late.
@@ -117,3 +119,5 @@ That is the end of the beginner stage. Next comes finer breath control: how to t
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Evidence-based advice on hydration, avoiding throat clearing, and voice rest. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
 - **Keltz, A., & McHenry, M. (2022).** Steam and/or Semi-occluded Vocal Tract Exercise as Morning Vocal Warm-up Strategy. *Journal of Voice.* Steam and semi-occluded exercises both work as a morning warm-up; steam soothes rather than treats. [PMID 32988703](https://pubmed.ncbi.nlm.nih.gov/32988703/).
 - **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* What warm-up and cool-down do for people who use their voice for long stretches. [PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch15-s07.webp" alt="A Guide to Caring for the Voice: Daily Upkeep and Keeping a Comforting Sound (Hydration, Diet, and How to Rest the Throat) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

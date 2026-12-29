@@ -28,16 +28,24 @@ youtube_ids: B9bO4javuyk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/continuum-fingerboard-history.webp" alt="連續指板——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 連續指板由伊利諾大學教授Lippold Haken開發，1983至1998年在CERL音效組為Platypus與Kyma/Capybara工作站控制聲音演算法，1999年開始銷售。早期以IEEE-1394（FireWire）與MIDI連接外部合成器；2008年起內建以加拿大作曲家Edmund Eagan命名的EaganMatrix模組化數位合成器，後改直接發聲並移除FireWire，也能以控制電壓驅動類比模組。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/continuum-fingerboard-timbre.webp" alt="連續指板——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 此樂器屬電鳴，音色由內部合成或外部合成模組產生。觸面感測手指位置與壓力，沿長度方向可連續改變音高，因此能作滑音、顫音、彎音及非半音階音高；全尺寸音域約七點七九個八度，半尺寸約三點八四個八度。寬度方向位置可用來改變音色，垂直壓力則對應音量或振幅變化，最多可同時發十六聲。與固定音高的傳統鍵盤相比，它不以按鍵切換音高，而以連續觸控直接影響合成參數。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/continuum-fingerboard-material.webp" alt="連續指板——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 連續指板主要採用現代電子元件與精密機械結構。指板表面為光滑的氯丁橡膠或特殊複合材料，能感應演奏者指尖的精確位置與壓力。內部搭載先進的感應傳感器陣列與數位訊號處理器。外殼通常採用鋁合金或高級塑膠複合材料製造，確保耐久性與輕便性。整體設計融合精密電子音頻技術與符合人體工學的外觀。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/continuum-fingerboard-technique.webp" alt="連續指板——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 基本操作順序為將手指置於觸壓式氯丁橡膠演奏面，沿長度方向移動以取得連續音高，沿寬度方向移動以改變音色，垂直按壓以改變音量，並可將按壓值傳送至數位音樂介面。初學可先以單指練習滑音、顫音與音高彎曲，再使用軟體圓整功能將音高對齊十二平均律、純律或其他音階，最後以多指同時觸面練習多聲部。

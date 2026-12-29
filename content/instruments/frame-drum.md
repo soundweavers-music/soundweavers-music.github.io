@@ -28,16 +28,24 @@ youtube_ids: oQ1UI6F1zGA u6Yw6zWJlEc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-drum-history.webp" alt="框架鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 框架鼓屬於最古老的樂器之一。其發展與傳播主要呈現在不同文化圈的演奏分工：較大型框架鼓多由男性在精神儀式中使用，中型則多由女性演奏。現代傳播方面，德國弗萊堡的國際 Tamburi mundi 節每年舉辦大師班與音樂會，呈現框架鼓演奏者的活動。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-drum-timbre.webp" alt="框架鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 框架鼓以單面鼓皮振動發聲，鼓面寬度大於淺框深度，共鳴空間較小；若框上裝金屬環或響片，擊打時會伴隨持續的金屬聲。與同族膜鳴樂器相比，其結構特點為寬而淺的圓形框架、單面張皮，以及可附響片。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-drum-material.webp" alt="框架鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鼓面通常以生皮製成，也可使用人造材料；鼓面張於圓形木製框架上。框架傳統以玫瑰木、橡木、白蠟木等木材彎曲後接合，亦有用合板或人造材料製成者。框架上可裝金屬環或鈴片。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-drum-technique.webp" alt="框架鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 先依用途選擇較大或中等尺寸，確認鼓面張於圓形木框，並檢查其以機械調音或釘子固定。演奏時依場合持鼓，使鼓面朝向聽者，再擊打鼓面發聲。

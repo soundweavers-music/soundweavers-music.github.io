@@ -29,15 +29,23 @@ Dobro 原是 Dopyera 兄弟 1929 年創立的品牌名，後來在英美變成�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-guitar-history.webp" alt="諧振吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 諧振吉他起源於1920年代北美，為在舞蹈樂團中取得更大音量而發展。1927年，John Dopyera與George Beauchamp成立國家弦樂器公司，先以金屬琴身與三錐結構投產；1928年Dopyera與兄弟另組多布羅公司，改用單一反向錐與蜘蛛橋，音量更大且成本較低。1932年兩家公司由Dopyera兄弟合併，1941年因美國參戰停產。戰後經Emile、Rudy等人與吉普森等品牌延續，並傳至巴西、澳洲、捷克、亞洲與南非，形成多品牌生產。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-guitar-timbre.webp" alt="諧振吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 諧振吉他具有獨特的金屬質感音色，音質明亮尖銳而富穿透力。其共鳴器設計使聲音帶有明顯的金屬共鳴特徵，形成一種類似銅管樂器的亮麗音響。音域跨度寬廣，從低音的溫厚到高音的清脆都能表現，但中高頻尤為突出。與傳統原聲吉他相比，諧振吉他的音量更大、音色更加銳利有力，不易在樂隊中被淹沒。其共鳴方式獨特，通過金屬錐體的振動放大聲波，賦予樂器獨特的顫動感和機械感。這種音色特別適合藍草、鄉村及民俗音樂風格，能營造出懷舊而富有鄉土氣息的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-guitar-material.webp" alt="諧振吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 諧振吉他屬弦鳴樂器，發聲體為旋製金屬錐；琴身可用木、金屬，偶有其他材料，另有木與玻璃纖維琴身。三錐型早期為金屬琴身，三個鋁製錐體以丁字形鋁條支撐琴橋；單反錐型有金屬穿孔蓋板與八腳鋁製蜘蛛橋；單錐餅乾型以木製餅乾頂住錐尖。弦、指板、琴頸等部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-guitar-technique.webp" alt="諧振吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 諧振吉他為弦鳴樂器，主要見於北美。發聲時，弦振動經琴橋傳至金屬錐體，而非面板。方形琴頸只能以橫放膝上的鋼棒吉他方式演奏，一律採高弦距與開放調音；圓形琴頸可用橫放膝上或西班牙吉他姿勢，弦距可從適合滑棒的半吋調至一般按弦高度，常見折衷設定讓上方琴弦可用瓶頸滑棒，同時保留按弦。藍草與藍調中，前者多用方形琴頸，後者多用圓形琴頸。

@@ -28,15 +28,23 @@ youtube_ids: 31Md--7tVL0 w9fgaWKA7jA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gudok-history.webp" alt="古多克弓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古多克弓琴為俄羅斯弦鳴弓拉樂器，最早實物可追溯至十一至十四世紀諾夫哥羅德。十一至十六世紀文獻稱其為「斯梅克」，十七世紀文獻出現「古多克」之名，演奏者稱「斯梅切克」。十二世紀初期可能尚無琴頸，以指甲側按弦；十四世紀部分形制出現可按弦琴頸。後作為民間樂器中斷數世紀，現存皆依諾夫哥羅德出土殘件復原。鮑羅定歌劇《伊果爾王子》含「古多克演奏者之歌」，屬藝術性重建。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gudok-timbre.webp" alt="古多克弓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古多克弓琴音色深沉而富有穿透力，帶有典型的斯拉夫民樂特質。其音色較為暗沉厚實，透著蒼涼與滄桑感，音域主要集中在中低音區，具有溫潤卻略帶粗糲的質感。樂器通過弓的摩擦使弦體產生共鳴，共鳴方式直接而原始，音量相對較小。相比現代小提琴的明亮清透，古多克弓琴的音色更為樸素粗糲，類似於民族提琴的厚重感，但更具有古老樂器的蒼涼韻味。其音響效果富有故事性，常帶有輕微的沙啞感，能表現出濃厚的民族風情與歷史底蘊，適合演繹俄羅斯民間音樂的哀婉與深情。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gudok-material.webp" alt="古多克弓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 古多克弓琴的琴身採用當地可得的木材製造，具體樹種因地域而異，通常選用共鳴性能良好的軟木。琴弦使用動物腸線或馬尾製成，具有良好的彈性與音色表現。琴弓採用木製弓桿與馬尾弓毛，馬尾經過特殊處理增強摩擦力。部分區域可能使用皮革或布料作為裝飾或加固材料，結構設計體現了中世紀東歐斯拉夫工匠的製造智慧。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gudok-technique.webp" alt="古多克弓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

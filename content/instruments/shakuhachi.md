@@ -28,15 +28,23 @@ youtube_ids: miUKO5g0ONk hmRPECd9Yig
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shakuhachi-history.webp" alt="尺八——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 尺八源自中國竹笛，7或8世紀傳入日本。古代尺八又稱雅樂尺八，用於雅樂，10世紀失傳，僅存正倉院八件，無樂譜可考。15世紀出現一節切尺八，17世紀曾盛，後因普化尺八興起而廢。16世紀日本發展出普化尺八，較舊型長而粗，音量、音域、音階與音色較優；中世紀時與普化宗僧侶的吹禪修行有關，成為今日通稱的尺八。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shakuhachi-timbre.webp" alt="尺八——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 尺八音色蒼涼悠遠，具有深沉而內斂的暗沉質感，散發著禪意的空靈韻味。其音域寬廣，從低音區的渾厚、蒼勁，至中音區的溫潤醇厚，再到高音區的清亮尖銳，層次分明。由於採用邊棱振動發聲，共鳴腔體為空心竹管，使其音響具有天然的溫暖感與共鳴感。相比西方長笛的明亮清脆，尺八更顯沉著內斂；與薩克斯風相比，尺八的音色更具空靈感。其獨特的運氣技巧與指法變化，能表現出極富表現力的音樂語言，既能奏出悠揚婉轉的旋律，亦能演繹蒼涼悲壯的意境。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shakuhachi-material.webp" alt="尺八——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 尺八傳統上以竹製成，琴身取用竹根端部，吹口（歌口）由竹材自然斜切形成。現代亦有塑膠、硬橡膠、陽極氧化鋁與硬木版本。竹製尺八內壁以地泥多層塗布，成分含砥粉等，外層以漆完成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shakuhachi-technique.webp" alt="尺八——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

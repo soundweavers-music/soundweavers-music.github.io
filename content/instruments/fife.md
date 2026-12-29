@@ -28,16 +28,24 @@ youtube_ids: 0sJ9WHSDSbA q3eQGgJT4u8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fife-history.webp" alt="六孔橫笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管笛起源於中世紀歐洲，英文名稱源自德語中表示管子的詞彙。早期為六孔全音階橫吹氣鳴樂器，現代發展出十或十一孔半音階版本。十五世紀起，瑞士與南德軍隊使用士兵笛，經傭兵傳入西歐，十六世紀成為歐洲步兵標準樂器；十七至十八世紀與步兵連隊信號制度結合，每連配置兩名笛手與兩名鼓手，並出現笛長職銜。其後亦進入凱爾特、阿帕拉契、南法、瑞士巴塞爾、北愛爾蘭及美國管笛鼓樂傳統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fife-timbre.webp" alt="六孔橫笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 六孔橫笛為小型高音橫向氣鳴樂器，靠吹口孔吹氣發聲，音色尖銳明亮，接近短笛。傳統六孔採全音階指法，實際多用於D、G、A大調及關係小調，部分半音音準受限；現代十或十一孔可吹半音。熟練者可吹三個八度，行進樂隊常用第二、第三八度，因高音區音量最大、穿透力最強，適合軍樂與鼓樂隊在戶外傳聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fife-material.webp" alt="六孔橫笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 六孔橫笛的管身主要以木料製成，如黑木、格瑞那迪拉、玫瑰木、莫帕尼木、粉紅象牙木、可可波羅木、黃楊木、楓木與柿木；亦有整支以金屬或塑膠製成者。軍用與行進用者兩端常加金屬環保護，較不劇烈使用時可能以車床加工的旋鈕狀裝飾保護末端。現代版本可為兩件或三件式，並可能設金屬或軟木滑動調音接頭。加勒比海與巴西部分竹製者亦屬此類。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fife-technique.webp" alt="六孔橫笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 六孔橫笛為橫向氣鳴樂器，演奏時橫持管身，以氣流橫吹吹口孔發聲。六孔版以雙手食指、中指、無名指按孔；現代十孔版維持相同按孔位置，另以拇指與小指吹奏變化音，十一孔版在右手中指下增一孔。初學宜先掌握全音階指法與第二、三八度，因六孔版可吹音有限，第三八度指法較難。

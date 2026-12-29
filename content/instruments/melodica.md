@@ -28,16 +28,24 @@ youtube_ids: FT0RSXGLPpw 36-dCqsr7hc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/melodica-history.webp" alt="口風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 口風琴的現代形式由 Hohner 於1950年代末發明，但類似樂器自19世紀已在義大利出現。1960年代起，它進入嚴肅音樂創作，Steve Reich 在作品《Melodica》（1966）中使用；Hermeto Pascoal 發展邊唱邊吹的技巧，擴展音色與和聲。1970年代，Augustus Pablo 在雷鬼與杜布音樂中使其普及，其子 Addis Pablo 延續同一路線。1968年，Hohner 推出內建拾音器的 Professional 型號；Hammond Pro-44 與 Pro 24-B 則配有內建動圈麥克風，可接擴音或錄音設備。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/melodica-timbre.webp" alt="口風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 口風琴為自由簧氣鳴樂器，音色接近泵風琴、口琴與手風琴。按鍵打開簧片閥門，氣流通過簧片發聲，並在外殼中共鳴。鍵盤通常涵蓋兩至三個八度，常見三十二或三十七鍵，音域可從低F向上排列。演奏者以吹氣壓力控制音量；不同於多數管樂器，它能同時奏出多個音，僅受可用氣量限制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/melodica-material.webp" alt="口風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身外殼可能以塑膠、木材或金屬製成；吹嘴為短而硬或半軟的塑膠件，或長而軟的塑膠管；另有腳踩泵可代替吹氣。發聲體為自由簧片。另有以金屬為主體的按鈕式變體。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/melodica-technique.webp" alt="口風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學時可將口風琴鍵盤朝上，用吹嘴由側孔吹氣；短吹嘴便於手持琴身並看見琴鍵，長軟管則可把琴平放桌面，以雙手彈奏。按鍵會打開對應簧片閥門，氣流通過自由簧發聲，音量隨吹氣壓力改變。初學先練穩定吹氣，再嘗試同時按下多鍵。

@@ -69,6 +69,8 @@ In music, that explains why sounds in this range are the easiest to hear and ide
 
 ![Equal-loudness curves at 40, 60 and 80 phon](/assets/theory/en/equal-loudness.svg)
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch01-s01.webp" alt="Where Sound Comes From — Frequency and Pitch — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 2: Why You Can Tell a Violin from a Flute on the Same Note — Timbre and the Harmonic Series
 
 In the last chapter, we said that pitch is determined by how fast something vibrates. Now think about one thing: a violin and a flute play the A above middle C (A4, 440 Hz) at the same time. The two notes have exactly the same pitch, but why can you tell at once which is the violin and which is the flute?
@@ -125,6 +127,8 @@ Find a quiet place and use headphones to listen to two versions of the same melo
 What if the same note came in 232 different timbres? Pick one for A and one for B (piano, strings, voice, winds, synths…) and hear the same middle C — that is what a timbre recipe sounds like:
 
 <div class="cw" data-cw="timbre" data-json='{}'></div>
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch02-s01.webp" alt="Why You Can Tell a Violin from a Flute on the Same Note — Timbre and the Harmonic Series — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 3: Naming the Steps of Sound — Basic Notes and the Pitch System
 
@@ -198,6 +202,8 @@ To fix this, musicians and scientists invented **scientific pitch notation**. Th
 
 Since then, 440 Hz has been music's Greenwich Mean Time. Before an orchestra goes on stage, the oboist plays one long note for everyone to tune to, and that note is A4 = 440 Hz. But music is alive, and the standard has shifted constantly through history. In Bach's Baroque era the A was about 415 Hz, which sounds about a semitone below today's standard.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch03-s01.webp" alt="Naming the Steps of Sound — Basic Notes and the Pitch System — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 4: The Heartbeat of Music — What a Beat Is
 
 In the first two chapters we explored sound's "space" — high and low. Now we move into music's other dimension: time.
@@ -250,6 +256,8 @@ How beats group into strong and weak patterns decides a song's personality. Diff
 1. **Two beats (strong–weak):** one cycle every two beats. This is the most basic beat humans have, because we have two legs. Marching or running, "left–right, left–right" is perfect duple time. Marches are usually in two (2/4) or four (4/4), which feels orderly, serious and full of drive.  
 2. **Three beats (strong–weak–weak):** one cycle every three beats. Three has a strange, lopsided beauty. Because the accent only comes back every third beat (strong–weak–weak), it breaks the square marching feel of two and creates a sense of turning, swaying, almost floating. The waltz is built on three. Picture the dance floor: "oom-pah-pah, oom-pah-pah", all elegance.  
 3. **Four beats (strong–weak–medium strong–weak):** as above, this is the ruler of modern pop, rock and R&B. It keeps the stability of two but is richer and roomier, giving the singer and the drummer space to fill in syncopation. It is the most popular beat framework in the world.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch04-s01.webp" alt="The Heartbeat of Music — What a Beat Is — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 5: Tempo — Feeling the Flow of Time
 
@@ -322,4 +330,6 @@ Let's look back at what you can do now:
 With these foundations of hearing and feeling, your ears are ready for more advanced music. In the next stage we turn to the visual side and set out to crack the code of the five-line staff. This course, built from the ground up, is meant to give your music learning the most solid base. Enjoy the music.
 
 ![A metronome's evenly spaced clicks compared with the flexible tempo of a live player](/assets/theory/en/tempo-feel.svg)
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch05-s01.webp" alt="Tempo — Feeling the Flow of Time — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

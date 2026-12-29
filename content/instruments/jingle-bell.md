@@ -33,16 +33,24 @@ youtube_ids: R1gskElaLNo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jingle-bell-history.webp" alt="馬鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬鈴由歐洲 crotal bell 發展而來，早期繫於馬具或牲口，用於馬車、雪橇與牧畜，使移動時發出鈴聲，以警示行人、標示重要人物接近或防止走失。雪橇在壓實雪面上幾乎無聲且不易急停，故尤其需要。此類鈴亦曾縫綴於宮廷弄臣衣袖，或用於兒童遊戲與歌謠。後來進入民間舞蹈伴奏，並進入世俗音樂、合奏與管絃樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jingle-bell-timbre.webp" alt="馬鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 馬鈴以金屬球體內的球或片互相撞擊發聲，表面開口使聲音傳出；六至八枚成環者音色較單薄但仍清楚，大量使用則形成密集而鬆散的叮噹聲。專業演奏多將鈴朝下垂，一手握柄，另一手以拳輕敲持樂器手腕，以間接敲擊維持鈴聲一致；需持續聲響時則搖動樂器。不同於單一小型經典鈴，它常以多枚環繞木棒或繫成環，聲音較碎而具節奏性，也較便宜。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jingle-bell-material.webp" alt="馬鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬鈴通常以金屬製成，最簡單者由單片薄金屬板彎成近球形，內置小滾珠軸承或短金屬棒；亦有兩半鉚合而成，較大者可用玻璃彈珠作撞鈴。專業樂團常用的直手柄式，多將小金屬鈴圍繞木棒，並留出一段作手把；兒童用者則以數個鈴繫於環型支撐。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jingle-bell-technique.webp" alt="馬鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學時一手握直手柄式馬鈴的把手，使附有金屬鈴的一方朝下；另一手以拳輕敲持樂器的手腕，不直接碰觸鈴身，以維持鈴聲一致。需要持續聲響時，可搖動樂器，但金屬鈴仍應保持在下方。兒童常用的環型支撐馬鈴音色較單薄，但仍清楚可聞；將鈴朝上高舉的遊玩方式不適合正統演奏。

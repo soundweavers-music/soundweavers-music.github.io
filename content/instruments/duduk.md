@@ -31,16 +31,24 @@ youtube_ids: Nm_Y9agkPlU 7H5xc8H6dNM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/duduk-history.webp" alt="杜讀管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 都杜克管源自亞美尼亞，為杏木製雙簧氣鳴樂器。其古代起源至少可追溯至第五世紀，亞美尼亞音樂學者亦提出公元前十二世紀相關證據，西方學者則認為約有一千五百年歷史；公元前九十五至五十五年提格蘭大帝時期，其音樂見於亞美尼亞皇室。中世紀亞美尼亞手稿多見其形象。變體亦傳至高加索、巴爾幹與中東，2005年被聯合國教科文組織宣布為非物質文化遺產代表作，2008年列入名冊。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/duduk-timbre.webp" alt="杜讀管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 都杜克管以寬大雙簧片與圓柱形管身發聲，音色和暖、輕柔，較接近英國管，不同於雙簧管或巴松管；簧片比例大，使聲音帶有哀婉感，也增加呼吸負擔。一般音域約一個八度，個別可再增純四度；八孔指法可奏自然音階，半閉孔可奏半音，並可用唇部彎音。演奏常以循環換氣維持持續音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/duduk-material.webp" alt="杜讀管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 都杜克管現行樂器以杏木製作管身，且多用陳年杏木；簧片為雙簧，由一到兩片甘蔗製成，呈鴨嘴狀組合，寬度較大。早期類似樂器曾以骨或整根甘蔗製作。管身常見長度為28、33或40厘米，前面七孔、後面一孔。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/duduk-technique.webp" alt="杜讀管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時吹氣使雙簧與管內空氣振動，手指開閉七個前孔與一個後孔以改變音高。初學要點是穩定氣息與基本指法，再練習半閉孔和唇部彎音以奏半音。因簧片寬大、耗氣較多，可學習循環換氣：吸氣時將部分空氣存於兩頰，使聲音持續。常見成對演奏，一人奏旋律，另一人奏持續低音。

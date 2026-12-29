@@ -28,16 +28,24 @@ Marimbaphone的演奏場合以馬林巴樂團與舞台藝人獨奏為主；另�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbaphone-history.webp" alt="馬林巴風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 二十世紀初，馬林巴手機琴由伊利諾州芝加哥的 J. C. Deagan, Inc. 開發，屬於已淘汰的有音高打擊樂器。Deagan 另發明鋼馬林巴，為鋼製馬林巴手機琴的變體，僅供琴槌演奏，不採拉弓方式。1921 年 vibraphone（鐵琴）問世後，這兩種樂器皆被取代。其在藝術音樂中使用不多，Percy Grainger 是少數曾指定使用的作曲家；總譜中亦常誤寫此名，實際所指多為普通馬林巴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbaphone-timbre.webp" alt="馬林巴風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 馬林巴手機琴為已淘汰的體鳴調音打擊樂器，鋼條音色近似鋼片琴，木條音色近似馬林巴。每條下方有管狀共鳴器，木條共鳴器較短，鋼條共鳴器較長，發音依半音排列。另有中音鋼條版與次中音木條版。演奏可用琴槌敲擊，也可將琴條轉直以弓拉奏；琴條末端內凹便於弓奏。同一樂器可由多人同時以槌與弓演奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbaphone-material.webp" alt="馬林巴風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬林巴手機琴的發聲體為淺鋼條或木條，按半音排列，每條下方有管狀共鳴器；木條配共鳴器較短，鋼條配共鳴器較長。另有中音版以鋼條製成，次中音版以木條製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimbaphone-technique.webp" alt="馬林巴風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以琴槌敲擊按半音排列的金屬或木製琴條發聲；琴條可由水平轉為垂直，以弓拉奏，琴條末端凹形便於持弓。初學先掌握槌擊位置與共鳴管對應音高，再練習轉動琴條與拉弓；同一琴可由多人同時操作，分別負責敲擊與拉奏。

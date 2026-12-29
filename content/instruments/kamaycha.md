@@ -28,16 +28,24 @@ youtube_ids: _Ter6XLDT80 GHMq1nQU2Tk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kamaycha-history.webp" alt="卡馬伊恰琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡馬伊恰琴與波斯 kamancheh 名稱和形制相關，流行於印度拉賈斯坦與信德地區，長期由 Manganiar、Langa 等世襲樂師社群傳承，用於敘事史詩、婚禮、節慶與民間合奏。二十世紀以來，Sakar Khan 等演奏家將它帶上國際舞台，也讓這種地方弓弦樂器受到世界音樂聽眾注意。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kamaycha-timbre.webp" alt="卡馬伊恰琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡馬伊恰琴音色溫潤、帶鼻音，近似人聲，音量與穿透力適中；多條琴弦提供旋律與持續共鳴，弓擦弦時可做出滑音與裝飾音，適合表現拉賈斯坦民間音樂的抒情與敘事性。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kamaycha-material.webp" alt="卡馬伊恰琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身以整塊芒果木雕成，面板蒙羊皮；琴頸與琴頭與琴身相連，琴弦傳統用腸弦或金屬弦，弓以馬尾製成。維基條目提及十七弦版本，但其餘配件與尺寸細節仍待補。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kamaycha-technique.webp" alt="卡馬伊恰琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將琴身直立或斜置於身前，以馬尾弓在弦上平穩擦奏，左手按弦改變有效弦長與音高。初學可先練習空弦長音與穩定運弓，再加入滑音、裝飾音與拉賈斯坦曲調的節奏。

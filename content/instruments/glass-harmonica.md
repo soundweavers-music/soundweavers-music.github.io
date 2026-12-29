@@ -28,16 +28,24 @@ youtube_ids: gDm4IphrlYg W62DE8oIkEM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harmonica-history.webp" alt="玻璃琴（Glass harmonica）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 玻璃琴以濕指摩擦玻璃碗或酒杯發聲，此現象在文藝復興時期已有記載。1740年代Richard Pockrich在倫敦以盛水高腳杯演奏；Edward Delaval改良其音準與易奏性。Benjamin Franklin於1761年受Delaval啟發，與Charles James合作製成以踏板轉動37個玻璃碗的armonica，1762年由Marianne Davies首演。此後歐洲君主與作曲家使用，1830年前後式微，1980年代起復興。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harmonica-timbre.webp" alt="玻璃琴（Glass harmonica）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 玻璃琴以濕潤手指摩擦依大小排列的玻璃碗或高腳杯邊緣發聲，音色空靈、縈迴，近似長笛，能延續長音。富蘭克林版本有三十七個水平玻璃碗，以踏板轉動，碗緣按音高標色；手指壓力強弱可控制音量增減，並可同時觸奏十個碗。這與直立酒杯靠水調音、難以同時多音的音樂玻璃不同，調好後不需再調音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harmonica-material.webp" alt="玻璃琴（Glass harmonica）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 玻璃琴的發聲體為一系列大小遞減的玻璃碗或高腳杯，以濕潤手指摩擦邊緣發音。富蘭克林的機械版本將三十七個玻璃碗水平固定於鐵製主軸，以腳踏板轉動；碗緣依音高塗上不同顏色，演奏時手指沾水，亦可抹少量粉筆粉。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harmonica-technique.webp" alt="玻璃琴（Glass harmonica）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以濕潤手指觸碰玻璃碗口，靠摩擦發聲；富蘭克林式將玻璃碗橫置於鐵軸，以腳踏板轉動，依碗口顏色辨識音高。初學先保持手指濕潤，輕觸邊緣，以按壓強弱控制音量與長音；必要時可塗少量白堊粉幫助發聲。

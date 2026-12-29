@@ -31,15 +31,23 @@ youtube_ids: FcF2HPZzMEA LIbWIWOoPso
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/siku-history.webp" alt="西庫排笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西庫排笛起源於秘魯與玻利維亞的艾馬拉語地區，傳統上分布於安地斯山脈，尤以的的喀喀湖周邊為代表。因山區地形複雜，各社群發展出不同調音、形狀、尺寸與演奏風格。早期最大型樂器音域涵蓋完整音階，但體積過大，常由兩人各持較小樂器交替吹奏，使旋律連續；女性亦結群演奏不同旋律，合成完整樂句。現代版本為配合西方音樂而標準化，改變傳統形制與演奏方式。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/siku-timbre.webp" alt="西庫排笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西庫排笛具有溫潤而富有民族特色的音色。其音域跨越中高音區，音質溫和柔和，帶有輕微的鼻音特徵，散發出濃厚的安地斯山脈風情。樂器通過多根竹管的共同振動產生共鳴，使音響具有層次感和立體感。低音管發出深沉溫暖的聲音，而高音管則清晰明亮，形成豐富的音色對比。與橫笛相比，西庫音色更加溫潤內斂；與豎笛相比，則顯得更具穿透力和民族風韻。其獨特的音響特徵使其能營造出寧靜而神秘的氛圍，常被用於表現大自然的寧靜與人文情感。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/siku-material.webp" alt="西庫排笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 西庫排笛的管體通常以竹筍製成，也曾使用禿鷹羽毛、骨頭及其他材料。不同竹材會影響音色：淺壁竹較響亮、共鳴較強，但因易碎而較少見。安塔拉傳統上以生長於「森林眉」地帶的蘆竹製成，管身以一到兩條竹篾綁紮成筏狀梯形平面。部分形制會在前端加裝開放式簧管以改變音色，矩形形制則在管內加塞子調整共鳴長度。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/siku-technique.webp" alt="西庫排笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

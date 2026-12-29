@@ -32,6 +32,8 @@
 
 吸氣時，橫膈膜收縮下降，空氣進肺，下腹被往外推。吐氣時，橫膈膜放鬆回升。唱歌要的是「慢一點的吐氣」，所以下腹與腹部的肌肉會輕輕往內收，抵抗橫膈膜太快彈回去，讓氣流平均地出來。骨盆底在吸氣時放鬆，吐氣與支撐時才參與，它和深層腹部肌肉是同一組動作系統（Emerich Gordon & Reed, 2020）。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s03.webp" alt="核心支撐：找尋你的丹田（肌肉記憶、發力位置與日常訓練）－原理：為什麼會這樣（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 這就是丹田的工作：控制氣流的速度，不是製造音量。音量與音高由聲帶振動決定，下腹只是把需要的氣穩定送上去。所以「唱得大聲」不是把肚子推得更用力，是讓閉合與氣流一起配合。
 
 還有一個順序要記住：氣流先穩，聲音才穩。你如果在氣流上再加喉嚨的力，等於同時踩油門又拉手煞車。
@@ -41,6 +43,8 @@
 ## 打個比方
 
 **擠水球。** 從底部平穩施壓，水流就順；你從出水口捏，水會噴、會斷。喉嚨就是出水口。比喻失真的地方是：水球會流光，但你可以中途補氣，所以不必一次擠完。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s04.webp" alt="核心支撐：找尋你的丹田（肌肉記憶、發力位置與日常訓練）－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **幫腳踏車打氣。** 打氣筒是一次一次、短而穩的行程，不是一直死壓。短促的「嘶」練的就是這個：一下一下，下腹往內彈。
 
@@ -121,3 +125,5 @@
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹部肌肉在呼吸中的角色，也是「丹田」在解剖上大致對應的位置。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作；不同歌手用不同的軀幹策略達到同一結果，所以不必死背某種肚子用法。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 補水、避免清喉嚨、安排聲音休息的實證建議，練支撐之外的日常保養。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch03-s07.webp" alt="核心支撐：找尋你的丹田（肌肉記憶、發力位置與日常訓練）－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

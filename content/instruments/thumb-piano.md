@@ -28,15 +28,23 @@ youtube_ids: ADD7hqnmO4E Yr-P5sWx-V0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/thumb-piano-history.webp" alt="拇指鋼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 mbira 等舌簧琴（撥奏體鳴樂器）在非洲存在數千年，木或竹舌片約三千年前見於西非海岸，金屬舌片約一千三百年前出現於尚比西河谷。後者傳遍大陸，在辛巴威紹納人與莫三比克原住民間發展出不同形制與社會用途。二十世紀中葉，民族音樂學家休·崔西以 mbira nyunga nyunga 為範本設計 kalimba 並外銷，使其走出非洲；一九六〇年代與七〇年代初期經莫里斯·懷特、湯瑪斯·馬普福莫等人與現代搖滾樂器同台而流行。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/thumb-piano-timbre.webp" alt="拇指鋼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拇指鋼琴音色溫潤而富有穿透力，兼具明亮與神秘的特質。其音域通常跨越兩至三個八度，高音清脆悅耳，低音溫暖厚實，中音則最為突出飽滿。當演奏者撥動金屬彈片時，聲音首先在彈片本身產生振動，隨後經由木質共鳴體的增強與投射，形成獨特的共鳴效應，音符間具有明顯的衰減曲線。相比於鋼琴的機械質感與吉他的金屬光澤，拇指鋼琴更具有機器般的規律性與民族樂器的溫情感。其音響具有柔和的穿透性，不刺耳卻能清晰傳達，常給人冥想與放鬆的聽覺體驗，充滿原始而精緻的非洲音樂美學。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/thumb-piano-material.webp" alt="拇指鋼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 拇指鋼琴（mbira、kalimba）屬撥奏體鳴／簧片體鳴樂器，Hornbostel–Sachs 編號 122.1，傳統於辛巴威尚納人等非洲地區。其琴身為木製板，常裝有共鳴器；發聲體為錯落排列的金屬舌片，以拇指或手指撥動。舌片早期以竹製，後發展為金屬鍵。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/thumb-piano-technique.webp" alt="拇指鋼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以雙手托住樂器，用拇指或手指撥動金屬舌片發聲。初學可先熟悉常見音位：最低音多在中央，較高音分佈左右兩側，讓拇指能轉動觸及各舌片。發聲上，舌片撥動後泛音較不諧和，起音明顯、餘音短，相鄰舌片也會產生次要振動。練習節奏時，可從左右手分工入手：左手維持固定低音音型，右手奏上方旋律，組合出三對二交叉節奏。調音多依家族或樂器而異，初學應以相對音程認識，不直接套用西方平均律。

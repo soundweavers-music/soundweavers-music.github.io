@@ -31,16 +31,24 @@ youtube_ids: 2Eaf0Bv2VMg D09HnL7UYxc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-oboe-history.webp" alt="低音雙簧管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期低音雙簧管曾仿巴松管設計，有接合管與吹管，部分音孔斜鑽；後來改採放大版英國管思路。1889年法國樂器製造家洛雷重新設計並推出hautbois baryton，用以擴展雙簧管家族低音音域。此名稱傳至英國後改稱bass oboe。1904年赫格管問世，因音域相近，早期英國作品常與低音雙簧管混淆。其後多由F. Lorée、Marigaux、Rigoutat、Fossati等零星製造，通常屬訂製樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-oboe-timbre.webp" alt="低音雙簧管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 低音雙簧管屬雙簧氣鳴樂器，使用較英國管更大的雙簧片，管身約為C調雙簧管兩倍，實際發音比高音譜記譜低一個八度。其音色低沉而豐厚，保留雙簧管音色特徵，較柔和，不同於赫格管那種突出的聲音。音域最低為B2，加裝駁管可伸延至B♭2。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-oboe-material.webp" alt="低音雙簧管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音雙簧管屬木管樂器，發聲體為雙簧片。其簧片與英國管的簧片相似但較大。管身、按鍵等其他部件的材質未有說明。可確認者為吹管（bocal）為金屬製，外形如壓扁的問號，另有類似低音單簧管頸管的設計。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bass-oboe-technique.webp" alt="低音雙簧管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時先將吹管連接簧片與管身，吹管下段稍離開身體、上段靠近吹奏者。持琴可將樂器提起，或以扣帶固定；坐奏時座椅須稍墊高。發聲使用專屬雙簧片，較英國管簧片更大。指法與雙簧管相同，按鍵位及排列亦同。初學者應先熟悉吹管方向、按鍵位置與實際音域：高音譜記譜，實際音低八度，最低音為中央C下方八度加半音，加裝駁管可再低半音。

@@ -28,16 +28,24 @@ youtube_ids: faHXQugcz9A g6-RT1v5fgQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celesta-history.webp" alt="鋼片琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼片琴於1886年由巴黎風琴製造商奧古斯特·穆斯特爾發明。其父維克多·穆斯特爾1860年開發鋼叉琴，以敲擊調音叉發聲；蘇格蘭同時出現「杜爾西通琴」，音量過低而受限。1888年歐內斯特·肖松已為小型管弦樂《暴風雨》使用鋼片琴。1891年柴可夫斯基在交響詩《指揮官》首演中使用，翌年又用於《胡桃鉗》的《糖梅仙子之舞》，被視為管弦樂常規使用的起點。20世紀後，馬勒、霍爾斯特、巴托克、格什溫、肖斯塔科維奇、費爾德曼等作曲家持續採用，並見於爵士與流行錄音。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celesta-timbre.webp" alt="鋼片琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鋼片琴以琴鍵帶動氈包小槌敲擊金屬片，片下木製共鳴器放大聲音，音色近似鐘琴但較柔和細微，呈鈴狀。四音域發聲範圍約C4至C8，實際音高比記譜高一個八度；另有三至五個半八度尺寸。四或五音域型通常以延音踏板延長或抑制聲音，三音域桌型無踏板。整體音量偏弱，不足以支撐全合奏，多用於強化旋律線或室內樂。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/celesta-material.webp" alt="鋼片琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼片琴發聲體材質說法不一：英文文獻稱琴鍵帶動琴槌敲擊一系列金屬片或音條，通常為鋼，懸掛於木製共鳴器上；中文文獻則稱音條與共鳴管以鋁製成。琴槌以毛氈包裹，鍵盤與琴身其他部件的具體材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/celesta-technique.webp" alt="鋼片琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指按鍵，琴鍵帶動氈包小槌敲擊金屬音條，音條下方的木製共鳴器使聲音發出。四或五個八度型號通常有制音踏板，可用來延音或止音；三個八度型號因體積小，沒有踏板。初學者宜先練習音階、半音階、和弦、分解和弦、琶音與音程跳躍。其發音機制不如鋼琴靈敏，力度也較弱，不宜追求快速或連續反覆樂句，應以清晰、柔和的觸鍵為主。

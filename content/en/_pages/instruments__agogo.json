@@ -8,12 +8,19 @@
  "塔誇普": "Takuapu",
  "小鼓／鼓胴": "Small drum / drum body",
  "敲擊成對的金屬鈴，大小兩鈴音高不同": "Strike a pair of metal bells, the big and small bells have different pitches",
+ "方響": "Fangxiang",
  "本迪爾框鼓": "Bendir",
+ "樂骨": "Bones",
  "水鍵琴（玻璃琴別名）": "Water keyboard (another name for the glass harmonica)",
  "金屬鈴": "metal bell",
+ "鋸琴": "Musical saw",
  "阿哥哥鈴": "Agogo",
  "阿哥哥鈴,Agogo,鼓與打擊樂器,非洲／西非,樂器教學,世界樂器,樂器介紹": "Agogo,Agogo,Membranophones & percussion,Africa / West Africa,instrument teaching,world instruments,instrument introduction",
  "阿哥哥鈴,Agogo,鼓與打擊樂器,非洲／西非（奈及利亞）／巴西,樂器教學,世界樂器,樂器介紹": "Agogo,Agogo,Membranophones & percussion,Africa / West Africa (Nigeria) / Brazil,instrument teaching,world instruments,instrument introduction",
+ "阿哥哥鈴——教學與演奏水彩插圖": "Agogo — Technique watercolor illustration",
+ "阿哥哥鈴——樂器材質水彩插圖": "Agogo — Materials watercolor illustration",
+ "阿哥哥鈴——歷史背景水彩插圖": "Agogo — History watercolor illustration",
+ "阿哥哥鈴——音色描述水彩插圖": "Agogo — Timbre watercolor illustration",
  "阿哥哥鈴可見於西非奈及利亞約魯巴音樂，尤其伊佩塞鼓合奏，用於伊法節慶與安撫神祇儀式，也出現在朱朱、非洲朱朱、阿帕拉、富士等子類型。在巴西，它用於坎東布雷宗教儀式、卡波耶拉武術伴奏，以及舒魯合奏；在森巴鼓隊與嘉年華節奏中亦常見，並被流行音樂人用以塑造非洲裔巴西節奏，也見於即興舞曲或拉丁組曲的特殊音效。": "The agogo appears in Yoruba music of West Africa, especially in the ipeṣe drum ensemble, at Ifá festivals and in rites to appease the deities, and it also appears in subgenres such as jùjú, Afro-jùjú, apala and fuji. In Brazil it is used in Candomblé rites, as accompaniment to capoeira, and in choro ensembles; it is also common in samba baterias and carnival rhythms, where popular musicians use it to shape Afro-Brazilian rhythms, and it appears as a special effect in improvised dance music or Latin suites.",
  "阿哥哥鈴為體鳴樂器，發聲體是兩個大小不同、音高不同的金屬錐形鈴。來源記載其原以鍛鐵製成，現以多種金屬與尺寸製造；金屬鈴由扇形鐵片捲成錐形，兩鈴以 U 形金屬片焊接，或以彎曲鐵棒相連。敲擊時使用鼓棒，或木製、金屬製敲棒。其餘部件材質未載明。": "The agogo is an idiophone whose sounding body is two metal cone-shaped bells of different size and pitch. The source records that it was originally made of wrought iron and is now made in many metals and sizes; the metal bell is a fan of sheet iron rolled into a cone, and the two bells are welded to a U-shaped piece of metal or joined by a bent iron rod. It is struck with a drumstick, or with a wooden or metal beater. The materials of the other parts are not stated.",
  "阿哥哥鈴為體鳴樂器，發聲體是兩個大小不同、音高不同的金屬錐形鈴。它原以鍛鐵製成，現以多種金屬與尺寸製造；金屬鈴由扇形鐵片捲成錐形，兩鈴以 U 形金屬片焊接，或以彎曲鐵棒相連。敲擊時使用鼓棒，或木製、金屬製敲棒。其餘部件材質未載明。": "The Age bell is a body-sounding instrument, and the sound-producing bodies are two metal cone-shaped bells of different sizes and pitches. It was originally made of wrought iron, but is now manufactured in a variety of metals and sizes; the metal bell is rolled into a cone shape from fan-shaped iron sheets, and the two bells are welded with U-shaped metal sheets or connected with bent iron rods. Use drum sticks or wooden or metal percussion sticks when percussion. The materials of the remaining components are not specified.",
@@ -22,5 +29,6 @@
  "阿哥哥鈴｜世界聲音": "Agogo | World Sound",
  "阿果果雙鈴為體鳴鈴類，Hornbostel–Sachs 編號111.242，源自西非奈及利亞，後見於巴西。演奏時一手握住U形把手，掌心貼住，兩鈴口朝外，小鈴在上、大鈴在下；以鼓棒或木、金屬敲棒擊打不同鈴身發聲。長鈴音較低，短鈴音較高；壁厚振動較少，壁薄較易振動。初學先穩定握持與敲擊順序，再練習高低鈴交替。": "The agogo double bell is an idiophone of the bell type, Hornbostel–Sachs 111.242, from West Africa and Nigeria and later found in Brazil. It is played holding the U-shaped handle in one hand with the palm against it, the mouths of the two bells facing outwards, the small bell above and the large one below; the two bells are struck with a drumstick or a wooden or metal beater to sound different pitches. The long bell sounds lower and the short one higher; thick walls vibrate less and thin walls vibrate more readily. A beginner first settles the hold and the order of strokes, then practises alternating high and low.",
  "非洲／北非／中東": "Africa / North Africa / Middle East",
- "非洲／西非（奈及利亞）／巴西": "Africa / West Africa (Nigeria) / Brazil"
+ "非洲／西非（奈及利亞）／巴西": "Africa / West Africa (Nigeria) / Brazil",
+ "響板": "Castanets"
 }

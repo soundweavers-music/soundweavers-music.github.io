@@ -28,16 +28,24 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dyulu-tama_groun
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ground-bow-history.webp" alt="地弓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 地弓琴見於赤道與南部非洲文化，並隨具非洲根源的族群傳至海地、多明尼加與古巴。Venda 人稱 kalinga 或 galinga，Baka 人稱 angbindi，古巴另有 tingo-talango等名稱。Hornbostel 於 1933 年將其歸入豎琴類，但此器兼具豎琴與音樂弓特徵。因外形近似陷阱或玩具，其在非洲的分布長期未受重視；資料稱其在原生文化中已接近消失。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ground-bow-timbre.webp" alt="地弓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 音色由單弦以棍敲擊或撥弦發出，彎曲弓棍改變弦張力而改變音調，可作滑音，音高不穩定，常為合唱提供重複伴奏。共鳴器為地面坑上覆板，或坑內石塊與穿板弦，使聲音經地面共鳴器發出。有別於一般豎琴或音樂弓，它結合兩者特徵。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ground-bow-material.webp" alt="地弓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 地弓琴以一根柔性木條或枝條插入地面，一端以弦連至地面坑穴所形成的共鳴器；共鳴器可能為坑上覆木板，弦附著其上。文納人另有將弦另一端繫於投入坑中的石塊、弦穿過覆蓋坑穴木板等構造。演奏時可用棒敲擊或撥弦。其餘部件材質亦未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ground-bow-technique.webp" alt="地弓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將彈性枝條插入地面，一端以繩連至地面共鳴器；以棍敲擊或撥弦發聲。初學可先固定枝條，再輕拉或敲擊，透過彎曲枝條改變張力與音高；可練習彎、敲、放產生滑音，並配合合唱作重複伴奏。

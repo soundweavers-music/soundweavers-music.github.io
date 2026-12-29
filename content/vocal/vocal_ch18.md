@@ -34,6 +34,8 @@
 
 音量由幾個東西一起決定：氣流量、聲門下壓力、聲帶閉合的程度，還有聲道共振的調整。要大聲，通常是多給氣、提高聲門下壓力；要小聲，是少給氣、降低壓力，但閉合不能一起鬆掉，否則聲音會散。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s03.webp" alt="進階丹田支撐：強弱對比下的核心抗力訓練－原理：為什麼會這樣（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 麻煩在於肺是一個有彈性的氣球。吸得越滿，它想回彈的力量越大。唱大聲時，這股回彈幫了你；唱小聲時，氣不該出去那麼多，你卻得一直拉住它。這就是為什麼小聲反而更費力，而且吸太滿會讓小聲更難做。
 
 所以弱音的控制點不在喉嚨，在腹部與側腰。橫膈膜放鬆上升，腹部的肌肉拉住它，讓它慢慢升。喉嚨保持鬆，只讓比較少的氣流通過。閉合大致維持，音量靠減少氣流與降低壓力來降。如果你想刻意做一點氣聲，再讓閉合鬆一點，那才是弱音聽起來「有氣」的來源。
@@ -45,6 +47,8 @@
 ## 打個比方
 
 **下坡騎車。** 吸滿氣的肺就是一開始的下坡，車子自己會衝。你要做的是含著煞車，讓它慢慢滑，而不是讓它衝到底再撞牆。煞車不是停車：完全按死，車就不動了，聲音也沒了。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s04.webp" alt="進階丹田支撐：強弱對比下的核心抗力訓練－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **倒醬油。** 大口倒，一下就是半碗，收不回來。師傅會用刀背擋住瓶口，讓它一滴一滴。你的側腰就是那片刀背：醬油（氣）還在流，但流量由你決定。手一放開，整瓶就出去了。
 
@@ -127,3 +131,5 @@
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹肌參與呼吸時的穩定，是「丹田」的解剖對應。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同軀幹策略達到同樣結果。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的動作，不只是一個「感覺」。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s07.webp" alt="進階丹田支撐：強弱對比下的核心抗力訓練－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

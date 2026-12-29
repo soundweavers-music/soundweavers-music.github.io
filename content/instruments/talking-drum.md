@@ -28,15 +28,23 @@ youtube_ids: B4oQJZ2TEVI sDSPPHGht5s
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/talking-drum-history.webp" alt="會說話的鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 會說話的鼓（211.242.11）為西非沙漏形雙面膜鳴鼓，以皮繩連接兩鼓面，夾於腋下擠壓調音。其歷史可追溯至博諾、約魯巴、加納帝國與豪薩等人群，為格里奧音樂核心。十八世紀起，鼓手以音調傳遞儀式消息與命令，歐洲人亦於十八世紀前半注意到此用途。後衍生杜南、豐通豐等非沙漏形變體，並限於西非，例外包括北喀麥隆與西查德。二十世紀進入姆巴拉克、富吉、朱朱等流行音樂，也用於婚禮、葬禮與樂團編制。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/talking-drum-timbre.webp" alt="會說話的鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 會說話的鼓音色溫潤而富有表現力，兼具低沉與尖銳的雙重特質。其音域寬廣，可從深沉的低音延伸至清亮的高音，演奏者通過改變張力繩的鬆緊程度實現音高的流暢變化。鼓膜的振動產生獨特的共鳴效果，音質柔和卻有力度，具有明顯的人聲般特徵。與普通鼓鼓聲乾脆不同，會說話的鼓音色更具歌唱性，仿若語調抑揚頓挫。其音響介於打擊樂與民族樂器之間，既有鼓的厚重感，又帶有類似弦樂器的滑音特質，使其能模擬人類的語音與情感表達。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/talking-drum-material.webp" alt="會說話的鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 會說話的鼓採用沙漏形木製鼓身，通常由非洲硬木（如紅木）製成。鼓的上下兩端各裝有動物皮革鼓膜，多採用山羊皮或牛皮。鼓膜由皮革張力繩連接，演奏者透過調節繩張力改變音高。繩索由皮革或植物纖維製成，確保耐用性與靈活性。內部共鳴腔設計增強音色共鳴效果，整體構造兼具傳統工藝與音響功能。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/talking-drum-technique.webp" alt="會說話的鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者將沙漏形鼓身夾於腋下與肋骨之間，以手臂壓迫或放鬆皮繩，改變兩面鼓皮的張力，使鼓音升高或降低；同一拍內也可擠壓出滑動音。初學先練習穩定夾持、以手臂控制鬆緊，再依語調高低敲擊短語與停頓。若用於傳話，需記住每個詞對應的固定短語，以補充語境並減少歧義。

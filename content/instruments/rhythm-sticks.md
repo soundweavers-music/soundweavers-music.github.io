@@ -28,15 +28,23 @@ youtube_ids: F80LKTinhJE HvjrLKlrZp0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rhythm-sticks-history.webp" alt="節奏棒——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 擊木源於非洲，屬古老樂器，近代由古巴及其他南美洲國家發展，成為拉丁與非洲音樂維持拍子穩定的重要敲擊樂器。非裔古巴音樂的頌樂、瓜瓜科與森巴常以它演奏固定音型「克拉維」；世界各地亦見類似樂器。古典應用自浪漫時期後期間中出現，二十世紀更廣，如瓦雷茲一九三一年《離子化》、萊奇一九七三年《木塊的音樂》，謝德林改編比才《卡門組曲》之《哈巴奈拉舞曲》亦以擊木伴奏。流行音樂中，披頭四《And I Love Her》等錄音亦使用。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rhythm-sticks-timbre.webp" alt="節奏棒——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 節奏棒音色清脆明亮，具有乾淨俐落的穿透力。其音色質感輕盈而直接，帶有適度的明亮感，不帶過多泛音。音域範圍相對有限，主要集中在中高頻區域，音程不明確。發聲方式為兩根木棍相互敲擊，透過木質本身的振動產生聲響，共鳴簡潔而乾脆。相比木琴的溫潤飽滿，節奏棒音色更顯簡練；與三角鐵相比則少了金屬的亮澤感。其聲音極具節奏感和切割感，適合強調節拍與律動。由於發聲迅速衰減，音響特徵表現為短促有力的打擊音，極具表現力，廣泛應用於各類音樂的節奏伴奏中。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rhythm-sticks-material.webp" alt="節奏棒——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 節奏棒的發聲體為一對短棒，傳統以木製成，常見材質包括紅木、烏木與東非黑黃檀；現代亦有以玻璃纖維或塑膠製作者。部分棒身中段會挖空，或調整直徑以改變共鳴與音量。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rhythm-sticks-technique.webp" alt="節奏棒——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏節奏棒時，以一支靜棒、一支動棒配合發聲。非慣用手掌心向上，用拇指與指尖輕托靜棒中段，放在指甲上可讓手掌形成共鳴腔；慣用手像握鼓棒般，在動棒末端約三分之一至四分之一處緊握。敲擊時，以動棒末端打向靜棒中心，聲音最大最亮。初學要避免握得太緊，否則震動受阻、音色暗沉。傳統稱敲擊棒為公棒、靜棒為母棒。若要滾奏，可用拇指與前兩指夾住一支棒，交替施壓前後移動，貼著共鳴棒產生連續音。

@@ -28,16 +28,24 @@ youtube_ids: 9t4TUeBD6xE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/diple-history.webp" alt="狄普爾管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克羅埃西亞雙管笛起源於亞得里亞海沿岸，後見於波士尼亞與赫塞哥維納、克羅埃西亞、斯洛維尼亞、蒙特內哥羅與塞爾維亞。其風笛形式源自達爾馬提亞、波士尼亞與赫塞哥維納及蒙特內哥羅沿海，以山羊皮風袋、吹管與雙管旋律管構成，無持續音管，旋律與和聲同時奏出。演奏範圍自伊斯特拉經利卡、達爾馬提亞、波士尼亞與赫塞哥維納至蒙特內哥羅。各地調音、裝飾音與音準因區域而異，屬非平均律樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/diple-timbre.webp" alt="狄普爾管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Diple的發聲來自同一本體內的兩個管腔，各裝單簧片，因此能同時發出兩個音；在風袋笛形式中，旋律管同時承擔旋律與和聲，不靠持續低音管支撐。其音高並非固定平均律，會依地區而異，不同地方的調音與裝飾音也有差別。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/diple-material.webp" alt="狄普爾管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克羅埃西亞雙管笛的發聲體為兩片單簧，分別裝於同一器身的兩個管孔中。風袋式雙管笛的風袋以鞣製山羊皮製成；吹管同時作為雙旋律管，可同時奏出旋律與和聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/diple-technique.webp" alt="狄普爾管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時，左手通常按樂器本體左側一組指孔，右手按右側；透過吹管向風袋吹氣，使兩個單簧片同時發聲，奏出兩個音。初學可先練習穩定吹氣與左右手分工，再掌握旋律管同時演奏旋律與和聲。不同地區在調音、裝飾音與細部操作上有差異，學習時應依當地傳統調整音準與裝飾方式。

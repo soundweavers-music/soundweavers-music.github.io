@@ -28,16 +28,24 @@ youtube_ids: 5uqcoeLR7TA P40YOU8ggJk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/uilleann-pipes-history.webp" alt="愛爾蘭風笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 愛爾蘭風笛（Uilleann pipes）為愛爾蘭民族風笛。現名20世紀前無記錄，由Grattan Flood命名；舊稱Union pipes見於18世紀末，1796年詩作已用此詞。早期愛爾蘭風笛近似蘇格蘭高地風笛，後式微。18世紀初出現風箱式Union或Uilleann pipes，與諾森布里亞小風笛、蘇格蘭低地風笛同期發展。Geoghegan 1740年代教材稱早期形式為田園或新風笛（Pastoral or New bagpipe），可坐或站演奏，後傳於愛爾蘭、蘇格蘭、英格蘭。最早現存樂器屬18世紀下半。早期多為新教盎格魯愛爾蘭社群與神職人員使用。19世紀末Taylor兄弟推動D調，取代多為降D、C、B、降B的降調組（flat set）。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/uilleann-pipes-timbre.webp" alt="愛爾蘭風笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 愛爾蘭風笛以風箱供氣，簧片受較乾燥空氣驅動；另一肘夾持風袋調節氣流，音量由此控制。發聲管可超吹，音域達兩個完整八度，依組別含升降音。其泛音結構不同於多數風笛，較同族的大愛爾蘭戰風笛、蘇格蘭高地風笛與義大利札姆波納安靜、甜美，常坐著室內演奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/uilleann-pipes-material.webp" alt="愛爾蘭風笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 愛爾蘭風笛採用多種材質組成。主管通常由黑木、楓木或梣木製成，具有良好的音響特性。低音管與調節管同樣採用木質材料。風囊以羊皮或牛皮製作，提供穩定的氣流供應。簧片由蘆葦製成，是發聲的關鍵部件。連接各部件的接頭常採用金屬或骨製材料，增強耐久性與音質。整體設計融合木、皮革、金屬等多種天然材料。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/uilleann-pipes-technique.webp" alt="愛爾蘭風笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 愛爾蘭風笛為氣鳴樂器，源自愛爾蘭。演奏時幾乎總採坐姿，風箱綁於腰部與右臂，以另一肘夾住風袋，擠壓控制氣流進入簧片；發聲管常置於大腿上，以手指按孔，並可超吹取得高音八度。手腕可開調節器鍵作簡單和弦伴奏。初學者因樂器複雜，通常先從僅有發聲管的練習用風笛開始。

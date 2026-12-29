@@ -27,16 +27,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/BloomfieldAeoli
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolian-harp-history.webp" alt="風鳴琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 風鳴琴以風撥弦的原理自古已知，器物亦見於中國、衣索比亞、希臘、印度、印尼與美拉尼西亞。1650年與1673年，Athanasius Kircher 在著作中描述此器。浪漫時期成為家庭樂器，至今仍手工製作；現代亦有金屬聲響雕塑置於屋頂與風口山丘。1915年 Lord Rayleigh 以論文解釋其風致振動。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolian-harp-timbre.webp" alt="風鳴琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 風鳴琴由風吹過張緊弦線產生週期性渦流而振動，只發出泛音，常見三度、八度、十二度泛音，不奏基音；因此音色被描述為幽微、空靈，並隨風力強弱形成漸強漸弱。音量與音高受弦長、粗細、材質、共鳴箱及風向影響，可置於窗口、風道或加風斗、金屬盤以增強。與風鈴不同，無敲擊性；與一般弦鳴樂器不同，不靠撥奏產生基音，而是以風驅動泛音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolian-harp-material.webp" alt="風鳴琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 傳統風鳴琴多為木製共鳴箱，配有音板與音孔，兩座琴橋上張弦；家用型常見十至十二條腸弦，弦材與粗細可不同。大型或戶外作品則多用金屬框架或金屬共鳴體，甚至以金屬製成屋頂、山丘上的聲音雕塑，也有以金屬盤輔助擴音。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolian-harp-technique.webp" alt="風鳴琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 無須持琴或撥弦。將風鳴琴置於微開窗邊或其他通風處，使風吹過張緊於兩座琴橋上的弦。弦可全部調成同一音高，也可調成不同音高；風速改變時，會產生不同泛音與強弱。初學時先確認弦是否張緊、琴身是否穩固，再選擇風向穩定的位置，觀察風如何讓弦振動發聲。

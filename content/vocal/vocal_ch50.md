@@ -40,6 +40,8 @@
 
 **手寫字。** 每個人寫「我」都不一樣，沒有人是故意寫醜的。你的字之所以認得出來，是因為筆畫的轉折、大小、速度固定。聲音品牌也一樣：不是發明一個新字形，是把你本來就有的那個轉折固定下來、每封信都用。對回機制：固定的東西是咬字習慣、句尾處理、共鳴位置，不是音色本身。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch50-s04.webp" alt="建立個人聲音品牌：不盲從模仿，淬鍊你獨特的聲音指紋－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **一間店的招牌菜。** 餐廳不是每道菜都要驚喜，是有一道菜讓人專程來。那道菜通常不複雜，但每次味道都一樣。你要練的是「每次唱這一句，都做同一個選擇」。
 
 **指紋不會因為你洗手就變。** 你可以練技術、換曲風、改咬字，但底下那組聲帶和腔體不會變成別人的。比喻失真在於：指紋完全不能改，聲音可以改一部分——可以改的是習慣，不能改的是構造。搞清楚哪個是哪個，你才不會花十年去追一個不屬於你的音色。
@@ -82,3 +84,5 @@
 - **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* [PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/)。音域圖是客觀量測，不是憑感覺；畫一次就知道自己的黃金區在哪。
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、聲音休息的實證建議；特色不能建立在每天磨聲帶的動作上。
 - **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。顫音的速率與幅度是可以被訓練改變的獨立參數——你以為的「天生音色」，有一部分其實是習慣。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch50-s07.webp" alt="建立個人聲音品牌：不盲從模仿，淬鍊你獨特的聲音指紋－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

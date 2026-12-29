@@ -24,16 +24,24 @@ youtube_ids: REyB0l9n5Jw h9UwHtj0nSk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/melodeon-history.webp" alt="梅洛迪恩風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 梅洛迪恩風琴屬自由簧氣鳴樂器，其遠祖可追溯至西元前3000年中國與老撾的笙與 khene；17至18世紀歐洲旅行者帶回描述與圖像。19世紀初，自由簧原理與機械化量產結合，促成手風琴等樂器出現。1829年5月6日，Cyrill Demian取得專利，原設計以和弦伴奏為主。其後1840年Louis Douce發展單音式手風琴，1850年Franz Walther製出半音鍵式手風琴；19世紀末Paolo Soprani量產雙向簧系統，20世紀初出現三排鍵，德國Hohner推動兩排自然音階鍵位標準化。在英國與澳洲通稱 melodeon，愛爾蘭則多指單排鍵樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/melodeon-timbre.webp" alt="梅洛迪恩風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 梅洛迪恩風琴屬自由簧氣鳴樂器，Hornbostel–Sachs 編號412.132。旋律側一排或多排按鈕各對應一個自然音階，多數採單動或雙向簧系統：同一按鈕在風箱推、拉時發出兩個音，按壓時多為主調大三和弦音，拉開時補足自然音階。每排音域通常約兩個完整八度，另有少量上下延伸音。低音側按鈕成對，分別發和弦根音與大三和弦或有時小三和弦。與鋼琴或半音按鈕風琴等雙動樂器不同，其發聲方向與音高、和聲配置密切相關；同族口琴、班多鈕也具單動特性。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/melodeon-material.webp" alt="梅洛迪恩風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 梅洛迪恩風琴主體多採用優質木材如楓木或核桃木製作外殼，內部簧片由高碳鋼製成，經過精密調音。風箱採用牛皮或其他皮革材料製造，內襯麻布以保證氣密性。按鍵機制使用木材與金屬彈簧組合，鍵盤表面常覆蓋象牙或骨製面板。共鳴室內部採用薄木板精心設計，以增強音響效果與音色溫暖度。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/melodeon-technique.webp" alt="梅洛迪恩風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 肩背琴帶，一手按旋律側按鈕，一手推拉風箱。同一按鈕在推、拉風箱時發出不同音，初學先分別練習推與拉的音階，再練低音側的和弦按鈕與節奏搭配。

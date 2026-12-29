@@ -28,16 +28,24 @@ youtube_ids: 80gxGnm1vMU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hydrodaktulopsychicharmonica-history.webp" alt="水鍵琴（玻璃琴別名）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 水鍵口琴是玻璃琴的別名之一。摩擦玻璃杯發聲的現象可追溯至文藝復興，伽利略與 Athanasius Kircher 曾研究。1740年代，波克里奇在倫敦以注水高腳杯演奏；迪拉沃改良，格魯克亦演出類似樂器。1761年，本傑明·富蘭克林受迪拉沃啟發，與查爾斯·詹姆斯製成踏板旋轉、水平排列玻璃碗的樂器，1762年由瑪麗安·戴維斯首演。此器一度傳入英國、義大利與神聖羅馬帝國宮廷，1764年傳到費城；1820年後沒落，20世紀由霍夫曼復興，芬肯貝納改制，巴舍兄弟另製水晶風琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hydrodaktulopsychicharmonica-timbre.webp" alt="水鍵琴（玻璃琴別名）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 水鍵口琴屬體鳴樂器，發聲來自濕潤手指摩擦玻璃碗或杯緣。其音色接近長笛，可拉長成持續音。音量與強弱由指尖壓力控制，壓力較強則音量增大，較弱則音量減小。富蘭克林版以三十七個玻璃碗水平排列，可涵蓋三個音階及半音，並能同時發出十個音，不同於直立高腳杯式玻璃琴難以同時發多音。其多數音高落在約一千至四千赫茲，聽者較難判斷聲源位置。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hydrodaktulopsychicharmonica-material.webp" alt="水鍵琴（玻璃琴別名）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為玻璃或水晶製成的碗、杯，依尺寸排列；富蘭克林式將三十七個玻璃碗水平穿於鐵軸，以踏板轉動，碗緣塗不同顏色，演奏時以濕指摩擦，並可用粉筆灰。後世仿製見透明玻璃、普通玻璃與純石英玻璃，並加金條紋。另有現代版本以金屬共鳴棒、玻璃棒、金屬柄與金屬塊構成，並用玻璃纖維或金屬殼、木塊及金屬線輔助共鳴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hydrodaktulopsychicharmonica-technique.webp" alt="水鍵琴（玻璃琴別名）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者不需手持樂器，而是坐在富蘭克林式玻璃琴前，以腳踩踏板使水平鐵軸旋轉，再用沾濕的手指輕觸玻璃碗邊緣發聲。初學可先依碗緣顏色辨識音高，以指尖壓力控制音量強弱與持續時間；若水質偏酸，可蘸少量粉筆灰幫助發聲清晰。基本操作順序為潤濕手指、啟動踏板、以指腹摩擦碗緣，並練習同時觸及多個碗以產生和聲。

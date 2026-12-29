@@ -61,6 +61,8 @@ Take a song you know well and write down its first four bars (numbered notation 
 
 After this exercise, you will notice that the way you listen to songs has changed — you start hearing "structure", not just melody.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch30-s01.webp" alt="Motive and Phrase — The Smallest Units of Music — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 31: The Shape of Melody — Contour, Stepwise Motion, and Leaps
 
 With motives and phrases in hand, the next question is: what makes a good melody good in terms of shape? This chapter has no formulas, but it gives you a few angles to observe.
@@ -111,6 +113,8 @@ Take a melody you wrote (or like) and do three things:
 3. Change one leap to stepwise motion and listen to which version flows better.
 
 Melody has no absolute right or wrong, but shape can be seen and adjusted.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch31-s01.webp" alt="The Shape of Melody — Contour, Stepwise Motion, and Leaps — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 32: Form — How a Melody Grows into a Song
 
@@ -174,6 +178,8 @@ The twelve bars use only three chords, yet tens of thousands of songs around the
 1. Take a pop song you like and try to mark out the A, B, C sections. You'll find most of them fall between 3 and 5 sections.
 2. Find a 12-bar blues, count the bars along with it, and see whether the chords follow the table above.
 3. Using an "A B A" structure, write a 24-bar melody (A 8 bars, B 8 bars, A 8 bars).
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch32-s01.webp" alt="Form — How a Melody Grows into a Song — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 33: Counterpoint and Texture — How Two Melodies Walk Together
 
@@ -241,3 +247,6 @@ The fourth type, heterophony, is worth noting: it is a classification term estab
 1. Gather a group (or record two tracks yourself) and sing the canon of 〈兩隻老虎〉. Notice which phrase is most harmonious when the two melodies stack.
 2. Listen to a Bach fugue and count how many times the subject appears in total.
 3. Take a simple melody and try writing a counterpoint in contrary motion: when the main melody goes up, you go down.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch33-s01.webp" alt="Counterpoint and Texture — How Two Melodies Walk Together — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

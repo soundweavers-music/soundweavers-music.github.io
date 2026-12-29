@@ -31,16 +31,24 @@ youtube_ids: n6u_t26CDAo 390pEjq4OQw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khol-history.webp" alt="科爾鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 科爾鼓起源於印度東北與東部，見於奧里薩、西孟加拉、阿薩姆與曼尼普爾。起源有多種說法，各地發展出不同形制。阿薩姆的 Sankardev 將木製科爾鼓轉為陶製，並把它納入 Ek Saran Naam Dharma 信仰文化，用於 bhaona 戲劇、gayan-bayan 歌舞對答、prasanga-kirtan 敘事唱頌與 borgeets 抒情歌曲。它也用於奧里薩毗濕奴寺廟 arati 儀式、奧里亞與孟加拉 kirtan 唱頌，以及國際奎師那意識協會與高迪亞毗濕奴派的 bhajan 與 kirtan。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khol-timbre.webp" alt="科爾鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 科爾鼓兩面音高不同：右面音高較高，帶金屬感；左面較大，音高較低，呈低音。鼓面以牛皮或羊皮製成，塗有米糊、膠與鐵。調音靠濕度：潮濕時大面鬆弛、振動較多而音更低；乾燥時緊繃、音較高。演奏者可在邊緣抹水或以手掌拉伸調整。以雙手手掌與手指擊奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khol-material.webp" alt="科爾鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 科爾鼓為兩面鼓，傳統琴身以陶土製成，中空，兩端蒙皮，其中一面明顯較小。鼓面多用牛皮或羊皮，呈三層結構，並以米漿、膠與鐵構成的圓形調音膏處理。部分現代樂器改用玻璃纖維琴身與合成鼓面。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khol-technique.webp" alt="科爾鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以雙手手掌與手指擊奏，右面發高音，左面發低音。初學先分別控制兩面擊點與力度，使高音清晰、低音穩定。若大面音色過高，可用手指沾水塗抹鼓面邊緣，靜置數分鐘，或以手掌拉伸，使其鬆弛而產生較低音。

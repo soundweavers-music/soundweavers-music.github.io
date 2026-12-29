@@ -319,12 +319,19 @@ Get three plug-ins of different types (a VCA, an optical, an FET) and set them t
 - [ ] After reading "5. Compressor types: VCA, FET, optical, vari-mu" and "6. Practical compression settings by instrument", I can describe how VCA, FET, optical and vari-mu compressors differ in character, and outline a practical approach to settings for at least one instrument.
 - [ ] After reading "7. Common problems and fixes" and "8. Ear training: hearing the traces of compression", I can list at least two common problems with their fixes, and finish the chapter's ear-training exercise, writing down the traces of compression I heard.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s09.webp" alt="The Compressor: Dynamics Control and Ear Training — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 9. Closing: the compressor is your sound sculptor
 
 The compressor is one of the most powerful tools in sound engineering and one of the most easily misused. The right mindset is: **the least compression that gets the best result.** Too much compression does not make your mix sound more professional; it drains the life and the dynamics out of it.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s10.webp" alt="The Compressor: Dynamics Control and Ear Training — 9. Closing:the compressor is your sound sculptor (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 One last golden rule: **turn off the screen and open your ears.** When you stop leaning on the needle and the waveform and really listen to what the compressor does to the sound, you stop being an operator and become a sound engineer.
 
 Next lesson we look at the limiter and the basics of mastering. Stay tuned.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch15-s11.webp" alt="The Compressor: Dynamics Control and Ear Training — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

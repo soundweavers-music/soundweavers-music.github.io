@@ -28,16 +28,24 @@ youtube_ids: xbXMcemeuOE 7BqZoCzyZ6I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/riq-history.webp" alt="裡格手鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 框鼓在阿拉伯世界與地中海東岸由來已久，riq 一名在阿拉伯語指這類裝有金屬小鈸的小型框鼓。中世紀阿拉伯與安達魯斯文獻及繪畫中可見框鼓與鈴鼓的使用；隨著奧斯曼與阿拉伯音樂傳統發展，riq 成為埃及與黎凡特古典合奏的節奏樂器之一。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/riq-timbre.webp" alt="裡格手鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 裡格手鼓的音色明亮、清脆而富有層次：鼓面中央與邊緣各有高低不同的音，鼓框敲擊提供乾脆的木質聲，金屬小鈸則在搖動時產生細碎而閃亮的聲響。與大型達夫相比，riq 較小、音色較高、金屬聲更突出；與西方鈴鼓相比，它的金屬小鈸成對固定於鼓框，音色更集中。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/riq-material.webp" alt="裡格手鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 圓形木框，框上開孔裝一對或多對金屬小鈸與響片；鼓面傳統用魚皮或山羊皮，現代常用合成皮。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/riq-technique.webp" alt="裡格手鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 一手持鼓，以手指敲擊鼓面中央與邊緣，並用指節或手掌擊鼓框；另一手可持鼓或交替擊奏，搖動鼓身讓小鈸發聲。初學先練中央與邊緣兩種基本音色，再加入小鈸聲與節奏組合。

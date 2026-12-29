@@ -32,6 +32,8 @@ Writing harmony has its own basic logic. The commonest is harmony in thirds: a t
 
 **Key light and fill light.** The lead is the key light, the harmony is the fill. The fill is never brighter than the key; its job is to take away shadows so the key looks more three-dimensional. Turn the fill up to the same strength as the key and the picture goes flat, and nobody can see the shape. The mechanism lines up: what gets filled is the dip in the frequency response and the gap in the dynamics, not the level.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch45-s04.webp" alt="Studio Sessions, Part 3: The Foundations of Arranging and Recording Harmony Vocals — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Two coats of paint.** The first coat is there to cover the wall; the second is only there to even it out. Brush the second as thick as the first and it runs. The harmony is that thin, even second coat.
 
 **Two electric fans at almost the same speed.** With two fans at almost the same speed you hear a regular "wum— wum—" rising and falling. That is beating. Stacking two vocal takes is the same: a small difference fuses, too big a difference turns into two voices fighting. Where the analogy breaks: a fan's beating is a fixed frequency, while the difference between two vocal takes is never the same twice, so every track sounds slightly different.
@@ -65,3 +67,5 @@ Next chapter works backwards from post-production: what kind of singing makes th
 - **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* Ordinary singers' vibrato rate lands around five to seven cycles a second; that is the physiological background to why vocal layers fuse easily. [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/).
 - **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Belt and neutral styles differ in sound pressure, air pressure and formant strategy; a harmony wants the parameters on the neutral side. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
 - **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Chest, mixed and falsetto registers can be told apart acoustically, but the boundaries are continuous — and a harmony usually sits in the middle stretch. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch45-s07.webp" alt="Studio Sessions, Part 3: The Foundations of Arranging and Recording Harmony Vocals — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

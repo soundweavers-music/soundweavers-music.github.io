@@ -28,15 +28,23 @@ youtube_ids: dMEuibX4c04 WjZz8OipGNY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/novachord-history.webp" alt="諾瓦科德電子琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 諾瓦科德電子琴由約翰·M·哈納特、勞倫斯·哈蒙德與C·N·威廉斯設計，哈蒙德公司製造，被視為世界首台商業多音合成器。1938年11月開始生產，1939年紐約世界博覽會首次公開演奏；1940年1月30日首台交付富蘭克林·D·羅斯福總統。因零件短缺與銷售不佳，1942年停產，僅製1,069台，戰後未再生產。其音色後來常用於科幻、恐怖電影與電視配樂，並在1939至1950年代錄音中出現。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/novachord-timbre.webp" alt="諾瓦科德電子琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 諾瓦科德電子琴音色具有獨特的電子質感，兼具溫潤與明亮的特徵。其音色範圍寬廣，涵蓋低、中、高音域，能產生從溫暖的弦樂般質地到清晰的合成音色。採用減法合成技術，通過濾波和包絡調製，使音色具有豐富的層次感和動態變化。其共鳴方式源於電子振盪器的相互作用，賦予音色獨特的韻味。相比傳統風琴，諾瓦科德音色更具現代感與靈活性；與古典樂器相比，其音色更具電子質感且音域更寬。其複音能力使其能同時發聲多個音符，為早期電子音樂創作提供了新的可能性，成為音樂史上的重要里程碑。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/novachord-material.webp" alt="諾瓦科德電子琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 諾瓦科德電子琴採用木質外殼，內部主要由真空管、變壓器、電容器等電子元件組成。琴鍵採用標準鋼琴式設計，鍵盤通常為象牙質或塑膠材料。面板控制裝置由金屬製成，包括旋鈕、滑桿等調整機構。整體機械結構結合了金屬框架支撐，電路則採用當時先進的真空管技術，為其提供穩定的電子發聲基礎。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/novachord-technique.webp" alt="諾瓦科德電子琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 連接電源和音響設備。

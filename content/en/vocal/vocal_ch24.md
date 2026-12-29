@@ -34,6 +34,8 @@ One thing can confirm the direction: the problem at the passaggio is a ratio, no
 
 **Changing gear uphill.** In a manual car, don't change gear on a hill and the engine revs, the sound gets shrill, and eventually it stalls. The car jolts for an instant as you change gear, and that is your click. A jolt doesn't mean the car is broken, it means you are changing. What you practise is changing earlier, not jolting less.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch24-s04.webp" alt="The Passaggio in Depth: Solving the Break at the Register Change — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **The last step of the stairs.** You think there is one more step, there isn't, and your foot goes through the air. The click at the passaggio is that missed step. The solution is not to jump higher, it is to see where the steps are. So the first step is always to find it, not to cover it up.
 
 **The changeover zone in a relay.** It is not a point, it is a twenty-metre zone. The runner starts accelerating before entering it, and the baton goes across inside it. If you only chase when the baton is already falling, you will drop it. Back to the mechanism: the TA and the CT hand over across a stretch of range too, so the switch has to start two or three notes early.

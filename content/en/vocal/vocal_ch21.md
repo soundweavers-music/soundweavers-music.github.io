@@ -36,6 +36,8 @@ The other direction needs care as well. Let go too quickly and the closure loose
 
 **A rubber band.** Unstretched it is wide and thick, and plucked it gives a low "doh"; stretch it from both ends and it thins itself and plucks crisp. Rising pitch should come with thinning. Where the analogy breaks: you stretch a rubber band with your hands, and you don't stretch the vocal folds. What stretches them is the CT, and all you decide is whether to let it take over. So the point of the exercise is not to pull hard, it is to let go and let it change.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch21-s04.webp" alt="Adjusting Vocal Fold Thickness: From the Breadth of Low Notes to the Sharp Edge of High Notes — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Wringing out a wet cloth.** A low note is like a cloth you can't wring dry: thick, heavy, full of water. As the pitch rises you wring the water out bit by bit and the cloth gets thinner and stiffer. Less mass, but a clearer shape. Back to the mechanism: what gets wrung out is the vibrating mass, not the air. A lot of people rush to top up the air the moment the sound gets thin, which is pouring the water back in.
 
 **High up on the same string.** On a guitar, high up the neck the same string gives a higher note, and the string is the same thickness from end to end. Vocal folds are the same: you don't swap in a thin one. The same one gets stretched, and the vibrating mass shrinks with it.

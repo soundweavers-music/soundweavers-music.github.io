@@ -28,16 +28,24 @@ youtube_ids: 5ZmAluuKdRQ nNwJgEIecys
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yangqin-history.webp" alt="揚琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 揚琴屬擊弦樂器，源流未有定論，可能經陸路自伊朗桑圖爾或歐洲德西馬傳入，也可能經海路由葡萄牙、英國、荷蘭貿易船帶入，或中國自創。中文文獻多認同明朝經海路傳入，最早記載見清代李鍇《含中集》。其名原寫「洋琴」，1910年改「揚」。它影響泰國、柬埔寨的 Khim，朝鮮半島洋琴於18世紀由中國傳入。20世紀後，從兩橋小揚琴發展出三橋、四橋、五橋變音及十二平均律制式，1950年代起改用鋼合金弦以增音量。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yangqin-timbre.webp" alt="揚琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 揚琴以琴竹擊弦發聲，音色隨弦材與琴竹而變：銅弦較柔，鋼弦與銅纏低音弦較亮且音量較大。琴竹一端包橡皮，敲出較軟音色；裸竹面擊弦較尖銳，竹尾可撥弦並作滑音。現代揚琴多達五排橋碼，可半音排列，六〇一型音域自大字一組至小字四組；同音常以一至五弦成組增音量，雙音琴竹可同時擊出多音，低音餘音較長。與桑圖爾等德西馬族相比，揚琴用無指握竹槌、長木橋碼，且餘音長，常以手掌按弦消音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/yangqin-material.webp" alt="揚琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 揚琴琴身以木製成，呈扁平梯形音箱；發聲體為金屬弦，傳統用青銅弦，1950年代後改用鋼合金弦，低音弦以銅纏鋼。橋碼為木製長條，上有支弦突起；兩側有金屬滾珠或球狀調音件，用以抬高弦、微調音高。擊弦工具為竹製琴竹，一端包覆橡皮或其他彈性材料，早期亦用木製小槌。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/yangqin-technique.webp" alt="揚琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將琴平放於桌面或琴架上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

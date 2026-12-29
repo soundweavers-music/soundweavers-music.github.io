@@ -44,6 +44,8 @@
 
 **一鍋湯的鹽。** 從第一碗就要夠鹹，最後一碗也夠鹹，這鍋湯就毀了。聰明的做法是前面淡一點，讓舌頭有空間，最後那碗再補。情緒線就是鹽的分配：不是每一段都要到位，是留給該到位的那一段。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch14-s04.webp" alt="畫出情緒線：讓唱歌像說故事一樣自然 (基礎的情感量化與段落分配)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **雲霄飛車的第一段爬升。** 車子一開始慢慢往上，你覺得無聊，但那一段是必要的，因為沒有它，後面的俯衝就不叫俯衝。第一次副歌如果就到十分，最後一次副歌只能停在十分，整首就變成一條平的高線。
 
 **換氣就是標點符號。** 同一句話，逗號放哪裡，意思就不一樣。「我不要，你走」和「我不要你，走」，字一樣，氣完全不同。換氣不只補氧氣，它替你斷句，也替聽的人留時間。你偷偷快速吸氣，聽起來就是趕；你慢慢吸，聽起來就是捨不得。
@@ -124,3 +126,5 @@
 - **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* belt 與中性唱法在呼吸、聲壓與共振峰策略上不同，不是同一個設定轉音量。[PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。
 - **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* CVT 的四大模式（neutral／curbing／overdrive／belting）與教學可行性。[PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐沒有單一正確姿勢，不同歌手用不同軀幹策略達到投射。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch14-s07.webp" alt="畫出情緒線：讓唱歌像說故事一樣自然 (基礎的情感量化與段落分配)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -28,16 +28,24 @@ youtube_ids: Z3b1bz_9gEo ADD7hqnmO4E
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/array-mbira-history.webp" alt="陣列姆比拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 陣列姆比拉琴起源於美國，由 Bill Wesley 發明，並與 Patrick Hadley 在加州聖地牙哥製造，發展始於1960年代。它是在辛巴威尚比亞 mbira 基礎上重新設計的舌片琴，屬體鳴樂器。其重要變化在於以五度圈排列音高，使同一音的八度集中，便於轉調與和弦。後來由多位音樂家使用，並進入電視與電影配樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/array-mbira-timbre.webp" alt="陣列姆比拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 音色帶有豎琴或鐘聲般的清亮感。金屬舌片以輕壓後釋放發聲，指甲接觸可使音頭清晰，低音以拇指腹向上彈撥。舌片經彎折產生較多協和泛音，尤其兩個八度加五度，較其他姆比拉琴與卡林巴琴更協和。標準設計含兩個半遍全音階，排成連續五度圈；常見五個八度，部分七個八度；同音多八度成組，單指可同時撥響，音量由按壓與釋放控制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/array-mbira-material.webp" alt="陣列姆比拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 金屬舌片以高碳彈簧鋼製成，經手工切割並磨圓末端，再以兩條螺栓金屬橫桿固定於發音板上，橫桿刻有音名。琴身有空心與實心兩種：空心款使用國產與異國硬木製成共鳴箱，並可加入鑲邊、瘤木單板、彩色漆等裝飾；實心款較重且體積較小。拾音裝置為雙壓電式。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/array-mbira-technique.webp" alt="陣列姆比拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指握拳般輕壓金屬簧片後放開發聲，指甲略觸可讓音色清楚；低音則用拇指指腹向上撥。琴體可容兩人並排同奏。初學可先將雙手置於自然音階常用音的位置，升記號音落在手間與外側；上行音階向琴後方移動，大調可練三音加四音的指法模式。

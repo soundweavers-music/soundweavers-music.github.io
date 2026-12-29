@@ -28,17 +28,25 @@ youtube_ids: hmFZ8usnu-A _IHXGXh_wsg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zhonghu-history.webp" alt="中胡——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 中胡是二十世紀四十年代在中國發展而成的拉弦樂器，屬於胡琴家族的重要成員。它的創製源於音樂家對豐富民族樂團音色層次的追求，填補了高胡與二胡之間的音域空白。中胡音色低沉渾厚，介於二胡與低音胡琴之間，為傳統民樂演奏提供了新的可能性。
 
 隨著時代進展，中胡逐漸被納入民族樂隊編制，成為專業樂團的標準配置樂器。它在傳統戲曲伴奏、民族交響樂與現代民樂創作中發揮重要作用。中胡的傳播始於中國內地，後來隨著文化交流擴展至香港、臺灣等地區，進而傳入國際音樂舞台。經過幾代音樂家的實踐與改進，中胡的演奏技法日趨完善，逐漸成為當代民族器樂不可或缺的聲部。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zhonghu-timbre.webp" alt="中胡——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 中胡音色深沉而溫潤，具有渾厚的質感，介於高胡的明亮與低胡的厚重之間。其音域位於中等高度，既能表現溫暖柔和的旋律，也能發出富有張力的強音。中胡的共鳴腔設計使其能產生溫潤的泛音，音量相較二胡更為飽滿。相比高胡的尖銳明亮，中胡顯得沈靜內斂；與低胡相比，中胡則保有更多的靈活性與清晰度。其音色特別適合表現抒情性的旋律與民族風情，在樂隊中常扮演承上啟下的角色，為整體音響增添溫潤的中頻層次。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zhonghu-material.webp" alt="中胡——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 中胡的琴筒多採用紫檀木或楠木等優質硬木製造，具有良好的共鳴特性。琴桿與琴頭通常由紅木或烏木製成。琴皮採用蟒皮或羊皮，經過精心處理以獲得最佳振動效果。弓桿採用竹木製成，弓毛使用馬尾毛。琴弦採用鋼弦或絲弦，金屬配件如微調器、弦軸等採用銅或不銹鋼材質，確保耐久性與音質穩定性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zhonghu-technique.webp" alt="中胡——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

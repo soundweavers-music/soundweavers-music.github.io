@@ -31,15 +31,23 @@ youtube_ids: TWko0__qPpc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/steelpan-history.webp" alt="鋼鐵鼓（Steelpan）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼鐵鼓源自千里達與托巴哥，由二十世紀三、四十年代嘉年華竹筒樂（tamboo bamboo）演變而來，更早可追溯西非說話鼓與奴隸貿易節奏傳統。一九三七年拉文蒂爾出現以油鼓等金屬容器組成的打擊樂團；一九四一年美國海軍駐軍助其流行。一九五一年全鋼鼓樂團赴英國節日演出，推向國際；一九九二年被宣布為國家樂器，二〇二三年聯合國大會訂八月十一日為世界鋼鐵鼓日，二〇二四年國會正式確認。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/steelpan-timbre.webp" alt="鋼鐵鼓（Steelpan）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋼鐵鼓音色明亮溫暖，具有獨特的金屬質感。其音域寬廣，從低沉渾厚的低音到清脆嘹亮的高音，跨度大，具有良好的音樂表現力。演奏時，鼓面因被敲擊而產生共鳴，音波通過空心的鋼製鼓體擴散，形成穿透力強的聲音。與傳統銅鼓相比，鋼鐵鼓音色更加柔和優美；與鐵琴相比，則更具溫度和人性化的音響質地。其音色兼具打擊樂的爽脆與和聲樂器的豐富性，既能呈現節奏的張力，又能奏出旋律的流暢，使其適合演奏多種音樂風格，是獨特而迷人的樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/steelpan-material.webp" alt="鋼鐵鼓（Steelpan）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鋼鐵鼓屬體鳴樂器，發聲體由工業用鋼桶製成，現代琴身多用二百公升工業桶，早期亦見油桶、煎鍋、垃圾桶蓋等金屬容器；音區高低與桶身裙邊長度相關，高音者可切去大部分裙邊，低音者保留較長裙邊。演奏棒為直式棒，棒端包覆橡膠，尺寸與類型依鼓的等級而異；部分演奏者持四支棒。表面處理常見塗漆或鍍鉻，亦可鍍鎳、粉末塗裝或硬化。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/steelpan-technique.webp" alt="鋼鐵鼓（Steelpan）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏鋼鐵鼓以直槌為主，槌頭包覆橡膠，依鼓的音域選擇大小與類型；初學可先持雙槌敲擊，部分演奏者雙手各持兩支槌。發聲靠槌頭敲擊鼓面音區，非撥弦或拉弓。音高與音區大小有關，橢圓越大音越低；裙長對應高音或低音範圍。初學順序宜先熟悉單音敲擊、雙槌交替，再練習不同音區移動。

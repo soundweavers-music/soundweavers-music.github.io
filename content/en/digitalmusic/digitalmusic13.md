@@ -215,4 +215,9 @@ A very useful test: if in the static stage you feel "this bass is just right in 
 
 A static mix is a craft that looks simple and runs deep. It forces you to focus on the essence of the music (level and position) instead of being distracted by fancy plug-ins. When you can make a mix sound complete, balanced and musical with nothing but faders and pan, you already have the core mixing skill. The dynamic processing and effects that follow only add polish on top of that. Starting today, give yourself 30 minutes of static mix time at the start of every mix: turn off every plug-in and use only faders and pan. You will be surprised how fast you improve.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch13-s12.webp" alt="Static Mix: Balance and Hierarchy — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Next lesson we look at the secret weapon of dynamic processing: how the compressor works and when to use it.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch13-s13.webp" alt="Static Mix: Balance and Hierarchy — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

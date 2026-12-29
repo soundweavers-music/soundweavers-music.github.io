@@ -42,6 +42,8 @@
 
 **桌腳與筆尖。** 桌子不穩，你在上面寫字容易歪。下巴就是桌腳，它只要穩，不必跟著筆畫動。寫字快不快，看的是筆尖，不是桌腳。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s04.webp" alt="唇齒舌的精細協調：高速樂句與複雜咬字的處理－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **縫紉機。** 針上下動得極快，機器本身卻穩穩放在桌上。你踩踏板提供動力，不參與針的節奏。下巴是機身，舌尖是針：機身一晃，線就歪；機身穩，針再快都漂亮。
 
 **打字。** 手指動得飛快，手腕卻幾乎不動。真正打錯字的人，常常是整隻手跟著抬。唱快歌也一樣，舌頭前面的三分之一在動，舌根應該是平的。
@@ -53,6 +55,8 @@
 1. 把大拇指和食指彎成一個指節寬，輕輕橫放在上下門牙之間。下巴被固定住，只能微張。
 2. 保持這個姿勢，唸一段快歌歌詞，速度先放到平常的七成。
 3. 舌尖做較大的移動，嘴唇把 B、P、M 做完。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s05.webp" alt="唇齒舌的精細協調：高速樂句與複雜咬字的處理－現在就做（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 感覺：嘴巴像被撐開，舌頭突然變得很忙。做錯會怎樣：用力咬手指、臉頰痠，代表你在用下巴硬撐。放鬆，只要固定就好。
 
@@ -107,3 +111,5 @@
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。音量和音高增加時，頸肩與軀幹的動作會跟著改變；用力咬字時，代償會從脖子先出現。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。歌唱控制同時依賴聽覺與身體感覺；咬字的位置感也是同一種動覺記憶。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略會影響上半身的穩定度；下巴與頸部的穩定不是獨立於全身的。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch34-s07.webp" alt="唇齒舌的精細協調：高速樂句與複雜咬字的處理－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

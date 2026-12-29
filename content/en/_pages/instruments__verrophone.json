@@ -1,10 +1,20 @@
 {
  "卡朗古鼓": "Kalangu",
  "巴西｜單一國家或文化源流": "Brazil | single country or source tradition",
+ "手指、特殊槌": "Fingers, special mallets",
  "振音拍": "Vibraslap",
+ "摩擦玻璃琴": "Friction glass instruments",
  "潘德羅框鼓": "Pandeiro",
+ "濕手摩擦玻璃管口，也可用特殊槌摩擦或敲擊": "Rub the opening of the glass tube with wet hands, or use a special mallet to rub or tap it",
+ "玻璃琴（Glass harmonica）": "Glass harmonica",
+ "玻璃豎琴": "Glass harp",
  "玻璃音管琴": "Verrophone",
+ "玻璃音管琴,Verrophone,鼓與打擊樂器,歐洲,樂器教學,世界樂器,樂器介紹": "Verrophone,Verrophone,Membranophones & percussion,Europe,instrument teaching,world instruments,instrument introduction",
  "玻璃音管琴,Verrophone,鼓與打擊樂器,歐洲｜單一地區／文化圈,樂器教學,世界樂器,樂器介紹": "Verrophone,Verrophone,Membranophones & percussion,Europe | single region / culture area,instrument teaching,world instruments,instrument introduction",
+ "玻璃音管琴——教學與演奏水彩插圖": "Verrophone — Technique watercolor illustration",
+ "玻璃音管琴——樂器材質水彩插圖": "Verrophone — Materials watercolor illustration",
+ "玻璃音管琴——歷史背景水彩插圖": "Verrophone — History watercolor illustration",
+ "玻璃音管琴——音色描述水彩插圖": "Verrophone — Timbre watercolor illustration",
  "玻璃音管琴一詞原指玻璃豎琴；1983年由Sascha Reckert發明為調音玻璃管樂器。先前玻璃樂器包括玻璃harmonica（玻璃琴）與普通飲酒杯排列。Verrophone因輻射面較大，音量可超過玻璃豎琴，且原為玻璃琴創作之曲皆可演奏。現代藝術家Barry Prophet製作類似鐘琴、石琴的敲擊式玻璃管樂器，作品Crystal Bones使用其微分音調音玻璃樂器。重要演奏者包括Friedrich Heinrich Kern、Philipp Alexander Marguerre、Sascha Reckert與Sebastian Reckert。": "The term verrophone originally meant the glass harp; in 1983 Sascha Reckert invented it as an instrument of tuned glass tubes. Earlier glass instruments include the glass harmonica and arrangements of ordinary drinking glasses. Because its radiating surface is larger, the verrophone can be louder than the glass harp, and anything written for the glass harmonica can be played on it. The contemporary artist Barry Prophet makes struck glass-tube instruments in the manner of the glockenspiel and the lithophone, and his work Crystal Bones uses his microtonally tuned glass instruments. Notable players include Friedrich Heinrich Kern, Philipp Alexander Marguerre, Sascha Reckert and Sebastian Reckert.",
  "玻璃音管琴主要由經過精心調音的玻璃管組成，每根玻璃管一端開口。玻璃管按半音階從大到小密集排列，結構參考傳統風琴設計。演奏時使用特殊槌棒或手指直接摩擦玻璃管口端產生振動。支撐結構可能採用木材或金屬框架以固定和排列玻璃管。整體設計強調玻璃材質的共鳴特性，以產生清澈透亮的音響效果。": "The verrophone consists mainly of carefully tuned glass tubes, each open at one end. The tubes are arranged closely in chromatic order from largest to smallest, in a layout modelled on the traditional organ. It is played with a special beater, or by rubbing the open end of a tube directly with a finger to set it vibrating. The supporting structure may be a wooden or metal frame that holds and orders the tubes. The whole design emphasises the resonance of the glass in order to produce a clear, transparent sound.",
  "玻璃音管琴以摩擦一端開放的玻璃管發聲，也可敲擊或以特殊琴槌摩擦；多管緊密排列，能同時摩擦數管構成和聲。其音量較部分同族玻璃樂器更大，也較早期以玻璃杯排列發聲的樂器更具動態，原因在於發聲面較大。音域自G3至F6，可借葡萄酒杯延伸至D7。": "The verrophone sounds by rubbing glass tubes that are open at one end, and they can also be struck or rubbed with a special mallet; the tubes stand close together, so several can be rubbed at once to make harmony. Its volume is greater than that of some glass instruments in the same family, and it is more dynamic than the earlier instruments made from rows of drinking glasses, because the radiating surface is larger. Its range runs from G3 to F6, and can be extended to D7 with wine glasses.",
@@ -13,7 +23,6 @@
  "玻璃音管琴｜世界聲音": "Verrophone | World Sound",
  "西非": "West Africa",
  "達克索風琴": "Daxophone",
- "玻璃音管琴,Verrophone,鼓與打擊樂器,歐洲,樂器教學,世界樂器,樂器介紹": "Verrophone,Verrophone,Membranophones & percussion,Europe,instrument teaching,world instruments,instrument introduction",
- "濕手摩擦玻璃管口，也可用特殊槌摩擦或敲擊": "Rub the opening of the glass tube with wet hands, or use a special mallet to rub or tap it",
- "手指、特殊槌": "Fingers, special mallets"
+ "響板": "Castanets",
+ "馬林巴": "Marimba"
 }

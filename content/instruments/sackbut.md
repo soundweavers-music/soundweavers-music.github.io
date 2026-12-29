@@ -28,15 +28,23 @@ youtube_ids: RPw_4I6ayc4 XO4ciBWblx0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sackbut-history.webp" alt="薩克布特長號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 薩克布特是文藝復興與巴洛克時期長號的早期形式，由滑管號演變而來，以雙管滑管改變音高。滑管樂器最早記載可能見於一四二〇年代勃艮第；長號一詞比薩克布特早約二十年，德語稱呼更舊。薩克布特原為法語詞，在英國沿用至十八世紀沒落，十八世紀末復興後改以長號為主。十五至十九世紀形制變化不大，古典時期號口略寬；十八世紀中葉後號口加大、接管廢用、支撐改管狀，音色較強，適合十九世紀行進樂隊。最早雙管滑管證據見於一四八八至一四九三年羅馬濕壁畫。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sackbut-timbre.webp" alt="薩克布特長號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 薩克布特長號音色溫潤而柔和，帶有典雅的古典韻味。其音質不如現代長號明亮銳利，反而呈現溫暖、略帶沙啞的特質，整體偏向暗沉而富有歷史感。中音域表現力最強，低音渾厚有力，高音則相對收斂含蓄。由於管徑較小、喇叭口開度有限，其共鳴相對內斂，音波不若現代長號那般外放奔放。相比同期的銅管樂器，薩克布特長號音色更接近古代雙簧樂器的溫和感；與後世長號相較，則少了幾分光澤度與穿透力。這種獨特的音響特徵使其特別適合文藝復興時期的多聲部音樂，能營造出典雅內斂的合奏效果。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sackbut-material.webp" alt="薩克布特長號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 薩克布特長號主要採用黃銅製造管身與滑管，喇叭口同樣為黃銅材質。U形雙管滑管設計中，兩根平行的滑動管確保音準的穩定性。吹嘴（Mouthpiece）通常以銅或銀製成。木製配件可能出現於把手或支撐結構中。整體工藝展現文藝復興時期精細的金屬加工技術，管壁厚度與材質配方經過精心設計，以產生溫潤柔和的獨特音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sackbut-technique.webp" alt="薩克布特長號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

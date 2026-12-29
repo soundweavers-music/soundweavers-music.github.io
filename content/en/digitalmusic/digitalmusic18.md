@@ -236,3 +236,8 @@ Multiband compression is one of the most easily misused tools. It solves a lot o
 Multiband compression is a precision instrument in a professional's toolbox, not a Swiss army knife. Learning when not to use it matters as much as learning how to use it. When you really need it (steady low end, clean top end, transparent dynamic control), it will be your strongest ally.
 
 ![Key points: the right mindset for multiband compression](/assets/digitalmusic/en/kp-18-11.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch18-s11.webp" alt="Multiband Compression: Repairing Dynamics in Detail — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch18-s13.webp" alt="Multiband Compression: Repairing Dynamics in Detail — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

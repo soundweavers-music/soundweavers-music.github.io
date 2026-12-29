@@ -28,16 +28,24 @@ youtube_ids: lvC9bwByq1M mVSExx-5r6k
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bat-drum-history.webp" alt="巴塔鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴塔鼓源自約魯巴，約五百年前已存在，早期用於神祇、王權、祖先與政治。十九世紀奴隸貿易將其傳入古巴，約一八三〇年由約魯巴奴隸Añabi製作首批神聖巴塔鼓，成為盧庫米／桑特里亞儀式的重要樂器。一九三五年古巴廣播公開演出後，進入世俗音樂；一九五〇年代傳至波多黎各與美國。一九七〇年代與大樂隊結合，一九九〇年代與富吉音樂融合，也用於拉丁音樂、爵士與嘻哈。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bat-drum-timbre.webp" alt="巴塔鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴塔鼓為雙頭膜鳴樂器，鼓身呈沙漏形，兩端大小不同，鼓面以山羊皮固定於掏空木體。其聲音來自膜面振動，不同於搖鈴、葫蘆響器等搖奏樂器；在約魯巴與古巴桑特里亞儀式中，常與通巴多拉／康加鼓合奏，形成複節奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bat-drum-material.webp" alt="巴塔鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此鼓為雙面鼓，鼓身由整段木材鑿成，木材來自歐馬樹。鼓面使用山羊皮，以線索固定於中空木身；張力皮條為牛皮，傳統組裝不使用金屬零件。宗教儀式用的聖鼓另有傳統規定，僅使用未閹公鹿或公山羊皮，母山羊、公牛、母牛與綿羊皮被視為不適合。近代亦有以玻璃纖維、牛皮或合成膜等非傳統材料製作。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bat-drum-technique.webp" alt="巴塔鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時通常同時敲擊多面鼓，並搭配阿切雷（atchere）搖鈴，形成多節奏的托克（toque）。在盧庫米／桑特里亞宗教儀式中，傳統上只有受過阿尼亞（Añá）儀式的入門者才可觸碰或演奏聖鼓；儀式前鼓手需以奧米耶羅（omiero）淨身、祈禱，並暫時禁慾。世俗演奏則較少這些限制。

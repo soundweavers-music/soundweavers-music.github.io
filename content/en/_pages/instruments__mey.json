@@ -3,12 +3,17 @@
  "半音小號": "Chromatic trumpet",
  "和聲手風琴": "Harmoneon",
  "唇含雙簧片吹氣，手指開閉前後指孔": "Hold the double reeds in your lips and blow air, and open and close the front and rear finger holes with your fingers.",
+ "嗩吶篳": "Pi Chanai",
  "圖片：DudukFromJapan／CC0": "Image: DudukFromJapan / CC0",
  "小號": "Trumpet",
  "梅依管": "Mey",
  "梅依管,Mey,吹奏與氣息樂器,亞洲,樂器教學,世界樂器,樂器介紹": "Mey,Mey,Aerophones,Asia,instrument teaching,world instruments,instrument introduction",
  "梅依管,Mey,吹奏與氣息樂器,亞洲／中東,樂器教學,世界樂器,樂器介紹": "Mey, wind and breath instruments, Asia/Middle East, musical instrument teaching, world musical instruments, musical instrument introduction",
  "梅依管,Mey,吹奏與氣息樂器,全球／亞洲／中東／歐洲,樂器教學,世界樂器,樂器介紹": "Mey,Mey,Aerophones,worldwide / Asia / Middle East / Europe,instrument teaching,world instruments,instrument introduction",
+ "梅依管——教學與演奏水彩插圖": "Mey — Technique watercolor illustration",
+ "梅依管——樂器材質水彩插圖": "Mey — Materials watercolor illustration",
+ "梅依管——歷史背景水彩插圖": "Mey — History watercolor illustration",
+ "梅依管——音色描述水彩插圖": "Mey — Timbre watercolor illustration",
  "梅依管是一種雙簧氣鳴樂器，用於土耳其民間音樂。其主體呈圓柱形，以木製成，正面有七個指孔，背面有一個指孔，音域約一個八度；另有三種尺寸，由小到大音高遞減。演奏時透過簧片發聲，簧片末端裝有可上下移動的調音夾，用以調音並穩定音高。它與杜杜克、巴拉班近似，但歷史與地理背景不同。": "The mey is a double-reed aerophone used in Turkish folk music. Its body is cylindrical and made of wood, with seven fingerholes on the front and one on the back, and a range of about an octave; it also comes in three sizes, the pitch falling from the smallest to the largest. It sounds through a reed, at the end of which sits a tuning clip that can be moved up and down to tune the instrument and steady the pitch. It is close to the duduk and the balaban, but its history and geography differ.",
  "梅依管是土耳其民間音樂的雙簧氣鳴樂器，與 duduk、balaban 幾乎相同，差別在歷史與地理。歐亞多地有相似樂器，包括歐洲 aulos、douçaine，亞塞拜然、伊朗 balaban，維吾爾 balaman，喬治亞 duduki，亞美尼亞 duduk，日本 hichiriki，韓國 piri，中國 guanzi、houguan，柬埔寨 pey au。法默（1936）與皮肯（1975）認為 mait、monaulos、auloi 與梅依管有重大相似；希臘化埃及有 mait 或 monaulos，安納托利亞有 auloi，並見於陶瓶。": "The mey is a double-reed aerophone of Turkish folk music and is almost the same as the duduk and the balaban; the difference lies in history and geography. Similar instruments exist in many parts of Eurasia, including the European aulos and douçaine, the balaban of Azerbaijan and Iran, the Uyghur balaman, the Georgian duduki, the Armenian duduk, the Japanese hichiriki, the Korean piri, the Chinese guanzi and houguan, and the Cambodian pey au. Farmer (1936) and Picken (1975) hold that the mait, monaulos and auloi have major similarities with the mey; Hellenistic Egypt had the mait or monaulos, Anatolia had the auloi, and they appear on pottery.",
  "梅依管為氣鳴樂器，琴身呈圓柱形，以木材製成，常用李木、胡桃木、櫸木等較硬木材。發聲體為雙簧片。琴身另有調音夾，用以調整音高並穩定音準；不演奏時覆蓋簧片口端的保護蓋則為木製。": "The Meiyi Guan is an air-sounding musical instrument with a cylindrical body made of wood. Harder woods such as plum, walnut, and beech are commonly used. The sound emitter is a double reed. There is a tuning clamp on the body of the instrument to adjust the pitch and stabilize the intonation; the protective cover covering the mouth end of the reed when not playing is made of wood.",
@@ -18,5 +23,9 @@
  "梅依管音色獨特而具有穿透力，具備明亮卻不刺耳的特質。其音色溫潤而富有表現力，帶有輕微的鼻音共鳴感，使得整體音響具有溫暖的人文情感。音域寬廣，可涵蓋從低沈渾厚的低音域至清晰嘹亮的高音域。": "The mey has a distinctive, carrying timbre, bright without being harsh. Its tone is warm and expressive, with a slight nasal resonance that gives the whole sound a warm human feeling. Its range is wide, covering everything from a deep, full low register to a clear, ringing high one.",
  "梅依管｜世界聲音": "Mey | World Sound",
  "氣鳴｜412/422 簧鳴與自由簧／單簧雙簧": "Aerophone | 412/422 reed vibration and free reeds / single and double reeds",
- "蘇林笛": "Suling"
+ "管子": "Guanzi",
+ "蘇林笛": "Suling",
+ "觱篥": "Piri",
+ "越南雙簧管": "Kèn bầu",
+ "雙簧木管": "Double-reed woodwinds"
 }

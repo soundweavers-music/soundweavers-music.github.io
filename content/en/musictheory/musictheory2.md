@@ -48,6 +48,8 @@ Once the clef pins down what one line is, every other line and space can be work
 
 Next we meet the three keys modern music uses most: the treble clef, the bass clef and the alto clef.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch06-s01.webp" alt="Music&#x27;s Visual Code — the Origin and Evolution of the Clef — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 7: The Most Familiar View in Modern Music — the Treble Clef (G Clef)
 
 Stop a person in the street at random and ask them to draw a symbol for "music". Nine out of ten will draw a curling, elegant spiral. That symbol is the one we all know: the **treble clef**.
@@ -97,6 +99,8 @@ Which instruments and voices use the treble clef? Almost anything with a bright,
 **🎸 A special exception: the guitar (transposed notation)** Guitarists read from the treble clef too. But there is a small theoretical secret here: the guitar actually sounds much lower than a soprano or a violin. If guitar music were notated at its real pitch, the page would be full of ledger lines below the staff and very hard to read. To keep guitarists comfortable, the guitar's treble staff is a form of transposed notation: **what comes out of the instrument is a full octave lower than what the page says.** It shows how flexibly the notation system compromises in the name of human readability.
 
 ![Where the treble clef sits on the staff, its usual range and the instruments that use it](/assets/theory/en/treble-territory.svg)
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch07-s01.webp" alt="The Most Familiar View in Modern Music — the Treble Clef (G Clef) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 8: The Foundation of the Low Register — the Bass Clef (F Clef)
 
@@ -150,6 +154,8 @@ Common instruments that use the bass clef include:
 
 ![Where the bass clef sits on the staff, its usual range and the instruments that use it](/assets/theory/en/bass-territory.svg)
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch08-s01.webp" alt="The Foundation of the Low Register — the Bass Clef (F Clef) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 9: The Flexible Midpoint — the Alto Clef (C Clef) and the Grand Staff
 
 With the treble clef (G) holding the sky and the bass clef (F) holding the ground, the world of the staff looks complete. But there is a group of instruments stuck in the middle, neither high nor low, and they are in trouble.
@@ -195,6 +201,8 @@ Below the treble staff and above the bass staff there seems to be a gap. But dra
 * The bass clef's A (fifth line), one step up is B (the space above the staff), one ledger line further up is also middle C.
 
 So the treble staff and the bass staff are not two parallel universes. They are one continuous whole. Middle C is like an invisible bridge, stitching high and low perfectly together. When a pianist reads a grand staff, they are not reading two separate lines of music. They are reading one vast universe that pivots on middle C and extends without limit up and down.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch09-s01.webp" alt="The Flexible Midpoint — the Alto Clef (C Clef) and the Grand Staff — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 10: Pinning Down Every Note — Accidentals, Scientific Pitch and the Standard Pitch
 
@@ -254,3 +262,6 @@ To end this international disaster, in 1939 the International Federation of the 
 That is why, today, any tuner you buy shows "440" on its screen when you switch it on. It means that when you play A4, the string has to vibrate exactly 440 times a second. With this standard pitch, instrument makers, symphony orchestras and pop producers worldwide finally had a common reference to tune to. A piano built in New York and a violin built in Tokyo, both lined up at 440 Hz, can play together in perfect harmony.
 
 **🔍 The mystery legend of 432 Hz** You may have read online that A4 = 432 Hz is the "universe's natural frequency", that listening to it heals body and mind, and that 440 Hz is some kind of conspiracy. In fact, from the standpoint of science and music history, this is just a modern urban legend. The number (440 or 432) is based on the second, and the second is a unit humans invented to measure time; the universe itself has no concept of one second. So 432 Hz is not more "natural" than 440 Hz. That said, because 432 Hz is lower, it does sound slightly warmer and softer than 440 Hz. If you like the calm 432 Hz gives you, by all means enjoy it when you listen on your own. But in professional orchestras and recording studios, we still follow that great and practical international standard: A4 = 440 Hz.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch10-s01.webp" alt="Pinning Down Every Note — Accidentals, Scientific Pitch and the Standard Pitch — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

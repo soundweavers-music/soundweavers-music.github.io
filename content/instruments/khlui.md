@@ -28,16 +28,24 @@ youtube_ids: FwWw_uqyHHM fduvXYuIO2E
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khlui-history.webp" alt="克魯伊笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克魯伊笛為泰國豎吹氣鳴笛，起源於素可泰時期之前或期間（1238–1583）。1431至1488年在世的 Trailokkanat 王曾將傳統泰國樂器定出官方模型，使其獲正式認定。經多代修改，今存 khlui phīang aw、khlui lip、khlui ū 三種主要形式，另有若干變體；其與柬埔寨 khloy 相似。khlui lip 後來為配合 khlui phīang aw 在樂隊合奏中演奏而發展，C 調 khlui 亦為適應西方半音階而修改。因熱帶硬木稀缺，塑料亦用於較常規製作。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khlui-timbre.webp" alt="克魯伊笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克魯伊笛為豎吹氣鳴樂器，靠吹口木塞與方形孔發聲；指孔多等距排列，約將八度分為七個相近音級。中型克魯伊音域適中，音高較中央C高八度，傳統降B調略低於西洋標準。小型克魯伊音域最高、音色突出，大型克魯伊音域最低。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/khlui-material.webp" alt="克魯伊笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克魯伊笛琴身一般以竹製成，亦可用其他木材或塑料。吹口端裝有實心木塞（dak），其直徑與管身相近，側邊開方形孔發聲。因熱帶硬木較稀少，現代常見塑料製品以維持一般使用。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/khlui-technique.webp" alt="克魯伊笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克魯伊笛為垂直吹奏的氣鳴樂器。演奏時以垂直方式持笛，左手拇指負責按背面的指孔，其餘手指按正面七個指孔。吹口處有木塞，側邊有方形孔，吹奏時由此發聲；按孔開合可改變音高。初學重點在於掌握八個指孔的位置與指法，並維持穩定吹奏。

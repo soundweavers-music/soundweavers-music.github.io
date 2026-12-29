@@ -363,6 +363,8 @@ Riser 通常是一個持續升高的音色，搭配以下 automation：
 
 Automation 是 DAW 時代最強大的創作工具之一。它讓我們能夠在時間軸上「演奏」每一個參數，為音樂注入生命力、動態和情感。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch26-s12.webp" alt="Automation 自動化：描繪歌曲動態與情緒變化－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 從最基礎的音量 automation 開始練習，逐步延伸到 filter、pan、reverb、delay。每一次 automation 的加入，都讓你的音樂更貼近心中理想的樣貌。
 
 記住：最好的 automation 是聽眾不會察覺到的 automation——它讓音樂自然地起伏、呼吸、流動，而不是讓聽眾注意到「喔，這個 automation 好厲害」。就像電影配樂一樣，當你注意到配樂的存在時，表示它已經失敗了；當配樂完美地融入畫面時，那才是真正的成功。
@@ -376,5 +378,7 @@ Automation 是 DAW 時代最強大的創作工具之一。它讓我們能夠在�
 - [Wikipedia：Digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) —— 支撐第一節 DAW 以曲線圖形對音量、聲像等參數進行自動化的機制。
 - [Wikipedia：Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression) —— 支撐第一、二節壓縮器依門檻被動反應，與 automation 主動塑造段落動態的分工。
 - [Wikipedia：Audio mixing](https://en.wikipedia.org/wiki/Audio_mixing) —— 支撐音量、頻率、動態與聲像等混音參數皆可隨時間調整的整體框架。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch26-s13.webp" alt="Automation 自動化：描繪歌曲動態與情緒變化－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

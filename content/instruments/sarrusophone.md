@@ -28,15 +28,23 @@ Sarrusophone 最初為軍樂隊而製，用以取代雙簧管與低音管，適�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sarrusophone-history.webp" alt="薩魯管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1856年，法國製造商Gautrot取得專利並製造Sarrusophone，命名取自軍樂隊長Sarrus。它原為軍樂隊設計，取代雙簧管與低音管，供戶外行進。後來出現單簧片吹嘴，多用於低音與倍低音型號。指法近似薩克斯管，曾引發Sax專利訴訟，但法院以音色不同判其敗訴。20世紀初，倍低音型號在法國、義大利、西班牙常見；一戰後美國軍人注意到法國軍樂隊使用，約1921年起委託Conn製造，Sousa樂團也曾採用，但生產約至1930年代停止。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sarrusophone-timbre.webp" alt="薩魯管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 薩魯索風琴音色厚實且具有穿透力強的特徵，帶有溫暖而略顯蒼涼的質感。其雙簧發聲機制賦予樂器溫潤但不失剛勁的音色，在戶外行進演奏中能有效穿透環境噪音。音域寬廣，從低音到高音均能保持音質的一致性和投射力。由於採用錐形通道設計，共鳴腔室能有效放大聲波，使其音響明亮有力。相較於傳統雙簧管，薩魯索風琴音量更大、音色更厚重；相比大管，其高頻表現更突出。這種獨特的音響特徵使其特別適合軍樂隊及戶外編制，能在複雜的樂隊聲響中清晰凸顯。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sarrusophone-material.webp" alt="薩魯管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 薩魯索風琴採用黃銅或銅合金製造管體，確保音量穿透力與耐用性。雙簧片由蘆葦製成，提供特有的音色特徵。樂器內部採用精密的錐形通道設計以優化音響效果。按鍵機械裝置多採用鎳銀或白銅鍍層，便於快速反應與長期使用。墊片採用皮革或現代合成材料製成，確保氣密性。整體結構堅固，適應軍樂隊戶外行進表演的環境需求。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sarrusophone-technique.webp" alt="薩魯管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

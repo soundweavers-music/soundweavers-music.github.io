@@ -28,16 +28,24 @@ youtube_ids: 6KrYB9f9fsw oAaNSJ_XnxA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/amadinda-history.webp" alt="阿馬丁達木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿馬丁達木琴源自今烏干達布干達，屬木琴類。關於木琴起源，Nettl 提出約公元500年由東南亞傳入非洲，Roger Blench 則主張非洲獨立發展。阿馬丁達的形制有別於許多非洲木琴：以十二根調成五聲音階的木條構成，不用葫蘆共鳴器，也不產生蜂音；演奏常由三人進行，兩人相對以快速交錯技法同擊木條。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/amadinda-timbre.webp" alt="阿馬丁達木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿馬丁達以十二根木條構成五聲音階，每根木條發出一個定音。它不同於許多非洲木琴，沒有葫蘆共鳴器，也不產生蜂鳴音色；在管弦樂用法中，木琴比馬林巴音域較高、音色較乾。演奏音量與軟硬可隨琴棒材質調整，硬橡膠、壓克力等較明亮，中硬橡膠或紗線較柔和，木製琴棒則較輕柔。三人以交錯節奏快速演奏，使聲音短促而具節奏性。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/amadinda-material.webp" alt="阿馬丁達木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿馬丁達的發聲體為十二根調成五聲音階的木條。它沒有葫蘆共鳴器，也不產生其他非洲木琴常見的嗡嗡音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/amadinda-technique.webp" alt="阿馬丁達木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿馬丁達由十二根木鍵組成，調成五聲音階。演奏時以琴棒敲擊木鍵發聲，主要三人參與，其中兩人面對面坐，在同一組木鍵上以互扣技法快速交替敲擊。初學重點是先熟悉木鍵排列與五聲音階位置，再練習雙手穩定敲擊，最後配合另一人的節奏，維持快速而交錯的聲部。

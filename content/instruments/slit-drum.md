@@ -31,16 +31,24 @@ youtube_ids: e7zCUoTUHYQ AVZtyXJB-rI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/slit-drum-history.webp" alt="裂縫鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 裂縫鼓起源於非洲、太平洋島嶼和東南亞等地區，是人類最古老的打擊樂器之一。這種樂器於遠古時代就已出現，最初由當地民族利用天然木材或竹子製作，作為通訊、儀式和娛樂之用。在非洲傳統文化中，裂縫鼓常被用於傳遞長距離的訊息，因其獨特的音色能夠穿透叢林；在太平洋島嶼，它則與宗教儀式和社區活動密切相關。隨著殖民時期的文化交流，裂縫鼓逐漸傳播到世界各地。到了現代，這種樂器已被民族音樂學家廣泛研究，並在世界音樂表演中佔據重要地位，體現了不同文明的音樂智慧和文化認同。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/slit-drum-timbre.webp" alt="裂縫鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 裂縫鼓的聲音來自木或竹製空心腔體上裂縫邊緣的舌片受擊振動，整體樂器而非鼓膜發聲。不同區域或厚度的舌片可產生不同音高，多數樂器有一裂縫，亦有兩或三裂縫形成多片舌。兩端封閉的腔體作為共鳴箱，使聲音經開口傳出；腔體容積若與舌片音高匹配，發聲較有效率且音量較大。演奏時以棍或槌敲擊裂縫邊緣，音量受共鳴腔容積影響。與有鼓膜的真鼓不同，其音高分布來自舌片厚度與腔體設計，而非鼓膜振動。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/slit-drum-material.webp" alt="裂縫鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 裂縫鼓的琴身與發聲體主要為木或竹，通常由竹材或木料鑿刻、組合成近似封閉的中空共鳴腔，腔壁開一道或多道裂縫，裂縫周圍形成舌片作為發聲部位。萬那杜的類似樂器則以大型原木製成。敲擊時使用棍或槌。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/slit-drum-technique.webp" alt="裂縫鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 裂縫鼓屬體鳴樂器，Hornbostel–Sachs 編號 111.243。演奏時以鼓棒或槌敲擊裂縫邊緣，使整個空心木體或竹體振動；若裂縫切出舌片，不同面積或厚度的舌片會產生不同音高。閉合的兩端形成共鳴室，聲音由開口傳出，共鳴室大小與音高匹配時音量較有效率。初學可先確認裂縫或舌片位置，再以鼓棒接近邊緣敲擊，聆聽共鳴室傳出的聲音。

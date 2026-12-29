@@ -28,16 +28,24 @@ youtube_ids: opiMHTaUEaA 11rzoHgB6_k
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cymbal-history.webp" alt="銅鈸——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 銅鈸自古存在，亞美尼亞高原、拉爾薩、巴比倫、亞述、古埃及、古希臘與古羅馬均有浮雕或繪畫，聖經亦多見記載。西元三至四世紀或自中亞傳入中國。印度自古用於寺廟與佛教場所，恆河祭祀亦見大型銅鈸。約九七七年與一〇一〇年的波斯史詩多次提及銅鈸，用於戰爭喧聲與慶典，並稱印度銅鈸；阿舒拉儀式中，石擊後改以銅鈸等樂器。土耳其禁衛軍十四世紀前已用，十七世紀進入歐洲音樂，十八世紀中葉常見於軍樂與管弦樂，十九世紀後用途擴大。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cymbal-timbre.webp" alt="銅鈸——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 銅鈸為體鳴樂器，以薄圓盤相互撞擊或受敲擊發聲。多數銅鈸音高不確定，小型依早期設計者可有固定音；鈸心音高較高，薄鈸音調較低。尺寸越大通常音量越大、延音越長；較重者音量與穿透力較強，較薄者反應較快。音量與音色可由撞、擦、貼身制音或鼓棒敲擊控制。與同族相比，碎音鈸較薄、收束多，適合撞擊；疊音鈸與腳踏鈸較厚、收束少，較適合持續節奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cymbal-material.webp" alt="銅鈸——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 銅鈸的發聲體為薄圓盤，由各種銅合金製成。中心鑽孔，用以固定於支架或穿帶手持；懸吊方式可用皮帶或繩索，現代鼓組支架亦使用氈或其他阻尼布作為隔離材料。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cymbal-technique.webp" alt="銅鈸——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 銅鈸多成對使用，演奏者以穿過鈸心孔的帶子手持，或將單片懸掛於支架。基本發聲是兩片互擊，也可用鼓棒敲擊；初學先練習握持穩定，並用不同部位接觸：邊緣滑擦出嘶聲，互擊出撞擊聲，一片邊緣輕擊另一片鈸面出輕擊碎音，由鈸心向邊緣刮奏出刮聲，合攏悶住出悶音。制音可將鈸貼近身體，依譜面時值與音樂脈絡決定。需控制力度，從很輕到很響皆有用途。

@@ -28,15 +28,23 @@ youtube_ids: WDRJXD5W50s AldhF51cpsM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jinghu-history.webp" alt="京胡——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 京胡屬弦鳴樂器，源出中國，早期稱胡琴、二鼓子，由徽戲中的徽胡發展而來，現婺劇中的徽戲仍使用徽胡。清乾隆末年約1785年隨皮簧腔發展逐漸形成，因在京劇、漢劇中作主要伴奏而得名。早期京劇流行高調，琴桿縮短、琴筒縮小，有的蒙蟒皮並用軟弓；19世紀後出現硬弓，發音更剛勁嘹亮。20世紀初京劇演員講究行腔圓潤、不斷降低音高，琴桿與琴筒隨之加長。1930年前後京劇空前繁榮，北京樂器店多改牌匾為胡琴鋪，名琴師亦招聘工人製作銷售。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/jinghu-timbre.webp" alt="京胡——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 京胡音色清脆而嘹亮，具有明亮銳利的音質特徵，穿透力強。其音域主要集中在中高音區，能夠演奏多種複雜的旋律線條。琴筒採用蛇皮或蟒皮蒙製，配合竹製琴杆的共鳴設計，使其具有獨特的共鳴方式——琴杆在琴筒中的開孔設計形成復共鳴結構，增強了音色的色彩感和穿透力。與笛子相比，京胡音色更為深厚而溫暖；與二胡相較，京胡的聲音更加尖銳高亢，少了幾分柔和。這一特質使其成為京劇伴奏中的主導樂器，能夠有效地與唱腔相融合，同時保持獨立的表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jinghu-material.webp" alt="京胡——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 京胡屬弦鳴樂器，發聲靠弓毛摩擦兩弦，經竹製琴筒與蛇皮膜傳導。琴身主要用竹，琴桿與琴筒以紫竹、白竹或染竹製成；琴筒一端蒙蛇皮，早期亦有蒙蟒皮者。琴橋為竹製。弦早期為絲，現代多用鋼或尼龍。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/jinghu-technique.webp" alt="京胡——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

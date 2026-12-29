@@ -28,17 +28,25 @@ youtube_ids: EdOXkTEDJRw 6TBStHlDx4Y
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dizi-history.webp" alt="笛子——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 考古資料顯示，中國簡單橫吹笛已有九千餘年，賈湖遺址出土公元前七千至五千年骨笛，具五至八孔，可奏約一個八度。今制笛子約起於公元前五世紀，公元前二世紀有竹笛。笛子原無笛膜，可能因覆蓋多餘孔洞而音色更清脆，後以蘆葦膜普遍使用。按孔原等距，為調整半音而改變孔距；一九二〇年代鄭覲文加入銅製接頭以便微調音高，二十世紀中葉又改按孔以適應等程律。一九三〇年代出現十一孔新笛。唐代尺八後傳日本，現代進入民族樂團與獨奏曲目。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dizi-timbre.webp" alt="笛子——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 笛子屬氣鳴橫吹樂器，吹氣切過吹孔邊棱後，部分氣流進入管內，使空氣柱依管腔直徑與長度共鳴而產生音高。其音色關鍵在吹孔與指孔之間的膜孔：貼上笛膜後，共鳴更明亮、音量更大，並加入泛音，形成帶鼻音的振動感。音域約兩個四分之一八度。與無膜孔的新笛、簫或口笛相比，笛子因笛膜而音色較尖亮；不同管徑與長度的梆笛、曲笛則分別呈現高亢或圓潤的音調。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dizi-material.webp" alt="笛子——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 笛子琴身多以竹製成，主要用苦竹與紫竹，近來亦見湘妃竹；北方常見紫竹或紫色竹，蘇州、杭州一帶多用白竹，南方潮州等地則用細輕、色淺的竹。另有以其他木材或石製作者，玉笛多供收藏或講求外觀者使用，但共鳴反應不如竹。發聲不靠簧片，而靠氣流切過吹孔邊稜與管內空氣柱共鳴；膜孔貼笛膜，可用竹膜、腸衣膜或蘆葦膜，現多採蘆葦膜。近現代為調整音高，曾以銅製接頭連接兩段竹管。製作工序涉及上漆與纏線。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dizi-technique.webp" alt="笛子——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 笛子是中國傳統吹管樂器，以竹子製成，音色清脆明亮。
 

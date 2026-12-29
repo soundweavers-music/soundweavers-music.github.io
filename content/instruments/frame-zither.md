@@ -28,16 +28,24 @@ youtube_ids: 1ox3M9fqpZU w9mxS6DBZIg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-zither-history.webp" alt="框式箏——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 在樂器分類中，框式箏指弦張於開放框架而無內建共鳴器的弦鳴樂器。其較明確的發展與傳播見於非洲：利比里亞克魯人有三角形框式箏，並見於獅子山與幾內亞；蘇丹努巴婦女以木條彎成圓框，單弦繞數圈，置於葫蘆上共鳴。中世紀歐洲插圖曾見類似形象，但因不清而難以確定為框式箏、豎琴或詩琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-zither-timbre.webp" alt="框式箏——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 框式箏的弦張於開放框上，本身不一定有內建共鳴箱；演奏者可附加葫蘆或陶罐共鳴。非洲三角式將共鳴器開口貼胸或腹，圓框式置於葫蘆上，使弦振動經共鳴器放大。與豎琴不同，豎琴的弦連至嵌入框端的共鳴板；與詩篇琴不同，詩篇琴弦後有平行板作共鳴箱。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-zither-material.webp" alt="框式箏——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 框式箏的琴身以木製框架為主，非洲三角形形式用三根木臂構成，圓形形式則將木棍彎成圓箍。共鳴部件多用切開的葫蘆，或將樂器置於葫蘆上；也可附或放入陶罐作共鳴器。發聲體為跨於框架上的弦。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/frame-zither-technique.webp" alt="框式箏——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時可將共鳴器開口貼在胸部或腹部，使樂器保持在手臂可及範圍內。圓形框式箏則置於葫蘆上，以葫蘆提供共鳴。基本操作順序為：以三臂或圓框張弦，必要時使用葫蘆或陶罐作為共鳴器，再依上述方式持琴演奏。

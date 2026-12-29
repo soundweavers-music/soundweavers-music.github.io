@@ -29,16 +29,24 @@ Luntang的聆聽示範可從其使用場合理解：在馬京達瑙社群中，�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/luntang-history.webp" alt="Luntang（暫譯）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此樂器見於菲律賓馬京達瑙人與雅坎人，前者稱 luntang，後者稱 kwintangan kayo。早期馬京達瑙人曾以之長距離通訊，後亦用於自我娛樂，讓農民守田時保持清醒並驅趕鳥類。雅坎人則將其用途擴展至兩性社交互動，顯示同一樂器在不同族群中的功能轉變。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/luntang-timbre.webp" alt="Luntang（暫譯）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Luntang 屬體鳴樂器，以敲擊五根水平圓柱原木邊緣發聲，原木依音高升序排列，形成由低到高的五音。其發聲原理來自原木受擊振動，聲音由原木產生。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/luntang-material.webp" alt="Luntang（暫譯）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為五根水平排列的圓柱形木條，依音高由低到高懸掛，材質為木質原木。此樂器屬體鳴，發聲靠敲擊木條邊緣。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/luntang-technique.webp" alt="Luntang（暫譯）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者面向五根水平原木，依音高由低到高排列的位置操作。發聲時以敲擊原木邊緣產生聲音，初學可先熟悉每根原木的音高順序與敲擊位置。演奏可一人獨奏，也可兩人分站兩側配合。教學重點為排列、敲擊邊緣與獨奏或雙人演奏的基本操作。

@@ -36,6 +36,8 @@ The last point is about control: how do you know how far off you are? Through he
 
 **Walking.** Most steps are the same length; occasionally one is quicker, one is slower, and that is how other people notice you are walking rather than moving. You don't measure every step, but you don't walk into a wall either — because you have a line in your head. Groove is that line still being there while the steps vary.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch35-s04.webp" alt="Groove in Pop Music: Getting Off the Metronome and Feeling the Tiny Timing Differences — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Throwing a pass.** You have to get the ball to a teammate who is about to hit the next strong beat. Throw too late and he can't reach it; throw too early and he isn't there yet. The best pass leaves your hand slightly early and arrives exactly as he gets there. Singing ahead is that pass: you are not running wild, you have set off early and you get caught on the beat.
 
 **Following a car.** Following a car is not locking the accelerator; it is constant small adjustment. The car in front slows so you ease off, it speeds up so you close the gap, and you stay inside that distance the whole time. The borrow-and-repay of groove is the same: you drift out, then come back.
@@ -99,3 +101,5 @@ Next chapter takes pushing and laying back apart: which emotion should come earl
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Singing control depends on hearing and on body sensation at the same time; with headphones on, or the backing too loud, the two interfere with each other. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* When the external feedback is too loud, pitch accuracy actually gets worse — so when you practise groove, the volume of the backing is itself a variable. [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/).
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* Hear it inside first and it comes out in tune; the sense of the beat is the same ability to imagine ahead. [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch35-s07.webp" alt="Groove in Pop Music: Getting Off the Metronome and Feeling the Tiny Timing Differences — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

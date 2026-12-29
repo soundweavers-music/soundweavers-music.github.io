@@ -28,16 +28,24 @@ youtube_ids: 7sYsxcdTcXY EgxdJrice1Q
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/metallophone-history.webp" alt="鐵琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鐵琴類樂器在亞洲音樂中已有數千年使用歷史，巴厘島與爪哇甘美蘭合奏中的 gendèr、gangsa、saron 多為單排金屬音條，調音採用佩洛格或斯倫德羅音階。西洋鐘琴與顫音琴則為兩排音條，仿鋼琴鍵盤並採半音調音。二十世紀以來，「鐵琴」一詞有時專指懸於共鳴箱上的單排金屬音條；自然音調音者常見於學校，Carl Orff 在《Schulwerk》等作品中使用，微分音調音者則見於 Iannis Xenakis的《Pléïades》與 Harry Partch 音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/metallophone-timbre.webp" alt="鐵琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鐵琴的發聲體為金屬條、管、棒、碗或板，而非金屬弦；通常以琴槌敲擊，亦可經摩擦、鍵盤動作或其他方法啟動。其音高依樂器而異：甘美蘭用單排金屬條，調為佩洛格或斯連德羅音階；西方鐘琴與顫音琴用兩排金屬條，模仿鋼琴鍵盤並調為半音階；教學用者常調自然音階，另有微分音調音。與同族樂器的差異主要在金屬發聲體、排數與調音系統。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/metallophone-material.webp" alt="鐵琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為金屬，形式包括調音金屬條、管、棒、碗或板；其發聲方式多由琴槌敲擊，也可經摩擦、鍵盤動作或其他手段驅動。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/metallophone-technique.webp" alt="鐵琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 教學時先確認樂器為金屬發聲體，常見形式為懸於共鳴箱上的單排或多排金屬音條。初學者以琴槌敲擊音條發聲，依調音選擇自然音階或微分音配置；若為鍵盤式金屬琴，則以按鍵啟動擊發機構。基本操作順序為固定樂器、選定音高、以穩定力度敲擊，再依曲目調整槌頭與觸擊位置。

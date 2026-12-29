@@ -28,16 +28,24 @@ Ikembe（鐵舌琴）是舌簧琴群的體鳴樂器，常見於盧安達、蒲�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ikembe-history.webp" alt="鐵舌琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 其名稱在東非、中非與南部非洲多地出現，常見於盧安達、蒲隆地與剛果；各地有 likembe、lulimba、karimba、kalimba等變體。Osborne 引 A.M. Jones 研究，指出斯瓦希里語 imba（歌）為詞根，ka（小）可構成「小歌之母」之意。名稱分布反映斯瓦希里語作為貿易語言與班圖語系接觸。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ikembe-timbre.webp" alt="鐵舌琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鐵舌琴屬體鳴樂器，由數片鐵簧固定於長方形木製共鳴箱，聲音來自鐵簧與共鳴箱的結合。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ikembe-material.webp" alt="鐵舌琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鐵舌琴的發聲體為數片鐵製簧片，固定於長方形木製共鳴箱上。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ikembe-technique.webp" alt="鐵舌琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Ikembe的演奏方式可從構造推知：先持穩長方形木製共鳴箱，使數片鐵舌片露出且不被遮擋；再使鐵舌片振動發聲。初學時宜先熟悉各片鐵舌片的位置，練習讓單片舌片清楚振動，並確認共鳴箱持握穩定。

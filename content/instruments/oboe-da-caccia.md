@@ -28,15 +28,23 @@ youtube_ids: 2g20gceMIqQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-da-caccia-history.webp" alt="狩獵雙簧管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 狩獵雙簧管為氣鳴樂器，主要見於歐洲巴洛克時期。其起源可能與萊比錫的艾興托普夫有關；1722年法施為采爾布斯特宮廷訂購「Waldhautbois」，為最早有日期記載。1723年起，巴哈大量使用，常成對出現；法施、格勞普納、費蘭迪尼亦有作品。晚期巴洛克後失用，20世紀本真演奏復興；1970年代因巴哈康塔塔全集錄音計畫，卡普發現兩支艾興托普夫舊器，海爾佩林據以複製，1973年末用於哈農庫特《聖誕神劇》錄音。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-da-caccia-timbre.webp" alt="狩獵雙簧管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 狩獵雙簧管音色溫潤深沉，帶有獨特的蒼涼感，較標準雙簧管更具滄桑質感。其音域低於雙簧管五度，在中低音區表現力豐富，低音區尤其飽滿厚實，高音區則保留雙簧管特有的穿透力。彎曲的管身與黃銅喇叭口設計使其共鳴特殊，音量相對溫和，具有內斂的品質。與英國管相比，狩獵雙簧管音色更明亮靈動；與雙簧管相較，則顯得更為沉著厚重。其獨特的音響特徵使其在巴洛克樂隊中能營造神祕、野性的氛圍，特別適合表現狩獵、田園等主題的音樂。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-da-caccia-material.webp" alt="狩獵雙簧管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 狩獵雙簧管琴身為木製，外覆皮革，末端接大型木製喇叭口；艾興托普夫所製樂器則使用黃銅喇叭口。發聲體為雙簧片。樂器通常裝有兩個黃銅鍵，其中一個在左手側加倍；另有成對指孔。製作時先在車床加工管身與外形，再鋸切側面、蒸汽彎曲，內側黏貼條狀部件固定，縫隙填補後以皮革包覆彎曲段。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-da-caccia-technique.webp" alt="狩獵雙簧管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

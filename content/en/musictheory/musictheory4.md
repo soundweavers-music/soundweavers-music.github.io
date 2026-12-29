@@ -66,6 +66,8 @@ Sit at a piano (or any keyboard app), start from middle C, and press each white 
 
 For example, when you reach G, you say "5th, seven semitones." When you reach B, you say "7th, eleven semitones." Do this exercise for ten minutes, and everything later about scales and chords will be much easier.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch16-s01.webp" alt="The Distance Between Notes — Degrees and Semitones — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 17: Interval Quality — Major, Minor, Perfect, Augmented, Diminished
 
 In the last chapter we found that the same size can have two distances. This chapter makes those “two” clear, and also adds the other two rare but important versions.
@@ -134,6 +136,8 @@ Starting from C, add quality to the “size and semitones” table from the last
 
 Then change the starting point and do it again from D. You will find that intervals on the white keys are not symmetrical—D to F is a minor third, and D to F♯ is a major third. This asymmetry is exactly the starting point for the next stage: “why do we need key signatures?”
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch17-s01.webp" alt="Interval Quality — Major, Minor, Perfect, Augmented, Diminished — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 18: Interval Inversion, Consonance, and Aural Recognition
 
 You can now calculate degrees and judge quality. This chapter turns intervals over, puts them in your ear, and explains a problem that troubles many people: why do some intervals sound comfortable, while others make you want to escape?
@@ -192,3 +196,6 @@ You can expand this list without limit. Every time you find a song that begins w
 **Try it** — click and it makes sound right in the browser; nothing to install:
 
 <div class="cw" data-cw="interval" data-json='{"pool":[2,3,4,5,7,9,12],"root":60}'></div>
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch18-s01.webp" alt="Interval Inversion, Consonance, and Aural Recognition — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

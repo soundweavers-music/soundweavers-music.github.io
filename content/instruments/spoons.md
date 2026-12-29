@@ -30,17 +30,25 @@ youtube_ids: _nLmM9kcBKs OOXB7348RPk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/spoons-history.webp" alt="湯匙樂器——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 湯匙樂器由日常餐具轉為體鳴樂器，以兩匙互擊發聲，與拍板相關。其使用散見歐洲與北美民間音樂：俄羅斯至少18世紀已用三匙以上木匙，後見於民間表演與管弦樂團；希臘稱koutalakia（小湯匙），舞者擊節伴奏，曾流行於安納托利亞希臘人；土耳其與烏茲別克稱kaşıklar，常見黃楊木製與不同持法。英國、美國與加拿大民間音樂中，湯匙伴奏小提琴，並與水罐樂團、痙攣樂團、吟遊表演相關，魁北克、阿卡迪亞、紐芬蘭與梅蒂人文化均有使用。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/spoons-timbre.webp" alt="湯匙樂器——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 湯匙樂器具有清脆明亮的音色，節奏感強烈而富有生氣。其音色質感輕盈透亮，帶有金屬特有的冷冽光澤，敲擊時能發出清晰的「叮噹」聲響。音域相對較高且集中，不具備寬闊的音高變化，但節奏層次豐富。
 
 共鳴方式依賴於湯匙本身的體鳴，通過直接敲擊金屬產生振動。相較於鐘琴的溫潤悠長，湯匙音色更加刺激爽朗；與木魚相比則顯得更加金屬質感。它的音響特徵具有原始質樸的民間風格，常見於愛爾蘭民謠和鄉村音樂中。湯匙樂器雖然音域受限，卻因其獨特的節奏表現力和親切感，成為重要的民族打擊樂器。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/spoons-material.webp" alt="湯匙樂器——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Spoons 屬體鳴樂器，發聲體為湯匙本身。俄羅斯民間音樂常用三把以上木製湯匙，土耳其與烏茲別克傳統中黃楊木製 kaşıklar 特別受青睞。美國民間音樂除一般餐具外，也有把手相連的湯匙由樂器供應商販售。希臘 koutalakia 多有雕刻或彩繪。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/spoons-technique.webp" alt="湯匙樂器——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 基本操作為取兩把湯匙，以匙面互相敲擊發聲。初學可採火鉗式：兩匙凹面朝外，食指置於匙柄之間使其留有間隙，再以匙面敲擊膝蓋或手掌。另一種沙拉匙式將一匙置於小指、無名指與中指間，另一匙置於無名指、拇指與食指間，以無名指為軸旋轉，並用中指與拇指收攏使凸面相擊。響板式則每手持兩匙，一匙凹面貼掌、拇指壓住，另一匙以無名指與中指夾持，靠中指與無名指握緊使凸面相擊。發聲重點在控制間隙、敲擊面與力度，不同敲擊部位可產生不同節奏與音色。

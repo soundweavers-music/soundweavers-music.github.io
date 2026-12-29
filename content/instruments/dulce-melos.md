@@ -24,16 +24,24 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1440_Dulce_Melos
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dulce-melos-history.webp" alt="甜蜜琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 甜蜜琴是中世紀歐洲早期鍵盤樂器，被視為鋼琴可能祖先。文獻記載可追溯至1440年亨利-阿爾諾·德·茲沃勒作品。1844年博泰·德·圖爾蒙出版《中世紀樂器論》，研究一份十五世紀拉丁手稿，描述此類鍵盤擊弦樂器。其發展與鋼琴前身相關。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dulce-melos-timbre.webp" alt="甜蜜琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 甜蜜琴的聲音由鍵盤驅動槌擊弦產生。它有十二對弦，每對弦分成三段，形成三十六音的完整半音階八度配置；每個音經琴橋分成兩個更高八度。它被描述為類似擊弦揚琴的齊特琴，但不同於直接以槌擊弦，其槌由鍵盤驅動。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dulce-melos-material.webp" alt="甜蜜琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 甜蜜琴的琴體採用精選木材製作，通常以雲杉或其他共鳴木製成音箱，以增強音響效果。琴弦由金屬製成，可能使用黃銅或鋼鐵合金，共十二對琴弦。琴槌以硬木或包裹皮革製成，用於敲擊琴弦以產生聲音。琴橋採用堅硬木材製造，精確分段比例為4:2:1，確保音高的準確性與色度音階的完整性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dulce-melos-technique.webp" alt="甜蜜琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指按下琴鍵，鍵端槌隨之敲擊對應弦而發聲。初學先認識十二對弦及其分成三段的排列，理解每個音由琴橋分出更高八度，形成三十六音的半音音域。練習時可先單鍵觸發，確認按鍵與槌擊弦的對應，再逐步連接相鄰音。

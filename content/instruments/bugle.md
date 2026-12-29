@@ -28,16 +28,24 @@ youtube_ids: McCDWYgVyps xthG9jwwTzo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bugle-history.webp" alt="軍號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 軍號一詞源自法語與拉丁語，本指牛角號。西羅馬帝國崩潰後，歐洲多見彎曲號角；直管金屬號則中東與中亞保留，十字軍東征後傳回歐洲。15世紀出現彎管號，18世紀德國半圓號，1758年漢諾威輕步兵使用，後傳入英國成為軍號。19世紀出現鍵號，1811年英國取得肯特號專利，1850年前後多被短號取代；19世紀中葉後軍號普遍加裝活塞閥。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bugle-timbre.webp" alt="軍號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 軍號為構造單純的銅管號角，管身呈寬圓錐形，沒有按鍵或調節音高裝置，音高完全由吹奏者的氣流與口型控制，因此只能發出泛音列中的音。標準軍號號令通常使用五音的「軍號音階」，訓練有素者可吹出較廣音階。與常被誤認為有閥軍號的短號相比，短號源自管徑較窄的郵號與獵號；十八世紀騎兵所用早期小號則漸縮較緩、喇叭口較小，近距離較易聽見，遠距離傳播力較弱。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bugle-material.webp" alt="軍號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 軍號屬銅管樂器，現代形制以金屬管製成，通常無按鍵或調節音高裝置。早期歐洲號角類樂器多用牛角或其他動物角、貝殼、掏空象牙等天然材料；另有以黃銅或銀製成的直管金屬號。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bugle-technique.webp" alt="軍號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 軍號沒有按鍵或調節音高的裝置，演奏者須以嘴唇振動發聲，並靠改變氣流與口風來控制音高。初學時應先練習吹出泛音列中的有限音，也就是「軍號音階」，再逐步擴展音域。因音高完全來自吹奏者的氣流與口風控制，基本操作順序為：穩定吹氣、調整嘴唇振動、在泛音列中選擇目標音。

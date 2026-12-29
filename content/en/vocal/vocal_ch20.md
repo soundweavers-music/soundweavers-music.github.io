@@ -26,6 +26,8 @@ Others confuse relaxed with slack. What should relax is the outside of the laryn
 
 When the vocal folds vibrate, the two edges come together, the airflow pushes them apart, and they spring back, over and over. Closure means how far those two edges come together.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch20-s03.webp" alt="The Golden Ratio of Vocal Fold Closure: Targeted Fixes for Leakage and Cracking — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Too loose, and a wide gap stays in the middle: a lot of air is lost, the sound has a high proportion of breath and little core, and that is leakage. The cost is efficiency. The airflow is large, the lines you can sing are short, and over time the mucosa dries out.
 
 Too tight, and the airflow is held back: it takes higher subglottal pressure to push the folds open, the sound turns hard and sharp, and the throat tires easily. The impact energy concentrates on the edges, and over time they fatigue. So squeezing is not "more effort, therefore better"; it is more cost for the same volume.
@@ -39,6 +41,8 @@ Two tools are worth knowing. Semi-occluded exercises (a straw, a lip trill, humm
 ## An analogy
 
 **A pair of swing doors.** With too wide a gap the wind pours in, you are cold, and the two leaves never slap together to make a sound. Close them too tightly and you need your whole body weight to push them open, and the hinges wear out fast. The middle state is: the leaves touch, but one push opens them. Vocal fold closure is that touching.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch20-s04.webp" alt="The Golden Ratio of Vocal Fold Closure: Targeted Fixes for Leakage and Cracking — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **The washer in a tap.** An old washer drips: that is leakage, water (air) used up with nothing to show for it. Wind the tap shut as hard as you can and it stops for now, but the washer is crushed and next time it is harder to close: that is squeezing. The fix is a washer that fits, not more force.
 

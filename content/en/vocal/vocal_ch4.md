@@ -36,6 +36,8 @@ There is one more way to save effort: do the "oo", or the long tone, through a s
 
 **One long line of paint.** Draw a long stroke with a watercolour brush. Too heavy at the start and the paint piles up while the rest runs dry; a wobble in the hand and the line goes furry. What you want is a steady hand, not more paint. Where it breaks: a bad drawing can be done again, but an uncomfortable voice has to rest, so err on the quiet side and the short side.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch04-s04.webp" alt="Steady Breath Control (Tissue-Blow Training, Long Tones and Distributing the Air Through the Dynamics) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Watering plants.** Tip a whole bucket over from the rim and it drills a hole in the soil and all the water runs off. Walk round with a watering can instead and every inch of soil gets some. Same bucket, different distribution.
 
 **A slope, not a staircase.** A crescendo should feel like pushing a cart up a ramp, all the way. Controlling volume with the throat is taking the stairs, one step at a time, and it sounds like "clunk, clunk".
@@ -105,3 +107,5 @@ Next chapter takes on resonance. With the airflow steady, the next job is lettin
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why a long tone through a straw, or with the mouth half closed, costs less effort: the extra resistance behind the mouth lets the vocal folds vibrate at lower pressure. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers use different trunk strategies. What matters is steady delivery, not looking like someone in particular. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* Advice on drinking water and resting the voice during long stretches of use: with this much airflow practice, care matters more than pushing. [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch04-s07.webp" alt="Steady Breath Control (Tissue-Blow Training, Long Tones and Distributing the Air Through the Dynamics) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

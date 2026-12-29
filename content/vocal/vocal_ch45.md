@@ -40,6 +40,8 @@
 
 **打光與補光。** 主唱是主燈，和聲是補光。補光不會比主燈亮，它做的事是把陰影填掉，讓主燈看起來更立體。你把補光開到跟主燈一樣強，畫面就平了，誰都看不出輪廓。對回機制：填掉的是頻率上的凹陷與動態上的空隙，不是音量。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch45-s04.webp" alt="錄音室實戰 (三)：為和聲編排與錄製打下基礎－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **兩層油漆。** 第一層要把牆蓋住，第二層只是均勻。第二層如果刷得跟第一層一樣厚，會流下來。和聲就是那一層薄薄的、均勻的第二層。
 
 **兩把幾乎同速的電風扇。** 兩把風扇轉速幾乎一樣時，你會聽到「嗡——嗡——」規律的起伏，那是拍頻。疊兩次人聲也一樣：差一點點會融合，差太多就變成兩個聲音在打架。比喻失真在於：風扇的拍頻是固定頻率，人聲的差異每次都不一樣，所以每一軌聽起來都略有不同。
@@ -80,3 +82,5 @@
 - **Nix, J., Perna, N., & James, K. (2016).** Vibrato Rate and Extent in College Music Majors: A Multicenter Study. *Journal of Voice.* [PMID 26564579](https://pubmed.ncbi.nlm.nih.gov/26564579/)。一般歌唱者的顫音速率大約落在每秒五到七次；這是人聲疊起來容易融合的生理背景。
 - **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/)。belt 與中性唱法在聲壓、氣壓和共振峰策略上不同；和聲要的是後者那一側的參數。
 - **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/)。胸聲、混聲、假聲在聲學參數上可區分，但界線是連續的——和聲常常落在中間那一段。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch45-s07.webp" alt="錄音室實戰 (三)：為和聲編排與錄製打下基礎－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

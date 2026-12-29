@@ -24,6 +24,8 @@ Others assume unclear singing means a tongue that is not nimble enough. Most of 
 
 Most consonants are unvoiced. In P, T and K the airflow is briefly blocked by the lips, the tip of the tongue or the back of the tongue; these are plosives. In S the airflow is not blocked but forced through a narrow gap in the teeth, making friction noise; this is a fricative. With all of these the vocal folds stop vibrating for a moment. If every consonant is heavy and long, the folds have to restart over and over, and of course the throat gets tired.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s03.webp" alt="The Acoustics of Vowels and Consonants: Making Diction Part of the Groove — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Vowels are the opposite. On "ah", "ee" and "oo" the vocal folds vibrate continuously and the air flows straight through, and that is the line the listener actually hears. The real difference between vowels is where the formants sit: change the shape of the mouth and pharynx and the amplified frequencies change with it (Vurma, 2022). So changing vowel means changing vocal tract shape, not swapping in another "resonance chamber" (Aura et al., 2022).
 
 Consonants have one more job: they decide where the beat lands. Let the lips or the tongue tip touch the position first, and save the moment of actual sound for the vowel, and the line gains spring. This is not jumping the beat; it is separating "contact" from "sound".
@@ -35,6 +37,8 @@ Where you place the diction also affects pitch. On the same note, the more the m
 ## An analogy
 
 **A drum and a long tone.** The drum hit decides where the beat falls; the long tone decides what colour the music is. A drum is over the moment it is struck, while a string can be drawn out indefinitely. Your mouth has only one set of organs, so it is not a division of labour but a proportion: the consonant is the instant the drumhead is hit, the vowel is the ring afterwards. Where it breaks down: the drum and the long tone are two instruments, while your mouth has only one set.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s04.webp" alt="The Acoustics of Vowels and Consonants: Making Diction Part of the Groove — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Stamping a seal.** A consonant is the moment the seal touches the paper, and the vowel is the ink it prints. You do not need to press the seal into the desk; touch and lift gives the cleanest image. Press too long and the paper tears, and that is a sore throat.
 
@@ -49,6 +53,8 @@ Where you place the diction also affects pitch. On the same note, the more the m
 1. Turn the voice off and use only air on "P, T, K, S".
 2. Lips, tongue tip and back of the tongue are drumsticks: touch and bounce off at once, and do not drag them into "puh" and "tuh".
 3. Ten times.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s05.webp" alt="The Acoustics of Vowels and Consonants: Making Diction Part of the Groove — Try it now (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 What you should feel: the centre of the lips, the front edge of the tongue and the back of the tongue are moving, while the jaw barely moves at all. If you get it wrong: if the jaw opens and closes along with them, the throat will tighten quickly. Stop, hold the jaw still with your hand, and move only the lips.
 
@@ -101,3 +107,5 @@ The next chapter takes the movements of the mouth apart in finer detail: when it
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* Adjusting vocal tract resonance is a real action, visible in the spectrum and in the volume; changing vowel means changing that set of adjustments. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* What the endoscope shows as "resonance placement" is a change of vocal tract shape, not sound getting into some cavity. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why semi-occluded work (humming, lip trills) helps you keep a continuous airstream: resistance behind the mouth lets the vocal folds work at lower pressure. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch33-s07.webp" alt="The Acoustics of Vowels and Consonants: Making Diction Part of the Groove — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -28,16 +28,24 @@ youtube_ids: 64SeqxJeZL8 xSVP06mbVaE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/egg-shaker-history.webp" alt="蛋形沙鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蛋形沙鈴又稱 ganzá，屬手持打擊樂器，發聲分類為體鳴樂器。它為拉丁美洲樂器，因造價低廉、演奏相對簡單而容易取得。其發展脈絡主要與拉丁美洲打擊樂傳統相關，並可與馬鈴沙鈴等樂器並用，亦見於森巴團體與瑪麗亞奇樂團等編制。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/egg-shaker-timbre.webp" alt="蛋形沙鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 蛋形沙鈴的聲音來自容器內種子或珠子相互碰撞，並撞擊內壁所產生的短促打擊聲。上下搖動可形成較快的打擊線條，左右搖動則產生略為不同的音色；將它緊握在手掌中，再邊搖邊開掌，可出現其他打擊樂器難以做出的迴旋聲。其發聲原理與沙鈴相近，同屬搖奏體鳴樂器，但外殼呈卵形或蛋形。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/egg-shaker-material.webp" alt="蛋形沙鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蛋形沙鈴的琴身通常以塑膠模製成，外形呈卵形，由兩半組合成容器；發聲體為裝入其中的金屬珠或種子，搖動時彼此碰撞並撞擊內壁發聲；種子與塑膠均屬廉價材料，使造價得以低廉。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/egg-shaker-technique.webp" alt="蛋形沙鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏蛋形沙鈴時，以手握持蛋形外殼，內部裝有種子或金屬珠等鬆散物。發聲靠搖動使內容物互相碰撞，並撞擊容器內壁。初學可先上下搖動，取得較快速的打擊線條；再左右搖動，聽出聲音差異。進階操作可將沙鈴緊握於掌心，同時上下搖動並打開手掌，產生迴旋聲。

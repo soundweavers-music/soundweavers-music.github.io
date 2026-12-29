@@ -28,16 +28,24 @@ youtube_ids: dX0U7LZzTlU P4YUO9br9iU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lijerica-history.webp" alt="克羅埃西亞弓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克羅埃西亞弓琴出自克羅埃西亞達爾馬提亞及波士尼亞赫塞哥維納部分地區，名稱來自拜占庭帝國的里拉琴，可能由此演化，並與當時伊斯蘭帝國的拉巴布相當。九世紀波斯地理學家伊本·胡爾達茲比赫將里拉琴列為拜占庭典型樂器。拜占庭里拉琴向西傳播，十一至十二世紀歐洲作家以弓弦琴與里拉琴互稱。其後歐洲弓弦樂器分為抱臂的臂里拉琴家族與夾膝的腿里拉琴家族；文藝復興時期腿里拉琴曾重要，後來較響亮的臂里拉琴家族逐漸取代。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lijerica-timbre.webp" alt="克羅埃西亞弓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克羅埃西亞弓琴為梨形三弦拉弦樂器，以弓摩擦弦發聲，用於伴奏傳統林多舞。其名稱來自拜占庭弓琴里拉，與同族拉弦樂器一樣以弓與弦接觸產生持續音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lijerica-material.webp" alt="克羅埃西亞弓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：琴身、發聲體、弦與弓的材質未見載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lijerica-technique.webp" alt="克羅埃西亞弓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者持握梨形三弦琴身，以弓拉奏琴弦，用於伴奏林多舞。初學先掌握基本持琴與運弓，使三弦發聲，再配合傳統舞蹈節奏。

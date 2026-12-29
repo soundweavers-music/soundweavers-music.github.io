@@ -121,6 +121,8 @@
 
 請打開你的 DAW，用一個空專案把三個設定親手走一遍：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch03-s05.webp" alt="通用 DAW 架構：取樣率、位元深度與 Buffer 設定－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 在新建專案視窗把 Sample Rate 設為 48kHz、Bit Depth 設為 24-bit，記下你選這兩個數字的理由。
 2. 在偏好設定的音訊頁找到 Buffer Size，先設成錄音用的較小數值（例如 128 Samples），對著麥克風說話，感受耳機裡的延遲；再改成混音用的較大數值（例如 1024），再感受一次。
 3. 在 Buffer 大的狀態下掛上幾個吃資源的效果器並播放，聽電腦是否還穩定；再調小 Buffer，觀察是否出現卡頓或爆音。
@@ -149,5 +151,7 @@
 - [Wikipedia：Nyquist–Shannon sampling theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem) —— 支撐第二節取樣率需高於訊號最高頻率兩倍，以及 44.1 kHz 標準由來的理論。
 - [Wikipedia：Audio bit depth](https://en.wikipedia.org/wiki/Audio_bit_depth) —— 支撐第三節 16-bit、24-bit 與 32-bit float 的量化階梯與動態範圍比較。
 - [Wikipedia：Latency (engineering)](https://en.wikipedia.org/wiki/Latency_(engineering)) —— 支撐第四節 Buffer Size 在延遲與 CPU 效能之間的取捨。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch03-s07.webp" alt="通用 DAW 架構：取樣率、位元深度與 Buffer 設定－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

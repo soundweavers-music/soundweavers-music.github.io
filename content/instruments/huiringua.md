@@ -22,16 +22,24 @@ source_url: https://soundweavers-music.github.io/instruments/huiringua/
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/huiringua-history.webp" alt="刮葫——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此器在墨西哥被歸入裂鼓一類，見於1984年 Arturo Chamorro 與1988年 INAH 的墨西哥音樂文獻。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/huiringua-timbre.webp" alt="刮葫——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 刮葫屬於裂縫鼓一類，發聲來自空心原木外殼上的裂縫。以一對木槌敲擊裂縫時，封閉兩端的木體外殼成為共鳴腔，產生體鳴樂器的敲擊聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/huiringua-material.webp" alt="刮葫——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 刮葫的琴身由一段兩端封閉的空心原木構成，沿器身開有一道縫隙，外殼同時作為共鳴腔。發聲體即此縫隙，以木製槌敲擊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/huiringua-technique.webp" alt="刮葫——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏刮葫時，以一對木槌敲擊沿空心原木的裂縫，使封閉兩端的原木外殼成為共鳴腔而發聲。初學可先練習穩定敲擊裂縫，讓每次落槌都接觸同一位置，以產生清楚共鳴。

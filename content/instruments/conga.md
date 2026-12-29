@@ -28,16 +28,24 @@ youtube_ids: Z5M_41IJE8g L6V8S8U9iLs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/conga-history.webp" alt="康加鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 康加鼓起源不詳，研究者認為由古巴非裔族群於十九世紀末或二十世紀初發展，祖先可能為班圖系尤卡、馬庫塔與約魯巴系本貝鼓。早期用於古巴音樂與倫巴，一人一鼓。二十世紀中葉後，演奏與構造創新及國際化使兩至三鼓常見，並進入拉丁音樂。名詞「康加」於1930年代隨拉丁音樂流行美國而普及，源自嘉年華節奏 la conga；1950年代出現螺絲張力系統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/conga-timbre.webp" alt="康加鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 康加鼓為單面膜鳴鼓，以手指與手掌擊打。開放音清晰共鳴，悶音因手指貼住鼓面而短促，低音以全掌擊出而低沉，拍擊音則響亮帶爆點。音域隨鼓面直徑變化，大鼓面音低、小鼓面音高，故昆托最高、特雷斯多斯居中、通巴最低。調音以螺絲張力調整鼓皮，過鬆使低音與拍擊音發悶，過緊則尖窄；鼓皮張力亦影響回彈與音量表現。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/conga-material.webp" alt="康加鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 現代康加鼓琴身多以木板條拼成桶狀，或使用玻璃纖維；鼓面以螺絲張力系統固定。鼓面材質與其餘部件未載明。早期以繩結、張力繩調音，或在釘合鼓面處加熱調整；現代張力系統則使用螺絲與凸耳。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/conga-technique.webp" alt="康加鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 康加鼓以手指與手掌擊打鼓面發聲。初學可先坐著演奏，或將鼓置於架子上站立演奏。基本操作順序為：先以四指靠近鼓緣敲出開放音，再以手指貼住鼓面壓住聲音，或以微凹手掌偏離中心打出低音；拍擊音較難，需清楚彈跳。調音時鼓面四周鬆緊要一致，過鬆低音與拍擊音會發悶，過緊則聲音不自然。

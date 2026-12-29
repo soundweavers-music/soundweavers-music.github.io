@@ -28,15 +28,23 @@ youtube_ids: J46sRuj99Cw tsfTb1fxZ6A
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-history.webp" alt="共鳴吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1927年，Dopyera與Beauchamp成立National，以三錐共鳴系統提高音量。1928年Dopyera兄弟另組Dobro，改用單錐倒置與蜘蛛式琴橋，音量大且成本低。1932年兩家公司合併為National Dobro，1941年後停產。1967年Rudy與Emile成立OMI，1970年取得Dobro商標；1993年Gibson收購OMI。巴西、澳洲、亞洲等地亦曾生產共鳴吉他。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-timbre.webp" alt="共鳴吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 共鳴管通過精心設計的管道結構，能夠有效擴大打擊樂器的音量並延長音符的餘韻。其音色具有溫潤而富有穿透力的特點，高音區呈現明亮清晰的音質，低音區則帶有深沉厚實的共鳴感。共鳴管的巧妙設計使得各音域都能獲得均衡的音響效果，避免音量分佈不均。與鋼琴相比，其音色更具穿透力；與木琴直接敲擊相比，共鳴管使音符顯得更加圓潤飽滿。透過共鳴管的諧振作用，打擊樂器能夠產生既有力度又富有樂感的聲響，使樂曲表現力大幅提升。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-material.webp" alt="共鳴吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 共鳴吉他琴身可為木製、金屬製，偶爾其他材料；三錐型多為金屬琴身，另有少量木製型號。發聲體為金屬錐體：三錐型使用三個鋁製圓錐，以丁字形鋁條支撐琴橋；倒置單錐型使用單個倒置錐體，配圓形穿孔金屬面板與八腳鋁蜘蛛支撐琴橋；單錐餅乾型使用單個正置鋁錐，錐頂以木製餅乾支撐琴橋。後期部分琴身使用木與玻璃纖維。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/resonator-technique.webp" alt="共鳴吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 共鳴器吉他以弦振動經琴橋傳至旋製金屬錐形共鳴器發聲。方頸款多採膝上鋼棒吉他式演奏，需較高弦距與適合的開放調弦；圓頸款可採膝上式或一般吉他式，弦距可從利於滑棒的較高設定調至利於按弦的較低設定。初學可先依演奏方式選頸型、調弦並調整弦距，再以滑棒或按弦使弦振動傳入共鳴器。

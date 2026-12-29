@@ -28,16 +28,24 @@ youtube_ids: 2H1P_Lam76E nZ702j0tfyg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/low-whistle-history.webp" alt="低音哨笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音哨笛的遠祖可追溯至古代垂直哨笛；十六世紀發展出的哨口笛繼承六孔與圓錐管徑，原為木製，十七世紀後期轉用黃銅、鎳等金屬，並加入調音滑管，見於愛爾蘭、英國、斯堪地那維亞、加拿大與法蘭德斯。一九七一年末，英國長笛製作者 Bernard Overton 與 Finbar Furey 合作製出首支現代低音哨笛，以金屬複製 Furey 損壞的竹笛，後改全鋁，產出 A 調、G 調與低 D 調。「愛爾蘭低音哨笛」一名不指起源，而是愛爾蘭與不列顛群島的密集使用；一九九〇年代 Riverdance 巡迴使其獲得商業曝光。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/low-whistle-timbre.webp" alt="低音哨笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 低音哨笛以哨笛原理發聲，屬端吹哨口笛；最低音通常為中央C上方的G或更低，常見型比傳統D哨笛低八度。音色較傳統錫哨笛更氣聲、似長笛，演奏慢調時較柔和、音量較小；指孔較大較遠，便於裝飾音，但需較寬手位。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/low-whistle-material.webp" alt="低音哨笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期豎吹哨笛多為木製，17世紀後見黃銅、鎳等金屬，金屬管身多經捲製焊接，並有調音滑管。現代低音哨笛初版以銅管配木塞製成，後改鋁，並發展全鋁構造；另有竹製哨笛的記載。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/low-whistle-technique.webp" alt="低音哨笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 低音哨笛屬氣鳴樂器，與傳統錫哨笛同為端吹哨口笛，發聲原理與指法大致相同。初學者先以傳統哨笛指法按孔，從吹口端送氣；因音孔較大、孔距較寬，許多演奏者需改用風笛手式握法，以維持按孔穩定。

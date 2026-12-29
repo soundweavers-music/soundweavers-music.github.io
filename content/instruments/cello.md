@@ -28,16 +28,24 @@ youtube_ids: qpbX7SbXOtU Ry4BzonlVlw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cello-history.webp" alt="大提琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 提琴家族約1500年自腿式提琴家族分出，最早約1530年義大利繪畫已見三種尺寸。大提琴並非由腿式提琴演化，而是與之並存約兩個半世紀。其直接祖先為低音小提琴，Monteverdi 在 Orfeo 中稱之為臂式提琴低音樂器；這種樂器常稱「大維奧拉」，長約77至80公分。約1700年，義大利演奏者使大提琴在北歐普及，法國仍沿用低音小提琴約二十年。許多現存低音小提琴按 Stradivarius 較小樣式鋸短改制，尺寸至約1750年才標準化。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cello-timbre.webp" alt="大提琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 大提琴為提琴家族的擦弦樂器，四弦按五度調音，由低至高為C2、G2、D3、A3。其音域可涵蓋低音至高音，獨奏時使用全音域；在弦樂四重奏與管弦樂中常擔任低音或中音聲部，亦可被低音提琴低八度強化。與中提琴相比，大提琴使用相同音程與弦名，但整體低八度；與小提琴家族同屬擦弦發聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cello-material.webp" alt="大提琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身主要由雲杉木製作面板，背板與側板使用楓木或其他硬木；琴頸與指板採用烏木或楓木。弓桿通常以巴西木製成，弓毛來自馬尾。琴橋、琴栓等部件採用楓木或其他硬木。琴弦由鋼絲、尼龍或羊腸製成。後期加裝的琴腳一般為木質或金屬材料，提供支撐。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cello-technique.webp" alt="大提琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以琴腳抵地支撐琴身，四弦按五度定弦，由低到高為 C2、G2、D3、A3，以弓擦弦發聲。初學可從早期教材《Principij da imparare a suonare il violoncello e con 12 Toccate a solo》所列十二首獨奏觸技曲練習，先建立定弦、獨奏線條與基本運弓。

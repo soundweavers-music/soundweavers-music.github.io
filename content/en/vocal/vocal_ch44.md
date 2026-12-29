@@ -34,6 +34,8 @@ Segmented recording has a side effect too: you keep hearing your best line, and 
 
 **The changeover zone in a relay.** Segmented recording is not four people each running their own leg. Each one is already running in the changeover zone with a hand held back before the baton arrives. That "already running" is the run-up; the hand held back is the posture and the distance. Without those two the baton always drops.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch44-s04.webp" alt="Studio Sessions, Part 2: Breaking the Recording into Tracks, and Keeping the Feeling Continuous Across Segments — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Joining a motorway.** Coming up the slip road you do not floor it and you do not stop and wait. You accelerate to the speed of the traffic and then merge. A punch-in is the same: bring yourself up to speed with the lines before, and then open your mouth. Where the analogy breaks: the traffic is outside you, but the "speed" here is a state of your own body, so you have to call it back deliberately.
 
 **Continuity on a film set.** Films are not shot in order. The actor shoots the ending at noon and the opening in the afternoon, and what holds it together is identical costume, props and blocking. Your anchors are the costume and the blocking: where your weight is, whether your brows are loose or tight, how far you are from the mic. Put the conditions back and the feeling follows.
@@ -66,3 +68,5 @@ Next chapter records harmony: the lead vocal is already there, and you have to l
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers reach the same result with different torso strategies — so on a punch-in you copy your own set, not someone else's. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Postural control and balance strategies in singing: posture is an anchor you can repeat, a feeling is not. [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/).
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* Pitch relies on hearing and on body sensation at once; on a punch-in you have to rebuild both, and rebuilding only one leaves a join. [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch44-s07.webp" alt="Studio Sessions, Part 2: Breaking the Recording into Tracks, and Keeping the Feeling Continuous Across Segments — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

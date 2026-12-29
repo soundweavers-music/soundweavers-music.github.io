@@ -322,8 +322,12 @@ Once the mix is done, run through this list to see whether it is at a profession
 - [ ] After reading "8. Reverse reverb, swells and sound design" and "9. The role of silence and empty space", I can explain what reverse reverb and swells are used for, and say what part silence and empty space play in a section.
 - [ ] After reading "10. A practical mix: quiet verse to explosive climax", "11. Reference bands and what their mixes sound like" and "12. A post-rock mix checklist", I can work through the chapter's flow on a quiet verse building to a climax, describe the mix traits of the reference bands, and check my own mix item by item against the checklist.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch24-s13.webp" alt="Post-rock in Practice: Handling Wide Dynamics and Stacking a Wall of Sound — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## Closing
 
 Post-rock mixing is less a technique than a narrative. You are no longer just setting EQ and compression; you are shaping an emotional arc, from silence to roar and back to silence. Every automation curve is a turn in the story, every reverb tail a trace of a memory. When you manage to make a listener wait ten seconds in the silence after the last note has gone, still unsure whether the music has ended, that is the highest achievement in post-rock mixing.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch24-s14.webp" alt="Post-rock in Practice: Handling Wide Dynamics and Stacking a Wall of Sound — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

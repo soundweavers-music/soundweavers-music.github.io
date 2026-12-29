@@ -28,15 +28,23 @@ youtube_ids: h5TLSs60bkM AX7hD1ht2ys
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-history.webp" alt="齊特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 齊特琴一詞源自拉丁語 cythara 與希臘語 kithara；現存最早同族樂器為公元前433年中國曾侯乙墓出土古琴。歐洲早期形似山地杜西莫琴，有長方形共鳴箱、旋律弦與空弦，18世紀末發展出薩爾茲堡與米滕瓦爾德兩型。19世紀初在巴伐利亞、奧地利成為民間樂器；1838年魏格爾提出固定琴橋、增弦與半音指板，1862年安貝格製成現代音樂會齊特琴。其後經施特勞斯二號作品與1950年代電影配樂風行歐美。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-timbre.webp" alt="齊特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 齊特琴音色明亮清透，具有琉璃般的晶瑩質感。其音域跨度寬廣，旋律弦音高較高，伴奏弦音低沉厚實，形成豐富的縱向層次。因採用木質共鳴箱設計，音色溫潤而不失清脆，具有良好的共鳴效應，能產生持久的音響尾韻。與豎琴相比，齊特琴音色更顯靈動活潑；與吉他相較，其音響更加透亮通透，少了幾分厚重感。旋律弦撥奏時音粒清晰獨立，伴奏弦彈撥則呈現柔和均勻的襯底效果。這種獨特的音響特徵使其在室內樂及輕歌劇中能營造出溫暖而富有鄉土風情的音樂氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-material.webp" alt="齊特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 齊特琴屬弦鳴樂器，共鳴箱為木質，琴身薄而平，多條弦張於其上。音樂會齊特琴、阿爾卑斯齊特琴與和弦齊特琴等變體皆使用金屬弦；音樂會齊特琴等型號另有四或五根旋律弦與三十七根伴奏弦的配置。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-technique.webp" alt="齊特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將琴平放於桌面或琴架上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

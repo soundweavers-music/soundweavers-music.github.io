@@ -28,16 +28,24 @@ youtube_ids: BeofLh3dtPg cNukkrzJS9o
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fiddle-history.webp" alt="民俗小提琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 中世紀民俗小提琴於10世紀歐洲出現，源自拜占庭里拉琴；11至12世紀歐洲作者常以提琴與里拉互稱。16世紀初現代小提琴成形於北義大利，1530年前後有三弦圖像，1556年Jambe de Fer《Epitome musical》記載調音。1560年法王Charles IX命Andrea Amati製24把小提琴，其中Charles IX現存最早。歐洲長期分臂提琴與腿提琴兩系，後者漸被較響亮的臂提琴取代。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fiddle-timbre.webp" alt="民俗小提琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 民俗小提琴以弓擦弦發聲，常見四弦，也可指小提琴或低音提琴。音域依配置而異，可奏八度低音。為配合舞蹈節奏，琴橋可較平，便於相鄰弦快速交替與雙音；鋼弦常比腸弦或合成芯弦產生較亮音色。演奏上較古典小提琴少持續顫音，多即興裝飾與短促音符，需要更大音量時可在保持節拍前提下更用力拉奏。與維奧爾等古樂器不同，它不採夾腿、有品指板的方式。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fiddle-material.webp" alt="民俗小提琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 民俗小提琴的發聲體以弦為主，演奏者常使用鋼弦，以取得比腸弦或合成芯弦更明亮的音色。琴橋可選配較平拱的橋，以利快速雙弦交替等技法。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fiddle-technique.webp" alt="民俗小提琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 民俗小提琴以弓擦弦發聲，學習多採口傳，先聽旋律再模仿，而非讀譜。初學重點在維持舞蹈節奏與快速換音，可練習雙 shuffle等技巧，即快速交替相鄰兩弦。演奏者可依需要加入裝飾與即興。

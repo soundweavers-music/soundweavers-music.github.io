@@ -28,15 +28,23 @@ youtube_ids: jEjRB0ayikI ks13pSW9b-U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/washtub-bass-history.webp" alt="低音——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 民族音樂學家將Washtub bass起源追溯至地弓或地豎琴，以樹皮或獸皮覆坑作共鳴器；剛果巴卡人的ang-bindi是非洲與東南亞部落例子。改用便攜共鳴器後，衍生越南dan bau、印度gopichand與單弦電聲版本。二十世紀初，它進入紐奧良水罐樂團，1925至1935年在曼菲斯與路易斯維爾興盛，也用於阿帕拉契亞舊式民謠。1950年代英國斯基夫爾樂團改用茶箱低音，1960年代美國民謠復興再度採用。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/washtub-bass-timbre.webp" alt="低音——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 洗臉盆低音貝斯音色深沉厚重，帶有獨特的暗沉與粗糙質感，呈現原始而粗獷的風格。其音域集中於低音區，能夠發出隆隆的悶響聲，音高變化範圍相對有限。金屬洗臉盆的共鳴特性為其提供獨特的諧振效果，使音色帶有金屬碰撞般的共鳴尾音。與傳統低音提琴相比，洗臉盆低音貝斯的音色更為粗獷與親近感，缺少精緻的音樂性，卻富有民間樂器的淳樸特徵。其音響特質類似於打擊樂器與弦樂器的混合，既有弦樂的連續性音高，又兼具打擊樂的泛音特色，是美國民族音樂中不可或缺的節奏與低音基礎。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/washtub-bass-material.webp" alt="低音——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傳統款式以金屬洗衣桶作共鳴器，琴身即桶體；發聲體為單弦，弦材未載明，以長桿或棍棒張弦，推拉桿身調整張力。茶箱低音變體改以茶箱作共鳴器，桿身傳統用掃帚柄。其前身地弓式共鳴器則以樹皮或獸皮覆於土坑。現代改裝可加指板、踏板、電子拾音器、鼓皮或固定桿身，其餘部件材質未詳。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/washtub-bass-technique.webp" alt="低音——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Washtub bass的基本操作是以洗衣桶或茶箱作共鳴箱，將桿置於箱內或箱旁，弦沿桿張開，以手撥弦發聲。傳統款式多為單弦，透過推或拉桿改變弦的張力來調整音高。初學可先穩定撥弦，再練習輕重推拉桿來控制音高；茶箱低音也以撥弦為主，並可依需要增加弦數。

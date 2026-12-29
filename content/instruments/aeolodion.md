@@ -28,16 +28,24 @@ youtube_ids: Ncom7FWjLmw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolodion-history.webp" alt="艾奧洛迪翁——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 風力鋼琴約1800年出現，發明者有爭議，多歸於漢堡的 Jean Tobié Eschenbach。其後由普雷斯堡的施密特、施魏因富特的 Carl Friedrich Voit、1826年的 Sebastian Müller 與1833年蘇爾的 Friedrich Sturm 改進。1820年代衍生出以薄木簧發聲的 aeolsklavier、加銅管以強化音量並用於小教堂聖詠合唱伴奏的 aeolomelodicon，以及1830年前後與鋼琴結合的 aeolopantalon；蕭邦曾在演奏會使用後者。至19世紀中葉多已消失，最終被簧風琴（harmonium）取代。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolodion-timbre.webp" alt="艾奧洛迪翁——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 風力鋼琴為有鍵氣鳴樂器，音色接近簧風琴，發聲來自鋼簧，音域六個八度。以薄木簧片發聲的變體音色較柔，其風箱由踏板驅動。另一變體加裝黃銅管，近似管風琴簧音栓，音量較大。整體與簧風琴同屬鍵盤氣鳴，但以鋼簧發聲，並因簧材與附加管而改變音色與音量。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolodion-material.webp" alt="艾奧洛迪翁——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 風力鋼琴的發聲體主要是鋼製彈簧；其變體風琴鋼琴改用極薄木條製簧片或彈簧，使音色較柔。另一變體風琴旋律琴在簧片上加裝黃銅管，類似管風琴簧片音栓。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/aeolodion-technique.webp" alt="艾奧洛迪翁——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以手按壓鍵盤選擇音高，再以腳踩踏板驅動風箱送氣，使氣流通過鋼簧而發聲。基本操作順序為先以踏板建立穩定氣流，再配合按鍵讓簧片振動，兩者需同步，否則易出現音頭遲鈍或音量不穩。初學時應練習踏板風量的連續控制，避免氣流過強造成簧片振動失衡；若使用與鋼琴結合的變體，則需分別掌握單獨演奏與兩器合奏時的鍵盤分配。

@@ -10,6 +10,10 @@
  "地弦琴,Ground zither,弦樂器,亞洲／越南,樂器教學,世界樂器,樂器介紹": "Ground zither,Ground zither,Chordophones,Asia / Vietnam,instrument teaching,world instruments,instrument introduction",
  "地弦琴,Ground zither,弦樂器,越南／非洲,樂器教學,世界樂器,樂器介紹": "Ground zither,Ground zither,Chordophones,Vietnam / Africa,instrument teaching,world instruments,instrument introduction",
  "地弦琴,Ground zither,弦樂器,越南／非洲｜地區／文化圈,樂器教學,世界樂器,樂器介紹": "Ground zither,Ground zither,Chordophones,Vietnam / Africa | regional / culture area,instrument teaching,world instruments,instrument introduction",
+ "地弦琴——教學與演奏水彩插圖": "Ground zither — Technique watercolor illustration",
+ "地弦琴——樂器材質水彩插圖": "Ground zither — Materials watercolor illustration",
+ "地弦琴——歷史背景水彩插圖": "Ground zither — History watercolor illustration",
+ "地弦琴——音色描述水彩插圖": "Ground zither — Timbre watercolor illustration",
  "地弦琴操作依變體而異。越南式將長竹棒兩端架在插地的分叉樹枝上，竹棒中段綁繩，連到覆蓋地上洞口的薄板。非洲式 guio môkoun 拉水平繩，垂直繩不綁中段，而分出長短兩段水平繩；以短棒敲擊長段得低音，短段得高音。初學先固定竹棒或繩索位置，再練習敲擊長短段。": "The ground zither is played differently according to the variant. In the Vietnamese form a long bamboo stick rests at both ends on forked branches driven into the ground, a cord is tied to the middle of the stick and runs to a thin board covering a hole in the ground. In the African form, the guio môkoun, a horizontal cord is stretched and the vertical cord is not tied at the middle, so the horizontal cord divides into a long and a short segment; a short stick strikes the long segment for a low note and the short one for a high note. A beginner first fixes the position of the stick or the cords, then practises striking the long and short segments.",
  "地弦琴為簡單弦鳴樂器，來源未載起源、年代與傳播過程，僅顯示存在越南與非洲變體。越南變體以竹棒橫置於兩叉枝上，中間繩繫於覆蓋地面孔之薄板；非洲變體 guio môkoun 以水平繩取代竹棒，垂直繩不繫於中間，形成長短水平段，以棒敲擊，長段低、短段高，其名譯為「地鼓」。": "The ground zither is a simple chordophone; the source gives no origin, date or history of its spread, and shows only that Vietnamese and African variants exist. In the Vietnamese variant a bamboo stick lies across two forked branches, with a cord from its middle tied to a thin board covering a hole in the ground; in the African variant, the guio môkoun, a horizontal cord replaces the stick and the vertical cord is not tied at the middle, so that the horizontal cord forms a long and a short segment, struck with a stick, the long one low and the short one high; its name is translated as \"ground drum\".",
  "地弦琴為簡單弦鳴樂器，在越南與非洲都有變體。越南變體以竹棒橫置於兩叉枝上，中間繩繫於覆蓋地面孔之薄板；非洲變體 guio môkoun 以水平繩取代竹棒，垂直繩不繫於中間，形成長短水平段，以棒敲擊，長段低、短段高，其名譯為「地鼓」。": "The dixian is a simple stringed instrument with variations in Vietnam and Africa. The Vietnamese variant uses bamboo sticks placed horizontally on two forked branches, and the middle rope is tied to a thin plate covering the hole in the ground; the African variant guio môkoun uses horizontal ropes instead of bamboo sticks, and the vertical ropes are not tied in the middle to form long and short horizontal sections, which are struck with sticks. The long section is low and the short section is high. Its name is translated as \"ground drum\".",
@@ -23,7 +27,11 @@
  "手掌、弦面、推音、敲擊｜平放在大地上的弦（齊特琴、箏類、擊弦與鍵盤化弦鳴）": "palm, string plane, bending, striking | Strings laid flat on the earth (zithers, board zithers, struck strings and their keyboard descendants)",
  "拜占庭里拉琴": "Byzantine Lyra",
  "拜占庭／東地中海｜歷史文化圈": "Byzantium / the eastern Mediterranean | historical culture area",
+ "桑圖爾琴": "Santoor",
  "潘杜拉琴": "Pandura",
+ "薩泰裡琴": "Psaltery",
  "西班牙／伊比利亞半島｜地區／文化圈": "Spain / the Iberian Peninsula | regional / culture area",
- "越南／非洲｜地區／文化圈": "Vietnam / Africa | regional / culture area"
+ "詩篇琴": "Psalmodicon",
+ "越南／非洲｜地區／文化圈": "Vietnam / Africa | regional / culture area",
+ "雅託格琴": "Yatga"
 }

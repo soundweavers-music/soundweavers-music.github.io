@@ -28,16 +28,24 @@ youtube_ids: -pnBR0Ec7yc n0isS4VUNgI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rhodes-history.webp" alt="羅茲電鋼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 羅茲電鋼琴由哈洛德·羅茲發明，源於二戰期間他在軍中教導傷兵康復時製造鍵盤樂器的嘗試。戰後持續開發，1959年芬達開始行銷縮小版，全尺寸型則在1965年芬達售予哥倫比亞廣播公司後出現。1970年代由該公司大量生產，廣泛用於爵士、流行、靈魂樂與搖滾。1980年代因多音與數位合成器競爭及品質控管問題而較少使用，1987年售予羅蘭後推出數位版本，1990年代復興，1997年羅茲取回權利。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rhodes-timbre.webp" alt="羅茲電鋼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 羅茲電鋼琴以琴鍵驅動小槌敲擊金屬音叉片，音叉片連接到較大的音條，形成類似音叉的振動，再由拾音器轉成電信號。信號經線路送至外接鍵盤放大器與喇叭，手提箱型款內建功率放大器。其音色較傳統鋼琴柔和，音色受音叉片與拾音器相對位置影響；兩者靠近時出現鈴音。未接放大器仍可發聲，但音量與音質減弱。鍵盤配置如傳統鋼琴，部分型號七十三鍵而非八十八鍵。與沃利策電子鋼琴相比，羅茲延音較長，後者用力彈奏時泛音較多，帶有咬合感。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/rhodes-material.webp" alt="羅茲電鋼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期 Xylette 以鋁製音條、夾板、雲杉琴鍵與硬木琴槌製成；Pre-Piano 使用碳鋼桿代替琴弦。早期量產型琴身以黑色 Tolex 包覆，頂蓋初為玻璃纖維，1969 年後改為真空成形塑膠。發聲體為薄金屬音條與音棒，琴槌敲擊後由拾音器轉成電信號。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/rhodes-technique.webp" alt="羅茲電鋼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 連接電源和音響設備。

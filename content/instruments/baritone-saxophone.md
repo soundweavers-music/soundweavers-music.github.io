@@ -28,15 +28,23 @@ youtube_ids: UBC4_jERj6U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-saxophone-history.webp" alt="上低音薩克斯——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 上低音薩克斯由比利時製琴家 Adolphe Sax 於1846年創製，屬其十四件薩克斯家族之一，意在連結木管與銅管。家族分兩組各七件，F調上低音雖有設計但無已知實例；B♭與E♭組因軍樂隊流行較成功。早期鍵至低B，1887年低B♭機制獲專利，1910年成為多數標準。1930至1950年代廠商嘗試加長喇叭口設低A鍵，常音準不佳；1950年代末起部分低A版改善音準，1970年代後漸成標準。最高鍵音原為E♭，1920年代高F成標準，1950年代後高F♯漸普及。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-saxophone-timbre.webp" alt="上低音薩克斯——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 上低音薩克斯風音色渾厚深沉，帶有溫潤的金屬質感，既不如中音薩克斯明亮刺激，亦不若低音薩克斯厚重沉悶。其音域介於次中音與低音薩克斯之間，低音區特別飽滿有力，中音區溫暖柔和，高音區則顯得略微暗沉。樂器共鳴方式獨特，整體音響具有穿透力，能在樂隊中清晰凸顯低音聲部。與長號相比，上低音薩克斯音色更圓潤柔軟；與大提琴相比，則多了金屬的現代感。在爵士樂隊中，其厚實的低音襯底功能不可或缺，常為整個樂隊音響提供堅實的基礎。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-saxophone-material.webp" alt="上低音薩克斯——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 上低音薩克斯主體採用黃銅合金鑄造，提供溫暖的音色基礎。音嘴由硬橡膠或木料（通常為黑檀木）製成。簧片採用蘆葦製作，具有適當的彈性。內部音孔墊圈多為軟皮革或合成皮革材料。鍵機系統採用銀色或金色電鍍處理的黃銅，確保耐久性與靈活度。整體設計兼顧音響品質與耐用性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-saxophone-technique.webp" alt="上低音薩克斯——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站立或坐直，薩克斯風掛在胸前的吊帶上。吹口含入嘴中，下唇包住下齒。左手在上方，右手在下方。薩克斯風的單簧片設計類似單簧管。練習長音和泛音是進階技巧。

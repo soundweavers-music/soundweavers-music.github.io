@@ -28,15 +28,23 @@ youtube_ids: xbhk5yYgUxI nz3vhCspy_I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-history.webp" alt="鈴鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鈴鼓起源不明，歷史文獻最早見於公元前1700年，先用於古埃及、古代近東，後傳至希臘等地，經商人或音樂家傳入歐洲。希伯來人多用於宗教場合。名稱源自法文普羅旺斯長窄鼓名，並受阿拉伯語鼓名影響。18世紀末在英格蘭流行，沙龍音樂作曲家寫入多達30種奏法；19世紀末救世軍定為重要節奏樂器。20世紀隨非裔美國人靈歌、福音音樂與流行音樂發展，常用無頭鈴鼓，成為手持打擊樂器。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-timbre.webp" alt="鈴鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鈴鼓具有明亮而清脆的音色，帶有獨特的金屬質感。其音域相對較高，能夠穿透樂隊的整體音響。當敲打時，動物皮膜提供溫暖的鼓聲基底，而鑲嵌的金屬片則產生閃爍般的高頻響聲，兩者相融合形成層次豐富的音色特徵。其共鳴方式獨特，既具有傳統鼓樂的膜鳴特性，又因金屬片的碰撞而帶有金屬樂器的亮度。相比單純的小鼓，鈴鼓音色更為活潑歡樂；比起三角鐵的單調，則更具溫度與厚度。這種複合音響特質使其既能在管弦樂隊中提供節奏支撐，也能獨立製造輕快而富有感染力的音效。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-material.webp" alt="鈴鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鈴鼓的鼓框多為圓形，常見木或塑膠，另有以木或金屬製作者。發聲部件包括鑲於框上的金屬響片，以及部分型式的鼓膜；鼓膜主要由動物皮製成，如羊皮或牛皮。無鼓膜者則依靠金屬響片撞擊發聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-technique.webp" alt="鈴鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏鈴鼓可手持鼓框，也可固定在支架或夾鉗上。基本發聲方式包括搖動金屬片、以手或鼓棍敲打鼓面與鼓框，或將鼓身擊打大腿、臀部。初學可先一手持框，另一手拍擊鼓面或鼓框，再練習手腕前後擺動，使金屬片連續撞擊形成滾奏。進階的拇指輪奏以拇指、食指或中指沿鼓面邊緣約一公分處摩擦，使手指快速彈跳；必要時可塗蠟或沾濕指尖增加摩擦，並以畫「8」字延長滾奏。

@@ -30,16 +30,24 @@ youtube_ids: 2nPwkb9ZyPQ As7hSqKSmDg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trumpet-history.webp" alt="小號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小號起源可追溯至西元前1500年前後，早期多作戰爭、狩獵或宗教信號，如圖坦卡蒙墓的青銅與銀製小號、斯堪的納維亞青銅魯爾號及中國金屬小號。十四世紀末至十五世紀初才漸作音樂使用。中古末期與文藝復興的金屬加工進步，使無閥自然小號能吹泛音列，並發展出克拉里昂高音域，塞薩爾·本迪內利等演奏者促成巴洛克時期黃金時代。古典與浪漫時期因自然小號限制而地位下降，柏遼茲1844年曾批評其被邊緣化。現代活塞閥出現後，小號可奏完整半音，成為管弦、管樂、爵士與流行常用樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trumpet-timbre.webp" alt="小號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 小號屬氣鳴樂器中的活塞氣鳴（423.233），發聲來自吹奏者雙唇在號嘴內振動，帶動管內空氣柱形成駐波；演奏者可調整嘴唇張力與呼氣量，改變音調、音量與音色。其音色以明亮為主，C調小號因管身較短，音色較嘹亮；高音小號為銅管家族音域最高者之一，低音小號較標準降B調低一個八度。與短號相比，小號管身多為圓柱形，短號為圓錐形；號嘴杯形寬深也會影響音色，杯越寬深，音色越偏暗。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trumpet-material.webp" alt="小號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小號主要由黃銅製成，包括號嘴、管身與活塞。號嘴通常採用銀或金銀混合材質，提供良好的音色共鳴。三個活塞由不銹鋼或特殊合金製造，確保靈活運作。管身採用磷青銅或黃銅管材，內部鍍銀或鍍金以增強音色。活塞下方連接的導管由黃銜製成，配合皮革或氈墊片以密封活塞。喇叭口（鍾口）採用黃銅製造，經過精心製造以優化音色與投射效果。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trumpet-technique.webp" alt="小號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以左手拇指與無名指調整第一、三活塞滑管。演奏者將雙唇貼近號嘴，幾乎緊閉並吹氣產生蜂鳴，帶動管內空氣形成駐波；以嘴唇開口與張力選擇泛音。現代小號多有三個活塞，按下增加管長降低音高，第一、二、三活塞分別降全音、半音、三個半音；組合可奏半音音階。調音滑管拉出降低音高，推入升高。

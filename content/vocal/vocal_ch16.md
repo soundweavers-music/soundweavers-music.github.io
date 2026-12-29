@@ -34,6 +34,8 @@
 
 橫膈膜是一片傘狀的肌肉，位在肺的下方。吸氣時它收縮、往下降，胸腔變大，空氣被吸進來；腹腔被往下壓，肚子因此往外。注意順序：橫膈膜先下降，肚子才往外。想用肚子去頂、把氣吸進來，是倒過來了。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s03.webp" alt="橫膈膜的深度重訓：建立強大的氣息動態範圍－原理：為什麼會這樣（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 吐氣時，橫膈膜放鬆、往上升回原位，肺與胸壁的彈性回縮也幫忙把氣推出去。這個過程本來是被動的。問題就在這裡：完全放任它，氣會一下子衝出來，長句唱到一半就沒氣，而且氣流太大對聲帶的振動不利。
 
 所以進階練的是「不要讓它那麼快回去」。腹部與側腰的肌肉維持一點張力，跟上升的橫膈膜對抗，讓氣流變細、變勻。聲樂裡把這種「吐氣時仍維持吸氣姿態」的對抗叫 appoggio。它不是憋氣：氣一直在出來，只是出得很慢。
@@ -47,6 +49,8 @@
 ## 打個比方
 
 **捏住口的氣球。** 灌飽的氣球，手一放就亂噴。你捏住氣球口，只留一個小縫，氣就會細細地、穩定地出來。太用力捏，氣根本不出來，聲音就沒了；完全不捏，噴兩秒就結束。支撐就是那隻手的力道，位置在出口，不在氣球裡面。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s04.webp" alt="橫膈膜的深度重訓：建立強大的氣息動態範圍－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **擠牙膏。** 正確的擠法是從尾端慢慢往上推，力量平均，牙膏成一直線。錯誤的擠法是從中間猛捏，一大坨先出來，後面只剩空氣。唱歌的長句也一樣：開頭省一點，句尾才有東西。
 
@@ -119,3 +123,5 @@
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略達到同樣的投射。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 骨盆底與深層腹肌在呼吸時的角色，也就是「丹田」的解剖對應。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch16-s07.webp" alt="橫膈膜的深度重訓：建立強大的氣息動態範圍－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

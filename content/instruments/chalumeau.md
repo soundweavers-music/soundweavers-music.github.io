@@ -28,16 +28,24 @@ youtube_ids: 1J1bv959Has AyJ3-QvZvI0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chalumeau-history.webp" alt="夏呂莫單簧管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 夏呂莫單簧管一詞最早見於1630年代文字，或可追溯至12世紀；16世紀法語辭書用以指多種帶音孔的簧管。單管形式可能由多管樂器捨棄持續音管演變而來。其使用起源於法國，17世紀後傳入德國，1700年前後已在歐洲樂壇確立。紐倫堡製作者Johann Christoph Denner加入兩鍵，音孔位置限制超吹，音域僅十二音，因而製作不同尺寸。其後約二十年，後鍵移位、加小管助超吹、加長管身、改喇叭口與下鍵增加高音等改進，使其分化為巴洛克單簧管。1800年前後夏呂莫退出曲目。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chalumeau-timbre.webp" alt="夏呂莫單簧管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 夏呂莫單簧管以圓柱形管身與單簧片發聲，實際音高比預期低，音色親密、如歌，接近說話感。兩個相對按鍵封住音孔，使樂器不能超吹，音域僅十二音；為補足音域，曾製成低音至高音不同尺寸。與巴洛克單簧管相比，其音域較窄、音量較弱，音色也不同於後者小號般的音色。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chalumeau-material.webp" alt="夏呂莫單簧管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 夏呂莫單簧管的簧片為蘆竹製，屬分離式單簧。現存原件多數琴身以黃楊木製成，並有兩個相對配置的按鍵，由左手拇指與食指操作。吹嘴寬大，簧片通常置於上方，演奏時振動貼近上唇。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chalumeau-technique.webp" alt="夏呂莫單簧管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以吹口含住簧片，簧片朝上，發聲時振動貼近上唇。管身有八個音孔，前方七孔、後方一孔供拇指操作；現存樂器另有兩個相對的鍵，由左手拇指與食指按放。氣流使單簧振動發音，圓柱管構造使音高較低，並可超吹十二度。初學宜先掌握指孔與鍵位，再練習穩定氣流與超吹；因鍵位限制，音域較窄，需依不同尺寸樂器調整。

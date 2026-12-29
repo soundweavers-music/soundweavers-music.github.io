@@ -28,16 +28,24 @@ Tambourin de Béarn（貝亞恩弦鼓）是弦鳴樂器，屬長方形箱式齊�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-de-bearn-history.webp" alt="貝亞恩手鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒙塔古指出，Tambourine de Bearn在中世紀已見於圖像並持續使用，舊稱克龍或科魯斯。十五世紀左右出現後，在比利牛斯地區扎根，成為西比利牛斯常見樂器，常與三孔笛搭配，為傳統舞蹈與蘇勒省各村每年的馬斯卡拉達嘉年華提供伴奏。二十世紀在比戈爾、貝亞恩與蘇勒等地式微，二戰後除奧索谷外近乎停頓；同時以薩爾特里奧等名稱在阿拉貢高地小範圍與笛合奏。一九七〇年代後再現活力。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-de-bearn-timbre.webp" alt="貝亞恩手鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 貝亞恩手鼓為弦鳴樂器，發聲來自箱形齊特琴上縱向張弦，以包布琴槌整體敲擊。弦數約三至八條，常見六弦三組，多以八度調音配合三孔笛主音，亦有五或六弦按五度調音。敲擊時同時發出兩個音，聽感如合唱，並可維持持續和音。音量可由極弱至強，依敲擊力度控制。與掃弦或撥弦的 psalterium 不同，它以槌擊弦；不同於鼓皮發聲，屬弦振動。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-de-bearn-material.webp" alt="貝亞恩手鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Tambourin de Béarn的琴身為木製共鳴箱，弦由箱體一端拉至另一端，縱向排列；常見為三組雙弦共六條，另有記為四至十條者。發聲體為弦，文獻記載粗腸弦，並以五度或八度調音。演奏用槌為木條外包亞麻布。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tambourine-de-bearn-technique.webp" alt="貝亞恩手鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將長方形木製音箱掛在手臂或肩上，一手持單手笛，另一手持覆亞麻布的槌敲擊琴弦。發聲靠整組弦一次受槌敲擊，調成八度的弦同時振動，產生持續音效果，可輕可重。初學要點是掌握掛持穩定與敲擊角度，使三組弦能整齊發聲；因不需逐弦撥奏，入門較易。

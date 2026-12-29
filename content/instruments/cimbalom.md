@@ -28,16 +28,24 @@ youtube_ids: DJiIasbzKqI 0mR0_nFTato
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cimbalom-history.webp" alt="匈牙利揚琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 現代匈牙利揚琴由約瑟夫·順達於1874年在布達佩斯設計，源自中歐與東歐既有擊弦揚琴。他1873年在維也納世界博覽會展示原型，後延長弦長、調整琴橋、增加制音器、金屬支撐與可拆腿架，使樂器從桌上或桶上演奏轉為大型音樂會樂器。1874年起在佩斯量產，並與蓋佐·奧拉加建立教材；至1906年產逾一萬件，流行於資產階級與羅姆音樂家。其後音域擴展至五八度，烏克蘭1950至1980年代製便攜版，今日主要見於匈牙利、斯洛伐克、摩拉維亞、白俄羅斯、羅馬尼亞、摩爾多瓦與烏克蘭。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cimbalom-timbre.webp" alt="匈牙利揚琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 匈牙利揚琴以兩支琴槌敲擊張於梯形音箱上的金屬弦發聲，音色明亮而帶金屬感。高音鋼弦多四弦同度成組，低音銅纏弦多三弦同度成組，使音響集中。音樂會型為完全半音階，標準音域約四個八度加大三度，自C至e′′′；現代樂器可擴至五個半音階八度，自AA至a′′′。制音踏板與重制音器可控制弦的餘響，調整聲音的持續與清晰度。相較於常置於桶或桌上演奏的民間擊弦揚琴，其大型音箱、可拆腿架、內部支撐與半音階配置更適合舞台演奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cimbalom-material.webp" alt="匈牙利揚琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 匈牙利揚琴為弦鳴樂器，其發聲體為張於大型梯形音箱頂部的金屬弦：高音弦為鋼弦，低音弦以銅纏繞；演奏時以兩支琴槌敲擊，槌頭常纏棉。樂器下方設有制音踏板，內部有金屬支撐以增加穩定性，並配有可拆卸腿架。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cimbalom-technique.webp" alt="匈牙利揚琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將琴平放於桌面或琴架上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

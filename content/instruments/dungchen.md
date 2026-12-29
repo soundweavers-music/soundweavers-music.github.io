@@ -28,16 +28,24 @@ youtube_ids: Z1_C3TLXRlI nsZfZPWUlDI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dungchen-history.webp" alt="藏傳長號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 藏傳長號用於藏傳佛教與蒙古佛教儀式，是藏傳佛教文化中最廣泛使用的樂器，常成對或多支合奏。其名稱有「大法螺」與「銅號」等含義，蒙古語又稱寺院號角，漢語稱筒欽。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dungchen-timbre.webp" alt="藏傳長號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Dungchen 屬唇振氣鳴長號，音色被描述為長、深、迴旋而哀婉，常以成對或多支合奏，聲音可比擬大象鳴叫。其發聲依靠吹奏者嘴唇振動，透過長管共鳴產生低沉持續的號角聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dungchen-material.webp" alt="藏傳長號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 其別名 rag dung 的字面意義為「銅號」；管身、吹嘴與喇叭口等部件用料，此段資料有限。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dungchen-technique.webp" alt="藏傳長號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 可確認的是，藏傳長號屬唇振氣鳴樂器，演奏時以嘴唇振動發聲，常用於藏傳佛教與蒙古佛教儀式，並可成對或多支同時使用。

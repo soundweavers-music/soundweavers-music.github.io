@@ -26,15 +26,23 @@ youtube_ids: A1t09tkeXgc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/space-harp-history.webp" alt="太空豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 太空豎琴為非洲體鳴舌簧琴，由 Phil Cohran 發明，作為探索其非洲根源的音樂學實驗，別名 frankiphone，命名取自其母 Frankie。它首次錄音於 Sun Ra的 Angels and Demons at Play，可能為電化拇指琴的首度錄音；1960年代又隨 The Artistic Heritage Ensemble 錄音，2007年由 Katalyst 發行的 On the Beach 以它的節奏與和聲風格為核心。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/space-harp-timbre.webp" alt="太空豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 太空豎琴以其金屬舌簧結構，發出明亮而獨特的音色。其音色具有清晰的金屬質感，帶有透徹的穿透力，音域跨度寬廣，能夠演奏高亢的旋律。該樂器的共鳴方式獨特，通過電動驅動金屬舌簧的振動，產生豐富的泛音，使音色既不失清脆，又兼具溫暖的質地。與傳統豎琴相比，太空豎琴的音響更具現代感與科幻色彩；與鐵琴相較，其音色更富柔和感；與電子琴相比，則保留了更多的有機質感和物理振動特性。這種獨特的音響特徵，使其成為探索融合音樂與世界音樂時的理想樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/space-harp-material.webp" alt="太空豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 太空豎琴主要由金屬舌簧組成，構成其音響的核心部件。樂器框架採用堅固的金屬結構承載舌簧裝置，確保整體穩定性。電動驅動系統包含電子元件與機械傳動機構，用於控制金屬舌簧的振動。共鳴腔體可能採用木質或金屬材料製成，以增強音響效果。內部電路系統則由現代電子元器件組成，實現樂器的電動功能，融合傳統樂器材料與現代電子技術。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/space-harp-technique.webp" alt="太空豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

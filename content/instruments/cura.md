@@ -24,6 +24,8 @@ youtube_ids: KpLpD4HT6L0 ib6523io3_o
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cura-history.webp" alt="庫拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫拉琴（Cura）是源自南美洲安第斯山區的傳統弦樂器，主要在秘魯、玻利維亞等地流行。這件樂器承載著印加文明的音樂遺產，融合了土著民族的藝術傳統與西班牙殖民時期傳入的弦樂影響。
 
 庫拉琴通常由木製共鳴箱與多條弦線組成，演奏者透過撥彈或指法產生溫暖而富有表現力的音色。在安第斯民間音樂中，它經常與排笛、鼓等傳統樂器搭配使用，為民族舞蹈與宗教儀式伴奏。
@@ -31,13 +33,20 @@ youtube_ids: KpLpD4HT6L0 ib6523io3_o
 隨著全球民族音樂的推廣與文化交流增加，庫拉琴逐漸超越地域限制，在世界各地的民族音樂表演與學術研究中獲得關注。如今它成為南美洲文化認同的重要象徵，代表著安第斯人民豐富的音樂文化遺產。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cura-timbre.webp" alt="庫拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫拉琴音色溫潤而富有詩意，具有明亮卻不刺耳的特質。其音域通常涵蓋中高音域，能夠發出清晰透亮的琶音效果。由於採用弦鳴發聲原理，琴弦的共鳴方式賦予樂器獨特的穿透力與共鳴深度，使音色既具穿透性又顯溫和。
 
 與豎琴相比，庫拉琴的音響更為內斂柔和；與吉他相較，其音色更加乾淨純粹，少了木質的厚重感。樂器的共鳴箱設計使音波能均勻散發，呈現出均衡而飽滿的音響體驗。其獨特的音色適合演奏民族音樂與抒情樂曲，能營造出寧靜而富有民族韻味的音樂氛圍。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cura-material.webp" alt="庫拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 作為土耳其撥弦民間樂器，庫拉琴的發聲體包含琴身、音板與琴頸：琴身以桑木、杜松、山毛櫸、雲杉或胡桃製成，音板用雲杉，琴頸用山毛櫸或杜松。演奏常以櫻桃樹皮或塑膠製成的撥片彈撥，部分地區改用手指。琴頸上的品以釣線綁紮，可調整。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cura-technique.webp" alt="庫拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 庫拉琴為土耳其弦鳴撥弦樂器，初學先以一手扶琴頸按弦，另一手持撥片或直接用手指撥弦發聲。發聲來自弦振動經面板與共鳴箱放大；琴頸上的品以線綁紮，可依需要調整位置。練習順序可先熟悉持琴與撥弦，再練習按弦取音，並配合調音栓調整音高。某些地區以手指撥奏，初學者可先掌握基本撥弦與按弦穩定度。

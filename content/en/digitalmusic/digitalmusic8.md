@@ -259,6 +259,10 @@ Here is the full noise floor and phase check for one **acoustic guitar** recorde
 
 ![Section 8 in brief: the multi-microphone recording workflow](/assets/digitalmusic/en/kp-8-8.svg)
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch08-s09.webp" alt="Recording in Practice: Tracking Down the Noise Floor and Checking Phase — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Closing
 
 Tracking the noise floor and checking phase are what separate a rough recording from a professional one. Many of the problems that sound like "the tone is wrong" come down to these two things. Make a habit of checking the room noise before you record and checking phase the moment you stop, and you save a lot of repair time at the mix. Next lesson we go into the heart of mixing, EQ and frequency balance, and learn how to give every instrument its own place in the spectrum.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch08-s10.webp" alt="Recording in Practice: Tracking Down the Noise Floor and Checking Phase — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

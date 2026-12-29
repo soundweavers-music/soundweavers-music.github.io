@@ -28,15 +28,23 @@ youtube_ids: yNKeFgzYvJk nWm6aH-KwTc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saenghwang-history.webp" alt="笙簧——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 笙簧為朝鮮半島傳統氣鳴樂器，屬自由簧口風琴，源自中國笙，與日本笙同由笙衍生。它在朝鮮三國時期已有記載，歷史上曾稱笙；高麗時期亦見此稱。中國笙持續傳入，高麗朝廷於1116年獲宋廷贈予。1406年，明朝永樂皇帝贈朝鮮朝廷笙。世宗在位時已在朝鮮製造。1592至1598年日本入侵朝鮮期間，製造一度中斷；其後仍延續至日治時期，韓國成立後演奏者進入國立國樂院，政府亦資助部分演奏者。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/saenghwang-timbre.webp" alt="笙簧——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 笙簧音色溫潤悠遠，具有典雅的東方韻味。其音質介於明亮與暗沉之間，帶有柔和的穿透感，不失莊重。樂器音域寬廣，能夠跨越多個八度，低音渾厚深沉，高音清透婉轉。笙簧的共鳴方式獨特，通過竹管與金屬簧片的結合，産生豐富的泛音層次，使其音響具有濃郁的民族色彩。相比西方簧管樂器的銳利，笙簧音色更顯沉靜內斂；與同在東亞的中國笙相比，則更具幽雅之氣。在與短簫和揚琴的合奏中，笙簧常扮演和聲烘托角色，其溫潤的音色與其他樂器形成和諧的音響層次，營造出古韻悠長的音樂意境。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saenghwang-material.webp" alt="笙簧——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 笙簧為朝鮮半島傳統自由簧氣鳴樂器，發聲體由十七根竹管構成，每管裝金屬自由簧片，垂直插於笙斗。笙斗傳統以乾匏製作，現代較常見金屬或木材。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/saenghwang-technique.webp" alt="笙簧——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

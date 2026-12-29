@@ -273,6 +273,8 @@ Double-click 在 Warp Marker 上，將其拖動至正確的 Grid 位置。對於
 
 請匯入兩段素材：一段拍子有點飄的人聲，以及一個 BPM 與專案不同的鼓 Loop。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s11.webp" alt="節奏校正：時間彈性變形 (Elastic/Warp) 運用－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 讓 DAW 自動偵測速度，檢查第一拍（Downbeat）是否正確，若有偏移就手動放一個 Warp Marker。
 2. 在人聲軌試 Quantize，Grid 用 1/16，Strength 先推到最高，再改成 70–90%，各聽一次，感受完全對齊與保留律動的差別。
 3. 檢查自動標記是否把換氣聲也釘在正拍上，若是就刪掉多餘標記，再聽句子是否自然。
@@ -285,6 +287,8 @@ Double-click 在 Warp Marker 上，將其拖動至正確的 Grid 位置。對於
 
 時間彈性變形（Elastic/Warp）是現代數位音樂製作中最強大的工具之一。它讓我們擁有前所未有的節奏控制力，但同時也對製作人的音樂品味提出了更高的要求。學會**何時使用 Warp、何時不使用 Warp**，以及**量化到什麼程度才是恰到好處**，是區分專業製作人與業餘者的關鍵分水嶺。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s12.webp" alt="節奏校正：時間彈性變形 (Elastic/Warp) 運用－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 請記住：Warp 的最終目標不是讓每一毫秒都對齊網格，而是讓音樂聽起來**自然、動人、有生命力**。工具只是手段，音樂性才是目的。下一堂課，我們將探討如何將這項技術與更進階的編曲技巧結合，創造出更具層次感的聲音作品。
 
 ---
@@ -294,5 +298,7 @@ Double-click 在 Warp Marker 上，將其拖動至正確的 Grid 位置。對於
 - [Wikipedia：Audio time stretching and pitch scaling](https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling) —— 支撐第一、二節彈性音訊與時間拉伸在不改變音高下改變長度的原理及演算法差異。
 - [Wikipedia：Quantization (music)](https://en.wikipedia.org/wiki/Quantization_(music)) —— 支撐第四、八節將音訊量化至節奏網格，以及完美量化與保留 groove 的取捨。
 - [Wikipedia：Transient (acoustics)](https://en.wikipedia.org/wiki/Transient_(acoustics)) —— 支撐第一、五節以瞬態偵測建立 Warp Marker 並微調瞬態標記收緊演奏的做法。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch10-s13.webp" alt="節奏校正：時間彈性變形 (Elastic/Warp) 運用－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

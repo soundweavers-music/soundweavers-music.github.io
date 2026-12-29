@@ -29,16 +29,24 @@ Buhai 是 Buhay 的羅馬尼亞語拼法；兩者都是羊皮膜中央穿馬尾�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/buhay-history.webp" alt="烏克蘭摩擦鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 烏克蘭摩擦鼓的名稱源自烏克蘭語大麻鷺，取其低沉鳴聲相似。它作為摩擦鼓在烏克蘭使用，並常見於羅馬尼亞、摩爾多瓦、匈牙利、立陶宛與波蘭，各地有不同名稱。傳統演奏多需兩人，一人持鼓，一人以濕潤手指拉動馬尾；近年出現以腳固定鼓身、由一人演奏的版本，顯示其操作方式有所簡化。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/buhay-timbre.webp" alt="烏克蘭摩擦鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 烏克蘭摩擦鼓的音色低沉，近似大麻鳽的鳴叫，呈現如嘆息、霧號或公牛般的轟鳴，起音快速，尾音略長。其發聲來自濕潤手指拉動穿過羊膜的馬尾，使膜產生摩擦振動，而非敲擊發聲。演奏者可依技巧取得五至六種不同聲音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/buhay-material.webp" alt="烏克蘭摩擦鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身多為圓錐形桶狀，有時用木桶；一端蒙羊皮膜，膜中央開孔；孔中穿一束馬毛，一端打結。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/buhay-technique.webp" alt="烏克蘭摩擦鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時通常由一人持握圓錐形桶身，另一人以濕潤手指拉動穿過羊皮膜中央孔的馬毛束發聲；近年有以腳固定桶身的版本，可讓一人操作。初學先練習穩定持琴與濕指拉毛，掌握速度與力度，再依技巧變化取得五至六種不同聲音。

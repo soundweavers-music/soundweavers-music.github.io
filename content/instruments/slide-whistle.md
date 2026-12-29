@@ -31,15 +31,23 @@ youtube_ids: UyiDr8SrsMQ WgGTdZT1dgA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/slide-whistle-history.webp" alt="滑音哨笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 活塞笛的民間版本以竹或藤製成，曾見於非洲、亞洲、太平洋與歐洲；現代滑音哨笛於十九世紀在英國出現，常以塑膠或金屬製成。至少自1840年代起，迪斯坦家族已在英國製造並用於音樂會。1920年代它在美國流行音樂與爵士中作特殊音效，並見於壺樂團；歐洲古典音樂亦使用，如Maurice Ravel的L'enfant et les sortilèges。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/slide-whistle-timbre.webp" alt="滑音哨笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 滑音哨笛音色清亮透徹，具有獨特的卡通感與戲謔風格，帶有溫暖的木質共鳴。其音域寬廣，可產生從低沉到尖銳的連續音高變化，尤其擅長表現流暢的滑音效果。由於管徑呈圓筒形的設計，樂器傾向過度吹奏第三泛音，使高音區音色略顯刺激而富有穿透力。相較於豎笛的委婉細膩，滑音哨笛音質更顯輕快活潑；與薩克斯風相比，其音色更明亮乾淨，共鳴較為直接。這種樂器的聲響富有親近感，常在輕音樂、兒童音樂與爵士樂中營造幽默感與動感效果，獨特的連續滑音能力使其成為模擬動物鳴叫與音效的理想選擇。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/slide-whistle-material.webp" alt="滑音哨笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 現代滑音哨笛主要由塑膠或金屬製成。吹口部分採用類似豎笛的設計，通常由塑膠或硬質橡膠製造以確保耐用性。管身採用透明或半透明塑膠材質，便於觀察內部活塞運作。活塞部分通常由金屬製成，設計光滑以確保順暢的滑動。民間版本傳統上由蘆葦或竹製成。整體結構簡潔，各部件組合緊密以保持氣密性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/slide-whistle-technique.webp" alt="滑音哨笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

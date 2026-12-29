@@ -266,6 +266,8 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 
 這堂課的觀念要自己量過才會記住。請準備一段已錄好的音軌，或重錄 30 秒人聲／吉他：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s10.webp" alt="Gain Staging：訊號增益階段與 Headroom 管理－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 看峰值表播放整段，記下最高峰值；若高於 -12 dBFS，用 clip gain 或前級增益重調到峰值 -12 到 -6 dBFS、平均靠近 -18 dBFS。
 2. 插入內建 EQ 做一點提升，再用 output trim 把電平調回與 bypass 接近。
 3. 接著插入內建壓縮器，用 makeup gain 或 output trim 讓 bypass 與開啟時的音量接近。
@@ -281,6 +283,8 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 - [ ] 讀完「五、插件內的 Gain Staging：Input / Output Trim」與「六、VU Meter 與 dBFS Meter：兩種不同的視角」，我能分辨 Input Trim 與 Output Trim 各自的作用，並說出 VU Meter 與 dBFS Meter 分別在看什麼。
 - [ ] 讀完「七、常見錯誤」、「八、Gain Staging 實戰工作流程」與「九、進階觀念：Crest Factor 與 Dynamic Range」，我能列出至少兩個常見錯誤，照著章節的工作流程走完一次增益設定，並用自己的話解釋 Crest Factor 與 Dynamic Range 的關係。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s11.webp" alt="Gain Staging：訊號增益階段與 Headroom 管理－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 十、總結
@@ -295,6 +299,8 @@ Crest factor = Peak level - RMS level（單位 dB）。它描述了一段音訊�
 | Bus 管理 | 各 bus 保持 peak ≤ -6 dBFS，master bus 保持 ≤ -3 dBFS |
 | Crest Factor | 檢查 peak-to-RMS 差距，保留原始動態 |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s12.webp" alt="Gain Staging：訊號增益階段與 Headroom 管理－十、總結（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Gain staging 不是 glamorous 的技術——它不會讓你的混音瞬間變好聽。但它是一切的基礎。沒有正確的 gain staging，再好的 EQ 曲線、再昂貴的 compressor 插件、再精緻的 reverb，都會因為 clipping、噪聲累積或不必要的動態壓縮而失去效果。就像蓋房子要先打地基一樣，**把 gain staging 做對，你的混音之路就成功了一半。**
 
 下次打開 DAW 時，試著用這堂課的方法重新審視每一軌的電平與 plugin chain。你會發現，當你不再被 clip light 嚇到、不再盲目追 loudness 時，混音變得前所未有的清晰與可控。
@@ -306,5 +312,7 @@ Gain staging 不是 glamorous 的技術——它不會讓你的混音瞬間變�
 - [Wikipedia：Gain stage](https://en.wikipedia.org/wiki/Gain_stage) —— 支撐第一節 Gain Staging 的定義，以及訊號鏈各環節控制電平、避免噪聲與失真的原理。
 - [Wikipedia：Headroom (audio signal processing)](https://en.wikipedia.org/wiki/Headroom_(audio_signal_processing)) —— 支撐第二、四節類比與數位 Headroom 觀念的差異，以及錄音時預留 headroom 的理由。
 - [Wikipedia：VU meter](https://en.wikipedia.org/wiki/VU_meter) —— 支撐第六節 VU 表與 dBFS 表兩種不同電平視角的比較。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch06-s13.webp" alt="Gain Staging：訊號增益階段與 Headroom 管理－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

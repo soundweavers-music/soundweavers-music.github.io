@@ -44,6 +44,8 @@
 
 **同一杯糖水。** 先喝一口全糖的，再喝這杯三分糖，會覺得沒味道；但如果先喝白開水，三分糖就甜了。耳朵對音量和亮度就是這樣工作的：它比的是前後，不是絕對值。副歌的大，是被主歌的小「墊」出來的。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch12-s04.webp" alt="流行歌曲的標準結構：主歌與副歌的層次差異 (認識 Verse 與 Chorus 的基本動態)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **水龍頭和捏水管。** 想讓水柱沖遠一點，你是把水龍頭開大，還是把水管前端捏扁？捏扁之後水柱變細、變快、亂噴，這就是用喉嚨加音量：聲音變刺，但送不遠。把閥門開大才是加氣，水柱變粗、變穩，那是副歌該做的事。差別在出口，不在你多用力的手。
 
 **跑八百公尺的配速。** 起跑就衝的人，三百公尺就沒了。主歌是前四百，導歌是彎道，副歌是最後直道。你要做的是「留」，不是「省」：主歌仍然要唱得清楚、有情緒，只是不把最後那口氣用掉。
@@ -115,6 +117,8 @@
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 唱得更大聲時，聲道共鳴的調整是可量測的動作，不只是「感覺」。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 越大聲、越高音，頸肩的肌肉活動越容易增加。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略達到同樣的投射。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch12-s07.webp" alt="流行歌曲的標準結構：主歌與副歌的層次差異 (認識 Verse 與 Chorus 的基本動態)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **動手試試看**（點下去會在瀏覽器裡發聲，不用安裝任何東西）：
 

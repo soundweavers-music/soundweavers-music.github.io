@@ -28,15 +28,23 @@ youtube_ids: kQ6F1_9lYOk PvRCvw93J88
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hichiriki-history.webp" alt="篳篥——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 篳篥屬氣鳴樂器，Hornbostel–Sachs編號422.111.2，以竹或木製管，頂端裝蘆葦或麥稈雙簧，豎吹。其源流可追溯至中國篳篥，於唐代傳入日本；學者認為它在十二世紀後成形，與當時日本所稱唐樂式微有關。篳篥亦與韓國 piri 相關，指法記譜使用源自漢字的符號。它在雅樂中作為主要旋律樂器之一，並見於神道婚禮等場合。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hichiriki-timbre.webp" alt="篳篥——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 篳篥是一種帶有獨特穿透力的管樂器，其音色明亮刺激，具有強烈的個性特徵。音質帶有輕微的鼻音感，散發出古樸而滄桑的質感，既不溫潤也不完全暗沉，而是呈現一種特殊的銳利感。音域相對集中在中高音區，音量控制力強，能夠在樂隊中清晰突出。其共鳴方式倚靠簧片的細密振動，搭配狹長的管體設計，產生特有的穿透性。相比笛子的清亮，篳篥多了份蒼涼感；相較於簫的婉轉，篳篥顯得更為直率有力。在東亞傳統音樂中，篳篥常作為領奏樂器，以其獨特的音響特質烘托樂曲的莊嚴與古韻氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hichiriki-material.webp" alt="篳篥——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 篳篥屬氣鳴樂器，發聲體為雙簧。管身以竹或木製成，也有以一段竹材製管者；頂端裝入扁平雙簧，簧片以蘆葦或麥稈製作。管身開洞，採豎吹。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hichiriki-technique.webp" alt="篳篥——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 篳篥為雙簧氣鳴樂器，管身開洞，採豎吹方式。演奏時將頂端扁平雙簧含入口中，以口風控制音高與裝飾音，尤其滑音；其音高滑動技術是初學要點。因雙簧配置，發聲與音準不易穩定，初學者需先練習含簧、吹氣與口風，再逐步掌握滑音。

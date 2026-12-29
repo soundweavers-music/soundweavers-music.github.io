@@ -28,15 +28,23 @@ youtube_ids: ikJKSqnTylI B0ms5cTvbBE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kazoo-history.webp" alt="卡祖笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 靠人聲哼唱的簡易膜鳴樂器至少自16世紀已存在；非洲也有類似樂器存在數百年，常用於儀式。約1840年阿拉巴馬·維斯特發明之說無文件支持。1879年西蒙·塞勒取得「玩具小號」專利，原理相同。1883年弗羅斯特以「卡祖」取得專利，為最早文獻記載。1902年史密斯取得現代金屬卡祖笛專利；1916年起，正宗美國卡祖笛公司在紐約州伊頓量產，1994年為北美唯一金屬卡祖笛廠。2010年南卡羅來納州博福特設卡祖笛博物館。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kazoo-timbre.webp" alt="卡祖笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡祖笛的音色獨特而富有特色，帶有明顯的嘶啞、沙啞質感，時而帶著幽默諧謔的風趣感。其音域相對有限，主要集中在中高音範圍，音量適中但穿透力強。樂器通過內部膜片的共鳴放大機制，將人聲的微妙振動轉化為特殊的鼻音特徵，營造出一種近似薩克斯風但更加粗糙、更具喜感的音響效果。相比口琴的清脆，卡祖笛更顯厚重；相比薩克斯管的圓潤，它則多了幾分毛躁感。這種獨特的音色使其在爵士樂、民間音樂及流行樂中廣為應用，為音樂增添趣味與親近感。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kazoo-material.webp" alt="卡祖笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡祖笛的發聲膜為金箔匠皮或具類似特性的材料。早期玩具小號式樣以金屬薄板製成中空管，開口覆紙；現代卡祖笛則以金屬薄板切割、彎折、壓接而成，也是最早的金屬卡祖笛。另有木製的類似樂器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kazoo-technique.webp" alt="卡祖笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡祖笛以哼唱發聲，不是吹奏。演奏者對著較寬且扁平的一側哼唱，哼唱產生的振盪氣壓帶動膜片振動，音高與音量隨哼唱變化。初學可先練習穩定哼出單一音高，再改用「嘟、吐、呼、顫音」等音節，觀察不同咬字對音色的影響。基本要點是持續、清楚的嗓音，而非吹氣力度。

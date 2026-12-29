@@ -28,16 +28,24 @@ youtube_ids: yKBlQqn9aB0 5vQv6hlzozs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gusle-history.webp" alt="古斯拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 起源尚無共識。七世紀拜占庭史家記述斯拉夫人帶入巴爾幹的小型里拉琴，部分研究者認為可能與古斯拉琴有關；另有學者主張其東方起源，十世紀隨伊斯蘭文化傳入歐洲。可靠文字紀錄見於十五世紀，十六世紀旅行記述提及波士尼亞與塞爾維亞，十九至二十世紀文獻亦見於蒙特內哥羅、克羅埃西亞與阿爾巴尼亞。二〇一八年塞爾維亞古斯拉琴列入聯合國教科文組織非物質文化遺產，二〇二五年阿爾巴尼亞拉胡塔列入急需保護名錄。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gusle-timbre.webp" alt="古斯拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 古斯拉琴以弓拉單弦，弦由馬尾毛製成；弦不壓向琴頸，僅以左手手指觸弦，產生泛音式、尖銳而富戲劇性的音色，表現力強且不易掌握。傳統上以歌唱史詩伴奏，樂器垂直夾於膝間。與提琴家族不同，它不靠按弦改變音高，主要依靠不壓弦的泛音發聲；雙弦版本較少見。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gusle-material.webp" alt="古斯拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身以木製音箱為主，楓木被視為最佳材料，音箱表面蒙動物皮；琴頸頂端雕成頭像。發聲體琴弦以馬尾製成，單弦版本由三十根馬尾組成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gusle-technique.webp" alt="古斯拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者將琴垂直夾於雙膝之間，左手手指置於弦上，以弓拉奏；琴弦不壓向琴頸，因而產生泛音效果。弦以馬尾製成，傳統常見為單弦，另有較少見的雙弦版本。初學時先掌握夾琴、放指與拉弓的基本順序。

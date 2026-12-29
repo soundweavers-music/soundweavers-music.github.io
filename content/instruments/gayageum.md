@@ -28,16 +28,24 @@ youtube_ids: wfiJO-pNB4U pob6NbRcmBw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gayageum-history.webp" alt="伽倻琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 《三國史記》（1146）記載，伽倻琴約於六世紀在伽倻聯盟由嘉悉王依中國古箏發展，並命於勒作曲；其後於勒在新羅真興王時期改進。另有考古資料指出，全羅南道一帶曾出土約公元前一世紀殘件。八世紀左右經新羅傳入日本，正倉院藏有新羅琴；十九世紀末傳入中國朝鮮族地區。早期十二弦多用於雅樂，後因散調興起而縮短琴身、拉近弦距。二十世紀六十年代後，現代伽倻琴擴大音箱並增為十八、二十一或二十五弦。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gayageum-timbre.webp" alt="伽倻琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 伽倻琴為撥弦齊特琴，發聲靠右手在岳山附近撥挑，左手於柱左按弦改變音高與顫音。傳統十二弦，現代增加弦數以擴大音域；定弦無統一標準，可依用途調整。音量受琴體結構影響：古制無底板、音量較小；加底板共鳴箱後音量增大，現代加大共鳴箱與尼龍或尼龍纏鋼絲弦使聲音更宏亮。與古箏、日本箏等同族相比，右彈左按相近，但伽倻琴散調常用較近弦距、較短琴身，左手按顫幅度大，其音色柔和、細膩、微妙。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gayageum-material.webp" alt="伽倻琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 伽倻琴屬弦鳴撥弦樂器。古制琴身以整塊梧桐（泡桐）刳空成共鳴槽；散調琴面板用梧桐，側背用栗木或胡桃等硬木。琴框、琴柱以紅木或花梨木，底板以栗木。傳統弦為絲弦，近代有尼龍弦、尼龍纏鋼弦與黃銅弦。可移動橋碼、弦軸、岳山與琴腳等部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gayageum-technique.webp" alt="伽倻琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 伽倻琴傳統演奏多席地而坐，琴頭置於右膝、琴尾著地；若坐椅，琴尾可放在折疊支架或另一椅上，現代琴也可置於專用架。發聲以右手在琴橋附近撥挑琴弦，通常以食指為主；左手在琴橋左側按弦，用以升高音高並加入顫音與裝飾。初學可先練習坐姿與琴尾支撐，再練右手撥弦、左手按弦，並依曲速調整：正樂類較慢，散調類需較快段落。

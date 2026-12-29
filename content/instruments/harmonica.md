@@ -28,15 +28,23 @@ youtube_ids: uIss2Qmmc5k 4VWgT7VSl-I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonica-history.webp" alt="口琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 口琴屬氣鳴自由簧吹奏樂器，Hornbostel–Sachs編號412.132，地區標記為歐洲／德國。笙於 18 世紀傳入歐洲，為自由簧吹奏樂器設計提供理論基礎；已知最早原型由柏林的腓得烈·布希曼於 1821 年製作。其後發展出全音階、半音階、複音、八度、管弦樂與低音等類型，十孔全音階型常稱藍調口琴。半音階型加入按鍵滑條與風閥，可升降音；20世紀中葉藍調口琴亦開始以麥克風與真空管擴大機放大。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonica-timbre.webp" alt="口琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 口琴音色清脆明亮，具有獨特的金屬質感，源自簧片的直接振動。其聲音介於木管樂器的溫暖與金屬樂器的銳利之間，帶有溫潤而不失穿透力的特色。音域跨越約三至四個八度，覆蓋從低音到高音的寬廣範圍，能夠詮釋多種音樂風格。由於採用自由簧設計，共鳴主要依靠口腔空間調整，演奏者可透過改變口型、氣流強度產生豐富的音色變化。與長笛相比，口琴音色更為厚實溫暖；與吉他相比則更具穿透性。多簧片結構賦予其和聲演奏能力，使單一樂器能創造豐滿的聲響效果，特別適合藍調、民謠與搖滾等音樂類型。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonica-material.webp" alt="口琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 口琴發聲體簧片多為黃銅，亦見不鏽鋼、青銅，偶用鋼、鋁或塑膠；琴格傳統為木製，現亦有塑膠或金屬，高階琴格可用鈦。蓋板通常為金屬，亦有木製或塑膠製。風閥以塑膠、編紙、皮革或鐵氟龍薄條黏於座板。1950年代芬恩·馬格努斯設計的全塑膠口琴，簧片、座板與琴格皆以塑膠製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harmonica-technique.webp" alt="口琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 單手握持口琴兩側，含入嘴中。透過吹氣和吸氣發聲。基本技巧：單音（縮小嘴形對準單孔）、壓音（Bending，改變舌頭位置使音高下降）、舌堵（Tongue blocking）。練習琶音和節奏型。

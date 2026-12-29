@@ -48,6 +48,8 @@
 
 **推門。** 門是聲帶，推力是氣。先推再開門，門會被撞開，還可能反彈，那是硬起音。門沒關好就推，你的推力全散在門縫裡，那是軟起音。把手放上去、門同時開，那才是同步起音。三種都是開門，差在順序。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch17-s04.webp" alt="氣息的微操技術：起音 (Onset) 與收尾 (Release) 的精準控制－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **接水。** 你要把杯子裝滿，會先把杯子放好再開水；不會先開水，再把杯子湊過去，那樣多半會濺出來。軟起音就是先開水：氣先流了一段，杯子（聲帶）才到。
 
 **停紅燈。** 好司機是慢慢踩煞車，車子滑到線前剛好停。爛司機是到線前才踩死，乘客往前衝一下。漸弱收尾是前者：氣慢慢減，聲音滑到沒有；突然閉嘴是後者，情緒被甩出去。
@@ -127,3 +129,5 @@
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* 真音與假音是同一條聲帶的兩種閉合狀態，收尾經過換聲區時會出現狀態交接。[PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/)。
 - **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音是低張力、低氣壓下的振動，常用來重設過緊的起音。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 口腔後方增加阻力後，聲帶可以在較低的壓力下起振，起音因此變容易。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch17-s07.webp" alt="氣息的微操技術：起音 (Onset) 與收尾 (Release) 的精準控制－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

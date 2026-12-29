@@ -28,16 +28,24 @@ youtube_ids: Du5_0xcbCn4 ACyXnZEJ-U8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/flexatone-history.webp" alt="彈音器——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 彈音器為20世紀初出現的現代敲擊樂器，1922、1923年見於英國專利記錄，1924年由紐約Playatone公司在美國專利，名稱flex-a-tone指金屬片收縮改變音高。最初作為爵士樂團效果樂器，後進入管絃樂，哈察都量《鋼琴協奏曲》第2樂章曾使用；因音準不穩，多數版本改由第一小提琴演奏。1920至1970年間「Flexatone」一詞也指鋸琴，並見於電影、卡通、流行與古典作品。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/flexatone-timbre.webp" alt="彈音器——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 彈音器發聲時帶有尖銳、穿透的滑音與顫音，音色被形容為介於鋸琴的平滑與鐘琴的敲擊感之間。其音域與音準範圍有限，拇指按壓金屬片可改變音高，但精確指定音高困難。音量由搖動手柄的力度控制，動態範圍不大；與顫音琴等同族樂器相比，它更依賴搖動與按壓產生滑音，而非以槌敲出穩定音高。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/flexatone-material.webp" alt="彈音器——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 彈音器主要由金屬構成：一個倒等腰三角形金屬支架，末端成握柄；支架上固定一塊薄而具彈性的金屬片，材質為彈簧鋼。金屬片兩側各裝一個木製槌頭，槌頭以金屬彈簧片或時鐘彈簧連接，搖動時輪流敲擊金屬片。另有演奏方式使用橡膠或木製音槌。弓奏用的管弦樂弓、替代敲擊的金屬棒屬演奏配件，非樂器本體。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/flexatone-technique.webp" alt="彈音器——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以一手握住金屬支架，手掌環繞框架，拇指置於金屬片自由端；以手腕前後搖動使兩側音槌輪流敲擊，再以拇指按壓或放鬆改變弧度與音高，產生滑音或震音。初學宜先練穩定搖動與輕重控制，再練習拇指壓力；因指定音高困難，初學可先求近似音高。若拆下木槌，可用小金屬棒敲擊，較易控制。

@@ -28,16 +28,24 @@ youtube_ids: lWATEOogQoY SDvpRqGEScw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mellophone-history.webp" alt="行進圓號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Mellophone 起源於19世紀號角設計熱潮，早期Koenig horn採用活塞閥，外形受郵號影響。其後mellophone名稱用於類似Distin的號角，傳統圓形款多為F調，曾在學校樂隊與社區樂隊替代法國號。20世紀中葉後傳統款式微；美國鼓號樂隊使用G調mellophone號角至2000年前後，因規則放寬調性限制而改變。1957年推出號口向前的Mellophonium，Stan Kenton自1960年代使用四人聲部。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mellophone-timbre.webp" alt="行進圓號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 行進圓號的音色主要受吹嘴影響：使用深杯、內徑較寬的吹嘴時，聲音較暗而圓；改用類似小號的杯狀吹嘴，則較明亮、接近小號；法國號演奏者以漏斗狀吹嘴加轉接頭吹奏時，音色較柔軟溫暖，接近法國號。其號口向前、管長較短，有利於戶外行進時聲音向前投射；較小內徑也比行進法國號更易發出較大音量。F調行進圓號的泛音列比F調法國號高八度，指法接近小號。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mellophone-material.webp" alt="行進圓號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 行進圓號屬氣鳴銅管樂器，以唇振吹奏發聲。※此段資料有限：琴身、吹嘴與活塞閥等部件的具體材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mellophone-technique.webp" alt="行進圓號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以右手操作三個活塞閥，指法與小號、次中音號等閥式銅管相同；F調樂器實際音高比小號低四度。發聲需透過吹嘴，並依號口向前投射；初學可先調整調音管或第一閥滑管，再練習低八度泛音列的指法。使用小號吹嘴音色較亮，使用漏斗吹嘴加轉接頭則較接近法國號溫暖。

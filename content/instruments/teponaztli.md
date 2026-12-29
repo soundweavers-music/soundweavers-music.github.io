@@ -28,6 +28,8 @@ Teponaztli（特波那茲特鼓）是墨西哥中部阿茲特克及相關文化�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/teponaztli-history.webp" alt="特波那茲特鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 特波那茲特鼓起源於中墨西哥的阿茲特克文明，是古代中美洲最重要的打擊樂器之一。這種狹縫鼓由整段木材挖空製成，通常採用硬木材質，具有獨特的共鳴特性。
 
 在阿茲特克帝國時期，特波那茲特鼓廣泛應用於宗教儀式、戰爭和慶典活動中。其深沉而富有穿透力的音色被認為具有神聖意義，常與其他打擊樂器配合使用。樂器名稱源自納瓦特爾語，反映了其在古代中美洲文化中的重要地位。
@@ -36,12 +38,18 @@ Teponaztli（特波那茲特鼓）是墨西哥中部阿茲特克及相關文化�
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/teponaztli-timbre.webp" alt="特波那茲特鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 特波那茲特鼓屬裂縫鼓，發聲來自空心硬木原木上切出的「H」形雙舌。兩舌因長短或厚薄不同，產生兩個音高，通常約三度或四度，因此音域狹窄，主要提供節奏與雙音對比。演奏者以橡膠頭木槌或鹿角敲擊舌片，音色來自木舌振動與鼓腔共鳴。部分鼓雕成張口動物，末端孔洞可增加音量；另有鼓在底部開孔。大型鼓置於支架，小型鼓可肩背，便於舞蹈、詩歌朗誦或戰爭通訊。不同於蒙皮鼓，它不靠鼓皮振動，而以固定木舌產生雙音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/teponaztli-material.webp" alt="特波那茲特鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Teponaztli的發聲體為空心硬木原木，常經火烤硬化；頂面切出 H 形縫隙形成舌片。演奏工具載明為橡膠頭木槌或鹿角。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/teponaztli-technique.webp" alt="特波那茲特鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 特波那茲特鼓是墨西哥中部阿茲特克等文化的體鳴裂縫鼓。較大鼓置於支撐架，較小鼓可置於架上或以肩帶掛在肩上。發聲時，用橡膠頭木槌或鹿角敲擊鼓面兩道裂縫切出的舌片；舌片長短或厚薄不同，產生兩個音，常相距約三度或四度。初學可先練四音節節奏型：托、科為低音，提、基為高音；托、提為重拍，科、基為弱拍，再配合鼓皮樂器為舞蹈或詩歌朗誦伴奏。

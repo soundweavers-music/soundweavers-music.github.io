@@ -28,16 +28,24 @@ youtube_ids: BLbI0OCMKhE bGmIKl03lSM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lesiba-history.webp" alt="樂希巴琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1806年Barrow、1810年Alberti、1910年Barnard與1934年Kirby均記錄Lesiba，顯示其至少在19世紀初已被記錄。它被視為Basotho與南非Khoikhoi的民族樂器，主要由牧人與牧童吹奏，用以向牛群發出信號，也供自娛。今日演奏者極少，但Lesotho廣播電台以其聲音作為新聞節目開始訊號。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lesiba-timbre.webp" alt="樂希巴琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 樂希巴琴以呼吸通過羽管激勵長弦，產生強勁的嗡嗡聲，通常為短促音，音域限於小型有限音階。吸氣主要激發弦的第五至第十及第十二泛音，吐氣常伴喉音或哼唱，使單一演奏者聽來像多聲部。音量由口腔與喉腔氣柱共鳴控制，可從微弱低語到強而振動。早期記述稱其音似遠處模糊樂聲或獵號，亦有人形容兼具弦樂與氣樂色彩。它同屬無支撐口共鳴弓琴，但以氣流振動弦，且未見其他同類弦風樂器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lesiba-material.webp" alt="樂希巴琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 樂希巴琴屬無支撐口共鳴弓，發聲體為壓扁的羽管，連接到長弦，弦張於硬木條上。共鳴依靠演奏者口腔與喉部，非樂器本體部件。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lesiba-technique.webp" alt="樂希巴琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以雙手環握羽管，置於唇內但不觸碰，再以急促吸氣或呼氣激發弦振動。初學可先練吸氣，使弦產生泛音；呼氣時可搭配喉音或哼唱，讓單人演奏出現多聲部效果。發聲多在短促音上進行，音域有限，宜先掌握基本泛音與呼吸控制。

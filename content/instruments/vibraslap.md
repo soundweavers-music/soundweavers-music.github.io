@@ -28,16 +28,24 @@ youtube_ids: TZeVWeD8GUc pXRqR2AJG4M
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/vibraslap-history.webp" alt="振音拍——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 振音拍的歷史可追溯至非洲的下顎骨樂器，以驢或斑馬的下顎骨敲擊，鬆動牙齒震動發聲；它隨被奴役者傳入南美，稱作 Quijada。1967年，Martin Cohen 取得第一項專利，將動物頭骨概念改為金屬線、木球與木盒內金屬銷釘的現代版本。打擊樂手 Bobby Rosengarden 曾建議製作不易損壞的下顎骨，Cohen 亦提到曾在 Cal Tjader 專輯中聽到此類聲音。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/vibraslap-timbre.webp" alt="振音拍——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 振音拍屬體鳴樂器（112.1），發聲時一手握金屬線，另一手掌心敲擊木球；箱內鬆動的金屬銷或鉚釘振動並撞擊木箱，產生顫動與撞擊聲。木箱作為共鳴體，使箱內金屬機件的振動聲透過箱體發出。與傳統驢或斑馬下顎骨相比，它以木球、金屬線與箱內金屬銷取代鬆動牙齒，並為不易斷裂的現代版本。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/vibraslap-material.webp" alt="振音拍——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 振音拍屬體鳴樂器，北美現代版本，由一根彎成U形的硬金屬線連接木製球體與中空木盒；盒內有金屬齒及以鬆動銷釘或鉚釘固定的金屬機構，擊打球體時金屬件在盒內振動碰撞。其尺寸與材質有多種。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/vibraslap-technique.webp" alt="振音拍——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者一手握住振音拍的金屬線，另一手以掌心作為敲擊面，將木球敲向掌心。箱體為共鳴體，內部裝有鬆動的金屬銷釘或鉚釘；敲擊後，這些金屬件在箱內振動並撞擊箱壁，發出震動聲。初學者可先練習穩定握持金屬線，再以輕而明確的動作讓木球觸碰掌心，注意不要直接敲擊箱體，以免影響共鳴與音色。

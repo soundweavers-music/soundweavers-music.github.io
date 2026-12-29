@@ -26,16 +26,24 @@ source_url: https://soundweavers-music.github.io/instruments/ahardin/
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ahardin-history.webp" alt="阿哈迪恩琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿哈迪恩琴屬音樂弓，由南部圖阿雷格人演奏，其製作方式容易即興完成；目前主要被視為女孩的遊戲。Tahardant 為其陰性形式，同時也是一種撥弦樂器的名稱，形似吉他，流行於尼日河彎曲地區，由圖阿雷格人的「宮廷工匠」與桑海人的格里奧演奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ahardin-timbre.webp" alt="阿哈迪恩琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿哈迪恩琴屬音樂弓，發聲來自弦的振動；演奏者以倒置葫蘆置於弓身彎曲處作共鳴箱，以左手手指決定旋律，右手拇指與食指以規則動作夾弦使其振動。與 imzad 相比，兩者皆以左手手指控制旋律，但阿哈迪恩琴以弓弦與共鳴葫蘆發聲；不同於同名的 tahardant，後者為撥弦吉他類樂器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ahardin-material.webp" alt="阿哈迪恩琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿哈迪恩琴的琴身為一根彎曲樹枝，以生皮或金合歡樹皮搓成的繩索固定。共鳴箱使用倒置葫蘆，放置於地面，並壓在琴弓彎曲處。演奏者以膝蓋壓住葫蘆，使整體穩定。琴弦材質不詳；其餘部件僅見上述樹枝、繩索與葫蘆。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ahardin-technique.webp" alt="阿哈迪恩琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏阿哈迪恩琴時，先將彎曲樹枝以生皮或金合歡樹皮扭繩固定，再把倒置葫蘆放在弓的彎曲部分並貼地，以膝蓋壓住容器穩定整體。發聲時，左手手指如同 imzad 那樣按弦決定旋律，右手拇指與食指夾住弦，以規律動作使其振動。初學可先練習膝壓與持弓穩定，再分開左手定音、右手夾弦振動，逐步合手。

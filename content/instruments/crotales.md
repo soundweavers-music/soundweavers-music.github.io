@@ -24,16 +24,24 @@ youtube_ids: 701rKIiurk8 IDgJnI_bQTs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/crotales-history.webp" alt="古鈸——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古鈸名稱源自希臘語「克羅塔隆」，指響板或搖鈴。現代古鈸以半音排列，音域可達兩個八度，樂譜常低兩個八度記寫。管弦樂中，柏遼茲《羅密歐與朱麗葉》（1839）為早期使用之一，後見於德布西、拉威爾、杜蒂耶等作品。當代約翰·亞當斯、茱莉亞·沃爾夫亦用於管弦樂與神劇；搖滾鼓組、音樂劇編制與現場演出也採用，顯示其由管弦樂擴展至流行音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/crotales-timbre.webp" alt="古鈸——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 現代古鈸按半音排列，音域可達兩個八度。其聲音接近小型調音鐘，但更明亮、共鳴更長。與調音指鈸相比，古鈸較厚較大，表面有細溝。古鈸可以硬槌敲擊、兩片互擊或拉奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/crotales-material.webp" alt="古鈸——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古鈸的發聲體為小型調音圓盤，以青銅或黃銅製成，呈扁平頂面，底部有乳突狀結構，盤面並有細微溝槽。其演奏方式包括以硬槌敲擊、兩片互擊或以弓拉奏。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/crotales-technique.webp" alt="古鈸——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 取一片或多片調音圓盤，以硬槌敲擊；也可將兩片互擊，或以弓拉奏。初學先聽辨單片音高，再按半音排列練習；讀譜時注意實際音高比譜面高兩個八度。

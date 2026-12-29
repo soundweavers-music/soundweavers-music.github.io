@@ -28,16 +28,24 @@ Kangling（藏語 rkang-gling，字面意為「腿笛」或「腿骨號」）是
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kangling-history.webp" alt="脛骨號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 脛骨號見於藏傳佛教，主要用於施身法與由施身法行者主持的喪禮；其使用限於戶外施身法，並搭配施身法鼓與鈴。17世紀至18世紀中，噶陀寺的 Chopa Lugu 以朝聖途中夜吹骨號聞名，令同行商務旅客惱怒，後被稱作「劈開中國懸崖的施身法瑜伽士」。後世除人腿骨或股骨外，亦見木製，現常用金屬替代成腿骨形，兩端加飾松石、珊瑚、金銀或銅箍，於密法中吹奏，象徵無常。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kangling-timbre.webp" alt="脛骨號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其發聲原理屬氣鳴，以吹奏骨管或仿骨管體發聲。與喇叭、號角類相比，它以人骨或金屬仿製，用於密法、戶外儀式，常與鼓、鈴合奏，並作為召喚餓鬼、切斷我執的法器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kangling-material.webp" alt="脛骨號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 脛骨號的號身以人的脛骨或股骨製成，亦可用木材製作，另有以金屬替代製成腿骨形狀者。號身兩端可包飾鑲嵌松石、珊瑚的金銀或銅箍，並作鏤花裝飾。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kangling-technique.webp" alt="脛骨號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 可確認的基本操作為：於密法或斷我執儀式中，以吹號方式發聲，通常與手鼓、鈴同用，且限於戶外；修持者吹奏作為無畏姿態，用以召喚飢鬼與魔，並作為切斷我執之舉。

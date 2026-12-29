@@ -147,6 +147,8 @@ Why? It comes down to what acoustics calls boundary conditions.
 
 Double the wavelength and the frequency halves: the pitch drops a whole octave. That is why the clarinet family (especially the bass clarinet), though it doesn't look especially long, can produce a low register deep enough to be frightening. It is one of the pieces of magic that the creator and physics give to instruments.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch35-s01.webp" alt="A Dialogue Between Strings and Tubes — Chordophones and Aerophones — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 36: Struck and Electric — Membranophones, Idiophones and Electrophones
 
 Leaving the strings and tubes that carry melody, we come to a territory full of primal rhythm, metallic sheen and futuristic technology. These three classes change pitch in a completely different way: drums by the tension of a membrane, xylophones by the length of wooden bars, electronic instruments by circuitry.
@@ -214,6 +216,8 @@ The representative is the **synthesizer**. A synthesizer is a true "creator inst
 
 With that logic a synthesizer can not only imitate every traditional instrument in the world, it can invent new science-fiction sounds—a laser gun firing, a starship landing, a deep-sea monster roaring. Electrophones break the limits of matter and leave human imagination as the only boundary of timbre.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch36-s01.webp" alt="Struck and Electric — Membranophones, Idiophones and Electrophones — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 37: Exploring the Edges of Sound — Defining and Classifying Range
 
 We have studied a lot of instruments, and in the end we have to face one harsh physical fact: **no instrument and no voice can do everything.**
@@ -275,6 +279,8 @@ By now you have the acoustic eye that sees through to what an instrument really 
 Carry this physical and acoustic understanding with you. We are about to enter the last stage, where all of this is put to use together. We explore the secrets of the human voice, and look down from a height at the whole orchestra and the music of the world.
 
 ![How theoretical range, practical range and comfortable range relate](/assets/theory/en/range-three-levels.svg)
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch37-s01.webp" alt="Exploring the Edges of Sound — Defining and Classifying Range — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 38: The Secret of the Human Voice — Six Voice Parts and Natural Range
 
@@ -367,6 +373,8 @@ Take the planning of an interactive music system, for example an interactive pit
 
 These are usual ranges, not absolute ones. The conditions of individual vocal folds vary a great deal.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch38-s01.webp" alt="The Secret of the Human Voice — Six Voice Parts and Natural Range — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 39: The Orchestra's Spectrum of Timbres — Putting Instrument Ranges to Work
 
 Now let's widen the view from a single human voice to a symphony orchestra holding eighty to a hundred musicians, or to a modern pop band with synthesizers and a drum kit.
@@ -429,6 +437,8 @@ Take the different genres of modern music: they hold completely different philos
   Produce ambient or post-rock, though, and the strategy reverses completely. In these genres the vocal may step back to the second line or vanish altogether, and its place as the star is taken by "a sense of space" and the "wall of sound". Electric guitars, through heavy distortion and delay and reverb, deliberately fill every part of the spectrum from the low-mid to the high. The engineer does not chase extreme clarity in any single instrument; instead EQ is used to make the frequencies of the various synths and guitars interweave and overlap, creating an enormous, immersive roar and a sense of floating with no edges.
 
 Music production is, at heart, the precise placing of the paint of each range on a limited three-dimensional canvas: frequency, time and volume.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch39-s01.webp" alt="The Orchestra&#x27;s Spectrum of Timbres — Putting Instrument Ranges to Work — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 40: Overlapping Sounds and Cultural Diversity — Harmony and the World's Tunings
 
@@ -512,3 +522,6 @@ It is the vibration of physics, the perfect ratios of mathematics, the trace of 
 Congratulations: you have walked all 20 chapters of this course in music theory and the wide view. What you hold now is no longer a set of rules memorised for an exam, but a "musical ear" that can hear through physical frequency, read the markings of time, and embrace the diversity of the world's cultures with the broadest heart. Take this deep knowledge and this wide view, and go listen, go enjoy, go create the musical universe that belongs to you.
 
 ![Cent positions of 12-TET, just intonation and gamelan slendro compared](/assets/theory/en/world-tunings.svg)
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch40-s01.webp" alt="Overlapping Sounds and Cultural Diversity — Harmony and the World&#x27;s Tunings — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

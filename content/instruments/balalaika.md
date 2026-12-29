@@ -28,16 +28,24 @@ youtube_ids: UAfuMol1e-0 hH5znHQ9QRY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balalaika-history.webp" alt="巴拉萊卡琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉萊卡琴最早見於1688年逮捕文件，1700與1714年文件亦提及；1771年詩作《Elysei》出現其名。早期有2至6弦，19世紀演為三角琴身、較短琴頸。1880年代瓦西里·安德烈耶夫與製琴師伊萬諾夫標準化琴制，帕塞爾斯基加入全半音品與管弦樂尺寸。蘇聯時期支持巴拉萊卡管弦樂團，紅軍合唱團亦改用巴拉萊卡與多姆拉；20世紀俄國以外對俄羅斯民間樂器興趣增長，與安德烈耶夫等早期西方巡演有關。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balalaika-timbre.webp" alt="巴拉萊卡琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴拉萊卡琴以三根弦撥動發聲，其中兩根通常調成同音，第三根高純四度；三角空心木身提供共鳴，但餘音較短，演奏旋律時常需快速掃弦或撥弦以維持連續。高音型音域較高，多負責旋律與和弦；中低音型尺寸較大、弦較長較粗，音域較低。prima、secunda 與 alto 可依樂曲用手指或撥片彈奏，bass 與 contrabass 則使用皮革撥片，且後兩者以支腳立地，音量與低音延續較由撥片材質和彈奏方式控制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balalaika-material.webp" alt="巴拉萊卡琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉萊卡琴為三角形中空木製琴身，面板多用雲杉、常綠樹或冷杉，背板由三至九片木段拼成，通常為楓木。早期弦為腸弦，最細旋律弦用不鏽鋼，今多改用尼龍弦。早期品絲以動物腸線綁於琴頸。低音與倍低音以皮革撥片彈奏，甚至使用鞋跟皮革；琴腳支撐為木或金屬插銷。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balalaika-technique.webp" alt="巴拉萊卡琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴拉萊卡琴初學可先依三弦定音：兩條弦同音，第三弦高純四度。小型琴以手指或撥片彈奏，傳統上右手食指側面可發聲；低音與倍低音型則以支腳立於地面，使用皮革撥片。因延音較短，演奏旋律時需快速掃弦或撥弦。左手按弦時，尤其prima型常用拇指壓按低音弦協助構成和弦。

@@ -28,16 +28,24 @@ youtube_ids: sG-2EIGEexw d2fuA5q3S1A
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dayereh-history.webp" alt="達葉雷框鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 框鼓在伊朗與中亞歷史悠久，中古波斯語稱 dap，與達夫（daf）同源；公元前六至五世紀貝希斯敦銘文已見框鼓形象。dayereh 一名在波斯語意為「圓」，長期用於民間節慶、婚禮與歌唱伴奏。隨著波斯音樂文化傳播，類似框鼓也見於阿富汗、中亞、巴基斯坦與印度等地。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dayereh-timbre.webp" alt="達葉雷框鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 達葉雷框鼓的音色明亮而清脆，鼓面中央與邊緣音色不同：中央較低沉、邊緣較高而短促。鼓框上的金屬響片（若有）會隨敲擊發出細碎聲響。與達夫相比，dayereh 通常較小、音量較輕，音色較適合室內歌唱與民間合奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dayereh-material.webp" alt="達葉雷框鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 圓形木框，寬度與深度依地區而異；現代亦有金屬框。鼓面傳統用魚皮或山羊皮，現代常用合成皮。部分形制在框上開孔裝薄金屬片或金屬環作響片；木框可浸水軟化後彎曲成型，鼓面以另一木框或釘子固定。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dayereh-technique.webp" alt="達葉雷框鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 以一手持框鼓，另一手以指尖和手掌敲擊鼓面中央與邊緣；可練習指扣相鄰手指後突然彈出的手法，發出清脆短音。初學先穩定持鼓，分別敲擊中央與邊緣感受音色差異，再加入手指彈出與節奏變化。

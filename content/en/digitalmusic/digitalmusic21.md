@@ -275,3 +275,8 @@ Next lesson we look at advanced reverb settings, from room and hall to plate and
 - When stacking delays, keep the frequency ranges apart and the rhythms from colliding
 
 ![Key points from the closing](/assets/digitalmusic/en/kp-21-12.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch21-s12.webp" alt="Using Delay: Stereo Width and Stacking a Wall of Sound — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch21-s14.webp" alt="Using Delay: Stereo Width and Stacking a Wall of Sound — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

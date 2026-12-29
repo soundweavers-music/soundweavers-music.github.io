@@ -308,6 +308,8 @@ LUFS 是科學工具，但音樂終歸是藝術。**不要讓數字綁架你的�
 
 請拿一首混好的歌，在總線上做一次響度檢查：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s12.webp" alt="響度標準：LUFS 觀念與 Limiter 使用－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 掛一個 LUFS 表頭（如免費的 Youlean 或 DAW 內建），播完整首，記下整合式 LUFS 與最高的真實峰值。
 2. 先放一顆壓縮器：比例約 2:1 到 4:1、啟動 10–30 毫秒、釋放 50–100 毫秒，增益衰減控制在 1–3 dB。
 3. 再放一顆 Limiter：天花板設在 -1 dBFS，用門檻調整壓制量，增益衰減不超過 3–6 dB，並開啟真實峰值檢測。
@@ -329,6 +331,8 @@ LUFS 是科學工具，但音樂終歸是藝術。**不要讓數字綁架你的�
 | **最佳實務** | 保留動態，用多級處理而非單一 Limiter 硬撐 |
 | **最終檢查** | 確認 Integrated LUFS、True Peak、LRA 符合規範 |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s13.webp" alt="響度標準：LUFS 觀念與 Limiter 使用－總結（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 掌握 LUFS 和 Limiter，你就掌握了音樂製作的「最後一哩路」。在串流時代，智慧地使用響度工具，才能在保留音樂感動的同時，滿足所有播放環境的技術要求。
 
 ---
@@ -338,5 +342,7 @@ LUFS 是科學工具，但音樂終歸是藝術。**不要讓數字綁架你的�
 - [Wikipedia：LUFS](https://en.wikipedia.org/wiki/LUFS) —— 支撐第一、三節 LUFS 的定義、K 加權，以及整合式／短期／瞬時三種測量方式。
 - [ITU-R BS.1770 (Algorithms to measure audio programme loudness and true-peak audio level)](https://www.itu.int/rec/R-REC-BS.1770/en) —— 支撐第一、四節關於響度與 True Peak 量測的國際標準依據。
 - [Wikipedia：Loudness war](https://en.wikipedia.org/wiki/Loudness_war) —— 支撐第九節響度戰爭與過度限縮為何不再有利的討論。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch28-s14.webp" alt="響度標準：LUFS 觀念與 Limiter 使用－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

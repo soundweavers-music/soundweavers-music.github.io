@@ -28,16 +28,24 @@ youtube_ids: O_1JdoK885A E2CGxZ0YMU4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gyil-history.webp" alt="吉爾木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 吉爾木琴為西非木琴，在迦納北部與布吉納法索南部達加拉族、比里弗族的音樂傳統中具有地位。其重要傳播與教學發展可由伯納德·沃馬（2018年逝世）代表；他出身迦納上西部，長期教授吉爾木琴，並將此樂器介紹給世界各地聽眾。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gyil-timbre.webp" alt="吉爾木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 僅知吉爾木琴為西非木琴，有十七鍵，鍵下置葫蘆，以木槌橡膠頭敲擊，通常成對演奏，並伴 kuor 葫蘆鼓；一人演奏時以鼓與槌柄部分伴奏。其發聲分類屬定音體鳴木琴系統。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gyil-material.webp" alt="吉爾木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 吉爾木琴的發聲體為十七個琴鍵，琴鍵下方設置葫蘆作為共鳴部件。演奏使用木製琴槌，槌頭包覆橡膠。伴奏樂器為葫蘆製鼓「庫爾」。琴身、框架及其他未提及部件之材質亦未見記載。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gyil-technique.webp" alt="吉爾木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏吉爾木琴時，以木製、頭部包覆橡膠的槌敲擊十七片木鍵發聲。通常兩人成對演奏，並以 kuor 葫蘆鼓伴奏；也可由一人演奏，以鼓與槌部分作為伴奏。初學可先掌握持槌敲鍵、與鼓聲配合的基本順序。

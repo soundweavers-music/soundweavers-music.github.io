@@ -2,6 +2,7 @@
  "來源所列示範影片顯示，Eigenharp Alpha 被用於演奏《星際大爭霸》賽隆人主題與詹姆斯龐德主題，也出現在樂團現場演出中；這些場合多屬電子音樂與影視主題改編，樂器本身作為控制器驅動軟體發聲。": "The demonstration videos listed in the source show the Eigenharp Alpha being used to play the Cylon theme from Battlestar Galactica and the James Bond theme, and it also appears in live band performances; these occasions are mostly electronic music and adaptations of film and television themes, with the instrument itself acting as a controller that drives software to make the sound.",
  "來源資料未載明艾根豎琴琴身、發聲體與其他部件的具體材料。該樂器為電子控制器，聲音由其驅動之軟體產生，而非以傳統發聲體發音。來源僅提及各型號具備吹管、鍵盤矩陣、滑帶控制器，以及部分型號的打擊鍵、耳機輸出、麥克風前級與第二條滑帶控制器等部件，未說明這些部件使用何種材質。": "The source does not state the specific materials of the Eigenharp's body, sounding body or other parts. The instrument is an electronic controller, and the sound is produced by the software it drives rather than by a traditional sounding body. The source mentions only that the models have a blowpipe, a key matrix and strip controllers, and that some models have percussion keys, a headphone output, a microphone preamp and a second strip controller; it does not say what materials these parts are made of.",
  "克拉維奧林電子琴": "Clavioline",
+ "哈蒙德電風琴": "Hammond Organ",
  "圖片：Ross Elliott／CC BY 2.0": "Image: Ross Elliott / CC BY 2.0",
  "多維控制、現場電子表情｜按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）": "multi-dimensional control, live electronic expression | A key opens the room (keyboard interface, bellows, electronics and sampling)",
  "手指按力度感應鍵陣，吹氣與滑帶控制音高": "Finger press velocity-sensitive key array, blow and slide to control pitch",
@@ -9,6 +10,7 @@
  "按鍵打開的機械房間（鍵盤介面、風箱、電子與取樣）": "A key opens the room (keyboard interface, bellows, electronics and sampling)",
  "泰爾哈莫尼琴": "Telharmonium",
  "澳洲／全球取樣器文化": "Australia / global sampler culture",
+ "特勞託尼琴": "Trautonium",
  "示範影片中，Eigenharp Alpha 被用於演奏《星際大爭霸》賽隆人主題與詹姆斯龐德主題，也出現在樂團現場演出中；這些場合多屬電子音樂與影視主題改編，樂器本身作為控制器驅動軟體發聲。": "In the demonstration video, Eigenharp Alpha was used to play the Cylon theme and James Bond theme of \"Star Wars\", and also appeared in the orchestra's live performance; these occasions were mostly electronic music and film and television theme adaptations, and the instrument itself acted as a controller to drive the software to produce sounds.",
  "美國｜歷史／電子音樂": "USA | historical / electronic music",
  "艾根豎琴是英國Eigenlabs推出的電子樂器品牌，本質為便攜控制器，聲音由其驅動軟體產生；發聲分類屬鍵盤／電鳴／機械混合，Hornbostel–Sachs編號412/31/52。構造有吹管、力度感應鍵陣、滑帶控制器，每鍵可作六向類比搖桿式控制，大型款另具打擊鍵與耳機輸出；演奏時以手指按鍵、吹氣與滑帶同時控制音高、調變": "The Eigenharp is an electronic instrument brand launched by the British company Eigenlabs; in essence it is a portable controller, and the sound is produced by the software it drives. In sounding classification it is a keyboard / electrophone / mechanical hybrid, Hornbostel–Sachs number 412/31/52. It has a blowpipe, a velocity-sensitive key matrix and strip controllers, and each key can be controlled like a six-way analogue joystick; the larger model also has percussion keys and a headphone output. When playing, the fingers on the keys, the breath and the strips control pitch, modulation",
@@ -19,6 +21,10 @@
  "艾根電子控制器,Eigenharp,電子與電聲樂器,歐洲／英國,樂器教學,世界樂器,樂器介紹": "Eigenharp,Eigenharp,Electrophones,Europe / the United Kingdom,instrument teaching,world instruments,instrument introduction",
  "艾根電子控制器,Eigenharp,電子與電聲樂器,英國,樂器教學,世界樂器,樂器介紹": "Eigenharp,Eigenharp,Electrophones,the United Kingdom,instrument teaching,world instruments,instrument introduction",
  "艾根電子控制器,Eigenharp,電子與電聲樂器,英國／全球｜現代／電子音樂,樂器教學,世界樂器,樂器介紹": "Eigenharp,Eigenharp,Electrophones,United Kingdom / worldwide | modern / electronic music,instrument teaching,world instruments,instrument introduction",
+ "艾根電子控制器——教學與演奏水彩插圖": "Eigenharp — Technique watercolor illustration",
+ "艾根電子控制器——樂器材質水彩插圖": "Eigenharp — Materials watercolor illustration",
+ "艾根電子控制器——歷史背景水彩插圖": "Eigenharp — History watercolor illustration",
+ "艾根電子控制器——音色描述水彩插圖": "Eigenharp — Timbre watercolor illustration",
  "艾根電子控制器｜世界聲音": "Eigenharp | World Sound",
  "英國／全球｜現代／電子音樂": "United Kingdom / worldwide | modern / electronic music",
  "觸控按鍵、吹嘴、滑帶": "Touch buttons, mouthpiece, slide",
@@ -27,5 +33,6 @@
  "鍵盤／按鍵、風箱、電子控制": "keyboard / keys, bellows, electronic control",
  "鍵盤／電鳴／機械混合｜412/31/52 鍵盤、自由簧、電鳴與機械介面": "Keyboard / electrophone / mechanical hybrid | 412/31/52 keyboards, free reeds, electrophones and mechanical interfaces",
  "電子控制器": "electronic controller",
- "電子筆琴": "Stylophone"
+ "電子筆琴": "Stylophone",
+ "馬特諾電子波琴": "Ondes Martenot"
 }

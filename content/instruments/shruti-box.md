@@ -28,15 +28,23 @@ youtube_ids: Ae_wQ2zXU18 m9YOFlHjqrc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shruti-box-history.webp" alt="施魯蒂箱——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 在印度次大陸，施魯蒂箱的前身可追溯至持續音需求：早期音樂家以坦布拉或納達斯瓦蘭提供基準音，亞克沙加納等表演則使用普恩吉簧管。簧風琴流行後，演奏者調整其音栓以自動產生持續音，後來出現無鍵簧風琴專供此用，稱施魯蒂箱，頂部或側面設控制以調整音高。九十年代初， Nóirín Ní Riain 將其帶入愛爾蘭傳統音樂；蘇格蘭民謠歌手 Karine Polwart 與 Julie Fowlis 亦在歌曲中使用。其後電子版本普及，並可調整速度與音名，歌手與器樂演奏者皆視其為伴奏與持續音參考。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/shruti-box-timbre.webp" alt="施魯蒂箱——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 施魯蒂箱的音色溫潤而悠遠，帶有獨特的鼻音質感，整體呈現暗沉而富有穿透力的音響特徵。其音域範圍相對有限，通常在中低音區，但能夠持續發出穩定的無損音色。該樂器通過內部簧片振動產生的基音，配合共鳴腔室的放大效應，形成豐厚的泛音。其共鳴方式類似陶土樂器，具有溫暖的共鳴特性。與風笛相比，施魯蒂箱的音色更為溫和細膩；與風琴相比，則帶有更濃厚的民族色彩與原始感。這種樂器的聲音具有催眠般的冥想特質，廣泛應用於印度古典音樂中作為和聲基底，為旋律樂器提供穩定的音律參考。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shruti-box-material.webp" alt="施魯蒂箱——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 施魯蒂箱主要採用木材製作箱體框架，通常選用柚木或其他硬質木材。內部配置金屬簧片和管道系統，簧片採用黃銅或鋼製。腳踏風箱由木框架和皮革或布料製成，皮革部分用於製作氣密的風囊。共鳴腔室內部貼有麻布或其他天然纖維材料以增強音響效果。各連接處使用膠水和木釘固定，確保結構穩固與氣密性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/shruti-box-technique.webp" alt="施魯蒂箱——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

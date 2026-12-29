@@ -44,6 +44,8 @@
 
 **一筆長線。** 用水彩筆畫一條長線，起點太重，顏料堆成一團，後面就乾掉；手一抖，線就毛毛的。你要的是穩定的手，不是更多的顏料。失真的地方是：畫壞了可以重畫，聲帶不舒服要休息，所以寧可小聲、寧可短。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch04-s04.webp" alt="氣息的穩定控制（吹衛生紙訓練、長音與動態氣息分配）－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **澆花。** 一桶水從盆口倒下去，土會被沖出一個洞，水全流光。用灑水器慢慢走一圈，每寸土都吃得到水。同一桶水，差別在分配。
 
 **斜坡，不是階梯。** 漸強要像推車上斜坡，一路推上去；用喉嚨控制則是走樓梯，一格一格跳，聽起來會「咔、咔」。
@@ -114,3 +116,5 @@
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. 為什麼把長音做在吸管或半閉口狀態上會比較省力：口腔後方增加阻力，聲帶可用較低的壓力振動。[PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 支撐不是單一動作，不同歌手用不同的軀幹策略；重點在氣流送得穩，不在姿勢像不像誰。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* 長時間用聲時的補水與休息建議；氣流練習做多了，保養比硬撐重要。[PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch04-s07.webp" alt="氣息的穩定控制（吹衛生紙訓練、長音與動態氣息分配）－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

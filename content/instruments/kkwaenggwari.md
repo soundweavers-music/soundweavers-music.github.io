@@ -28,6 +28,8 @@ Kkwaenggwari是韓國傳統音樂中的小型扁平銅鑼，發聲分類屬體�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kkwaenggwari-history.webp" alt="小鑼（農樂）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小鑼（꽹과리）源於韓國，是傳統農樂與風物中的核心打擊樂器。其起源可追溯至韓國古代，與農業社會的民俗活動密切相關。在朝鮮半島的農村地區，小鑼逐漸演變成農民祭祀、豐收慶典的重要樂器，承載著民間信仰與社區凝聚的文化內涵。
 
 自中世紀起，小鑼在三物農樂中佔據重要地位，與長鼓、圓鼓等樂器相配合，形成獨特的節奏組合。其高亮的金屬音色能穿透戶外環境，使其成為遊行與集體活動的理想樂器。隨著時間推移，小鑼的應用範圍擴展至薩滿音樂與其他民間藝術形式。
@@ -36,11 +38,17 @@ Kkwaenggwari是韓國傳統音樂中的小型扁平銅鑼，發聲分類屬體�
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kkwaenggwari-timbre.webp" alt="小鑼（農樂）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 꽹과리的音色明亮尖銳，具有鮮明的穿透力。其音域位於高音區，產生清晰而刺激的金屬質感，音色帶有獨特的鏗鏘之韻。當輕敲時，音色晶瑩透亮；當用力擊打時，會轉變為破裂感十足的碰撞音響，帶有類似鈸鑼的金屬噪音特徵。其共鳴方式直接而快速，餘韻較短，不似大鑼般的深沉延續。相較於中國銅鑼的厚重渾厚，꽹과리顯得更加輕盈靈動；與鈸相比，其音色更具獨立性與層次變化。這種樂器憑藉其高穿透力的音響特徵，在農樂隊中扮演著推動節奏、引領樂隊的關鍵角色。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kkwaenggwari-material.webp" alt="小鑼（農樂）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 小鑼（農樂）的發聲體為一面扁平銅鑼，正面是直徑約二十公分的黃銅板，背面為開放式板面，演奏時以左手遮擋以控制音量與音色。擊打用槌一般以硬木製成，例如枳樹木材。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kkwaenggwari-technique.webp" alt="小鑼（農樂）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 小鑼（農樂）為體鳴樂器，演奏者以左手握持繫於樂器的繩，拇指置於鉤上，其餘手指伸入鑼背邊緣內側，食指指尖支撐內緣；開放的鑼背可由左手遮擋，以控制音量與音色。以硬木槌敲擊黃銅鑼面發聲，敲擊力度會使高音金屬聲轉為鈸狀撞擊聲。初學先固定持握與遮擋位置，再練習輕重敲擊，掌握聲音變化。

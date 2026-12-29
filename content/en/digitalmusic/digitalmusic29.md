@@ -4,6 +4,8 @@
 
 Once you have finished mixing a song, the most important question is: "Is this really a good mix?" The ear is a highly deceptive sense: listening to the same music for a long time causes auditory fatigue, which leads you to wrong judgements. Professional analysis tools are not there to replace your ears but to cover the ear's blind spots. This lesson explains the spectrum analyser, the phase correlation meter and A/B testing in depth, to help you inspect your mix fully from two sides: objective data and subjective listening.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s01.webp" alt="Professional Analysis: Spectrum Analyser, Phase Meter and A/B Testing — The goal of this lesson:learn to inspect and improve your mix with professional analysis tools (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 1. An overview of analysis tools in mixing
@@ -293,7 +295,11 @@ An asymmetric shape means the stereo information is not balanced between the cha
 
 Professional analysis tools are the mixer's X-ray vision: the spectrum analyser lets you see through to the frequency spread, the phase meter lets you see through to the stereo structure, and A/B testing parts the fog of listening fatigue. And yet these tools always play a supporting role. What finally judges whether a mix is good is still your ears and your musical instinct.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s09.webp" alt="Professional Analysis: Spectrum Analyser, Phase Meter and A/B Testing — Recap (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Make it a habit: before you finish any mix, spend 20-30 minutes on a complete analysis check, including a spectrum sweep, a mono compatibility check and a level-matched A/B comparison. As your experience accumulates you will spot problems faster and faster, and fix them precisely.
 
 **Homework for this lesson**: pick a mix you are working on and run a complete analysis following the six steps in this lesson (first listen, spectrum analysis, phase check, A/B comparison, cross-system verification, final confirmation). Note what you find at each stage and the adjustment you make in response. Then pick three commercially released reference tracks, match the levels and do an A/B comparison, writing down the specific differences between your mix and the references.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s10.webp" alt="Professional Analysis: Spectrum Analyser, Phase Meter and A/B Testing — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

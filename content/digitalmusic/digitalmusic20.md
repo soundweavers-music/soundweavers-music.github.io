@@ -258,6 +258,8 @@ Hall，Decay 2.0~3.0 秒，Pre-delay 20~40ms（比主唱短，使其位於主唱
 
 請拿一份至少五軌的混音，把殘響從「每軌自己掛」改成三層 Send/Return：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s11.webp" alt="Reverb 空間營造：Send/Return 架構與層次感－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 新增三條 Aux 軌，命名 Room、Plate、Hall，各掛內建 Reverb，Mix 設成純濕訊號。
 2. 三層 Decay：Room 約 0.4–0.8 秒、Plate 約 1.5–2.5 秒、Hall 約 2.0–4.0 秒。
 3. 每條 Return 掛內建 EQ 做低切與高切，低切約 200–400Hz、高切 8kHz 到 16kHz。
@@ -270,6 +272,8 @@ Hall，Decay 2.0~3.0 秒，Pre-delay 20~40ms（比主唱短，使其位於主唱
 
 Reverb 是混音中建構三維聲場的核心工具。透過 Send/Return 架構，我們能高效、靈活地使用多種殘響，分別掌控音場的寬度、深度與高度。掌握 Pre-delay、Decay Time、EQ 以及 Early Reflections 與 Tail 的關係，就能精準設計出每首歌獨特的聽覺空間。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s12.webp" alt="Reverb 空間營造：Send/Return 架構與層次感－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 請記住：好的殘響是「聽不出來」的殘響——它不應該被注意到，而是讓整體混音感覺更自然、更立體、更有情感。花時間仔細調整每一條 Send Level，你會發現混音從 2D 平面變成 3D 立體的關鍵，就在於這些看不見的空間細節。
 
 ---
@@ -279,5 +283,7 @@ Reverb 是混音中建構三維聲場的核心工具。透過 Send/Return 架構
 - [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第一節殘響的自然聲學成因與空間特徵。
 - [Wikipedia：Reverb effect](https://en.wikipedia.org/wiki/Reverb_effect) —— 支撐第二節演算法殘響與 convolution 等數位殘響類型的原理。
 - [Wikipedia：Impulse response](https://en.wikipedia.org/wiki/Impulse_response) —— 支撐第二節 convolution reverb 以脈衝響應取樣真實空間的概念。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s13.webp" alt="Reverb 空間營造：Send/Return 架構與層次感－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

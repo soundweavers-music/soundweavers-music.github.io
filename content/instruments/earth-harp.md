@@ -28,16 +28,24 @@ youtube_ids: qrjcOpq_Nw0 MDPpUiXhYyc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/earth-harp-history.webp" alt="地球豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 地球豎琴是由美國藝術家威廉·克羅斯（William Close）於1990年代創造的當代樂器。這項創新源自克羅斯對建築聲學與環境音樂的深厚興趣。他設計這件樂器的目的是突破傳統樂器的物理限制，利用建築物本身作為共鳴腔體。地球豎琴首次亮相於美國加州，隨後在世界各地的音樂節與藝術展覽中展出。該樂器運用超長琴弦連接建築物的不同位置，透過弦樂共鳴產生深沉而獨特的音色，被譽為結合建築、音樂與環境藝術的傑作。地球豎琴的出現開啟了當代樂器設計的新視野，吸引全球音樂家與藝術家的關注，成為二十一世紀實驗音樂的重要象徵。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/earth-harp-timbre.webp" alt="地球豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 地球豎琴音色深沉而空靈，具有獨特的環境共鳴特性。其音質介於豎琴與鋼琴之間，帶有溫潤而略感蒼涼的質感。低音區渾厚有力，中音區柔和優美，高音區清澈透亮。該樂器利用建築物或自然地形作為共鳴體，使聲音與周遭環境產生共鳴，營造出廣闊的音響空間感。與傳統豎琴相比，地球豎琴音色更加厚實且具有環境融合性；與鋼琴相較，其共鳴時間更長，音色更具有流動感。每根弦都能獨立發聲，整體音響效果如同大地本身在歌唱，呈現出自然、宏大且富有詩意的音樂特徵。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/earth-harp-material.webp" alt="地球豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為跨接舞台與建築之間的長弦：弦由舞台端的共鳴箱延伸至建築高處的錨點。弦與共鳴箱的具體用料未見詳細記載。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/earth-harp-technique.webp" alt="地球豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者先戴上塗有松香的手套，沿弦面以手掌撫擦，使長弦持續振動發聲；改變摩擦位置與速度可改變音高與音色，也可撥弦或用槌敲擊製造斷奏。初學先從單弦的穩定摩擦開始，再練習在弦與弦之間移動。

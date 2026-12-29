@@ -27,15 +27,23 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Dundun_malinke.
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dundun-history.webp" alt="敦敦鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 沙漏形敦敦鼓被視為西非格里奧最古老樂器之一，可追溯至波諾、約魯巴、迦納帝國與豪薩。十八世紀已有鼓手以音調傳遞儀式與命令等訊息，可傳四至五英里，並由其他鼓手接力至二十英里。約魯巴與達貢巴發展出以敦敦鼓為核心的格里奧音樂；塞雷爾的塔馬鼓則用於成年禮與王室場合。二十世紀，敦敦鼓進入西非流行音樂，如塞內加爾姆巴拉克斯、奈及利亞富吉與朱朱，也用於婚禮、葬禮與樂團編制。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dundun-timbre.webp" alt="敦敦鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 敦敦鼓音色低沉厚重，具有溫潤而深邃的音響特徵。其音域位於打擊樂器的低頻範圍，能夠產生共鳴深長的低頻振動，為樂隊奠定堅實的節奏基礎。鼓面震動時產生的共鳴方式獨特，聲波能在鼓腔內充分迴盪，使音色顯得渾厚有力。相比於音色明亮的高音鼓類樂器，敦敦鼓聲響更顯沉穩內斂；與貝斯相比，其音色更具有人文溫度和民族特色。在西非樂隊編制中，敦敦鼓常與其他打擊樂器互相交織，其低頻共鳴與高音鼓形成對話，共同構建複層的節奏織體，營造出獨特的非洲音樂韻味。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dundun-material.webp" alt="敦敦鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 敦敦鼓鼓身採用實心木桶製造，多使用非洲硬木如紅木或柚木。鼓面為天然動物皮革，通常選用牛皮或羊皮，經過傳統處理與張緊。鼓邊框由木材或金屬環加固。敲擊工具包括木製鼓槌與手掌，木槌多由硬木製成，頂端包裹皮革或布料以調整音色。傳統製作中，金屬配件如鐵環用於加強鼓身結構與音響效果。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dundun-technique.webp" alt="敦敦鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 敦敦鼓為西非沙漏形膜鳴鼓，演奏時將鼓身夾於腋下與肋骨之間，以手臂擠壓皮繩改變鼓面張力；放鬆時音高較低，加壓時音高升高，並可在單次擊打中改變音高。初學應先練習穩定夾持、控制擠壓幅度，再以不同音高與節奏模仿語言聲調。學習鼓語時，需記住每個詞語對應的固定短句，透過附加語境降低歧義，不可隨意替換。

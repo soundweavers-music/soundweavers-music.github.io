@@ -28,17 +28,25 @@ youtube_ids: dBVMgdjJXxo 12GEIZluo6o
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zabumba-history.webp" alt="扎布巴大鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 扎布巴大鼓起源於巴西東北部的潘帕伊巴州，是該地區豐富音樂傳統的重要組成部分。這種樂器融合了非洲鼓樂傳統與葡萄牙殖民影響，反映了巴西多元文化的歷史融合。扎布巴大鼓在十九世紀逐漸演變成形，最初用於民間慶典與宗教儀式中的福雷羅音樂（Forró）。隨著時間推進，它成為巴西民間音樂的標誌性樂器，特別是在草根音樂與狂歡節中廣泛應用。二十世紀中期，扎布巴大鼓隨著巴西音樂的國際傳播而聞名於世，逐漸被世界各地的世界音樂愛好者所認識。其獨特的低沈音色與簡潔的演奏方式，使其成為許多傳統音樂樂隊不可或缺的樂器，並對當代拉丁美洲音樂發展產生持久影響。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zabumba-timbre.webp" alt="扎布巴大鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 扎布巴大鼓音色深沉而厚重，帶有溫潤的暗沉質感，是典型的低音打擊樂器。其音域位於極低頻段，基本音純淨而渾厚，泛音極少，使得音質顯得圓潤而不刺耳。由於鼓面經過消音處理，聲音被控制在柔和的範圍內，不會產生過度的回響。
 
 共鳴方式以膜鳴為主，木製鼓殼提供溫暖的共鳴體，增強了低頻的承載力。與標準鼓組相比，扎布巴大鼓的音色更加內斂而穩定；與低音鼓相似，但因尺寸和消音設計，聲音更具控制力和定義感。這種特性使其在巴西音樂中能夠穩健地提供節奏基礎，與其他樂器形成清晰的層次對比。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zabumba-material.webp" alt="扎布巴大鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 扎布巴大鼓的鼓身以木材製成，鼓皮可為皮製或塑膠製，並以金屬耳與張力桿調音。上鼓皮常以膠帶或布條消音，演奏時使用布包槌敲擊；下鼓皮調得較緊，以細枝狀鼓棒敲擊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zabumba-technique.webp" alt="扎布巴大鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐或站，將鼓置於身前合適位置。將鼓穩定放置於地面或夾於雙腿之間。用手掌或鼓棒敲擊鼓面中心或邊緣，不同位置產生不同音色。敲擊力度影響音量大小。以敲擊方式發聲，注意敲擊位置和力度控制。

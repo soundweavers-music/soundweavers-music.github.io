@@ -29,6 +29,8 @@ youtube_ids: reujrD8iKD4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pluriarc-history.webp" alt="多利亞克琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 多弦弧琴起源於西非地區，是當地傳統音樂文化的重要組成部分。這種弦樂器在幾個世紀前於撒哈拉以南的非洲大陸逐漸發展成熟，各地民族為其賦予不同名稱，如paata、mapu、luku和kissanga等，反映了其廣泛的地理分佈。
 
 多弦弧琴的設計充分利用當地可得的自然資源，以輕木製作空心琴體，並以蘆葦製成彎曲琴頸，體現了西非工匠的智慧與創新精神。樂器結構的多樣性——琴體可呈圓形、矩形或三角形——標誌著不同部落與社群根據各自需求與審美進行的改良與創新。
@@ -37,11 +39,17 @@ youtube_ids: reujrD8iKD4
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pluriarc-timbre.webp" alt="多利亞克琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 多弦弧琴的音色溫潤而富有穿透力，具有明亮的金屬質感與溫暖的木質共鳴相互交織的特點。其音域跨越中高音區，音色層次豐富，既不失古樸感，又帶有清晰的音質定義。由於採用蘆葦製作琴頸與多根琴弦的設計，其共鳴方式極具特色——空心琴體提供充分的共鳴腔室，使聲音具有良好的投射性與滲透力。與豎琴相比，其音色更顯原始粗獷；與琵琶相較，則多了份輕盈通透的特質。撥奏時音色明亮富韻，具有非洲打擊弦樂器典型的溫暖親和力與節奏感十足的音樂特徵。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pluriarc-material.webp" alt="多利亞克琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 樂器琴體採用輕木製成，具有良好的共鳴特性。琴頸由蘆葦彎曲製作，提供適當的柔韌性與張力調節功能。琴弦延伸於琴頸與琴橋之間，材質可能採用動物腸線或植物纖維。琴橋距琴體約38毫米，通常由木材製成。琴體上部為獨立木板，通過綁定或釘子固定於下部，整體設計充分利用西非地區可得的天然資源。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pluriarc-technique.webp" alt="多利亞克琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

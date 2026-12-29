@@ -28,16 +28,24 @@ youtube_ids: Czh1oqx0Bpw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dabakan-history.webp" alt="達巴幹鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 其名可能源自中東語詞 dbak，意為擊打；學者亦提出，它或由泛阿拉伯高杯鼓 dombak/tombak 改編放大。過去較大的雙面達巴幹鼓稱 dadabooan，橫掛於清真寺，由伊瑪目反覆擊打，向周邊宣告祈禱時間。今在棉蘭老，此類報時多被擴音電話取代，但蘇拉威西仍用 mesigit 作類似用途。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dabakan-timbre.webp" alt="達巴幹鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 達巴幹鼓為膜鳴樂器，單面鼓皮，以藤或竹製鼓棒敲擊鼓面，聲音多為短促而悶，可借鼓棒彈性作止音、滾奏、開放式擊奏；音量與音色變化主要靠擊點位置與止音控制，亦可敲擊鼓身側面與鼓口邊緣產生不同節奏音色。它是庫林當合奏中唯一的非鑼元素，主要維持節奏，與巴本迪爾同具節拍功能。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dabakan-material.webp" alt="達巴幹鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 達巴幹鼓的琴身以椰子樹幹或波羅蜜樹木掏空製成；鼓面使用山羊皮、水牛皮、鹿皮生皮或蛇皮、蜥蜴皮，其中蜥蜴皮被許多演奏者視為最佳；鼓面先以細金屬線固定，再以兩圈藤圈緊繃。演奏用鼓棒為藤或竹製。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dabakan-technique.webp" alt="達巴幹鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時通常站立，也可坐或跪。手持兩根藤或竹製鼓棒，棒身平行鼓面，以拇指與食指夾持，用手腕驅動敲擊鼓面直徑全長。可練習制音、滾奏與開放擊打，掌握鼓棒彈性帶來的快速而悶的聲音。進階可練習敲擊鼓身側面與鼓口邊緣。在 kulintang 合奏中，達巴幹鼓負責穩定速度；多數節奏模式（sinulog、duyog）於 babendil 後進入，tidto 則由它開始。

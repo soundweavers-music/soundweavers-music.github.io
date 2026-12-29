@@ -40,6 +40,8 @@ One thing to be careful about here: head resonance is not really the sound being
 
 **A guitar body.** A string stretched in mid-air and plucked is quiet; put it in a wooden box and the same vibration is much louder. The difference is not the string, it is the box. Where it breaks: a guitar's box is fixed, and the human vocal tract changes shape all the time, with swallowing, pitch and vowel.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch08-s04.webp" alt="Finding the Body&#x27;s Built-In Speaker: What Is Resonance? — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A lampshade.** The same bulb behind a shade is no brighter, but the light is gathered where you need it. That is what resonance does: it changes how the energy is distributed. It doesn't create energy out of nothing.
 
 **Pinching the end of a hose.** Fingers narrowing the outlet make the jet thinner, but it travels further. Narrowing the pharynx is that move, except that what you narrow is the shape of the channel, not the force in your throat.
@@ -106,3 +108,5 @@ Next chapter takes chest resonance itself: how to make the low-to-mid range stan
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured with a long-term average spectrum. [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
 - **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* A computer model showing that the shape of the epilaryngeal section decides whether the high-frequency energy cluster stays concentrated. [PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/).
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* Endoscopic observation shows that "head resonance" is a change in vocal tract shape, not sound being amplified inside the skull. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch08-s07.webp" alt="Finding the Body&#x27;s Built-In Speaker: What Is Resonance? — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

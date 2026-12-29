@@ -42,6 +42,8 @@
 
 **車頭燈照遠照近。** 貼近麥克風像把燈打在臉前，細節多、影子濃、低頻也厚；退開像把燈打遠，整體看得清楚，但少了質感。同一首歌需要兩種光，所以手要會移動。對回機制：你調的是「距離造成的低頻比例」和「軸心造成的高頻亮度」，不是音量旋鈕。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch42-s04.webp" alt="麥克風聲學美學：距離 (Proximity Effect) 與角度的專業掌控－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **傘擋雨，不是擋風。** 偏一個角度唱歌，就像把傘往側面斜一點：噴麥的氣流被導開，聲音還是收得到。但傘斜太多，你自己就淋濕了——偏太多，聲音會變悶、變小。
 
 **鏡頭的景別。** 主歌貼近是特寫，副歌退開是拉遠，鏡頭沒換，景別在換。這個比喻失真在於：麥克風退開並不會真的變小聲，PA 那邊的音量是固定的，改變的是音色與動態。這一點搞錯，你會越唱越退、越退越用力。
@@ -80,3 +82,5 @@
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量太大時，音準反而變差——台上把監聽或耳機開得太大，是走音常見的原因。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時靠聽覺與身體感覺；麥克風改變了你聽到的比例，所以你必須重新校準。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。唱得更大聲時，聲道的共鳴調整是可量測的動作——這也說明「靠近唱」和「用力唱」不能混為一談。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch42-s07.webp" alt="麥克風聲學美學：距離 (Proximity Effect) 與角度的專業掌控－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

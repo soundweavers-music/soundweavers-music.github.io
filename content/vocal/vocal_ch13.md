@@ -44,6 +44,8 @@
 
 **別人的鞋。** 同一雙鞋，腳長差半號就會磨。你不會因為穿不進別人的鞋，就說自己的腳有問題。KEY 也一樣：歌沒問題，你的腳也沒問題，是這雙不合。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch13-s04.webp" alt="定 KEY 的藝術：找到最舒適的表達音區 (無音樂基礎者的簡易音域測試法)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **限高架。** 卡車過不去限高龍門架，不是卡車不好，也不是路不好，是這條路的淨空高度不適合這台車。降 KEY 就是換一條路線，目的地一樣到得了。硬闖只會撞壞東西，那個東西叫聲帶。
 
 **畫框與掛勾。** 歌的音域是畫框，大小固定；你的音域是牆上的掛勾高度。同一幅畫可以掛高一點或低一點，重點是整幅都在你的視線裡，不要一半在天花板上。
@@ -114,3 +116,5 @@
 - **Berger, T., Fuchs, M., & Dippold, S. (2022).** Standardization and Feasibility of Voice Range Profile Measurements in Epidemiological Studies. *Journal of Voice.* 音域圖是標準化的客觀量測，不是憑感覺說「我唱得到」。[PMID 32402662](https://pubmed.ncbi.nlm.nih.gov/32402662/)。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* 音準同時依賴聽覺與身體感覺；戴耳機或監聽比例改變時，兩者會衝突。[PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* 外部回饋音量太大，音準反而變差。[PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch13-s07.webp" alt="定 KEY 的藝術：找到最舒適的表達音區 (無音樂基礎者的簡易音域測試法)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

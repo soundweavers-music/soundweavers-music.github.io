@@ -28,15 +28,23 @@ youtube_ids: pyJe0HdxCyk _2Qd9v-OsVo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sanxian-history.webp" alt="三弦——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 三弦為中國傳統弦鳴樂器，以撥弦發聲。名稱最早見唐代崔令欽《教坊記》，但與今制是否相同未定；明代文獻亦見記載。元代興盛，為元曲伴奏之一，明代楊慎認為始於元時；清代毛奇齡主張源自秦代弦鼗，何昌林則主張滿族發明。有研究提出可能源自中東，南宋石雕已見類似形制。其後傳至琉球成三線、日本成三味線、越南成彈三。1920年代出現四弦加弦三弦但未普及；2000年代末王振先改良；1950至1960年代蕭劍聲改革音色。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sanxian-timbre.webp" alt="三弦——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 三弦音色獨特而富有表現力，具有明亮而不失溫潤的質感。其音域寬廣，低音渾厚深沉，高音清亮嘹亮，中音飽滿有力。由於琴身為木製共鳴箱，弦線直接張於其上，共鳴方式簡潔而直接，使得音響具有穿透力強、投射遠的特點。相較於古琴的蒼涼幽遠，三弦音色更顯明快活躍；與琵琶相比，三弦的音質較為粗糲剛勁，富有鄉土味。南北方三弦因尺寸差異，音色也有區別：大三弦低音更顯厚重，小三弦則顯得輕盈靈巧。這種獨特的音響特徵使三弦在戲曲伴奏和民族樂團中具有無可替代的地位。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sanxian-material.webp" alt="三弦——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 三弦為弦鳴樂器，琴身又稱琴鼓，略呈方形，以原木鑿空或以木片膠合成木框，前後蒙蛇皮；琴頸為無品指板，琴頭開弦槽與弦軸孔，裝三個弦軸，有的飾以象牙片或骨片。發聲體為三根弦，可用絲、尼龍或鋼弦；現代鋼弦的低音與中音弦外加尼龍或銅纏繞，亦可用釣魚線、純尼龍或絲弦。彈奏工具包括指甲、動物角製撥片或琵琶指甲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sanxian-technique.webp" alt="三弦——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 三弦為弦鳴樂器，流行於中國與東亞。演奏時琴身置右大腿外側，左手持琴頸，琴身約呈四十五度；以指甲或撥片彈撥三弦發聲，亦可使用塑膠琵琶撥片於右手五指，或像胡琴以弓拉奏。初學可先依大小三弦定弦：小三弦 A-d-a 或 d-a-d1，大三弦 G-d-g，再練撥弦、泛音與擊皮等技巧。

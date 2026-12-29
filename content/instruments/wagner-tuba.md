@@ -28,15 +28,23 @@ youtube_ids: xWkfuyFzGcQ UNTmBDAgotQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/wagner-tuba-history.webp" alt="瓦格納低音號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 瓦格納低音號由瓦格納為《尼伯龍根的指環》委託製作，用以銜接圓號與長號。他原想用長號表現北歐傳說主題，後改為新樂器「Tuben」，採圓號的錐形管徑與吹嘴，而非薩克斯號的柱形管徑。1853年他拜訪薩克斯，最終由柏林C. W. Moritz完成。另有設計供長號手演奏的版本。20世紀後有廠商結合F與降B成雙調版本。其後布魯克納、理查·施特勞斯等作曲家沿用。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/wagner-tuba-timbre.webp" alt="瓦格納低音號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 瓦格納低音號擁有獨特而深沉的音色，介於法國號的溫潤與低音號的厚重之間。其音質帶有神祕的暗沉感，卻又不失金屬的光澤，常被形容為「煙霧般」和「超凡脫俗」。樂器的共鳴方式兼具法國號的圓潤迴響與銅管樂器的磅礡氣勢，音域寬廣且音色穩定。低音區渾厚有力，中音區溫潤優美，高音區則展現出明亮的穿透力。與長號相比，其音色更溫和細緻；與法國號相比，則更具低沉的威嚴感。這種獨特的音響特徵使其成為表現宏大敍事和戲劇張力的理想選擇。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/wagner-tuba-material.webp" alt="瓦格納低音號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 瓦格納低音號主要採用黃銅製造，包括管身、導管、活塞及喇叭口均為黃銅合金構成。活塞系統採用旋轉式設計，內部機械零件由精密黃銅鑄造。樂器內部採用特殊的銅管合金以優化音質共鳴。吹口採用銀製或鍍銀黃銅製成，以增強音色的明亮度。部分高級樂器的活塞彈簧採用不鏽鋼材質，確保耐久性與穩定的機械性能。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/wagner-tuba-technique.webp" alt="瓦格納低音號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

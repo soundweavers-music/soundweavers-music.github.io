@@ -1,6 +1,10 @@
 {
  "中提琴": "Viola",
  "中提琴,Viola,弦樂器,歐洲／義大利,樂器教學,世界樂器,樂器介紹": "Viola, Chordophones, Europe / Italy, instrument tutorial, world instruments, instrument introduction",
+ "中提琴——教學與演奏水彩插圖": "Viola — Technique watercolor illustration",
+ "中提琴——樂器材質水彩插圖": "Viola — Materials watercolor illustration",
+ "中提琴——歷史背景水彩插圖": "Viola — History watercolor illustration",
+ "中提琴——音色描述水彩插圖": "Viola — Timbre watercolor illustration",
  "中提琴主要由木材構成，琴身採用雲杉木製作面板，背板與側板則使用楓木，具有良好的音響特性。琴頸採用堅硬的楓木製成，指板通常以烏木製作，提供耐用性與美觀性。琴弦多採用羊腸或合成材料製成，高音弦則纏繞鋁、銀等金屬線。弓則由木材、馬尾毛及金屬配件組成，共同產生中提琴特有的溫暖音色。": "The viola is made mainly of wood: the top is spruce, the back and ribs maple, all with good acoustic properties. The neck is of hard maple, and the fingerboard is usually ebony, for durability and appearance. The strings are mostly gut or synthetic, with the upper strings wound with aluminium, silver or other metal wire. The bow is made of wood, horsehair and metal fittings, and together they produce the viola's characteristic warm tone.",
  "中提琴以弓拉弦發聲，持琴方式與小提琴相同，置於左肩與臉側之間，但因琴身較大，手臂較短者宜選較小尺寸。四弦由低到高為C3、G3、D4、A4，先將A弦調至440至442赫茲，再以五度關係調其餘弦，可用調音器或鋼琴輔助。初學時須注意弦較粗、反應較慢，運弓要提前並施加更多重量；左手多用指肚按弦，指距較寬，常使用半位與三度位置，左肘需前伸或繞向最低弦，才能發出清晰音色。": "The viola is sounded by drawing the bow across the strings, and it is held as the violin is, between the left shoulder and the side of the face; because the body is larger, players with shorter arms should choose a smaller size. The four strings, from low to high, are C3, G3, D4 and A4. Tune the A string first to 440 to 442 Hz, then tune the others in fifths, with a tuner or a piano to help. Beginners must note that the strings are thicker and respond more slowly, so the bow has to start earlier and bear more weight; the left hand mostly stops the strings with the pads of the fingers, the finger spacing is wider, half position and third position are common, and the left elbow has to reach forward or round towards the lowest string for a clear tone.",
  "中提琴屬弦鳴樂器，以弓擦弦發聲，空弦由低到高為C3、G3、D4、A4，音域比小提琴低完全五度、比大提琴高八度。其弦較小提琴粗，共鳴箱較大，音色較小提琴低沉、較大提琴隱晦。發聲反應較慢，演奏者需以較重弓壓與提前運弓來控制音量與起音；弓毛較寬、弓較重，也要求更強的手臂重量與更寬指距。與同族相比，它雖與小提琴共用G、D、A三弦，音色卻更柔和深沉，常擔任內聲部。": "The viola is a chordophone sounded by drawing a bow across the strings; its open strings from low to high are C3, G3, D4 and A4, and its range is a perfect fifth below the violin and an octave above the cello. Its strings are thicker than the violin's and its soundbox larger, so the tone is lower than the violin's and more veiled than the cello's. Response is slower, and the player needs heavier bow pressure and an earlier bow stroke to control volume and attack; the wider hair and heavier bow also demand more arm weight and a wider finger spacing. Compared with the rest of the family it shares the G, D and A strings with the violin, yet its tone is softer and deeper, and it usually takes an inner part.",
@@ -13,11 +17,15 @@
  "利通古里拉琴": "Litungu",
  "十二弦電齊特琴": "Moodswinger",
  "圖片：Just plain Bill／CC0": "Image: Just plain Bill / CC0",
+ "夾於左肩與下巴，左手按弦右手運弓": "Hold it between your left shoulder and chin, press the string with your left hand and move the bow with your right hand",
+ "小提琴": "Violin",
  "弦鳴｜321.322-71": "Chordophone | 321.322-71",
+ "提琴族": "Violin family",
  "歐洲／保加利亞": "Europe / Bulgaria",
  "歐洲／荷蘭｜單一地區／文化圈": "Europe / Netherlands | single region / culture area",
+ "短提琴": "Violino Piccolo",
+ "維埃爾弓琴": "Vielle",
  "義大利／地中海地區｜地區／文化圈": "Italy / Mediterranean | regional / culture area",
  "肯亞｜單一地區／文化圈": "Kenya | single region / culture area",
- "西奧爾博琴": "Theorbo",
- "夾於左肩與下巴，左手按弦右手運弓": "Hold it between your left shoulder and chin, press the string with your left hand and move the bow with your right hand"
+ "西奧爾博琴": "Theorbo"
 }

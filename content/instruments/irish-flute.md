@@ -28,16 +28,24 @@ youtube_ids: kbrzzx1jZsU CxrssKu2Uyk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-flute-history.webp" alt="愛爾蘭長笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 愛爾蘭長笛並非愛爾蘭本土樂器，而是源自19世紀中葉波姆系統西方音樂會長笛普及前的簡單系統圓錐管長笛。它在愛爾蘭各郡都有演奏，核心區在中西部。早期製造者包括英國長笛家查爾斯·尼可森二世；19世紀後期倫敦的魯道爾與羅斯、布西等廠商推出大孔普拉滕長笛。貝爾法斯特出生的製笛師塞繆爾·科林·漢密爾頓認為，19世紀愛爾蘭普遍的軍樂長笛與短笛樂團，使社會熟悉長笛可用於舞曲；19世紀中葉經濟改善也讓更多人能取得樂器。現代製作者多模仿舊型，並調整音準以配合傳統音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-flute-timbre.webp" alt="愛爾蘭長笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 愛爾蘭長笛為氣鳴樂器，採圓錐管、簡單系統六孔指法。以 D 調為例，六孔全閉至全開可奏出 D 大調音階，並可吹出高八度 D。木製管身、特色口風與直接指法使其音色不同於西方音樂會長笛，常較帶氣聲；愛爾蘭演奏者多追求偏暗、略帶簧片感的音色。音量與管徑設計有關，普拉滕式大口徑可提供更大音量，魯道爾與羅斯式則音色略薄。與貝姆系統金屬長笛相比，其發聲原理仍靠指孔開合。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-flute-material.webp" alt="愛爾蘭長笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 愛爾蘭長笛琴身以木製為主，傳統常見材質包括可卡斯木、格瑞那迪拉（非洲黑木）、玫瑰木、烏木與黃楊木。現代也有以德爾林、聚氯乙烯或竹製成，惟木製仍最普遍。發聲體材質未載明。舊式長笛的附加鍵使用白鑞塞子與銀片；現代款式可無鍵或加不同數量金屬鍵。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-flute-technique.webp" alt="愛爾蘭長笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

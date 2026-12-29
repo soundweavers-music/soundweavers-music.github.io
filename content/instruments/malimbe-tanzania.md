@@ -23,16 +23,24 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Little_world%2C_
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/malimbe-tanzania-history.webp" alt="坦尚尼亞馬林貝舌片琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 英文維基把「malimbe」同時指向兩種樂器：剛果的木琴，以及坦尚尼亞尼亞姆韋茲人的舌片琴。其中坦尚尼亞這一種的詳細年代、地域分布與製作傳統，尚待民族音樂學文獻補足。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/malimbe-tanzania-timbre.webp" alt="坦尚尼亞馬林貝舌片琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 舌片琴的音色由舌片的長短、材質與共鳴方式決定：撥動舌片產生基音，共鳴箱放大低頻，口腔形狀則改變泛音。與剛果木琴以槌敲擊木條的乾爽聲響不同，舌片琴的聲音連續、帶金屬或木質的嗡鳴，適合反覆的音型。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/malimbe-tanzania-material.webp" alt="坦尚尼亞馬林貝舌片琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 舌片多為金屬（現代常見彈簧鋼或回收金屬），亦有竹製；固定舌片的板或箱體為木材，共鳴箱大小不一。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/malimbe-tanzania-technique.webp" alt="坦尚尼亞馬林貝舌片琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 先熟悉舌片由低到高的排列，再練拇指撥奏的基本音型；共鳴箱可以前後移動，改變聲音的厚薄。

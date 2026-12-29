@@ -28,16 +28,24 @@ youtube_ids: AMPuJqFB6FE Q6JCk04IhuA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lavta-history.webp" alt="拉夫塔琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拉夫塔琴源自伊斯坦堡，亞美尼亞語稱lavuta，希臘語稱Politiko laouto或lafta。它在十九世紀末至二十世紀初流行，尤其見於希臘與亞美尼亞社群，也曾由Tanburi Cemil Bey演奏。二十世紀初加入馬卡姆體系的微分音，此前為自然音階。後來逐漸被烏德琴取代，但仍有留存；自1980年代起出現復興，如今主要見於希臘與土耳其。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lavta-timbre.webp" alt="拉夫塔琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 拉夫塔琴為撥弦樂器，以腸弦發聲，七弦四組，可調品以尼龍綁於指板，早期用腸線。其音高早期為自然音，二十世紀初加入馬卡姆微分音。右手以長薄撥片撥弦，技術與烏德相近。與無品烏德及自然音品拉烏托相比，它較接近坦布爾。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lavta-material.webp" alt="拉夫塔琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 拉夫塔琴琴身由多片肋板以車式彎板工法製成，面板常不上漆，並有雕刻與鑲嵌音孔飾圈；指板與面板齊平。弦為腸弦，可調品位以尼龍線綁紮，歷史上則用腸線。琴橋常呈孔雀形末端，弦軸箱向後傾斜，弦軸形似小提琴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lavta-technique.webp" alt="拉夫塔琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 拉夫塔琴以撥片撥弦發聲，右手技巧與烏德相近，使用長而薄的撥片。初學可先熟悉四組七弦的配置與調音，再練習以撥片穩定觸弦；基本操作順序為先確認調音，再以撥片撥弦發聲。

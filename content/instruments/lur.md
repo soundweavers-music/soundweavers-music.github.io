@@ -28,16 +28,24 @@ youtube_ids: nLjGH_Ml3O0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lur-history.webp" alt="盧爾號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 盧爾號一詞涵蓋兩類古代氣鳴樂器。青銅製者屬青銅時代，常見成對埋於泥炭沼，出土於丹麥、德國北部，亦見於挪威、瑞典南部；斯堪地那維亞岩畫有其圖像。木製者較晚，中世紀斯堪地那維亞使用，最早見於冰島薩迦，作戰爭號角以集結部隊、嚇阻敵人；另有樺木號由農民與擠奶女工用於召喚牲畜與信號。青銅盧爾亦見於古希臘音樂使用。現代瑞典語仍保留此詞，冰島作曲家Jón Leifs曾為管弦樂作品寫入盧爾號。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lur-timbre.webp" alt="盧爾號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 盧爾號為無指孔長自然號，吹奏時以銅管式口風發聲，發音方式與現代銅管樂器相近。青銅型由吹嘴與數段管體組成，木製型為直管末端吹奏；彎曲外形主要為便於攜帶，並避免響亮聲音直接朝向附近人。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/lur-material.webp" alt="盧爾號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 盧爾號分木製與青銅製兩類。木製管身為直筒、末端吹奏的木管，無指孔；樺木號以樺木包覆，戰爭用者以柳木包覆。青銅製由吹嘴與數個管件或管段組成，整體為青銅。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/lur-technique.webp" alt="盧爾號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 持琴時以手穩握管身，使吹口對準嘴部；若為彎管型，可將管身置於身側，較便於攜帶，也避免喇叭口直對他人。發聲採銅管式口風，以嘴唇貼合吹口，再以平穩氣流吹出聲音。初學重點是先穩定持管與口風，練習短促、清楚的起音；因無指孔，不先追求複雜旋律，而以控制氣流與音量為要。

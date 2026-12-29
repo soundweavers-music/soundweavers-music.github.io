@@ -28,16 +28,24 @@ youtube_ids: mNzU0txkiTk qXyZMGIEkOs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/madal-history.webp" alt="馬達爾鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬達爾鼓在尼泊爾有可追溯至古代的歷史，長期作為傳統音樂與文化慶典的重要打擊樂器，並象徵尼泊爾身分與傳統。二十世紀初，其形制與功能大致未變，仍穩居尼泊爾音樂文化核心。Ranjit Gazmer 與 Rahul Dev Burman 合作時，將此鼓引入寶萊塢音樂，用於 Hum Dono Do Premi 與 Kanchi Re Kanchi Re等歌曲；某些阿迪瓦西群體亦使用。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/madal-timbre.webp" alt="馬達爾鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 馬達爾由兩面大小不同的木製鼓組成，傳統以山羊或水牛皮為鼓面，以擊打鼓面發聲。較大的男鼓共鳴較深並發出較高音，較小的女鼓音高較低；兩鼓同時擊打可產生複雜旋律與節奏。薄皮音色較明亮尖銳，厚皮較深沉，木體厚度、特性與共鳴亦影響整體音色。皮帶或繩索張力可調音高。與現代鼓同屬膜鳴，但以雙鼓結構產生從清脆高音到深沉低音的音域。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/madal-material.webp" alt="馬達爾鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬達爾鼓由兩個木製鼓身組成，常用柚木、娑羅木等硬木。鼓面傳統上以山羊皮或水牛皮蒙製，皮膜厚薄影響音色。調音則以皮革帶或繩索張緊鼓面，可調整音高。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/madal-technique.webp" alt="馬達爾鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者採坐姿，將馬達爾鼓橫置於身前，以雙手同時敲擊兩端鼓面。初學可先調整皮帶或繩索的鬆緊，使鼓皮張力穩定，再練習控制敲擊位置與力度，讓節奏清楚。發聲以手掌擊打鼓皮為主，並注意兩面鼓的音色平衡。

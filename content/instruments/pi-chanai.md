@@ -28,15 +28,23 @@ Pi Chanai（嗩吶篳）屬泰國 pi（篳）家族的四簧氣鳴樂器，由�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pi-chanai-history.webp" alt="嗩吶篳——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Pi chanai 屬泰國 pi 家族四簧管樂器；pi 為泰國皮帕特（piphat）傳統音樂所用。pi chanai 為兩件式篳管（pi song thon），由木或象牙管身（lao pi）與喇叭口（lamphong）組成。其音樂影響被推測來自印度，因與印度嗩吶（shehnai）相似；pi 自素可泰時期已在泰國使用。現代 pi chanai 常與 pi chawa（爪哇篳）一同用於遊行、音樂會與閱兵式音樂。其構造與演奏技術與緬甸吶管（hne）、柬埔寨 sralai 相似。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pi-chanai-timbre.webp" alt="嗩吶篳——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 嗩吶音色高亢明亮，具有強烈的穿透力和戲劇性表現力。其音質帶有銅管樂器般的金屬光澤，同時兼具木管樂器的溫暖特徵。樂器音域寬廣，從低音區的厚重渾厚到高音區的尖銳刺激，跨度達三個八度以上。嗩吶的共鳴主要源於雙簧片的振動與圓錐形管體的協同作用，產生豐富的泛音。其音色相比薩克斯風更顯古樸蒼勁，與小號相比則更具民族特色和滄桑感。在樂隊中，嗩吶常擔當獨奏或領奏角色，音量宏大且易於突出，具有極強的辨識度和感染力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pi-chanai-material.webp" alt="嗩吶篳——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 嗩吶篳為泰國傳統氣鳴樂器，由管身與喇叭口兩部分構成，兩者皆以木或象牙製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pi-chanai-technique.webp" alt="嗩吶篳——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

@@ -48,6 +48,8 @@
 
 **吉他琴身。** 琴弦懸空拉緊再撥，聲音很小；裝進木箱裡，同樣的振動會大很多。差別不在弦，在箱。失真的地方是：吉他的箱子是固定的，人的聲道會隨吞嚥、音高、母音一直改變形狀。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch08-s04.webp" alt="尋找身體的天然音箱：什麼是共鳴？－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **燈罩。** 同一個燈泡，裝上燈罩不會變得更亮，但光會集中到你需要的方向。共鳴做的是這件事：改變能量的分布，不是無中生有。
 
 **把水管口壓小。** 手指把出水口壓窄，水柱變細，卻射得更遠。咽部收窄就是這個動作，只是你要壓的是通道形狀，不是喉嚨的力氣。
@@ -115,3 +117,5 @@
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 歌手共振峰（約 2.8–3.2 kHz 附近的能量群）可以用長期平均頻譜量測出來。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
 - **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 用電腦模型證明：會厭腔那一段的形狀，會影響高頻能量群集中與否。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch08-s07.webp" alt="尋找身體的天然音箱：什麼是共鳴？－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -24,6 +24,8 @@ youtube_ids: iPRJtalumZ8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bamboo-xylophone-history.webp" alt="竹木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 竹木琴也用於越南中部高地嘉萊人與巴拿人的傳統音樂，後發展為越南傳統合奏中代表高地少數民族音樂的樂器。
 
 竹木琴起源於東南亞地區，尤其在印尼、馬來西亞和泰國等地有悠久的使用傳統。這種樂器由竹片或木片排列而成，下方放置共鳴體，演奏者用木槌敲擊產生音樂。其最早的形式可追溯至數百年前的民間文化，與當地的宗教儀式和日常娛樂活動緊密相連。
@@ -32,11 +34,17 @@ youtube_ids: iPRJtalumZ8
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bamboo-xylophone-timbre.webp" alt="竹木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 竹木琴音色清脆明亮，具有輕盈靈動的質感。其音域通常跨越兩至三個八度，高音部分尖銳穿透力強，中音溫和柔和，低音則顯得沉厚有力。由於採用竹木材質，琴片振動時會產生獨特的自然共鳴，音色中帶有竹木本身的溫潤感。相較於金屬木琴的乾脆，竹木琴音色更具親和力；與馬林巴琴相比，音量較輕柔，但音質更加清晰透亮。其體鳴特性使得聲音具有良好的投射性，在合奏中能清晰突出，同時保持親切的民族特色，廣泛應用於民族音樂與教育領域。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bamboo-xylophone-material.webp" alt="竹木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 竹木琴為體鳴樂器，發聲體使用竹材。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bamboo-xylophone-technique.webp" alt="竹木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站於琴前，雙手持棒敲擊琴鍵中央。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

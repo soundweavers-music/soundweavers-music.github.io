@@ -26,16 +26,24 @@ youtube_ids: 8w7KJznei7I 6Pthv29TgRE
 克羅姆管實際出現的音樂場合，可確認者為早期巴洛克時期的法國宮廷音樂。它的名稱常與另一種木管簧樂器克魯姆管（crumhorn）混淆；克魯姆管為帶帽雙簧樂器，通常呈鉤形，音域窄，曾見於英王亨利八世與阿倫德爾伯爵的清單、農蘇奇宅邸及威廉·萊頓爵士的詩，但在英格蘭城鎮樂手與法國文獻中少見。因此聆聽克羅姆管時，應以早期巴洛克法國宮廷音樂為脈絡，不宜把克魯姆管的文獻記錄直接當成克羅姆管本身。
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cromorne-history.webp" alt="克羅姆管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克羅姆管身份不明，用於早期巴洛克法國宮廷音樂；名稱常與克魯姆霍恩混淆，後者設計可能不同。克魯姆霍恩為帽式雙簧樂器，通常呈J形，音域約九度，可借鍵或下吹擴展。17世紀法國理論家稱之為圖爾內布，包括Mersenne（1636）、Pierre Trichet（約1640）、Diderot（1767）。它在英國與法國似乎少用，雖見於亨利八世與阿倫德爾伯爵在農蘇奇宅清冊及威廉·萊頓爵士詩中，卻未見於城鎮樂手文件。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cromorne-timbre.webp" alt="克羅姆管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 克羅姆管以雙簧片發聲，屬雙簧木管樂器，音色明亮而帶鼻音，音量與音色受簧片與管身影響；由於歷史資料有限，具體音色描述多依同類法國巴洛克雙簧樂器推知。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cromorne-material.webp" alt="克羅姆管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克羅姆管由木製管身與雙簧片構成，設指孔；具體木材與簧片材質來源未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cromorne-technique.webp" alt="克羅姆管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時口含雙簧片吹氣，以手指按音孔取音；初學先練習穩定吹氣與雙簧振動，再練習指法與裝飾音。

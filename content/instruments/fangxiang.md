@@ -27,16 +27,24 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/%EB%B0%A9%ED%96
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fangxiang-history.webp" alt="方響——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 方響始於南北朝梁代（502—557），隋唐時定型，多用於宮廷音樂；唐宋盛行，入十部伎清樂、燕樂，宋代教坊用作定律樂器，並傳至朝鮮半島與日本。唐代有著名演奏家Xianqi Ma、Bing Wu，詩人李沇、陸龜蒙亦創作供方響伴奏的歌詞。清代仍用於宮廷禮樂，奏凱歌樂時儀仗騎馬各執一片敲擊。二十世紀八十年代擴充為五十一鍵，採十二平均律與雙排音位，上排升C調、下排C大調，架可升降，用於中國傳統管弦樂伴奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fangxiang-timbre.webp" alt="方響——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 方響以槌敲擊懸掛的長方形金屬音片發聲，音色清亮，音高依音片厚度漸變：較厚者音低，較薄者音高。其音域約一個半八度，其中一個八度內半音齊全，高八度四都音區則無半音。與現代金屬琴不同，方響的音片長度與寬度相同，主要透過調整厚度，或磨薄音片背面中央來取得不同音高。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fangxiang-material.webp" alt="方響——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 方響發聲體為十六片長方形音片，材質為鐵、銅或玉；音片長度、面積相同，以磨薄背面中央調節音高。支撐音片的部件為兩條橫置鐵鉦或鋌，纏有黃氊。演奏使用一副小槌敲擊音片中央。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fangxiang-technique.webp" alt="方響——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將十六片音片分上下兩層懸於架上，使音片斜依鐵鋌，再以一副小槌敲擊音片中央發音。初學先掌握音片懸掛位置與敲擊點，保持音片在節線處穩定，接著以雙手持槌逐片敲奏，練習由低到高、由高到低的旋律走向。

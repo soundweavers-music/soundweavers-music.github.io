@@ -27,6 +27,9 @@ youtube_ids: Z38pHShLoMI
 鑼圈用於柬埔寨宮廷與傳統合奏音樂，在皮帕特與馬哈奧里管弦樂團中演出。諾羅敦·西哈努克宮廷音樂家的錄音中，鑼圈與大鑼圈、羅內及其他傳統柬埔寨樂器一同出現。它屬於高棉傳統打擊樂器，由多面鑼懸於圓形架，以槌擊奏；地區欄位雖標不確定，實際仍可確認指向柬埔寨。
 
 ## 歷史背景
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kong-vong-history.webp" alt="鑼圈——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鑼圈起源於東南亞，特別是柬埔寨、老撾和泰國等地區，是傳統高棉音樂中的重要樂器。這種打擊樂器由十至十四面大小不同的銅鑼組成，按音高排列成圓形或半圓形。
 
 鑼圈在中南半島的歷史可追溯至數百年前，與當地民間音樂和宮廷音樂的發展密切相關。柬埔寨的皮皮樂隊（Pinpeat）和老撾的莫樂隊（Molam）等傳統樂隊中，鑼圈一直擔任重要角色，負責提供節奏基礎和和聲層次。
@@ -35,11 +38,17 @@ youtube_ids: Z38pHShLoMI
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kong-vong-timbre.webp" alt="鑼圈——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鑼圈具有明亮清透的音色，音域寬廣，能發出從低沉到高亢的豐富音響。其音色質感溫潤而富有穿透力，敲擊時能產生迴盪悠長的共鳴效果。鑼圈通常由多個同心圓環組成，各環大小不同，能同時發出多個音高，創造出層次豐富的音響效果。相較於單片銅鑼的厚重感，鑼圈音色更輕盈靈動；與鈸相比，其聲音更具深度與共鳴感。敲擊不同位置可獲得不同音色變化，從清脆明亮到溫和柔和，具有高度的表現力和音樂性，在東南亞傳統音樂中應用廣泛。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kong-vong-material.webp" alt="鑼圈——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鑼圈框架以藤條製成，先磨圓再彎成圈；支撐柱使用三種木材（音譯為「尼昂努恩」、「克倫農」、「本」）。銅線纏繞於每根支撐柱，並用於懸掛十六面鑼。鑼為扁平圓形，中央有凸起的乳頭狀部位；調音時在乳頭下方黏上鉛蠟混合物。琴槌槌頭也以鉛蠟混合物製成，外包四至五層布，再以尼龍線縫合。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kong-vong-technique.webp" alt="鑼圈——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站於琴前，雙手持棒敲擊琴鍵中央。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

@@ -4,6 +4,8 @@
 
 When you make a piece of music, no track exists on its own. They all live together in a three-dimensional space, built from three dimensions: **level**, **pan** and **frequency**. (Phase is a separate matter, whether the waveforms line up, and lesson 8 covered it.) A good mix, put plainly, is **every sound placed where it belongs in that three-dimensional space**.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch12-s01.webp" alt="Mix Space: The Three-Dimensional Frame of Level, Pan and Frequency — The goal of this lesson:understanding the three-dimensional model of a mix (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 This lesson builds a complete way of thinking about the three-dimensional mix. You will learn to take a mix apart, and put one together, using three axes (X: pan, Y: frequency, Z: depth).
 
 ---
@@ -348,3 +350,6 @@ Once you can look at every mix in terms of X, Y and Z, you are no longer just tu
 Next lesson we go to the last part of mixing: **automation and the dynamic story of a mix**, and how to make your mix breathe and change as the song moves.
 
 ![Section 10 in brief: summary](/assets/digitalmusic/en/kp-12-11.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch12-s12.webp" alt="Mix Space: The Three-Dimensional Frame of Level, Pan and Frequency — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

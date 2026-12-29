@@ -147,6 +147,8 @@ A useful test: turn the rate to maximum. The flanger makes a fast, urgent sound 
 
 Chorus is a general-purpose vocal tool. On a lead vocal, light chorus (rate 0.3~0.6 Hz, depth 25~40%) helps the voice stand out in the mix; you get the fullness of a double-tracked take without actually recording twice. On background harmonies you can use more (rate 0.5~1.0 Hz, depth 40~60%), so the harmonies sound like more people and wider.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s13.webp" alt="Modulation Effects: Using Chorus, Flanger and Phaser for Movement — 6. Chorus in practice (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 A classic move: automate the chorus on for the chorus section, so the lead vocal sounds bigger and fuller there and contrasts with the verse.
 
 ### Chorus on electric guitar
@@ -382,10 +384,17 @@ Less common, but useful for a strange wobbling-space effect: the space itself ke
 - [ ] After reading "9. The four parameters: rate, depth, feedback and mix" and "10. Combining several modulation effects", I can say what rate, depth, feedback and mix each change, and describe what to watch when stacking several modulation effects.
 - [ ] After reading "11. Creative modulation: parameter automation and moving texture" and "12. Where modulation goes in the signal chain", I can explain how to use parameter automation for moving texture, and say how the position of a modulation effect in the chain changes the result.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s14.webp" alt="Modulation Effects: Using Chorus, Flanger and Phaser for Movement — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## Closing
 
 Chorus, flanger and phaser are among the most creative effects in music production. They turn a static tone into something alive, and give a mix movement and layers. Understanding how the three differ, that chorus modulates pitch, that a flanger is a comb filter from a very short delay, and that a phaser is a notch sweep from all-pass filters, is the basis for choosing and using them.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s15.webp" alt="Modulation Effects: Using Chorus, Flanger and Phaser for Movement — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 In practice, remember that less is more. A good modulation effect adds charm without taking over. Start with subtle settings, listen carefully to what each adjustment does, and use parameter automation so the effect evolves with the music. When you can control the movement of the rate, the amount of depth, the strength of the feedback and the balance of the mix precisely, your mix goes from a static two-dimensional picture to a moving three-dimensional experience.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s16.webp" alt="Modulation Effects: Using Chorus, Flanger and Phaser for Movement — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

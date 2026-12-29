@@ -32,6 +32,8 @@
 
 橫膈膜是肺下方一片圓頂狀的肌肉。它收縮時變平、往下移動，胸腔體積變大，壓力變小，空氣就從鼻子流進肺。這時候你的下腹自然往外，不是因為你把肚子撐大，而是裡面的空間被讓出來了。下腹與骨盆底這組肌肉在吸氣時會配合放鬆、讓位，吐氣時才慢慢參與（Emerich Gordon & Reed, 2020）。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s03.webp" alt="唱歌的本質：讓音樂成為日常的呼吸－原理：為什麼會這樣（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 平常說話，吐氣是自動的；唱歌時我們要讓吐氣慢一點、穩一點，所以下腹會輕輕往內收，抵抗橫膈膜太快彈回去。這股持續、可調的壓力，就是人家說的支撐。要注意的是支撐不是單一動作：研究量測歌手投射聲音時的軀幹策略，發現不同人用不同的方式達到同一個結果（Thorpe et al., 2001）。所以不要死背某一種姿勢，要找「氣流穩得住」的那個版本。
 
 再看發聲。氣流通過靠攏的聲帶，讓聲帶振動。聲帶自己發出的原聲很小，是身體的空腔與管道把它放大，你才聽到聲音。所以音量主要來自氣流的穩定與共鳴，不是喉嚨的力氣。音高也一樣：音變高是聲帶被拉長拉薄、振動變快；音變低是聲帶變厚變短、振動變慢。你從外面用力，只會干擾它。
@@ -39,6 +41,8 @@
 ## 打個比方
 
 **踩住的水管。** 水壓穩、管子不彎折，水就順。你在中間踩住水管，下面再怎麼加壓，水也不會變順。肩膀、下巴、舌根一緊，通道就是被踩住的那一段。先移開那隻腳，再談氣要怎麼給。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s04.webp" alt="唱歌的本質：讓音樂成為日常的呼吸－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **兩公尺外的蠟燭。** 要吹熄兩公尺外的蠟燭，你不會猛吹一口，會讓氣變成細長的一束。唱歌的吐氣就是那一束：不是比誰用力，是比誰送得穩。
 
@@ -110,3 +114,5 @@
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* 音量與音高上升時，頸肩肌肉的活動會跟著改變，這是代償的實測依據。[PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* 量測歌手投射聲音時的軀幹動作，發現支撐不是單一固定動作，不同歌手用不同策略達到同一結果。[PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* 下腹與骨盆底在呼吸時的角色，也是「丹田」在解剖上大致對應的位置。[PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s07.webp" alt="唱歌的本質：讓音樂成為日常的呼吸－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

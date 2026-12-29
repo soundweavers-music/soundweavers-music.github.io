@@ -28,16 +28,24 @@ youtube_ids: xWOQf7td5HM 28ndt17xgeY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cornemuse-du-centre-history.webp" alt="中部法國風笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 中部法國風笛為法國中部原生風笛類型，見於波旁、貝里、涅韋爾內與莫凡地區，並有不同調性，以不同管長對應多組調性。現代樂器多可演奏半音，通常不採平均律，以配合固定音高低音管；指法依管長分為半閉與開放。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cornemuse-du-centre-timbre.webp" alt="中部法國風笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 中部法國風笛以雙簧片吹管發聲，並由兩支單簧片持續音管發出低於吹管主音八度與兩個八度的音。現代樂器多可奏半音，但通常不採平均律，以便與固定持續音管形成和聲；因持續音管不能改調，實際常用調性多限於主音或屬音。不同長度的吹管可對應多種調，使同一樂器能演奏大調、小調與混合利底亞等調式。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cornemuse-du-centre-material.webp" alt="中部法國風笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 中部法國風笛的持續音管由木管構成，小管以兩節、大管以三節木管互相套接以便調音；持續音管使用單簧片。旋律管則裝有雙簧片，簧片材質為蘆竹或塑膠。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cornemuse-du-centre-technique.webp" alt="中部法國風笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以風袋供氣，吹管裝雙簧片，兩支低音管裝單簧片。高音吹管多用半閉指法，下手指按孔配合上手；20英寸以上吹管多用開放指法。初學先固定調性，因低音管不能轉調，通常只奏主音或屬音；現代樂器可奏半音，但非平均律，需與低音管協調。

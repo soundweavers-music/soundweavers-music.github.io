@@ -27,15 +27,23 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/12-08_Wacken_Ch
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ugal-history.webp" alt="烏格——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 烏格源自印尼爪哇地區，是甘美蘭樂隊中不可或缺的青銅金屬琴樂器。作為甘美蘭音樂傳統的重要組成部分，烏格的發展與爪哇宮廷音樂文化密切相關，在中爪哇和東爪哇地區逐漸完善其演奏技巧與音樂角色。這件樂器採用竹製共鳴器懸掛設計，結合單手小槌敲擊的演奏方式，演進出獨特的舞蹈感韻律。隨著甘美蘭樂隊在印尼各地的推廣，烏格作為主奏旋律樂器的地位日益鞏固，特別是在鑼克比亞樂隊編制中擔當核心角色。其後，隨著世界音樂文化交流的擴展，烏格及甘美蘭音樂傳統逐步為國際音樂界所認識，成為展現印尼文化特色的重要音樂符號。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ugal-timbre.webp" alt="烏格——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 烏格具有明亮而清晰的音色，金屬琴鍵被敲擊時發出璀璨的音響效果。其音質兼具穿透力與溫潤感，在甘美蘭樂隊中能夠突出而不失柔和。音域約為兩個八度，音高適中，既不過於尖銳亦不顯沉悶。竹製共鳴器的設計使音波得以充分共鳴，延長音符的持續時間，營造出迴響悠長的效果。與甘薩琴相比，烏格音色更具歡快感；與亨德琴相較，其音質稍顯輕盈。在樂隊中，烏格的聲響作為中心旋律線條，既能獨立發揮主導作用，亦能與其他樂器融合，形成層次豐富的音樂織體。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ugal-material.webp" alt="烏格——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 烏格（ugal）為印尼甘美蘭樂團中的體鳴樂器，發聲體為青銅金屬琴，琴鍵懸掛於調音竹製共鳴管上；演奏用硬木槌，槌頭略大於其他同類琴槌。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ugal-technique.webp" alt="烏格——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者坐在短凳上，單手持硬木小槌敲擊懸於調音竹共鳴器上的青銅鍵，以發出約兩個八度、通常十鍵的音。初學先熟悉槌擊位置與拍點，再練習拍上聲部（polos）與拍外聲部（sangish）的互鎖旋律組（kotekan）。在貢克比亞（gong kebyar）編制中，前排烏格常以視覺動作提示合奏，因此敲擊之外也要練習清楚的手勢與帶有舞蹈式的節奏動作。

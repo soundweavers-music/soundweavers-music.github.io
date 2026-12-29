@@ -28,16 +28,24 @@ youtube_ids: lAEXH9DAH98 QdoTdG_VNV4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harp-history.webp" alt="玻璃豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 音樂玻璃杯於十四世紀波斯已有文獻記載。1741年愛爾蘭人理查德·波克里希創製玻璃豎琴，稱之為天使風琴，以棒敲奏而非濕指摩擦；1760年有報導稱他以玻璃杯演奏韓德爾《水上音樂》。其演奏生涯因1759年火災中斷，發明者與樂器俱毀。十八世紀該樂器流行，作曲家格魯克曾於1746年在倫敦及哥本哈根演出，使用二十六個裝泉水的高腳杯。1929年布魯諾·霍夫曼發明四十六個個別調音、固定於共鳴桌上的玻璃豎琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harp-timbre.webp" alt="玻璃豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 玻璃豎琴以濕潤或塗粉手指摩擦杯口發聲，也可用弓拉奏杯緣；加水會使音高下降，研磨則固定音高。與齊特琴相比，它以玻璃杯振動發聲，音色卻接近齊特琴泛音，亦被形容為似長笛。常見音域約自G3至E6，部分僅兩個八度（C4至C6）。熟練者可控制由極弱到中等強度的音量，並奏出長音、旋律線，以及清楚斷音與快速音群。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harp-material.webp" alt="玻璃豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為直立玻璃酒杯／高腳杯，部分記載使用水晶玻璃杯；以水調音，加水降低音高；另有以磨削杯身固定音高。演奏配件包括濕潤或塗粉手指、弦樂器弓，以及以金屬棒敲擊的水調音玻璃杯。1929年版本將個別調音玻璃杯固定於共鳴桌。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/glass-harp-technique.webp" alt="玻璃豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將酒杯直立排列，依音高調好。發聲時以濕潤或塗粉筆的手指沿杯緣畫圈摩擦；初學可先固定單杯，練習手指濕度、壓力與速度。每個杯子可磨削或加水調音，加水會使音高降低。也可用弦樂器弓拉杯緣，熟練者能取得最低音與更高泛音。

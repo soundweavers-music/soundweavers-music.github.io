@@ -28,16 +28,24 @@ youtube_ids: ZvxiJZcml6g pCec9wwqy5c
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bow-harp-history.webp" alt="弓形豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 弓形豎琴約公元前 3000 年見於伊朗與美索不達米亞，其後傳入埃及與印度。約公元前 2000 年起，中東多改用角形豎琴（angular harp），弓形豎琴在埃及延續至公元前 500 年後、在印度約至公元 800 年。佛教沿絲路將它傳到中國、緬甸、占城與馬來半島；緬甸 saung-gauk 至今仍在使用，1947 年由 Hmat Kyi 製作七把交給國家藝術學校復興。撒哈拉以南非洲保留了最多弓形豎琴傳統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bow-harp-timbre.webp" alt="弓形豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 弓形豎琴的音色溫潤而帶木質共鳴，音量依琴身大小而異：小型琴輕柔內斂，大型低音琴可提供合奏的低音基礎。弦振動經皮革音板與中空共鳴箱放大，泛音豐富；演奏時可撥弦或以手指制音，依弦長與張力改變音高。與框形豎琴（踏板豎琴）相比，弓形豎琴沒有支柱與踏板，音域與半音能力受限，卻保留開放、質樸的音響。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bow-harp-material.webp" alt="弓形豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 共鳴箱多以整段木材挖空製成，形狀有船形、匙形或箱形，開口覆以牛皮或其他動物皮作音板；弦傳統用肌腱、腸線或植物纖維，現代多用尼龍。弦一端繫於琴身中央的弦桿，另一端以皮環、繩環或弦軸固定於彎曲琴頸。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bow-harp-technique.webp" alt="弓形豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏姿勢依尺寸而定：小型琴抱於胸前或放在腿上，以雙手手指撥弦；大型低音琴置於地面，演奏者可坐於琴上。初學先熟悉各弦音高與低音弦的位置，再練分解和弦與固定音型；伴奏歌唱時常以反覆的分解和弦支撐節奏。

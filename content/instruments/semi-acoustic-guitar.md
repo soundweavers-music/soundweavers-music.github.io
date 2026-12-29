@@ -28,15 +28,23 @@ youtube_ids: NyuRqKgP2T4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/semi-acoustic-guitar-history.webp" alt="半空心吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1930年代，美國吉他製造商為與鼓等較響樂器競爭，嘗試以喇叭擴大吉他音量。1936年，吉普森推出首款量產半空心吉他，以傳統爵士拱頂琴為基礎，配F形音孔與查理·克里斯汀單線圈磁拾音器，因音質清晰而受爵士樂手採用。1949年，吉普森推出首批內建拾音器型號，被視為全電半空心吉他。1958年，吉普森加入實木中心塊，發展出半空心體，減少回授並提高增益；同年利肯貝克也開始製造，格雷奇等品牌持續生產。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/semi-acoustic-guitar-timbre.webp" alt="半空心吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 半空心吉他音色溫潤而富有穿透力，兼具溫暖與清晰的特質。相比實心電吉他的銳利與冷冽，它的音色更顯柔和厚實；相比民謠吉他的明亮開放，則多了幾分內斂與成熟。其空心琴身使弦振動時產生自然共鳴，低音部分飽滿深沈，中高音域清晰有力。這種獨特的共鳴方式使其音域寬廣，既能表現出爵士樂的圓潤感，也能承載藍調音樂的情感張力。由於兼具電聲轉換與木質共鳴的特性，半空心吉他的音色介於木吉他與電吉他之間，具有獨特的辨識度，在樂隊中既不失個性，又能自然融合。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/semi-acoustic-guitar-material.webp" alt="半空心吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 半空心吉他琴身以木製空心或半空心結構為主，部分型號具貫穿琴身長度與深度的實心木塊，琴橋固定於木塊而非共鳴面板；另有由實心木坯挖空形成腔室與音孔的腔體式設計。面板可見層壓木製構造，並裝設電磁拾音器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/semi-acoustic-guitar-technique.webp" alt="半空心吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

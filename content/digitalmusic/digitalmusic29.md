@@ -10,6 +10,8 @@
 
 當你完成一首歌的混音後，最關鍵的問題是：「這真的是好的混音嗎？」人耳是極具欺騙性的感官——長時間聆聽同一段音樂會產生聽覺疲勞，導致你做出錯誤的判斷。專業分析工具不是用來取代耳朵，而是用來補足耳朵的盲點。本堂將深入講解頻譜儀、相位相關儀表與 A/B 測試方法，幫助你從客觀數據與主觀聆聽兩個層面，全面檢視混音品質。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s01.webp" alt="專業分析：頻譜儀、相位檢視與 A/B 測試－本堂目標：學會使用專業分析工具檢視與優化你的混音（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 1. 混音中的分析工具概論
@@ -299,6 +301,8 @@ A/B 測試（也稱為參考曲目對比）是混音最後階段最重要的品�
 
 專業分析工具是混音師的「透視眼」——頻譜儀讓你看穿頻率分布，相位儀表讓你看穿立體聲結構，A/B 測試則打破聽覺疲勞的迷霧。然而，這些工具終究是輔助角色。最終判斷混音好壞的，仍然是你的耳朵與音樂直覺。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s09.webp" alt="專業分析：頻譜儀、相位檢視與 A/B 測試－總結（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 養成習慣：每次混音結束前，花 20-30 分鐘做一次完整的分析檢查，包括頻譜掃描、單聲道兼容性檢驗、以及音量匹配的 A/B 對比。隨著經驗累積，你會越來越快發現問題，並精準地進行修正。
 
 **本堂作業**：選一首你正在製作的混音，依照本堂介紹的六個步驟（初步聆聽、頻譜分析、相位檢查、A/B 對比、跨系統驗證、最終確認）進行一次完整的分析。記錄每個階段的發現與對應的調整。同時選三首商業發行的參考曲目，在音量匹配後進行 A/B 對比，寫下你的混音與參考曲目的具體差異。
@@ -310,5 +314,7 @@ A/B 測試（也稱為參考曲目對比）是混音最後階段最重要的品�
 - [Wikipedia：Spectrum analyzer](https://en.wikipedia.org/wiki/Spectrum_analyzer) —— 支撐第二節以頻譜圖閱讀頻率分佈、找出問題頻段。
 - [Wikipedia：Goniometer (audio)](https://en.wikipedia.org/wiki/Goniometer_(audio)) —— 支撐第三、四節以相位關係與測角儀（Lissajous 圖形）判讀左右聲道關係與立體聲寬度。
 - [Wikipedia：Vectorscope](https://en.wikipedia.org/wiki/Vectorscope) —— 支撐第四節測角儀以 X-Y 圖形呈現雙聲道訊號關係的顯示原理。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch29-s10.webp" alt="專業分析：頻譜儀、相位檢視與 A/B 測試－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

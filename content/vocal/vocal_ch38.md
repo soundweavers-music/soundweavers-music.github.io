@@ -44,6 +44,8 @@
 
 **燈光。** 整間房間的燈全開，你看不出哪裡重要；只留一盞照在桌上，那張桌子就變成主角。副歌就是那盞燈。問題通常不是燈不夠亮，是其他燈沒關。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch38-s04.webp" alt="深度情緒線規劃：主歌與副歌的情感張力分配－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **拉弓。** 弦拉得越滿，箭飛得越遠。可是你不可能整首歌都拉滿——手會抖，箭也會歪。主歌就是拉弓的那幾秒，聽眾聽的不是箭，是那個越拉越緊的聲音。
 
 **講話。** 你跟一個人講秘密，聲音小、氣音多、字黏在一起；你在馬路對面喊人，聲音大、母音拉長、子音很清楚。同一句話，兩種場合聽起來完全不同。歌裡的段落也是場合，不是音量旋鈕。
@@ -109,3 +111,5 @@
 - **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/)。belt 不是單一參數，是多項特徵的組合；「唱大」不等於把音量轉大。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。音量增加時，聲道共鳴的調整是可量測的動作，不只是主觀感覺。
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/)。支撐不是單一動作，不同歌手用不同的軀幹策略達到同一結果；這也是為什麼「推副歌」可以有好幾種做法。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch38-s07.webp" alt="深度情緒線規劃：主歌與副歌的情感張力分配－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

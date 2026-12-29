@@ -26,6 +26,8 @@ Others think quiet needs no support. It's the opposite: with less total airflow,
 
 Volume is decided by several things at once: airflow, subglottal pressure, how firmly the vocal folds close, and the resonance adjustments of the vocal tract. To be loud you usually give more air and raise subglottal pressure. To be quiet you give less air and lower the pressure, but the closure must not loosen along with it, or the sound falls apart.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s03.webp" alt="Advanced Dantian Support: Training the Core&#x27;s Resistance Under Shifts of Volume — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 The trouble is that the lungs are an elastic balloon. The fuller they are, the harder they want to spring back. Singing loud, that spring helps you. Singing quiet, the air shouldn't be leaving that fast, and you have to hold it back the whole way. That is why quiet is more work, and why breathing in too full makes quiet harder.
 
 So the control point for a soft note is not the throat, it is the abdomen and the sides of the waist. The diaphragm relaxes and rises, and the abdominal muscles hold it back so it rises slowly. The throat stays loose, letting a smaller airflow through. Closure stays roughly as it was; volume comes down by reducing airflow and pressure. If you want a deliberate touch of breathiness, loosen the closure a little more, and that is where a soft note gets its airy sound.
@@ -37,6 +39,8 @@ The loud end has its details too. As volume rises, the resonance adjustments of 
 ## An analogy
 
 **Coasting downhill.** Full lungs are the downhill at the start; the bike runs away on its own. What you do is hold the brake and let it roll slowly, instead of letting it run to the bottom and hit a wall. The brake is not the stop: clamp it all the way and the bike doesn't move, and neither does the sound.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s04.webp" alt="Advanced Dantian Support: Training the Core&#x27;s Resistance Under Shifts of Volume — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Pouring soy sauce.** Tip the bottle and half a bowl lands at once and you can't take it back. A cook holds the back of a knife against the mouth of the bottle and lets it come drop by drop. The sides of your waist are that knife blade: the soy sauce (the air) is still flowing, but you decide the rate. Let go and the whole bottle goes.
 
@@ -118,3 +122,5 @@ Next chapter deals with the vocal folds themselves: why some people crack on hig
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The pelvic floor and the deep abdominal muscles take part in the stability of breathing: the anatomical counterpart of what is called the "dantian". [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not one action; different singers reach the same result with different torso strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, the vocal tract's resonance adjustments are a measurable action, not just a feeling. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch18-s07.webp" alt="Advanced Dantian Support: Training the Core&#x27;s Resistance Under Shifts of Volume — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

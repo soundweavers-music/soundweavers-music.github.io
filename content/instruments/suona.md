@@ -28,13 +28,19 @@ youtube_ids: -EWHW672PwY 3KOJnj6S2p8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/suona-history.webp" alt="嗩吶——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 其形制源於古代伊朗，稱蘇爾奈（Sorna）；另有傳自中亞、阿拉伯或印度之說。約三世紀見於中國，管身由通體木質演變為木管配金屬吹管與喇叭口。明代文獻已確立北方流傳，明清多用於婚喪、節慶與軍樂。後傳入印度、土耳其、巴爾干、古巴等地，相關樂器包括朝鮮太平簫、日本查魯梅拉等。二十世紀中葉起，中國發展加鍵並採用平均律的中、次中、低音嗩吶，以補民族樂團中低音聲部。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/suona-timbre.webp" alt="嗩吶——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 傳統嗩吶以蘆葦哨片振動發聲，經圓錐木管與銅碗擴音，音色明亮、音量大且高亢，具穿透力。演奏者以嘴部控制哨片，可調整音量、音高與音色，並作出滑音；依樂曲需求調整哨片。傳統常用音域約十七度，最常用的高音嗩吶可由低音吹至高音，最高音較少用。加鍵改良版增加半音孔與按鍵，音域約十八度，能奏半音與平均律，音色較接近雙簧管，但保留更大音量與更直接的穿透感。
 
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/suona-material.webp" alt="嗩吶——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傳統嗩吶的管身以木製成，呈圓錐形；上端裝有木管，並接以蘆葦製哨片，屬雙簧發聲。哨片經吹氣振動後，聲音透過管身與下端銅製喇叭口擴散。其吹管接頭為金屬，常見黃銅或銅製，喇叭口可拆卸。
 
@@ -55,5 +61,7 @@ youtube_ids: -EWHW672PwY 3KOJnj6S2p8
 索爾納嗩吶主要採用木質材料製作，管身通常選用杏木或李樹等硬木，具有良好的音質共鳴特性。雙簧片由蘆葦或蕎麥稈製成，經精心削磨調整以達到最佳振動效果。樂器頂端配備金屬製的簧片架與喇叭狀擴音口，部分高級樂器使用黃銅或白銀鑲邊。指孔周圍可能嵌入骨片或象牙作為裝飾與保護，下方則搭配皮革製的手帶便於演奏者握持與控制。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/suona-technique.webp" alt="嗩吶——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 嗩吶屬氣鳴樂器，編號422.112。傳統形制以蘆葦哨片裝於木管上端，下端接銅碗；發聲時以口含哨吹氣，使哨片振動，再經管身與碗擴音。持管時以右手食指、中指、無名指、小指及左手大拇指、食指、中指、無名指按孔。初學先練穩定含哨與吹氣，再以口部調整哨片，改變音量、音高與音色，並練習滑音。演奏者需依樂曲需求調整哨片。

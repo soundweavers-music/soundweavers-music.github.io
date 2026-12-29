@@ -28,16 +28,24 @@ youtube_ids: 3HNc_y2-XNc EcY0B5i6wMw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombard-music-history.webp" alt="邦巴德管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 邦巴德管源自布列塔尼，屬雙簧管家族，被描述為承襲文藝復興時期雙簧管。傳統上與布列塔尼風笛構成問答式二重奏，過去幾個世紀偶有鼓手加入，至少延續五百年。二十世紀初演奏者減少，某些地區一度以單簧管與按鈕手風琴組合流行。1940年代後期，波利格·蒙雅雷與音樂人社團創建巴加德管樂團，納入風笛、邦巴德管與鼓，使其進入比賽與節日。1970年代文化復興中，阿蘭·斯蒂瓦爾的成功與克里斯托夫·卡龍的演奏促進傳統配對再現，樂器亦發展出全半音鍵制與較柔和形制。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombard-music-timbre.webp" alt="邦巴德管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 邦巴德管屬雙簧管族，與雙簧管同用雙簧片，但音色強而有力，略似小號。演奏時簧片含於唇間，可藉唇壓與氣壓控制音量與動態；第二個八度需以更大唇壓與氣壓吹出，或使用八度鍵。早期或較簡式樂器多為自然音階，音域約一個半八度；大型接近英國管，小型可奏高音自然音階，體積越小音色越尖銳穿透。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombard-music-material.webp" alt="邦巴德管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 樂器為木管樂器，發聲體為雙簧片，簧片以黃銅管座為基礎，底部外層依型號有錐形或圓柱形軟木，用以氣密固定於樂器上端簧片插座。琴身分段製成，具體木材未載明；現代型號另有複雜鍵器，材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombard-music-technique.webp" alt="邦巴德管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者先將分節管身組裝，以雙簧片置於唇間發聲，吹奏方式與雙簧管相近。發聲需依靠唇部與氣流支持；第二八度可透過增加唇壓、氣壓，或按八度鍵取得。初學時應練習短促樂句與呼應式演奏，因簧片較硬，不宜追求長時間持續旋律。

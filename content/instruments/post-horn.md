@@ -28,15 +28,23 @@ youtube_ids: FhVmjdcJo8o C-ubHf8JKBQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/post-horn-history.webp" alt="郵號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 郵號起源於歐洲，特別是在英國和法國發展成熟。十八世紀，隨著郵遞系統的擴展，郵號成為郵遞馬車夫的重要信號工具，用於宣告郵車的到達與出發。這種無活塞的圓筒形銅製樂器因其音量洪亮，能夠在遠距離傳播，遂成為郵遞運輸的標配。十九世紀，郵號的使用達到高峰，廣泛應用於英國、法國、德國等歐洲各地的郵遞系統中。隨著工業革命帶動的運輸發展，郵號逐漸傳入其他地區。雖然後來因鐵路和現代通訊技術的出現而式微，但郵號作為郵遞文化的象徵，其歷史意義深遠，至今仍被視為十八至十九世紀交通運輸發展的重要文物。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/post-horn-timbre.webp" alt="郵號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 郵號具有明亮、尖銳且穿透力強的音色特徵。由於其無活塞的設計限制，樂器僅能發出自然泛音系列中的音符，音域相對受限，通常在中高音區運作。其銅製圓筒結構產生清脆而直接的音響效果，帶有些許金屬質感。郵號的共鳴方式較為簡潔，聲音傳播距離遠，這正符合其作為信號工具的原始用途。與同為銅管樂器的小號相比，郵號音色更顯粗糙而原始；與圓號相較，則缺乏溫潤與柔和，音質更為剛硬。其聲響具有號召性與警示性，帶有濃厚的歷史感與懷舊韻味。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/post-horn-material.webp" alt="郵號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 郵號的管身完全以黃銅製成，管形可直可捲，常見捲成圓形，亦有類似軍號的形狀。吹嘴為杯形，屬無鍵自然銅管樂器；用於管弦樂時可裝設調音滑管。另有資料提及中世紀歐洲「屠夫郵政」以牛角製成的號作為通知居民與表示優先通行權的工具，但未載明此牛角號是否等同後世郵號的標準材質；除吹嘴、管身與滑管外，其他部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/post-horn-technique.webp" alt="郵號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

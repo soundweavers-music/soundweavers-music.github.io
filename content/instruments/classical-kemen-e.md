@@ -28,16 +28,24 @@ youtube_ids: wzQ__rDdC9w
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/classical-kemen-e-history.webp" alt="古典肯曼切琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古典肯曼切琴源自中世紀希臘拜占庭里拉琴；其名「肯曼切」來自波斯語卡曼恰，意為小弓，「里拉」則源自古希臘里拉。拜占庭里拉曾由波斯地理學家伊本·胡爾達茲比赫（卒於九一一）描述為典型拜占庭樂器。此樂器早期用於流行音樂，如早期士麥那風格雷貝提科，亦由小亞細亞希臘移民使用，並進入古典奧斯曼音樂。十九世紀中葉後成為奧斯曼古典音樂主要弓弦樂器，至今仍有演奏；地中海與巴爾幹地區存在同形同奏法的變體。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/classical-kemen-e-timbre.webp" alt="古典肯曼切琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其發聲由三條弦經弓摩擦產生，按弦以指甲側面觸弦；琴無琴枕，各弦有效振動長度不完全一致。共鳴經梨形木身、兩個音孔、音柱與背槽傳導。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/classical-kemen-e-material.webp" alt="古典肯曼切琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身、橢圓弦軸箱與琴頸由單塊木料製成。弦原為腸弦，其中一根纏銀；今人亦用合成網球拍弦、鋁纏腸弦、合成絲或鍍鉻鋼小提琴弦。舊時琴頭、琴頸與背槽可鑲象牙、珍珠母或玳瑁；宮廷或宅第用琴甚至將背板與音孔邊緣覆滿此類鑲嵌並刻飾。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/classical-kemen-e-technique.webp" alt="古典肯曼切琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時琴身向下直立，坐姿將琴夾於雙膝或置於一膝，琴頭朝上。持弓擦弦發聲，按弦不用指腹，而以指甲側面觸弦，與東南歐至南亞部分民間拉弦樂器相近。初學可先練習穩定琴身、控制弓向，再以指甲側面按弦取得音高。

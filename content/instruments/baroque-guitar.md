@@ -28,15 +28,23 @@ youtube_ids: 3P6nsozwTTo bu02p8yPpJc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baroque-guitar-history.webp" alt="巴洛克吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴洛克吉他約1600至1750年間使用，屬弦鳴樂器，有腸弦五組與可移動腸弦品。最早五弦吉他記載見1555年西班牙胡安·貝爾穆多著作；約1590年胡安·卡洛斯·阿馬特出版首部巴洛克吉他論述。它在當時合奏中常任通奏低音，演奏者即興和聲伴奏，也可能獨立伴奏，並與字母記譜法發展密切相關。17世紀文獻記錄三種調音，早期常見八度雙弦組；18世紀末南法與義大利人改以五條單弦。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baroque-guitar-timbre.webp" alt="巴洛克吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴洛克吉他音色溫潤而柔和，帶有獨特的古樸質感。由於採用腸弦製作，其音色相較現代鋼弦吉他更顯溫暖內斂，而非刺激明亮。樂器音域跨越兩個八度，中高音域尤其優雅動人。五組弦的設計使其共鳴層次豐富，低音厚實而有深度，高音清晰卻不尖銳。與文藝復興吉他相比，巴洛克吉他音量更大、音色更飽滿；與現代古典吉他相比則顯得更加內向幽雅。其共鳴方式獨特，可移動的腸製指板增強了音色的溫潤感，使其在巴洛克音樂中呈現出典雅而富有表現力的藝術效果，特別適合伴奏和室內樂演奏。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baroque-guitar-material.webp" alt="巴洛克吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴洛克吉他的琴身採用歐洲雲杉或意大利松木製作音板，背板與側板則使用玫瑰木、梧桐木或楓木等硬木。琴頸由桃花心木或楓木製成，指板採用可移動的腸製材質設計。音弦全由羊腸製作，分為五組弦，第一弦常為單根。裝飾部分可能使用象牙、烏木或骨質的鑲嵌。整體結構強調共鳴性能與音色溫暖。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baroque-guitar-technique.webp" alt="巴洛克吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

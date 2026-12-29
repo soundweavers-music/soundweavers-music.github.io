@@ -28,16 +28,24 @@ youtube_ids: RfMta1kMGj8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/angelique-instrument-history.webp" alt="天使琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 天使琴起源不明。此弦鳴撥弦樂器見於法國。普萊托里烏斯曾描述調音相近的樂器，但構造不同。十七世紀末至十八世紀文獻較多，塔爾博特約1695年記錄其調音；維尼翁自稱發明者，1661年已在巴黎以五把天使琴合奏，惠更斯曾見證。存世樂曲與樂器少，顯示其興盛於十七世紀後半至十八世紀初。部分文獻誤以為源自英國，實為名稱誤解；沃格爾認為可能得名自法國音樂家保萊。烏克蘭托班琴為其後裔。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/angelique-instrument-timbre.webp" alt="天使琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 天使琴屬撥弦弦鳴樂器，發聲原理為魯特琴家族雙琴頭、單弦配置，下琴頭十弦、上琴頭六或七弦。其調音採自然音階，與豎琴相近，音域同法國西奧爾博琴，但後者採回音調音。自然音階限制音域，卻因較多空弦使用而產生飽滿清晰的音色；文獻亦以其音色動人解釋「天使」之名。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/angelique-instrument-material.webp" alt="天使琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 天使琴琴身主要採用雲杉、桃花心木或楓木等優質木材製成，背板與側板通常選用楓木或桃花心木以增強共鳴。琴頸採用堅硬的楓木或梧桐木，指板常用烏木或黑檀木。琴弦傳統採用羊腸弦，後期逐漸改用尼龍弦。琴軫、琴馬等金屬零件採用黃銅或鐵製，裝飾部位則鑲嵌象牙、貝殼或珍貴木材以彰顯華麗外觀。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/angelique-instrument-technique.webp" alt="天使琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

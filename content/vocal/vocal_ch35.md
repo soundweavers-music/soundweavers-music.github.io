@@ -44,6 +44,8 @@
 
 **走路。** 大部分步伐一樣長，偶爾快一步、慢一步，別人才會注意到你在「走」，不是在「移動」。走路不會每一步都量過，但你不會走到撞牆——因為你心裡有一條線。律動就是那條線還在，腳步有變化。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch35-s04.webp" alt="流行音樂的律動 (Groove)：跳脫節拍器，感受微小的時間差－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **傳球。** 你要把球傳給下一個重拍的隊友。傳太晚，他接不到；傳太早，他還沒到位。最好的傳球是早一點點出手，剛好在他到位的那一刻進手。提前唱歌就是這種傳球：你不是亂跑，你是提早出發，然後在拍點上被接住。
 
 **跟車。** 跟車不是把油門固定住，是一直微調。前車慢你就放，前車快你就補，但你始終在那個距離裡。律動的「借與還」就是這個：偏出去，再回來。
@@ -108,3 +110,5 @@
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。歌唱控制同時依賴聽覺與身體感覺；戴耳機或伴奏太大聲時，兩者會互相干擾。
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋的音量太大時，音準反而變差——練律動時，伴奏音量本身就是一個變數。
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。心裡先聽見，唱出來才準；拍感也是同一種預先想像的能力。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch35-s07.webp" alt="流行音樂的律動 (Groove)：跳脫節拍器，感受微小的時間差－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

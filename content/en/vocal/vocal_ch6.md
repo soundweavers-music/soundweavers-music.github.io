@@ -36,6 +36,8 @@ Why does the lip trill help? The vibrating lips put a little resistance on the a
 
 **The valve on a balloon.** Pinch too loosely and all the air leaks away; pinch too hard and it bursts the moment you let go. The middle setting, resistance without a lock, is the target. Where it breaks: you don't work the vocal folds with your fingers. You let the airflow and relaxation do the coordinating.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch06-s04.webp" alt="Where the Voice Comes From: A Simple Look at Vocal Fold Closure (Why It Cracks or Leaks Air, and Basic Lip Trills) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Skipping.** Turn the rope too fast and your feet can't keep up and you trip; turn it too slowly and the rope hits the ground. A crack is the hands and the feet out of time, not a broken rope.
 
 **Blowing bubbles.** The wand has a fixed opening. Blow too fast and the bubble pops; blow too slowly and nothing comes out. Same opening, and the only difference is how fast the air is going.
@@ -103,3 +105,5 @@ Next chapter takes on diction. With the closure steady, the next job is clear wo
 - **Titze, I. R. (2006).** Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *Journal of Speech, Language, and Hearing Research, 49*(2), 448–459. Why lip trills, humming and straws work: the extra resistance behind the mouth lets the vocal folds vibrate at lower pressure. [PMID 16671856](https://pubmed.ncbi.nlm.nih.gov/16671856/).
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* The "flip" when the pitch changes is a switch in the way the folds close, not a different pair of folds. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
 - **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* What straws and resonance tubes do to vocal tract and glottal function; this is the same family of exercise as the lip trill. [PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch06-s07.webp" alt="Where the Voice Comes From: A Simple Look at Vocal Fold Closure (Why It Cracks or Leaks Air, and Basic Lip Trills) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

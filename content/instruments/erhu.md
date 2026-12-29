@@ -28,16 +28,24 @@ youtube_ids: lSCHU3kwrm8 UZLQh5EEakc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/erhu-history.webp" alt="二胡——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 二胡屬胡琴家族，可追溯至唐代出現於中國的奚琴，奚人樂器；宋代演變，中華民國時期改稱二胡。早期多為南方民間樂器，北方偏好四胡；1920年代劉天華引入北京，並融合歐洲音樂理論與小提琴技巧，定弦d、a，創作獨奏曲，推動現代化。同期周少梅、周榮根、陶洪茂改良琴桿、琴筒、蟒皮、軟弓與粗弦。1950至60年代職業民族樂團出現，增加專業需求；1963年首屆全國二胡比賽於上海之春音樂節舉辦。1970年代湯良德、王國潼與滿瑞興改良形制並研發二泉琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/erhu-timbre.webp" alt="二胡——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 二胡為弦鳴樂器，發聲以弓毛夾於兩弦間摩擦，使蟒蛇皮振動產生音色；因無指板，按弦時指尖只壓弦而不觸琴桿。現代以純五度定弦，內弦較低、外弦較高，常用音域約兩個半八度，最大可達三個半八度。音量與音色受蛇皮厚度、緊度、琴筒厚薄及外型影響，弓上螺絲可調節弓毛張力。在胡琴家族中，二胡屬中高音域，現代中國管弦樂團中音高僅次於高胡。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/erhu-material.webp" alt="二胡——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身常用紫檀、紅木、烏木等硬木，亦有雞翅木、血檀、大葉紫檀、非洲紅花梨、非洲紫檀，或象牙、玉石、塑膠等非發聲考量部件。發聲體琴筒前口蒙蟒蛇皮，另有聚酯薄膜替代品。弦早期絲弦，現代多鋼弦，外層可用銀、鎳合金。千斤以棉線、尼龍線、蠶絲或金屬製。琴碼用楓木、烏木、紫檀、紅木、松節、竹或紙。琴墊用布、毛皮或乳膠。弦軸為木製或金屬機械軸。音窗以木片雕刻。弓桿多竹，亦有碳纖維，弓毛以白馬尾為主，弓魚可用白玉、象牙、木或塑膠。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/erhu-technique.webp" alt="二胡——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏二胡時，左手持琴按弦，右手拉弓，弓毛置於內外兩弦之間拉奏。初學可先採坐姿，若巡遊或演出需要，可加裝掛鈎掛於腰間站奏。發聲依靠弓毛摩擦琴弦，使蟒皮振動產生音色；琴無指板，按弦時指尖壓弦，不需將弦壓到琴桿。現代常用定弦為內弦 d'、外弦 a'。練習順序可從持琴、定弦、空弦運弓開始，再加入全弓、長弓、短弓、推弓、拉弓等基本弓法，並逐步練習揉弦、泛音、滑音等指法。

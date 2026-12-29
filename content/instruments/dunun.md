@@ -28,15 +28,23 @@ youtube_ids: KSETAgnx0mc whfr4NzhcGE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dunun-history.webp" alt="杜農鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 杜農鼓為西非鼓族通稱，與金貝鼓一同在曼德鼓合奏中發展。傳統上橫置或肩背，常與金貝合奏。在馬利與東北幾內亞，大型與中型鼓因賈利（格里奧）演奏而稱賈利杜農；巴馬納人則稱卡松卡杜農與孔科尼，並用山羊皮。演奏形式亦有變化：傳統曼丁哥風格一人一鼓，國家芭蕾採一人三鼓；幾內亞哈馬納三鼓加鈴因馬曼迪·凱塔、法穆杜·科納特、穆罕默德·迪亞比、博洛卡達·孔德等幾內亞鼓手影響而在西方較知名；馬利巴馬科則發展出兩鼓無鈴風格。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/dunun-timbre.webp" alt="杜農鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 杜農鼓音色渾厚而富有穿透力，兼具溫暖的低頻共鳴與明亮的中頻特徵。其音域介於低至中音區，具有顯著的鼓音共鳴效應，敲擊時能產生延續悠長的尾音。相較於音色尖銳的傑姆貝鼓，杜農鼓顯得更加沉穩厚重；與木琴樂器相比，則更具柔和感。雙面牛皮或羊皮鼓面的設計使其共鳴空間充足，能夠產生飽滿的諧音色彩。不同的敲擊工具組合會帶來細微的音色變化，木槌敲擊時音質較柔和，而金屬槌則能增加音色的亮度與清晰度，使杜農鼓在曼德鼓樂團中發揮穩定的節奏基礎與豐富的音色層次。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dunun-material.webp" alt="杜農鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 杜農鼓主體為圓筒形木製鼓身，通常採用非洲硬木製作。鼓面使用牛皮或羊皮，經過傳統處理後繃緊於鼓身上下兩端。採用繩調式設計，多根天然纖維繩或皮帶縱向連接上下鼓面，用於調節鼓皮張力以改變音調。敲擊工具可為木槌、彎木槌或金屬槌，根據不同演奏需求搭配使用。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/dunun-technique.webp" alt="杜農鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 杜農鼓屬膜鳴樂器，Hornbostel–Sachs 編號 211.212.1。初學先以鼓棒敲擊兩端生皮鼓面發聲；傳統持法將鼓橫放於架上或以肩帶懸掛，右手擊鼓面，左手可擊裝在鼓頂的鈴，或手持鈴。學習三鼓合奏時，可先分別練習最小 kenkeni的簡單節奏、中等 sangban的較複雜節奏，以及最大 dununba的低音寬距音，再與金貝鼓（djembe）合奏。另有芭蕾風格，由一人站立控制三鼓，用於舞蹈伴奏。

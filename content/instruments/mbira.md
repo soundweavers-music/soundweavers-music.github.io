@@ -31,16 +31,24 @@ youtube_ids: ADD7hqnmO4E buVBRF5IZDM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mbira-history.webp" alt="姆比拉——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 非洲撥奏體鳴樂器已有數千年；約三千年前西非海岸出現竹木彈片樂器，約一千三百年前尚比西河谷出現金屬彈片姆比拉。金屬彈片樂器傳遍非洲，在辛巴威紹納人與莫三比克原住民間發展出不同形制與社會用途。1950年代中期，民族音樂學家休·崔西以傳統姆比拉為範本設計卡林巴琴，使其在非洲以外普及；1960年代至1970年代初，經莫里斯·懷特、湯瑪斯·馬普富莫等人與現代搖滾樂器同台演出而擴展。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mbira-timbre.webp" alt="姆比拉——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 姆比拉以拇指或手指撥動金屬彈片發聲，屬體鳴樂器中的撥奏體鳴類。其彈片泛音非諧和，起音時最強並迅速衰減，留下近乎純音；相鄰彈片因二次振動而增加單音的和聲複雜度。傳統調音常將最低音置於中央，較高音分列兩側，七音序列可跨越大於西方八度的範圍，音程不同於西方平均律。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mbira-material.webp" alt="姆比拉——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 姆比拉的琴身為木製琴板，發聲體為固定在琴板上的金屬彈片（簧片）。早期簧片曾以竹製成，後發展為金屬鍵；部分樂器常配有共鳴器。演奏時以拇指或手指撥動彈片發聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mbira-technique.webp" alt="姆比拉——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏姆比拉時，先以雙手持琴，將金屬彈片朝向指尖。發聲靠拇指或手指撥動彈片，使其振動；常見方式為雙手拇指與食指配合撥彈。初學者可先逐一撥動彈片，並留意相鄰彈片可能產生二次振動。

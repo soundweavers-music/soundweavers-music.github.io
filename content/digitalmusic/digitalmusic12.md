@@ -10,6 +10,8 @@
 
 當你製作一首音樂時，每一個音軌都不是孤立存在的。它們共同棲息在一個三維空間之中——這個空間由**音量（Volume）**、**聲像（Panning）** 與**頻率（Frequency）** 三個維度構成。（相位是另一件事：波形有沒有對齊，第 8 堂談過。）優秀的混音，說穿了就是**把每一個聲音元件，放到這個三維空間裡最合適的位置上**。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch12-s01.webp" alt="混音空間：音量、聲像與頻率的三維架構－本堂目標：理解混音的立體三維模型（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 本堂課將為你建立一套完整的「混音三維模型」思維。你將學會如何透過這三個軸線（X 軸：聲像、Y 軸：頻率、Z 軸：深度）來解構與建構任何混音。
 
 ---
@@ -367,5 +369,7 @@ Z 軸處理的是「前後」——也就是聽覺上的距離感。這是最容
 - [Wikipedia：Panning (audio)](https://en.wikipedia.org/wiki/Panning_(audio)) —— 支撐第二節 X 軸：聲像位置與立體聲寬度的規劃。
 - [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 支撐第三節 Y 軸：以 EQ 與頻譜分區管理頻率分佈。
 - [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第四節 Z 軸：以殘響與乾濕比例塑造深度與距離感。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch12-s12.webp" alt="混音空間：音量、聲像與頻率的三維架構－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

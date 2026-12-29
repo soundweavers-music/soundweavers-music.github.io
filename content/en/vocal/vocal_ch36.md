@@ -34,6 +34,8 @@ Last: before you leave, you need a line in your head. You hear the beat inside f
 
 **Borrowing money.** You can borrow two hundred from a friend, but you have to pay it back next time. Borrow smoothly and the relationship has some give; borrow and never repay and it is debt. Borrowing at the start of a phrase and repaying at the end is the same thing.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch36-s04.webp" alt="Micro-Control of Rhythm: Pushing, Laying Back, and the Elastic Time of Soul — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A spring.** You push a spring in and it springs back when you let go. The deeper you press, the stronger the rebound — but you have to let go first. Many people enjoy the push so much they forget to let go, and the phrase runs forward all the way to the end.
 
 **Straightening the wheel.** Drifting out is not the problem; the problem is whether you straighten up. People on long drives correct the wheel constantly and the passengers don't get carsick; only the ones who drift out and never correct make people grab the handrail.
@@ -98,3 +100,5 @@ Next chapter practises ornaments: runs, glissando, vibrato. Get the beat steady 
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action; different singers reach the same result with different trunk strategies. When you borrow and repay time, the support has to be distributed to match. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the lower abdomen and the pelvic floor in breathing is often mistaken for bracing; in fact stability matters more than force. [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* Hear it inside first and it comes out steady; before you leave the beat, the internal beat has to exist. [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch36-s07.webp" alt="Micro-Control of Rhythm: Pushing, Laying Back, and the Elastic Time of Soul — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

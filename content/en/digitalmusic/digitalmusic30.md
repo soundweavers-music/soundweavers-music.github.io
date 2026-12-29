@@ -6,6 +6,8 @@
 
 After the long journey of the previous twenty-nine lessons, from recording and editing to mixing and mastering, you are finally standing at the final output gate. This last step looks simple: press Export and you are done. But if you do not understand how dither (noise shaping) works, or you are not familiar with the characteristics of the various audio formats, your work may be rejected by the release platform or lose sound quality because of a wrong format, a mismatched bit depth or double dithering. This lesson lays out the digital audio theory behind dither, when to use it and when not to, and the file export and archiving workflow a professional release needs.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s01.webp" alt="The Final Product: Dither and Export Formats, with Archiving — Course goals (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 1. What is dither?
@@ -181,6 +183,8 @@ If you add no dither at all and simply truncate the bits (bit truncation), quiet
 - **44.1kHz**: the CD standard, the streaming platform standard, supported by almost every consumer device
 - **48kHz**: the film and television standard, common in video post-production
 - **96kHz / 192kHz**: in theory these preserve more ultrasonic frequencies, but within the ear's range (20Hz-20kHz) they mean nothing substantial. If a lot of time stretching or pitch shifting follows, a higher sample rate helps
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s13.webp" alt="The Final Product: Dither and Export Formats, with Archiving — 6. Export settings in practice (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **Practical advice**: unless there is a special need, use 48kHz as the standard sample rate for mixing and mastering. Then decide whether to convert down to 44.1kHz according to what the release platform requires.
 
@@ -430,6 +434,8 @@ If the goal is a high-resolution audio release, note:
 - [ ] After reading "7. Professional file naming and metadata" and "8. Archiving and a production backup strategy", I can write out a readable file-naming scheme and a set of metadata fields, and describe how I would back up and archive a production.
 - [ ] After reading "9. The final checklist before release", "10. How the final output is released" and "11. Common questions and pitfalls", I can run the chapter's checklist item by item before release, describe the ways the final output is released, and list at least two pitfalls.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s14.webp" alt="The Final Product: Dither and Export Formats, with Archiving — Section checkpoints (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 12. Recap: the strategy of the last step
@@ -458,4 +464,6 @@ Congratulations on finishing all thirty lessons of the digital music production 
 - The AES17 digital audio measurement standard
 
 ![Key points: the strategy of the last step](/assets/digitalmusic/en/kp-30-13.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s16.webp" alt="The Final Product: Dither and Export Formats, with Archiving — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

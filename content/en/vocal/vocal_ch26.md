@@ -34,6 +34,8 @@ There is also a difference in direction: finding it coming down from a high note
 
 **Wool and embroidery thread.** Both are one strand: wool is warm and thick, embroidery thread fine and bright. To go through the eye of a needle you need the thread; to keep warm you need the wool. Light mix is the thread: its job is not to wrap you up, it is to get through the obstacle. Back to the mechanism: what gets finer is the vibrating mass, not the amount of air.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch26-s04.webp" alt="Light Mix in Practice: Handling Gentle High Notes and Weaving Colour — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A torch and a laser pointer.** In a power cut you reach for a torch, because you want to light the whole room; to point at a speaker on stage you need a laser pointer. Same press of a switch, and the difference is how concentrated the light is.
 
 **Pouring water from a jug.** Pour slowly and the water is a thin line; tip the jug and it becomes a sheet. Keeping that line depends on controlling the angle of the jug, not on gripping it harder. The angle is your support.

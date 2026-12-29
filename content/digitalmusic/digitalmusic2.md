@@ -137,6 +137,8 @@
 
 請用一枝麥克風、一面小鏡子和一條厚毛巾，今天就做三個小實驗：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s06.webp" alt="聲學基礎：駐波、梳狀濾波與空間處理－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 鏡子找反射點：請朋友拿著小鏡子貼在左牆上慢慢前後移動，你坐在平常的位置看著鏡子，看到監聽喇叭的位置就是左牆的第一反射點。右牆與天花板照做，把三個位置記下來。
 2. 桌面實驗：麥克風架在桌上，正常念一段文字；接著在桌面鋪一條厚毛巾再念同一段。把兩段並排聽，並用頻譜儀看中高頻是否出現像梳子齒一樣的凹槽。
 3. 位置實驗：把麥克風搬到打開的衣櫃前，同樣念一段，聽中高頻的反射與殘響是否減少。
@@ -147,6 +149,8 @@
 
 ## 結語：與你的房間和平共處
 看完這堂課，你可能會看著自己的房間嘆氣，覺得要解決的問題也太多了吧！但請不要感到焦慮，即使是全世界最頂級的百萬錄音室，也沒有所謂「完美的空間」，他們只是把聲學缺陷控制在人類耳朵可以接受的範圍內。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s07.webp" alt="聲學基礎：駐波、梳狀濾波與空間處理－結語：與你的房間和平共處（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 身為宅錄音樂人，我們最大的優勢就是彈性。 你可以試著挪動書桌的位置，避開房間正中央的低頻盲區；錄音時把麥克風遠離桌面，減少梳狀濾波；或者在錄製人聲時，把麥克風搬到打開的衣櫃前，利用衣服來吸音。
 
@@ -159,5 +163,7 @@
 - [Wikipedia：Standing wave](https://en.wikipedia.org/wiki/Standing_wave) —— 支撐第二節駐波的形成原因，以及房間低頻峰谷如何影響混音判斷。
 - [Wikipedia：Comb filter](https://en.wikipedia.org/wiki/Comb_filter) —— 支撐第三節梳狀濾波與相位抵消的成因及頻譜上一排凹槽的特徵。
 - [Wikipedia：Soundproofing](https://en.wikipedia.org/wiki/Soundproofing) —— 支撐第四、五節吸音（吸收能量）與隔音（阻隔傳播）的差異，以及房間模態與阻尼處理。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s08.webp" alt="聲學基礎：駐波、梳狀濾波與空間處理－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

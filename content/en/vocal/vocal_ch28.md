@@ -34,6 +34,8 @@ One more thing worth knowing: narrowing the pharynx brightens the sound, but it 
 
 **A finger on the hose.** Squash the end of a hose a little and the water shoots further and straighter. The amount of water has not changed; the outlet has. Narrowing the pharynx is that squeeze: a smaller outlet, concentrated energy.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch28-s04.webp" alt="The Secret of Pharyngeal Resonance: Giving the Voice Penetration and Edge — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A horn.** The same small speaker with a horn attached becomes loud and directional. A horn is not an amplifier; it only lets the sound radiate out more easily. The pharynx does the same job.
 
 **A focusing hood on a torch.** The bulb does not get brighter, but with a hood on it the beam reaches further. The catch is that the hood must not be too narrow: too narrow and all the light lands on one spot, and you cannot see the road.

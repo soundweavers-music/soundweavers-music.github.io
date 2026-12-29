@@ -31,16 +31,24 @@ youtube_ids: JNPQ6FPfMhQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pedal-harp-history.webp" alt="踏板豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 踏板豎琴主要為藝術音樂設計，其調音踏板於1697年出現。1720年在巴伐利亞出現單動式機制，只能升高音；1801與1802年在倫敦取得雙動式專利，1807年機制加倍。此變革使踏板可改變音高，便於演奏任何調性，因而進入巴洛克、古典時期協奏曲與歌劇院，並在浪漫與二十世紀古典音樂中擴展。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pedal-harp-timbre.webp" alt="踏板豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 踏板豎琴為弦鳴樂器，常見於非洲、歐洲、亞洲、美洲，以踏板改變弦長，可奏各調。通常47弦，每八度七弦，音域約六個半八度，自C♭1至G♭7。音量由指尖撥弦力度控制；撥弦位置影響音色，弦中段較飽滿，底端帶鼻音、近似吉他。與民間、撥片或凱爾特豎琴相比，踏板機構可雙向改變音高；與完全半音化的雙排、三排（威爾斯）與交叉弦豎琴不同，它每八度仍只有七弦。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pedal-harp-material.webp" alt="踏板豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 踏板豎琴屬弦鳴，Hornbostel–Sachs 322.222。琴身由直立柱、音板、彎頸與含七踏板底座構成。發聲體為弦，通常四十七條；最低弦以銅或鋼纏尼龍製成，中低弦為腸弦，中至高弦為尼龍，亦可全部或更多使用腸弦。弦對音板總張力約一噸。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pedal-harp-technique.webp" alt="踏板豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 踏板豎琴屬弦鳴樂器，發聲靠手指撥弦與踏板改變音高。演奏時以拇指、食指、中指、無名指的指尖觸弦，小指因過短通常不用；指尖向掌心收，使弦脫離壓力而振動。七個踏板各控制同一音名的所有弦，上、中、下三檔分別使弦處於降半音、自然音、升半音狀態，未操作時整體調為降C大調。初學重點在手指位置、力度控制與踏板固定，不同撥弦位置可產生飽滿或帶鼻音的音色；練習曲用於建立指法與控制。

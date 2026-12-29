@@ -28,16 +28,24 @@ youtube_ids: A8HUeyZc-fw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ghungroo-history.webp" alt="腳鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 作為印度古典舞者腳上小金屬鈴串，腳鈴在傳統演出中綁於腳踝上方，用以強化節奏並讓複雜腳步被聽見；兒童初學者可從約五十鈴開始，隨年齡與技術增加至二百鈴以上。其名稱在印度各語言略有不同，尼泊爾民間舞者亦使用類似腳鈴，由九至二十七個青銅小鈴縫於布條綁踝，並依歌詞選擇鈴數。V. Anuradha Singh 發展出以腳鈴為主的音樂風格，在不容舞蹈的純音樂節演出，將腳步動作作為打擊藝術，可達一百分鐘、原地不間斷。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ghungroo-timbre.webp" alt="腳鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 腳鈴的聲音來自多枚小型金屬鈴相互碰撞，音高會隨金屬成分與鈴的大小顯著變化，因此沒有固定音域。音量與節奏密度取決于腳部動作與鈴串數量；一串可由五十枚至兩百枚以上組成，尼泊爾形式則用九至二十七枚小青銅鈴縫在布上。它不是單枚鈴，而是多枚小鈴串成並系在腳踝上方，以舞蹈腳步觸發，用來强調節奏，使復雜步伐能被觀眾聽見。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/ghungroo-material.webp" alt="腳鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為小型金屬鈴，音高依金屬成分與尺寸而異。印度腳鈴通常由多枚鈴串連成環，以結繩方式固定。尼泊爾形式則使用九至二十七枚小型青銅鈴，縫在約二十三公分長、七點五公分寬的布條上，再綁於腳踝。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/ghungroo-technique.webp" alt="腳鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將腳鈴（Ghungroo）綁於腳踝上方，使鈴串貼合外踝與內踝；發聲靠踏步、點地與連續腳步動作，讓金屬小鈴撞擊產生節奏。初學者可從約五十鈴開始，隨年齡與技術進步再增加；練習時先以穩定步序踩出拍點，再逐步加入較複雜的腳部組合。表演中可依需要選擇鈴數與大小，並控制踩踏力度，使節奏清晰可聞。

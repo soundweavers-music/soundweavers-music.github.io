@@ -42,6 +42,8 @@
 
 **上場前的車子暖車。** 你不會發動就跑高速公路。先怠速一分鐘、慢慢踩油門，讓機油走到每個地方。上台前的彎腰、嘆氣、重心左右移，就是暖車：不是為了放鬆好聽，是讓氣流和肌肉先回到工作溫度。對回機制：暖的是呼吸肌與喉部，不是心情。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch47-s04.webp" alt="現場演出攻略：克服肌肉僵硬與舞台空間聲學的適應－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **在移動的車上寫字。** 台下有觀眾、有回音、有燈光，車子在晃。你沒辦法讓車停下來，但可以把筆握穩、把紙壓好。握穩筆就是「腳踩地、肩膀低、下巴鬆」這三件事；紙壓好就是「只聽鼓和低音」。比喻失真在於：寫字可以停下來重寫，現場不行，所以你只能靠事前練好的三個錨點。
 
 **回音是隔壁桌的對話。** 你講話時旁邊有人慢半句複述你，你如果跟著他講，就會結巴。正確做法是繼續講你的，讓他的聲音落後。台上也一樣：跟著拍子唱，不要等回音。
@@ -84,3 +86,5 @@
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/)。越大聲、越高音，頸肩的肌肉活動越明顯——那是代償，不是支撐。
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量太大時音準反而變差；台上把監聽開爆，是走音的常見來源。
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/)。歌唱時的姿勢控制與平衡策略；膝蓋微彎、重心可移，是可以用來對抗緊張的具體變數。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch47-s07.webp" alt="現場演出攻略：克服肌肉僵硬與舞台空間聲學的適應－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

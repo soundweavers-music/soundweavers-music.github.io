@@ -28,16 +28,24 @@ youtube_ids: WCciXnVKQpQ aPNJiIRCFjY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balaban-history.webp" alt="巴拉班管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉班管起源於高加索，後被亞塞拜然音樂吸收，並見於亞塞拜然、伊朗與土耳其。1931年亞塞拜然民間樂器管弦樂團成立後，首次用於該樂團。它也用於土庫曼與庫爾德城市如埃爾比爾、蘇萊曼尼亞、基爾庫克的歌曲伴奏。Kamil Jalilov的巴拉班管歌曲錄音，曾收入旅行者金唱片，代表亞塞拜然木卡姆。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balaban-timbre.webp" alt="巴拉班管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴拉班管屬氣鳴樂器，發聲分類為雙簧圓柱管。其音色偏暗、輕而弱，亦被描述為溫暖，多在密閉空間與室內聚會演奏。演奏者以循環換氣維持連續發聲；簧片上的夾具可上下移動，使聲音變薄或變厚，也能快速配合樂器群。管身正面有八個指孔，背面另有一孔，透過開閉指孔改變音高。與土耳其 mey、亞美尼亞 duduk 幾乎相同，差異主要在歷史與地域；扁口型巴拉班管因吹口較平，聲音較柔。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balaban-material.webp" alt="巴拉班管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉班管管身多用杏木，亦見榛木、梨木、桑木與黃楊木；也有以桑木或胡桃等較硬木材製作者。發聲體為大型雙簧，以乾旱地區生長的叢草製成，一端壓扁後插入管身上端。簧片外有調節器，以柳枝或葡萄枝縱切製成；另有保護簧片的帽，以柳、榛、山茱萸或桑木製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balaban-technique.webp" alt="巴拉班管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以手指覆蓋管身正面八孔與背面一孔，吹口端裝雙簧片，簧片上有夾箍，可上下推動調整音色厚薄。發聲依靠簧片振動，演奏者以口內儲氣維持連續吹奏，同時吸氣入肺，此循環呼吸法常見於中東雙簧樂器。初學可先練習按孔與簧片夾箍調整，再逐步加入循環呼吸。

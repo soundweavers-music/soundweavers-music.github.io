@@ -10,6 +10,8 @@
 
 在數位音樂製作的世界裡，我們終其一生都在追求「乾淨」——乾淨的錄音、乾淨的訊號鏈、乾淨的混音。然而，真正讓音樂聽起來「像唱片」的關鍵，往往不是乾淨，而是那一層恰到好處的**髒**。這堂課，我們要談的主題叫作**飽和度（Saturation）**，以及它的親戚：失真（Distortion）與破音（Overdrive）。你將會學到如何利用飽和度為你的聲音注入類比諧波、增加存在感、賦予溫暖質地，並且在不犧牲動態範圍的前提下，讓混音更貼近聽眾習以為常的「唱片聲」。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s01.webp" alt="飽和度與失真：類比諧波注入技術－本堂課綱：重新認識「失真」這個好朋友（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 什麼是飽和度？為聲音添加泛音
@@ -292,6 +294,8 @@
 
 請選一段鼓組或一段人聲，用一個內建的飽和／失真插件（或免費的飽和插件）做以下實驗：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s11.webp" alt="飽和度與失真：類比諧波注入技術－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 把插件掛在小鼓軌上，慢慢推高 Input，一路聽到聲音從乾淨變成「沙沙的」像收音機雜訊，記下那個位置。
 2. 把 Input 退回到「剛好變厚、還沒破」的臨界點，再往回退 1–2 dB，這就是你的工作點。
 3. 用 bypass 反覆比對，確認飽和後的瞬態與動態仍保有打擊感；如果聽起來拍扁了，就再退一些。
@@ -316,6 +320,8 @@
 | 軟剪輯 | 溫和削峰，混音可用 |
 | 硬剪輯 | 劇烈削峰，音效用途 |
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s12.webp" alt="飽和度與失真：類比諧波注入技術－總結提醒（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 飽和度是最被低估的混音工具——它同時是**動態處理器**、**頻率塑形器**、**諧波產生器**和**立體聲加寬器**。學會使用它，你的混音將從「數位樣板」進化成「類比質感的完整作品」。
 
 下一堂課，我們將探討壓縮器的進階應用——從平行壓縮到多頻帶壓縮，讓你對動態的控制更上一層樓。
@@ -327,5 +333,7 @@
 - [Wikipedia：Distortion (music)](https://en.wikipedia.org/wiki/Distortion_(music)) —— 支撐第一、二節飽和、失真與破音的程度差別及諧波生成。
 - [Wikipedia：Tube sound](https://en.wikipedia.org/wiki/Tube_sound) —— 支撐第三節真空管飽和以偶次諧波為主的聽感特性。
 - [Wikipedia：Clipping (audio)](https://en.wikipedia.org/wiki/Clipping_(audio)) —— 支撐第九節軟剪輯與硬剪輯的波形差異，以及數位削波為何刺耳。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch19-s13.webp" alt="飽和度與失真：類比諧波注入技術－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

@@ -28,16 +28,24 @@ youtube_ids: JzKJNzL4eTI WijPkznVNEY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bendir-history.webp" alt="本迪爾框鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 本迪爾框鼓為北非與西亞的木框框鼓，屬傳統樂器，演奏範圍遍及北非，並用於蘇菲儀式；古代埃及與美索不達米亞亦有使用。其發聲分類為膜鳴鼓類，以手指或手掌擊奏。土耳其語中，bendir 意為「大手掌框鼓」。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bendir-timbre.webp" alt="本迪爾框鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 本迪爾框鼓的音色主要由鼓面受手指或手掌敲擊產生；鼓背常張有腸線響弦，敲擊時會帶來嗡嗡共鳴。演奏時鼓身垂直，非慣用手拇指穿過框孔固定。與埃及塔爾框鼓相比，塔爾沒有框背響弦；與愛爾蘭博德蘭相比，博德蘭以鼓槌敲擊。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bendir-material.webp" alt="本迪爾框鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 本迪爾框鼓的琴身以木製框架構成，發聲面為膜。框架上常裝有一條腸製響弦，橫跨鼓面，敲擊時產生嗡嗡音色。演奏時以手指或手掌擊打，另一手拇指穿過框架上的孔握持。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bendir-technique.webp" alt="本迪爾框鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將鼓保持垂直，非慣用手拇指穿過鼓框上的孔洞以支撐鼓身。發聲以手指或手掌直接擊打鼓面；鼓面上常橫跨一條響線，多為腸線製成，敲擊時會產生嗡嗡共鳴。初學可先練習穩定持鼓與垂直角度，再以手掌或手指輕重擊打，感受響線造成的音色變化。

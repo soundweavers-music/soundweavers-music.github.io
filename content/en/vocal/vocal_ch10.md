@@ -38,6 +38,8 @@ How does the pitch get higher? Two small muscle groups in the larynx adjust the 
 
 **Walking out of a hall into a small room.** The same person at the same volume sounds diffuse in an empty hall, and focused and clear in a small room. You didn't get louder; the space changed.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch10-s04.webp" alt="Lighting Up the Sound: A First Feel for Nasal and Head Resonance (Simple Ways to Make the Voice Brighter and Clearer) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A rubber band.** Stretch the same band long and tight and it snaps at a higher pitch; let it go slack and short and the pitch drops. Right at full stretch it is also at its most fragile: one pluck and it breaks. That is why you don't use force on high notes.
 
 **Walking a tightrope.** A tightrope walker's hands are open and the body is loose; the stiffer you go, the faster you fall. High notes are the same: the closer you get to the limit, the more you need balance, not force.
@@ -116,3 +118,5 @@ Next chapter takes on the shift between modal voice and falsetto. That is the br
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* Endoscopic observation shows that "head resonance" is a change in vocal tract shape, not sound being amplified inside the skull. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
 - **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* The shape of the epilaryngeal section decides whether high-frequency energy stays concentrated; brightness is a question of shape. [PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/).
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume changes, vocal tract resonance adjustments are measurable; brightness and volume are two different things. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch10-s07.webp" alt="Lighting Up the Sound: A First Feel for Nasal and Head Resonance (Simple Ways to Make the Voice Brighter and Clearer) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -28,16 +28,24 @@ youtube_ids: 8Dj2O9DxYuM AQvtR7MmDVg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/genggong-history.webp" alt="根貢——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 根貢為巴厘島音樂中的口簧類體鳴樂器，長期作為民間樂器使用。傳統上，它多用於獨奏，或少數同類樂器合奏，作為非正式娛樂。1930年代後，根貢常進入甘美蘭根貢合奏，與簫及打擊樂器共同演出，由小型民間演奏擴展為較大編制。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/genggong-timbre.webp" alt="根貢——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 根貢的聲音來自糖棕葉柄簧片振動，左端緊貼臉頰，右端以繩節奏拉動使簧片發聲。其音色變化主要靠發不同母音改變泛音，而非直接撥動簧片。與其他口簧不同，根貢不靠手指撥簧，而以拉繩驅動簧片。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/genggong-material.webp" alt="根貢——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 根貢的琴身與簧片同取自一整塊糖棕葉柄切製而成；右端另繫有弦線，演奏時以拉動弦線使簧片振動。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/genggong-technique.webp" alt="根貢——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將左端穩貼臉頰，拉動繫於右端的弦使簧舌振動；再以不同母音改變泛音。初學可先練貼臉穩定、節奏性拉弦，再練習母音變換。

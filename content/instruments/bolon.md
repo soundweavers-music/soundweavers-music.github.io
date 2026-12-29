@@ -28,15 +28,23 @@ youtube_ids: LtZiWtVrOVQ Co73EDCY8dg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bolon-history.webp" alt="博隆豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 博隆豎琴為曼德傳統豎琴，見於馬利、甘比亞與幾內亞。在幾內亞其他弦鳴樂器中，它屬最古老者。其使用場合包括狩獵儀式與戰前鼓舞戰士勇氣；在甘比亞，約拉人亦以它伴奏男聲合唱。樂器屬弦鳴發聲，霍恩博斯泰爾—薩克斯分類編號為 323.1。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bolon-timbre.webp" alt="博隆豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 博隆豎琴是源自西非馬里的傳統弦樂器，音色溫潤而富有詩意。其音質兼具明亮與暗沉的特質，高音區清澈靈動，中低音區則帶有溫暖的共鳴。樂器通過弦的振動產生聲響，具有良好的音量層次感。博隆的音域寬廣，能表現出細膩的音色變化，與西方豎琴相比更具原始的粗糲感與民族特色，卻不失優雅。其音響具有穿透力，在空間中能產生自然的共鳴擴散。相較於吉他的明亮，博隆更顯深邃；相比鋼琴的沉著，它多了份靈動與親近感，是一種既神祕又親切的音色。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bolon-material.webp" alt="博隆豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 博隆豎琴為三弦樂器，發聲體為弦，琴身以大型葫蘆製成，葫蘆表面覆以未剃毛的山羊皮，琴頸呈弓形。作為西非馬利、甘比亞、幾內亞一帶傳統曼德豎琴，其結構以葫蘆、山羊皮與弓形頸構成主要材質資訊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bolon-technique.webp" alt="博隆豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴靠於肩上或置於身前。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

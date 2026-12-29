@@ -386,11 +386,15 @@ Strip Silence 後的新邊界同樣需要 Crossfade。遍歷所有新產生的�
 - [ ] 讀完「交叉淡入淡出的類型：Equal Power vs Equal Gain」與「手動編輯 Crossfade：打造無縫銜接」，我能說出 Equal Power 與 Equal Gain 兩種類型的差別，並說明手動編輯交叉淡入淡出時我會調整哪些項目。
 - [ ] 讀完「處理剪輯邊界的 Click 與 Pop」、「Strip Silence：移除樂句間的靜音段落」、「統整 Comping 段落：打造最終乾淨音軌」與「實戰綜合案例：人聲 Comping 完整流程」，我能指出剪輯邊界出現 Click 或 Pop 的原因與處理方式，說明 Strip Silence 的用途，並照著章節流程把一個 Comp 整理成最終音軌（含人聲案例）。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch09-s12.webp" alt="音軌編輯：Comping 選取與交叉淡入淡出 (Crossfade)－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 小結
 
 Comping 與 Crossfade 是音軌編輯中最重要也最常用的兩個技巧。Comping 教導我們如何在多次錄音中找出最珍貴的演出瞬間，而 Crossfade 則是讓這些瞬間能夠平滑銜接、不留痕跡的技術基礎。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch09-s13.webp" alt="音軌編輯：Comping 選取與交叉淡入淡出 (Crossfade)－小結（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 從錄製多個 Take、組織與評選、建立 Comp Track、到最後的 Crossfade 與統整，每一步都需要練習與耐心。建議初學者先從短段落（例如一首歌的副歌）開始練習 Comping，熟悉操作後再擴展到整首歌。隨著經驗累積，你會越來越快判斷哪些 Take 值得保留、哪些該淘汰，以及如何用最少的 Crossfade 達到最自然的聽感。
 

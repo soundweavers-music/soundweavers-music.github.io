@@ -24,16 +24,24 @@ youtube_ids: 7R2ASSe1o3M 0V6OCVWwow4 O2K0ptoYpuc LAwgD_YxRgM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tabla-dayan-history.webp" alt="塔布拉鼓(高音鼓)——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔布拉鼓的高音鼓「達顏」與低音鼓成對使用，起源仍有爭議。詞名可能來自阿拉伯語的鼓字，但最早證據顯示其由南亞本土樂器演變；吠陀時期文本已提鼓類結構。西元前二世紀巴賈石窟浮雕、公元前五世紀以前阿旃陀石窟繪畫與部分寺廟雕刻，均見小型雙鼓或普什卡拉鼓，顯示其在古代印度廣泛流傳。約1745年起有明確圖像，形制至1800年代初持續發展，18世紀起成為北印度古典音樂主要打擊樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tabla-dayan-timbre.webp" alt="塔布拉鼓(高音鼓)——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔布拉鼓音色兼具明亮與溫潤的特質，具有豐富的層次感。高音鼓達顏音色清脆明亮，具有穿透力強的特點，低音鼓巴顏則音色沉厚深邃，共鳴悠長。透過不同的擊奏位置與手法，可產生從清晰的拍擊音到低沉的悶音等多變音色。塔布拉的音域寬廣，從低頻的隆隆聲至高頻的清脆聲響跨越數個八度。其共鳴方式獨特，通過手指按壓鼓面改變張力，能即時調整音高與音質，使音色更具靈活性與表現力。相比西方定音鼓的厚重感，塔布拉音色更為細膩靈動；與非洲鼓相比，其音色更富印度古典音樂的典雅韻味，層次分明且富有節奏感。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tabla-dayan-material.webp" alt="塔布拉鼓(高音鼓)——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔布拉鼓的高音鼓「達顏（Dayan）」鼓身多以紫檀、芒果木等硬木掏空製成，呈碗形，鼓面蒙羊皮。鼓皮中心貼有稱作「syahi」的黑色圓片，由鐵屑、麵粉、膠等調製成調音膏。鼓皮以皮革帶穿過鼓身小孔並繞十六圈固定，皮帶間夾有小木栓（gatta），並配合繞線調整張力。整套鼓身可用木、陶或金屬製成；高音鼓的具體金屬或陶製版本未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tabla-dayan-technique.webp" alt="塔布拉鼓(高音鼓)——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏塔布拉鼓時，右手擊較小的達顏（高音鼓），左手擊較大的巴顏（低音鼓）。發聲以手掌或手指擊鼓心與鼓邊，不同擊法產生不同音高；左手掌根按壓鼓面並向前滑動，可改變鼓膜壓力與音高。基本操作順序為先掌握各種擊法與音高變化，再依鼓點（bol）組成節奏型（theka），並在不斷循環的阿凡坦（avartan）上即興。調音則以皮革帶、木栓與小鎚敲擊鼓圈調整鼓膜張力。

@@ -38,6 +38,8 @@ One last risk: narrowing the pharynx easily brings the neck in as well. The loud
 
 **Pinching a hose.** A garden hose has a fixed bore; squash the outlet with your fingers and the water shoots further and tighter, but you have not added a booster pump, the pump is the same one as before. Narrowing the pharynx is squashing the outlet: the vocal folds have not got stronger, the energy has been gathered. Where it breaks down: you can hold a hose squeezed all day, while a narrowed pharynx starts to ache, so practise in short bursts and let go at the end.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch32-s04.webp" alt="A First Look at Twang: An Advanced Training Method for Stronger Vocal Fold Phonation — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Switching a torch to spot.** On the same bulb, the flood setting lights up a whole wall and the spot setting lights only a small patch, but that patch is bright. You did not change the bulb, and when you sing you want that patch, not the whole wall.
 
 **Holding a horse stance.** Nobody goes on stage in a horse stance, but everyone who trains martial arts holds one. What it trains is being steady in an awkward position. Twang is the horse stance of the voice: you never use the posture itself, but it demands that you not leak air and not squeeze inside a narrow shape.

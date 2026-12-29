@@ -161,6 +161,8 @@ C → G → D → A → E → B → F♯（＝G♭）→ D♭ → A♭ → E♭ 
 - [Wikipedia：Circle of fifths](https://en.wikipedia.org/wiki/Circle_of_fifths) —— 五度圈把十二個調排成一圈，對應 20.3 的「所有調的地圖」與 20.4 的快速認調。
 - [Wikipedia：五度圈](https://zh.wikipedia.org/wiki/五度圈) —— 以中文說明五度圈的排列方式與升降記號的對應，對應 20.3–20.5。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch20-s01.webp" alt="調號與五度圈——不用臨時記號也能換調－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 21 章：小調的三種面貌——自然、和聲、旋律
 
@@ -292,6 +294,8 @@ C → G → D → A → E → B → F♯（＝G♭）→ D♭ → A♭ → E♭ 
 - [Wikipedia：Transposing instrument](https://en.wikipedia.org/wiki/Transposing_instrument) —— 移調樂器譜上記的音與實際響出的音高不一致，對應 22.4。
 - [Wikipedia：Transposition (music)](https://en.wikipedia.org/wiki/Transposition_(music)) —— 支撐 22.3 移調：把整首歌整體搬到另一個調的做法與概念。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch22-s01.webp" alt="關係調、平行調與移調——同一個家，不同的門牌－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 23 章：調式、五聲音階與藍調——走出大小調的兩條路
 
@@ -364,5 +368,7 @@ D E F G A B C D ——間隔變成「全半全全全半全」。這一組音不�
 - [Wikipedia：Mode (music)](https://en.wikipedia.org/wiki/Mode_(music)) —— 同一組音從不同音開始排就得到多利安等調式，對應 23.1 與 23.4。
 - [Wikipedia：五聲音階](https://zh.wikipedia.org/wiki/五聲音階) —— 五聲音階的構成方式與在各地音樂中的使用，對應 23.2。
 - [Wikipedia：Blues scale](https://en.wikipedia.org/wiki/Blues_scale) —— 藍調音階在五聲音階上加入降五度等藍調音，對應 23.3 的「多一個不准的音」。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch23-s01.webp" alt="調式、五聲音階與藍調——走出大小調的兩條路－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

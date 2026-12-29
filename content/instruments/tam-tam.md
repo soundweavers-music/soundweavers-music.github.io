@@ -28,16 +28,24 @@ youtube_ids: Ezchb2IUSzo AVFsIdAxVt8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tam-tam-history.webp" alt="大鑼——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鑼的製造中心古代分布於東南亞、緬甸、華南與爪哇等地。十八世紀末平面鑼傳入歐洲，1790 年由戈塞克率先用於管弦樂團，之後白遼士、羅西尼、華格納等採用；白遼士與華格納在配器論述中區分有乳突的定音鑼與平面的大鑼（tam-tam）。二十世紀史特拉汶斯基《春之祭》等作品擴展了它的奏法。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tam-tam-timbre.webp" alt="大鑼——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 大鑼音色深沉、寬廣而不定音，敲擊瞬間有寬大的衝擊聲，之後轉為悠長的金屬泛音餘韻。盤面越大、越厚，聲音越低、餘韻越長。與定音鑼相比，tam-tam 沒有明確音高；與西方的鈸相比，它的共鳴更連續、衰減更慢。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tam-tam-material.webp" alt="大鑼——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 多為青銅或黃銅製成的整片金屬圓盤，直徑從數十公分到公尺以上；以繩索穿過盤緣孔洞懸掛在架上。鼓槌常以木柄包布、毛氈或皮革製成，現代作品也用摩擦槌或低音弓使盤面共鳴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tam-tam-technique.webp" alt="大鑼——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將大鑼懸掛於穩固的架上，以包布或毛氈的大槌敲擊盤面中央或邊緣。敲擊後不要立即制止振動，讓聲音自然延續；需要短促效果時可用手或布悶音。初學先比較不同力度與敲擊位置的音色，再與樂團的節奏與力度配合。

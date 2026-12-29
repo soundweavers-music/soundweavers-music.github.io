@@ -273,6 +273,8 @@ Delay Throw（又稱 Delay Dump 或 Echo Throw）是一種常見於現代流行�
 
 請開一個空白專案，把 BPM 設為 120，匯入一段錄好的人聲或吉他：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch21-s12.webp" alt="Delay 延遲應用：立體聲寬度與音牆堆疊－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 用「60,000 ÷ BPM × 音符倍數」算出四分 500ms、八分 250ms、附點八分 375ms。
 2. 在人聲軌掛內建 Delay，用 Tempo Sync 設成附點八分、Ping-Pong、Feedback 約 20–30%、Mix 約 30%，聽回聲是否落在拍點上。
 3. 複製一軌做 Slapback：Delay Time 80–100ms、Feedback 5–10%，聽它與原聲疊起來的厚度。
@@ -309,5 +311,7 @@ Delay 遠不止是「讓聲音變大變寬」的工具。當你理解了它在�
 - [Wikipedia：Delay (audio effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)) —— 支撐第一、二、四、五節 delay 的基本參數、Ping-Pong 與 Slapback 等類型。
 - [Wikipedia：Precedence effect](https://en.wikipedia.org/wiki/Precedence_effect) —— 支撐第三節 Haas Effect 以極短延遲創造立體聲寬度的心理聲學基礎。
 - [Wikipedia：Reverberation](https://en.wikipedia.org/wiki/Reverberation) —— 支撐第六節 Delay 與 Reverb 在空間感塑造上何時選用的比較。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch21-s14.webp" alt="Delay 延遲應用：立體聲寬度與音牆堆疊－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

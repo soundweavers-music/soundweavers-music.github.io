@@ -149,6 +149,8 @@
 - [Wikipedia：Bar (music)](https://en.wikipedia.org/wiki/Bar_(music)) —— 小節與小節線如何把時間切成一格一格，對應 12.2。
 - [Wikipedia：拍號](https://zh.wikipedia.org/wiki/拍號) —— 以中文說明拍號的寫法、讀法與在譜首的位置，對應 12.1–12.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch12-s01.webp" alt="節奏的視覺骨架——拍號的結構與意義－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 13 章：規律與整齊的步伐——單拍子與常見應用
 
@@ -218,6 +220,8 @@
 - [Wikipedia：Time signature](https://en.wikipedia.org/wiki/Time_signature) —— 說明拍號上下數字的意義，並區分單拍子與複拍子，對應 13.1。
 - [Wikipedia：March (music)](https://en.wikipedia.org/wiki/March_(music)) —— 2/4 拍與行進、軍隊音樂的關係，對應 13.2。
 - [Wikipedia：Waltz](https://en.wikipedia.org/wiki/Waltz) —— 3/4 拍華爾滋的旋轉律動與強—弱—弱三拍循環，對應 13.3。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch13-s01.webp" alt="規律與整齊的步伐——單拍子與常見應用－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 14 章：搖曳與流動的律動——複拍子解析
@@ -308,6 +312,8 @@
 - [Wikipedia：Time signature](https://en.wikipedia.org/wiki/Time_signature) —— 6/8 拍的分子與分母如何讀，以及它和 3/4 拍在分組上的差別，對應 14.2–14.3。
 - [Wikipedia：附點音符](https://zh.wikipedia.org/wiki/附點音符) —— 以中文說明附點音符的時值怎麼算，對應 14.1。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch14-s01.webp" alt="搖曳與流動的律動——複拍子解析－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 15 章：特殊的時間魔法——二二拍與不對稱拍號
 
@@ -392,5 +398,7 @@
 - [Wikipedia：Alla breve](https://en.wikipedia.org/wiki/Alla_breve) —— 2/2 拍（Alla breve）以二分音符為一拍，以及那個被直線切開的 C 符號，對應 15.1。
 - [Wikipedia：Quintuple meter](https://en.wikipedia.org/wiki/Quintuple_meter) —— 5/4、5/8 等五拍子不對稱拍號的分組與效果，對應 15.2。
 - [Wikipedia：Septuple meter](https://en.wikipedia.org/wiki/Septuple_meter) —— 7/8 等七拍子不對稱拍號的常見分組方式，對應 15.2。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch15-s01.webp" alt="特殊的時間魔法——二二拍與不對稱拍號－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

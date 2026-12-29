@@ -28,15 +28,23 @@ youtube_ids: z9WAH0ZaKTw MPMDfHla00I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trombone-history.webp" alt="長號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 長號的早期薩克巴特於十五世紀出現，用於歐洲戶外、音樂會與禮儀場合，主要擔任舞蹈樂隊的中音聲部，也與肖姆管同見於城鎮與宮廷樂隊。十七世紀後一度衰落，尺寸較現代略小、喇叭口較收。十八世紀因義大利音樂影響，英國改稱長號；巴洛克晚期巴赫、韓德爾偶爾使用。古典時期葛魯克率先用於歌劇序曲，莫札特寫入歌劇與宗教音樂。十九世紀後進入交響樂團，滑管式與閥鍵式並存，後者曾在義大利、波希米亞流行，並形成兩把次中音、一把低音的常見編制。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/trombone-timbre.webp" alt="長號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 長號擁有渾厚而溫潤的音色，兼具金屬的光澤感與木質的溫暖感。其音域寬廣，次中音長號的有效音域跨越近三個八度，低音區沉穩厚重，中音區飽滿圓潤，高音區則帶有銳利的穿透力。滑管結構賦予長號獨特的音高控制方式，使其能產生流暢的滑音效果，這是其他銅管樂器所缺乏的特色。相比小號的尖銳明亮，長號音色更具低沉的威嚴感；相比法國號的柔和內斂，長號則更加直接有力。其共鳴以腹腔為中心，能在樂團中既能融和弦樂組，亦能獨立突出，是古典音樂與爵士樂中不可或缺的樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trombone-material.webp" alt="長號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 長號主要由黃銜（銅與鋅的合金）製成，具有優良的共鳴特性與耐用性。管身採用錘打工藝，內壁經過拋光處理以增進音質。滑管則由兩段黃銜管組成，可精確伸縮以改變音高。吹口通常採用白銅或不銹鋼製造，提供舒適的吹奏體驗。活塞與連接處使用精密機械零件，部分高級樂器採用鍍銀或鍍金處理以增進音色與美觀度。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/trombone-technique.webp" alt="長號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐或站，右手前後拉動滑管改變音高。左手持樂器，號嘴放在嘴唇中央。嘴唇震動發聲，滑管位置決定音高。七個把位對應不同音階。練習滑音（Glissando）是長號特色。

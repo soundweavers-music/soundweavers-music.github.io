@@ -241,8 +241,15 @@ Hall, decay 2.0~3.0 s, pre-delay 20~40 ms (shorter than the lead vocal's, so the
 
 ![Practical reverb settings: where to start](/assets/digitalmusic/en/cmp-reverb-presets.svg)
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s11.webp" alt="Building Space with Reverb: Send/Return Architecture and a Sense of Depth — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Closing
 
 Reverb is the core tool for building a three-dimensional image in a mix. With send/return architecture we can use several reverbs efficiently and flexibly, and control the width, depth and height of the image separately. Get on top of pre-delay, decay time, EQ, and the relationship between early reflections and the tail, and you can design the listening space of each song precisely.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s12.webp" alt="Building Space with Reverb: Send/Return Architecture and a Sense of Depth — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Remember: good reverb is reverb you cannot hear. It should not be noticed; it should make the whole mix feel more natural, more three-dimensional and more emotional. Spend the time tuning every send level, and you will find that the key to taking a mix from a flat 2D picture to 3D is these invisible details of space.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch20-s13.webp" alt="Building Space with Reverb: Send/Return Architecture and a Sense of Depth — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

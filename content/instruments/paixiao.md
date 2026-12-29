@@ -28,15 +28,23 @@ youtube_ids: A9kZKQeZTIo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/paixiao-history.webp" alt="排簫（Paixiao）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 排簫前身名籥，《詩經》已有記述；傳說虞舜時有「簫韶」樂舞以排簫演奏。考古所見最早為西周早期骨排簫，約三千年前；戰國曾侯乙墓出土兩支竹排簫，十三管作鳳翼形。春秋至秦漢在民間流傳，漢代音樂中角色更重，後一度失傳，近代再製。南北朝至隋唐成為宮廷雅樂重要樂器，並傳至高麗、龜茲、日本；日本奈良東大寺存唐代兩支，獻物帳稱「甘竹律」。韓國簫由其演變，十六竹管，用於祭祠儀式。清代乾隆十六管排簫刻音名，一九八一年吉林歌劇院發展雙排鍵排簫。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/paixiao-timbre.webp" alt="排簫（Paixiao）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 排簫音色溫潤而富有詩意，具有柔和、內斂的質感，既不過於明亮刺耳，亦不顯得沉悶晦暗。其音域寬廣，從低沉的音域到高亢的音域均可表現，層次豐富。排簫採用多管並聯的共鳴方式，使得音色具有獨特的厚度與深度，各音管相互呼應，營造出迴環悠揚的聲響效果。相較於單管的豎笛，排簫音色更為飽滿且具有包容性；與編鐘相比，排簫音質則更加流暢與柔順。其音響特徵具有古樸典雅的意韻，往往給人以寧靜致遠、超塵脫俗的意象，在古代樂隊中扮演著獨特的抒情角色。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/paixiao-material.webp" alt="排簫（Paixiao）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 排簫發聲體以竹管為主，戰國曾侯乙墓出土者用十三根長短不同的竹管排成，並以三根竹管纏繞；韓國簫亦為十六根竹管。另有西周骨製排簫，顯示早期亦用骨材。清代乾隆排簫有十六管，管身刻音名，框架上飾有金色雲龍。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/paixiao-technique.webp" alt="排簫（Paixiao）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 排簫為氣鳴樂器，演奏時以雙手握住簫架頂端，吹口朝前，下唇貼於吹口，依音高尋找對應管口吹奏。初學可先辨識管位與音高，逐管吹奏。中國排簫管口上端切斜或刻缺口，吹奏時可作音高彎折。

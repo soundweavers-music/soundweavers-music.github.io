@@ -28,16 +28,24 @@ youtube_ids: fNU-XAZjhzA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fortepiano-history.webp" alt="早期鋼琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期鋼琴由大鍵琴製造者巴爾托洛梅奧·克里斯多福里於1700年前後在佛羅倫斯發明，1700年美第奇家族清單已有可靠記錄。因構造複雜、造價高，初期曾見於葡萄牙與西班牙宮廷，1732年路多維科·朱斯蒂尼出版專為鋼琴而作的奏鳴曲。1760年代後才普及。戈特弗里德·齊爾伯曼約1730年將製作傳入德語地區，約翰·安德烈亞斯·史坦因發展維也納式擊弦機制。18世紀末起持續演變為現代鋼琴，20世紀後因歷史考證演奏復興。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fortepiano-timbre.webp" alt="早期鋼琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 早期鋼琴以皮革包覆琴槌敲擊細弦發聲，按鍵時槌擊弦、止音氈離弦，放鍵後止音氈回位而止音。演奏者可依觸鍵改變每個音的音量，並用手控擋、膝槓桿或踏板改變共鳴。其音色較現代鋼琴柔和、延音較短，突強音因音色與音量皆不同且快速衰減而更突出。音域自發明時約四個八度逐步擴大，莫札特時期約五個八度，貝多芬晚期約六個半八度；不同音域音色不均勻，低音略帶嗡嗡、高音略帶叮噹、中音較圓潤，現代鋼琴則較均勻。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/fortepiano-material.webp" alt="早期鋼琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 早期鋼琴的發聲部件以皮革包覆琴槌，琴弦細而接近大鍵琴；琴身外殼較現代鋼琴輕，多數未使用金屬框架或支撐。克里斯多福里為使音量足夠，採用較粗、張力較高的琴弦，並裝在比同時期大鍵琴更堅固的框架上，全音域使用成對琴弦。擊弦機構與琴槌較輕。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/fortepiano-technique.webp" alt="早期鋼琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 連接電源和音響設備。

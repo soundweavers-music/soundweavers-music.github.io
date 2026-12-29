@@ -264,4 +264,6 @@ Every recording, every song and every instrument is different. Do not copy and p
 
 The equalizer is one of the most powerful tools in mixing work, but its power comes from restraint and precision. The real EQ expert is not the one who boosts a gorgeous sound; it is the mixer who knows what to cut and what to keep. Starting today, practise subtractive thinking with EQ: cut the problem first, then consider a boost.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch14-s12.webp" alt="EQ: Using Filters and Sweeping Out Problem Frequencies — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Next lesson we go deep into how the compressor controls dynamics, and how to keep the dynamic range of a sound in check, so the mix sounds more professional and more cohesive.

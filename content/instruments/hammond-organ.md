@@ -28,16 +28,24 @@ youtube_ids: Kt8_u_i-anQ G2LzSItsQ80
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hammond-organ-history.webp" alt="哈蒙德電風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 哈蒙德電風琴源自1897年Thaddeus Cahill的Telharmonium，1935年由Laurens Hammond與John M. Hanert製成。初以低價替代管風琴或鋼琴行銷教會，後因爵士三重奏流行；Jimmy Smith使用B-3，1960至70年代進入節奏藍調、搖滾與雷鬼。1970年代改採積體電路，1985年公司倒閉；鈴木取得名稱後，2002年推出數位模擬的New B-3。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hammond-organ-timbre.webp" alt="哈蒙德電風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 哈蒙德電風琴的音色來自旋轉音輪與電磁拾音器產生的電信號，經音箱放大；每個拉桿可控制基音、低八度、高八度及其他泛音或次泛音的音量，單一拉桿接近長笛或電子振盪器的純音，混合後形成複雜音色。鍵盤為兩層六十一鍵，音域約五個八度；多數控制台踏板為二十五音，音域約兩個八度。按鍵持續發聲，音量不隨觸鍵力度改變，而以表情踏板控制。不同於鋼琴的衰減與力度反應，也不同於風管琴以音管發聲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/hammond-organ-material.webp" alt="哈蒙德電風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 發聲體為旋轉金屬音輪，靠近電磁拾音器；拉桿為金屬滑桿；早期鍵盤與踏板接線使用固態鈀合金線，音輪型號依廠牌與型號含三點二至八點四克鈀；控制台型號配有木製踏板。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/hammond-organ-technique.webp" alt="哈蒙德電風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以雙手按兩層六十一鍵鍵盤，腳踩木製踏板彈低音。按鍵後聲音持續到放開，整體音量由表情踏板控制。初學先操作拉桿調整各泛音音量，也可用預設鍵選定組合。發聲前需啟動轉輪馬達：先按啟動開關約十二秒，再轉運行開關約四秒，放開啟動開關後即可彈奏。

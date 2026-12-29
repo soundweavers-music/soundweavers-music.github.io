@@ -67,6 +67,8 @@ Press all four chords once and notice how the "colour" shifts one step at a time
 
 <div class="cw" data-cw="chord" data-json='{"root":60,"kinds":["major","minor","dim","aug"]}'></div>
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch24-s01.webp" alt="The Structure of Triads — Major, Minor, Augmented, Diminished — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 25: Seventh Chords and Extended Chords — From Three Notes to Four, and Then to More
 
 A triad is clean and useful, but it only has four colors. If you want more layers, you have to add one more note on top.
@@ -117,6 +119,8 @@ C–E–G–B♭ (C7) → C–E–G–B (Cmaj7) → C–E–G–C (the seventh i
 Then try C–E♭–G–B♭ (Cm7) → C–E♭–G–B (Cm(maj7)).
 
 Move only one note each time, and you'll clearly hear "which note is deciding what."
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch25-s01.webp" alt="Seventh Chords and Extended Chords — From Three Notes to Four, and Then to More — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 26: Inversions, Slash Chords, and Figured Bass — Who Is on the Bottom?
 
@@ -170,6 +174,8 @@ In pop music, slash chords have another common use: **pedal point**. The chords 
 ### **26.5 Do It Now**
 
 Find a song you like and rewrite all its chords as slash chords: each time ask, "What if the bass were the third?" First play only the bass, and listen to whether that line goes up or down. **In a good chord progression, the bass can almost always be sung on its own as a song.**
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch26-s01.webp" alt="Inversions, Slash Chords, and Figured Bass — Who Is on the Bottom? — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ## Chapter 27: Diatonic Chords — The Seven Chords in a Key
 
@@ -241,6 +247,8 @@ Because pop songs most often use diatonic chords (though secondary dominants and
 
 Take a song, find its key, and change every chord into a degree. Then transpose the whole song to another key and work out the chords again from the degrees. After you do this once, you will never again be afraid of “what key is this song in.”
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch27-s01.webp" alt="Diatonic Chords — The Seven Chords in a Key — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 28: Functional Harmony and Cadences — What Chords Do
 
 The previous chapter listed seven diatonic chords but did not explain their relationships. This chapter answers a more basic question: **Why do chords have to appear in a certain order?**
@@ -310,6 +318,8 @@ Do you see it? Most of these progressions revolve around the three functions T, 
 2. Halve the number of bars in the same progression (speed up the harmonic rhythm) and play it again.
 3. Find a song you like and mark where its cadences are—usually the one or two bars where a section ends.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch28-s01.webp" alt="Functional Harmony and Cadences — What Chords Do — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 29: Secondary Dominants, Borrowed Chords, and Modulation — Borrowing from Other Keys
 
 Diatonic chords are “legal” material, but what really gives music flavor is often the “illegal” notes. This chapter covers the three most common ways to break the rules.
@@ -366,4 +376,6 @@ In practice, modulation most often happens at: **the verse going into the chorus
 1. In a I–vi–ii–V progression in C major, add a secondary dominant before each chord. It will sound very “jazz.”
 2. Replace the IV in I–IV–V–I with iv (Fm), and feel the moment it suddenly turns dark.
 3. Write 8 bars: the first 4 bars in C, the last 4 bars in G. Try using Am as the pivot so the modulation does not sound abrupt.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch29-s01.webp" alt="Secondary Dominants, Borrowed Chords, and Modulation — Borrowing from Other Keys — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

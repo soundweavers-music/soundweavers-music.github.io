@@ -28,16 +28,24 @@ youtube_ids: Ggoa6pSdzUg pDhsTTMfoKI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-bass-guitar-history.webp" alt="原聲低音吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 墨西哥傳統音樂已有吉他式低音樂器，如馬里亞奇樂團使用的guitarrón；Ernie Ball曾到蒂華納購買並改裝。1972年他與前芬達員工George William Fullerton推出大型原聲低音吉他，琴身深，低音量較大。1980年代末電視不插電節目使其較常使用，沃什本型號成為貝斯手首選。1974至1975年，Ashley Hutchings在埃琴漢姆蒸汽樂團使用；Mike Oldfield於1970年代中期由Tony Zemaitis訂製，並用於錄音，包括1975年Ommadawn。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-bass-guitar-timbre.webp" alt="原聲低音吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 原聲低音吉他通常為四弦，定音E-A-D-G，比六弦吉他最低四弦低一個八度。其空心木製琴身多比鋼弦木吉他更大，低頻共鳴較足，尤其早期大型深腔設計可提升低音量。不過即使與其他原聲樂器合奏，不接擴大機仍可能不易聽見，因此多數裝有磁或壓電拾音器，以貝斯音箱控制音量。與電貝斯相比，它較接近原聲吉他的音色；與低音大提琴相比，部分半原聲或合成拾音器可模擬其聲音，但琴身仍屬吉他式。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-bass-guitar-material.webp" alt="原聲低音吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 原聲低音吉他琴身為空心木製，通常比鋼弦原聲吉他更大。墨西哥傳統低音吉他中，guitarrón 為大型深身木製琴體；bajo sexto 使用粗規弦，琴身相對輕巧。多數裝有磁性或壓電拾音器，另有共鳴器式低音吉他。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-bass-guitar-technique.webp" alt="原聲低音吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時先將四弦調至E-A-D-G，音高較六弦吉他最低四弦低八度；發聲方式包括以撥片撥弦，以及拍擊或勾弦。初學者宜先熟悉調音與撥弦，若使用五弦或低B弦，需留意琴體共鳴不足，必要時依靠拾音器與低音音箱放大。

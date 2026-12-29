@@ -28,16 +28,24 @@ Martinshorn的實際聆聽場合主要見於二十至三十人規模的樂隊編
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/martinshorn-history.webp" alt="號角——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1880年，馬克斯·伯恩哈特·馬丁創製Martinshorn，原型曾呈獻給威廉二世。1920年代，德國共產黨受漫遊運動影響，使其在20至30人樂隊中流行，薩爾蘭失業煤礦工人常組成樂隊。二戰期間，納粹黨視其為馬克思主義象徵而摧毀許多樂器；希特勒青年團則因易奏且音量大，用它召集群眾宣傳。東德時期一度振興，傳統仍存於部分東德城鎮，常與打擊樂及小橫笛合奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/martinshorn-timbre.webp" alt="號角——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Martinshorn以自由簧發聲，不需唇振、吐音或音準控制，吹氣即可。每個簧片配一個號角，一號一音；三閥不改變管長，只轉氣流至不同號角。多數八號限於一個八度內自然音階，四閥可奏半音。音量無強弱控制，固定且偏大。與銅管樂器不同，其發聲來自簧片而非唇振。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/martinshorn-material.webp" alt="號角——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 號角主要由黃銅或其他銅合金製成，構成樂器的核心管身。銅製管體通過自然共鳴產生音響，具有良好的聲學特性。號角設計簡潔，通常不含複雜的機械裝置。吹口部分可能使用木材或軟金屬製成，便於演奏者含銜。整體結構輕便耐用，適合在戶外和移動中使用，這也是其在軍事、狩獵和集結活動中廣泛應用的原因。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/martinshorn-technique.webp" alt="號角——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

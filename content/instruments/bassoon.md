@@ -28,15 +28,23 @@ youtube_ids: xidC7TZRxkA pX9A5bib1FQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bassoon-history.webp" alt="低音管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音管屬歐洲木管雙簧樂器，現代形式於19世紀成形。1539年，意大利阿弗蘭約將長管體改為折疊式並加三鍵，形成雛形。17世紀初，舍爾特采移除簧片外金屬漏斗，創造柔聲巴松管。1624年，德國許茨在《聖歌》24首中讓其獨立聲部。韋瓦第、莫扎特、韋伯等作品拓展獨奏與協奏用法。1843年阿爾門雷德與黑格爾製成18鍵，1847年波菲特等製成22鍵，1851年薩克斯取得金屬24鍵專利，1855年特里博特與馬索利應用波姆體系製成30鍵。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bassoon-timbre.webp" alt="低音管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 低音管音色深沉而富有表現力，具有獨特的溫暖質感。其低音域結實有力、渾厚飽滿，中高音域則帶有如男中音般的柔和共鳴，兼具戲劇性與抒情性。樂器因雙簧片的振動而產生溫潤的低頻共鳴，聲音既不過於明亮，也不顯得過分暗沉，而是帶著深邃的溫厚質地。與大提琴相比，低音管的音色更具穿透力與個性；與法國號相較，則更顯沉穩內斂。其獨特的音響特徵使其既能擔任低音聲部的基礎支撐，亦能在獨奏時展現細緻的音樂表達，是管弦樂團中不可或缺的音色色彩。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bassoon-material.webp" alt="低音管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 管身多為楓木，初學者型常用糖楓或西克莫楓；廉價型用聚丙烯或硬膠，主要供學生與戶外使用。過去也有金屬製品。發聲體簧片以蘆葦製成，亦有塑膠簧片。吹口管為金屬管，尾部包軟木，黑格爾系統有德國軟銀、軟音合金、德國硬銀、黃銅、高純度首飾銀、黃金等材質。其他部件包括底管折返處的金屬連接件，簧片纏線用棉或麻，封口可用硝化纖維膠、蜂蠟、透明指甲油、熱熔膠、環氧樹脂或熱縮管。其餘未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bassoon-technique.webp" alt="低音管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者通常坐姿，以背帶支撐樂器；站立時需使用挽具。發聲時雙唇捲覆簧片，以直接氣壓使簧片振動。初學者多使用專業或教師製作的簧片，進階者常依個人風格調整或自製。吹奏時需熟悉複雜鍵位，並注意吹口管長度與簧片狀態對音準、音色的影響。

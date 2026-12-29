@@ -28,16 +28,24 @@ youtube_ids: H-_e1n5YLlw Ed2ch7lw1IY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/agogo-history.webp" alt="阿哥哥鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿哥哥鈴起源於西非音樂，愛多、伊多馬、伊加拉與約魯巴人用它指單鈴或雙鈴。其名稱與製作知識由被奴役的西非人帶到美洲。在奈及利亞，它進入伊法祭典的鼓合奏及朱朱、阿帕拉、富吉等音樂。傳入巴西後，它用於坎東布雷宗教儀式、卡波耶拉，並在1920年代查羅合奏中扮演重要角色；後來也進入森巴鼓隊與嘉年華，成為流行音樂中塑造非洲裔巴西節奏的敲擊樂器。製作也由鍛鐵轉為多種金屬與尺寸。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/agogo-timbre.webp" alt="阿哥哥鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限，尚待補充。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/agogo-material.webp" alt="阿哥哥鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿哥哥鈴為體鳴樂器，發聲體是兩個大小不同、音高不同的金屬錐形鈴。它原以鍛鐵製成，現以多種金屬與尺寸製造；金屬鈴由扇形鐵片捲成錐形，兩鈴以 U 形金屬片焊接，或以彎曲鐵棒相連。敲擊時使用鼓棒，或木製、金屬製敲棒。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/agogo-technique.webp" alt="阿哥哥鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿果果雙鈴為體鳴鈴類，Hornbostel–Sachs 編號111.242，源自西非奈及利亞，後見於巴西。演奏時一手握住U形把手，掌心貼住，兩鈴口朝外，小鈴在上、大鈴在下；以鼓棒或木、金屬敲棒擊打不同鈴身發聲。長鈴音較低，短鈴音較高；壁厚振動較少，壁薄較易振動。初學先穩定握持與敲擊順序，再練習高低鈴交替。

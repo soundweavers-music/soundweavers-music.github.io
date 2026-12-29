@@ -28,6 +28,8 @@ youtube_ids: khs0OpOSdpI o4mcMUva8os
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/quena-history.webp" alt="克納笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克納笛源於南美洲安地斯山脈地區，是印加文明的重要樂器遺產。早在前印加時期，安地斯民族就已使用各式竹製或木製笛子進行音樂表演與宗教儀式。克納笛的獨特吹奏方式——以下巴與下唇肌肉閉合管頂、引導氣流吹過橢圓形凹口，反映了古代工匠的精巧設計。
 
 隨著西班牙殖民安地斯地區，克納笛逐漸融合歐洲音樂元素，從純宗教樂器演變為民俗音樂的主要樂器。其六孔加拇指孔的結構設計，使其能演奏豐富的旋律音域。克納笛在安地斯傳統音樂中扮演核心角色，尤其在秘魯、玻利維亞及厄瓜多等國。
@@ -36,13 +38,19 @@ youtube_ids: khs0OpOSdpI o4mcMUva8os
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/quena-timbre.webp" alt="克納笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克納笛音色溫潤而富有詩意，帶有獨特的民族氣息。其高音區明亮穿透，中音區溫暖圓潤，低音區則較為沉鬱深沉。樂器的音域跨度適中，通常在兩個八度左右，音色整體具有某種蒼涼感，彷彿訴說著安地斯高山的故事。
 
 克納笛的共鳴特性源於其開放式管體結構，使氣流能充分與樂器內壁互動，產生自然而柔和的音響。相比橫笛的銀鈴般清亮，克納笛音色更顯厚實；與直笛的甜美相比，則更具蒼涼的品格。其音質介於傳統笛類與原始樂器之間，帶有明顯的空氣感和呼吸質感，富有表現力和情感張力，特別適合演繹民族風情與冥想性的音樂作品。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/quena-material.webp" alt="克納笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克納笛傳統上由蘆葦或木材製成，具體包括竹子、黑檀木或當地木材等天然材質。樂器管身為開放式結構，兩端開放或底部半封閉設計。表面經過精心打磨處理，內部光滑以利氣流通過。樂器配有六個手指孔和一個拇指孔，通常不使用金屬或皮革等其他材料，保持純粹的天然材質特性，以維持其獨特的音色品質。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/quena-technique.webp" alt="克納笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

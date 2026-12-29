@@ -24,16 +24,24 @@ youtube_ids: B3Z9XBAw4cU Md9hJrkYMhs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-harp-history.webp" alt="豎琴式齊特琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 此類無品和弦齊特琴於 1894 年 5 月 29 日由 Friederich Menzenhauer 取得美國專利，十九世紀末起在美國與德國量產，Menzenhauer、Oscar Schmidt、Phonoharp 等公司都曾製造。1902 年 Sears 目錄以「Deweylin Harp」之名宣傳這類樂器。它有別於較早問世的 autoharp，沒有用來壓弦的和弦制音條；也不同於音樂會齊特琴（concert zither），沒有供旋律演奏的指板。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-harp-timbre.webp" alt="豎琴式齊特琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 豎琴式齊特琴的旋律弦與和弦弦分屬兩組，撥奏時旋律清楚，掃過和弦弦時可同時發出成組和弦。聲音來自無品弦與木製共鳴箱，音色介於豎琴與吉他之間，因此得名。因無指板與制音裝置，音高變化靠換弦或調弦，演奏著重分解和弦與掃弦節奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-harp-material.webp" alt="豎琴式齊特琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身為木製共鳴箱，面板開有音孔，金屬調音釘與弦軸排列在琴身上；旋律弦與和弦弦多為鋼弦，早期部分型號使用羊腸弦。十九世紀末至二十世紀初由美國與德國工廠量產，外形有長方形與近似豎琴的弧形輪廓。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zither-harp-technique.webp" alt="豎琴式齊特琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將琴平放於桌面或琴架上，以手指或撥片撥動旋律弦、掃奏和弦弦；可用另一手按住不想發聲的和弦弦。初學先熟悉旋律弦的音階排列與和弦弦的分組，再練旋律與和弦同時或交替發聲。

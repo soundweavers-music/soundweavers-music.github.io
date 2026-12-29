@@ -24,15 +24,23 @@ youtube_ids: L27tKwyu9_k 4hSXhug1NtI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/musical-saw-history.webp" alt="鋸琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋸琴起源於十七世紀意大利，後傳入俄羅斯民間音樂與美國鄉村，並在1900年代成為歌舞雜耍常用樂器。美國自20世紀初有多家廠商製作，二戰爆發後因金屬需求與成本上升，多家停業，至2000年僅剩三家；2012年出現內建換能器的款式。因演奏難度與廠商減少，現較少用；其以摩擦產生連續滑音，音色近似特雷門琴。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/musical-saw-timbre.webp" alt="鋸琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鋸琴的音色飄渺幽婉，具有獨特的神祕感與詩意。其音質溫潤而帶有柔和的蒼涼感，音域寬廣且能夠連貫發聲，可演奏平順的旋律線條。琴聲因弓與鋸片的摩擦而產生，通過琴身的共鳴放大，形成彷彿在空氣中漂浮的虛幻音響。其音色最為相近的是特雷門琴，都具有不受實體按鍵限制的自由性；但鋸琴相較更具溫暖與悲戚的質感，而特雷門琴則更顯冷漠與科幻感。鋸琴音色常帶有些許沙啞的共鳴底蘊，呈現出一種介於人聲哭泣與風聲之間的詭譎氛圍，極具表現力與感染力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/musical-saw-material.webp" alt="鋸琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鋸片為金屬，有鋼製與鍍金者；特殊音樂鋸片較寬較長，無開齒或磨齒，紋理可平行背緣；較薄金屬增加彈性，較厚金屬音色較豐、延音較長、泛音較強。演奏弓多為大提琴或小提琴弓，配小提琴松香；也有木條自製弓或琴槌。鋸座、鋸把材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/musical-saw-technique.webp" alt="鋸琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者多採坐姿，將鋸把夾於雙腿間，一手握鋸尖，使鋸片可彎成兩段反向曲線；站立時也可把鋸把夾在膝前，鋸片向前伸出。鋸齒通常朝向身體，部分演奏者會磨去鋸齒，但不影響發聲。發聲時，彎曲處被抑制振動，中央較平直的「甜點」橫向振動產生音高；以弓拉背緣，或以槌敲甜點即可發聲。調整曲線可移動甜點：往薄端升高音高，往鋸把降低音高；在甜點兩側不同位置拉奏可產生泛音，抖腿或搖動持尖手可加顫音。

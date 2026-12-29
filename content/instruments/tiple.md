@@ -28,16 +28,24 @@ youtube_ids: rCEhENHOvQs 0RhHA3rsG4Y
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tiple-history.webp" alt="蒂普勒——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂普勒最早的文字記載見於1752年音樂學家巴勃羅·明格特·伊羅爾。12弦哥倫比亞型被視為該國國家樂器，源自16世紀由西班牙征服者帶入新大陸的文藝復興西班牙比維拉（vihuela），19世紀末演成現形，12弦分四組三弦，中間弦較外側低八度。波多黎各型可追溯18世紀，何塞·雷耶斯·薩莫拉認為源自西班牙吉他里略（guitarrillo），島上無統一標準。北美型1919年由馬丁吉他公司為威廉·J·史密斯公司設計，1920至1940年代因烏克麗麗熱流行，用於爵士、藍調與舊式鄉村樂團。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tiple-timbre.webp" alt="蒂普勒——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 哥倫比亞蒂普勒十二弦分四組三弦，低三組外弦比中弦高八度，產生密集泛音；指板約十八至十九格，音域約二又三分之二個八度。雷金托較小且中弦同度，音色較薄、音高較高。北美蒂普勒十弦分二、三、三、二混合八度，以較深琴身取得較大音量。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tiple-material.webp" alt="蒂普勒——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 蒂普勒為弦鳴樂器，材質依地區而異。哥倫比亞十二弦版本傳統以鋼弦與銅弦成組，銅弦多居中；國外常以黃銅或青銅纏繞鋼弦替代。波多黎各常見五弦型使用金屬弦，琴身可如吉他或整木掏空，琴頭裝側或後調音器。梅諾卡為五條尼龍弦；多明尼加與秘魯版本使用鋼弦。北美馬丁型號有桃花心木、玫瑰木與雲杉面板，部分鑲貝母。其他部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tiple-technique.webp" alt="蒂普勒——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴抱於懷中或放在膝上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

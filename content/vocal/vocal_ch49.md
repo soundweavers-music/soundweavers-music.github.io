@@ -42,6 +42,8 @@
 
 **搬家搬到一半。** 新家具進來了，舊的還沒丟，走道上擠滿紙箱，走路通常比平常慢。你不能因為這樣就把舊家具全部搬回來，也不能一直站在原地。你要做的是每天清一個角落。對回機制：舊的代償動作就是那些紙箱，兩套動作同時存在時聲音當然不穩，這是過渡，不是失敗。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch49-s04.webp" alt="突破瓶頸期：當練習失去方向時的自我檢視與重置清單－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **換手寫字。** 用不習慣的那隻手寫，前幾天通常比較醜，而且比較累。如果你因為醜就換回原本那隻手，就很難學會。但如果你一天寫八小時，只會痠到什麼都寫不好。所以是短、慢、每天一次，不是卯起來寫。
 
 **耳朵先升級。** 換了一副好耳機，你會突然發現以前的錄音裡有一堆雜訊。雜訊不是新出現的，是你終於聽得到。比喻失真在於：耳機可以退貨，耳朵不行，所以你只能接受「聽得出問題」和「做得到」之間有一段時差。
@@ -84,3 +86,5 @@
 - **Behlau, M., & Oliveira, G. (2009).** Vocal hygiene for the voice professional. *Current Opinion in Otolaryngology & Head and Neck Surgery.* [PMID 19342952](https://pubmed.ncbi.nlm.nih.gov/19342952/)。補水、避免清喉嚨、聲音休息的實證建議；休息不是感覺，是有具體做法的。
 - **Mitchell, H. F., & Kenny, D. T. (2010).** Change in vibrato rate and extent during tertiary training in classical singing students. *Journal of Voice.* [PMID 19850446](https://pubmed.ncbi.nlm.nih.gov/19850446/)。訓練會改變顫音的速率與幅度，而且兩者是獨立參數——進步常常發生在你沒盯著看的地方。
 - **Masson, M. L. V., Fabbron, E. M. G., & Loiola-Barreiro, C. M. (2019).** Vocal warm-up and cool-down in teachers: a quasi-experimental controlled study. *CoDAS.* [PMID 31531555](https://pubmed.ncbi.nlm.nih.gov/31531555/)。暖嗓與收操對長時間用聲者的效果；唱完之後的收操和唱之前的暖嗓一樣重要。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch49-s07.webp" alt="突破瓶頸期：當練習失去方向時的自我檢視與重置清單－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

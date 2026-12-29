@@ -34,6 +34,8 @@ The three styles also ask different things of diction. Folk can stay loose, with
 
 **Three ways of wearing the same shirt.** The shirt does not change; what changes is whether it is tucked in, how many buttons are done up, how far the sleeves are rolled. Folk is everything let out, ballad is only the middle button done, rock is all the buttons and tucked in. The mechanism lines up: what changes is how much air leaks, how dense the closure is and how far forward the sound sits. The shirt itself — your vocal folds — has not changed.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch48-s04.webp" alt="Fine-Tuning the Voice Across Styles: Moving Between Ballad, Folk and Light Rock — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Three gears in a car.** First gear has power but no speed; third gear is economical but weak on a hill. You would not drive a motorway in first, or climb a hill in third. The style is the road; the gear is your proportion of effort. Staying in first for a long drive overheats the engine, and that is a sore throat after singing.
 
 **Three focal lengths.** Folk is a wide angle: it takes in a bit of everything, the person inside the background. Ballad is a standard lens: the subject is clear without being pushed at you. Rock is a telephoto: it cuts the subject out of the background. Where the analogy breaks: a lens has a fixed focal length, while the shape of your vocal tract is being adjusted in every line.

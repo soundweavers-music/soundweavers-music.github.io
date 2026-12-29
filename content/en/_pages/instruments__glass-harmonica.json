@@ -1,7 +1,9 @@
 {
+ "低音利肯貝": "Bass Likembe",
  "圖片：unknown [? - someone hired by B.F.]／CC0": "Image: unknown [? - someone hired by B.F.] / CC0",
  "庫林鐺排鑼": "Kulintang a tiniok",
  "搖鼓": "Rattle drum",
+ "摩擦玻璃琴": "Friction glass instruments",
  "演奏者以濕潤手指觸碰玻璃碗口，靠摩擦發聲；富蘭克林式將玻璃碗橫置於鐵軸，以腳踏板轉動，依碗口顏色辨識音高。初學先保持手指濕潤，輕觸邊緣，以按壓強弱控制音量與長音；必要時可塗少量白堊粉幫助發聲。": "The player touches the rims of the glass bowls with wet fingers and the sound comes from friction; in Franklin's version the bowls lie horizontally on an iron spindle turned by a foot pedal, and the pitch is read from the colour painted on the rim. For a start, keep the fingers wet, touch the rim lightly, and control the volume and the length of the note by how hard you press; a little chalk powder can be used if needed to help the sound start.",
  "玻璃琴以濕指摩擦玻璃碗或酒杯發聲，此現象在文藝復興時期已有記載。1740年代Richard Pockrich在倫敦以盛水高腳杯演奏；Edward Delaval改良其音準與易奏性。Benjamin Franklin於1761年受Delaval啟發，與Charles James合作製成以踏板轉動37個玻璃碗的armonica，1762年由Marianne Davies首演。此後歐洲君主與作曲家使用，1830年前後式微，1980年代起復興。": "The glass harmonica sounds by rubbing wet fingers on glass bowls or wine glasses, a phenomenon already recorded in the Renaissance. In the 1740s Richard Pockrich played on wine glasses filled with water in London; Edward Delaval improved its tuning and its playability. Benjamin Franklin, inspired by Delaval in 1761, worked with Charles James to build the armonica, with 37 glass bowls turned by a pedal, and Marianne Davies gave the first performance in 1762. After that European monarchs and composers used it; it declined around 1830 and has been revived since the 1980s.",
  "玻璃琴以濕潤手指摩擦依大小排列的玻璃碗或高腳杯邊緣發聲，音色空靈、縈迴，近似長笛，能延續長音。富蘭克林版本有三十七個水平玻璃碗，以踏板轉動，碗緣按音高標色；手指壓力強弱可控制音量增減，並可同時觸奏十個碗。這與直立酒杯靠水調音、難以同時多音的音樂玻璃不同，調好後不需再調音。": "The glass harmonica sounds when wet fingers rub the rims of glass bowls or wine glasses arranged by size; its tone is ethereal and lingering, close to the flute, and long notes can be sustained. Franklin's version has thirty-seven horizontal glass bowls turned by a pedal, the rims painted with colours according to pitch; the pressure of the fingers controls the rise and fall of the volume, and ten bowls can be touched at once. This is different from musical glasses, where upright wine glasses are tuned with water and more than one note at a time is hard to obtain, since the bowls need no retuning once tuned.",
@@ -12,10 +14,17 @@
  "玻璃琴（Glass harmonica）": "Glass harmonica",
  "玻璃琴（Glass harmonica）,Glass harmonica,鼓與打擊樂器,美國,樂器教學,世界樂器,樂器介紹": "Glass harmonica,Glass harmonica,Membranophones & percussion,United States,instrument teaching,world instruments,instrument introduction",
  "玻璃琴（Glass harmonica）,Glass harmonica,鼓與打擊樂器,美洲／美國,樂器教學,世界樂器,樂器介紹": "Glass harmonica,Glass harmonica,Membranophones & percussion,the Americas / the United States,instrument teaching,world instruments,instrument introduction",
+ "玻璃琴（Glass harmonica）——教學與演奏水彩插圖": "Glass harmonica — Technique watercolor illustration",
+ "玻璃琴（Glass harmonica）——樂器材質水彩插圖": "Glass harmonica — Materials watercolor illustration",
+ "玻璃琴（Glass harmonica）——歷史背景水彩插圖": "Glass harmonica — History watercolor illustration",
+ "玻璃琴（Glass harmonica）——音色描述水彩插圖": "Glass harmonica — Timbre watercolor illustration",
  "玻璃琴（Glass harmonica）｜世界聲音": "Glass harmonica | World Sound",
+ "玻璃豎琴": "Glass harp",
+ "玻璃音管琴": "Verrophone",
  "空靈鼓": "Tank drum",
  "聆聽示範可從莫札特K.617、K.356，貝多芬1814年配樂劇《Leonore Prohaska》，董尼采第歌劇《Il castello di Kenilworth》的詠嘆調，以及聖桑《動物狂歡節》第七、十四樂章入手。高倫塔爾1997年芭蕾《Othello》也使用玻璃琴。1980年代復興後，它見於獨奏、室內樂、歌劇、電子音樂與流行音樂。": "For the listening demonstration, start with Mozart's K.617 and K.356, Beethoven's 1814 incidental music for Leonore Prohaska, the aria from Donizetti's opera Il castello di Kenilworth, and the seventh and fourteenth movements of Saint-Saëns's The Carnival of the Animals. Golenthal's 1997 ballet Othello also uses the glass harmonica. After its revival in the 1980s it has appeared in solo, chamber, opera, electronic and popular music.",
  "腳踏踏板轉動玻璃碗，沾水手指觸碰碗緣發音": "Use the foot pedal to turn the glass bowl, and touch the rim of the bowl with your finger dipped in water to pronounce the sound.",
  "荷索沙鈴": "Hosho",
+ "裂縫鼓": "Slit drums",
  "非洲／南非": "Africa / South Africa"
 }

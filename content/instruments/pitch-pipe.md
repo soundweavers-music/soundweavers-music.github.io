@@ -28,15 +28,23 @@ youtube_ids: zP98kBvSkXo 4jZQ5g3Gn34
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pitch-pipe-history.webp" alt="音高笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 最早 Pitch pipe 為木製方孔，類似直笛但無指孔，改以皮革包覆滑管標記半音或自然音，設定位置後吹出音。18、19世紀歐洲教堂若無風琴，常用它給聖詩起始音。此類滑管笛今已罕見，名稱則擴展到任何音高參考裝置：常見圓形自由簧氣鳴器，黃銅簧振動調制氣流，外共鳴室發聲；近年出現電子按鍵裝置。它也可替代音叉，並作為考證特定地點與時間音高標準的線索。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/pitch-pipe-timbre.webp" alt="音高笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 音高笛發出的聲音清脆明亮，具有純淨而直接的音色質感。由於體積小巧，其音域相對有限，通常集中在中高音區，足以為各種樂器提供準確的參考音。其聲音特點源於簧片的振動與狹小共鳴腔體的配合，共鳴方式簡潔高效，不會產生過多的泛音修飾。與調音器相比，音高笛保留了人文溫度；與口琴相比，音色更加單純精準，缺乏口琴那種溫潤而富有表現力的特質。音高笛的聲音雖然不夠飽滿厚重，但因其專注於音準功能的設計理念，反而呈現出一種冷靜、客觀的音響特徵，是樂隊調音時的可靠助手。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pitch-pipe-material.webp" alt="音高笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 音高笛主要由木材製成，樂管採用方形管孔設計。活塞部分通常覆蓋皮革，以確保氣密性和耐用性。簧片採用金屬製造，負責產生聲音。活塞上標記有半音階或全音階的音符刻度，便於使用者快速定位所需音高。整體結構緊湊，尺寸小巧，共鳴腔體狹小，各部件精密配合以確保音準的準確性和聲音的純淨度。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/pitch-pipe-technique.webp" alt="音高笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Pitch pipe的基本操作是先依用途選擇合適音域或調性：男聲多用F-F，女聲多用C-C，弦樂器則選只含所需音的型號。使用時將嘴對準標記開口吹氣，使氣流經過選定簧片發音；早期滑桿式需先把滑桿移到指定音高位置再吹。初學時通常只吹歌曲或調音所需的主音，不必連續演奏。使用後應避免放入口袋，以免棉絮進入簧片縫隙；若音高因使用而改變，需更換簧片板。

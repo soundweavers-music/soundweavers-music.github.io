@@ -28,16 +28,24 @@ youtube_ids: LaG-ONUblgo bxf1gBIwbW8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/temple-blocks-history.webp" alt="寺廟木魚——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 寺廟木魚源自東亞木魚或木製鐘，用於宗教儀式。傳統形制略呈鐘形，現代多為矩形，常以四件以上成組，五件多調成五聲音階，亦有半音與自然音階；成組後亦稱音調木魚。傳入西方後，早期爵士鼓手將其作為異國樂器使用，後進入管弦樂，拉丁打擊樂器公司另推出塑膠製花崗岩木魚。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/temple-blocks-timbre.webp" alt="寺廟木魚——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 寺廟木魚屬體鳴樂器，發聲來自中空木體與大縫隙；音色與一般木魚相似，但較暗、較空洞。常見五件調成五聲音階，亦有半音、全音套組；雖有音高變化，通常不被視為有音高打擊樂。與同族一般木魚相比，寺廟木魚音色較暗且空洞。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/temple-blocks-material.webp" alt="寺廟木魚——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 寺廟木魚為體鳴樂器，發聲體主要為中空木製琴身，表面開有長縫；傳統木魚形制較圓鼓如鐘，現代樂器多呈長方形，通常成套使用以取得不同音高。拉丁打擊樂公司另製作更新版本，稱為花崗岩木魚，其材質以塑膠取代木材。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/temple-blocks-technique.webp" alt="寺廟木魚——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站於琴前，雙手持棒敲擊琴鍵中央。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

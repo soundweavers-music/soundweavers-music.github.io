@@ -270,4 +270,6 @@ Solo 音軌時做的 EQ 調整，在全部樂器一起播放時可能完全不�
 
 均衡器是混音工作中最強大的工具之一，但它的力量來自於克制與精準。真正的 EQ 高手不是那些會 Boost 出華麗聲音的人，而是那些知道該 Cut 什麼、該保留什麼的混音師。從今天開始，練習用「減法思維」來處理 EQ：先 Cut 問題，再考慮 Boost。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch14-s12.webp" alt="均衡器 (EQ)：濾波器應用與掃除干擾頻率－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 下一堂課，我們將深入探討壓縮器（Compressor）的動態處理原理，學習如何控制聲音的動態範圍，讓混音更專業、更具凝聚力。

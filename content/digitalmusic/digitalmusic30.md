@@ -12,6 +12,8 @@
 
 經過前面二十九堂課的漫長旅程，從錄音、編輯、混音到母帶，你終於站在最終輸出的關卡前。最後這一步看似簡單——按下 Export（匯出）按鈕就好——但若不懂 Dither（抖動/噪聲整形）的原理，不熟悉各種音訊格式的特性，你的心血可能因為格式錯誤、位元深度不匹配，或是雙重 Dither 而被發行平台退件或導致音質受損。本堂課將系統性解析 Dither 背後的數位音訊理論、何時該用何時不該用，以及專業發行所需的檔案輸出與歸檔流程。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s01.webp" alt="最終成品：Dither 觀念與檔案輸出格式歸檔－課程目標（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 一、什麼是 Dither？
@@ -432,6 +434,8 @@ Project_TrackName/
 
 請拿一個已經混好的專案，把這堂課的輸出流程完整走一遍：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s13.webp" alt="最終成品：Dither 觀念與檔案輸出格式歸檔－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 先匯出 24-bit／48kHz 的檔案，確認 Dither 選項關閉，Normalize 也關閉。
 2. 再匯出 16-bit／44.1kHz 的版本，這次開啟 Dither，並在 TPDF 與 Noise Shaping 之間選一種。
 3. 檢查專案裡有沒有任何一軌或 master bus 掛著 Dither 插件，若有請移除，避免同一條訊號加了兩次。
@@ -448,6 +452,8 @@ Project_TrackName/
 - [ ] 讀完「五、輸出格式全面解析」與「六、匯出設定實戰」，我能比較章節提到的輸出格式各自適合什麼用途，並在匯出時說出我會選哪些設定與原因。
 - [ ] 讀完「七、專業檔案命名與 Metadata」與「八、歸檔與製作備份策略」，我能寫出一套看得懂的檔案命名方式與 Metadata 欄位，並描述一份製作備份與歸檔的作法。
 - [ ] 讀完「九、發行前的最終檢查清單」、「十、最終輸出的發行方式」與「十一、常見問題與陷阱」，我能用章節的檢查清單在發行前逐項核對，說出最終輸出的不同發行方式，並列出至少兩個常見陷阱。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s14.webp" alt="最終成品：Dither 觀念與檔案輸出格式歸檔－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 ---
 
@@ -485,5 +491,7 @@ Project_TrackName/
 - [Wikipedia：Dither](https://en.wikipedia.org/wiki/Dither) —— 支撐第一至四節 dither 打破量化誤差規律的原理，以及只在降轉位元深度時使用的時機。
 - [Wikipedia：Audio bit depth](https://en.wikipedia.org/wiki/Audio_bit_depth) —— 支撐第一、六節位元深度與量化階梯數、動態範圍（16-bit／24-bit／32-bit float）的對應關係。
 - [Wikipedia：FLAC](https://en.wikipedia.org/wiki/FLAC) —— 支撐第五、八節無失真壓縮格式與母帶存檔備份的取捨。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch30-s16.webp" alt="最終成品：Dither 觀念與檔案輸出格式歸檔－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

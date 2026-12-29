@@ -28,15 +28,23 @@ youtube_ids: -nN6zmrQYyA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kubing-history.webp" alt="庫賓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫賓琴為菲律賓竹製口弦琴，見於馬京達瑙族及其他菲律賓與印尼穆斯林、非穆斯林部落。其名稱隨族群而異，如馬拉瑙族稱 kobing、丁古安族稱 kolibau、伊班納格族與伊塔韋斯族稱 kuribaw、卡林加族稱 ulibaw、托拉雅族稱 karombi等。除竹製外，亦有以糖棕葉製作者，在穆納諾族稱 karinta，在布頓族稱 ore-ore mbondu 或 ore Ngkale。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kubing-timbre.webp" alt="庫賓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫賓琴音色清脆而獨特，具有明亮、穿透力強的質感，帶有輕微的金屬質地。其音域主要位於中高音區，音色靈動富有彈性。由於採用竹製構造，樂器透過竹質本身的自然共鳴產生溫和的諧音，音響較為溫潤而非刺耳。相比西方口琴的飽滿厚重，庫賓琴音色更顯纖細精緻，帶有東南亞熱帶風情的色彩。其音響兼具敲擊樂的乾脆感與風琴樂器的連貫性，每一個音符都清晰可辨，產生如水滴般涓涓不絕的音樂效果，極富表現力與民族特色。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kubing-material.webp" alt="庫賓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 庫賓琴為菲律賓竹製口弦，發聲體以竹材製成；另有以糖棕葉製作的同類樂器，在部分族群中稱 karinta、ore-ore mbondu 或 ore Ngkale。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kubing-technique.webp" alt="庫賓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 僅可知庫賓琴為竹製口弦，屬體鳴樂器，傳統上用於家人或愛人之間的近距離溝通。男女皆可演奏，但女性使用較少，男性較常以之進行短距離求愛。

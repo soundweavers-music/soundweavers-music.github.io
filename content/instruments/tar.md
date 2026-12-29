@@ -28,15 +28,23 @@ youtube_ids: 8DcrwHqPcFo ACkm10c7KwU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tar-history.webp" alt="塔爾琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾琴為伊朗弦鳴樂器，屬魯特琴家族，早期稱四弦琴，以弦數命名；流行於西亞、中亞與高加索，包括伊朗、亞塞拜然、烏茲別克、喬治亞、亞美尼亞、塔吉克與土耳其。十八世紀調整音域後，成為伊朗與高加索音樂重要樂器，並用於拉迪夫與木卡姆。約1870年薩迪吉安發展亞塞拜然塔爾，2012年其工藝與演奏列入聯合國非物質文化遺產。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tar-timbre.webp" alt="塔爾琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾琴是中東地區的傳統打擊樂器，音色溫潤而富有穿透力。其音質介於明亮與暗沉之間，帶有獨特的金屬感和共鳴深度。樂器採用膜鳴原理，透過敲擊繃緊的動物皮膜產生聲音，共鳴體內部的空氣振動賦予音色溫暖的底蘊。音域跨度廣闊，可發出從低沉渾厚到清脆明快的多層次音響。相比鼓類樂器的突兀厚重，塔爾琴的音色更顯細膩優雅；與銅鑼相比，其聲音更具親密感。音色具有滲透性和包容性，既能用於獨奏展現個性，亦能融入樂隊營造靈動的音響氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tar-material.webp" alt="塔爾琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔爾琴身由桑木雕成雙碗形，面板覆薄膜；波斯塔爾用羊皮，亞塞拜然塔爾用牛心包膜。指板裝可調腸製品，琴頭有木製弦軸。波斯塔爾弦為鋼弦與銅繞弦，另有銅繞低音弦；亞塞拜然塔爾有小型金屬弦枕與弦尾固定件。演奏用黃銅撥片。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tar-technique.webp" alt="塔爾琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔爾琴演奏時將琴身高置於胸前，右手持小黃銅撥片於琴身中央撥弦，以連續上撥、下撥與雙向顫音發聲；左手在指板上按弦選音，必要時以按弦手指彎動改變音高。波斯塔爾通常有三組雙弦與一條外側低音弦，每條弦各有弦軸，可獨立調音；亞塞拜然塔爾則有十一條演奏弦，另設側邊低音弦與共鳴弦。初學可先依持琴、調弦、右手撥片與左手按品順序練習，並注意可調式腸線品位置與撥弦角度。

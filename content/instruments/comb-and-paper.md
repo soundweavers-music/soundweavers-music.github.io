@@ -28,16 +28,24 @@ youtube_ids: 5rgo_4F5dHg wAIoij7E6R8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/comb-and-paper-history.webp" alt="紙梳——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 紙梳的早期文獻見於1911年《大英百科全書》，被稱為「搖籃梳樂」，歸入歌唱膜鳴樂器一類。其演奏有被稱為 blue-blowing（吹藍）的說法，可能與爵士樂團 Mound City Blue Blowers 有關；1923至1936年間，Red McKenzie 以梳子與面紙演奏。紙梳也曾作為即興樂器，用於伴奏鄉村西部舞蹈。其後進入流行錄音與影視，如披頭四歌曲「Lovely Rita」、1968年 Jimi Hendrix 單曲「Crosstown Traffic」、1971年 Graham Nash「Sleep Song」等。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/comb-and-paper-timbre.webp" alt="紙梳——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者以嘴唇壓住貼於梳齒上的紙張，再向紙張發聲；人聲使紙張振動，因而改變音色。其聲音特質來自人聲與紙張振動的疊加，音量隨發聲強弱改變，音域與旋律皆取決於人聲。與同屬歌唱膜鳴樂器的其他樂器相比，紙梳以梳齒和紙張構成，發聲原理相同，皆靠人聲振動膜片。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/comb-and-paper-material.webp" alt="紙梳——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 紙梳的基本構造為一把梳子與一張壓附其上的紙，有些演奏會用薄紙。演奏時以嘴唇貼住紙面並發聲，使紙振動而改變音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/comb-and-paper-technique.webp" alt="紙梳——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時先將一張紙緊貼梳子，再把嘴唇貼在紙上，對著梳子與紙發聲或唱出音調。聲音使紙振動，並改變音色。初學可先練習固定紙面、保持嘴唇貼合，再嘗試改變發聲方式，觀察紙振動與聲音變化。

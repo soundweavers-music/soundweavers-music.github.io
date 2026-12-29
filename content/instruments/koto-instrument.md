@@ -28,16 +28,24 @@ youtube_ids: yr3f5FCIFMI JDTp_YQizqE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/koto-instrument-history.webp" alt="日本箏——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 日本箏源自中國古箏，七至八世紀傳入日本，初為五弦，後增至七弦。現代形制出於雅樂所用之樂器，後發展為獨奏樂器。Yatsuhashi Kengyo 拓展曲目與調弦，被稱現代日本箏之父；明治後西方音樂傳入，Michio Miyagi 融合西洋與傳統，創十七弦低音日本箏，並作《Haru no Umi》。Keiko Nosaka 亦增弦至二十以上。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/koto-instrument-timbre.webp" alt="日本箏——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 日本箏為撥奏半管齊特，弦鳴發聲；常見十三弦，弦下設可移動琴柱調音，不同曲目可用不同調音，演奏者以右手三指戴撥片彈撥。十七弦版本在合奏中擔任低音。與中國箏、韓國伽倻琴、越南彈箏等同屬亞洲齊特家族，但日本箏有可移動琴柱，亦有無琴柱齊特形制。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/koto-instrument-material.webp" alt="日本箏——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身與發聲面板傳統以泡桐木製成，木料經乾燥後裁切；表面可鑲嵌象牙、黑檀、玳瑁或金屬飾件。琴橋舊用象牙，今多為塑膠，偶見木製。一般形制多以現代材料製弦；地方型 Tategoto（立箏）則通常以鋼弦張設。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/koto-instrument-technique.webp" alt="日本箏——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將日本箏置於地面，依曲目調整可移動琴橋以定音。發聲以右手前三指佩戴指撥片撥弦，也可移動琴橋改變音高。初學先確認琴橋穩定，避免按弦過重使琴橋滑動或斷裂。

@@ -28,16 +28,24 @@ youtube_ids: -fLmv4Ph_BA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zurna-history.webp" alt="土耳其嗩吶——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 土耳其嗩吶起源被指向中亞與古代小亞細亞（安納托利亞），希泰帝國約公元前2000至1200年的石刻與藝術中可見其形象。公元6世紀它在波斯已有記載，後隨伊斯蘭擴張傳入多國，並在奧斯曼梅赫特音樂中扮演重要角色。16世紀，中亞蕭姆管以「sona」之名傳入中國；吉爾吉斯、敘利亞等地亦使用。奧斯曼帝國擴張後，樂器傳入巴爾幹、匈牙利與西歐，名稱與結構雖有變化，仍保留相近形態。它常與大鼓結合，為民間舞蹈提供旋律，成為土耳其、亞美尼亞與庫德舞蹈的重要樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zurna-timbre.webp" alt="土耳其嗩吶——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 土耳其嗩吶為雙簧氣鳴樂器，短圓柱簧片綁於圓錐銅管，需高氣壓才能發聲，故音量幾乎持續高、尖銳、穿透，並可循環呼吸連續吹奏。管身圓柱孔、喇叭口呈拋物線，聲音向前集中，適合戶外。七個前孔與一個拇指孔提供超過一個八度音域，並可轉調。與雙簧管同族，但音量更大、方向性更強，常與大鼓搭配，以補低頻與節奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zurna-material.webp" alt="土耳其嗩吶——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 土耳其嗩吶的琴身通常以生長緩慢的果樹硬木製成，如李樹與杏樹；最短、音最高的類型也可用骨頭製作。發聲體為短圓柱形簧片，一端綁在圓錐形黃銅管上，另一端壓扁成狹縫以產生聲音。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zurna-technique.webp" alt="土耳其嗩吶——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 zurna 為雙簧氣鳴樂器，以短圓柱簧片接於錐形銅管發聲，需高氣壓，並可用循環呼吸維持連續吹奏。初學可按七個前孔與一個拇指孔練習，音域超過一個八度，並可轉調。嘴唇可倚靠奶嘴式小圓片以支撐高壓氣流。因音量持續、高音尖銳，宜搭配大鼓練習，多在戶外場合使用。

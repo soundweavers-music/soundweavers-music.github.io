@@ -28,16 +28,24 @@ youtube_ids: TlR32kuyrdo Y3Laq2788EE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/eigenharp-history.webp" alt="艾根電子控制器——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 艾根豎琴由英國德文郡Eigenlabs推出，創辦人John Lambert曾為環境迷幻舞曲團體Shen成員，因認為電子樂器不如吉他或人聲具表現力，出售網路公司Hyperlink後於2001年成立Eigenlabs，經八年開發完成。2009年推出Alpha，2010年Pico，2012年Tau；其發展重點是把鍵盤、自由簧、電鳴與機械介面整合為便攜控制器，聲音由軟體產生。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/eigenharp-timbre.webp" alt="艾根電子控制器——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 艾根豎琴本身不直接發聲，而是作為控制器，聲音由其驅動的軟體產生。其鍵矩陣為速度敏感且具多重表現性，每個鍵可像六向類比搖桿般操作，使演奏者能對單一音符獨立進行音高彎曲、調變或其他參數控制。吹管提供連續氣流式的操控，滑帶控制器則可用於滑音或參數變化。不同型號的鍵數、吹管、滑帶與打擊鍵配置，會改變同時可操控的音符與參數層面，因此其音色表現主要取決於所驅動軟體與演奏者對各控制器的操作。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/eigenharp-material.webp" alt="艾根電子控制器——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 該樂器為電子控制器，聲音由其驅動之軟體產生，而非以傳統發聲體發音。各型號具備吹管、鍵盤矩陣、滑帶控制器，部分型號另有打擊鍵、耳機輸出、麥克風前級與第二條滑帶控制器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/eigenharp-technique.webp" alt="艾根電子控制器——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 持琴時依型號呈直立棒狀，大型如西塔琴，小型如長笛。發聲並非由琴體直接產生，而是操作鍵陣、吹管、滑帶與打擊鍵，驅動軟體生成聲音。初學可先選擇型號與軟體平台，再按鍵演奏；每個鍵可像六向類比搖桿，同時對單一音做彎音與調變。吹管提供風控，滑帶控制參數；大型型號另可加入打擊鍵與音序器。

@@ -28,16 +28,24 @@ youtube_ids: HLt3ybtOW1A XkCS2vo28qU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tenoroon-history.webp" alt="次中音巴松——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 次中音巴松源自次中音杜爾琴或庫塔爾。文藝復興時期，杜爾琴至少六種，較小者見於舒茲的經文歌，在西班牙亦曾流行。巴洛克與古典時期小型巴松持續出現，但文獻稀少，較少見者如弗羅斯特為兩支次中音巴松等編制的組曲。十九世紀，阿爾門拉德主張用於教學，讓庫爾曾在獨奏會演奏，柏遼茲則在配器論中惋惜其不用。十九世紀末巴黎改良型未受重視；1989年沃爾夫製出首支現代赫克爾系統次中音巴松，後作為兒童樂器在德國等地使用。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tenoroon-timbre.webp" alt="次中音巴松——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 次中音巴松屬雙簧木管，音色較巴松輕薄、簧感更明顯，反應迅速，簡化指法有利快速演奏。通常使用較輕窄的巴松簧片，短窄簧片較利高音。音域上，一般可升至降B，更高音反應不穩。F調較接近巴松手感與音響，G調較小、多供兒童使用。與同族八度巴松相比，後者音色更薄，適合文藝復興或巴洛克風合奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tenoroon-material.webp" alt="次中音巴松——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 次中音巴松主體採用楓木或梨木製作，提供溫暖的音色特質。雙簧採用蘆葦片製成，經精心調整以產生最佳振動效果。音孔邊緣及機械裝置採用黃銅或德銀等金屬材料，確保精準的音孔控制。樂器內部可能使用皮革墊片作為音孔蓋墊，以增強氣密性與音色共鳴。整體設計結合木材與金屬的優特性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tenoroon-technique.webp" alt="次中音巴松——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 次中音巴松屬氣鳴雙簧木管，演奏方式與全尺寸巴松相近。初學多因正常巴松過大而使用較小尺寸：較小者較適合兒童，稍大者較適合較大兒童或專業者。吹奏時可採用輕窄的巴松簧片，較短窄的簧片較有利高音。多數樂器指法系統簡化，部分替代鍵因空間而移除；上音域指法與巴松不同，音階一般可升至降B，更高音雖可能但反應較不穩定。練習時宜先掌握簡化指法與快速反應，再逐步處理高音控制。

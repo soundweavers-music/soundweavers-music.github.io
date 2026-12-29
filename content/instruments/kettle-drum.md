@@ -28,16 +28,24 @@ youtube_ids: h0QJdx9b19w kRiBM1AfPWI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kettle-drum-history.webp" alt="鍋鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 公元前六世紀東南亞青銅時代的越南東山鼓呈鍋形，但屬體鳴器而非膜鳴器。真正鍋鼓可能始於獸皮蒙覆黏土罐，早期亦用木或玳瑁。美索不達米亞泥板記載阿契美尼德帝國時期青銅鼓 lilissu，牛皮為面，用於宗教儀式。鍋鼓長期作為戰爭鼓，見於帕提亞帝國戰場，後經薩珊帝國與拜占庭帝國等中東文化發展為 naqareh，傳入歐洲與印度，演變為 naker 與 nagara。英文名稱見於1542年托馬斯·西摩致亨利八世的文字，因國王自維也納訂購數組用於戰爭。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kettle-drum-timbre.webp" alt="鍋鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鍋鼓音色由鼓面材質、厚度、鼓邊，以及碗形、大小與材質決定。因碗體反射鼓面主音，多數鍋鼓如定音鼓、塔布拉鼓擊奏時產生明確音高。調音可用繩索張力或箍與螺栓系統。與同族其他類型相比，鍋鼓的共同特徵是膜張於半球形碗，西方最常見為定音鼓。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kettle-drum-material.webp" alt="鍋鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鍋鼓的碗形鼓身傳統上以銅或青銅製成，亦見陶、木等材質；早期可能以陶罐蒙皮，或曾用木、玳瑁。鼓面多為動物皮，以小牛皮最常見，二十世紀合成膜問世後，許多鍋鼓仍用動物皮。固定與調音方式包括傳統繩索張力、較現代的箍圈與螺栓，較少見者則以釘或膠固定。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kettle-drum-technique.webp" alt="鍋鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 鍋鼓以膜張於半球形碗上，發聲方式為敲擊鼓面。初學可先檢查鼓面張力：傳統以繩索調緊，較現代者以箍與螺栓系統調整。敲擊時，碗形、大小、材質與鼓面厚度皆影響音高；多數鍋鼓因碗體反射鼓面主音，能產生明確音高。

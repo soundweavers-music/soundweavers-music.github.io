@@ -46,6 +46,8 @@
 
 **從大廳走進小房間。** 同一個人、同樣的音量，在空曠的大廳講話會散掉，走進小房間就變得集中、清楚。不是你變大聲了，是空間變了。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch10-s04.webp" alt="點亮聲音：鼻腔與頭腔共鳴的初步感受 (讓聲音變明亮、通透的簡單方法)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **橡皮筋。** 同一條橡皮筋，拉長、繃緊，彈出來的聲音就高；放鬆、變短，聲音就低。拉到最緊的時候它也最脆弱，一撥就斷——這就是為什麼唱高音不要用蠻力。
 
 **走鋼索。** 走鋼索的人手是張開的、身體是鬆的，越僵硬越容易掉。高音也一樣：越接近極限，越需要平衡，不是越需要用力。
@@ -125,3 +127,5 @@
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* 內視鏡觀察顯示「頭腔共鳴」是聲道形狀改變，不是聲音在頭骨裡放大。[PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/)。
 - **Vampola, T., Horáček, J., & Laukkanen, A. M. (2024).** Three-Dimensional Finite Element Modeling of the Singer's Formant Cluster Optimization by Epilaryngeal Tube Shaping. *Journal of Voice.* 會厭腔那一段的形狀會影響高頻能量是否集中；「亮」是形狀問題。[PMID 39218756](https://pubmed.ncbi.nlm.nih.gov/39218756/)。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量變化時，聲道共鳴的調整是可量測的；亮度與音量是兩件事。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch10-s07.webp" alt="點亮聲音：鼻腔與頭腔共鳴的初步感受 (讓聲音變明亮、通透的簡單方法)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -29,16 +29,24 @@ youtube_ids: xpRgR-tZEpk 9wniwSCyDoA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-guitar-history.webp" alt="原聲吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 原聲吉他可能於十六世紀初源自西班牙，由拉丁吉他發展而來；中世紀西班牙已有圓背吉特恩琴，文藝復興時期出現更接近現代形狀的維烏埃拉琴。一七九〇年前後，六組雙弦的維烏埃拉吉他成為西班牙主流，單弦逐漸取代雙弦。一八五〇年前後，安東尼奧·托雷斯·胡拉多擴大琴身、調整比例並採用扇形音梁，改善音量、音色與投射。二十世紀，馬丁引入鋼弦、加大面板與鋼製琴頸加固桿，使吉他能與班卓琴競爭；歐維申則以圓背與多音孔降低回授。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-guitar-timbre.webp" alt="原聲吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 原聲吉他的聲音來自弦振動經琴橋傳至面板、側背板與箱內空氣，再由音孔輻射；標準調音下六條弦由低到高為E2至E4（低音E至高音E）。音量不由電子放大決定，而由撥弦能量、面板振動面積與空腔共鳴控制，箱內空氣與弦同相時可增約三十分貝，反相時減約三十分貝。不同於無面板的實心電吉他，原聲吉他以面板和空心箱體耦合空氣，音量較高但延音較短；其音色由被放大的泛音組合決定。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-guitar-material.webp" alt="原聲吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 原聲吉他琴身多為共鳴箱，面板常用傳聲性佳木材，如雲杉；內部以木條扇形支撐加固，但木種未載明。弦材依類型有尼龍、羊腸與鋼弦。部分型號使用碳纖維複合材夾薄樺木面板，並設多個小音孔。琴頸可加鋼製桁架桿穩定；音孔可裝橡膠或塑膠擋片；拾音器有壓電與磁性類型，壓電多裝於琴橋鞍下。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/acoustic-guitar-technique.webp" alt="原聲吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 原聲吉他為有品弦鳴樂器，演奏時以撥片或指尖單撥琴弦，或刷弦奏和弦。撥弦後，弦振動經琴橋傳至面板，並帶動側板、背板與琴身內空氣，由音孔發聲。初學可先確認六弦依標準調音由低到高排列，再練習單音撥弦、和弦刷弦與基本操作順序。

@@ -36,6 +36,8 @@ Between them lies the passaggio. A beginner going straight from low to high ofte
 
 **Changing gear.** On a bicycle facing a hill you shift into a lighter gear. The chain is not swapped for another chain; the gears mesh differently. Modal voice and falsetto work the same way: the same vocal folds, with a different balance of muscle effort (the thyroarytenoid shortens and thickens them, the cricothyroid lengthens and thins them). The pedals lurch for a moment when you shift, and that lurch is your click. Nobody says the bike is broken because a gear change lurched.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch11-s04.webp" alt="The Bridge Across the Range: Getting to Know Modal Voice and Falsetto (Telling the Two Apart by Ear, and a First Try at Producing Them) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A violin harmonic.** Press the same string down firmly and it gives a full note; touch a finger lightly at the midpoint and it gives a thin, bright high note. The string is the same; the vibrating length changed. Falsetto is the vocal folds' harmonic: not another pair of folds, but the same ones with only the edges vibrating.
 
 **A clutch held halfway.** Many people cannot get into falsetto because they keep the accelerator down (the air) while the clutch (vocal fold closure) is still engaged. What you do is release the closure first, then add air. Do it the other way round and the sound jams between the two.

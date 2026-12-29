@@ -28,16 +28,24 @@ C調薩克斯風曾用於二十世紀初家庭、學校與城鎮樂團，也用�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/c-melody-saxophone-history.webp" alt="C調薩克斯風——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 C調薩克斯風源自阿道夫·薩克斯為管弦樂用途設計的C調與F調系列，20世紀初流行。1914至1930年由Buescher、C. G. Conn等廠商生產，約1923年達高峰；因非移調且音色較悶，進入家庭、學校、城鎮樂團、教會與愛爾蘭及愛爾蘭裔舞蹈樂團。1929年股市崩盤後銷量暴跌，大樂團時代又偏好其他薩克斯風，約1930年停產。1960年代Leblanc以Vito名義少量生產，21世紀初中國曾為Aquilasax小量復產，至2015年停止。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/c-melody-saxophone-timbre.webp" alt="C調薩克斯風——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 C調薩克斯風音高較降B調次中音薩克斯風高一個全音，體積介於中音與次中音之間。其音色較降E調中音或降B調次中音薩克斯風更為內斂，使用原裝吹嘴時尤為明顯，適合居家演奏。音量表現隨吹嘴選擇而異；改用現代次中音或中音吹嘴後，可能失去部分內斂特質，變得較明亮並具較多聲響能量，但需試配以維持音準。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/c-melody-saxophone-material.webp" alt="C調薩克斯風——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 C 調薩克斯風屬木管樂器，以 C 調發聲，另有專用吹嘴。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/c-melody-saxophone-technique.webp" alt="C調薩克斯風——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學者先裝配合適吹嘴，再持琴吹奏；彎頸款較常見，直頸款需將琴身稍離身體。吹嘴需試配，以免影響音準。因非移調樂器，可直接讀一般樂譜，但須注意音域。練習可先從G、D調或E、A調等較易指法調性開始。

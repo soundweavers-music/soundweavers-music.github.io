@@ -126,3 +126,8 @@ These three parameters are the foundation of the digital music world. With the f
 Ready to make a sound? In the next lesson we leave the screen and go back to the real world. I'll show you how to find the perfect position for your microphone like a professional engineer. See you in "Lesson 4: Microphone Placement: Recording Vocals, Plosives and the Proximity Effect".
 
 ![Key points: the foundation of your first proper project](/assets/digitalmusic/en/kp-3-5.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch03-s05.webp" alt="How Any DAW Works: Sample Rate, Bit Depth and Buffer Size — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch03-s07.webp" alt="How Any DAW Works: Sample Rate, Bit Depth and Buffer Size — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

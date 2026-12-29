@@ -28,16 +28,24 @@ youtube_ids: pvIVFp3pe0Y
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/buccina-history.webp" alt="布奇那號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 布奇那號起源於古代羅馬軍隊，是與cornu相似的軍號，用於夜間崗哨、召喚士兵與傳達命令。它被視為短號與長號的祖先，德文Posaune即源自其名。法國大革命期間，布奇那號與tuba curva一同復興，1791年7月11日在Gossec為伏爾泰遺體移靈至先賢祠所作的音樂中首次使用。近代Respighi的管弦樂作品仍標記Buccine，但預期以現代薩克斯號、富魯格號或小號替代。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/buccina-timbre.webp" alt="布奇那號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 布奇那號以唇振氣鳴發聲，吹嘴為杯形，管身採窄圓柱孔，長約3.4至3.7公尺，彎成寬C形，喇叭口越過演奏者頭或肩。它用於夜間報時、以 classicum 召集士兵及傳達命令。Respighi 的樂曲曾用六支不同音域的布奇那號。與同族號角相比，它類似 cornu，但具支撐橫杆，演奏者握杆穩定；後世作品中的「Buccine」可由現代薩克斯號、翼號或小號替代。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/buccina-material.webp" alt="布奇那號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 布奇那號的琴身最初以青銅或貝殼製成，後來也使用其他材質。其吹嘴為杯狀，材質未載明；管身彎曲處設有橫桿加固，演奏者握持以穩定樂器，該橫桿材質亦未說明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/buccina-technique.webp" alt="布奇那號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時，演奏者握住彎曲處的加固橫桿以穩定樂器，使喇叭口越過頭部或肩部。發聲依靠杯形吹嘴貼合嘴唇，以唇振氣鳴驅動窄圓柱管。初學可先練習持握與吹嘴位置，再嘗試吹奏。

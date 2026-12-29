@@ -28,19 +28,27 @@ youtube_ids: ejgVnsyEbaQ 1aKMgEpKaT0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kudu-horn-history.webp" alt="庫杜號角——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：童軍活動號角源於非洲南部，特別是南非和博茨瓦納地區的傳統文化。這種樂器由非洲羚羊「庫杜羊」的角製成，因而得名。早期牧民和獵人使用庫杜角作為信號工具，用於長距離溝通和狩獵協調。
 
 進入二十世紀，英國童軍運動創始人貝登堡將此樂器引入童軍教育體系，作為集合信號和活動的象徵。庫杜角因其獨特的音色和易攜帶特性，迅速成為童軍活動中的標配樂器。隨著童軍運動在全球的推展，這種號角逐漸傳入歐洲、亞洲及其他地區。時至今日，庫杜角在各國童軍營隊中仍被廣泛使用，象徵童軍精神與傳統的延續。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kudu-horn-timbre.webp" alt="庫杜號角——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：庫杜號角音色明亮穿透，具有獨特的原始質感與野性韻味。其音域相對有限，主要集中在中高音區，音量充足且具有良好的投射力，能在戶外環境中清晰傳遞。樂器透過自然共鳴腔體產生飽滿的泛音，音質帶有溫暖的木質感，不同於金屬號角的冷硬特性。相較於現代薩克斯風的圓潤，庫杜號角保留更多原始粗糲的特徵；與長號相比，其音色更顯輕盈而不失厚度。在童軍活動中，號角音色具有號召力與儀式感，容易在集體活動中營造特定的氛圍。經驗豐富的演奏者能透過唇部控制產生多樣的音色變化，從清亮到低沉皆有可能。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kudu-horn-material.webp" alt="庫杜號角——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：庫杜號角主要由庫杜羚羊角製成，角質本體形成天然共鳴腔體。內部經過精心挖空處理以優化音響效果。吹口通常用象牙、骨製或現代塑膠製成，便於密封與演奏。某些版本會在角體外包裹皮革或布料以便握持。現代製造的版本可能使用仿製材料，但傳統樂器堅持採用天然動物角，以保持其原始音色特性與文化真實性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kudu-horn-technique.webp" alt="庫杜號角——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。
 

@@ -28,15 +28,23 @@ youtube_ids: o8qFkYQJ0Sw _ibIpex2tKY
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/stroh-violin-history.webp" alt="斯特羅小提琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 斯特羅小提琴由法蘭克福出身的電氣工程師約翰尼斯·馬蒂亞斯·奧古斯塔斯·斯特羅於一八九九年在倫敦創製，以金屬共鳴器與喇叭機械放大弦樂器。他在一八九九年申請英國專利，一九〇〇年獲准，隔年再以錐形共鳴器與波紋邊緣改良振膜。一九二〇年代後期，唱片公司改用麥克風錄音，錄音室常用此琴的風氣轉淡。朱利奧·德·卡羅在布宜諾斯艾利斯探戈演出中使用，另有布拉格小提琴號、羅馬尼亞喇叭小提琴等近似設計。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/stroh-violin-timbre.webp" alt="斯特羅小提琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 斯特羅小提琴音色獨特而富有穿透力，具有明亮、刺激性的音質，帶有輕微的金屬感。其音域與普通小提琴相同，但聲音更加尖銳有力。由於採用金屬共鳴盤替代木製音箱，使得聲音傳播更遠且不易衰減。共鳴盤能將弦的振動轉化為強烈而直接的聲波，產生如同喇叭般的音響效果。與傳統小提琴相比，斯特羅小提琴的音色缺乏溫潤感和內斂性，但卻能在戶外或嘈雜環境中保持清晰度。其音質近似於爵士樂中的銅管樂器，具有粗獷而充滿節奏感的特徵，適合爵士、民族和早期錄音應用。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/stroh-violin-material.webp" alt="斯特羅小提琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 斯特羅小提琴以金屬共鳴器與號角附於琴身，早期專利提及扁平金屬振膜，亦提及其他材料；後用帶邊緣波紋的錐形共鳴器，使振膜更硬。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/stroh-violin-technique.webp" alt="斯特羅小提琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

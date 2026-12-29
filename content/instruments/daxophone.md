@@ -27,16 +27,24 @@ Daxophone（達克索風琴）是德國 Hans Reichel 發明的木製電子實驗
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/daxophone-history.webp" alt="達克索風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 達克索風琴由Hans Reichel發明，1987年專輯《The Dawn of Dachsman》首次將它用於音樂作品。Reichel以可下載圖紙記錄製法，並把琴舌形狀以字型檔案形式提供。2022年《Smile》以它為主要配器，2024年《The Watchers》首次以多把達克索風琴構成管弦織體，樂器由John C.L. Jansen製作，含新式低音琴舌。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/daxophone-timbre.webp" alt="達克索風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 達克索風琴屬摩擦體鳴樂器，Hornbostel–Sachs 編號 132.1。音色寬廣，常呈似人聲與滑稽效果，並隨舌片形狀、木材而變；烏木、橡木等較密木材聲音較柔和。發聲以低音提琴弓摩擦木舌片，亦可敲擊或撥奏，振動傳至木座後由接觸式麥克風拾取放大。音域依舌片而異；dax（按片）無品側較常用於有調性演奏，音程間隔隨舌片音域改變。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/daxophone-material.webp" alt="達克索風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 達克索風琴主體為木製：發聲舌片是一塊約330×30×5公厘的木片，固定於木座；木座內挖槽裝兩支接觸式麥克風，上方覆蛇紋木音板，麥克風黏於音板。較硬的黑檀、橡木舌片音色較圓潤。另一關鍵部件「達克」經打磨成弧形，一側貼紙板，其餘材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/daxophone-technique.webp" alt="達克索風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時，木塊底座可固定於三腳架或夾在桌面，舌片伸出自由端。通常以低音提琴弓拉奏自由端，也可敲擊或撥奏，使振動傳至底座，由接觸式麥克風放大。初學可先拉自由端，再以達克按停舌片不同長度來改變音高；一側有隨機對數間距的品，另一側無品並覆紙板，音色較柔，較常用於已知作品的調性演奏。

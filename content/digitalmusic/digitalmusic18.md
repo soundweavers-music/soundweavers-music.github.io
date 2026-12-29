@@ -234,6 +234,8 @@ Master Bus 是整首歌曲的最後一道關卡。在這裡使用多頻段壓縮
 
 請準備齒音明顯的人聲與低頻不穩的貝斯，用內建多頻段壓縮器試一次：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch18-s11.webp" alt="多頻段壓縮 (Multiband Comp)：動態細部修飾－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 人聲軌掛多頻段壓縮，高頻分頻點設在 5k–6k Hz。
 2. 用 Solo 只聽高頻段，Threshold 調到只有齒音會觸發，Ratio 2:1 到 4:1，Gain Reduction 3–6 dB。
 3. 關掉 Solo 整段播放，用 bypass 比對；再改用一般壓縮器處理同一段人聲。
@@ -262,5 +264,7 @@ Master Bus 是整首歌曲的最後一道關卡。在這裡使用多頻段壓縮
 - [Wikipedia：Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression) —— 支撐第一、二節多頻段壓縮與一般壓縮的差異及何時該用哪一種。
 - [Wikipedia：Audio crossover](https://en.wikipedia.org/wiki/Audio_crossover) —— 支撐第三節分頻點（crossover）如何將訊號切分為多個頻段再處理。
 - [Wikipedia：De-essing](https://en.wikipedia.org/wiki/De-essing) —— 支撐第四、七節齒音所在頻段與多頻帶去齒音的處理原理。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch18-s13.webp" alt="多頻段壓縮 (Multiband Comp)：動態細部修飾－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

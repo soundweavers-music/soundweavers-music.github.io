@@ -1,12 +1,19 @@
 {
  "中胡": "Zhonghu",
  "亞洲／中國（北方）": "Asia / northern China",
+ "京胡": "Jinghu",
  "圖片：Claireislovely／CC0": "Image: Claireislovely / CC0",
  "基薩爾里拉琴": "Kissar",
+ "奚琴": "Haegum",
  "弦鳴｜321.321-71": "Chordophone | 321.321-71",
+ "提琴": "Tiqin",
  "板胡": "Banhu",
  "板胡,Banhu,弦樂器,亞洲／中國,樂器教學,世界樂器,樂器介紹": "Banhu,Banhu,Chordophones,Asia / China,instrument teaching,world instruments,instrument introduction",
  "板胡,Banhu,弦樂器,亞洲／中國（北方）,樂器教學,世界樂器,樂器介紹": "Banhu,Banhu,Chordophones,Asia / northern China,instrument lessons,world instruments,instrument introductions",
+ "板胡——教學與演奏水彩插圖": "Banhu — Technique watercolor illustration",
+ "板胡——樂器材質水彩插圖": "Banhu — Materials watercolor illustration",
+ "板胡——歷史背景水彩插圖": "Banhu — History watercolor illustration",
+ "板胡——音色描述水彩插圖": "Banhu — Timbre watercolor illustration",
  "板胡屬胡琴家族弓弦樂器，演奏時以兩根弦垂直持琴，弓毛穿過兩弦之間，靠擦弦發聲。初學可先掌握持琴角度與弓路，使弓毛穩定接觸單弦，避免同時觸碰兩弦。發聲練習宜從短弓與慢速拉奏開始，再逐步加入換弦與連弓，以呈現其清脆而響亮的音色。由於板胡常用於北方戲曲伴奏，也可作為獨奏樂器，練習時可配合節奏明確的唱腔或旋律段落，熟悉其伴奏與獨奏的基本用法。": "The banhu is a bowed instrument of the huqin family: it is held vertically by its two strings and the bow hair passes between them, sounding by friction. A beginner should first get the holding angle and the bow path right, so that the hair meets one string steadily and does not touch both at once. Start sounding practice with short strokes and slow bowing, then add string changes and slurs, to bring out its clear, bright tone. Because the banhu often accompanies northern Chinese opera and can also be a solo instrument, practise against a clearly rhythmic vocal line or melodic passage to get used to both roles.",
  "板胡為中國傳統弓弦樂器，屬胡琴家族，主要用於中國北方。其名源於以木板蒙面發聲，琴筒多用椰子殼或木製成。在北方戲曲中，它常用於河北梆子、評劇、豫劇、秦腔等伴奏，也作為獨奏樂器；依音域與戲曲用途分為高音、次高音、中音、次中音、低音及雙千斤、三弦、四弦等類型，不同戲曲使用不同別名。": "The banhu is a Chinese traditional bowed instrument of the huqin family, used mainly in northern China. Its name comes from the wooden soundboard that covers the soundbox, which is usually a coconut shell or wood. In northern opera it often accompanies Hebei bangzi, pingju, yuju and qinqiang, and it is also a solo instrument; by range and operatic use it is divided into soprano, second soprano, alto, tenor and bass types and into double-qianjin, three-string and four-string forms, and different operas give it different names.",
  "板胡的實際聆聽場合以中國北方戲曲伴奏為主，常見於河北梆子、評劇、豫劇、秦腔、蒲劇、隴劇與晉劇等劇種的樂隊編制中。不同音域的板胡對應不同戲曲：高音板胡多用於河北梆子、評劇與豫劇，中音板胡常見於秦腔、蒲劇與隴劇，次中音板胡則用於晉劇。除戲曲伴奏外，板胡也可作為獨奏樂器出現，呈現其清脆而響亮的音色。": "The banhu is in practice heard mainly accompanying northern Chinese opera, commonly in the orchestras of Hebei bangzi, pingju, yuju, qinqiang, puju, longju and jinju. Different ranges serve different operas: the soprano banhu is mostly for Hebei bangzi, pingju and yuju, the alto for qinqiang, puju and longju, and the tenor for jinju. Besides opera accompaniment, the banhu also appears as a solo instrument, showing its clear, bright timbre.",
@@ -20,6 +27,8 @@
  "查普曼觸弦琴": "Chapman Stick",
  "歐洲和美洲｜單一地區／文化圈": "Europe and the Americas | single region / culture area",
  "美國／全球現代｜跨文化／現代": "USA / global modern | cross-cultural / modern",
+ "胡琴族": "Huqin family",
  "豎持琴身，弓毛穿於兩弦間拉奏，左手按弦": "Hold the instrument vertically, put the bow hair between the two strings, and press the strings with your left hand.",
- "豬膀胱提琴": "Bladder fiddle"
+ "豬膀胱提琴": "Bladder fiddle",
+ "高胡": "Gaohu"
 }

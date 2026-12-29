@@ -36,6 +36,8 @@ One more thing: the higher and the louder you sing, the more readily the neck an
 
 **A bumper.** A bumper is not for driving, it is for when you hit something. The false vocal folds are the same: they exist for "in case", not for going forward as usual. If you hit the bumper every time you press the accelerator, the car still moves, but the fuel consumption, the noises and the undercarriage are all wrong.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch22-s04.webp" alt="How the False Vocal Folds Work: A Defence Mechanism That Protects the True Vocal Folds and Makes Special Timbres — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **A guard at the door.** The guard's job is to stop people, not to open the door for you. The more nervous and watchful you are, the more he thinks there is something to stop. The moment you go into "ready to fight", the larynx sends out a guard and shuts the door halfway.
 
 **Drawing a curtain in front of the microphone.** Clamp the false vocal folds and you have hung a thick cloth in front of the mic. The sound still gets out, but the high frequencies are eaten first, and it sounds muffled, distant, with no edge. Back to the mechanism: what gets eaten is the high-frequency overtones, not the total volume.

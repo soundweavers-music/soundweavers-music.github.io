@@ -28,16 +28,24 @@ youtube_ids: 0rGgDXzpL2g khs25QjATYg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gaohu-history.webp" alt="高胡——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 高胡由二胡發展而來，1920年代由音樂家兼作曲家呂文成（1898–1981）創製，用於廣東音樂與粵劇，成為廣東音樂及粵劇樂團領奏樂器。原為僅見於廣東音樂的地域性樂器，後以不同形式納入現代大型中國樂團弦樂組，與二胡、中胡、板胡、大提琴、低音提琴並用。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gaohu-timbre.webp" alt="高胡——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 高胡以弓擦弦發聲，音色較二胡明亮而輕，定弦高四度，為G4與D5。共鳴箱較小，前口蒙蟒蛇皮，整體音量偏小；傳統演奏以雙膝夾持共鳴箱，不同於多數胡琴置於左大腿。它在廣東音樂與粵劇中領奏，現代大型中國管弦樂團中屬弦樂群。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gaohu-material.webp" alt="高胡——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 高胡的發聲部件為兩條弦，共鳴箱前口蒙以蟒蛇皮。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gaohu-technique.webp" alt="高胡——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傳統高胡演奏時將音箱夾在兩膝之間，現代中國樂團中也可像二胡一樣置於腿上。樂器有兩弦，通常調高四度至G4與D5；發聲以弓擦弦，音箱前端蒙蟒蛇皮。初學可先固定持琴位置與調音，再練習兩弦的基本擦奏，掌握其較二胡明亮、輕盈且音量偏小的音色。

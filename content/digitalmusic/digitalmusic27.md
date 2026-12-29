@@ -10,6 +10,8 @@
 
 母帶後期（Mastering）是音樂製作流程中最後一道工序，也是從「混音成品」到「發行格式」之間最重要的一層把關。如果說混音是在微觀層面調整每一件樂器的平衡與質感，那麼母帶就是在宏觀層面確保整首歌曲在各種播放環境下都能呈現一致、專業的聲音。本堂課將深入剖析母帶後期的核心觀念、Master Bus（主軌）的處理邏輯，以及你該如何一步步建立自己的母帶工作流程。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch27-s01.webp" alt="母帶後期 (Mastering) 觀念：Master Bus 處理邏輯－課程總覽（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 什麼是母帶後期？
@@ -308,5 +310,7 @@
 - [Wikipedia：Mastering (audio)](https://en.wikipedia.org/wiki/Mastering_(audio)) —— 支撐第一、二節母帶後期的定義與從類比母帶到數位母帶的演變。
 - [Wikipedia：LUFS](https://en.wikipedia.org/wiki/LUFS) —— 支撐第二、三節依發行平台設定目標響度與 Master Bus 最終限縮的依據。
 - [Wikipedia：Loudness war](https://en.wikipedia.org/wiki/Loudness_war) —— 支撐響度競爭與母帶過度壓縮之間的取捨。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch27-s12.webp" alt="母帶後期 (Mastering) 觀念：Master Bus 處理邏輯－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

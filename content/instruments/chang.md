@@ -28,15 +28,23 @@ Chang 是波斯角形豎琴，屬弦鳴樂器，Hornbostel–Sachs 編號 322.12
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chang-history.webp" alt="箏——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Chang 為波斯豎琴，約公元前4000年見於波斯繪畫與牆面藝術，早期為拱形豎琴，公元前1900年代初轉為角形豎琴。約公元前300年至公元1年間，形制由手持變為大型立琴，薩珊宮廷喜愛使其流行，末期改為輕巧，便於攜帶，成為伊斯蘭伊朗主要豎琴。其名亦見於中國方響、烏茲別克擊弦揚琴，並為緬甸豎琴名稱語源，亦見於奧斯曼帝國，至19世紀後從土耳其民間音樂消失。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/chang-timbre.webp" alt="箏——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 箏的音色清亮透徹，具有典型的東方弦樂韻味。高音區明亮清脆，具有穿透力，中音區溫潤飽滿，低音區沉厚有力。其音域寬廣，可跨越三個八度以上。箏的共鳴主要通過木製共鳴箱產生，音色因琴弦材質與張力而異。傳統絲弦音色柔和優雅，現代尼龍弦則更明亮堅實。相比古琴的內斂蒼涼，箏音更外向華麗；對比鋼琴的剛硬機械感，箏音更具人文溫度。其獨特的滑音、按弦等技巧賦予箏豐富的表現力，音響既能獨立成章，亦能與其他樂器完美融合。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chang-material.webp" alt="箏——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 波斯豎琴 Chang 屬弦鳴樂器，Hornbostel–Sachs 編號 322.12。古代琴身多含山羊皮或綿羊皮，部分形制以羊皮或山羊皮輔助共鳴；發聲弦材以羊腸與扭絞山羊毛為主，亦有使用尼龍者。現代則見以特製弦或馬尾。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/chang-technique.webp" alt="箏——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以右手指甲或指套撥片彈弦發聲，左手按壓琴弦，用以做出滑音、顫音與其他裝飾，偶爾也使用其他撥弦技巧。其演奏方式與其他波斯樂器不同，初學者需先掌握左右手分工，再練習按弦力度與裝飾音；因技巧不易上手，學習人數較少。此樂器屬弦鳴，Hornbostel–Sachs 編號 322.12，見於波斯、土耳其、喬治亞等地區。

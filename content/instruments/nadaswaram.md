@@ -28,16 +28,24 @@ youtube_ids: 509NqwF7I30 6PvWIMRqAL0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nadaswaram-history.webp" alt="印度納達斯瓦拉姆管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 納達斯瓦拉姆源自泰米爾納德邦，屬雙簧氣鳴樂器。約五世紀《西拉巴提伽拉姆》提及 vangiyam，結構與今制相符；十五世紀中葉與十六世紀三十年代碑文作 nagaswaram 或 nakaswaram；十七世紀《帕達桑格拉哈姆》亦提 nagaswaram。其後在印度南部及斯里蘭卡北部與東部使用，並隨泰米爾僑民流傳。今制為七孔、雙簧、錐形管與喇叭口構造，常成對演奏，並以塔維爾鼓伴奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nadaswaram-timbre.webp" alt="印度納達斯瓦拉姆管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 納達斯瓦拉姆管為雙簧氣鳴樂器，Hornbostel–Sachs編號422.112.2。圓錐管身向下端漸寬，下端有大型喇叭口，發聲強而有力，屬非銅管原聲樂器中音量極大者。音域約兩個半八度，指法與印度巴蘇里笛相近；半音與四分之一音靠調整吹入氣流的壓力與強度產生。管身下方另有五個附加孔，可用蠟封閉以改變音色。與北印度舍赫奈管相比，它較長，採雙簧而非四簧。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nadaswaram-material.webp" alt="印度納達斯瓦拉姆管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 印度納達斯瓦拉姆管為氣鳴雙簧樂器，傳統管身取用阿恰樹木，現亦見竹、檀香木、銅、黃銅、黑檀與象牙；木製者以老木為佳，偶用拆自舊屋之木料。簧片以乾草製成，頂端金屬座與小金屬管承載吹口，下端喇叭口為木製或金屬。另附象牙或角針清理簧片，管底五孔可以蠟封堵以調整音色。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nadaswaram-technique.webp" alt="印度納達斯瓦拉姆管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

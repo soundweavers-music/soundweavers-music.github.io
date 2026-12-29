@@ -142,6 +142,9 @@ Going further up: six sharps is F♯ major; six flats is G♭ major. They use th
 **Try it** — click and it plays right in the browser; nothing to install:
 
 <div class="cw" data-cw="circle" data-json='{}'></div>
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch20-s01.webp" alt="Key Signatures and the Circle of Fifths — Changing Keys Without Accidentals — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 21: The Three Faces of Minor — Natural, Harmonic, Melodic
 
 Major has only one formula; minor has three. This is not music theorists making trouble for its own sake. The three formulas each solve a different problem—and you will hear them take turns in different kinds of music.
@@ -253,6 +256,8 @@ So when you see a French horn part written as C in a score, don't assume it's pl
 2. Transpose one of their choruses +2 (up a whole tone), and sing it. You'll find that the same melody, in a different range, feels completely different in your body.
 3. Write down that song's progression using degrees (I–V–vi–IV) rather than chord names.
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch22-s01.webp" alt="Relative Keys, Parallel Keys, and Transposition — Same Home, Different Door Numbers — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Chapter 23: Modes, the Pentatonic Scale, and the Blues — Two Ways Out of Major and Minor
 
 So far, our world has only two colors: major and minor. But music certainly has more than two. This chapter opens two doors: one leads to **modes** (the same set of notes, different homes), and one leads to **the pentatonic scale and the blues** (simply delete a few notes).
@@ -312,3 +317,6 @@ When you improvise in Dorian, your ear treats D as home, and the chords match Do
 1. On the keyboard, play only white keys, but start on a different note each time; play each of the seven modes once. Notice which one feels most uncomfortable (usually Locrian).
 2. Improvise for 8 bars in D Dorian over a two-chord loop of Dm7–G7.
 3. Play a passage in A minor pentatonic, then add E♭ and listen to how that note "sticks" inside it.
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch23-s01.webp" alt="Modes, the Pentatonic Scale, and the Blues — Two Ways Out of Major and Minor — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

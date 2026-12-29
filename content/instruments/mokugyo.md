@@ -28,16 +28,24 @@ youtube_ids: uDJSxzygPE8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mokugyo-history.webp" alt="木魚——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木魚起源於佛教犍槌，傳入中國後與魚文化融合，形成後世所見形制；佛教中「木魚」一詞最早見於唐代王懷海《禪門規式》。其使用由中國向韓國、日本、越南等大乘佛教地區擴展，並出現不同名稱與形制：韓國以手持的moktak與懸掛的mogeo區分，日本稱mokugyo，越南稱mõ。早期有龍魚形制，後漸演變為現代常見圓形木魚；近代除木製外亦見複合塑膠，並發展出簡化形式。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mokugyo-timbre.webp" alt="木魚——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木魚以鼓棍或小木鎚敲擊外側共鳴區，聲音由空心木腔共振產生，再經音孔向外傳散。其音高依尺寸變化，體積越大音高越低；成套時按大小排列高低音。內部空腔大小、材質與槌頭包覆層亦影響共鳴，包橡膠槌頭可得到較悶但清晰的音。與同族樂器相比，傳統木魚多為圓球或魚形空心體，不同於方型小木箱式木塊；與金屬缽相比，則以木製腔體發聲，而非金屬體鳴。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mokugyo-material.webp" alt="木魚——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身與發聲體主要為木製，現代亦見複合塑膠材質。器身中空，外側有脊，一側開音孔，另一側有長扁邊，便於手持或固定。敲擊時使用鼓棍或小木鎚，槌頭常包橡膠，以產生較柔和而清楚的聲音。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mokugyo-technique.webp" alt="木魚——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時可將木魚置於厚軟墊上，或以其扁長外邊手持、固定在支撐架。發聲以鼓棍或小木鎚敲擊外側共鳴區；槌頭常包橡膠，使聲音較悶而清楚。體積越大音高越低，初學宜先固定樂器，再練習穩定敲擊共鳴區，避免直接敲在硬面造成雜音或損傷。

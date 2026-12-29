@@ -28,15 +28,23 @@ youtube_ids: KFbTz5qAaFs 3C6Z9T8KN0k
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/thunder-sheet-history.webp" alt="雷鳴板——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1709年英國劇作家約翰·丹尼斯為悲劇《阿庇烏斯與維吉尼亞》在倫敦德魯里巷皇家劇院設計雷鳴板，以金屬片震動模擬劇場雷聲；其後被同劇院其他劇目採用，丹尼斯抱怨「偷走我的雷聲」。此前劇場已有「雷聲槽」等滾球敲木條裝置，雷鳴板出現後與這些裝置並存。發展上，早期曾將金屬球置於大鼓鼓腔內，或將金屬片置於鼓皮上間接震動；現代多將長約2至3公尺的金屬片垂直懸於鑼架，以鑼棍敲擊或前後翻動發聲，並進入交響樂團與歌劇配器。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/thunder-sheet-timbre.webp" alt="雷鳴板——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雷鳴板的音色具有明亮而尖銳的特點，帶有強烈的金屬質感。其音域範圍寬廣，可產生高頻的刺耳聲響，亦能發出低沉的隆隆聲，取決於敲擊或搖晃的力度與方式。由於是薄金屬板體，共鳴方式獨特，能產生持久且不斷變化的振盪音，具有明顯的衰減特性。與銅鈸相比，雷鳴板的聲音更為渾厚壯闊，更接近真實雷聲的效果；與鐵琴等音高明確的打擊樂器相異，其音高較為模糊。雷鳴板的音響具有戲劇性與表現力，常用於製造音效，能營造出氣勢磅礡的音樂意象。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/thunder-sheet-material.webp" alt="雷鳴板——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雷鳴板（Thunder sheet）為敲擊樂器，屬體鳴，Hornbostel–Sachs 編號 152+153。發聲體為薄金屬片，可由廢金屬片製成，亦見於部分鈸製造商製品；片越薄、越大，聲音越響。現行常見一張金屬片垂直懸於鑼架，長於 2 至 3 公尺，可利用鑼棍敲打，或由敲擊樂手將鐵片前後翻動。早期形式曾以金屬球置於大鼓鼓腔內，或將金屬片置於大鼓一面鼓皮上，靠另一面鼓皮震動間接發聲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/thunder-sheet-technique.webp" alt="雷鳴板——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雷鳴板屬體鳴樂器，發聲靠金屬片震動。演奏方式包括搖動金屬片使其震動，或以槌敲擊。若置於鼓上，可敲擊另一面鼓皮使金屬片間接震動。現代常見將金屬片垂直懸於鑼架，用鑼棍敲打，或由敲擊樂手前後翻動。初學要點：先緩慢搖動數秒，再快速搖動，使金屬片進入發聲狀態；金屬片越薄越大，聲音越響。

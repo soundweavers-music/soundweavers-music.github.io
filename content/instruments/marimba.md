@@ -28,16 +28,24 @@ youtube_ids: 3v7QC6Bl_7E NIuZ4aLXzbk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimba-history.webp" alt="馬林巴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬林巴的早期形態見於撒哈拉以南非洲，與安哥拉、剛果民主共和國樂器相近。十六世紀隨非洲人傳入美洲，1545年墨西哥恰帕斯已有文獻，1680年瓜地馬拉亦見記錄。1892年科拉松·德·赫蘇斯·博拉斯·莫雷諾加入半音排，形成雙排馬林巴；哥倫比亞、厄瓜多太平洋岸保留非洲裔傳統，後經美國廠商改用金屬共鳴管，進入管弦樂與獨奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimba-timbre.webp" alt="馬林巴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 馬林巴以琴槌敲擊木條發聲，每條木條下方的共鳴管放大特定泛音。其音域較木琴低，音條通常按半音排列，如鋼琴鍵。作為體鳴樂器，聲音由木條振動產生，並經共鳴管修飾；音量控制細節未見記載。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/marimba-material.webp" alt="馬林巴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 馬林巴的發聲體為木製音條，傳統文獻提到紅木條，瓜地馬拉雙排琴則以霍米戈木製成。共鳴部件早期或傳統使用葫蘆，後有木製共鳴箱；現代管弦樂版本改用金屬共鳴管，並以金屬圓盤調音。文獻提到琴身與支架有木製構件；早期墨西哥文獻還以繩索穿連音條、樹脂黏合，並使用蛇響；敲擊工具為小棒，槌頭塗黑蠟。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/marimba-technique.webp" alt="馬林巴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者面對半音排列的木條，以琴槌敲擊木條發聲，下方共鳴管會放大特定泛音。傳統文獻提到兩根小槌，一手一根；現代則有四槌握法，可同時奏出和弦。初學可先認識音條排列與共鳴管位置，以單槌敲擊基本音高，再練習多槌握持與和弦。

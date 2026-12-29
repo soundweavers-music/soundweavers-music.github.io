@@ -24,16 +24,24 @@ youtube_ids: q5trNs7M3MU 1ayq6oS16jw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/veena-history.webp" alt="維納琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 梵語「維納」原為印度次大陸撥弦樂器泛稱，見於《梨俱吠陀》等文獻。早期形象多近拱形豎琴，笈多時期錢幣與石窟浮雕已見演奏者。約六世紀後，薩拉斯瓦蒂女神像多持齊特琴式維納，後分化出北印度魯德拉維納琴與南印度薩拉斯瓦蒂維納琴；前者現代多被西塔琴取代，後者仍用於卡納提克古典音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/veena-timbre.webp" alt="維納琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 維納琴為印度次大陸弦鳴樂器，發聲靠撥弦與共鳴。北印魯德拉維納琴有兩個大葫蘆共鳴器，南印薩拉斯瓦蒂維納琴以梨形木體取代下葫蘆；兩者皆四條旋律弦、三條持續音弦、二十四品，可奏出三個八度。右手以撥片彈旋律弦，小指掃持續音弦，左手按品並可止住共鳴弦，借此控制餘音與音色。長而中空的琴頸便於滑音與連奏；無品維納琴則以玻璃滑弦，近似人聲哼鳴。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/veena-material.webp" alt="維納琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 維納琴為印度次大陸的弦鳴樂器，發聲體為弦。傳統琴身以特殊木材製成並掏空；北印度魯德拉維納琴兩端有大型葫蘆共鳴器，南印度薩拉斯瓦蒂維納琴以梨形木製琴身取代下方葫蘆。現代設計可用玻璃纖維或其他材料取代掏空木材與葫蘆。弦有金屬弦，旋律弦與持續音弦共七根；撥弦用金屬線製的撥片，無品維納琴以卵形或圓形玻璃按弦。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/veena-technique.webp" alt="維納琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 持琴依形制不同：北印度魯德拉維納斜置，一葫蘆放膝上、另一放肩上；南印度薩拉斯瓦蒂維納約四十五度橫置，小葫蘆靠左大腿。發聲時右手戴金屬撥片，以食指、中指向內撥主弦，小指向外撥副弦；左手按品或移動。初學先固定持琴角度，再練右手撥弦與左手按品配合，最後加入主弦旋律與副弦持續音。

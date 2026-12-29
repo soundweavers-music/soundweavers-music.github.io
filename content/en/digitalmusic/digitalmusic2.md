@@ -129,10 +129,17 @@ In short: **foam absorbs sound, it does not block it.** Cover the door in egg-cr
 
 ![Absorption and soundproofing: two completely different things](/assets/digitalmusic/en/cmp-treat-vs-isolate.svg)
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s06.webp" alt="Acoustic Foundations: Standing Waves, Comb Filtering and Room Treatment — Practice assignment (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ## Conclusion: make peace with your room
 
 After this lesson you may look at your room and sigh, thinking there is far too much to fix. Don't worry. Even the best studio in the world, costing millions, has no "perfect space"; they just keep the flaws inside the range the human ear accepts.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s07.webp" alt="Acoustic Foundations: Standing Waves, Comb Filtering and Room Treatment — Conclusion:make peace with your room (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 As a home recordist, your great advantage is flexibility. Try moving the desk to get out of the low-frequency dead zone at the centre of the room; pull the mic away from the desktop when recording to reduce comb filtering; or, for vocals, move the mic in front of an open wardrobe and let the clothes absorb.
 
 When you can hear the boom of a standing wave, and tell apart the metallic thinness of comb filtering, you already have a mixing engineer's ears. Next lesson we open the software and formally enter the world of the digital audio workstation (DAW): how to set up a project correctly and lay the firmest foundation for your first piece. See you then.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch02-s08.webp" alt="Acoustic Foundations: Standing Waves, Comb Filtering and Room Treatment — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

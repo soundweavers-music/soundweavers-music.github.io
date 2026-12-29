@@ -28,15 +28,23 @@ Cümbüş（坎布什琴）是土耳其弦鳴樂器，最初作為較廉價的�
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cumbus-history.webp" alt="坎布什琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 坎布什琴為土耳其弦鳴樂器，1930年由Zeynel Abidin Cümbüş開發，仿烏德琴但易於合奏聽見。名稱源自土耳其語「狂歡」。1934年姓氏法令後，他採用樂器名為姓。土耳其獨立戰爭後，他轉製樂器，向阿塔圖克展示便宜、易攜、耐損、可換琴頸演奏東方阿拉圖爾卡與西方阿拉弗蘭加音樂的樂器。其後成為貧民與亞美尼亞、猶太、庫德、羅姆等族群民間樂器，遭古典音樂家排斥；1960年代使用衰退，僅羅姆職業樂手因婚禮派對音量採用。1990年代中期民間音樂復興後，又進入土耳其搖滾與電子音樂。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cumbus-timbre.webp" alt="坎布什琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 坎布什琴音色明亮而富有穿透力，具有獨特的金屬質感和清脆的音響特徵。其皮膚音板與旋壓鋁製共鳴盆的結合，賦予樂器明晰的音質，在樂隊中能清晰可聞。音域主要集中在中高音區，音符清脆而富彈性。由於採用皮膚音板設計，共鳴方式兼具民族樂器的溫暖感與現代樂器的投射力。相較於烏德琴的厚重與柔和，坎布什琴更具亮度與穿透性；而與美式五弦琴相比，其音色更富東方特質，帶有土耳其民族音樂的獨特風采，具有既傳統又富現代感的音響效果。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cumbus-material.webp" alt="坎布什琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坎布什琴外形近似美國班卓琴，標準型以旋壓鋁合金製共鳴碗，配皮膜共鳴板；另有木製共鳴碗型，音色較不尖亮。琴頸可調，以螺絲調整角度；標準型無品，吉他、曼陀林與烏克麗麗型有指板，但指板材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cumbus-technique.webp" alt="坎布什琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴抱於懷中或放在膝上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

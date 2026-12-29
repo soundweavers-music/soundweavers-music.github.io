@@ -28,16 +28,24 @@ youtube_ids: -UnCKUE3I-U s6E5f_KnlS0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-family-history.webp" alt="提琴族——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 提琴族於十六世紀在義大利發展，舊稱臂式提琴（viole da braccio），以別於維奧爾琴族；名稱源自中世紀拉丁語 vitula（弦樂器）。其可能部分源自臂式里拉琴與拜占庭里拉琴。文藝復興時期，琴弓漸成近似現代直形弓，工匠也接受葫蘆形外觀。古典主義時期確立小提琴主導，四種提琴標準化，形成管弦樂團與弦樂四重奏。大提琴由低音小提琴發展，低音提琴起源有爭議，但歷史上居最低聲部；十九世紀出現八度低音提琴。近代由歐洲傳入東亞，中文「提琴」主要指此族，傳入中國後變化較大，演變為胡琴。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-family-timbre.webp" alt="提琴族——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 提琴族為木製弓弦樂器，以琴弓摩擦弦發聲，也可用手指撥奏。各器音域重疊，音色差異主要來自尺寸與音域：小提琴與中提琴夾於頜下，小提琴 G3至E7，可達A7；中提琴 C3至A6，比小提琴低五度。大提琴坐於膝間，C2至A5，比中提琴低八度。低音提琴站立或坐凳，E1至C5，可加機械延伸或五弦至C1/B0，比大提琴低六度、八度或九度。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-family-material.webp" alt="提琴族——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 提琴族為木製弓弦樂器，發聲體為四根張弦。琴身面板多用雲杉，邊緣較薄、中央較厚；背板多為楓木，部分巴洛克樂器使用楊木或柳木。琴頸、琴橋與側板為楓木，琴枕常為烏木。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-family-technique.webp" alt="提琴族——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 提琴族為弦鳴樂器，基本操作是先以一手持琴杆、另一手持琴弓，琴身通常張四根弦，以弓拉奏為主，也可用手指撥奏。小提琴與中提琴置於下巴下演奏；大提琴採坐姿，琴身夾於兩膝之間；低音提琴則站立或坐凳演奏。初學時可依此順序確認持姿、握弓與拉弦或撥弦。

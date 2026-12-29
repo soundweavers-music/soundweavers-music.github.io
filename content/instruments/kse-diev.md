@@ -28,16 +28,24 @@ youtube_ids: 3lTfcBvwIkI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kse-diev-history.webp" alt="克塞迪耶夫——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 聯合國協助柬埔寨評估文化資產時，克塞迪耶夫被視為最古老樂器。其最早圖像見於七世紀三波坡雷古，後見於十二或十三世紀巴戎寺浮雕，並在吳哥王朝宮廷演奏。一九七〇年代紅色高棉時期，演奏者極少倖存，樂器近乎消失。Sok Duch 自一九七九年起授徒，使新演奏者增加；現代音樂競爭仍使傳統曲目面臨挑戰。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kse-diev-timbre.webp" alt="克塞迪耶夫——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 其音色來自單根銅或黃銅弦與葫蘆共鳴器；定弦為低音，常見十二音音域。演奏者以第四指套管狀撥片彈弦，第一指在共鳴器附近壓放弦以控制音之起落、滑音與尾音；開合共鳴器與胸部接觸可調整泛音。同族 kse muoy 底部多一葫蘆，共鳴器數量不同。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kse-diev-material.webp" alt="克塞迪耶夫——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 克塞迪耶夫為柬埔寨棒狀齊特琴，發聲體為一根銅或黃銅弦；共鳴器為葫蘆，以尼龍繩固定於琴棒，另一端開口。尼龍繩同時形成弦圈，使弦貼近琴棒。演奏用銅或塑膠製管狀撥片。另種 kse muoy 在底部增加一個葫蘆。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kse-diev-technique.webp" alt="克塞迪耶夫——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將葫蘆共鳴器開口端貼住胸口，以套在第四指的銅或塑膠管狀撥片撥銅弦。第一指在葫蘆附近按弦，上下移動並施壓、放壓，使音發出、彎音或控制尾音。左手開合共鳴器與胸口的貼合，可調整泛音。初學先練貼合、撥弦、按壓與開合的順序。

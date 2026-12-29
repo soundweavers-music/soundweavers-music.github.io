@@ -126,6 +126,8 @@ CPU 就像是廚房裡的主廚，決定了處理資料的速度。主廚動作�
 
 這堂課的重點不是買什麼，而是認清你手上已經有什麼。請花半小時盤點你的工作空間：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch01-s07.webp" alt="打造個人錄音室：硬體與環境配置指南－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 走到房間中央用力拍一下手，聽有沒有「啪——叮——」的金屬殘響；換到牆角再拍一次，比較兩處的低頻與回音。
 2. 把訊號鏈巡一遍：電腦、錄音介面、麥克風、耳機。確認麥克風線是 XLR，電容式麥克風要打開介面上的 +48V，動圈式則不需要。
 3. 把藍牙耳機收起來，改用有線的封閉式耳機插在錄音介面上，感受延遲是否改善。
@@ -165,3 +167,5 @@ CPU 就像是廚房裡的主廚，決定了處理資料的速度。主廚動作�
 - Audio-Technica，*AT2020* 官方產品頁：https://www.audio-technica.com/en-us/at2020
 - Sony，*MDR-7506* 官方產品頁：https://www.sony.com/electronics/headband-headphones/mdr-7506
 - Audio-Technica，*ATH-M50x* 官方產品頁：https://www.audio-technica.com/en-us/ath-m50x
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch01-s09.webp" alt="打造個人錄音室：硬體與環境配置指南－參考來源（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

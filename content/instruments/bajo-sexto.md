@@ -28,16 +28,24 @@ youtube_ids: _d_I7ZGv3fc YcwUMzt83D8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bajo-sexto-history.webp" alt="低音六弦琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 Bajo sexto 屬弦鳴樂器，歷史文獻有限，起源帶有歐洲影響。十九世紀中後期，德國音樂商店連鎖在墨西哥設點，移民帶來的風琴與華爾茲、波卡舞樂被當地吸收；風琴與 Bajo sexto 二重奏成為北派音樂的重要形式。十七、十八世紀墨西哥工匠已造多組雙弦樂器，十九世紀中南部製造興盛，十九世紀末北傳，用於婚禮與贈禮舞會。1930年代合奏音樂興起，1940年代末加入低音提琴，1950年代加入鼓，使其轉為和聲與旋律角色。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bajo-sexto-timbre.webp" alt="低音六弦琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 低音六弦琴屬弦鳴樂器，以十二條弦成六組雙弦發聲，音域較一般吉他低八度；讀高音譜號時實際音高再低兩個八度，中央C發為C2。舊式低音角色多用手指撥弦，現代和弦與旋律奏法常用撥片，音量與發聲方式可由此改變。琴身較深、琴頸較短、弦較粗，低頻共鳴不如理想，部分樂器在音孔內裝拾音器以放大低音。與同族吉他相比，它以雙弦配置發聲且音高更低；與Bajo quinto相比，則保留最低弦組。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bajo-sexto-material.webp" alt="低音六弦琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限，材質尚待補充。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bajo-sexto-technique.webp" alt="低音六弦琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏方式與吉他相近：左手在指板按弦改變音高，右手以手指或撥片撥弦、刷弦。傳統擔任低音時多用手指撥弦，現代和弦與旋律風格常用撥片。初學可先熟悉六組雙弦的按弦位置，並依傳統調音練習：低三組以高八度雙弦配置，高三組以同度雙弦配置；再從簡單撥弦與刷弦開始，逐步加入旋律線。

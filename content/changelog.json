@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "title": "教學段落與樂器條目補上 3,633 張 Muse.ai 水彩插圖",
+      "lead": "套用悠然（Ji 的 Muse）2026-12-29 交付的兩批水彩補圖：8 套課程 605 個小節的段落插圖，以及 757 件樂器各 4 個段落的補圖，共 3,633 張 webp 原檔。中文與英文課程共用同一批圖，樂器英文頁的 alt 也同步翻譯；補圖不覆蓋也不刪除原有 SVG 與精確圖表。",
+      "groups": [
+        {
+          "kind": "課程與樂器百科",
+          "points": [
+            "課程段落圖 605 張：依 image_map.csv 的章節、小節序號與標題，插在 8 套課程（DAW 217、vocal 91、guitar 78、digitalmusic 68、ukulele 47、theory 36、songwriting 36、mandolin 32）的「小節第一段之後」；中文與英文課程各插入 605 張，英文 alt 譯為英文章名＋小節名",
+            "樂器條目圖 3,028 張：757 件樂器 × 歷史背景／音色描述／樂器材質／教學與演奏，各 4 張，插在對應段落標題下方、段落文字之前；英文樂器頁 alt 譯為英文樂器名＋段落名（3,028 條）",
+            "圖片原檔不重新壓縮、不改檔名：課程圖放在 assets/vocal、assets/digitalmusic、assets/guitar、assets/ukulele、assets/mandolin/img、assets/songwriting、assets/theory、assets/daw-course（檔名 course-chNN-sSS.webp）；樂器圖放在 assets/instruments（檔名 slug-history/timbre/material/technique.webp）",
+            "顯示：figure.paragraph-fig 響應式寬度 100%、保持 4:3 比例，所有圖 loading=\"lazy\"、decoding=\"async\" 並附 width/height；沿用站上圓角、邊框與陰影樣式，手機版不超出視窗",
+            "英文版補圖對齊：104 個「延伸查證」、9 個「給你的練習作業」、1 個「本章主要查證來源」與 1 個「25-5 畢業總驗收檢核表」小節在英文版原稿中沒有對應標題，已改插在前一節結尾或章末，仍保留英文 alt 與正確章節位置",
+            "抽查驗證：每套課程抽 3 章（中英文、桌面 1280px＋手機 390px）共 96 頁，加上樂器四類代表（accordion、acoustic-guitar、djembe、piano，中英文共 16 頁），合計 112 頁面／視窗檢查，Chrome 與 Edge 皆全部通過（圖片實際載入、lazy、寬高、alt、中文小節標題對位、不超出視窗）"
+          ]
+        },
+        {
+          "kind": "網站",
+          "points": [
+            "新增 scripts/apply_muse_watercolor_images.py（可重複執行的套圖腳本，含 --dry-run）與 scripts/check_muse_images.py（多引擎抽查）",
+            "英文樂器頁 translation dictionary 補 3,028 條水彩圖 alt 翻譯；全站建置與英文頁檢查 0 條未翻譯"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "DAW 進階合成器、日文介面、手機觸控與 41 堂課程改版",
       "lead": "新增模組化調變矩陣、顆粒合成與 16 諧波波表編輯器的進階合成器，加入完整日文介面（3,758 條字典）與手機／平板觸控版面；DAW 操作課由 35 堂擴充到 41 堂，新增六堂與示範影片並更新既有章節內容。",

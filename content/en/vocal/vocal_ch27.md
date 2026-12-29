@@ -34,6 +34,8 @@ One thing the research states plainly: singing high notes thick and powerful is 
 
 **A horn.** The same small speaker driver in a box with no horn sounds muffled and scattered; add the horn and the sound gathers in one direction and seems much bigger. Where the analogy breaks: a horn is a passive shape, while the pharynx is a shape muscles make. You cannot "push the sound into the horn"; you can only narrow the horn and let the sound change itself.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch27-s04.webp" alt="Strong Mix in Practice: High Notes with Punch and Weight — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Pinching a hose.** Squash the end of a hose halfway and the jet travels further. The amount of water has not changed; the shape of the outlet has. Narrowing the pharynx is that squeeze: a smaller outlet, a faster jet.
 
 **Accelerator and steering wheel.** Punch is not gripping the wheel harder, it is pressing the accelerator steadily. Grip the wheel to death and the car only drifts; lock the throat and the sound only tightens.

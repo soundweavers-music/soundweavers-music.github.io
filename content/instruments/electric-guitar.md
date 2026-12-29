@@ -28,16 +28,24 @@ youtube_ids: hKEcLUZ8xV8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/electric-guitar-history.webp" alt="電吉他——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 二十世紀初已有放大弦振動實驗；大樂隊時代使吉他手需要擴音。1931年George Beauchamp與Paul Barth設計鋁製「Frying Pan」，1932年由Ro-Pat-In公司量產。1930年代Rickenbacker、Dobro、Gibson等相繼投入，並出現實心琴身與可站立演奏型號。1940年Les Paul製出實心琴原型，促成1952年Gibson Les Paul；1950至60年代電吉他成為流行音樂核心。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/electric-guitar-timbre.webp" alt="電吉他——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 電吉他需外接擴大機與喇叭才能達到一般演出音量；拾音器將弦振動轉為電信號，音色可經擴大機設定或琴身旋鈕改變，並加入殘響、失真與過載等效果。實心琴身無共鳴面板，主要依賴拾音器、擴大機與喇叭，較少原聲吉他放大時的狼音與不受控回授。六弦調音為E、A、D、G、B、E，另有七、八、十二弦配置；演奏可用推弦、顫音、點弦、滑音等改變音高與音色。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/electric-guitar-material.webp" alt="電吉他——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 電吉他琴身依設計而異：實心琴身以實木製成，常見硬木，表面塗聚酯或漆等硬質聚合物塗層，量產木材先經烘乾。另有以單片夾板貼木框、電木或鑄鋁製成的早期型號。拾音線圈以導線纏繞磁鐵。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/electric-guitar-technique.webp" alt="電吉他——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 持琴時可用背帶將琴掛於身上，站立演奏；發聲需先以拾音器把琴弦振動轉成電信號，再經擴大機與喇叭播出，並可用琴身旋鈕或擴大機設定調整音色。初學可先掌握六弦由低到高的 E、A、D、G、B、E 調音，練習節奏吉他彈和弦進行、重複段與節拍，或主音吉他彈旋律、填充與獨奏。若琴橋為彈簧鉸接式，可練習推弦與顫音；進階再嘗試點弦、擊弦、滑棒、音頻回饋等技巧。

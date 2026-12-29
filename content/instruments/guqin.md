@@ -28,16 +28,24 @@ youtube_ids: h0AAFhx3RmA 0KVmcb4YAgs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guqin-history.webp" alt="古琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古琴源自中國，屬弦鳴樂器，最早文獻記載見於《詩經》，約兩千五百年前已有出土實物。初為五弦，後定為七弦，並有十三徽標示音位。歷代由先秦弦歌、漢魏文人琴風，至唐宋明清流派與琴譜漸盛。二十世紀為與外來琴類區分而稱古琴，漢文化圈以外亦有琴社。2003年列入聯合國教科文組織非物質文化遺產，2006年列中國國家級名錄。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guqin-timbre.webp" alt="古琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 古琴為七弦彈撥弦鳴，發聲靠右手撥弦、左手按弦或點徽取音，分散音、泛音、按音。散音為空弦音，余音較長；泛音清越；按音可吟猱、走手音，並有擦弦音。音域約四個八度，最低約中央C下兩個八度，音量不大。不同於每弦下有可移動琴柱的箏；滑音近似大提琴撥奏、無品低音提琴或滑音吉他。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/guqin-material.webp" alt="古琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 古琴為弦鳴彈撥樂器，源自中國。春秋早期琴由整木斫成、髹黑漆，岳山嵌入琴體；出土七弦琴尾部為實木。後世有以鹿角灰、八寶灰髹漆，明代後期多瓦灰底。弦材見絲弦與鋼弦。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/guqin-technique.webp" alt="古琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 古琴通常置於專用琴桌，無桌時放在盤腿上；琴額向右，琴軫懸垂桌外。右手在岳山與一徽間撥弦，左手按弦取音。初學可先掌握三種發聲：散音是右手撥空弦、左手不動作；泛音是左手指正對徽位輕點琴弦、一觸即起，同時右手撥弦；按音是左手將弦按在琴面後由右手撥弦，並可揉弦或移向其他音位產生滑音。右手撥弦手指留適度指甲，左手不留指甲。

@@ -131,6 +131,11 @@ When you hear the difference with your own ears, you have taken the first step t
 
 Remember: in recording there is **no absolutely "correct" placement**. If a strange angle gets you the unique, dreamlike sound you had in your head, then it is correct.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch04-s07.webp" alt="Microphone Placement: Recording Vocals, Plosives and the Proximity Effect — Conclusion:there are no standards in the studio, only choices (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 The microphone is your brush, and your mouth, your distance, and your choice of placement are how you paint. Control the low end by adjusting distance, control sibilance with angle, protect the quality of the take with a pop filter. Once you have these details, recording stops being a dull procedure and becomes a sensory expedition full of invention.
 
 In the next lesson we look at the microphone's "brothers and sisters": recording acoustic instruments. If vocals already felt like a challenge, get ready for the airy, three-dimensional space of a recorded acoustic guitar. See you in Lesson 5.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch04-s08.webp" alt="Microphone Placement: Recording Vocals, Plosives and the Proximity Effect — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

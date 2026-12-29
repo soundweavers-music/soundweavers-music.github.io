@@ -36,6 +36,8 @@ As for breath support, there is no single correct action. Research on how differ
 
 **Salt in a pot of soup.** Salty enough from the first bowl and salty enough in the last, and the pot is ruined. The smarter way is to keep it light at the start, leave the tongue some room, and add at the end. The emotional line is the salt: you don't bring every section to full, you save full for the section that needs it.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch14-s04.webp" alt="Drawing the Emotional Line: Making Singing as Natural as Telling a Story (Basic Emotional Scoring and How to Allocate It Across Sections) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **The first climb of a rollercoaster.** The car creeps upward and you are bored, but that stretch is necessary: without it the drop later isn't a drop. If the first chorus is already at ten, the last chorus can only be ten, and the whole song becomes one flat high line.
 
 **Breathing is punctuation.** Move the comma in a sentence and the meaning changes ("I don't want to, you go" against "I don't want you to go"). Same words, completely different breath. Breathing is not only topping up oxygen: it phrases the line for you, and it buys the listener time. A quick stolen breath sounds rushed; a slow one sounds reluctant.
@@ -115,3 +117,5 @@ Next chapter is upkeep. The voice is a consumable: you have to know how to look 
 - **Sundberg, J., & Thalén, M. (2015).** Respiratory and Acoustical Differences Between Belt and Neutral Style of Singing. *Journal of Voice.* Belt and neutral style differ in breathing, sound pressure and formant strategy; they are not one setting with the volume turned up. [PMID 25819162](https://pubmed.ncbi.nlm.nih.gov/25819162/).
 - **McGlashan, J., Aaen, M., & White, A. (2023).** A mixed-method feasibility study of the use of the Complete Vocal Technique (CVT), a pedagogic method to improve the singing voice. *Pilot and Feasibility Studies.* The four CVT modes (neutral, curbing, overdrive, belting) and how workable they are for teaching. [PMID 37226281](https://pubmed.ncbi.nlm.nih.gov/37226281/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Breath support has no single correct posture; different singers reach the same projection with different torso strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch14-s07.webp" alt="Drawing the Emotional Line: Making Singing as Natural as Telling a Story (Basic Emotional Scoring and How to Allocate It Across Sections) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

@@ -30,15 +30,23 @@ Khomus 一詞在部分資料中也指吉爾吉斯的口簧琴；本站原 khomus
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/temir-komuz-history.webp" alt="鐵口琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鐵口琴是吉爾吉斯口簧琴，與三弦無品琉特琴庫姆孜在形制與結構上無直接關聯，名稱取自突厥樂器。最古老的庫姆孜類樂器可追溯至四世紀；相關阿塞拜疆戈普茲的考古線索約公元前六千年，一九六〇年代美國考古學家在伊朗阿塞拜疆發現描繪音樂家持類似樂器的黏土板。此類口簧琴亦見於雅庫特與圖瓦音樂，圖瓦稱霍穆斯，並由庫曼人傳入匈牙利。近代有吉爾吉斯國民藝人與二十名女孩在莫斯科大劇院合奏，亞歷山大·扎塔耶維奇曾將其樂曲記為兩或三聲部。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/temir-komuz-timbre.webp" alt="鐵口琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 鐵口琴的音色具有清脆而明亮的特質，帶有獨特的金屬質感。其音域相對狹窄，主要集中在中高音區，能發出清晰而穿透力強的聲音。演奏時，音色具有輕盈感，不如傳統木製口琴溫潤圓潤。鐵口琴的共鳴方式主要依靠口腔空間的變化來產生音高與音色變化，音響效果帶有適度的鼻腔共鳴。相比西方的玻璃琴或金屬樂器，其音色更具民族特色與柔和性；相比同族的弦樂科木茲，鐵口琴音色更加簡潔直接，缺乏弦樂的溫暖與厚度，卻擁有更加靈活的音樂表現力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/temir-komuz-material.webp" alt="鐵口琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 Temir komuz 為柯爾克孜族口簧琴，以鐵製成，常見全長約 100 至 200 毫米、寬約 2 至 7 毫米；音域隨尺寸而異，大約接近八度。它與三弦無品琉特琴庫姆孜在形制與結構上無關，名稱來自後者。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/temir-komuz-technique.webp" alt="鐵口琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

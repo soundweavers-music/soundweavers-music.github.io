@@ -28,16 +28,24 @@ youtube_ids: XFePC4vBWh0 8w7KJznei7I
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/crumhorn-history.webp" alt="彎管號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 彎管號主要用於文藝復興時期，十六世紀已在西班牙使用，普魯士宮廷樂隊抄本、1617年作品與1526年書信均見其蹤跡，亦有人建議在宗教聲樂中替代長號等。二十世紀六十年代以來，早期音樂復興使其重新被演奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/crumhorn-timbre.webp" alt="彎管號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 彎管號以風帽內的雙簧片發聲，吹氣通過風帽開口使簧片振動，音高由按孔開閉改變。其音色呈明顯嗡嗡感，較同族圓錐管的勞施派費與蕭姆安靜。音域通常為九度，實際演奏限於基音系列，因簧片不在口中，超吹困難。較大樂器可加孔、鍵與滑鍵向下延伸，並可以降低氣壓使音高下降四度；現代樂器加鍵可向上至十一度。可交叉指法奏半音，唯最低音上方小二度除外。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/crumhorn-material.webp" alt="彎管號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：彎管號的發聲體為雙簧片，裝於長形風帽內，管身開有指孔，末端向上彎曲。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/crumhorn-technique.webp" alt="彎管號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 彎管號的雙簧片裝在長風帽內，吹奏者不將簧片入口，而是由風帽上的槽吹氣發聲。初學先以手指開閉管身指孔，練習吹氣與基本指孔順序；因簧片不在口中，超吹困難，通常只使用基音系列。需要半音時可用交叉指法，但最低音上方小二度除外。

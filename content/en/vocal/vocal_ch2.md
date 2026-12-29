@@ -36,6 +36,8 @@ All three have something in common: they interfere with the inside from the outs
 
 **Accelerating with your toes.** The seat is too far back, so you tap the accelerator with your toes. The car moves, but your ankle aches and the pressure is unsteady. Pushing the chin out to sing high is that move: you think you are making up the distance, but the whole leg has gone crooked.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch02-s04.webp" alt="Body Awareness: Loosening the Chain of Tension in Neck, Shoulders and Jaw — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Wheel alignment.** The steering keeps pulling to one side. The wheel isn't broken; the four wheels are out of alignment. Ear, shoulder, hip and ankle stacked up is your alignment. With it right, you don't have to keep correcting on every high note.
 
 **A hose bent in half.** Lifting the shoulders is a hand folding the hose over. You haven't turned the water off, but it can't get through. Let go and the water goes by itself.
@@ -105,3 +107,5 @@ Next chapter takes on support. Relaxation on its own is not enough; the sound go
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and higher you sing, the more readily the neck and shoulder muscles join in; this is the most direct measurement behind "shrug compensation". [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Postural control strategies in lyric singers: standing steady is not one standard posture, it is each singer finding their own way to balance. [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Different singers use different trunk strategies to get the same support, so you don't have to lock yourself into one posture. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch02-s07.webp" alt="Body Awareness: Loosening the Chain of Tension in Neck, Shoulders and Jaw — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

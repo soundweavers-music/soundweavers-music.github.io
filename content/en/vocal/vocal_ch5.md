@@ -38,6 +38,8 @@ The key to posture is the axis. Head directly above the shoulders, shoulders sun
 
 **Three rooms and one door.** The three spaces are joined by one corridor, and the door is at the neck and the jaw. With the door half shut you can't hear anything from any of the rooms. What you do is not turn the speaker up; you go and open the door.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch05-s04.webp" alt="A Resonance Map of the Body: Releasing the Tension in Neck, Shoulders and Jaw (Posture and Relaxation for Singing) — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Driving by the dashboard.** "Put the sound forward", "aim it at the mask" — those instructions are like telling you to judge the engine by the noise it makes. A hand on the chest and a hand on the bridge of the nose are the dashboard. Where the vibration is, that is the reading.
 
 **Windows wide open, curtains still drawn.** A wide open mouth that still sounds muffled is exactly this picture. The real opening is behind the mouth, where you can't see it, so you have to judge by sound and by the feel of vibration.
@@ -107,3 +109,5 @@ Next chapter goes back to the source: how the vocal folds close, why air leaks, 
 - **Aura, M., Geneid, A., & Bjørkøy, K. (2022).** A Nasoendoscopic Study of "Head Resonance" and "Imposto" in Classical Singing. *Journal of Voice.* Endoscopic observation shows that "head resonance" corresponds to a change in vocal tract shape, not to sound being amplified inside the skull. [PMID 32513553](https://pubmed.ncbi.nlm.nih.gov/32513553/).
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* The singer's formant (a cluster of energy around 2.8–3.2 kHz) can be measured, and it is one source of brightness. [PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/).
 - **Peultier-Celli, L., Audouin, M., & Beyaert, C. (2022).** Postural Control in Lyric Singers. *Journal of Voice.* Lyric singers use different postural control strategies; the point is finding your own version of standing steady and still breathing. [PMID 32456837](https://pubmed.ncbi.nlm.nih.gov/32456837/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch05-s07.webp" alt="A Resonance Map of the Body: Releasing the Tension in Neck, Shoulders and Jaw (Posture and Relaxation for Singing) — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

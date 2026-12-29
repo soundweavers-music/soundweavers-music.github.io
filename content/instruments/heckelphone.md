@@ -28,16 +28,24 @@ youtube_ids: RcxLtk96ryo NmnKEgH3j5o
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/heckelphone-history.webp" alt="海克爾管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 海克爾管起源於德國，由威廉·海克爾及其子研發；其構想可追溯至1879年理察·瓦格納的建議，1904年問世。它屬雙簧樂器，音域較雙簧管低八度，用以填補大型管弦樂中雙簧管與低音管之間。早期由理察·史特勞斯在《莎樂美》等作品採用，後見於瓦雷茲、查維茲、柯普蘭與亨德密特的管弦樂及室內樂。至今仍屬稀少，約150支產製，並有延伸型號Lupophon可奏更低音。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/heckelphone-timbre.webp" alt="海克爾管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 海克爾管屬雙簧片氣鳴樂器，音色接近雙簧管，但因管徑較寬，聲音較厚重且具穿透力。其音域較雙簧管低一個八度，並可下探至A，約為A2至G5，讀譜採高音譜號而實際音高低八度。演奏時可換裝消音喇叭口，以減弱音量、適應小型合奏。與同族樂器相比，它介於雙簧管、英國管與巴松管之間，主要填補雙簧管群的低音區。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/heckelphone-material.webp" alt="海克爾管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 海克爾管主要採用高級木材製造，通常使用烏木或楓木製作管身，這些木材提供良好的音響特性與耐久性。雙簧片由蘆葦製成，能產生獨特的音色振動。樂器內部可能使用軟木進行密封處理。金屬配件包括音孔鍵盤系統使用黃銅或其他合金，精密設計確保音準與機械穩定性。外部可能有皮革護套保護。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/heckelphone-technique.webp" alt="海克爾管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 海克爾管屬氣鳴雙簧樂器，演奏時以吹管連接雙簧片與管身，簧片近似巴松管或大型英國管簧片。樂器約1.3公尺長，需以喇叭口下方短金屬腳棒支撐於地面。指法與雙簧管、英國管相同，按鍵排列參考巴松管；讀譜用高音譜號，實際發聲低一個八度。室內樂可換裝消音喇叭口。學習時需先熟悉雙簧片與吹管連接、腳棒支撐、雙簧管指法及高音譜號低八度讀譜。

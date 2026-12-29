@@ -28,16 +28,24 @@ youtube_ids: 1GHhfu1QbzA fVxWRA6b3Yg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/repinique-history.webp" alt="雷皮尼克鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雷皮尼克鼓源自巴西，是森巴文化中不可或缺的打擊樂器。其起源可追溯至巴西非洲裔社群與本地音樂傳統的融合，特別在里約熱內盧和聖保羅的嘉年華慶典中逐漸發展成熟。這種樂器結合了非洲鼓樂傳統與巴西森巴音樂的特色，經過數十年的演變而形成。隨著森巴文化在巴西各地的傳播，雷皮尼克鼓逐漸被納入打擊樂隊的編制中，在巴伊亞地區亦有當地變體稱為雷皮克鼓。其獨特的高音設計使其聲音能穿透龐大的打擊樂隊，成為不可替代的主奏樂器。時至今日，這種樂器已成為巴西嘉年華和森巴音樂的象徵，並在國際舞台上獲得認可。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/repinique-timbre.webp" alt="雷皮尼克鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雷皮尼克鼓為雙面膜鳴鼓，編號 211.212.11。它的調音很高，產生能穿透桑巴鼓組其他聲部的音色，並用作領奏與獨奏。筒身通常金屬製，尼龍鼓皮以金屬調音桿張緊；與巴西小鼓相比直徑較小、高度較高且無響弦。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/repinique-material.webp" alt="雷皮尼克鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 現代雷皮尼克鼓通常以金屬製成筒狀鼓身，兩面鼓皮多為尼龍，並以金屬調音桿張緊。早期在1950年代進入桑巴打擊樂時，則有木製鼓身搭配山羊皮自然鼓面的做法。演奏配件方面，常見木製鼓棒，亦有細薄塑膠軟棒。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/repinique-technique.webp" alt="雷皮尼克鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐或站，將鼓置於身前合適位置。將鼓穩定放置於地面或夾於雙腿之間。用手掌或鼓棒敲擊鼓面中心或邊緣，不同位置產生不同音色。敲擊力度影響音量大小。以敲擊方式發聲，注意敲擊位置和力度控制。

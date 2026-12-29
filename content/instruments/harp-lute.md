@@ -24,16 +24,24 @@ youtube_ids: WjdWVNRVO1I IHPq-WB37DA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harp-lute-history.webp" alt="魯特豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 魯特豎琴結合豎琴與魯特琴特徵，為擴展後者音域而設計。它於1795年由Edward Light發明，更早形態見於Hieronymus Bosch約1500年畫作。其別名dital harp強調以拇指操作鍵，有別於豎琴踏板。1816年，改良型British harp lute取得專利。相關嘗試包括19世紀初德國的lyra-guitarre、19世紀中葉的accord-guitarre，以及keyed guitar。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harp-lute-timbre.webp" alt="魯特豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 發聲上，它有十二條羊腸弦與帶品曲指板，每弦設拇指鍵；按下時以擋環將弦壓向品，使該弦音高升高半音，手指再按其餘品控制音高。其名稱中的 dital harp 強調鍵由拇指操作，不同於豎琴以腳踏板操作，並以此機構擴展音域。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/harp-lute-material.webp" alt="魯特豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 魯特豎琴的發聲體為十二條羊腸弦。琴身呈梨形，另有彎曲琴頸、前柱或彈簧臂、彎曲指板、琴格、每弦拇指鍵與止弦環等部件。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/harp-lute-technique.webp" alt="魯特豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 琴身呈梨形，彎曲琴頸由前柱或臂支撐。演奏時以拇指操作每條弦對應的拇指鍵，按下後止音環將弦壓向琴格，縮短有效弦長，使音高升高半音；其餘手指照常按弦於其他琴格。初學要點是掌握拇指鍵與按弦的配合，並熟悉十二條羊腸弦的音位。

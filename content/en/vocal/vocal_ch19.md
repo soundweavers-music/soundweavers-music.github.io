@@ -50,6 +50,8 @@ A last warning: pitch and volume are two different things, but the body often ti
 
 **A rubber band.** Take one rubber band. Slack, it is thick and soft, and flicked it gives a low sound; stretched, it becomes thin and tight, and flicked it gives a high sound. Vocal folds are the same: stretch them long and thin (CT) and the frequency rises; let them slacken and thicken (TA) and it falls. A rubber band doesn't turn into two rubber bands, and neither do the vocal folds.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch19-s04.webp" alt="Anatomy of the Vocal Folds: How the Thyroarytenoid (TA) and Cricothyroid (CT) Work Together — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **The baton in a relay.** In the changeover zone the runners have to be at similar speeds or the baton won't go across. If the first runner (TA) is too slow and the second (CT) has already gone, the baton hits the ground, and that is the crack. When you practise a glissando, what you are practising is that ten-metre zone.
 
 **Driving with the handbrake on.** That is how a lot of people sing high notes: throttle (air) to the floor, handbrake (TA tension) still on. The car moves, but the engine is loud, the speed won't come up, and eventually something breaks. Let the handbrake off first, then add throttle.
@@ -119,3 +121,5 @@ Next chapter is closure: how firmly the vocal folds come together decides whethe
 - **Titze, I. R., et al. (2014).** Bi-stable vocal fold adduction: a mechanism of modal–falsetto register shifts and mixed registration. *Journal of the Acoustical Society of America.* Closure of the vocal folds has two stable states, and the passaggio is where the two states hand over. [PMID 25235006](https://pubmed.ncbi.nlm.nih.gov/25235006/).
 - **Lee, Y., Oya, M., & Kaburagi, T. (2023).** Differences Among Mixed, Chest, and Falsetto Registers: A Multiparametric Study. *Journal of Voice.* Chest, mixed and falsetto can be told apart by acoustic and aerodynamic parameters, but the boundaries are continuous. [PMID 33518476](https://pubmed.ncbi.nlm.nih.gov/33518476/).
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* The louder and the higher you sing, the more readily the neck and shoulders compensate. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch19-s07.webp" alt="Anatomy of the Vocal Folds: How the Thyroarytenoid (TA) and Cricothyroid (CT) Work Together — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

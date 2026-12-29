@@ -28,15 +28,23 @@ youtube_ids: yUpr1F1dZt0 8Cmwz2pS3Nc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sho-history.webp" alt="笙（日本）——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 笙（日本）為氣鳴自由簧樂器，源自中國笙，於奈良時代（西元710至794年）傳入日本，現幾乎僅用於雅樂。平安時代時，兩根無聲管偶爾仍隨樂曲發聲；較大的「竽」源自中國竽，後期少用，至20世紀末由Hiromi Yoshida與Ko Ishikawa復振。20世紀中葉起，日本作曲家為其創作獨奏與合奏作品；John Cage在1990年達姆施塔特夏季課程認識Mayumi Miyata後，為她創作數首Number Pieces。其後經Stephan Micus、Björk等作品擴及國際，並由Koichi Wakata帶至國際太空站。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/sho-timbre.webp" alt="笙（日本）——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 日本笙音色溫潤而空靈，具有獨特的古典韻味。其音質偏暗沉而內斂，帶有蒼涼感，卻不失優雅。笙的音域主要集中在中高音區，音色層次豐富，能夠同時發出多個音高，形成和聲效果。通過笙斗與竹管的共振，使其聲音具有浮動感與立體感，音量溫和而不刺耳。相比於西方管樂器如雙簧管的明亮尖銳，笙音更顯溫和內斂；與長笛相比則多了幾分厚重感。其特殊的吹吸發聲機制使得笙能表現出獨有的迴聲與共鳴，如同多層次的和聲疊合，在傳統雅樂中營造出靜謐而莊嚴的氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sho-material.webp" alt="笙（日本）——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 笙（日本）以十七根長短不一的竹管構成，傳統選用薄壁天然竹材。竹管垂直插入杯狀木製風室，風室多以輕質木材製成，並塗日本漆以保持氣密與耐用。每根發聲管底部裝有自由金屬簧片，簧片通常為銅合金製成並塗漆，以加熱的蜂蠟與松脂混合物固定。側面接有銀或鍍銀吹嘴，另有裝飾金屬環固定竹管。調音使用含鉛的蠟樹脂混合物，以改變簧片質量。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/sho-technique.webp" alt="笙（日本）——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

@@ -30,15 +30,23 @@ youtube_ids: muRr8WqrU48 BR18eEPT_Nk
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/talharpa-history.webp" alt="塔爾哈帕弓琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾哈帕弓琴為北歐兩至四弦弓弦里拉琴，是否曾廣泛流行於斯堪地納維亞仍有疑問。歷史演奏區域集中於愛沙尼亞瑞典地區與西愛沙尼亞；愛沙尼亞瑞典人約十世紀自芬蘭的瑞典部分遷入，可能帶入此琴，後來的瑞典定居者則不使用。愛沙尼亞語名 hiiu kannel 指向福姆西島等愛沙尼亞瑞典人居住區。北歐文學最早提及豎琴或里拉琴見於埃達詩《Völuspá》，但非弓弦樂器；十四世紀挪威特隆赫姆大教堂石刻有類似弓弦樂器，有嘗試將其解釋為塔爾哈帕。弓弦里拉琴在芬蘭 jouhikko 與愛沙尼亞 hiiu kannel 中延續。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/talharpa-timbre.webp" alt="塔爾哈帕弓琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾哈帕弓琴音色溫潤而富有穿透力，具有獨特的蒼涼感與原始美感。由於弦數較少，其音域相對有限，通常在中低音至中音範圍內運作，音質帶有溫暖的共鳴特徵。弓弦的摩擦產生持續而綿長的音色，類似小提琴的細膩感，但更顯粗獷與古樸。其共鳴方式源於琴身的空腔結構，能產生溫厚且略帶顆粒感的音響。相較於現代弦樂器的精緻高雅，塔爾哈帕保留了北歐民間音樂的粗糲特質，音色更接近古老的風笛與傳統豎琴的混合特徵，散發出蒼古而迷幻的氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/talharpa-material.webp" alt="塔爾哈帕弓琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔爾哈帕為北歐弦鳴樂器，傳統琴身以單一木塊挖空製成，上方黏合音板；琴弦傳統以馬毛製成。現代製作者仍多以實木製作，另有依古典製琴學將各部件組裝，並加入補強、箍、反箍、花紋底與木塊等結構。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/talharpa-technique.webp" alt="塔爾哈帕弓琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 用弓在弦上擦奏，透過弓毛與弦的摩擦力使弦震動。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。運弓平穩，利用手臂重量而非手腕力量。

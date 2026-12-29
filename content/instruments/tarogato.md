@@ -28,16 +28,24 @@ youtube_ids: meqP_RTtNIk ZIvD1zsYqVg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tarogato-history.webp" alt="塔羅嘉特——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔羅蓋託管屬氣鳴樂器，最早見於十五世紀匈牙利文獻，原為蘇爾奈管（zurna）變體，由奧斯曼時期土耳其人傳入，舊稱土耳其管。十八世紀前為雙簧片、圓錐管、無鍵，音量大，曾作戰場信號；因象徵拉科齊獨立戰爭遭哈布斯堡王朝壓制。十九世紀末，布達佩斯製琴師 Vencel József Schunda 以單簧片、圓錐管木製樂器重建現代版，並因民族主義形象沿用舊名。二十世紀，Luță Ioviță 將其帶入羅馬尼亞巴納特，稱 taragot；戰後匈牙利停產，羅馬尼亞等地續製，一九九〇年代匈牙利恢復製作。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tarogato-timbre.webp" alt="塔羅嘉特——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔羅蓋託管音色依形制與簧片而異。早期雙簧、圓錐管無鍵版本音量大而粗礪，可作戰場信號；依簧片類型與放鬆穩定的演奏速度，也能呈現細微、深沉而柔和的音色。現代版本採單簧片與圓錐管，最常見降 B 調高音型，音色帶有哀婉感，介於英國管與高音薩克斯風之間；另有不同尺寸。與同族樂器相比，其單簧片發聲接近豎笛或薩克斯風，圓錐管則使音色不同於純柱狀管樂器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tarogato-material.webp" alt="塔羅嘉特——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 現代塔羅蓋託管琴身以木材製成，常見為黑格瑞迪拉木（grenadilla wood），與單簧管、雙簧管常用木材相同；發聲體使用單簧片。早期塔羅蓋託管則使用雙簧片。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tarogato-technique.webp" alt="塔羅嘉特——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

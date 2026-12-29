@@ -31,15 +31,23 @@ youtube_ids: JXuDGNCpUJ0 idyyg0THLVc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/inanga-history.webp" alt="伊南加筒琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 伊南加筒琴為東非傳統樂器，見於蒲隆地、盧安達、烏干達及剛果民主共和國部分地區。過去主要由職業樂人為酋長演奏，以歌頌贊助者的史詩與歷史歌曲為主。在蒲隆地，它傳統上供姆瓦米夜間休息時演奏，也被認為是該國最早發明的樂器；在盧安達則屬重要且受尊崇的樂器。演奏多為男性活動，兒童通常不經正式教學，自行學習。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/inanga-timbre.webp" alt="伊南加筒琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 伊南加筒琴擁有溫潤而富有穿透力的音色，兼具明亮與深邃的特質。其音域跨越中低至中高音區，音符間具有良好的清晰度與定義感。樂器通過共鳴筒體的諧振放大弦振，產生溫暖而具有民族特色的音響效果。相比古典吉他的明亮乾淨，伊南加音色更顯厚實與內斂；與豎琴相較，其音質較為溫和，缺乏豎琴的華麗感，卻多了一份原始的純樸氣韻。其泛音豐富，音色具有自然的衰減特性，特別適合演奏抒情與靜謐的旋律，能營造出濃厚的非洲風情與民族氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/inanga-material.webp" alt="伊南加筒琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 伊南加筒琴的琴身以igiháhe、umwūngo、umukoni或umunyáre等樹木製成，具微凹共鳴板，外緣為厚實刻槽邊框，用以固定弦。發聲體為弦，以天然纖維製成，傳統亦用動物腸或肌肉，現代可用尼龍與金屬；實際為一條長弦穿過邊框刻槽，並繫於木製弦軸。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/inanga-technique.webp" alt="伊南加筒琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者採坐姿，將琴身置於膝上，以手指撥動整條弦發聲；也可在弦的不同位置撥奏，改變音色。調音時靠擰緊或放鬆弦來調整音高，樂器依五聲音階排列。演奏時通常邊彈邊唱重複的旋律短句，嗓音低語般。初學多非正式，兒童常由父親將琴放在可見處後自行摸索。

@@ -394,6 +394,8 @@ Depth 的變化直接影響效果的「強度」，適合用來強化歌曲的�
 
 調變效果的分別，用耳朵聽一次勝過讀十遍說明。請用同一段乾淨的人聲或吉他（約 15 秒）當素材：
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s13.webp" alt="調變效果：Chorus, Flanger, Phaser 的流動感運用－給你的「練習作業」（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 1. 複製成三軌，分別插入內建的 Chorus、Flanger、Phaser，Mix 先都設在 20–30%。
 2. 三軌的 Rate 都調到最快，逐軌 solo：Flanger 像噴射機引擎的急促掃掠，Phaser 像旋轉音箱，Chorus 是快速顫抖但沒有明顯掃掠。
 3. Rate 調回慢速（0.1–0.5Hz 一帶），只動 Depth，聽深度由淺到深的差別。
@@ -410,11 +412,15 @@ Depth 的變化直接影響效果的「強度」，適合用來強化歌曲的�
 - [ ] 讀完「九、Rate、Depth、Feedback、Mix 四大參數解析」與「十、實戰組合：多個調變效果的疊加使用」，我能說出 Rate、Depth、Feedback、Mix 各自改變什麼，並描述疊加多個調變效果時要注意的事。
 - [ ] 讀完「十一、創意調變：參數自動化與動態紋理」與「十二、調變效果的訊號鏈位置」，我能說明如何用參數自動化做出動態紋理，並說出調變效果放在訊號鏈不同位置會帶來什麼差別。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s14.webp" alt="調變效果：Chorus, Flanger, Phaser 的流動感運用－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 結語
 
 Chorus、Flanger 與 Phaser 是音樂製作中最富有創造力的效果之一。它們能將靜態的音色轉化為充滿生命力的聲音，為混音注入流動感與動態層次。理解三者的原理差異——Chorus 是音高調變、Flanger 是極短延遲的 Comb Filter、Phaser 是全通濾波器的 Notch 掃掠——是正確選擇與運用它們的基礎。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s15.webp" alt="調變效果：Chorus, Flanger, Phaser 的流動感運用－結語（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 在實際應用中，請記住「少即是多」的原則。好的調變效果應該是為聲音增添魅力而非喧賓奪主。從微妙的設定開始，仔細聆聽每一項調整帶來的變化，並善用參數自動化讓效果隨著音樂的進行而自然演變。當你能夠精準控制 Rate 的律動、Depth 的深淺、Feedback 的強弱與 Mix 的平衡，你的混音將會從靜態的二維平面躍升為動態的三維聽覺體驗。
 
@@ -425,5 +431,7 @@ Chorus、Flanger 與 Phaser 是音樂製作中最富有創造力的效果之一�
 - [Wikipedia：Chorus (audio effect)](https://en.wikipedia.org/wiki/Chorus_(audio_effect)) —— 支撐第二、六節 Chorus 的加倍與音色增厚原理及實際應用。
 - [Wikipedia：Flanging](https://en.wikipedia.org/wiki/Flanging) —— 支撐第三、七節 Flanger 的動態梳狀濾波與噴射機聲特性。
 - [Wikipedia：Phaser (effect)](https://en.wikipedia.org/wiki/Phaser_(effect)) —— 支撐第四、八節 Phaser 的 notch 濾波掃掠與水漾空間感原理。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch22-s16.webp" alt="調變效果：Chorus, Flanger, Phaser 的流動感運用－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

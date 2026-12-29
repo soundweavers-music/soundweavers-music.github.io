@@ -24,6 +24,8 @@ Another misconception is that belly breathing means pulling air in with your sto
 
 The diaphragm is a dome-shaped muscle below the lungs. When it contracts it flattens and moves down, the rib cage gets bigger, the pressure inside drops, and air flows in through the nose. Your lower belly goes out at that moment not because you pushed it out, but because the space inside was given up. The lower belly and the pelvic floor relax and make room on the inhale; only on the exhale do they gradually join in (Emerich Gordon & Reed, 2020).
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s03.webp" alt="The Nature of Singing: Let Music Become Everyday Breathing — How it works (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 When you speak, the exhale is automatic. When you sing we want the exhale slower and steadier, so the lower belly draws in gently and resists the diaphragm springing back too fast. That continuous, adjustable pressure is what people call breath support. Note that support is not a single action: studies measuring the trunk strategies singers use to project sound found that different people reach the same result in different ways (Thorpe et al., 2001). So don't memorise one posture. Find the version where the airflow stays steady.
 
 Now the sound itself. The airflow passes the vocal folds as they come together and sets them vibrating. The raw sound the folds make is very small; the cavities and tubes of the body amplify it, and that is what you hear. So volume comes mainly from steady airflow and resonance, not from effort in the throat. Pitch works the same way: higher means the folds are stretched longer and thinner and vibrate faster; lower means they are thicker and shorter and vibrate more slowly. Force from the outside only gets in the way.
@@ -31,6 +33,8 @@ Now the sound itself. The airflow passes the vocal folds as they come together a
 ## An analogy
 
 **A hose with a foot on it.** The pressure is steady, the hose is not bent, and the water runs freely. Stand on the hose in the middle and no amount of extra pressure downstream will help. When the shoulders, jaw and root of the tongue tighten, that pinch is the foot on the hose. Move the foot first, then talk about how to supply the air.
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s04.webp" alt="The Nature of Singing: Let Music Become Everyday Breathing — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 **A candle two metres away.** To blow out a candle two metres away you don't blast at it. You turn the air into one long, thin stream. The exhale in singing is that stream. It is not about who pushes harder; it is about who delivers more steadily.
 
@@ -101,3 +105,5 @@ Next chapter goes looking for tension in the neck, shoulders and jaw one piece a
 - **Pettersen, V., Bjørkøy, K., & Torp, H. (2005).** Neck and shoulder muscle activity and thorax movement in singing and speaking tasks with variation in vocal loudness and pitch. *Journal of Voice.* As volume and pitch rise, neck and shoulder muscle activity changes with them; this is the direct measurement behind compensation. [PMID 16301107](https://pubmed.ncbi.nlm.nih.gov/16301107/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Measuring the trunk movement of singers as they project: support is not one fixed action, and different singers reach the same result with different strategies. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
 - **Emerich Gordon, K., & Reed, O. (2020).** The Role of the Pelvic Floor in Respiration: A Multidisciplinary Literature Review. *Journal of Voice.* The role of the lower belly and pelvic floor in breathing, which is roughly where the "dantian" sits anatomically. [PMID 30447797](https://pubmed.ncbi.nlm.nih.gov/30447797/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch01-s07.webp" alt="The Nature of Singing: Let Music Become Everyday Breathing — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

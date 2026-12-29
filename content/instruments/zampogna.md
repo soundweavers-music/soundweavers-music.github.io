@@ -28,15 +28,23 @@ Zampogna（義大利風笛）是義大利拉齊奧一帶多種雙旋律管風笛
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zampogna-history.webp" alt="義大利風笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 「義大利風笛」一詞源自拉丁文「symphonia」，詞源與希臘文「sumphōnía」相關，意為「和聲或聲音的統一」，由「syn-」（一起、同時）與「phōnḗ」（聲音）組合而成，後來被用於指稱一種風笛樂器。它與希臘島嶼風笛「tsampouna」同源，後者本身是對「zampogna」的再次借用。此外，還與羅馬尼亞文詞彙相關，意為「交響樂」或「多種聲音同時演奏」，以及格魯吉亞文和西班牙文「zampoña」（指安地斯排簫）等詞有語源上的聯繫。這些詞彙的相互關聯充分展現了義大利風笛在地中海及其周邊地區音樂文化中的廣泛影響。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/zampogna-timbre.webp" alt="義大利風笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 義大利風笛的音色具有溫暖而粗獷的特質，帶有濃厚的民族色彩。其音色介於明亮與暗沉之間，散發出溫潤而滄桑的質感，富有蒼涼的詩意。樂器採用雙管設計，能同時發出旋律與伴奏音，音域寬廣且多層次，低音溫厚深沈，中高音則相對尖銳而富穿透力。其共鳴方式依賴風囊的穩定送氣與管體的共鳴腔室，產生持續而均勻的音響。與蘇格蘭風笛相比，義大利風笛的音色更加柔和親切；與現代樂器相較，則保留了更多原始、質樸的韻味，具有濃郁的地域特色和歷史厚重感。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zampogna-material.webp" alt="義大利風笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傳統簧片用巨型蘆竹莖製成，雙簧版本亦可用塑膠，單簧則取一段蘆竹。傳統風袋用整張山羊皮或羊皮，毛留在袋內；今亦有以橡膠內胎或合成材料覆人造毛製袋。吹管有簡易皮閥。帶鍵盧卡尼亞例以楓木製喇叭口與接座，橄欖木製旋律管內徑，油布袋與合成樹脂吹嘴疑為後加。其餘部件未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/zampogna-technique.webp" alt="義大利風笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口含入嘴中，氣流使簧片震動。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

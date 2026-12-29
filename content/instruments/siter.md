@@ -24,15 +24,23 @@ youtube_ids: CY47coVwhek
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/siter-history.webp" alt="西特爾——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西特爾琴起源於印度尼西亞爪哇地區，是甘美蘭樂隊中的重要撥弦樂器。它與巽他地區的卡恰皮琴有著密切的血緣關係，反映了爪哇與周邊地區音樂文化的交流與融合。西特爾琴通常配有11至13對弦，分別調至佩洛調式和斯倫德羅調式兩種傳統爪哇音階。其結構精巧，琴身約一英尺長，置於木箱上便於演奏。同時發展出的切倫蒲琴則為其低音變體，琴長約三英尺，音域低一個八度。隨著甘美蘭樂隊在爪哇音樂傳統中的重要地位確立，西特爾琴也逐漸成為宮廷和民間音樂表演的標配樂器。如今，它不僅保留在傳統爪哇樂隊中，更透過文化交流向世界傳播，成為東南亞音樂文化的重要代表。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/siter-timbre.webp" alt="西特爾——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西特爾琴的音色清脆明亮，具有典雅的穿透力，帶有溫潤的東南亞特韻。其撥弦發聲方式產生短促而清晰的音粒，具有良好的定音感。樂器擁有中至中高音域，音域跨度適中而精巧。共鳴箱結構使其聲音具有適度的迴響，音色不至於過於乾澀，而是帶有柔和的木質共鳴特性。切倫蒲琴則因體型更大、弦更長，音色沉穩而溫厚，音域降低一個八度，提供和聲基礎。兩者相比，西特爾琴如同清晨的晨曦般明亮靈動，而切倫蒲琴則如大地般深沉穩重。在甘美蘭樂隊中，西特爾琴的音色介於琵琶的清晰與豎琴的柔和之間，獨具東方神韻。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/siter-material.webp" alt="西特爾——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 西特爾琴琴身採用木質共鳴箱製作，通常選用印度尼西亞當地的優質硬木或柚木，木質結構精巧耐用。琴弦採用金屬弦或牛筋弦，分別繃在共鳴箱兩側。琴架與支撐結構同樣採用木材製成。切倫蒲琴則為西特爾琴的放大版本，採用相同的木質與金屬弦材料，配備四條木製支腿以穩定樂器。整體設計融合傳統工藝與精密調音技術。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/siter-technique.webp" alt="西特爾——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 西特爾為印尼爪哇甘美蘭中的弦鳴樂器。演奏時將琴身置於琴盒上，以兩手拇指彈撥琴弦；其餘手指負責制音，右手置於弦下方、左手置於弦上方，在下一音彈出前壓住前音。初學要點是掌握拇指撥弦與雙手制音的配合。

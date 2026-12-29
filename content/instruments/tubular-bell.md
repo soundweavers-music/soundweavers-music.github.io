@@ -28,15 +28,23 @@ youtube_ids: nbYQYOM66MA
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tubular-bell-history.webp" alt="管鐘——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管鐘的管弦樂團使用可追溯至Giuseppe Verdi，1851年《Rigoletto》、1853年《Il trovatore》與1859年《Un ballo in maschera》。其原始目的為在合奏中複製教堂鐘聲、鐘琴或鐘樓聲音。早期形制像一排小鐘，以青銅鑄鐘鈴懸掛，按半音定音；成套者按各調自然音階鑄造。自18世紀以來常用於模擬教堂鐘聲，渲染勝利凱旋或神秘幽遠氣氛。後來也見於管風琴的鐘琴裝置，以鍵盤或踏板透過電動或氣動機制驅動琴槌敲擊；另用於長殼鐘，因音量較鑼與一般鐘棒大。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tubular-bell-timbre.webp" alt="管鐘——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管鐘音色明亮清晰，具有金屬性的光澤感與穿透力，能在樂隊中脫穎而出。其音域雖受限於一個八度範圍，卻能發揮高度的音準性和定音能力。當木槌擊奏管身時，聲音迅速達到峰值，隨後緩緩衰減，形成優美的餘音尾韻，共鳴豐富而深邃。相較於鐘琴的音色較為溫和柔和，管鐘顯得更為銳利直接；與定音鼓相比，其音色更具金屬質感且無鼓皮特有的低頻共鳴。管鐘的音響特徵兼具打擊樂的攻擊性與弦樂的延續性，常被用於製造莊嚴肅穆或神聖的氛圍，是交響樂隊中不可或缺的色彩元素。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tubular-bell-material.webp" alt="管鐘——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 管鐘的發聲體為長短不同的金屬管，一般以黃銅製成，並可能鍍鉻；也有稱鋼管或銅管者，早期則有青銅鑄鐘鈴。琴槌或木槌的槌頭可用生皮或塑膠製成，另有以小提琴弓摩擦管底產生泛音的用法。樂器懸掛於較高的架子上，並通常裝有延音踏板。其發聲分類為體鳴，Hornbostel–Sachs編號111.232。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tubular-bell-technique.webp" alt="管鐘——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 管鐘屬體鳴樂器，Hornbostel–Sachs 編號 111.232。演奏前依樂譜把所需鐘管懸掛在架上，前排與後排按半音排列。發聲時手持一根或兩根木槌，敲擊鐘管頂端；若需控制餘音，可用踏板一次制音或解除制音。初學先練穩定敲擊鐘管頂端，再練習單槌與雙槌換管，並注意音域限制與記譜方式。必要時可用小提琴弓摩擦管底，產生高音泛音。

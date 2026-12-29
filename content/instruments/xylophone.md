@@ -28,16 +28,24 @@ youtube_ids: rDGqBJNU6t0 aBJ7iXFjg7U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/xylophone-history.webp" alt="木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木琴起源不明。Nettl 認為它源於東南亞，約公元五百年隨南島語族遷徙傳入非洲，並比較東非木琴樂團與爪哇、巴厘甘美蘭。Roger Blench 則主張非洲獨立起源，理由是非洲木琴有獨特特徵，且木琴與近似木琴的樂器類型更多。東南亞最早實證為九世紀；另有掛式木製樂器，維也納交響樂庫稱公元前二千年見於今中國。非洲早期形式以木條置於葫蘆上，並發展出交錯節奏。其後在印尼、馬來、美拉尼西亞、泰國、緬甸、美洲部分地區及非洲各地形成不同形制與合奏傳統。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/xylophone-timbre.webp" alt="木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 木琴以琴槌敲擊調音木條發聲，屬體鳴樂器。管弦樂中的木琴音域較馬林巴高，音色較乾；音樂會型木琴在木條下設管狀共鳴器，可增強音色與延音。有些現代西方木琴音域小至二又二分之一八度，音樂會型通常三又二分之一或四八度，譜面比實際低八度。合成材料可較響；極硬橡膠、聚球或壓克力槌為常規，中硬橡膠、紗線或木製槌頭可產生較柔和、較輕音色。非洲傳統木琴以葫蘆共鳴，調整木條高度與葫蘆口徑可放大聲音；吉爾以蜘蛛絲覆蓋小孔產生嗡嗡音色，阿馬丁達則無此音色。鐘琴以金屬條發聲，不屬木琴。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/xylophone-material.webp" alt="木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木琴發聲體多為木條，現代西方琴用玫瑰木、紫檀、可可波羅木或玻璃纖維、玻璃纖維強化塑膠；東南亞部分以竹製。框架為木或鋼管，共鳴器可見葫蘆、馬薩拉蘋果殼，並以蜂蠟、蜘蛛絲調音；非洲琴以羚羊筋與皮革固定。槌頭有硬橡膠、壓克力、紗線或木製，木槌用玫瑰木、烏木、樺木，古槌用柳木。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/xylophone-technique.webp" alt="木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站於木琴前，雙手持棒。敲擊琴鍵中央產生音高。音階排列類似鋼琴鍵盤。練習音階上下行和琶音。選擇合適硬度的琴棒影響音色。

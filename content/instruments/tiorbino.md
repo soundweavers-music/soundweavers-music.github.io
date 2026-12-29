@@ -28,15 +28,23 @@ youtube_ids: fMvq0jIKmlI 6ZGlGhFeKUs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tiorbino-history.webp" alt="小西奧爾博琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小西奧爾博琴為弦鳴樂器，屬長頸魯特琴家族，外形近似西奧爾博琴但明顯較小，音高較高八度。它於十六世紀末出現，十七世紀曾被使用，例如一六二二年 Bellerofonte Castaldi的作品。它也曾用作數字低音樂器，此後一度被棄用，至二十世紀末因早期音樂復興而重新受到注意。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tiorbino-timbre.webp" alt="小西奧爾博琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小西奧爾博琴音色明亮清透，具有獨特的穿透力與靈巧感。由於琴體相對小型，其音調較母樂器西奧爾博琴高八度，音質呈現清脆而非沉厚，帶有典雅的古典韻味。琴弦的振動產生豐富的泛音，使音響具有璀璨的光澤感。其音域偏高，擅於演奏精細的樂句與裝飾音。共鳴方式因琴體小巧而相對緊湊，音量較西奧爾博琴與琉特琴減弱，但音色更顯纖細。與同時代的小提琴相比，小西奧爾博琴的音色更具溫和的彈撥感；與豎琴相較，則更富有溫潤的弦樂特質。其獨特的音響特徵使其在巴洛克音樂中扮演靈動的角色。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tiorbino-material.webp" alt="小西奧爾博琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 小西奧爾博琴主要採用文藝復興時期精選的義大利木材製造。琴體與共鳴箱通常採用雲杉或梧桐木製成，提供良好的共鳴特性。琴頸多由楓木或核桃木製作，具有堅實耐用的特點。琴弦採用羊腸弦或金屬弦，其中高音弦常用金屬絲纏繞羊腸弦，低音弦則為純羊腸弦。琴軫與飾件可能採用骨、象牙或木質材料，展現工藝的精美性。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tiorbino-technique.webp" alt="小西奧爾博琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

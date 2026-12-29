@@ -28,16 +28,24 @@ youtube_ids: Rfr3MK8MNjI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gandingan-a-kayo-history.webp" alt="木製甘汀安木琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木製甘汀安鼓是菲律賓木琴，被視為真正甘汀安鼓的木製版本。它屬於相對較新的樂器，因木製庫林坦合奏團日益流行而興起。與原始甘汀安鼓不同，木製甘汀安鼓不能用於長距離通訊。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gandingan-a-kayo-timbre.webp" alt="木製甘汀安木琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：音色、音域與音量控制未見載明。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/gandingan-a-kayo-material.webp" alt="木製甘汀安木琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 木製甘汀安的發聲體為木製琴條，其名稱 gandingan a kayo 即意為「木製甘汀安」，顯示此樂器以木材作為主要發聲材料，並被視為金屬 gandingan 的木製版本。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/gandingan-a-kayo-technique.webp" alt="木製甘汀安木琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：此樂器為木製甘汀安（gandingan a kayo），屬木琴。演奏者以敲擊方式使木製琴條發聲；初學先練習單音敲擊與穩定節奏，並熟悉各琴條的位置。

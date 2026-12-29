@@ -28,17 +28,25 @@ youtube_ids: rekY0dcB0nw IbzQqy1dlMo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kacapi-history.webp" alt="卡恰皮琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡恰皮琴是印尼巽他地區的傳統古箏，起源於爪哇西部的巽他族文化。這件樂器與中國古箏、日本箏、蒙古揚琴、韓國伽倻琴等東亞樂器具有相似的結構特徵，反映了古代絲綢之路貿易對區域樂器的深遠影響。在巽他文化的發展過程中，卡恰皮琴逐漸演變成重要的傳統樂器，成為當地音樂傳統的核心組成部分。
 
 隨著時間推移，卡恰皮琴的應用範圍不斷擴展。它在巽他歌唱表演中充當主要伴奏樂器，也用於馬莫斯詩句朗誦、克恰皮色魯林（無聲樂伴奏類型）和班頓故事朗誦。此外，該樂器在德貢甘美蘭樂隊中亦擔任輔助樂器的角色。透過這些多元的應用方式，卡恰皮琴在巽他地區的音樂實踐和文化傳承中佔據重要地位，至今仍是印尼傳統音樂文化的重要象徵。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kacapi-timbre.webp" alt="卡恰皮琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 卡恰皮琴音色溫潤而富有詩意，具有明亮而不刺耳的特質。其音域寬廣，能夠演奏高低起伏的旋律線條，音色在高音區顯得清澈透亮，中低音區則呈現溫暖厚實的質感。琴弦振動時產生的共鳴深邃而持久，在琴身共鳴箱的作用下，音色層次豐富，帶有柔和的延伸感。與中國古箏相比，卡恰皮琴音色略顯含蓄內斂；與日本箏相較，其音響更具東南亞風情的溫潤感。在樂隊中既能擔當主奏角色時展現清晰有力的旋律，也能作為伴奏樂器時融入背景，呈現出典雅而富有穿透力的音響效果。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kacapi-material.webp" alt="卡恰皮琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 卡恰皮琴主要採用優質木材製作琴身共鳴箱，通常選用聲學特性優良的當地硬木。琴弦由絲質或尼龍弦組成，具有良好的共鳴效果。琴面板採用薄且富有彈性的木材，以增強音色共鳴。琴柱採用硬木製作，以支撐琴弦張力。部分卡恰皮琴會在琴頸處裝飾木雕或傳統紋樣。整體結構精心打磨，確保音質純淨而溫潤。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kacapi-technique.webp" alt="卡恰皮琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 坐姿將琴抱於懷中或放在膝上。將樂器穩定持於身前。左手負責按弦或改變有效弦長以控制音高，右手負責使弦震動發聲。弦鳴樂器的發聲原理是弦的振動透過共鳴箱放大。用指尖或撥子撥奏弦線，注意觸弦角度和力度控制。

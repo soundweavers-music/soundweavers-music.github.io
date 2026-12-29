@@ -28,17 +28,25 @@ youtube_ids: KrLjz7D8jwQ RVbpZim_9tw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bianzhong-history.webp" alt="編鐘——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 編鐘為中國青銅時代以來的體鳴樂器，周代（前1046–前256）形成成組懸掛的編鐘，曾侯乙墓所出者約前430年。秦唐時鐘體縮小，每鐘一音；宋代以後定型為十六鐘兩層架，沿用至清。宋代有編鐘傳入韓國宮廷，越南順化宮廷亦用之。1978年周代編鐘出土後，現代樂團自1980年代起以復原鐘演奏。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bianzhong-timbre.webp" alt="編鐘——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 編鐘的音色莊嚴厚重而富有金屬質感，音質明亮清澈，具有溫潤的穿透力。其音域寬廣，跨越多個八度，可演奏旋律與和聲。每枚鐘的音色因大小而異，大鐘低沉渾厚，小鐘高亢清脆，層次分明。
 
 編鐘採用體鳴方式發聲，撞擊後產生的共鳴悠長且富有餘韻，音波緩慢衰減，能營造莊嚴肅穆的氛圍。與現代管樂器相比，編鐘更顯古樸典雅；與西方鐘琴相較，編鐘的音色更具東方韻味，低音更為深沉有力。其音響特徵兼具銅製樂器的輝煌與傳統雅樂的優雅，在古代宮廷音樂中營造出獨特的華麗意境。
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bianzhong-material.webp" alt="編鐘——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 編鐘的發聲體為青銅鑄成的鐘，依大小排列懸掛於木製鐘架。演奏時使用木製槌與棒敲擊，以產生不同音高。此樂器屬體鳴類，Hornbostel–Sachs 編號 111.242.221。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bianzhong-technique.webp" alt="編鐘——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 站於琴前，雙手持棒敲擊琴鍵中央。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。手指或鼓棒敲擊表面，利用反彈力自然回彈，手腕放鬆。

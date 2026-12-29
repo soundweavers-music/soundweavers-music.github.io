@@ -4,6 +4,8 @@
 
 Mastering is the last step in the music production chain, and the most important gate between "a finished mix" and "a release format". If mixing is adjusting the balance and texture of each instrument at the micro level, mastering is making sure, at the macro level, that the whole song sounds consistent and professional on every playback system. This lesson looks closely at the core concepts of mastering, the processing logic of the master bus, and how to build your own mastering workflow step by step.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch27-s01.webp" alt="Mastering Concepts: The Logic of Master Bus Processing — Course overview (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## What is mastering?
@@ -295,4 +297,6 @@ Mastering is the last mile of the music production journey, and the part that ne
 Get mastering right and your music is genuinely ready to leave your studio and go out into the world.
 
 ![Key points: the recap](/assets/digitalmusic/en/kp-27-11.svg)
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch27-s12.webp" alt="Mastering Concepts: The Logic of Master Bus Processing — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
 

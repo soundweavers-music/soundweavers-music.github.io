@@ -28,16 +28,24 @@ youtube_ids: fbvzoo_aTes c89XC00nY0Y
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bedug-history.webp" alt="貝杜格鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 貝杜格鼓的使用脈絡見於印尼與馬來群島的甘美蘭及清真寺傳統。在爪哇，爪哇族與巽他族以它於宣禮前或伊斯蘭節日發出祈禱信號，齋月期間可提示結束一日齋戒，有時也提示封齋餐；週五祈禱則以不同敲法。特殊合奏中，它可在塞卡滕甘美蘭取代肯普爾，某些日惹肯當鼓風格亦用之，並與肯當鼓同為舞蹈伴奏。此傳統亦見於砂拉越馬來人，稱特特爾；菲律賓南部馬拉瑙穆斯林則以較小類似鼓塔布或塔波宣告祈禱時間。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bedug-timbre.webp" alt="貝杜格鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 貝杜格鼓為大型雙面膜鳴樂器，兩端蒙水牛或牛皮，懸掛於鼓架上，以軟頭槌敲擊。其體積與最大的肯當鼓相當或更大，音色通常較深、較鈍；音高不可調整。敲擊節奏可漸快。與肯當鼓相比，貝杜格鼓懸掛演奏並使用軟頭槌，音色更深鈍。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bedug-material.webp" alt="貝杜格鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 貝杜格鼓為大型雙面鼓，兩端鼓面以水牛皮或牛皮製成，鼓面由鼓釘固定，音高不可調整。演奏時懸掛於鼓架，使用包頭鼓槌敲擊。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bedug-technique.webp" alt="貝杜格鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時將鼓懸掛於框架上，以軟槌敲擊兩端鼓面發聲。初學先掌握穩定擊打，再練習依節奏由慢到快推進。

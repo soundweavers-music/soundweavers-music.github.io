@@ -27,15 +27,23 @@ youtube_ids: yBhDJqXiKto jrret7wfxVI
 在布隆迪與盧旺達的節慶、官方儀式中出現，也見於以樂器伴奏、講述國王與英雄故事的舞蹈；演奏時可單獨使用，無其他樂器伴奏，並用於多種音樂類型。屬弦鳴樂器，Hornbostel–Sachs 編號 311.111，為音樂弓；由特瓦製作、胡圖使用。
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/umuduri-history.webp" alt="烏姆杜裡琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 烏姆杜裡琴屬東非布隆迪與盧旺達的弦鳴樂器，Hornbostel–Sachs 編號 311.111。它由圖瓦人製作，胡圖人使用，並與 ikembe 一同於二十世紀初傳入盧旺達。除傳統植物纖維與動物腸弦外，金屬弦的使用已廣泛普及。該樂器用於節慶與官方儀式，亦見於 ikinimba 舞蹈，用以講述盧旺達國王與英雄故事；可獨奏而無伴奏，並應用於多種音樂類型。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/umuduri-timbre.webp" alt="烏姆杜裡琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 烏姆杜里琴擁有溫潤而內斂的音色，帶有淡淡的蒼涼感。其聲音質地柔和卻富有穿透力，音域跨越中低至中高音區，能呈現出細膩的音樂表現力。樂器的共鳴方式獨特，琴弦振動時與木製弦承體互動，產生溫暖的共鳴底蘊，音色隨演奏技巧而變化多端。相比吉他的明亮清晰，烏姆杜里琴音色更顯神秘內歛；與提琴相較，其音響質感更顯原始粗糲，帶有民族特色的滄桑韻味。傳統腸弦製作賦予樂器溫厚飽滿的音質，而現代金屬弦則增添了亮度與穿透感，使音色更具表現張力。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/umuduri-material.webp" alt="烏姆杜裡琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 烏姆杜裡琴屬弦鳴樂器，發聲體為一條弦，傳統以植物纖維與動物腸製成，現亦常見金屬線。支撐弦的弓體為具彈性的木製構件，全長約一百二十五至一百三十五公分。共鳴器為葫蘆，另使用木製細棒與 inzebe 響器；弦上以兩個環拉近弓體，第三環以繩連於葫蘆共鳴器。弓與共鳴器之間墊布或香蕉皮，避免直接接觸。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/umuduri-technique.webp" alt="烏姆杜裡琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以左手垂直持弓於身前，將葫蘆共鳴器貼靠身體；右手持細棒敲擊琴弦，並同時持 inzebe 響器。琴弦因三個環分成不等長兩段，可發兩個基音；以食指或中指按壓較長上段，可縮短有效弦長，產生第三音。初學可先練持弓、貼身、敲弦與按弦順序，再練習兩基音與第三音的轉換。

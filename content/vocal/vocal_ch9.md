@@ -46,6 +46,8 @@
 
 **大鼓與小鼓。** 鼓面大、繃得鬆，聲音就低；鼓面小、繃得緊，聲音就高。同一副鼓，你不需要更用力打才會低，你需要的是不同的鼓面。聲帶變厚變短就是換鼓面。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch09-s04.webp" alt="流行歌的基底：溫暖的胸腔共鳴初探 (如何唱出厚實、具治癒感的中低音)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **密一點的階梯。** 基頻低，諧波就像間距更小的階梯，同樣一段高度裡可以塞進更多階。人耳敏感的那一段被填得越滿，聲音就越厚。
 
 **貼著耳朵說話。** 同一個人、同一句話，靠近你耳邊講就是比較厚、比較近。麥克風的近接效應就是這個效果；但真實世界的厚度，還是得從你自己的聲道來。
@@ -128,3 +130,5 @@
 - **Elias, V. S., Cielo, C. A., & Jotz, G. P. (2016).** Effect of Vocal Fry on Voice and on Velopharyngeal Sphincter. *International Archives of Otorhinolaryngology.* 氣泡音（vocal fry）對嗓音與共鳴的立即影響，是低張力振動的實測。[PMID 27096021](https://pubmed.ncbi.nlm.nih.gov/27096021/)。
 - **Paolillo, N. P., Carrozza, L., & Osio, M. (2021).** Inspiratory Vocal Fry: Anatomical and Physiological Aspects, Application in Speech Therapy, Voice Therapy and Singing Pedagogy. *Journal of Voice.* 氣泡音有呼氣與吸氣兩個方向，兩者在治療與歌唱教學上的用途不同。[PMID 31708370](https://pubmed.ncbi.nlm.nih.gov/31708370/)。
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 聲道共鳴的調整是可量測的動作；厚度來自形狀與能量分布，不是力氣。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch09-s07.webp" alt="流行歌的基底：溫暖的胸腔共鳴初探 (如何唱出厚實、具治癒感的中低音)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

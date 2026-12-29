@@ -28,16 +28,24 @@ youtube_ids: ZvxiJZcml6g 4vdxnqMAeqI
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/adungu-history.webp" alt="阿杜古弓形豎琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿杜古弓形豎琴源自烏干達北部阿喬利人與西北部阿盧爾人的傳統，屬尼羅-撒哈拉語系族群的弓形豎琴，代表數百年音樂傳承。其名稱與形制亦見於特索地區，巴干達人則稱恩南加。1960年代政治動盪期間，它與其他傳統樂器被納入學校教學，成為文化保存與逐漸全國化的一環。演奏調音原為五聲音階，後受英國在烏干達的存在影響，轉用歐洲古典音樂的大調音階，並發展出獨奏、合奏與伴奏形式。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/adungu-timbre.webp" alt="阿杜古弓形豎琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 阿杜古為弓形豎琴，共鳴箱覆牛皮，弦經面板接至彎曲木框上的弦軸。較小者貼身以雙手彈奏，較大低音型可坐著彈，以較大槓桿取得更深、更共鳴的音色。低音型通常只調主三和弦音，按弦離琴頸越遠音高越高；中、次中、高音型可調大調自然音階。演奏多非旋律性，而以琶音勾勒和弦，使簡單和聲進行帶有節奏動力。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/adungu-material.webp" alt="阿杜古弓形豎琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 阿杜古琴身以掏空木料製成，共鳴箱上方覆牛皮或獸皮作音板。弦線用尼龍，傳統則用腸線或肌腱。弦穿過音板，連至彎曲木枝或木框上的調音釘或弦軸；釘軸材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/adungu-technique.webp" alt="阿杜古弓形豎琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學者應依樂器尺寸決定持琴方式：小型阿杜古貼近身體，以雙手撥弦；低音與男高音可置於地面彈奏，中音與女高音則貼於胸前。演奏前先由團員靠耳相互調音，因調音不固定，音高可配合表演者調整。低音弦通常只調主三和弦音，按弦離琴頸越遠可升高音高；中音與女高音多調成自然大音階。阿杜古一般不奏旋律，而以低音、男高音單音和女高音、中音三和弦勾勒和聲，再以琶音形成切分節奏。

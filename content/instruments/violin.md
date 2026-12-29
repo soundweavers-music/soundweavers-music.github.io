@@ -28,16 +28,24 @@ youtube_ids: EKkzbbLYPuI WSSIIC58Fsc
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-history.webp" alt="小提琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小提琴為弦鳴拉弦樂器。其前身可追溯至中亞遊牧騎馬文化的兩弦拉弦樂器，經貿易路線傳入中東與拜占庭；雷貝克琴、菲德爾琴與臂式里拉琴一般視為祖先。現形小提琴於十六世紀初北義大利出現，一五三〇年前後有早期圖像，一五五六年Jambe de Fer著作記述調音。一五六〇年法王查理九世命安德烈亞·阿馬蒂製二十四把小提琴。十八至十九世紀琴頸加長、角度後傾，弦與低音梁加重，以增音量與投射。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-timbre.webp" alt="小提琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小提琴音色明亮透徹，具有溫潤而富有歌唱性的質感，極富表現力。其音域寬廣，跨越接近四個八度，高音區尖銳穿透，中音區溫暖飽滿，低音區深沉厚重，能展現豐富的情感層次。透過琴弦與共鳴箱的相互振動，小提琴產生獨特的共鳴效應，使音色具有柔和的光澤感。相較於中提琴的沈著內斂，小提琴更具穿透力；相比大提琴的蒼勁渾厚，小提琴顯得靈動精致。其音色既可似人聲般溫柔，亦可如鷹鳴般高亢，通過弓法與按弦技巧的變化，能呈現從輕柔細膩到激昂澎湃的多樣音響效果，是管弦樂中最具表現張力的樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-material.webp" alt="小提琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 小提琴為弦鳴樂器，發聲體為琴弦；琴身多為空心木製，部件通常使用不同木材。面板常見雲杉，尤其挪威雲杉，側板與背板為楓木。琴弦可用腸弦、鋼弦，或佩龍等合成弦。電子小提琴則採實心琴身，並裝設壓電拾音器。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/violin-technique.webp" alt="小提琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 【小提琴教學】小提琴是弦樂家族中音域最高的樂器，以優美富有表現力的音色聞名。
 

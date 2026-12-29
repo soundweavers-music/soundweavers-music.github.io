@@ -30,16 +30,24 @@ youtube_ids: hN3iEzpNrWA 9CYA21bxPvQ
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/whirly-tube-history.webp" alt="旋轉管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 旋轉管起源不明，1960年代至1970年代以玩具形式出現，1960年代末在紐約市以商品名短暫風行，由街頭小販販售。1973年克勞福德引述他人指出此類玩具約一兩年前見於玩具店，並研究其聲學，另發展吹奏式與水活塞式版本。1970年代起進入劇場與音樂會使用，需修剪管長以調音；1972年科普討論另一種以吹嘴與漏斗構成的變體，1997年已有合奏團。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/whirly-tube-timbre.webp" alt="旋轉管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 旋轉管音色接近純音，傅立葉分析顯示幾乎全為基音，聽感清楚而單音。發音為離散音高，大致屬泛音列；單管旋轉可得三至四音，第二至第七泛音可達，第七費力，市售常稱五音。音高與音量隨轉速、管長、管徑與肋距改變；氣速不足則不發音，基音與低泛音常難激發。同屬氣鳴，但常被歸入打擊音效群；與無肋管相比，其泛音較低。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/whirly-tube-material.webp" alt="旋轉管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 旋轉管的主體為波紋或肋紋塑膠管／軟管，屬中空可撓圓柱，兩端開口，一端可能較寬形成喇叭口。可為數英尺長、數英寸寬。吹奏式 corrugahorn 需較小直徑，一英寸過大，半英寸可用；Hopkin 推薦 3/8 吋燃氣暖爐軟管。另一種 cugaphone 不用波紋管，以小號吹嘴接 3/8 吋內徑塑膠管，另一端用廚房漏斗作喇叭口。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/whirly-tube-technique.webp" alt="旋轉管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者一手握住管身固定端，將較細的一端在空中畫圈旋轉；較長的管可握在中間，或把一端伸出車窗。旋轉使移動端與固定端產生速度差，形成壓力差，空氣被吸入固定端並穿過波紋，產生渦流與音高。擺動越快，音高越高；氣流速度未達門檻時不會發聲。初學宜從較易激發的泛音二至六練習，基音與第二泛音較難出現。要跳過相鄰泛音，需突然加速；使用 corrugahorn 時，可以舌喉中斷氣流。若用於合奏，應先修剪管長以調音。

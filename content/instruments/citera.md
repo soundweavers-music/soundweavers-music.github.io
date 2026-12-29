@@ -28,16 +28,24 @@ youtube_ids: B3Z9XBAw4cU Md9hJrkYMhs
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/citera-history.webp" alt="奇特拉琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 奇特拉琴的名稱源自古代齊特琴，十九世紀在匈牙利民間音樂中流行，成為阿爾卑斯山區與中歐齊特琴家族的一支；匈牙利傳統中常見「有腹型」與「小頭型」等地方變體，常用於伴奏歌曲與舞蹈。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/citera-timbre.webp" alt="奇特拉琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 奇特拉琴音色明亮清澈，帶金屬弦的共鳴質感；旋律弦清晰突出，低音弦與共鳴弦提供持續背景。音域隨琴弦數量與定弦而異，平放撥奏時共鳴豐富，適合表現民間歌曲與舞曲。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/citera-material.webp" alt="奇特拉琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身為木製長方形共鳴箱，長約半公尺，以三支短腳架高；指板上有兩排品位，琴弦以鋼弦或腸弦為主，分旋律、低音與共鳴弦三組，另一端設有調音釘。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/citera-technique.webp" alt="奇特拉琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將琴平放於桌面或腿上，以撥片或指尖撥奏旋律弦，必要時撥動低音與共鳴弦；左手按弦或用品位取音，右手控制觸弦角度與力度。初學可先練空弦與簡單旋律，再練習低音伴奏與共鳴弦的搭配。

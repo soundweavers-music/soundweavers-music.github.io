@@ -28,16 +28,24 @@ youtube_ids: EcY0B5i6wMw 9tEnylz_cGU
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombarde-history.webp" alt="布列塔尼嗩吶——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 布列塔尼轟炸管起源於中世紀伊比利亞半島，後傳入法國西北部的布列塔尼地區。這種雙簧木管樂器在十五至十六世紀逐漸演變完善，以其強烈而穿透力的音色著稱。轟炸管最初用於宗教儀式和軍事場合，因音量宏亮而得名。隨著布列塔尼民間文化的發展，該樂器逐漸成為當地傳統音樂的重要組成部分，特別是在民俗慶典和風笛樂隊中扮演要角。十九世紀至今，轟炸管作為布列塔尼文化認同的象徵，持續在傳統音樂表演中發揮作用，並在民族音樂復興運動中獲得新生，成為歐洲傳統樂器保護與傳承的典範。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombarde-timbre.webp" alt="布列塔尼嗩吶——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 布列塔尼嗩吶屬氣鳴雙簧樂器，以雙簧片發聲，用於傳統布列塔尼音樂。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/bombarde-material.webp" alt="布列塔尼嗩吶——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 布列塔尼轟炸管主要由木材製成，管身採用楓木或梨木等硬質木料雕刻而成。樂器雙簧片由蘆葦製作，能產生其特有的明亮音色。音孔設計寬大，便於發聲。管體內部經過精細打磨以確保音質。某些版本的轟炸管底部可能配有皮革綁帶或布製繫帶固定。整體結構堅固耐用，適應戶外演奏的環境需求。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/bombarde-technique.webp" alt="布列塔尼嗩吶——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 ※此段資料有限：此樂器為氣鳴樂器，使用雙簧片發聲，演奏傳統布列塔尼音樂。

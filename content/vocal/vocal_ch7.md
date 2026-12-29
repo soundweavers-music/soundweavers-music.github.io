@@ -46,6 +46,8 @@
 
 **河與落葉。** 母音是一條河，子音是河面上的落葉。落葉碰一下水面就過去，不會把河擋住。你如果拿刀往河裡砍，水花四濺，河也斷了。失真的地方是：落葉完全被動，子音需要準確的動作，你要的是輕而準，不是完全不做。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch07-s04.webp" alt="咬字與發音：清晰傳達歌詞的第一步 (唇齒舌的基礎協調，不咬死字)－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **蓋印章。** 章要蓋得清楚，靠的是位置對、力道剛好、一下就起來。你在紙上轉一圈壓實，字反而糊掉。
 
 **鼓棒。** 鼓棒碰到鼓皮就離開，聲音是鼓皮自己響的。子音就是那一下接觸，響的是後面的母音。你把鼓棒壓在鼓皮上不放，鼓就不響了。
@@ -114,3 +116,5 @@
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* 音量增加時，聲道共鳴的調整是可量測的動作，不只是「感覺」；改的是形狀，不是力氣。[PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/)。
 - **Lee, S. H., Kwon, H. J., & Choi, H. J. (2008).** The singer's formant and speaker's ring resonance: a long-term average spectrum analysis. *Clinical and Experimental Otorhinolaryngology.* 母音與聲道形狀會改變高頻能量群（歌手共振峰約在 2.8–3.2 kHz 附近）。[PMID 19434279](https://pubmed.ncbi.nlm.nih.gov/19434279/)。
 - **Guzman, M., Laukkanen, A. M., & Krupa, P. (2013).** Vocal tract and glottal function during and after vocal exercising with resonance tube and straw. *Journal of Voice.* 吸管發聲對聲道與聲門的影響；拿它檢查母音線條有沒有斷，很好用。[PMID 23683806](https://pubmed.ncbi.nlm.nih.gov/23683806/)。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch07-s07.webp" alt="咬字與發音：清晰傳達歌詞的第一步 (唇齒舌的基礎協調，不咬死字)－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

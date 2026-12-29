@@ -28,16 +28,24 @@ youtube_ids: 2WJhax7Jmxs uroq1f8Dt5U
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-history.webp" alt="雙簧管——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雙簧管由蕭姆管發展而成，遠源可追溯至埃及、美索不達米亞與希臘、羅馬的簧管樂器。早期奇里米亞經中東與歐洲交流傳入，十字軍東征使歐洲人接觸祖爾納。13世紀隨祖爾納再現，經歐洲風笛演變，17世紀成為法國 hautbois。17世紀中葉的標準雙簧管分三節、取消簧片下方木製唇托，起源與發明者不明，旁證指向菲利多與奧特泰爾家族。它迅速傳遍歐洲，曾為早期軍樂隊主旋律樂器，後由單簧管接替；巴洛克型多為黃楊木、三鍵，音域約C4至D6。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-timbre.webp" alt="雙簧管——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雙簧管以兩片簧片束合振動，並帶動圓錐形管腔中的氣柱發聲，音色明亮且具穿透力，在大型合奏中較易聽見。標準雙簧管屬高音聲部，常見音域約自降B3至G6；另有資料記為約兩個半八度，自降B至f³。演奏者以口型、嘴唇壓力與氣壓調節音量、音色與音準，簧片狀態亦影響發聲。同族樂器依音域不同而有高音雙簧管、英國管、柔音雙簧管、低音雙簧管與赫格管，標準雙簧管音域較高，泛音較多，常被用作樂團調音基準。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-material.webp" alt="雙簧管——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 雙簧管屬氣鳴樂器，發聲體為雙簧片，通常以蘆葦莖部製作，亦有竹蔗或竹片；簧片下方以尼龍線纏繞固定於銅製軟木管，另有金、銀或特殊合金軟木管。管身多為木製，高階琴身常用非洲黑木，亦有塑膠、全透明合成樹脂，以及玫瑰木、可樂豆木等材質。音孔上裝有鍍金或鍍銀按鍵。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/oboe-technique.webp" alt="雙簧管——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 雙簧管為氣鳴樂器，歐洲、法國常見，發聲依靠雙簧片與氣柱振動。吹奏要點：簧片先以清水泡數分鐘，使蘆葦纖維吸水具彈性；上下唇包住牙齒，呈小「O」形含住簧片，手指按鍵改變音高。吹奏採腹式呼吸，以腹部控制氣壓，並先吐氣再吸氣。初學者宜選較薄現成簧片，較易發聲但音色欠圓潤；需反覆練習嘴唇、舌頭、喉嚨與呼吸協調，避免壓力過大造成尖銳聲音。

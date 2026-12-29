@@ -28,16 +28,24 @@ youtube_ids: yvQpNoQ6lxI 2aOQ2P8hR1c
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-bouzouki-history.webp" alt="愛爾蘭布祖基琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 愛爾蘭布祖基琴由希臘布祖基琴演變而來。1960年代中期，Johnny Moynihan 將四組弦版本引入愛爾蘭傳統音樂並改調；Alec Finn 引入三組弦版本。1970年代初，Dónal Lunny 把低音八度弦改為同度弦，並委託 Peter Abnett 製成首把專為愛爾蘭音樂而作的琴。其後傳入歐洲與北美民謠。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-bouzouki-timbre.webp" alt="愛爾蘭布祖基琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 愛爾蘭布祖基琴為撥弦共鳴樂器，常見四組弦調音 G2-D3-A3-D4。其聲音由弦振動經琴身共鳴產生；低兩組 G、D 弦由希臘式八度弦改為同度弦，使低頻較受強化。與希臘四組弦布祖基琴的 C3-F3-A3-D4 調音不同，較接近三組弦 D3-A3-D4，適合調式和聲伴奏。與八度曼陀林相比，其有效弦長多為24至25吋，可達26或27吋；在愛爾蘭音樂中多用於和弦或對位伴奏，旋律常由長笛、提琴演奏。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-bouzouki-material.webp" alt="愛爾蘭布祖基琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 已知早期愛爾蘭布祖基琴有由三片部分拼板組成的背板與直側板，後來常見平背直側；部分製琴師採用曼陀林式調音機械，並借鏡美式雕刻面板與背板曼陀林的細節與風格，亦有拱頂設計。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/irish-bouzouki-technique.webp" alt="愛爾蘭布祖基琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 初學可先以常見 G2−D3−A3−D4 定弦，以撥弦發聲，練習和弦或對位伴奏。愛爾蘭傳統音樂中，旋律多由長笛、小提琴等演奏，布祖基琴常作伴奏，故初學宜先穩定伴奏與調式和聲，再嘗試旋律演奏。其他調音如 G2−D3−A3−E4、A2−D3−A3−D4 亦可使用；Open G 調音可用於瓶頸滑音演奏。

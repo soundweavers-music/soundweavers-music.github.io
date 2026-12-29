@@ -27,15 +27,23 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Binzasara_1.jpg
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kokiriko-history.webp" alt="小切子——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小切子是日本傳統樂器，起源於富山縣南礪市五箇山地區。這種竹製打擊樂器在中世紀作為街頭藝人的表演工具而誕生，當時稱為「小切子」的藝人經常攜帶此樂器進行雜技表演和歌舞表演。到了江戶時代，小切子逐漸演變成民間音樂的重要伴奏樂器，特別是在「小切子節」和「小切子舞」等民間歌舞表演中廣泛使用。樂器由竹筒製成，名稱也因此有「竹筒」的漢字表記。隨著時間演進，小切子從單純的街頭表演工具發展為正式的民間文化藝術，並在日本各地民俗祭典和傳統表演中得以傳播保存，成為日本傳統音樂文化的重要組成部分。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/kokiriko-timbre.webp" alt="小切子——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 小切子發出的聲音清脆明亮，具有穿透力強的特徵，屬於高頻音域的打擊樂器。其音色質感輕快而乾淨，帶有竹製樂器特有的溫潤木質感，不失活力。演奏時透過竹筒的體鳴共鳴方式，產生清晰而富有節奏感的音響。相比於沉悶的鼓類樂器，小切子音色更顯輕盈靈動；與木魚或響板相比，其音質更具溫度與柔和感。在民間舞蹈伴奏中，小切子的聲音能有效穿過人聲與歌唱，營造出歡快、跳躍的氛圍，是日本傳統民俗表演中不可或缺的節奏烘托樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kokiriko-material.webp" alt="小切子——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 kokiriko 為體鳴樂器，以竹片為發聲體；演奏者每手各持一片，以指尖夾持並旋轉敲擊。竹片長約七寸半（約二十三公分），直徑約一公分。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/kokiriko-technique.webp" alt="小切子——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手持樂器，以敲擊方式發聲。手持樂器本體，透過敲擊、搖晃、刮奏或撥彈等方式使樂器本身震動發聲。不同部位和不同力道會產生不同音色。練習時先確認正確持琴姿勢，掌握基本發聲方式後再練習節奏型和旋律。以敲擊方式發聲，注意敲擊位置和力度控制。

@@ -36,6 +36,8 @@ One more contrast that is easy to overlook: it isn't only loud and soft, it's dr
 
 **Lighting.** With every light in the room on you can't tell what matters; leave one lamp on the table and the table becomes the subject. The chorus is that lamp. The problem usually isn't that the lamp is too dim, it's that the other lights weren't switched off.
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch38-s04.webp" alt="Planning the Emotional Line in Depth: Distributing Tension Between Verse and Chorus — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Drawing a bow.** The fuller the draw, the further the arrow flies. But you can't hold a full draw for the whole song — your hand shakes and the arrow goes crooked. The verse is those seconds of drawing; what the listener hears is not the arrow but the sound of a string getting tighter.
 
 **Talking.** Telling one person a secret: small voice, lots of breath, syllables running together. Shouting to someone across the road: loud voice, long vowels, very clear consonants. The same sentence sounds completely different in the two situations. The sections of a song are situations, not a volume knob.
@@ -100,3 +102,5 @@ Next chapter moves the camera in: if the verse is that small, how do you make it
 - **Lebowitz, A., & Baken, R. J. (2011).** Correlates of the belt voice: a broader examination. *Journal of Voice.* Belt is not a single parameter but a combination of features; "singing big" is not the same as turning the volume up. [PMID 20236798](https://pubmed.ncbi.nlm.nih.gov/20236798/).
 - **Vurma, A. (2022).** Amplitude Effects of Vocal Tract Resonance Adjustments When Singing Louder. *Journal of Voice.* When the volume increases, the adjustment of vocal tract resonance is a measurable action, not only a subjective sensation. [PMID 32624371](https://pubmed.ncbi.nlm.nih.gov/32624371/).
 - **Thorpe, C. W., Cala, S. J., & Chapman, J. (2001).** Patterns of breath support in projection of the singing voice. *Journal of Voice.* Support is not a single action, and different singers reach the same result with different trunk strategies. That is also why there can be several ways to drive a chorus. [PMID 12269638](https://pubmed.ncbi.nlm.nih.gov/12269638/).
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch38-s07.webp" alt="Planning the Emotional Line in Depth: Distributing Tension Between Verse and Chorus — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>

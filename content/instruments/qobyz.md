@@ -28,16 +28,24 @@ Qobyz（庫布茲）是哈薩克、卡拉卡爾帕克、巴什基爾與韃靼等
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/qobyz-history.webp" alt="海琴／庫布茲——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫布茲為古代突厥擦弦樂器，流傳於哈薩克、卡拉卡爾帕克、巴什基爾與韃靼等地，柯爾克孜變體稱克爾-基亞克。傳統上與薩滿及巴克瑟儀式相關，起源傳說與科爾庫特阿塔連結，但非可考年代。1930年代蘇聯哈薩克民族樂隊使其出現四條金屬弦改良型；傳統兩弦因儀式色彩一度式微，1960至70年代後復興。卡拉卡爾帕克仍由吉勞用於史詩吟唱，2025年列入聯合國教科文組織緊急保護名錄。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/qobyz-timbre.webp" alt="海琴／庫布茲——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 庫布茲為無品擦弦魯特琴，兩條馬尾弦不靠指板按壓，而以手指接觸弦發音；共鳴箱下半蒙皮、上半開放。演奏者以指壓與弓重變化產生裝飾音、泛音與對比音色，弓的壓力與角度可強調較密的低音區，或帶出較高泛音。歷史樂器有時附金屬墜子，移動時加入體鳴聲。現代化版本改四條金屬弦，音域可達兩個八度，音色較接近小提琴。與撥弦 dombra 不同，庫布茲以弓摩擦發聲；其無品、弦離頸遠，也與常見有指板擦弦魯特琴的按弦方式不同。音量控制未見明確記載。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/qobyz-material.webp" alt="海琴／庫布茲——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 庫布茲傳統琴身多以整塊木料製成，常見胡桃木或樺木，琴頸無品；共鳴箱上半部開放，下半部蒙動物皮膜，記載有山羊皮、駱駝羔皮或羊皮。琴弦以馬尾編成，另有記載提到早期一條馬尾或牛筋弦，以及三條駱駝筋弦。琴弓亦用馬尾。部分歷史樂器在音箱內加金屬吊墜或小金屬片。改良版則見松木面板、蟒皮或羊皮、指板與四條鋼絲弦。弦軸等部件材質未詳。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/qobyz-technique.webp" alt="海琴／庫布茲——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 傳統演奏時將琴身垂直持握，琴弦懸離琴頸，不以按壓指板取音，而以手指接觸弦、配合弓壓與角度改變音高、裝飾音、泛音與音色。弓多以馬尾製成，基本操作順序為持琴、以弓觸弦、調整觸弦力度與弓的角度，以區分低音與高音泛音。卡拉卡爾帕克傳統中，技法多透過家庭、師徒、工作坊或正式教育傳承，並用於敘事吟唱伴奏、持續音支持與器樂旋律。

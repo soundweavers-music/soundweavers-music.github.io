@@ -28,15 +28,23 @@ youtube_ids: -5xJW-jHI24 3wIqw_sVxkE
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cowbell-instrument-history.webp" alt="牛鈴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 牛鈴起源於牧場，牧人將鈴掛在動物頸部以辨識位置，因牛使用廣泛而得名。早期與傳統為金屬，現代有合成材料。無舌片金屬牛鈴為拉丁美洲音樂與哥哥音樂的重要元素，西非成對或三件組合，巴西稱阿戈戈，古巴稱森塞羅，加勒比與蒂姆巴爾斯同裝。調音牛鈴用於北阿爾卑斯山旅遊與古典音樂，如理查德·施特勞斯《阿爾卑斯交響曲》。體育噪音器傳統可能源自19世紀棒球在牛牧場，後擴展至多項賽事；美國密西西比州立大學與東南聯盟2010、2014規則調整。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/cowbell-instrument-timbre.webp" alt="牛鈴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 牛鈴擁有明亮、清脆的音色質感，具有高度的穿透力和金屬感。其音域相對較高，聲音尖銳而富有節奏感。當敲擊時，牛鈴產生的聲音快速衰減，缺乏長時間的共鳴，但其獨特的「叮噹」音質卻能在樂隊中脫穎而出。相比鼓類樂器的低沉厚重，牛鈴更顯輕盈靈動；與鑼鐘相比，牛鈴的音色更加尖銳刺激，缺乏深邃的共鳴底蘊。其聲音以無調性為特徵，透過金屬材質的自然共振產生獨特的音響效果，在拉丁音樂和流行樂中常用於強化節奏感和營造歡快的氛圍。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cowbell-instrument-material.webp" alt="牛鈴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 牛鈴為體鳴樂器，Hornbostel–Sachs 編號 111.242.11，基本資料地區為歐洲。傳統上以金屬製成，現代部分變體使用合成材料。調音牛鈴（Almglocken）通常為球狀黃銅鈴，保留金屬舌片；無舌牛鈴亦以金屬製成，以棒敲擊。另有圓柱形木製音塊以相同方式演奏，亦稱 agogô。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/cowbell-instrument-technique.webp" alt="牛鈴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 牛鈴為體鳴樂器，演奏時一手持握鈴體，另一手持鼓棒敲擊；音色可透過敲擊不同部位與手掌遮音改變。多鈴組合可分別敲擊或相互撞擊，亦可用改裝大鼓踏板以腳演奏，或以低音提琴弓拉奏。初學先練穩定持鈴、控制敲擊點與延音，再練習不同鈴位的節奏變化。

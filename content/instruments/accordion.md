@@ -28,16 +28,24 @@ youtube_ids: f5UGmlSWQYs uhPhK57_Hbo
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/accordion-history.webp" alt="手風琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 手風琴為風袋驅動的自由簧氣鳴樂器，名稱源自19世紀德語Akkordeon。基本形式據信1822年由柏林的Buschmann發明，2006年曾發現疑似更早樂器。1829年Demian在維也納取得專利，其器僅有左手鍵板，可一鍵發和弦並具雙向簧系統。1828年前後傳入英國，1831年《泰晤士報》曾報導，1840年代在紐約流行；1830年俄國圖拉的Sizov與Vorontsov開始製作，後大量生產。1844年Wheatstone取得concertina專利，1854年Müller著書記錄多樣樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/accordion-timbre.webp" alt="手風琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 手風琴以風袋推拉使氣流通過黃銅或鋼簧片發聲，按鍵或按鈕開啟氣門；音量由風袋推拉與氣門開啟控制，相對簧片上的閥門可減少漏氣並使音量較響。音域隨鍵數、按鈕數與音栓配置而異。右側演奏旋律，左側以低音或預設和弦按鈕伴奏，形成旋律與伴奏合一的音色層次。同族六角風琴、口琴、班多鈕手風琴無此旋律伴奏雙重性；簧風琴與美國簧風琴同屬自由簧氣鳴，但較大且置於地面或台面。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/accordion-material.webp" alt="手風琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 手風琴的發聲體為自由簧：簧片為黃銅或鋼製薄片，置於簧框中，氣流通過時振動發聲。樂器另有相對簧片上的閥片，用以減少漏氣並使音量增大。演奏時以風袋壓縮或擴張空氣，右側按鍵或按鈕、左側貝斯或預設和弦按鈕控制氣門開啓。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/accordion-technique.webp" alt="手風琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏手風琴時，演奏者以右手按鍵盤或按鈕奏旋律，以左手按貝斯或預設和弦按鈕伴奏，同時壓縮或擴張風袋，使氣流通過簧片發聲。初學可先練習風袋方向與按鍵的配合，因部分手風琴為雙向簧系統，同一鍵在拉、推風袋時可能發出不同音高。風袋也是控制發聲與articulation的主要手段。

@@ -28,15 +28,23 @@ youtube_ids: hZpv8bcKAMI xRmTOLgONBM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tamborim-history.webp" alt="塔博林鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔博林鼓源自巴西，是一種融合歐洲與非洲音樂傳統的打擊樂器。該鼓由葡萄牙殖民者帶來的歐洲框架鼓演變而成，經過數個世紀的文化交融，最終在巴西發展出獨特的形態。葡萄牙人抵達巴西時攜帶了各類框架鼓，這些樂器與非洲奴隸帶來的打擊樂傳統相互融合，逐漸演化為塔博林鼓。該樂器在十九世紀至二十世紀初期，特別是在巴西的桑巴音樂文化中得到廣泛應用與發展。隨著桑巴音樂在全球流行，塔博林鼓也隨之傳播至世界各地。其獨特的高音色和簡潔的設計使其成為巴西民族音樂的重要象徵，並在現代音樂教育與專業演奏中佔據重要地位。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tamborim-timbre.webp" alt="塔博林鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔博林鼓擁有明亮、尖銳的高頻音色，具有清晰的穿透力和乾淨的音質感。由於鼓面張得極緊，其音響特徵表現為高音域的快速衰減，延音極短，音色簡潔而直接。鼓框結構決定了其共鳴方式相對受限，主要依靠膜面的振動產生聲響，缺乏深層的共鳴厚度。相較於音色溫潤、共鳴充足的傳統鼓類，塔博林鼓更為乾脆有力；而與帶有金屬響弦的鈸鼓相比，它缺少那種閃爍的金屬感，聲音更純粹。這種獨特的音色特徵使其在巴西森巴樂隊中能夠切割出清晰的節奏線條，成為重要的律動引導樂器。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tamborim-material.webp" alt="塔博林鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔博林鼓為膜鳴樂器，Hornbostel–Sachs 編號 211.311，來自巴西。其鼓框寬六吋，材質可能為金屬、塑膠或木頭；鼓面通常為尼龍，並調得很緊，以產生高音、尖銳音色與最少延音。樂器沒有響弦或鈴片。演奏時多用小木鼓棒，在桑巴巴圖卡達則以數條尼龍或聚縮醛線綁成之鼓槌。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tamborim-technique.webp" alt="塔博林鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔博林鼓為巴西膜鳴框鼓，鼓面通常緊調以產生高而短促音色。初學可先以弱手固定鼓框，拇指跨過鼓緣輕壓鼓面或握住框邊，其餘手指捲於鼓緣下，食指按放鼓面下方以改變音高；強手持小木鼓棒，或在桑巴巴圖卡達中使用多股尼龍或聚縮醛線綁成的鼓槌，偏中心敲擊。基本操作順序為持鼓、敲擊、交替主節奏型與特色短句，必要時翻轉鼓身或敲鼓緣。

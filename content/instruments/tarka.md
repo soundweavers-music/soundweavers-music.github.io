@@ -28,6 +28,8 @@ youtube_ids: wD0tvZiDysM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tarka-history.webp" alt="塔爾卡笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾卡笛是源自南美安地斯山脈的傳統樂器，起源於秘魯、玻利維亞等地的印加文明時期。這種六孔或八孔的豎笛，以其溫暖而富有表現力的音色聞名，在當地民間音樂中扮演重要角色。
 
 塔爾卡笛的發展與安地斯地區的文化演變密切相關，結合了前哥倫布時期的樂器傳統與西班牙殖民時期帶入的影響。隨著時間推移，這種樂器成為民族音樂的象徵，特別是在傳統舞蹈和宗教儀式中廣泛使用。
@@ -36,11 +38,17 @@ youtube_ids: wD0tvZiDysM
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tarka-timbre.webp" alt="塔爾卡笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 塔爾卡笛音色明亮穿透，具有溫暖而富有穿透力的質感。其音域寬廣，從低音區的深沉厚重到高音區的清亮尖銳，都能有效發聲。樂器透過氣流振動音孔周圍的空氣柱而產生共鳴，形成獨特的諧波結構。塔爾卡笛的中低音區溫潤飽滿，類似於陶製笛樂的溫暖感；高音區則清脆明亮，可與竹笛相比。與豎笛相比，其音色更具民族特色與原始質感；與橫笛相比則更顯渾厚有力。整體音響特徵兼具抒情性與表現力，能夠演奏複雜的旋律線條，在南美民族音樂中具有重要地位。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tarka-material.webp" alt="塔爾卡笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 塔爾卡笛為安地斯原住民氣鳴笛，通常以木材製成。發聲部件方面，吹口端有哨嘴，遠端有自由孔，指孔六個。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tarka-technique.webp" alt="塔爾卡笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

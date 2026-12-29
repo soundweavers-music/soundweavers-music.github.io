@@ -28,16 +28,24 @@ youtube_ids: xsg48QPwSA8
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/western-flute-history.webp" alt="西洋長笛——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西洋長笛為橫吹氣鳴樂器，前身是無鍵木製橫笛，後增至八鍵。橫笛約經拜占庭自亞洲傳入歐洲，1285年見於Adenet le Roi文字；1470年代因瑞士軍隊信號用途擴散，16世紀末進入宮廷、劇場與室內樂。巴洛克時期重新設計為traverso（巴洛克橫笛），採圓錐管、三或四節與一鍵，音域較寬且穿透。19世紀Theobald Boehm於1847年取得專利鍵系統，改用金屬、大音孔與連動鍵，奠定現代長笛。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/western-flute-timbre.webp" alt="西洋長笛——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 西洋長笛為橫吹氣鳴樂器，氣流吹過吹孔邊緣發聲。現代長笛音域可達三個八度，並含第四八度的 C7、C♯7、D7，必要時可奏更高音。巴洛克長笛所需氣流較少，音色較柔和、圓潤，易與管弦樂其他樂器融合；演奏者以嘴部微調及將樂器轉向或轉離身體來調整音高與音準。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/western-flute-material.webp" alt="西洋長笛——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 西洋長笛以氣柱發聲，琴身多為金屬、木質或兩者混合製成。巴洛克橫笛常見木質（多為黃楊木）、象牙與金屬，尾節鍵通常為金屬。十九世紀 Boehm 設計推動由木轉金屬，並使用大音孔與鍵系統。Meyer 長笛有金屬襯象牙或木質吹節，後期木身配金屬象牙吹節。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/western-flute-technique.webp" alt="西洋長笛——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將吹口對準嘴唇，穩定吹氣入管。將吹口對準嘴唇，以穩定的氣流吹入管身。嘴唇的形狀和張力影響音高與音色。手指按壓音孔或活塞改變有效管長以控制音高。以穩定氣流吹入管口，嘴唇控制音色，氣息決定音量。

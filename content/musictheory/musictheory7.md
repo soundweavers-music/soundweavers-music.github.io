@@ -73,6 +73,8 @@
 - [Wikipedia：Phrase (music)](https://en.wikipedia.org/wiki/Phrase_(music)) —— 樂句的長度與前句、後句的問答關係，對應 30.2–30.3。
 - [Wikipedia：Period (music)](https://en.wikipedia.org/wiki/Period_(music)) —— 樂段由前句與後句構成的一問一答結構，對應 30.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch30-s01.webp" alt="動機與樂句——音樂的最小單位－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 31 章：旋律的形狀——輪廓、級進與跳進
 
@@ -136,6 +138,8 @@
 - [Wikipedia：Melody](https://en.wikipedia.org/wiki/Melody) —— 旋律的定義，並指出旋律可由輪廓、級進或跳進、音域等角度描述，對應 31.1。
 - [Wikipedia：Melodic motion](https://en.wikipedia.org/wiki/Melodic_motion) —— 級進與跳進（conjunct / disjunct）的差別，以及拱形等旋律輪廓類型，對應 31.1–31.2。
 - [Wikipedia：Range (music)](https://en.wikipedia.org/wiki/Range_(music)) —— 音域的定義與常見人聲、樂器的音域，用來判斷旋律適合誰唱，對應 31.3。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch31-s01.webp" alt="旋律的形狀——輪廓、級進與跳進－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 32 章：曲式——一段旋律如何長成一首歌
@@ -212,6 +216,8 @@ V  IV I  V
 - [Wikipedia：Musical form](https://en.wikipedia.org/wiki/Musical_form) —— 用 A、B、A′ 標記段落順序，以及常見的基本曲式，對應 32.1–32.2。
 - [Wikipedia：Song structure](https://en.wikipedia.org/wiki/Song_structure) —— 流行歌的主歌、副歌、橋段等段落安排，對應 32.4。
 - [Wikipedia：Twelve-bar blues](https://en.wikipedia.org/wiki/Twelve-bar_blues) —— 十二小節藍調以 I、IV、V 構成的曲式骨架，對應 32.5。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch32-s01.webp" alt="曲式——一段旋律如何長成一首歌－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 33 章：對位與織體——兩條旋律怎麼一起走
@@ -292,5 +298,7 @@ V  IV I  V
 - [Wikipedia：Counterpoint](https://en.wikipedia.org/wiki/Counterpoint) —— 對位的定義，以及聲部同時移動的方式（平行、反向、斜向）如何被規範，對應 33.1–33.2。
 - [Wikipedia：Fugue](https://en.wikipedia.org/wiki/Fugue) —— 賦格以主題在不同聲部模仿堆疊，對應 33.4。
 - [Wikipedia：Texture (music)](https://en.wikipedia.org/wiki/Texture_(music)) —— 主調、複調等織體的分類，對應 33.5。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch33-s01.webp" alt="對位與織體——兩條旋律怎麼一起走－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

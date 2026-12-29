@@ -38,6 +38,8 @@ One more thing: these three are timbre, not volume. When you add delivery the vo
 
 **Chilli.** A teaspoon of chilli oil in a bowl of noodles makes you notice the aroma; add half a can and all you taste is heat. Fry is the chilli oil: a drop is enough. The test isn't "can I feel it", it's "would I miss it if it were taken away".
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch39-s04.webp" alt="The Micro-World of Delivery: Cry, Sigh and the Friction at the Edge of the Voice — An analogy (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **Blowing out a candle.** You blow, the flame goes out, but the smoke drifts for a moment before it disperses. A sigh is that smoke: the vibration has stopped, the airflow is still moving. Many people fail because they stop the air at the same time, the flame and the smoke vanish together, and it sounds cut off with a knife.
 
 **Lifting the brush.** In brush calligraphy the last stroke doesn't leave the paper straight away; you lift the brush and draw the tip to a point. Lift too fast and the edge frays, lift too slowly and the ink pools. A sigh is that lift: let some pressure go and the line thins naturally.

@@ -28,16 +28,24 @@ youtube_ids: Tuzl9-WqiAM hr0om5G4dRw
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/leiqin-history.webp" alt="擂琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 擂琴為中國弓弦樂器。它由山東傳統民間音樂家 Wang Dianyu 於 1920 年代末創造，並由更早的傳統樂器 zhuihu 改編而來。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/leiqin-timbre.webp" alt="擂琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 擂琴為中國弓弦樂器，琴身以黃銅與木製成，蒙蛇皮，兩弦跨過置於蛇皮上方的小橋，指板無品。演奏時以弓摩擦弦，弦按在指板上，不同於二胡等胡琴，而與三弦相同。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/leiqin-material.webp" alt="擂琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 琴身以黃銅與木製成，共鳴面蒙蛇皮；指板為木質且無品。兩根弦跨過置於蛇皮近上緣的小琴橋，並由可移動的「山口」固定。演奏時另用木製腿托，底面平滑。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/leiqin-technique.webp" alt="擂琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者坐姿，琴身置於腿上，琴桿垂直或近垂直。以弓拉奏兩弦，弦經蛇皮上的小琴橋，由活動構件「山口」固定。按弦時以手指觸弦貼指板，方法與三弦相同，不同於二胡等胡琴。初學者可用木製、底面平滑的腿托，協助穩定琴身並控制按弦壓力。

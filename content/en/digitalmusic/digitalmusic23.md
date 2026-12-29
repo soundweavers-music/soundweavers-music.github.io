@@ -241,4 +241,9 @@ Here is a complete Mandopop vocal workflow that works in any DAW:
 
 Mandopop vocal production is a craft that joins technique and art. The EQ, compression, de-essing and space covered in this lesson are the core tools every Mandopop mixer needs. But the most important thing is always your ears: settings are only a starting point, and the final test is whether it sounds right. Work with these tools and you will build your own mixing instinct, and every adjustment will get more precise and more efficient.
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch23-s10.webp" alt="Mandopop in Practice: Vocal Processing and De-essing — Closing (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 Next lesson we go into K-pop, and the Korean pop approach to vocals: extremely clean and full of energy. Stay tuned.
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch23-s11.webp" alt="Mandopop in Practice: Vocal Processing and De-essing — Further reading (hand-drawn watercolor illustration)" width="1024" height="768" loading="lazy" decoding="async"></figure>
+

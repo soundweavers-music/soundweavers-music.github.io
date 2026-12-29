@@ -28,16 +28,24 @@ youtube_ids: Olnm66Uxy8U SFgqDSBba1g
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/calliope-music-history.webp" alt="汽笛琴——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 汽笛琴由麻薩諸塞州伍斯特的 Joshua C. Stoddard 於 1855 年取得專利，構想可追溯至 1832 年的蒸汽小號。它原為鐵路與船隻信號裝置，後進入明輪船。1859 年 Arthur S. Denny 在倫敦水晶宮展示改良型，但未流行。1900 年代起改用紙卷自動演奏，壓縮空氣也逐步取代蒸汽。辛辛那提的 Thomas J. Nichol 在 1890 至 1932 年間製造許多存世樂器；1985 年起 David Morecraft 復興蒸汽式製作。20 世紀中期後因蒸汽動力式微，多數樂器消失。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/calliope-music-timbre.webp" alt="汽笛琴——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 汽笛琴以蒸汽或壓縮空氣吹動大型汽笛發聲，音量極大，部分小型者亦可在數里外聽見。演奏者無法改變音色或音量；丹尼改良型例外，可控制蒸汽壓力以改變音量。音樂表現僅限音高、節奏與時值。其汽笛按半音階調音，可有二十五至六十七支，傳統蒸汽式三十二支；音高受蒸汽溫度影響，上音區常走音，成為特色。不同於機械風琴，它以汽笛發音。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/calliope-music-material.webp" alt="汽笛琴——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 汽笛琴的發聲體為大型哨子，最初使用火車哨子。蒸汽型常見黃銅鍵盤，以耐熱、耐濕並呈現高度拋光的光澤。哨子共鳴管有捲製銅板，亦見鑄造青銅或黃銅。部分自裝式樂器置於雕刻、彩繪、鍍金的馬車上。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/calliope-music-technique.webp" alt="汽笛琴——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 操作時先以蒸汽鍋爐或壓縮空氣供氣，再以鍵盤、紙卷或數位音樂介面控制閥門，使氣流進入音笛發聲。初學重點在掌握音高、節奏與時值，因無法改變音色與音量；蒸汽式音高受溫度影響，需反覆調音。演奏者以鍵盤操作，樂器多置於船隻、馬戲團車或拖車上。

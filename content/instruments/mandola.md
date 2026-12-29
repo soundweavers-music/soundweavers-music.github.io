@@ -30,6 +30,8 @@ youtube_ids: OGXOhs3IgiM
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mandola-history.webp" alt="曼陀拉——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 曼陀拉的名稱可能源自古樂器 pandura，也寫作 mandora；變體後來可能受了義大利語「杏仁」一詞的影響。
 
 這件樂器很早便從魯特琴發展而來，形制更緊湊、造價也更低。不過它在各地的發展順序與命名如今已難以追查，歷史上與它相關或共用名稱的樂器很多：mandore、mandole、vandola（Joan Carles Amat 於 1596 年記載）、bandola、bandora、bandurina、pandurina，以及十六世紀德國的 quinterne／chiterna。
@@ -37,6 +39,8 @@ youtube_ids: OGXOhs3IgiM
 必須留意的是，不同時代與地區曾把相同或相近的名字用在明顯不同的樂器上，所謂「真正的曼陀拉」也曾有過多種不同的弦制。因此辨認曼陀拉不能只看名字，要看調弦與弦組。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mandola-timbre.webp" alt="曼陀拉——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 曼陀拉的定位可以用一句話說明：它站在曼陀林與大提琴之間的音區，扮演的正是中提琴在弦樂四重奏裡的角色。
 
@@ -46,11 +50,15 @@ youtube_ids: OGXOhs3IgiM
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/mandola-material.webp" alt="曼陀拉——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 文獻對曼陀拉具體用料的記載不多，常見作法是沿用曼陀林等魯特琴家族樂器的用料：面板以雲杉為主，背板與側板用楓木或玫瑰木等硬木，琴頸用桃花心木或楓木，指板用烏木或紫檀木。弦為金屬製，並成對同音配置。
 
 這些是製作慣例，不是這件樂器的定義特徵。曼陀拉的關鍵規格是琴格長度約 42 公分與 C3–G3–D4–A4 的調弦；用料會隨製作者與年代改變。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/mandola-technique.webp" alt="曼陀拉——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 曼陀拉以撥片演奏，持琴方式與曼陀林相同：琴身靠著身體，左手按弦，右手以撥片撥奏。由於琴格比曼陀林長，同一個音要伸得更遠，左右手都需要重新適應。
 

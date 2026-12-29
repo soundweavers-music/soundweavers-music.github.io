@@ -425,11 +425,15 @@ Notch Filter（陷波濾波器）是一種極窄的 EQ 衰減（極高的 Q 值�
 - [ ] 讀完「Mid-Side EQ：處理立體聲的頻率內容」與「Linear Phase vs. Minimum Phase EQ」，我能解釋 Mid-Side EQ 在處理什麼，並說出 Linear Phase 與 Minimum Phase 兩類 EQ 的差別與適用時機。
 - [ ] 讀完「完整的頻率遮蔽解決流程」、「進階技巧：Notch Filtering 的藝術」與「常見錯誤與注意事項」，我能照著章節流程處理一組互相遮蔽的音軌，說明 Notch Filtering 的使用時機，並列出至少兩個常見錯誤與注意事項。
 
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s11.webp" alt="進階 EQ：頻率遮蔽解決與 Tone Shaping－分段檢核（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 ---
 
 ## 結論
 
 進階 EQ 不僅僅是調整頻率高低而已，它是一門關於「空間分配」的藝術。在一個有限的頻譜範圍內，你的任務是讓每一個樂器都有屬於自己的頻率空間，互不干擾，同時又能在混音中扮演好各自的角色。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s12.webp" alt="進階 EQ：頻率遮蔽解決與 Tone Shaping－結論（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 頻率遮蔽是混音中最大的挑戰之一，但只要掌握了互補式 EQ、動態 EQ、M/S EQ 這些工具，你就能將一團混亂的聲音整理成層次分明、細節豐富的專業混音。而 Tone Shaping 則是將混音從「聽得清楚」提升到「有特色有個性」的關鍵——你不再只是消除問題，而是積極地為每個樂器賦予獨特的聲音性格。
 
@@ -442,5 +446,7 @@ Notch Filter（陷波濾波器）是一種極窄的 EQ 衰減（極高的 Q 值�
 - [Wikipedia：Auditory masking](https://en.wikipedia.org/wiki/Auditory_masking) —— 支撐第一、二節關於同時遮蔽與時間遮蔽的成因，以及如何辨識被遮蔽頻段的說明。
 - [Wikipedia：Audio equalization](https://en.wikipedia.org/wiki/Audio_equalization) —— 支撐第三、四節以互補式 EQ、動態 EQ 與頻率簽名進行 Tone Shaping 的原理。
 - [Wikipedia：Linear phase](https://en.wikipedia.org/wiki/Linear_phase) —— 支撐第六節線性相位與最小相位 EQ 在相位失真與群延遲上的差異。
+
+<figure class="paragraph-fig"><img src="/assets/digitalmusic/digitalmusic-ch16-s13.webp" alt="進階 EQ：頻率遮蔽解決與 Tone Shaping－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

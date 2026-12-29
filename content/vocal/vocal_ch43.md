@@ -42,6 +42,8 @@
 
 **戴著耳塞游泳。** 你不是不會游，是聽不到水和自己的呼吸，所以節奏亂了。把耳塞拿掉一半（只戴一邊），身體馬上找回原本的協調。對回機制：你失去的不是能力，是回饋管道；把一部分氣傳導還給你，動作就回來了。
 
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch43-s04.webp" alt="錄音室實戰 (一)：耳機監聽的適應與外耳聽覺重塑－打個比方（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 **用手電筒檢查牆面。** 監聽耳機像把手電筒貼著牆照：每一顆灰塵、每一道補土都看得見。現場演出像開著房間大燈，好不好看見得出來，細節看不到。手電筒不會把牆弄髒，它只是讓你第一次看清楚。比喻失真在於：手電筒照哪由你決定，耳機卻是全部一起送上來，所以你會被細節淹沒，需要主動選擇「這次只聽什麼」。
 
 **開車看後照鏡。** 耳機裡的自己是後照鏡：真實、即時，但視野窄，而且左右相反（聽起來比較扁、比較薄）。你不可能盯著後照鏡開車，但也不能沒有它。真正要練的是「看一眼就回來」，不是一直盯著。
@@ -80,3 +82,5 @@
 - **Bottalico, P., Graetzer, S., & Hunter, E. J. (2017).** Effect of Training and Level of External Auditory Feedback on the Singing Voice: Pitch Inaccuracy. *Journal of Voice.* [PMID 26948385](https://pubmed.ncbi.nlm.nih.gov/26948385/)。外部回饋音量過大時，音準反而變差——監聽開太大不是聽得更準，是更不準。
 - **Mürbe, D., Pabst, F., & Hofmann, G. (2002).** Significance of auditory and kinesthetic feedback to singers' pitch control. *Journal of Voice.* [PMID 12002886](https://pubmed.ncbi.nlm.nih.gov/12002886/)。音準同時依賴聽覺與身體感覺；戴耳機時這兩條路會衝突，所以會出現「聽得到卻唱不準」。
 - **Reed, C. N., Pearce, M., & McPherson, A. (2024).** Auditory imagery ability influences accuracy when singing with altered auditory feedback. *Music & Science.* [PMID 39219861](https://pubmed.ncbi.nlm.nih.gov/39219861/)。回饋被改變時，能在心裡先「聽見」目標音的人表現較好——這就是錄音室最需要的預先想像。
+
+<figure class="paragraph-fig"><img src="/assets/vocal/vocal-ch43-s07.webp" alt="錄音室實戰 (一)：耳機監聽的適應與外耳聽覺重塑－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>

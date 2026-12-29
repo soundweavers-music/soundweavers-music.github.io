@@ -28,16 +28,24 @@ youtube_ids: lo1_kChUB3E
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/electronic-drums-history.webp" alt="電子鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 1970年代初，The Moody Blues鼓手Graeme Edge與Sussex大學教授Brian Groves合作創造電子鼓，1971年用於歌曲Procession。1976年Pollard Industries推出首個商業電子鼓Syndrum，但經營失敗。1978年Simmons成立，1981年SDSV以六角鼓墊進入流行與搖滾編制。1980年代Pearl、Roland、Yamaha加入；1997年Roland TD-10改用數學模型與網狀鼓墊，後成V-Drums。2000年代後數位音源普及，2010年代高階機種改善觸發、鈸與踩鈸表現。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/electronic-drums-timbre.webp" alt="電子鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 電子鼓的音色由音源模組產生，可合成或取樣鼓、鈸與世界／管弦打擊樂器；若具MIDI（音樂數位介面），也能觸發其他電子音色。其發聲不靠鼓皮振動，而是壓電感測器偵測敲擊力度與位置，再由模組輸出，因此音量可透過耳機、鍵盤擴大器、公共廣播系統或音訊混音器調整。高階模組可選調音、鼓皮類型、材質與效果，鼓面與鼓邊能發出不同聲音，踩鈸可偵測開合與腳壓，鈸亦分鈸邊、鈸面、鈸帽與悶鈸。音域依所選音色與設定而定。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/electronic-drums-material.webp" alt="電子鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 電子鼓的演奏墊多為圓盤或淺殼，表面常覆橡膠、矽膠或布狀塗層，以提供鼓棒回彈；部分套件的鈸為塑膠或特殊聲學／電子鈸。壓電感測器嵌入矽膠、橡膠墊或鈸中，或裝於鼓皮下方。1997年Roland TD-10改用網狀墊，以雙層緊繃編織網纖維製成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/electronic-drums-technique.webp" alt="電子鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏者將鼓墊與鈸片依類原聲鼓組配置架設，手持鼓棒敲擊鼓墊；每次敲擊由感測器產生訊號，經線材送入鼓音模組，再輸出對應鼓聲或鈸聲。初學可先接耳機練習，或接擴音系統、混音器。具數位音樂介面功能的電子鼓組，還可觸發其他數位音樂介面聲音。

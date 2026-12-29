@@ -28,16 +28,24 @@ youtube_ids: 3rV2ZwyGdY8 HSqU5aTMN38
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-horn-history.webp" alt="細管上低音號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 細管上低音號源自1840年代阿道夫·薩克斯發展的薩克斯號家族，1850年代進入法國軍樂隊，經迪斯汀家族推動而普及於英國銅管樂隊。中東歐則受1835年低音大號影響，發展出轉閥與橢圓形制。美國南北戰爭時期軍樂隊採用降B調薩克斯號，戰後衍生鼓號樂隊傳統；1870年代大衛·布萊克利發展補償閥，20世紀美國學校與軍樂隊常用前閥式樂器。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-horn-timbre.webp" alt="細管上低音號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 細管上低音號屬唇振氣鳴銅管，音高為降B調，較小號或短號低一個八度。無按閥時，九英尺管身內氣柱振動產生降B泛音列；按閥加長管身，可奏完整半音階與音域。其管徑較上低音號窄、喇叭口擴張較小，有利高頻泛音，音色較明亮，近似長號。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-horn-material.webp" alt="細管上低音號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 ※此段資料有限：細管上低音號為銅管樂器，由活塞閥或轉閥、杯形吹嘴、管體與喇叭口等部件構成。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/baritone-horn-technique.webp" alt="細管上低音號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 演奏時以寬緣杯狀吹嘴貼合唇部，靠氣流與唇振發聲；按三或四個活塞閥（中東歐常見轉閥）加長管線以降低音高，取得半音階。初學可先掌握不按閥時的 B♭ 泛音列，再練習指法對應，並依譜面選擇 B♭ 高音譜號或低音譜號讀法。

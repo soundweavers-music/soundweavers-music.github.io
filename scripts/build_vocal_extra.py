@@ -1021,8 +1021,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         # Strip unwanted tags
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS, ALLOWED_ATTRIBUTES as BATTRS
         import bleach
-        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
-        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"]}
+        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","figure","figcaption","div","span"})
+        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title","width","height","loading","decoding"], "figure": ["class"], "div": ["class","data-cw","data-json"], "span": ["class"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
         html_body = inline_figures(cw.inject(html_body, "vocal", c["num"], c.get("title", ""), "zh"),
                                    ch_dir / "index.html")
@@ -1217,8 +1217,8 @@ document.addEventListener('DOMContentLoaded', function() {{
         html_body = markdown_to_html(c["raw"])
         import bleach
         from bleach.sanitizer import ALLOWED_TAGS as BTAGS, ALLOWED_ATTRIBUTES as BATTRS
-        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","div","span"})
-        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title"], "div": ["class","data-cw","data-json"], "span": ["class"], "h2": ["id"], "h3": ["id"], "h4": ["id"]}
+        allowed_tags = BTAGS.union({"p","pre","code","h1","h2","h3","h4","ul","ol","li","blockquote","strong","em","table","thead","tbody","tr","th","td","hr","br","img","figure","figcaption","div","span"})
+        allowed_attrs = {**BATTRS, "a": ["href","title","target","rel"], "img": ["src","alt","title","width","height","loading","decoding"], "figure": ["class"], "div": ["class","data-cw","data-json"], "span": ["class"], "h2": ["id"], "h3": ["id"], "h4": ["id"]}
         html_body = bleach.clean(html_body, tags=allowed_tags, attributes=allowed_attrs, protocols=["http","https","mailto"], strip=True)
         html_body = inline_figures(cw.inject(html_body, "digitalmusic", c["num"], c.get("title", ""), "zh"),
                                    ch_dir / "index.html")
@@ -1312,7 +1312,8 @@ def build_theory_pages(lang="zh"):
                               "tbody", "tr", "th", "td", "hr", "br", "img", "figure",
                               "figcaption", "div", "span"})
     allowed_attrs = {**_BA, "a": ["href", "title", "target", "rel"],
-                     "img": ["src", "alt", "title"],
+                     "img": ["src", "alt", "title", "width", "height", "loading", "decoding"],
+                     "figure": ["class"],
                      "div": ["class", "data-cw", "data-json"], "span": ["class"]}
 
     theory_dir = (CONTENT_DIR / "en" / "musictheory") if lang == "en" else (CONTENT_DIR / "musictheory")
@@ -1757,6 +1758,11 @@ def append_css():
   border-radius:14px; border:1px solid var(--line); background:var(--soft);
   box-shadow:0 10px 28px rgba(15,23,42,.10); }
 @media (max-width:640px) { .chapter-hero { margin:16px 0 22px; } .chapter-hero img { border-radius:10px; } }
+/* Paragraph watercolor illustrations (Muse.ai 2026-12-29 set) */
+.paragraph-fig { margin: 1.8em 0; }
+.paragraph-fig img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line); background:var(--soft); box-shadow:0 8px 22px rgba(15,23,42,.08); margin:0; }
+.vocal-content .paragraph-fig img, .markdown-body .paragraph-fig img { margin:0; max-width:100%; }
+@media (max-width:640px) { .paragraph-fig { margin:1.2em 0; } .paragraph-fig img { border-radius:9px; } }
 .vocal-nav-links { display:flex; justify-content:space-between; margin-top:48px; padding-top:24px; border-top:1px solid var(--line); }
 .vocal-nav-link { display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border:1px solid var(--line); border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; color:var(--muted); transition:all .15s; }
 .vocal-nav-link:hover { border-color:var(--accent); color:var(--accent); }

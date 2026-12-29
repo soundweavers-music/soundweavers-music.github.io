@@ -28,16 +28,24 @@ youtube_ids: z97mqEil3Ww ovdFSAAm0u0
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balafon-history.webp" alt="巴拉風——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉風起源至少可追溯至12世紀，口述歷史與馬里帝國興起相連。1352年，Ibn Battuta記錄馬里統治者Mansa Suleyman宮廷已有巴拉風。17世紀歐洲訪客描述其形制已近似現代樂器。大西洋奴隸貿易曾把演奏者帶到美洲，1776年《維吉尼亞公報》記載非洲裔美國人演奏barrafoo，但北美相關記錄至19世紀中葉消失。1980年代後，因非洲根源音樂與世界音樂發展，巴拉風復興；Rail Band（鐵路樂團）由Salif Keita領軍，東幾內亞馬寧卡人也把巴拉風演奏風格轉入吉他音樂。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balafon-timbre.webp" alt="巴拉風——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴拉風為以木鍵敲擊的體鳴樂器，鍵下懸掛大小漸變的葫蘆共鳴器，共鳴器小孔覆膜，產生帶鼻音的嗡嗡音色。常見十七至二十一鍵，可奏十八至二十一音，亦有更少鍵數者；調式可為四音、五音或七音。演奏以雙槌擊鍵，共鳴瓢大小影響音量：大型巴拉鍵長、共鳴瓢大，音域偏低；小型巴拉尼鍵短、共鳴瓢小，音域偏高。與同屬木琴家族的樂器相比，其特色在覆膜共鳴器。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/balafon-material.webp" alt="巴拉風——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 巴拉風的木條傳統以科索玫瑰木製成，慢火乾燥後削底調音；gyil則用利加硬木。固定式琴身以木框支撐，木條以皮帶懸掛，下方懸掛大小漸進的葫蘆共鳴器。共鳴器小孔覆以蜘蛛卵囊絲膜，今亦見香煙紙或塑膠薄膜；gyil以蜘蛛絲覆孔，羚羊筋與皮革固定。演奏槌為木製，槌頭纏橡膠。其餘部件材質未載明。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/balafon-technique.webp" alt="巴拉風——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 巴拉風通常以兩支包橡膠或樹膠的琴槌敲擊木鍵發聲。固定鍵型可坐於矮凳演奏，也可用肩帶或腰帶將琴框掛在身上站立演奏。初學時可先從自由鍵型或坑式巴拉風練習，將琴鍵獨立放置於軟墊面上，再逐步熟悉多鍵敲擊。部分傳統由一人以雙槌演奏多鍵，也有傳統讓兩名以上演奏者同守一個鍵盤。

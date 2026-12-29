@@ -67,6 +67,8 @@
 - [Wikipedia：Guido of Arezzo](https://en.wikipedia.org/wiki/Guido_of_Arezzo) —— 桂多與四線譜及音名唱名體系的建立，對應 6.2。
 - [Wikipedia：Clef](https://en.wikipedia.org/wiki/Clef) —— 譜號作為解碼鑰匙：指定某一條線代表哪個音，對應 6.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch06-s01.webp" alt="音樂的視覺密碼——譜號的起源與歷史演變－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 7 章：現代音樂的最常見視角——高音譜號（G譜號）
 
@@ -135,6 +137,8 @@
 - [Wikipedia：Clef](https://en.wikipedia.org/wiki/Clef) —— G 譜號由字母 G 演變而來，螺旋中心圈住第二線標定 G 音，對應 7.1–7.2。
 - [Wikipedia：Staff (music)](https://en.wikipedia.org/wiki/Staff_(music)) —— 五線譜的線與間、加線的用法，對應 7.2–7.3。
 - [Wikipedia：譜號](https://zh.wikipedia.org/wiki/譜號) —— 以中文說明高音譜號的形制與常見的使用樂器，對應 7.1–7.3。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch07-s01.webp" alt="現代音樂的最常見視角——高音譜號（G譜號）－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 8 章：低音的基石——低音譜號（F譜號）
@@ -207,6 +211,8 @@
 - [Wikipedia：Ledger line](https://en.wikipedia.org/wiki/Ledger_line) —— 加線如何把五線譜延伸到音域之外，對應 8.1 的加線問題。
 - [Wikipedia：譜號](https://zh.wikipedia.org/wiki/譜號) —— 以中文說明低音譜號的形制與常使用它的低音樂器，對應 8.1–8.3。
 
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch08-s01.webp" alt="低音的基石——低音譜號（F譜號）－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
+
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 9 章：靈活的中繼站——中音譜號（C譜號）與大譜表
 
@@ -271,6 +277,8 @@ C 譜號的美妙之處，就在於它的靈活性。它完美體現了樂譜系
 - [Wikipedia：Clef](https://en.wikipedia.org/wiki/Clef) —— C 譜號可以放在不同的線上（中音譜號、次中音譜號），對應 9.2。
 - [Wikipedia：Staff (music)](https://en.wikipedia.org/wiki/Staff_(music)) —— 大譜表把高音與低音兩個譜表用括號連成一份鋼琴譜，對應 9.3。
 - [Wikipedia：中提琴](https://zh.wikipedia.org/wiki/中提琴) —— 中提琴的音域正好落在高音與低音之間，對應 9.1。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch09-s01.webp" alt="靈活的中繼站——中音譜號（C譜號）與大譜表－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。
 ## 第 10 章：精準定位每一個音——變化音、科學音高與標準音
@@ -349,5 +357,7 @@ C 譜號的美妙之處，就在於它的靈活性。它完美體現了樂譜系
 - [Wikipedia：Accidental (music)](https://en.wikipedia.org/wiki/Accidental_(music)) —— 升、降、還原等變化記號如何改變音高，對應 10.1。
 - [Wikipedia：Enharmonic equivalence](https://en.wikipedia.org/wiki/Enharmonic_equivalence) —— 同音異名：為什麼同一個琴鍵可以有兩個名字，對應 10.2。
 - [Wikipedia：A440 (pitch standard)](https://en.wikipedia.org/wiki/A440_(pitch_standard)) —— A4＝440 Hz 的國際標準音與現代音高標記慣例，對應 10.3。
+
+<figure class="paragraph-fig"><img src="/assets/theory/theory-ch10-s01.webp" alt="精準定位每一個音——變化音、科學音高與標準音－延伸查證（手繪水彩插圖）" width="1024" height="768" loading="lazy" decoding="async"></figure>
 
 > 以上為公開百科與官方文件，供對照其中原理；章內的操作建議仍以課程內容為準。

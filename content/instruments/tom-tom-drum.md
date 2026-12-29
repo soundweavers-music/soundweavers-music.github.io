@@ -28,15 +28,23 @@ youtube_ids: 6Kqin_fuBrc dy6B4lNixi4
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tom-tom-drum-history.webp" alt="通通鼓——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 通通鼓為無響弦圓筒形膜鳴鼓，名稱來自英屬印度語與僧伽羅語，二十世紀初加入鼓組。前身可追溯斯里蘭卡僧伽羅人用於佛教儀式的Thammattama，常與簧管樂器horanava在寺院合奏；英國殖民者對南亞鼓聲的抱怨，可能促成名稱傳入西方。早期美國鼓組多稱中國通通鼓，以豬皮鼓皮釘於木殼。1936年，斯林格蘭公司與Gene Krupa合作推出可調上下鼓皮的張力系統，13×9吋懸掛鼓與16×16吋落地鼓成為長期標準；1950至1960年代常見一懸掛一落地配置，1970年代出現單皮音樂會鼓，1980年代較深力量鼓流行。
 
 ## 音色描述
 
+<figure class="paragraph-fig"><img src="/assets/instruments/tom-tom-drum-timbre.webp" alt="通通鼓——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 通通鼓音色清脆明亮，具有良好的穿透力，能在樂隊中清晰突出。其音域居中偏高，隨鼓身尺寸變化而異，大型通通鼓音色較低沉溫厚，小型則更顯尖銳。鼓面張力決定其音質——張力越緊，音色越明亮乾淨；張力越鬆，音色越厚重悶暗。通通鼓的共鳴方式獨特，上下鼓皮同時振動產生共鳴，使其具有自然的衰減特性。相比大鼓的深沉厚重，通通鼓更顯靈動；相比小鼓的尖銳刺耳，通通鼓音色更為圓潤溫和。其快速的音調衰減使其特別適合演奏快速節奏與複雜的鼓組填充樂句。
 ## 樂器材質
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tom-tom-drum-material.webp" alt="通通鼓——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 通通鼓為膜鳴圓筒鼓，鼓皮早期以豬皮釘於木殼，並用金屬釘固定；現代資料僅載有鼓皮，材質未詳。鼓殼多為六至八層木合板，如桃花心木、法爾卡塔木、樺木或楓木，亦見實木、玻璃纖維、壓製鋼、壓克力或樹脂複合材。五金件為鍍鉻或鍍金屬，含金屬或木質鼓圈、張力螺桿、耳座與螺母座。旋轉鼓無鼓殼，僅鼓皮與鋼框。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/tom-tom-drum-technique.webp" alt="通通鼓——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將樂器以正確姿勢持於手中。

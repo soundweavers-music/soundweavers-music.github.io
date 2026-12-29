@@ -23,16 +23,24 @@ image:
 
 ## 歷史背景
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nabal-history.webp" alt="納巴爾號——歷史背景水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 納巴爾號見於朝鮮王朝宮廷與軍樂的大吹打佇列，也在農樂等民俗演出中使用。文獻記載其為直筒銅號，以嘴唇振動發聲，沒有活塞與指孔，在行進隊伍中負責單音信號與開場、收尾。
 
 ## 音色描述
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nabal-timbre.webp" alt="納巴爾號——音色描述水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 納巴爾號音色明亮而具穿透力，音量宏亮，單一音高可傳至遠處，適合戶外行進與儀式場合；音高由管長與喇叭口尺寸決定。
 
 ## 樂器材質
 
+<figure class="paragraph-fig"><img src="/assets/instruments/nabal-material.webp" alt="納巴爾號——樂器材質水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
+
 管身以黃銅製成，為直線細長管；吹口端較窄，遠端擴為喇叭口，沒有活塞、指孔或其他機械裝置。
 
 ## 教學
+
+<figure class="paragraph-fig"><img src="/assets/instruments/nabal-technique.webp" alt="納巴爾號——教學與演奏水彩插圖" width="800" height="600" loading="lazy" decoding="async"></figure>
 
 將嘴對準吹口，以嘴唇振動吹氣發聲；樂器沒有指孔與活塞，只能吹奏單音，需以氣息與嘴唇張力控制音色與音量，並透過不同尺寸的號角取得不同音高。初學可先練習穩定長音與行進中的呼吸。
