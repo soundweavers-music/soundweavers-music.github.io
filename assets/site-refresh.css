@@ -513,15 +513,16 @@ a { text-underline-offset: 3px; }
 .vocal-content img {
   display: block;
   width: 100%;
-  /* 讓圖盡量撐滿版面：圖的 viewBox 多在 640–760，放大到 960 之後
-     圖上的 10–11px 標籤會變成 14–16px，才看得清楚。 */
-  max-width: 960px;
+  /* 段落寬度上限縮小，內文圖片不再撐滿整頁 */
+  max-width: 640px;
   height: auto;
   margin: 1.5em auto 1.8em;
   border-radius: 10px;
   border: 1px solid var(--line);
   background: var(--paper);
 }
+/* 其他課程與樂器頁的內文圖片也套用相同上限（段落水彩圖另有 .paragraph-fig 更小的上限） */
+.article-body img, .markdown-body img { max-width: 640px; height: auto; }
 
 /* ── Course chapter lists (vocal / recording / mandolin) ─────── */
 /* The legacy layer used rounded pills with mint-green status chips, which

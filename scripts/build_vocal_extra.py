@@ -1421,7 +1421,7 @@ def build_theory_pages(lang="zh"):
 .theory-page .markdown-body table { width: 100%; border-collapse: collapse; margin: 1.4em 0; font-size: 14.5px; }
 .theory-page .markdown-body th { background: var(--soft); text-align: left; }
 .theory-page .markdown-body th, .theory-page .markdown-body td { border: 1px solid var(--line); padding: 8px 12px; }
-.theory-fig { margin: 1.8em 0; }
+.theory-fig { margin: 1.8em auto; max-width: 480px; }
 .theory-fig img { width: 100%; display: block; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
 .theory-fig figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
 .theory-chap-head { margin-bottom: 26px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
@@ -1753,16 +1753,16 @@ def append_css():
 .vocal-content blockquote { margin:1em 0; padding:.5em 1em; border-left:3px solid var(--accent); color:var(--muted); background:var(--soft); border-radius:0 6px 6px 0; }
 .vocal-content img { max-width:100%; border-radius:8px; margin:1.2em 0; }
 /* Chapter hero watercolor illustrations (Muse.ai set) */
-.chapter-hero { margin: 22px 0 30px; }
+.chapter-hero { margin: 22px auto 30px; max-width: 480px; }
 .chapter-hero img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain;
   border-radius:14px; border:1px solid var(--line); background:var(--soft);
   box-shadow:0 10px 28px rgba(15,23,42,.10); }
-@media (max-width:640px) { .chapter-hero { margin:16px 0 22px; } .chapter-hero img { border-radius:10px; } }
+@media (max-width:640px) { .chapter-hero { margin:16px auto 22px; } .chapter-hero img { border-radius:10px; } }
 /* Paragraph watercolor illustrations (Muse.ai 2026-12-29 set) */
-.paragraph-fig { margin: 1.8em 0; }
+.paragraph-fig { margin: 1.8em auto; max-width: 440px; }
 .paragraph-fig img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line); background:var(--soft); box-shadow:0 8px 22px rgba(15,23,42,.08); margin:0; }
 .vocal-content .paragraph-fig img, .markdown-body .paragraph-fig img { margin:0; max-width:100%; }
-@media (max-width:640px) { .paragraph-fig { margin:1.2em 0; } .paragraph-fig img { border-radius:9px; } }
+@media (max-width:640px) { .paragraph-fig { margin:1.2em auto; } .paragraph-fig img { border-radius:9px; } }
 .vocal-nav-links { display:flex; justify-content:space-between; margin-top:48px; padding-top:24px; border-top:1px solid var(--line); }
 .vocal-nav-link { display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border:1px solid var(--line); border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; color:var(--muted); transition:all .15s; }
 .vocal-nav-link:hover { border-color:var(--accent); color:var(--accent); }
